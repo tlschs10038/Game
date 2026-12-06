@@ -173,6 +173,27 @@
               "reputation": 3
             },
             "outcome_text": "서리는 눈썹을 올렸다. 대신 골목 사람들이 그 이야기를 좋아했다."
+          },
+          {
+            "id": "3C",
+            "label": "서리에게 지난번 외상 장부를 조용히 내민다",
+            "tags": [
+              "계산",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 4,
+              "luck": 1,
+              "reputation": 3
+            },
+            "outcome_text": "서리는 장부를 보고 값을 다시 계산했다. 말은 필요 없었다.",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
           }
         ],
         "visual_group": "crisis"
@@ -302,6 +323,26 @@
               "reputation": 4
             },
             "outcome_text": "상인은 한참 망설였다. 이름은 작게, 그래도 들어갔다."
+          },
+          {
+            "id": "6C",
+            "label": "내 이름을 넣고 판본 뒤에 장부 한 장을 붙인다",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "장부가 붙은 책은 값보다 오래 남았다. 이름도 함께.",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
           }
         ],
         "visual_group": "deal"
@@ -431,6 +472,26 @@
               "reputation": 2
             },
             "outcome_text": "선반이 비었다. 대신 관아 명단에 이름이 남지 않았다."
+          },
+          {
+            "id": "9C",
+            "label": "종이와 먹을 관아에 내되 값을 장부에 남긴다",
+            "tags": [
+              "순응",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -6,
+              "luck": 1,
+              "reputation": 4
+            },
+            "outcome_text": "내놓은 물건과 남은 값을 함께 적었다. 뒷말이 없었다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
           }
         ],
         "visual_group": "crisis"

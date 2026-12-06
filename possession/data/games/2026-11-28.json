@@ -130,6 +130,26 @@
               "reputation": 2
             },
             "outcome_text": "위험을 반으로 나눴다. 다른 상인이 고마워했다."
+          },
+          {
+            "id": "2C",
+            "label": "값이 오를 날을 계산해 절반만 사고 약조를 남긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "약조 한 장이 값을 대신 지켜 주었다. 비단은 천천히, 비싸게 팔렸다.",
+            "requires": {
+              "traits_any": [
+                "merchant-nose",
+                "thrifty"
+              ]
+            }
           }
         ],
         "visual_group": "deal"
@@ -345,6 +365,26 @@
               "reputation": 2
             },
             "outcome_text": "손님이 몰렸다. 상인들은 당신 이름을 조용히 적어 두었다."
+          },
+          {
+            "id": "7C",
+            "label": "장부를 펴서 담합 대신 공개된 값을 부른다",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "장부에 적힌 숫자가 말보다 빨랐다. 몇몇 상인이 조용히 손을 뗐다.",
+            "requires": {
+              "items_all": [
+                "gr-ledger"
+              ]
+            }
           }
         ],
         "visual_group": "crowd"
@@ -431,6 +471,25 @@
               "reputation": 5
             },
             "outcome_text": "창고가 비었다. 대신 시전에서 가장 따뜻한 이름이 되었다."
+          },
+          {
+            "id": "9C",
+            "label": "곡식을 이웃에게 값 그대로 넘기고 이름을 남긴다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "값을 붙이지 않은 곡식이 시전 밖까지 소문이 났다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
           }
         ],
         "visual_group": "crisis"

@@ -216,6 +216,27 @@
               "reputation": -1
             },
             "outcome_text": "눈을 붙였다. 두 시간 뒤 게시판에 불만 글이 두 개 올라왔다."
+          },
+          {
+            "id": "4C",
+            "label": "회선을 잠깐 끊고 아침에 몰아서 답한다",
+            "tags": [
+              "계산",
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "끊긴 회선 대신 아침에 남긴 답글이 더 길게 읽혔다.",
+            "requires": {
+              "traits_any": [
+                "street-smart",
+                "sharp-eye"
+              ]
+            }
           }
         ],
         "visual_group": "rest"
@@ -345,6 +366,26 @@
               "reputation": -2
             },
             "outcome_text": "게시판은 조용히 유지되었다. 대신 오프라인에서는 아무도 당신을 몰랐다."
+          },
+          {
+            "id": "7C",
+            "label": "오프라인 모임 회비를 영수증과 함께 공개한다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "회비 내역을 올린 날, 처음으로 “믿는다”는 글이 달렸다.",
+            "requires": {
+              "items_all": [
+                "ct-receipt"
+              ]
+            }
           }
         ],
         "visual_group": "crowd"
@@ -431,6 +472,26 @@
               "reputation": -5
             },
             "outcome_text": "회원이 절반으로 줄었다. 고지서는 가벼워졌다."
+          },
+          {
+            "id": "9C",
+            "label": "후원 대신 게시판 광고 자리를 정직하게 연다",
+            "tags": [
+              "계산",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "광고 두 줄로 전화요금을 냈다. 글은 그대로 남았다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
           }
         ],
         "visual_group": "crisis"

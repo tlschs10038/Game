@@ -259,6 +259,27 @@
               "reputation": 2
             },
             "outcome_text": "과하지 않았다. 팀 동료들이 편하게 말을 걸었다."
+          },
+          {
+            "id": "5C",
+            "label": "칭찬은 짧게 받고 팀에 공을 돌린다",
+            "tags": [
+              "정직",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "그 말이 팀장보다 동료들에게 오래 남았다.",
+            "requires": {
+              "traits_any": [
+                "thrifty",
+                "ledger-memory"
+              ]
+            }
           }
         ],
         "visual_group": "windfall"
@@ -345,6 +366,25 @@
               "reputation": -1
             },
             "outcome_text": "통장은 지켰다. 대신 대화에서 빠졌다."
+          },
+          {
+            "id": "7C",
+            "label": "회식 대신 각자 계산하고 남은 시간에 자료를 본다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "도시락 값을 계산해 둔 덕에 이번 달 교통비가 남았다.",
+            "requires": {
+              "items_all": [
+                "ct-calc"
+              ]
+            }
           }
         ],
         "visual_group": "crowd"
@@ -431,6 +471,26 @@
               "reputation": 4
             },
             "outcome_text": "목소리가 떨렸다. 대신 질문에 내 말로 답했다."
+          },
+          {
+            "id": "9C",
+            "label": "발표를 직접 하고 동료 이름을 먼저 부른다",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 5
+            },
+            "outcome_text": "발표 뒤 남은 질문은 동료가 받았다. 내 이름도 함께 남았다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
           }
         ],
         "visual_group": "crisis"

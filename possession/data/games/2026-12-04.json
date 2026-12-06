@@ -173,6 +173,27 @@
               "reputation": 4
             },
             "outcome_text": "스캐너가 세 번 울렸다. 끝내 열리지 않았다."
+          },
+          {
+            "id": "3C",
+            "label": "검열대에 빈 칩을 내밀고 진짜는 산소통에 숨긴다",
+            "tags": [
+              "과감",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 3
+            },
+            "outcome_text": "검열대는 빈 칩을 오래 들여다보다 돌려줬다. 총구가 내려갔다.",
+            "requires": {
+              "traits_any": [
+                "nameless-prodigy",
+                "golden-spoon"
+              ]
+            }
           }
         ],
         "visual_group": "crisis"
@@ -302,6 +323,26 @@
               "reputation": 5
             },
             "outcome_text": "동료들이 모였다. 회사는 결정을 미뤘다."
+          },
+          {
+            "id": "6C",
+            "label": "경로를 넘기는 대신 기록을 그대로 복제해 남긴다",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 4
+            },
+            "outcome_text": "회사는 경로를 가져갔고, 동료들은 기록을 가졌다. 둘 다 내 이름을 기억했다.",
+            "requires": {
+              "items_all": [
+                "sf-chip"
+              ]
+            }
           }
         ],
         "visual_group": "deal"
@@ -431,6 +472,26 @@
               "reputation": 5
             },
             "outcome_text": "이름 하나를 찾아냈다. 칩은 전달되었고, 기록은 지워졌다."
+          },
+          {
+            "id": "9C",
+            "label": "회수 요청을 거절하고 수신인의 마지막 좌표로 간다",
+            "tags": [
+              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 6
+            },
+            "outcome_text": "빈 방에서 칩을 받은 사람은 없었다. 대신 아이가 문을 열었다.",
+            "requires": {
+              "min_stats": {
+                "wealth": 55
+              }
+            }
           }
         ],
         "visual_group": "crisis"

@@ -216,6 +216,27 @@
               "reputation": 0
             },
             "outcome_text": "이불은 없었지만 등짐은 그대로였다. 별이 유난히 많았다."
+          },
+          {
+            "id": "4C",
+            "label": "불을 피워 길가 사람들과 밤을 함께 지샌다",
+            "tags": [
+              "안전",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "불 곁에 앉은 상인들이 내 등짐을 번갈아 지켜 주었다.",
+            "requires": {
+              "traits_any": [
+                "iron-body",
+                "light-step"
+              ]
+            }
           }
         ],
         "visual_group": "rest"
@@ -345,6 +366,25 @@
               "reputation": 1
             },
             "outcome_text": "다음 날 값은 더 올랐다. 대신 사신단이 길을 닫았다."
+          },
+          {
+            "id": "7C",
+            "label": "매듭으로 남은 철과 다음 달 몫을 미리 정한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 9,
+              "luck": -1,
+              "reputation": 2
+            },
+            "outcome_text": "매듭 하나로 다음 달 몫까지 묶었다. 값을 기다리지 않아도 됐다.",
+            "requires": {
+              "items_all": [
+                "an-count-rope"
+              ]
+            }
           }
         ],
         "visual_group": "crowd"
@@ -431,6 +471,26 @@
               "reputation": 5
             },
             "outcome_text": "한 끼를 나눴다. 그 겨울, 아무도 굶어 죽지 않았다."
+          },
+          {
+            "id": "9C",
+            "label": "곡식을 나누고 값을 추수 뒤로 미룬다",
+            "tags": [
+              "의리",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -5,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "이름을 적어 둔 집들이 이듬해 곡식을 먼저 들고 왔다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
           }
         ],
         "visual_group": "crisis"

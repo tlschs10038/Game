@@ -29,6 +29,7 @@ import {
   choiceRequirement, overflowRisks, overflowPenalty,
   funnyCause, journeyEmojis,
 } from './v4.js';
+import { markToday, readStreak, streakLine, nextTier } from './streak.js';
 
 const $ = (sel) => document.querySelector(sel);
 const STAT_LABEL = { health: '체력', wealth: '재산', luck: '운', reputation: '평판' };
@@ -72,6 +73,7 @@ const state = {
   inheritedId: null,
   riskArmed: { wealth: true, reputation: true },
   riskCount: 0,
+  streak: null,
 };
 
 /* --------------------------------- 부팅 --------------------------------- */
@@ -85,6 +87,7 @@ async function boot() {
   wireCodex();
   state.wild = readMode();
   state.arcade = arcadeClearedToday();
+  state.streak = readStreak(localStorage, kstDate());
 
   const params = new URLSearchParams(location.search);
   const wanted = params.get('date');
@@ -222,6 +225,7 @@ function renderStart() {
   paintMode();
   paintArcadeNote();
   paintHeirloomNote();
+  paintStreakNote();
 
   const reroll = $('#btn-reroll');
   if (reroll) reroll.onclick = () => {
@@ -234,10 +238,11 @@ function renderStart() {
   startBtn.onclick = startGame;
 }
 
-/** 시작 수치 + 아케이드 부적(시작 운 +5). 화면과 실제 시작값이 같은 함수를 쓴다. */
+/** 시작 수치 + 아케이드 부적(시작 운 +5) + 연속 플레이 부적(3일부터 +3). 화면과 실제 시작값이 같은 함수를 쓴다. */
 function startStatsWithCharm(g) {
   const base = startingStats(g, state.destiny.traits);
-  return state.arcade ? applyChange(base, { luck: ARCADE_CHARM }) : base;
+  const charm = (state.arcade ? ARCADE_CHARM : 0) + (state.streak?.bonus || 0);
+  return charm ? applyChange(base, { luck: charm }) : base;
 }
 
 function renderTraits(animate = false) {
@@ -269,6 +274,14 @@ function renderTraits(animate = false) {
     const mod = d ? `<i class="mini__mod ${d > 0 ? 'up' : 'down'}">${d > 0 ? '+' : ''}${d}</i>` : '';
     return `<span class="mini"><b>${STAT_LABEL[k]}</b> ${v}${mod}</span>`;
   }).join('');
+
+  const line = $('#trait-line');
+  if (line) {
+    line.innerHTML = '초기 운명 · ' + state.destiny.traits.map((t) => {
+      const r = traitRarity(t);
+      return `<b>${escapeHtml(t.name)}</b><span class="trait-line__rarity trait-line__rarity--${t.rarity}">${r.label}</span>`;
+    }).join(' ');
+  }
 
   const note = $('#reroll-note');
   if (note) {
@@ -856,6 +869,9 @@ function finish(kind) {
   const g = state.game.game_data;
   const survived = kind !== 'gameover';
 
+  // 10턴을 마쳤으면 오늘의 연속 플레이를 기록한다(아케이드와 같은 키).
+  if (survived) state.streak = markToday(localStorage, kstDate());
+
   if (survived && !state.destiny.finalApplied) {
     state.destiny.finalApplied = true;
     const bonus = finalBonuses({ traits: state.destiny.traits, items: state.destiny.items });
@@ -941,6 +957,18 @@ function finish(kind) {
 
   $('#end-kind').textContent = state.wild ? `${label} · 야생` : label;
   $('#end-kind').className = `eyebrow eyebrow--${tone}`;
+  const endStreak = $('#end-streak');
+  if (endStreak) {
+    const info = state.streak;
+    const show = survived && info && info.count;
+    endStreak.hidden = !show;
+    if (show) {
+      const next = nextTier(info.count);
+      endStreak.textContent = `${streakLine(info)}${next ? ` · ${next.title}까지 ${next.days - info.count}일` : ''}`;
+    } else {
+      endStreak.textContent = '';
+    }
+  }
   $('#end-title').textContent = title;
   $('#end-desc').textContent = desc;
   $('#end-desc').classList.toggle('is-go', !survived);
@@ -1394,6 +1422,25 @@ function paintArcadeNote() {
   if (state.arcade) {
     el.innerHTML = `<span class="charm__badge">아케이드 승리 부적</span> 오늘의 아케이드 1판을 끝냈습니다 — 시작 운 +${ARCADE_CHARM}`;
   }
+}
+
+/** 연속 플레이 — 같은 origin 의 아케이드와 기록을 공유한다. 3일부터 시작 운 부적이 붙는다. */
+function paintStreakNote() {
+  const el = $('#streak-note');
+  if (!el) return;
+  const info = state.streak || readStreak(localStorage, kstDate());
+  if (!info.count) {
+    el.hidden = true;
+    el.innerHTML = '';
+    return;
+  }
+  el.hidden = false;
+  const next = nextTier(info.count);
+  const line = info.todayMarked
+    ? '오늘 한 판을 마쳤습니다.'
+    : `오늘 한 판이면 ${info.count + 1}일째${next && next.days === info.count + 1 ? ` · ${next.title}` : ''}.`;
+  const bonus = info.bonus ? ` 시작 운 +${info.bonus}` : '';
+  el.innerHTML = `<span class="streak-note__badge">${streakLine(info)}</span> ${escapeHtml(line)}${escapeHtml(bonus)}`;
 }
 
 /** 지난 생에서 넘긴 유물. 다음 판 1턴부터 소지품으로 들고 시작한다. */

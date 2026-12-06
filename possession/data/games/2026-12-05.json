@@ -216,6 +216,26 @@
               "reputation": -2
             },
             "outcome_text": "배는 불렀다. 예배당은 조용했다."
+          },
+          {
+            "id": "4C",
+            "label": "남은 빵을 성문 밖 아이들에게 나눠 준다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "빵 반 개가 여섯 조각이 됐다. 아무도 배고프다고 말하지 않았다.",
+            "requires": {
+              "traits_any": [
+                "iron-will",
+                "child-of-fate"
+              ]
+            }
           }
         ],
         "visual_group": "rest"
@@ -345,6 +365,26 @@
               "reputation": -5
             },
             "outcome_text": "문이 반쯤 닫혔다. 밖에서 밤새 울음이 들렸다."
+          },
+          {
+            "id": "7C",
+            "label": "서약서를 읽어 주고 이름을 걸고 피난민을 받는다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -8,
+              "luck": 2,
+              "reputation": 6
+            },
+            "outcome_text": "서약서의 낡은 글씨가 성문보다 단단했다. 사람들이 남았다.",
+            "requires": {
+              "items_all": [
+                "fa-oath"
+              ]
+            }
           }
         ],
         "visual_group": "crowd"
@@ -431,6 +471,26 @@
               "reputation": 4
             },
             "outcome_text": "배가 고팠다. 대신 창고에 봄이 남았다."
+          },
+          {
+            "id": "9C",
+            "label": "씨앗을 나눠 밭을 만들고 다음 봄을 약속한다",
+            "tags": [
+              "의리",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "굶은 날의 약속을, 이듬해 모두가 기억했다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 60
+              }
+            }
           }
         ],
         "visual_group": "crisis"

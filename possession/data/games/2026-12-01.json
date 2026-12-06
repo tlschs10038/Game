@@ -173,6 +173,27 @@
               "reputation": 3
             },
             "outcome_text": "두 시간이 늦었다. 대신 손 하나 잃지 않았다."
+          },
+          {
+            "id": "3C",
+            "label": "덮개를 달 동안 라인을 세우고 밤새 혼자 맞춘다",
+            "tags": [
+              "안전",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "새벽에 덮개가 맞았다. 그날 불량은 한 개도 없었다.",
+            "requires": {
+              "traits_any": [
+                "iron-will",
+                "iron-body"
+              ]
+            }
           }
         ],
         "visual_group": "crisis"
@@ -302,6 +323,26 @@
               "reputation": 5
             },
             "outcome_text": "서류를 태웠다. 회사는 아무것도 찾지 못했고, 작업반은 조용히 고개를 숙였다."
+          },
+          {
+            "id": "6C",
+            "label": "명단 대신 안전 점검표를 회사에 내민다",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 4
+            },
+            "outcome_text": "명단 이야기는 흐지부지됐고, 점검표가 게시판에 붙었다.",
+            "requires": {
+              "items_all": [
+                "mk-vest"
+              ]
+            }
           }
         ],
         "visual_group": "deal"
@@ -431,6 +472,26 @@
               "reputation": 5
             },
             "outcome_text": "사장은 문을 닫았다. 다음 날 라인은 절반만 돌았다."
+          },
+          {
+            "id": "9C",
+            "label": "해고 명단을 작업반에 공개하고 함께 이의를 낸다",
+            "tags": [
+              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -6,
+              "luck": -1,
+              "reputation": 6
+            },
+            "outcome_text": "명단은 절반으로 줄었고, 남은 이름은 아무도 말하지 않았다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
           }
         ],
         "visual_group": "crisis"

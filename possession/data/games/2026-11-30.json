@@ -130,6 +130,27 @@
               "reputation": 1
             },
             "outcome_text": "사장은 한숨을 쉬고 지갑을 열었다. 인쇄기는 돌아갔다."
+          },
+          {
+            "id": "2C",
+            "label": "사장의 사정을 듣고 절반은 외상, 절반은 현금으로 받는다",
+            "tags": [
+              "계산",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 5,
+              "luck": -1,
+              "reputation": 2
+            },
+            "outcome_text": "절반만 미룬 값이 다음 달에 두 배로 돌아왔다. 책도, 사람도.",
+            "requires": {
+              "traits_any": [
+                "cold-reader",
+                "soft-tongue"
+              ]
+            }
           }
         ],
         "visual_group": "deal"
@@ -259,6 +280,25 @@
               "reputation": 2
             },
             "outcome_text": "상자째 선반에 올렸다. 나중에 그 활자가 한 지면을 살렸다."
+          },
+          {
+            "id": "5C",
+            "label": "활자 상자를 장부에 적어 인쇄소에 남긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "수첩에 적힌 한 줄 덕에 상자는 주인을 찾았다.",
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            }
           }
         ],
         "visual_group": "windfall"
@@ -388,6 +428,26 @@
               "reputation": 1
             },
             "outcome_text": "손등에 화상을 입었다. 지면은 제때 나갔다."
+          },
+          {
+            "id": "8C",
+            "label": "불길 속에서 동료를 먼저 빼내고 기계는 버린다",
+            "tags": [
+              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 6
+            },
+            "outcome_text": "기계는 탔지만 사람은 다 나왔다. 다음 날 아무도 결근하지 않았다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
           }
         ],
         "visual_group": "crisis"

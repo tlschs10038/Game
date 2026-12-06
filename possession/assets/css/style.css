@@ -262,6 +262,50 @@ main { padding: 22px 0 40px; }
   font-weight: 500;
 }
 
+/* 첫 화면 한 줄 훅 — 배경 설명보다 먼저 눈에 들어오게 */
+.hook--lead {
+  font-family: var(--serif);
+  font-size: clamp(18px, 4.7vw, 22px);
+  line-height: 1.55;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  font-weight: 600;
+  margin: 0 0 4px;
+  text-wrap: pretty;
+}
+
+.intro-more {
+  margin: 0 0 16px;
+  border-top: 1px solid var(--line);
+}
+.intro-more > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 0;
+  list-style: none;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--muted);
+}
+.intro-more > summary::-webkit-details-marker { display: none; }
+.intro-more > summary::after {
+  content: '＋';
+  font-size: 15px;
+  color: var(--line-strong);
+}
+.intro-more[open] > summary::after { content: '−'; }
+.intro-more__hint {
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  opacity: .75;
+}
+.intro-more .intro { margin: 0 0 14px; }
+
 .intro {
   font-size: 15.5px;
   line-height: 1.8;
@@ -296,7 +340,7 @@ main { padding: 22px 0 40px; }
   align-items: center;
 }
 .actions--col { flex-direction: column; align-items: stretch; }
-.actions--start { display: grid; grid-template-columns: 1fr; }
+.actions--start { display: grid; grid-template-columns: 1fr; margin-top: 14px; }
 
 .btn {
   display: inline-flex;
@@ -1221,14 +1265,21 @@ body.is-modal { overflow: hidden; }
   .logo { font-size: 19px; }
   .nav { gap: 9px; font-size: 12.5px; }
   .sound { padding: 3px 7px; font-size: 10.5px; }
+  /* 첫 화면에서 제목·훅·수치가 한 화면에 들어오도록 그림을 줄인다. */
+  .hero { margin-bottom: 16px; }
+  .hero img { aspect-ratio: 21 / 9; }
+  .era__title { margin-bottom: 6px; }
+  .start-stats { padding: 9px 0; margin-bottom: 12px;  }
+  .trait { padding: 8px 10px; }
+  .trait__effect { margin-top: 3px; }
 }
 
 @media (max-width: 380px) {
-  .site-head__in { gap: 7px; }
+  .site-head__in { gap: 6px; }
   .logo { font-size: 18px; }
-  .nav { gap: 7px; font-size: 11.5px; }
+  .nav { gap: 6px; font-size: 11px; }
   .nav a[href="about.html"] { display: none; }
-  .sound { padding: 2px 6px; font-size: 10px; }
+  .sound { padding: 2px 5px; font-size: 10px; }
   .codex__grid { grid-template-columns: 1fr; }
   .trait__name { font-size: 18px; }
 }
@@ -1298,6 +1349,7 @@ body.is-modal { overflow: hidden; }
 .modes { display: flex; gap: 6px; margin: 12px 0 0; }
 .modes__btn {
   flex: 1;
+  min-height: 44px;
   border: 1px solid var(--line-strong);
   background: transparent;
   color: var(--muted);
@@ -1319,6 +1371,31 @@ body.is-wild .modes__btn.is-on { background: var(--accent); border-color: var(--
   margin: 12px 0 0;
   font-size: 12.5px;
   color: var(--ink-2);
+}
+
+/* 연속 플레이 — 아케이드와 같은 기록 */
+.streak-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0 0;
+  font-size: 12.5px;
+  color: var(--ink-2);
+}
+.streak-note__badge {
+  font-size: 10.5px;
+  letter-spacing: .06em;
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line));
+  border-radius: 999px;
+  padding: 1px 9px;
+  white-space: nowrap;
+}
+.streak-note--end {
+  margin: 4px 0 10px;
+  font-size: 12.5px;
+  color: var(--muted);
 }
 .charm__badge {
   font-size: 10.5px;
@@ -1743,3 +1820,101 @@ body.is-wild .modes__btn.is-on { background: var(--accent); border-color: var(--
 @media (min-width: 480px) {
   .end-actions--row { grid-template-columns: repeat(4, 1fr); }
 }
+
+/* -------------------------------- 공략 페이지 ------------------------------- */
+.guide .crumbs { font-size: 12px; color: var(--muted); padding: 16px 0 0; }
+.guide .crumbs a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+.guide .crumbs a:hover { border-color: var(--accent); }
+.guide .page-head { padding: 26px 0 0; max-width: 680px; }
+.guide .page-head h1 {
+  font-family: var(--serif);
+  font-size: clamp(28px, 7vw, 38px);
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  margin: 0 0 8px;
+}
+.guide .lede { font-size: 16px; line-height: 1.75; color: var(--ink-2); margin: 0 0 12px; }
+.guide .meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--muted);
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 0 0 8px;
+}
+.guide .cards { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.guide .card a {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--paper-2);
+  padding: 14px 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color .15s;
+}
+.guide .card a:hover { border-color: var(--accent); }
+.guide .card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.guide .card-title { font-family: var(--serif); font-size: 17px; letter-spacing: -0.02em; }
+.guide .card-desc { display: block; margin-top: 6px; font-size: 13.5px; line-height: 1.65; color: var(--ink-2); }
+.guide .card-go { display: block; margin-top: 10px; font-size: 12.5px; color: var(--accent); }
+.guide .num { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.guide .table-wrap { overflow-x: auto; margin: 12px 0 18px; }
+.guide table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.guide table.data caption { text-align: left; font-size: 11.5px; color: var(--muted); padding-bottom: 6px; }
+.guide table.data th,
+.guide table.data td { border-bottom: 1px solid var(--line); padding: 9px 8px; text-align: left; vertical-align: top; }
+.guide table.data th { font-size: 11.5px; letter-spacing: .06em; color: var(--muted); font-weight: 600; white-space: nowrap; }
+.guide table.data td:first-child { white-space: nowrap; color: var(--muted); }
+.guide .note-box {
+  border: 1px dashed var(--line-strong);
+  border-radius: 3px;
+  background: var(--paper-2);
+  padding: 11px 13px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-2);
+  margin: 12px 0 18px;
+}
+.guide .note-box strong { display: block; font-size: 13px; color: var(--ink); margin-bottom: 3px; }
+.guide .note-box p { margin: 4px 0 0; font-size: 13px; }
+.guide .prose { max-width: 680px; }
+.guide .prose h3 { font-family: var(--serif); font-size: 17.5px; margin: 22px 0 6px; letter-spacing: -0.015em; }
+.guide .prose code { font-family: var(--mono); font-size: 12.5px; }
+@media (min-width: 700px) {
+  .guide .cards { grid-template-columns: 1fr 1fr; }
+}
+
+/* 시작 버튼 위에 한 줄로 보여 주는 초기 운명 요약 */
+.trait-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 10px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.trait-line b {
+  font-family: var(--serif);
+  font-size: 14.5px;
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.trait-line__rarity {
+  font-size: 10px;
+  letter-spacing: .08em;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0 6px;
+  margin-right: 6px;
+}
+.trait-line__rarity--rare { color: var(--luck); border-color: color-mix(in srgb, var(--luck) 45%, var(--line)); }
+.trait-line__rarity--epic { color: var(--reputation); border-color: color-mix(in srgb, var(--reputation) 45%, var(--line)); }
+.trait-line__rarity--mythic { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
