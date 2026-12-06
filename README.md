@@ -30,12 +30,13 @@ daily-arcade/
 │   ├── reaction.html          순간 반응속도
 │   ├── memory.html            패턴 기억력
 │   └── baseball.html          데일리 숫자야구
+├── tests/smoke.mjs             Playwright 검사 (홈·게임 4종·연속 플레이·결과 모달)
 └── assets/
     ├── css/style.css
     ├── img/favicon.svg
     └── js/
-        ├── daily.js           KST 날짜·결정적 난수·저장·공유·모달
-        ├── site.js            테마·모바일 메뉴·카운트다운·스탬프
+        ├── daily.js           KST 날짜·결정적 난수·저장·공유·모달·연속 플레이
+        ├── site.js            테마·모바일 메뉴·카운트다운·스탬프·연속 플레이 배지
         ├── game-2048.js
         ├── game-reaction.js
         ├── game-memory.js
@@ -141,3 +142,14 @@ DA.dailyRng('2048')   // 오늘 날짜로 고정된 난수기
 
 게임 규칙 구현, 코드, SVG·CSS 그래픽, 문구는 모두 이 사이트를 위해 직접 제작했습니다.
 외부 라이브러리, 폰트 파일, 이미지, 사운드를 사용하지 않았습니다.
+
+## 연속 플레이와 시대빙의 연결
+
+- 한 판을 끝내면 `localStorage['da.streak.v1']`에 오늘 날짜를 남깁니다. 키와 규칙은 시대빙의(`/Game/possession/`)의 `streak.js`와 같아서, 두 사이트 중 하나만 해도 연속 일수가 이어집니다.
+- 3일 `사흘의 손` · 7일 `일주일의 손` · 14일 `보름의 손` · 30일 `한 달의 손` 칭호가 홈과 결과 모달에 표시됩니다.
+- 시대빙의는 3일부터 시작 운 +3 부적을 받습니다. 아케이드 승리 부적(+5)과 함께 적용됩니다.
+
+```bash
+node tests/smoke.mjs          # 12개 검사
+node tests/smoke.mjs --shots  # tests/screens/ 에 스크린샷
+```

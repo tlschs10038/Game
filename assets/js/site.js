@@ -123,6 +123,20 @@
     DA.on(document, 'da:played', render);
   }
 
+  /* ---------- 연속 플레이 (시대빙의와 같은 기록) ---------- */
+
+  var streakSlot = document.querySelector('[data-streak]');
+  if (streakSlot && DA.streak) {
+    var si = DA.streak.info();
+    if (si.count > 0) {
+      streakSlot.innerHTML = '🔥 <b>' + si.count + '일 연속</b>' + (si.title ? ' · ' + si.title : '');
+      streakSlot.setAttribute('title', si.todayMarked ? '오늘 한 판을 마쳤습니다' : '오늘 한 판이면 ' + (si.count + 1) + '일째');
+      streakSlot.hidden = false;
+    } else {
+      streakSlot.hidden = true;
+    }
+  }
+
   /* ---------- 홈 게임 카드: 오늘 기록 ---------- */
 
   var LABELS = {
