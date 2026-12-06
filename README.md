@@ -10,7 +10,7 @@
 - GitHub Pages 소스: **`gh-pages` 브랜치 `/` 루트**. 이 저장소는 `main`이 아니라 `gh-pages`에서 배포됩니다.
   수정한 뒤에는 배포 브랜치도 함께 갱신하세요: `git push origin main:gh-pages`
 - 사이트 주소(canonical · og:url · JSON-LD · `sitemap.xml` · `robots.txt` · `assets/js/daily.js`의 `SITE_URL`)는 위 주소로 교체 완료.
-- **문의 이메일은 아직 자리표시자입니다**: `contact@daily-arcade.example.com` (실제로 받지 못하는 주소). 실제 수신 이메일로 바꿔야 합니다.
+- 문의 이메일: **`tlschs10038@gmail.com`** (`about.html`, `contact.html`, `privacy.html` 반영 완료).
 
 ## 구성
 
@@ -68,7 +68,7 @@ Cloudflare Pages / Netlify도 동일하게 폴더를 그대로 올리면 됩니�
 | 무엇 | 현재 값 | 바꿀 값 |
 | --- | --- | --- |
 | 사이트 주소 | ✅ `https://tlschs10038.github.io/Game` | (교체 완료) |
-| 문의 이메일 | ⬜ `contact@daily-arcade.example.com` | 실제로 받을 이메일 — **아직 남은 작업** |
+| 문의 이메일 | ✅ `tlschs10038@gmail.com` | (교체 완료) |
 
 주소는 canonical, og:url, JSON-LD, sitemap.xml, robots.txt, `assets/js/daily.js`의 `SITE_URL`에 들어 있습니다. 한 번에 바꾸려면:
 
