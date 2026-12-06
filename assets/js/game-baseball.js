@@ -1,0 +1,317 @@
+/* ==========================================================================
+   데일리 숫자 야구 — 서로 다른 숫자 4개를 10번 안에 맞히는 게임
+   매일 자정(KST) 새 정답이 열립니다. 자유 모드는 매판 새 정답.
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var DA = window.DA;
+  var displayEl = DA.qs('[data-display]');
+  if (!displayEl) return;
+
+  var MAX_TRIES = 10;
+  var mode = 'daily';
+  var secret = [0, 0, 0, 0];
+  var guess = [];
+  var history = [];
+  var finished = false;
+  var slots = [];
+  var candidates = null;
+
+  var triesEl = DA.qs('[data-tries]');
+  var leftEl = DA.qs('[data-left]');
+  var candEl = DA.qs('[data-candidates]');
+  var bestEl = DA.qs('[data-best]');
+  var historyEl = DA.qs('[data-history]');
+  var submitBtn = DA.qs('[data-submit]');
+  var dailyEl = DA.qs('[data-daily-record]');
+
+  for (var i = 0; i < 4; i++) {
+    var s = document.createElement('div');
+    s.className = 'bb-slot';
+    s.setAttribute('data-slot', String(i));
+    displayEl.appendChild(s);
+    slots.push(s);
+  }
+
+  function allCandidates() {
+    if (candidates) return candidates;
+    var out = [];
+    for (var a = 0; a < 10; a++) {
+      for (var b = 0; b < 10; b++) {
+        if (b === a) continue;
+        for (var c = 0; c < 10; c++) {
+          if (c === a || c === b) continue;
+          for (var d = 0; d < 10; d++) {
+            if (d === a || d === b || d === c) continue;
+            out.push([a, b, c, d]);
+          }
+        }
+      }
+    }
+    candidates = out;
+    return out;
+  }
+
+  function judge(answer, input) {
+    var strikes = 0;
+    var balls = 0;
+    for (var i = 0; i < 4; i++) {
+      if (input[i] === answer[i]) strikes += 1;
+      else if (answer.indexOf(input[i]) !== -1) balls += 1;
+    }
+    return { s: strikes, b: balls };
+  }
+
+  function countCandidates() {
+    var pool = allCandidates();
+    var alive = 0;
+    for (var i = 0; i < pool.length; i++) {
+      var ok = true;
+      for (var h = 0; h < history.length; h++) {
+        var j = judge(pool[i], history[h].digits);
+        if (j.s !== history[h].s || j.b !== history[h].b) { ok = false; break; }
+      }
+      if (ok) alive += 1;
+    }
+    return alive;
+  }
+
+  function renderSlots() {
+    for (var i = 0; i < slots.length; i++) {
+      var v = guess[i];
+      slots[i].textContent = v === undefined ? '' : String(v);
+      slots[i].classList.toggle('is-filled', v !== undefined);
+      slots[i].classList.toggle('is-active', v === undefined && guess.length === i && !finished);
+    }
+  }
+
+  function updateStats() {
+    if (triesEl) triesEl.textContent = String(history.length);
+    if (leftEl) leftEl.textContent = String(Math.max(0, MAX_TRIES - history.length));
+    if (candEl) candEl.textContent = DA.fmtInt(countCandidates());
+    if (bestEl) {
+      var b = DA.store.get('best.baseball', null);
+      bestEl.textContent = b ? b + '회' : '—';
+    }
+    if (dailyEl) {
+      var rec = DA.daily.get('baseball');
+      if (!rec) dailyEl.textContent = '—';
+      else dailyEl.textContent = rec.solved ? rec.tries + '회 정답' : '미해결';
+    }
+    if (submitBtn) submitBtn.disabled = guess.length !== 4 || finished;
+  }
+
+  function renderHistory() {
+    if (!historyEl) return;
+    historyEl.innerHTML = '';
+    for (var i = 0; i < history.length; i++) {
+      var h = history[i];
+      var li = document.createElement('li');
+      if (h.s === 4) li.className = 'is-win';
+
+      var no = document.createElement('span');
+      no.className = 'no';
+      no.textContent = String(i + 1);
+
+      var digits = document.createElement('span');
+      digits.className = 'digits';
+      for (var d = 0; d < 4; d++) {
+        var cell = document.createElement('span');
+        cell.textContent = String(h.digits[d]);
+        digits.appendChild(cell);
+      }
+
+      var result = document.createElement('span');
+      result.className = 'result';
+      if (h.s === 4) {
+        var win = document.createElement('span');
+        win.className = 's';
+        win.textContent = '홈런';
+        result.appendChild(win);
+      } else if (h.s === 0 && h.b === 0) {
+        var out = document.createElement('span');
+        out.className = 'o';
+        out.textContent = 'OUT';
+        result.appendChild(out);
+      } else {
+        if (h.s) {
+          var st = document.createElement('span');
+          st.className = 's';
+          st.textContent = h.s + 'S';
+          result.appendChild(st);
+        }
+        if (h.b) {
+          var bl = document.createElement('span');
+          bl.className = 'b';
+          bl.textContent = h.b + 'B';
+          result.appendChild(bl);
+        }
+      }
+
+      li.appendChild(no);
+      li.appendChild(digits);
+      li.appendChild(result);
+      historyEl.appendChild(li);
+    }
+  }
+
+  function newGame(nextMode) {
+    mode = nextMode || mode;
+    finished = false;
+    history = [];
+    guess = [];
+    if (mode === 'daily') {
+      var rng = DA.dailyRng('baseball');
+      secret = DA.shuffle([0, 1, 2, 3, 4, 5, 6, 7, 8, 9], rng).slice(0, 4);
+    } else {
+      secret = [];
+      var pool = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
+      for (var i = 0; i < 4; i++) {
+        var at = Math.floor(Math.random() * pool.length);
+        secret.push(pool.splice(at, 1)[0]);
+      }
+    }
+    renderSlots();
+    renderHistory();
+    updateStats();
+    DA.qsa('[data-mode-btn]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.getAttribute('data-mode-btn') === mode ? 'true' : 'false');
+    });
+  }
+
+  function finish(won) {
+    finished = true;
+    updateStats();
+    renderSlots();
+
+    var tries = history.length;
+    var prevBest = DA.store.get('best.baseball', null);
+    var isRecord = won && (prevBest === null || tries < prevBest);
+    if (isRecord) DA.store.set('best.baseball', tries);
+
+    if (mode === 'daily') {
+      var prev = DA.daily.get('baseball');
+      var better = !prev || (won && (!prev.solved || tries < (prev.tries || 99)));
+      if (better) DA.daily.save('baseball', { solved: won, tries: won ? tries : 0 });
+      DA.stamp.mark('baseball');
+    }
+    document.dispatchEvent(new CustomEvent('da:played'));
+
+    var emoji = history.map(function (h) {
+      if (h.s === 4) return '🎉🎉🎉🎉';
+      var row = '';
+      var k;
+      for (k = 0; k < h.s; k++) row += '🟩';
+      for (k = 0; k < h.b; k++) row += '🟨';
+      for (k = 0; k < 4 - h.s - h.b; k++) row += '⬜';
+      return row;
+    });
+
+    var lines = ['데일리 아케이드 · 숫자야구' + (mode === 'daily' ? ' ' + DA.kstDateKey() : ' (자유 모드)')];
+    lines.push(won ? tries + '회 만에 정답! (최대 ' + MAX_TRIES + '회)' : MAX_TRIES + '회 실패 · 정답 ' + secret.join(''));
+    lines = lines.concat(emoji);
+    lines.push(DA.pageUrl());
+
+    DA.showResult({
+      kicker: mode === 'daily' ? '오늘의 숫자야구' : '자유 모드 결과',
+      title: won ? (isRecord ? '최고 기록!' : '정답!') : '아쉬워요',
+      score: won ? tries + '회' : '정답 ' + secret.join(' '),
+      sub: won ? MAX_TRIES + '회 중 ' + tries + '회 만에 맞혔어요.' : '정답은 ' + secret.join(', ') + ' 이었어요. 내일 새 문제가 열립니다.',
+      shareText: lines.join('\n'),
+      onRetry: function () { newGame(mode); },
+      retryLabel: mode === 'daily' ? '오늘 다시 도전' : '새 판 시작'
+    });
+  }
+
+  function submit() {
+    if (finished) return;
+    if (guess.length !== 4) {
+      DA.toast('숫자 4개를 모두 입력해 주세요.');
+      return;
+    }
+    var seen = {};
+    for (var i = 0; i < guess.length; i++) {
+      if (seen[guess[i]]) {
+        DA.toast('같은 숫자는 한 번만 쓸 수 있어요.');
+        return;
+      }
+      seen[guess[i]] = true;
+    }
+    var res = judge(secret, guess);
+    history.push({ digits: guess.slice(), s: res.s, b: res.b });
+    guess = [];
+    renderSlots();
+    renderHistory();
+    updateStats();
+
+    if (res.s === 4) {
+      setTimeout(function () { finish(true); }, 320);
+      return;
+    }
+    if (history.length >= MAX_TRIES) {
+      setTimeout(function () { finish(false); }, 320);
+    }
+  }
+
+  function pushDigit(d) {
+    if (finished) return;
+    if (guess.length >= 4) {
+      DA.toast('4자리까지 입력했어요. 확인을 누르거나 지우기를 눌러 주세요.');
+      return;
+    }
+    if (guess.indexOf(d) !== -1) {
+      DA.toast('이미 쓴 숫자예요.');
+      return;
+    }
+    guess.push(d);
+    renderSlots();
+    updateStats();
+  }
+
+  function backspace() {
+    if (finished) return;
+    guess.pop();
+    renderSlots();
+    updateStats();
+  }
+
+  DA.qsa('[data-key]').forEach(function (btn) {
+    DA.on(btn, 'click', function () {
+      pushDigit(Number(btn.getAttribute('data-key')));
+    });
+  });
+
+  DA.on(DA.qs('[data-back]'), 'click', backspace);
+  DA.on(submitBtn, 'click', submit);
+
+  DA.on(document, 'keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    var modal = document.getElementById('da-modal');
+    if (modal && modal.classList.contains('is-open')) return;
+    if (/^[0-9]$/.test(e.key)) {
+      pushDigit(Number(e.key));
+    } else if (e.key === 'Backspace') {
+      e.preventDefault();
+      backspace();
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      submit();
+    }
+  });
+
+  DA.on(DA.qs('[data-restart]'), 'click', function () {
+    newGame(mode);
+  });
+
+  DA.qsa('[data-mode-btn]').forEach(function (btn) {
+    DA.on(btn, 'click', function () {
+      var next = btn.getAttribute('data-mode-btn');
+      if (next === mode) return;
+      newGame(next);
+      DA.toast(next === 'daily' ? '오늘의 문제를 불러왔습니다.' : '자유 모드를 시작합니다.');
+    });
+  });
+
+  newGame('daily');
+})();

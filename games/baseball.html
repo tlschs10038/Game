@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>데일리 숫자야구 — 4자리 추리 게임 | 데일리 아케이드</title>
+<meta name="description" content="서로 다른 숫자 4개를 10번 안에 맞히는 무료 숫자야구 게임. 매일 자정 한국 시간에 새 정답이 열리고, 자유 모드도 있습니다. 설치 없이 바로 플레이.">
+<link rel="canonical" href="https://tlschs10038.github.io/daily-arcade/games/baseball.html">
+<meta name="theme-color" content="#0b0e14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="데일리 아케이드">
+<meta property="og:title" content="데일리 숫자야구 — 4자리 추리 게임">
+<meta property="og:description" content="스트라이크와 볼 힌트만으로 네 자리를 맞히세요. 매일 새 정답.">
+<meta property="og:url" content="https://tlschs10038.github.io/daily-arcade/games/baseball.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('da.theme');
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { /* 기본 다크 */ }
+  })();
+</script>
+<script src="../assets/js/daily.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/game-baseball.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Game",
+  "name": "데일리 숫자야구",
+  "url": "https://tlschs10038.github.io/daily-arcade/games/baseball.html",
+  "description": "서로 다른 숫자 네 개를 열 번 안에 맞히는 무료 브라우저 추리 게임. 매일 자정 한국 시간 기준으로 새 정답이 열립니다.",
+  "genre": "Logic Puzzle",
+  "playMode": "SinglePlayer",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (웹 브라우저)",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "publisher": { "@type": "Organization", "name": "데일리 아케이드" }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="데일리 아케이드 홈">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="2" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.22"/>
+        <rect x="17.5" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+        <rect x="2" y="17.5" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+        <rect x="17.5" y="17.5" width="12.5" height="12.5" rx="3.5" fill="var(--accent)"/>
+      </svg>
+      <span class="brand__name">데일리 <b>아케이드</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="2048.html">숫자 퍼즐</a>
+      <a href="reaction.html">반응속도</a>
+      <a href="memory.html">기억력</a>
+      <a href="baseball.html" aria-current="page">숫자야구</a>
+      <a href="../guide.html">공략</a>
+    </nav>
+    <div class="header-tools">
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="라이트 모드로 보기">
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/>
+        </svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.2 8.2 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5Z"/>
+        </svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+        <span class="menu-btn__bars"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="game-page">
+  <div class="wrap">
+    <div class="game-head">
+      <div class="game-head__top crumbs">
+        <a href="../index.html">홈</a> <span aria-hidden="true">›</span> <span>숫자야구</span>
+      </div>
+      <h1>데일리 숫자야구</h1>
+      <p>서로 다른 숫자 네 개를 열 번 안에 맞히세요. 자리와 숫자가 모두 맞으면 스트라이크, 숫자만 맞으면 볼입니다. 둘 다 아니면 아웃입니다.</p>
+    </div>
+
+    <div class="game-layout">
+      <section class="panel" aria-labelledby="board-title">
+        <div class="game-topbar">
+          <div class="segmented" role="group" aria-label="게임 모드">
+            <button type="button" data-mode-btn="daily" aria-pressed="true">오늘의 챌린지</button>
+            <button type="button" data-mode-btn="free" aria-pressed="false">자유 모드</button>
+          </div>
+          <button type="button" class="btn btn--ghost btn--sm" data-restart>새로 시작</button>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat"><span class="stat__label">시도</span><span class="stat__value" data-tries>0</span></div>
+          <div class="stat"><span class="stat__label">남은 기회</span><span class="stat__value" data-left>10</span></div>
+          <div class="stat"><span class="stat__label">가능한 정답</span><span class="stat__value" data-candidates>5,040</span></div>
+          <div class="stat"><span class="stat__label">내 최고</span><span class="stat__value" data-best>—</span></div>
+        </div>
+
+        <h2 class="visually-hidden" id="board-title">입력한 숫자</h2>
+        <div class="bb-display" data-display></div>
+
+        <div class="bb-keypad">
+          <button type="button" data-key="1">1</button>
+          <button type="button" data-key="2">2</button>
+          <button type="button" data-key="3">3</button>
+          <button type="button" data-key="4">4</button>
+          <button type="button" data-key="5">5</button>
+          <button type="button" data-key="6">6</button>
+          <button type="button" data-key="7">7</button>
+          <button type="button" data-key="8">8</button>
+          <button type="button" data-key="9">9</button>
+          <button type="button" data-back aria-label="한 자리 지우기">←</button>
+          <button type="button" data-key="0">0</button>
+          <button type="button" data-submit disabled>확인</button>
+        </div>
+
+        <ol class="bb-history" data-history aria-label="시도 기록"></ol>
+
+        <p class="game-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+          <span>키보드로도 입력할 수 있어요. 숫자 키로 넣고 <kbd>Backspace</kbd>로 지우고 <kbd>Enter</kbd>로 확인합니다. 첫 자리에 0이 와도 됩니다.</span>
+        </p>
+      </section>
+
+      <aside class="panel panel--side" aria-labelledby="side-title">
+        <h2 id="side-title">오늘의 챌린지</h2>
+        <p><b data-kst-key>----</b> 기준 · 새 판까지 <b data-countdown>--:--:--</b></p>
+        <p>오늘 기록 <b data-daily-record>—</b></p>
+
+        <h2>기본 규칙</h2>
+        <ul>
+          <li>정답은 서로 다른 숫자 4개입니다.</li>
+          <li>자리와 숫자가 맞으면 <b>S</b>, 숫자만 맞으면 <b>B</b>입니다.</li>
+          <li>4S면 정답, 0S 0B면 아웃입니다.</li>
+          <li>열 번의 기회가 있습니다.</li>
+        </ul>
+
+        <a class="btn btn--ghost btn--sm btn--block" href="../guide.html#guide-baseball">숫자야구 공략 보기</a>
+      </aside>
+    </div>
+
+    <!-- AdSense Ad Slot: 게임 아래 (조작부와 겹치지 않는 위치) -->
+    <aside class="ad-slot" aria-label="광고" data-ad-slot="baseball-below">
+      <span class="ad-slot__label">Advertisement</span>
+      <span class="ad-slot__note">광고 영역 · Google AdSense</span>
+    </aside>
+
+    <section class="prose" aria-labelledby="about-game">
+      <h2 id="about-game">힌트만 보고 네 자리를 좁히는 게임</h2>
+      <p>
+        숫자야구는 정답을 직접 볼 수 없고, 내가 부른 숫자에 대한 스트라이크와 볼 개수만 돌려받는 추리 게임입니다.
+        첫 수 하나로도 후보가 절반 가까이 줄어들고, 남은 후보를 정리하다 보면 몇 수 안에 답이 보입니다.
+        이 사이트의 버전은 서로 다른 숫자 네 개를 쓰고, 시도는 열 번까지 허용합니다.
+      </p>
+
+      <h3>스트라이크와 볼 읽는 법</h3>
+      <p>
+        예를 들어 정답이 3 7 0 2이고 내가 3 2 5 7을 불렀다면, 3은 자리까지 맞아 스트라이크 1,
+        2와 7은 자리가 달라 볼 2가 됩니다. 5는 정답에 없으므로 아웃입니다. 결과는 <b>1S 2B</b>로 표시됩니다.
+        합이 4가 되는데 4S가 아니라면, 네 숫자가 모두 정답에 있지만 자리만 틀렸다는 뜻입니다.
+      </p>
+
+      <h3>'가능한 정답' 숫자 활용하기</h3>
+      <p>
+        화면 위의 <b>가능한 정답</b>은 지금까지의 모든 힌트와 모순되지 않는 조합의 수입니다.
+        이 숫자가 줄어드는 속도를 보면 어떤 시도가 정보를 많이 줬는지 알 수 있습니다.
+        남은 후보가 한 자리 수가 되면 거의 다 맞힌 것이고, 후보가 많을 때는 서로 다른 숫자를 골고루 섞어 부르는 편이 유리합니다.
+      </p>
+
+      <div class="note-box">
+        <strong>첫 수 추천</strong> — 0·1·2·3처럼 겹치지 않는 네 숫자로 시작하면 어떤 숫자가 정답에 들어 있는지 가장 빠르게 파악할 수 있습니다.
+        같은 숫자를 두 번 쓰면 정보가 줄어드니 피하세요.
+      </div>
+
+      <h3>자주 묻는 질문</h3>
+      <div class="faq">
+        <details>
+          <summary>정답에 같은 숫자가 두 번 들어갈 수 있나요?</summary>
+          <p>없습니다. 이 게임의 정답은 0부터 9까지 중 서로 다른 네 숫자입니다. 입력할 때도 같은 숫자를 두 번 쓸 수 없습니다.</p>
+        </details>
+        <details>
+          <summary>0이 맨 앞에 와도 되나요?</summary>
+          <p>됩니다. 0 4 7 2처럼 첫 자리에 0이 오는 경우도 정답이 될 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>오늘 문제를 다시 풀 수 있나요?</summary>
+          <p>가능합니다. 다만 오늘의 기록은 가장 좋은 결과(정답을 맞힌 경우 더 적은 시도)로 남습니다. 자유 모드는 매판 새 정답입니다.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a class="brand" href="../index.html" aria-label="데일리 아케이드 홈">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="2" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.22"/>
+            <rect x="17.5" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+            <rect x="2" y="17.5" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+            <rect x="17.5" y="17.5" width="12.5" height="12.5" rx="3.5" fill="var(--accent)"/>
+          </svg>
+          <span class="brand__name">데일리 <b>아케이드</b></span>
+        </a>
+        <p>가입 없이, 매일 자정 새로 열리는 작은 게임 네 가지. 모든 게임과 그래픽은 직접 만든 창작물입니다.</p>
+      </div>
+      <nav aria-label="게임 바로가기">
+        <ul class="footer-links">
+          <li><a href="2048.html">숫자 퍼즐</a></li>
+          <li><a href="reaction.html">반응속도</a></li>
+          <li><a href="memory.html">기억력</a></li>
+          <li><a href="baseball.html">숫자야구</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="안내">
+        <ul class="footer-links">
+          <li><a href="../guide.html">게임 방법 &amp; 공략</a></li>
+          <li><a href="../about.html">소개</a></li>
+          <li><a href="../contact.html">문의</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© <span data-year>2026</span> 데일리 아케이드. All rights reserved.</span>
+      <span>모든 게임·그래픽·코드는 직접 제작한 오리지널 콘텐츠입니다.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

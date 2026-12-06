@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>패턴 기억력 챌린지 — 4×4 격자 기억 게임 | 데일리 아케이드</title>
+<meta name="description" content="잠깐 켜진 칸을 기억해 그대로 누르는 무료 기억력 게임. 레벨이 오를수록 칸이 늘어나고, 오늘의 패턴은 모두에게 같습니다. 설치 없이 바로 플레이.">
+<link rel="canonical" href="https://tlschs10038.github.io/daily-arcade/games/memory.html">
+<meta name="theme-color" content="#0b0e14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="데일리 아케이드">
+<meta property="og:title" content="패턴 기억력 챌린지 — 4×4 격자 기억 게임">
+<meta property="og:description" content="켜진 칸을 기억해 그대로 누르세요. 레벨이 오를수록 칸이 늘어납니다.">
+<meta property="og:url" content="https://tlschs10038.github.io/daily-arcade/games/memory.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('da.theme');
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { /* 기본 다크 */ }
+  })();
+</script>
+<script src="../assets/js/daily.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/game-memory.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Game",
+  "name": "패턴 기억력 챌린지",
+  "url": "https://tlschs10038.github.io/daily-arcade/games/memory.html",
+  "description": "4x4 격자에 잠깐 표시되는 칸을 기억해 그대로 누르는 무료 브라우저 기억력 게임. 레벨이 오를수록 칸 수가 늘어납니다.",
+  "genre": "Memory",
+  "playMode": "SinglePlayer",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (웹 브라우저)",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "publisher": { "@type": "Organization", "name": "데일리 아케이드" }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="데일리 아케이드 홈">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="2" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.22"/>
+        <rect x="17.5" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+        <rect x="2" y="17.5" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+        <rect x="17.5" y="17.5" width="12.5" height="12.5" rx="3.5" fill="var(--accent)"/>
+      </svg>
+      <span class="brand__name">데일리 <b>아케이드</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="2048.html">숫자 퍼즐</a>
+      <a href="reaction.html">반응속도</a>
+      <a href="memory.html" aria-current="page">기억력</a>
+      <a href="baseball.html">숫자야구</a>
+      <a href="../guide.html">공략</a>
+    </nav>
+    <div class="header-tools">
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="라이트 모드로 보기">
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/>
+        </svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.2 8.2 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5Z"/>
+        </svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+        <span class="menu-btn__bars"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="game-page">
+  <div class="wrap">
+    <div class="game-head">
+      <div class="game-head__top crumbs">
+        <a href="../index.html">홈</a> <span aria-hidden="true">›</span> <span>기억력</span>
+      </div>
+      <h1>패턴 기억력 챌린지</h1>
+      <p>격자에 잠깐 켜지는 칸을 기억했다가 그대로 눌러 보세요. 순서는 상관없고, 칸의 조합만 맞히면 됩니다. 한 번 틀리면 판이 끝납니다.</p>
+    </div>
+
+    <div class="game-layout">
+      <section class="panel" aria-labelledby="grid-label">
+        <div class="game-topbar">
+          <div class="segmented" role="group" aria-label="게임 모드">
+            <button type="button" data-mode-btn="daily" aria-pressed="true">오늘의 챌린지</button>
+            <button type="button" data-mode-btn="free" aria-pressed="false">자유 모드</button>
+          </div>
+          <button type="button" class="btn btn--primary btn--sm" data-start>시작하기</button>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat"><span class="stat__label">레벨</span><span class="stat__value" data-level>Lv.1</span></div>
+          <div class="stat"><span class="stat__label">점수</span><span class="stat__value" data-score>0</span></div>
+          <div class="stat"><span class="stat__label">최고 레벨</span><span class="stat__value" data-best-level>Lv.0</span></div>
+          <div class="stat"><span class="stat__label">연속 참여</span><span class="stat__value" data-streak>0일</span></div>
+        </div>
+
+        <h2 class="visually-hidden" id="grid-label">기억력 격자</h2>
+        <div class="memory-grid" data-grid role="grid" aria-label="4 곱하기 4 기억력 격자"></div>
+        <p class="memory-status" data-status aria-live="polite">시작 버튼을 누르면 바로 시작합니다.</p>
+
+        <p class="game-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+          <span>패턴이 사라진 뒤 칸을 누르면 됩니다. 정답 칸은 다시 보여 주지 않으니, 켜지는 동안 위치를 문장으로 만들어 기억해 보세요.</span>
+        </p>
+      </section>
+
+      <aside class="panel panel--side" aria-labelledby="side-title">
+        <h2 id="side-title">오늘의 챌린지</h2>
+        <p><b data-kst-key>----</b> 기준 · 새 판까지 <b data-countdown>--:--:--</b></p>
+        <p>오늘 기록 <b data-daily-record>—</b></p>
+
+        <h2>레벨 규칙</h2>
+        <ul>
+          <li>1레벨은 3칸, 레벨마다 1칸씩 늘어납니다.</li>
+          <li>최대 12칸까지 나옵니다.</li>
+          <li>칸이 많을수록 노출 시간도 조금씩 길어집니다.</li>
+          <li>틀린 칸을 누르면 그 판은 끝납니다.</li>
+        </ul>
+
+        <a class="btn btn--ghost btn--sm btn--block" href="../guide.html#guide-memory">기억력 공략 보기</a>
+      </aside>
+    </div>
+
+    <!-- AdSense Ad Slot: 게임 아래 (조작부와 겹치지 않는 위치) -->
+    <aside class="ad-slot" aria-label="광고" data-ad-slot="memory-below">
+      <span class="ad-slot__label">Advertisement</span>
+      <span class="ad-slot__note">광고 영역 · Google AdSense</span>
+    </aside>
+
+    <section class="prose" aria-labelledby="about-game">
+      <h2 id="about-game">짧은 기억을 시험하는 게임</h2>
+      <p>
+        사람이 여러 개의 위치를 한꺼번에 기억하는 능력은 생각보다 금방 한계에 부딪힙니다.
+        이 게임은 4×4 격자에 잠깐 켜지는 칸을 외웠다가 그대로 눌러 보게 하면서, 그 한계를 한 칸씩 밀어 보는 놀이입니다.
+        규칙이 단순해서 어린아이부터 어른까지 같은 조건으로 즐길 수 있고, 점수보다 '몇 레벨까지 갔는지'가 실력의 척도가 됩니다.
+      </p>
+
+      <h3>점수와 레벨</h3>
+      <p>
+        레벨을 통과할 때마다 기본 점수와 칸 수에 따른 보너스가 더해집니다. 레벨이 높을수록 한 번 통과할 때 얻는 점수가 커지지만,
+        그만큼 실수할 확률도 높아집니다. 그래서 무리하게 빨리 누르기보다, 위치를 확실히 기억하고 천천히 누르는 편이 점수에 유리합니다.
+      </p>
+
+      <h3>오늘의 챌린지가 열리는 방식</h3>
+      <p>
+        한국 시간 날짜를 씨앗으로 삼아 패턴을 만듭니다. 같은 날 시작한 사람은 1레벨부터 같은 순서의 패턴을 만나게 됩니다.
+        다음 날 0시가 지나면 씨앗이 바뀌므로 새 판이 열립니다. 별도의 서버 없이 날짜만으로 문제가 바뀌는 구조입니다.
+      </p>
+
+      <h3>연속 참여일은 어떻게 세나요</h3>
+      <p>
+        하루에 한 번 이상 이 게임을 시작하면 그날의 참여로 기록됩니다. 어제도 참여했다면 연속 일수가 하나 늘고, 하루를 건너뛰면 1일부터 다시 셉니다.
+        연속 기록은 이 브라우저에만 저장됩니다.
+      </p>
+
+      <div class="note-box">
+        <strong>기억력 훈련에 대하여</strong> — 이 게임은 재미를 위한 놀이이며, 기억력이나 인지 능력을 측정하거나 향상시킨다고 주장하지 않습니다.
+        잠깐의 집중을 즐기는 용도로 봐 주세요.
+      </div>
+
+      <h3>자주 묻는 질문</h3>
+      <div class="faq">
+        <details>
+          <summary>순서까지 맞춰야 하나요?</summary>
+          <p>아니요. 켜졌던 칸의 조합만 맞히면 됩니다. 누르는 순서는 결과에 영향을 주지 않습니다.</p>
+        </details>
+        <details>
+          <summary>같은 칸을 두 번 눌러도 되나요?</summary>
+          <p>이미 맞힌 칸을 다시 눌러도 실수로 처리되지 않습니다. 다만 새로운 칸을 눌러야 진행됩니다.</p>
+        </details>
+        <details>
+          <summary>자유 모드는 무엇이 다른가요?</summary>
+          <p>매판 패턴이 새로 섞입니다. 오늘의 챌린지는 모두에게 같은 패턴이 열리므로, 기록을 비교하기에 좋습니다.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a class="brand" href="../index.html" aria-label="데일리 아케이드 홈">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="2" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.22"/>
+            <rect x="17.5" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+            <rect x="2" y="17.5" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+            <rect x="17.5" y="17.5" width="12.5" height="12.5" rx="3.5" fill="var(--accent)"/>
+          </svg>
+          <span class="brand__name">데일리 <b>아케이드</b></span>
+        </a>
+        <p>가입 없이, 매일 자정 새로 열리는 작은 게임 네 가지. 모든 게임과 그래픽은 직접 만든 창작물입니다.</p>
+      </div>
+      <nav aria-label="게임 바로가기">
+        <ul class="footer-links">
+          <li><a href="2048.html">숫자 퍼즐</a></li>
+          <li><a href="reaction.html">반응속도</a></li>
+          <li><a href="memory.html">기억력</a></li>
+          <li><a href="baseball.html">숫자야구</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="안내">
+        <ul class="footer-links">
+          <li><a href="../guide.html">게임 방법 &amp; 공략</a></li>
+          <li><a href="../about.html">소개</a></li>
+          <li><a href="../contact.html">문의</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© <span data-year>2026</span> 데일리 아케이드. All rights reserved.</span>
+      <span>모든 게임·그래픽·코드는 직접 제작한 오리지널 콘텐츠입니다.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

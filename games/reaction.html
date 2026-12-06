@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>순간 반응속도 테스트 — 5회 평균 밀리초 측정 | 데일리 아케이드</title>
+<meta name="description" content="초록색이 되는 순간을 눌러 반응속도를 밀리초 단위로 재는 무료 테스트. 5회 평균과 등급을 확인하고 친구와 비교해 보세요. 설치·로그인 없이 모바일과 PC에서 바로.">
+<link rel="canonical" href="https://tlschs10038.github.io/daily-arcade/games/reaction.html">
+<meta name="theme-color" content="#0b0e14">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="데일리 아케이드">
+<meta property="og:title" content="순간 반응속도 테스트 — 5회 평균 밀리초 측정">
+<meta property="og:description" content="초록불이 켜지는 순간을 누르세요. 5회 평균으로 내 반응 속도 등급을 확인합니다.">
+<meta property="og:url" content="https://tlschs10038.github.io/daily-arcade/games/reaction.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('da.theme');
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) { /* 기본 다크 */ }
+  })();
+</script>
+<script src="../assets/js/daily.js" defer></script>
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/game-reaction.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Game",
+  "name": "순간 반응속도 테스트",
+  "url": "https://tlschs10038.github.io/daily-arcade/games/reaction.html",
+  "description": "초록색 신호에 반응하는 속도를 5회 측정해 평균 밀리초와 등급을 알려 주는 무료 브라우저 게임.",
+  "genre": "Reaction",
+  "playMode": "SinglePlayer",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any (웹 브라우저)",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "publisher": { "@type": "Organization", "name": "데일리 아케이드" }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="데일리 아케이드 홈">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="2" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.22"/>
+        <rect x="17.5" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+        <rect x="2" y="17.5" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+        <rect x="17.5" y="17.5" width="12.5" height="12.5" rx="3.5" fill="var(--accent)"/>
+      </svg>
+      <span class="brand__name">데일리 <b>아케이드</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="../index.html">홈</a>
+      <a href="2048.html">숫자 퍼즐</a>
+      <a href="reaction.html" aria-current="page">반응속도</a>
+      <a href="memory.html">기억력</a>
+      <a href="baseball.html">숫자야구</a>
+      <a href="../guide.html">공략</a>
+    </nav>
+    <div class="header-tools">
+      <button type="button" class="icon-btn" data-theme-toggle aria-label="라이트 모드로 보기">
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/>
+        </svg>
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.2 8.2 0 1 1 9.5 4a6.6 6.6 0 0 0 10.5 10.5Z"/>
+        </svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" data-menu-toggle aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+        <span class="menu-btn__bars"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="game-page">
+  <div class="wrap">
+    <div class="game-head">
+      <div class="game-head__top crumbs">
+        <a href="../index.html">홈</a> <span aria-hidden="true">›</span> <span>반응속도</span>
+      </div>
+      <h1>순간 반응속도 테스트</h1>
+      <p>빨간 화면에서 기다리다가, 초록색으로 바뀌는 순간 화면을 누르세요. 5회를 재어 평균을 냅니다. 너무 일찍 누르면 그 판은 무효입니다.</p>
+    </div>
+
+    <div class="game-layout">
+      <section class="panel" aria-labelledby="stage-label">
+        <div class="game-topbar">
+          <div class="segmented" role="group" aria-label="게임 모드">
+            <button type="button" data-mode-btn="daily" aria-pressed="true">오늘의 챌린지</button>
+            <button type="button" data-mode-btn="free" aria-pressed="false">자유 모드</button>
+          </div>
+          <button type="button" class="btn btn--ghost btn--sm" data-start>다시 재기</button>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat"><span class="stat__label">이번 평균</span><span class="stat__value" data-avg>—</span></div>
+          <div class="stat"><span class="stat__label">가장 빠른 기록</span><span class="stat__value" data-best-round>—</span></div>
+          <div class="stat"><span class="stat__label">내 최고 평균</span><span class="stat__value" data-best-avg>—</span></div>
+          <div class="stat"><span class="stat__label">측정</span><span class="stat__value">5<small>회</small></span></div>
+        </div>
+
+        <h2 class="visually-hidden" id="stage-label">반응속도 측정 화면</h2>
+        <div class="reaction-stage" data-stage data-state="idle" role="button" tabindex="0"
+             aria-describedby="stage-help" aria-label="반응속도 측정. 시작하려면 누르거나 스페이스바를 누르세요.">
+          <div class="reaction-stage__inner">
+            <div class="reaction-stage__signal" data-signal aria-hidden="true">⚡</div>
+            <p class="reaction-stage__big" data-big>준비되면 시작하세요</p>
+            <p class="reaction-stage__sub" data-sub>화면을 누르거나 스페이스바를 누르면 5회 측정이 시작됩니다.</p>
+          </div>
+        </div>
+        <p class="live" data-round aria-live="assertive"></p>
+        <p id="stage-help" class="visually-hidden">초록색으로 바뀌기 전에 누르면 이번 판은 무효가 되고 다시 시작합니다.</p>
+
+        <ol class="round-list" data-rounds aria-label="회차별 기록"></ol>
+
+        <p class="game-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+          <span>화면 지연, 브라우저, 기기 성능에 따라 값이 달라집니다. 같은 조건에서 여러 번 재야 내 기록을 비교하기 좋아요.</span>
+        </p>
+      </section>
+
+      <aside class="panel panel--side" aria-labelledby="side-title">
+        <h2 id="side-title">오늘의 챌린지</h2>
+        <p><b data-kst-key>----</b> 기준 · 새 판까지 <b data-countdown>--:--:--</b></p>
+        <p>오늘의 다섯 번은 모두에게 같은 간격으로 열립니다. 오늘 기록은 결과 화면을 닫아도 이 기기에 남습니다.</p>
+
+        <h2>등급 기준</h2>
+        <ul>
+          <li>180ms 이하 — 번개 반사신경</li>
+          <li>220ms 이하 — 상위 3%</li>
+          <li>260ms 이하 — 상위 10%</li>
+          <li>300ms 이하 — 안정권</li>
+          <li>350ms 이하 — 보통 속도</li>
+        </ul>
+        <p class="small">등급은 이 게임이 자체적으로 나눈 참고 기준이며, 공식 검사나 의학적 측정이 아닙니다.</p>
+
+        <a class="btn btn--ghost btn--sm btn--block" href="../guide.html#guide-reaction">반응속도 공략 보기</a>
+      </aside>
+    </div>
+
+    <!-- AdSense Ad Slot: 게임 아래 (조작부와 겹치지 않는 위치) -->
+    <aside class="ad-slot" aria-label="광고" data-ad-slot="reaction-below">
+      <span class="ad-slot__label">Advertisement</span>
+      <span class="ad-slot__note">광고 영역 · Google AdSense</span>
+    </aside>
+
+    <section class="prose" aria-labelledby="about-game">
+      <h2 id="about-game">반응속도는 무엇을 재나요</h2>
+      <p>
+        화면이 초록색으로 바뀐 순간부터 내가 누른 순간까지의 시간을 밀리초(1/1000초)로 재는 아주 단순한 검사입니다.
+        자극을 보고 손을 움직이는 과정이 그대로 숫자로 드러나기 때문에, 게임을 하기 전 몸을 푸는 용도로도 쓸 수 있습니다.
+        다만 이 값에는 화면 주사율, 입력 장치, 브라우저 처리 속도가 함께 섞입니다. 기기가 다르면 같은 사람도 다른 숫자가 나옵니다.
+      </p>
+
+      <h3>왜 5회 평균인가요</h3>
+      <p>
+        한 번의 기록은 운에 크게 흔들립니다. 손가락이 미끄러지거나, 화면을 보는 타이밍이 어긋나거나, 알림이 뜨기도 하죠.
+        다섯 번을 재어 평균을 내면 그런 우연이 줄어듭니다. 이 게임이 가장 빠른 기록과 평균을 함께 보여 주는 이유이기도 합니다.
+      </p>
+
+      <h3>등급은 어떻게 나뉘나요</h3>
+      <p>
+        아래 표는 이 게임이 참고용으로 나눈 구간입니다. 공식 통계가 아니라, 기록이 어느 정도인지 감을 잡기 위한 안내로만 봐 주세요.
+        일반적으로 200~250ms 구간이 많고, 300ms를 넘으면 집중을 조금 더 하면 금방 줄어드는 편입니다.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">반응속도 등급 참고표</caption>
+          <thead>
+            <tr><th scope="col">평균</th><th scope="col">등급</th><th scope="col">참고 백분위</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>180ms 이하</td><td>번개 반사신경</td><td>상위 0.5%</td></tr>
+            <tr><td>181~220ms</td><td>재빠른 손</td><td>상위 3%</td></tr>
+            <tr><td>221~260ms</td><td>날카로운 감각</td><td>상위 10%</td></tr>
+            <tr><td>261~300ms</td><td>안정권</td><td>상위 30%</td></tr>
+            <tr><td>301~350ms</td><td>보통 속도</td><td>상위 55%</td></tr>
+            <tr><td>351~420ms</td><td>느긋한 편</td><td>상위 80%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="note-box">
+        <strong>성급한 클릭에 대하여</strong> — 신호가 오기 전에 누르면 그 판은 기록되지 않고 처음부터 다시 합니다.
+        기다리는 시간은 매번 1.2~3.5초 사이에서 달라지므로, 리듬을 예상하기보다 화면 색을 보고 반응하는 편이 좋습니다.
+      </div>
+
+      <h3>자주 묻는 질문</h3>
+      <div class="faq">
+        <details>
+          <summary>평균이 갑자기 느려졌어요.</summary>
+          <p>피로, 화면 밝기, 알림, 백그라운드 앱이 모두 영향을 줍니다. 같은 기기에서 조용한 환경으로 세 번만 다시 재 보세요.</p>
+        </details>
+        <details>
+          <summary>터치와 마우스 중 무엇이 빠른가요?</summary>
+          <p>기기와 화면에 따라 다릅니다. 일반적으로 유선 마우스가 터치보다 조금 빠르게 측정되는 경우가 많지만, 익숙한 입력이 더 안정적입니다.</p>
+        </details>
+        <details>
+          <summary>결과가 저장되나요?</summary>
+          <p>최고 평균과 오늘의 기록은 브라우저 저장소에만 남습니다. 서버로 보내지 않으며, 사이트 데이터를 지우면 함께 사라집니다.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a class="brand" href="../index.html" aria-label="데일리 아케이드 홈">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="2" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.22"/>
+            <rect x="17.5" y="2" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+            <rect x="2" y="17.5" width="12.5" height="12.5" rx="3.5" fill="currentColor" opacity="0.42"/>
+            <rect x="17.5" y="17.5" width="12.5" height="12.5" rx="3.5" fill="var(--accent)"/>
+          </svg>
+          <span class="brand__name">데일리 <b>아케이드</b></span>
+        </a>
+        <p>가입 없이, 매일 자정 새로 열리는 작은 게임 네 가지. 모든 게임과 그래픽은 직접 만든 창작물입니다.</p>
+      </div>
+      <nav aria-label="게임 바로가기">
+        <ul class="footer-links">
+          <li><a href="2048.html">숫자 퍼즐</a></li>
+          <li><a href="reaction.html">반응속도</a></li>
+          <li><a href="memory.html">기억력</a></li>
+          <li><a href="baseball.html">숫자야구</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="안내">
+        <ul class="footer-links">
+          <li><a href="../guide.html">게임 방법 &amp; 공략</a></li>
+          <li><a href="../about.html">소개</a></li>
+          <li><a href="../contact.html">문의</a></li>
+          <li><a href="../privacy.html">개인정보처리방침</a></li>
+          <li><a href="../terms.html">이용약관</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© <span data-year>2026</span> 데일리 아케이드. All rights reserved.</span>
+      <span>모든 게임·그래픽·코드는 직접 제작한 오리지널 콘텐츠입니다.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

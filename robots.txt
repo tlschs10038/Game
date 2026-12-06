@@ -1,0 +1,10 @@
+# 데일리 아케이드 — robots.txt
+# 배포 도메인으로 바꾼 뒤(README 참고) 이 파일의 Sitemap 주소도 함께 바꿔 주세요.
+
+User-agent: *
+Allow: /
+
+# 검색 결과에 노출될 필요가 없는 페이지
+Disallow: /404.html
+
+Sitemap: https://tlschs10038.github.io/daily-arcade/sitemap.xml
