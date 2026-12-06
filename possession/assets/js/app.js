@@ -572,7 +572,8 @@ function openChoices(ev) {
   box.style.setProperty('--count', String(ev.choices.length));
   state.busy = false;
   const first = box.querySelector('.choice:not([disabled])');
-  if (first) first.focus({ preventScroll: true });
+  // 데스크톱에서만 첫 선택지에 키보드 포커스(모바일은 선택 상태처럼 보이지 않게).
+  if (first && window.matchMedia?.('(min-width: 768px)').matches) first.focus({ preventScroll: true });
 }
 
 function renderDestinyBar() {

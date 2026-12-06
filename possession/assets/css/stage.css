@@ -511,10 +511,10 @@ body.is-critical .stage__scene::before {
   right: 0;
   bottom: 0;
   z-index: 10;
-  padding: 14px 12px calc(12px + env(safe-area-inset-bottom));
+  padding: 12px 12px calc(6px + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 7px;
   max-height: 68dvh;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -658,7 +658,7 @@ body.is-critical .stage__scene::before {
   opacity: 0;
   transform: translateY(14px);
 }
-.stage__panel .choices.is-open .choice { animation: choiceUp .42s cubic-bezier(.2, .8, .2, 1) forwards; animation-delay: calc(var(--i, 0) * 60ms); }
+.stage__panel .choices.is-open .choice { animation: choiceUp .34s cubic-bezier(.2, .8, .2, 1) forwards; animation-delay: calc(var(--i, 0) * 45ms); }
 @keyframes choiceUp { to { opacity: 1; transform: none; } }
 .choice:hover:not(:disabled),
 .choice:focus-visible:not(:disabled) {
