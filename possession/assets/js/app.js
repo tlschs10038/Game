@@ -30,6 +30,8 @@ import {
   funnyCause, journeyEmojis,
 } from './v4.js';
 import { markToday, readStreak, streakLine, nextTier } from './streak.js';
+import { Stage, weatherFor, stageBgFor, STAGE_BG } from './stage.js';
+import { Dialog, splitBeats } from './dialog.js';
 
 const $ = (sel) => document.querySelector(sel);
 const STAT_LABEL = { health: '체력', wealth: '재산', luck: '운', reputation: '평판' };
@@ -74,15 +76,19 @@ const state = {
   riskArmed: { wealth: true, reputation: true },
   riskCount: 0,
   streak: null,
+  stage: null,
+  dialog: null,
 };
 
 /* --------------------------------- 부팅 --------------------------------- */
 boot();
 
 async function boot() {
+  window.__sfx = sfx;
   mountAds();
   mountFeedback($('#feedback'));
   wireSound();
+  wireStageChrome();
   wireNarration();
   wireCodex();
   state.wild = readMode();
@@ -354,7 +360,10 @@ function startGame() {
   $('#screen-npc').hidden = true;
   $('#screen-play').hidden = false;
   $('#era-mini').textContent = g.era_title;
+  document.body.classList.remove('is-ended');
+  document.body.classList.add('is-playing');
 
+  ensureStage();
   buildStatRows();
   buildTicks();
   renderTurn(1);
@@ -370,10 +379,10 @@ function equipHeirloom() {
 /** --------------------------------- 게임 화면 ------------------------------ */
 function buildStatRows() {
   $('#stats').innerHTML = STAT_KEYS.map((k) => `
-    <div class="stat" role="img" data-stat="${k}">
+    <div class="stat" role="img" data-stat="${k}" aria-label="${STAT_LABEL[k]} 0">
       <span class="stat__label">${STAT_LABEL[k]}</span>
-      <span class="stat__bars" aria-hidden="true">${'<i></i>'.repeat(10)}</span>
       <span class="stat__num" aria-hidden="true">0</span>
+      <span class="stat__gauge" aria-hidden="true"><i class="stat__trail"></i><i class="stat__fill"></i></span>
     </div>
   `).join('');
 }
@@ -384,37 +393,71 @@ function buildTicks() {
 
 function renderStats(prev) {
   for (const k of STAT_KEYS) {
-    const row = document.querySelector(`.stat[data-stat="${k}"]`);
+    const row = document.querySelector(`#stats .stat[data-stat="${k}"]`);
     if (!row) continue;
-    const value = state.stats[k];
-    const cells = row.querySelectorAll('.stat__bars i');
-    const filled = Math.round(value / 10);
-    cells.forEach((c, i) => c.classList.toggle('is-on', i < filled));
+    const value = Math.max(0, Math.min(100, Math.round(state.stats[k])));
+    const fill = row.querySelector('.stat__fill');
+    const trail = row.querySelector('.stat__trail');
+    if (fill) fill.style.width = `${value}%`;
+    if (trail) trail.style.width = `${value}%`;
     const num = row.querySelector('.stat__num');
     num.textContent = String(value);
     row.setAttribute('aria-label', `${STAT_LABEL[k]} ${value}`);
+    row.setAttribute('role', 'meter');
+    row.setAttribute('aria-valuemin', '0');
+    row.setAttribute('aria-valuemax', '100');
+    row.setAttribute('aria-valuenow', String(value));
     if (prev && prev[k] !== value) {
-      num.classList.remove('pop');
-      void num.offsetWidth;
-      num.classList.add('pop');
       const d = value - prev[k];
+      num.classList.remove('pop', 'flash-up', 'flash-down');
+      void num.offsetWidth;
+      num.classList.add('pop', d > 0 ? 'flash-up' : 'flash-down');
+      row.classList.remove('is-up', 'is-down');
+      void row.offsetWidth;
+      row.classList.add(d > 0 ? 'is-up' : 'is-down');
       const badge = document.createElement('span');
       badge.className = `floatdelta ${d > 0 ? 'up' : 'down'}`;
       badge.textContent = `${d > 0 ? '+' : ''}${d}`;
       badge.setAttribute('aria-hidden', 'true');
       row.appendChild(badge);
       setTimeout(() => badge.remove(), 1600);
+      setTimeout(() => row.classList.remove('is-up', 'is-down'), 900);
     }
   }
+  state.stage?.setCritical((state.stats?.health ?? 100) <= 25);
 }
 
 function checkContext() {
   return { stats: state.stats, traits: state.destiny.traits, items: state.destiny.items, wild: state.wild };
 }
 
+/** 무대·대화창은 한 번만 만든다. */
+function ensureStage() {
+  if (!state.stage) {
+    state.stage = new Stage($('#screen-play'));
+    state.dialog = new Dialog({
+      box: $('#dialog'),
+      textEl: $('#dlg-text'),
+      tagEl: $('#dlg-tag'),
+      cueEl: $('#dlg-cue'),
+      skipEl: $('#dlg-skip'),
+    });
+  }
+  state.stage.resize();
+  state.stage.startLoop();
+  state.stage.charEl?.classList.add('is-in');
+  window.__stage = state.stage;
+}
+
+function monthOf(date) {
+  const m = String(date || '').slice(5, 7);
+  return Number(m) || new Date().getMonth() + 1;
+}
+
 function renderTurn(turn) {
   state.turn = turn;
-  const ev = state.game.game_data.events[turn - 1];
+  const g = state.game.game_data;
+  const ev = g.events[turn - 1];
   const img = state.images?.turns.find((t) => t.turn === turn);
 
   $('#turn-label').textContent = `${turn} / 10`;
@@ -423,16 +466,60 @@ function renderTurn(turn) {
     el.classList.toggle('is-now', i + 1 === turn);
   });
 
-  const scene = $('#scene-img');
-  if (img) {
-    scene.src = img.path;
-    scene.alt = img.alt || '';
+  const hudMode = $('#hud-mode');
+  if (hudMode) {
+    hudMode.hidden = !state.wild;
+    hudMode.textContent = 'WILD';
   }
-  $('#scene-cap').textContent = ev.is_issue_event ? `이슈 · ${turn}턴` : `${turn}턴`;
-  $('#scene-cap').classList.toggle('is-issue', ev.is_issue_event);
+  $('#era-mini').textContent = g.era_title;
+
+  ensureStage();
+  state.stage.setEra(g.visual_era);
+  const bgKey = stageBgFor(g);
+  state.stage.setBackdrop(STAGE_BG[bgKey], g.era_title);
+  state.stage.setScene({ src: img?.path, turn, issue: ev.is_issue_event, alt: img?.alt || '' });
+  const weather = weatherFor(g.visual_era, ev.situation, monthOf(state.date));
+  state.stage.setWeather(weather);
+  sfx.ambient(weather === 'rain' ? 'rain' : weather === 'snow' ? 'snow' : weather === 'mist' || weather === 'dust' ? 'wind' : 'none');
 
   $('#situation').textContent = ev.situation;
 
+  const box = $('#choices');
+  box.innerHTML = '';
+  box.classList.remove('is-open');
+  box.setAttribute('aria-hidden', 'true');
+
+  const outcome = $('#outcome');
+  outcome.hidden = true;
+  outcome.classList.remove('is-in');
+  const roll = $('#roll');
+  roll.hidden = true;
+  roll.dataset.tier = '';
+  roll.classList.remove('is-rolling');
+  $('#roll-tier').textContent = '';
+  $('#outcome-text').textContent = '';
+  $('#deltas').innerHTML = '';
+  $('#item-note').hidden = true;
+  const riskNote = $('#risk-note');
+  if (riskNote) { riskNote.hidden = true; riskNote.textContent = ''; }
+  const synergy = $('#synergy-note');
+  if (synergy) { synergy.hidden = true; synergy.textContent = ''; }
+  $('#btn-next').disabled = true;
+  state.busy = true;
+
+  renderStats();
+  renderDestinyBar();
+  paintRiskBadge();
+
+  const beats = splitBeats(ev.situation).map((text) => ({ tag: '내레이션', kind: 'narration', text }));
+  state.dialog.play(beats, { auto: false, onDone: () => openChoices(ev) });
+
+  narration.speak(ev.situation);
+  sfx.page();
+}
+
+/** 대화가 끝나면 선택지를 무대 위로 슬라이드업. */
+function openChoices(ev) {
   const ctx = checkContext();
   const box = $('#choices');
   box.innerHTML = '';
@@ -441,6 +528,7 @@ function renderTurn(turn) {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'choice';
+    btn.style.setProperty('--i', String(i));
     if (req.gated) btn.classList.add('choice--sealed', req.open ? 'is-open' : 'is-locked');
     btn.dataset.index = String(i);
     btn.innerHTML = `<span class="choice__key">${String.fromCharCode(65 + i)}</span><span class="choice__label"></span>`;
@@ -457,6 +545,9 @@ function renderTurn(turn) {
         btn.setAttribute('aria-disabled', 'true');
         btn.setAttribute('aria-label', `${ch.label} — 잠김, ${req.label} 필요`);
         btn.title = `${req.summary} 조건이면 열립니다`;
+      } else {
+        sfx.unlockChime();
+        toast('자물쇠가 열렸습니다', { type: 'trophy', icon: '✨', title: `${req.label} — 해금` });
       }
     }
 
@@ -472,33 +563,16 @@ function renderTurn(turn) {
       btn.classList.add('choice--risk');
       if (!req.gated || req.open) btn.setAttribute('aria-label', `${ch.label} — 성공 확률 ${chance.p}%`);
     }
+    btn.addEventListener('pointerenter', () => { if (!btn.disabled) sfx.hover(); });
     if (!req.gated || req.open) btn.addEventListener('click', () => choose(i));
     box.appendChild(btn);
   });
-
-  const outcome = $('#outcome');
-  outcome.hidden = true;
-  outcome.classList.remove('is-in');
-  $('#roll').hidden = true;
-  $('#roll').dataset.tier = '';
-  $('#outcome-text').textContent = '';
-  $('#deltas').innerHTML = '';
-  $('#item-note').hidden = true;
-  const riskNote = $('#risk-note');
-  if (riskNote) { riskNote.hidden = true; riskNote.textContent = ''; }
-  const synergy = $('#synergy-note');
-  if (synergy) { synergy.hidden = true; synergy.textContent = ''; }
-  $('#btn-next').disabled = true;
+  box.classList.add('is-open');
+  box.setAttribute('aria-hidden', 'false');
+  box.style.setProperty('--count', String(ev.choices.length));
   state.busy = false;
-  renderStats();
-  renderDestinyBar();
-  paintRiskBadge();
-  const scr = $('#screen-play');
-  scr.classList.remove('is-enter');
-  void scr.offsetWidth;
-  scr.classList.add('is-enter');
-  narration.speak(ev.situation);
-  scr.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  const first = box.querySelector('.choice:not([disabled])');
+  if (first) first.focus({ preventScroll: true });
 }
 
 function renderDestinyBar() {
@@ -560,6 +634,8 @@ function paintOverflowNote(fired = []) {
   sfx.lose();
 }
 
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
 async function choose(index) {
   if (state.busy) return;
 
@@ -578,6 +654,10 @@ async function choose(index) {
     b.disabled = true;
     b.classList.toggle('is-picked', Number(b.dataset.index) === index);
   });
+  sfx.pick();
+  // 선택지가 아래로 접히고 결과 대화가 시작된다.
+  const box = $('#choices');
+  setTimeout(() => box.classList.remove('is-open'), 240);
 
   const outcome = $('#outcome');
   outcome.hidden = false;
@@ -590,18 +670,21 @@ async function choose(index) {
   let resolved;
   if (chance) {
     const roll = 1 + Math.floor(state.rng() * 100);
-    const box = $('#roll');
-    box.hidden = false;
-    box.dataset.tier = '';
-    $('#roll-of').textContent = `${chance.p} 이하 성공 · 대성공 ${chance.greatAt} 이하`;
-    await animateRoll(box, roll);
+    await animateDice(roll, chance);
     resolved = resolveOutcome(ch, roll, ctx);
-    $('#roll').dataset.tier = resolved.tier;
+    const rbox = $('#roll');
+    rbox.dataset.tier = resolved.tier;
     $('#roll-tier').textContent = TIER_LABEL[resolved.tier];
+    const arc = $('#roll-arc');
+    if (arc) arc.style.strokeDashoffset = String(Math.max(0, 100 - roll));
     state.lastRoll = { roll, p: chance.p, tier: resolved.tier };
-    if (resolved.tier === 'fail') sfx.lose();
-    else if (resolved.tier === 'great') sfx.gain();
-    else sfx.tap();
+    sfx.diceLand(resolved.tier);
+    if (resolved.tier === 'great') state.stage?.flash('gold', 560);
+    else if (resolved.tier === 'fail') { state.stage?.flash('red', 480); state.stage?.shake(1.7); }
+    else state.stage?.flash('white', 240);
+    await wait(resolved.tier === 'fail' ? 900 : 760);
+    rbox.hidden = true;
+    rbox.classList.remove('is-rolling');
   } else {
     resolved = resolveOutcome(ch, 0, ctx);
     state.lastRoll = null;
@@ -613,14 +696,7 @@ async function choose(index) {
   state.dead = isDead(state.stats);
 
   const got = acquireItemFor(ch, { era: state.game.game_data.visual_era, owned: state.destiny.items });
-  if (got) {
-    state.destiny.items.push(got);
-    const note = $('#item-note');
-    note.hidden = false;
-    note.innerHTML = `<span class="pill pill--item">${got.kind === '인연' ? '인연' : '소지품'} · ${escapeHtml(got.name)}</span><span>을(를) 얻었습니다</span>`;
-    toast(`${got.kind === '인연' ? '인연' : '소지품'} 획득 — ${got.name}`);
-    sfx.gain();
-  }
+  if (got) state.destiny.items.push(got);
 
   // 재산·평판이 92를 넘으면 표적이 된다(Reigns 식 과잉 리스크).
   const overflow = fireOverflow(prev);
@@ -634,7 +710,11 @@ async function choose(index) {
   });
 
   renderStats(prev);
-  if (!got) playDeltaSound(prev, state.stats);
+  const up = STAT_KEYS.some((k) => state.stats[k] > prev[k]);
+  const down = STAT_KEYS.some((k) => state.stats[k] < prev[k]);
+  if (state.stage) state.stage.react(down && !up ? 'loss' : up && !down ? 'gain' : 'hit');
+  if (got) sfx.gain();
+  playDeltaSound(prev, state.stats);
 
   $('#outcome-text').textContent = resolved.text;
   const synergyText = synergyFor(ch, ctx);
@@ -644,54 +724,95 @@ async function choose(index) {
     synergyEl.textContent = synergyText || '';
   }
   narration.speak(`${resolved.text}${synergyText ? ` ${synergyText}` : ''}`);
+
+  renderDestinyBar();
+  paintRiskBadge();
+  paintOverflowNote(overflow);
+
+  // 결과도 1~2줄씩 — 자동으로 넘어가되 탭하면 더 빠르다.
+  const beats = splitBeats(resolved.text).map((text) => ({ tag: '결과', kind: 'result', text }));
+  state.dialog.play(beats, { auto: true, onDone: () => revealOutcome(prev, got, overflow) });
+}
+
+/** 결과 대화가 끝나면 수치 칩·다음 버튼을 올린다. */
+function revealOutcome(prev, got, overflow) {
   const deltas = $('#deltas');
   deltas.innerHTML = STAT_KEYS.filter((k) => state.stats[k] !== prev[k]).map((k) => {
     const d = state.stats[k] - prev[k];
     return `<span class="chip ${d > 0 ? 'chip--up' : 'chip--down'}">${signed(d)} ${STAT_LABEL[k]}</span>`;
   }).join('');
 
-  renderDestinyBar();
-  paintRiskBadge();
-  paintOverflowNote(overflow);
+  if (got) {
+    const note = $('#item-note');
+    note.hidden = false;
+    note.innerHTML = `<span class="pill pill--item">${got.kind === '인연' ? '인연' : '소지품'} · ${escapeHtml(got.name)}</span><span>을(를) 얻었습니다</span>`;
+    toast(`${got.kind === '인연' ? '인연' : '소지품'} 획득 — ${got.name}`, {
+      type: 'trophy', icon: got.kind === '인연' ? '🤝' : '🎒', title: '쥔 것이 늘었습니다',
+    });
+  }
+
+  // 큰 변화는 상단 배너로도 알린다(트로피 연출).
+  const big = STAT_KEYS.filter((k) => Math.abs(state.stats[k] - prev[k]) >= 5);
+  if (big.length) {
+    const text = big.map((k) => `${STAT_LABEL[k]} ${signed(state.stats[k] - prev[k])}`).join(' · ');
+    const gain = big.some((k) => state.stats[k] > prev[k]);
+    toast(text, { type: gain ? 'gain' : 'loss', icon: gain ? '▲' : '▼', title: gain ? '형세가 기울었습니다' : '대가를 치렀습니다' });
+  }
 
   const next = $('#btn-next');
   next.textContent = state.dead || state.turn === 10 ? '결과 보기' : '다음';
   next.disabled = false;
   next.onclick = () => advance();
   next.focus({ preventScroll: true });
+  state.busy = false;
 }
 
-function animateRoll(box, roll) {
+/** 주사위 — 숫자가 빠르게 돌다가 결과에 꽂힌다. */
+function animateDice(roll, chance) {
+  const box = $('#roll');
+  const num = $('#roll-num');
+  const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  box.hidden = false;
+  box.dataset.tier = '';
+  box.classList.remove('is-rolling');
+  void box.offsetWidth;
+  box.classList.add('is-rolling');
+  $('#roll-tier').textContent = '';
+  $('#roll-of').textContent = `${chance.p} 이하 성공 · 대성공 ${chance.greatAt} 이하`;
+  const arc = $('#roll-arc');
+  if (arc) arc.style.strokeDashoffset = '100';
+  sfx.diceStart();
+
   return new Promise((resolve) => {
-    const num = $('#roll-num');
     let done = false;
     const land = () => {
       if (done) return;
       done = true;
       num.textContent = String(roll);
+      box.classList.remove('is-rolling');
       resolve();
     };
-    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     if (reduce) { land(); return; }
-
-    // 굴리는 숫자는 연출일 뿐이라 게임 난수(state.rng)를 쓰지 않는다.
     const start = performance.now();
+    const total = 1150;
+    let lastTick = 0;
     const tick = (now) => {
       if (done) return;
-      if (now - start < 380) {
+      const t = now - start;
+      if (t >= total) { land(); return; }
+      const p = t / total;
+      const gap = 34 + p * p * 210;
+      if (now - lastTick > gap) {
+        lastTick = now;
+        // 굴리는 숫자는 연출일 뿐이라 게임 난수(state.rng)를 쓰지 않는다.
         num.textContent = String(1 + Math.floor(Math.random() * 100));
-        requestAnimationFrame(tick);
-      } else {
-        land();
+        sfx.diceTick();
       }
+      requestAnimationFrame(tick);
     };
-    // 탭이 가려져 rAF 가 멈추는 경우에도 판정은 진행된다.
-    setTimeout(land, 800);
-    box.classList.remove('is-rolling');
-    void box.offsetWidth;
-    box.classList.add('is-rolling');
+    // 탭이 가려져 rAF 가 멈춰도 판정은 반드시 끝난다.
+    setTimeout(land, total + 700);
     requestAnimationFrame(tick);
-    sfx.roll();
   });
 }
 
@@ -743,10 +864,16 @@ function showNpc() {
   if (!npc) { renderTurn(state.turn + 1); return; }
   state.npc.shown = true;
   state.busy = false;
+  state.stage?.stopLoop();
+  state.dialog?.reset();
   $('#screen-play').hidden = true;
   $('#screen-mid').hidden = true;
   const screen = $('#screen-npc');
+  const bg = $('#scene-img')?.getAttribute('src');
+  if (bg) screen.style.backgroundImage = `url("${bg}")`;
   screen.hidden = false;
+  hideToast();
+  sfx.page();
   $('#npc-turn').textContent = `${state.turn}턴 뒤`;
   $('#npc-name').textContent = npc.name;
   $('#npc-role').textContent = npc.role;
@@ -829,8 +956,14 @@ function showMid() {
   const changed = STAT_KEYS.filter((k, i) => diff[i] !== 0);
 
   $('#screen-play').hidden = true;
+  state.stage?.stopLoop();
+  state.dialog?.reset();
   const screen = $('#screen-mid');
+  const midBg = $('#scene-img')?.getAttribute('src');
+  if (midBg) screen.style.backgroundImage = `url("${midBg}")`;
   screen.hidden = false;
+  hideToast();
+  sfx.page();
 
   const summary = changed.length
     ? changed.map((k) => {
@@ -947,8 +1080,15 @@ function finish(kind) {
 
   $('#screen-play').hidden = true;
   $('#screen-mid').hidden = true;
+  document.body.classList.remove('is-playing', 'is-critical', 'is-beat');
+  document.body.classList.add('is-ended');
+  state.stage?.clearCritical();
+  state.stage?.stopLoop();
+  state.dialog?.reset();
+  sfx.stopAmbience();
   const end = $('#screen-end');
   end.hidden = false;
+  hideToast();
 
   const label = survived ? ENDING_LABEL[endingKey] : '중도 탈락';
   const title = survived ? ending.title : '여기서 끝났습니다';
@@ -1121,11 +1261,11 @@ function finish(kind) {
   const challenge = buildChallengeText(g, grade, afterCodex, journey.text);
   const challengeUrl = `${location.origin}${location.pathname}?date=${state.date}`;
   $('#btn-challenge').onclick = async () => {
-    sfx.tap();
-    const result = await shareResult({ text: challenge, url: challengeUrl });
-    if (result === 'shared') toast('도전장을 보냈습니다');
-    if (result === 'copied') toast('도전장 문구를 복사했습니다');
-    if (result === 'failed') toast('공유할 수 없습니다. 문구 복사를 이용해 주세요.');
+    sfx.pick();
+    const ok = await copyText(`${challenge}\n${challengeUrl}`);
+    toast(ok ? '도발 링크를 복사했습니다. 붙여넣기만 하면 끝.' : '복사하지 못했습니다. 문구 복사를 이용해 주세요.', {
+      type: 'trophy', icon: '🔗', title: ok ? '친구 도발 링크' : '복사 실패',
+    });
   };
 
   $('#btn-retry').onclick = () => {
@@ -1151,6 +1291,11 @@ function finish(kind) {
   };
 
   mountAds(end);
+  if (state.newMilestone) {
+    setTimeout(() => toast(`${state.newMilestone.glyph} ${state.newMilestone.title}`, {
+      type: 'trophy', icon: '🏆', title: '칭호 획득',
+    }), 700);
+  }
   celebrate(survived && (grade?.key === 'mythic' || grade?.key === 'legendary' || endingKey === 'hidden' || !!state.newMilestone));
   narration.speak(`${label}. ${title}. ${desc}`);
   end.scrollIntoView({ block: 'start', behavior: 'smooth' });
@@ -1184,6 +1329,9 @@ function replay({ rerollTraits }) {
   $('#screen-play').hidden = false;
   $('#screen-mid').hidden = true;
   $('#screen-npc').hidden = true;
+  document.body.classList.remove('is-ended');
+  document.body.classList.add('is-playing');
+  ensureStage();
   buildStatRows();
   buildTicks();
   renderTurn(1);
@@ -1685,21 +1833,72 @@ function wireSound() {
   });
 }
 
+/* ------------------------------ 무대 크롬 ------------------------------ */
+function wireStageChrome() {
+  $('#btn-exit')?.addEventListener('click', () => {
+    if (window.confirm('오늘의 시대 화면으로 돌아갈까요? 이번 판의 진행은 저장되지 않습니다.')) returnToStart();
+  });
+  // 비주얼 노벨처럼 무대를 눌러도 대사가 넘어간다(선택지·주사위 위에서는 제외).
+  $('#stage-scene')?.addEventListener('click', (e) => {
+    if (e.target.closest('#btn-exit')) return;
+    if ($('#choices')?.classList.contains('is-open')) return;
+    state.dialog?.tap();
+  });
+  document.addEventListener('keydown', (e) => {
+    if ($('#screen-play')?.hidden) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const box = $('#choices');
+    const open = box?.classList.contains('is-open');
+
+    // 1/2/3 — 열린 선택지 고르기
+    if (/^[1-9]$/.test(e.key)) {
+      if (!open) return;
+      const options = [...box.querySelectorAll('.choice:not([disabled])')];
+      const pick = options[Number(e.key) - 1];
+      if (pick) { e.preventDefault(); pick.click(); }
+      return;
+    }
+    // Space / Enter — 대사 넘기기
+    if (e.key !== ' ' && e.key !== 'Enter') return;
+    if (e.target.closest('button, a, input, textarea, [role="button"]')) return;
+    if (open) return;
+    e.preventDefault();
+    state.dialog?.tap();
+  });
+}
+
+function returnToStart() {
+  state.dialog?.reset();
+  state.stage?.clearCritical();
+  state.stage?.stopLoop();
+  sfx.stopAmbience();
+  state.busy = false;
+  document.body.classList.remove('is-playing', 'is-critical', 'is-beat', 'is-ended');
+  $('#screen-play').hidden = true;
+  $('#screen-start').hidden = false;
+}
+
 /* --------------------------------- 유틸 --------------------------------- */
 let toastTimer = null;
-function toast(message) {
+function hideToast() {
+  clearTimeout(toastTimer);
+  $('#toast')?.classList.remove('is-on');
+}
+function toast(message, { type = '', icon = '', title = '' } = {}) {
   let el = $('#toast');
   if (!el) {
     el = document.createElement('div');
     el.id = 'toast';
-    el.className = 'toast';
     el.setAttribute('role', 'status');
+    el.setAttribute('aria-live', 'polite');
     document.body.appendChild(el);
   }
-  el.textContent = message;
-  el.classList.add('is-on');
+  const glyph = icon || (type === 'gain' ? '▲' : type === 'loss' ? '▼' : type === 'trophy' ? '✦' : '✦');
+  el.className = `toast is-on${type ? ` toast--${type}` : ''}`;
+  el.innerHTML = `<span class="toast__icon" aria-hidden="true">${escapeHtml(glyph)}</span>`
+    + `<span class="toast__body">${title ? `<b>${escapeHtml(title)}</b><span>${escapeHtml(message)}</span>` : `<b>${escapeHtml(message)}</b>`}</span>`;
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove('is-on'), 2400);
+  toastTimer = setTimeout(() => el.classList.remove('is-on'), type === 'trophy' ? 3200 : 2400);
 }
 
 function escapeHtml(s) {

@@ -47,6 +47,7 @@
 <meta name="google-adsense-account" content="ca-pub-3579535751257390">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/stage.css">
 </head>
 <body>
 <a class="skip" href="#main">본문으로</a>
@@ -133,6 +134,7 @@
       <p class="tiny" id="codex-progress-note"></p>
     </section>
     <p class="tiny">10턴 · 2분 · 로그인 없음 · <a href="archive.html">지난 인생</a> <span id="ach-note" hidden></span></p>
+    <p class="dub-note">🎧 효과음 지원 · 추후 성우 풀 더빙 업데이트 예정</p>
     <p class="save-note" id="save-note">도감·유물·기록은 현재 브라우저에 자동 저장되며, 기기 변경이나 시크릿 모드에서는 초기화됩니다.</p>
 
     <!-- 검색엔진·심사용 본문 -->
@@ -205,41 +207,73 @@
     </section>
   </section>
 
-  <!-- 플레이 화면 -->
-  <section id="screen-play" class="screen" aria-label="게임 진행" hidden>
-    <div class="hud">
-      <div class="hud__top">
-        <span id="turn-label">1 / 10</span>
-        <span id="era-mini"></span>
+  <!-- 플레이 화면 · 2.5D 스토리 무대 -->
+  <section id="screen-play" class="screen stage" aria-label="게임 진행" hidden data-era="joseon">
+    <div class="stage__wrap" id="stage-wrap">
+
+      <!-- 무대: 배경 → 빛 → 파티클 → 실루엣 → 전경 -->
+      <div class="stage__scene" id="stage-scene">
+        <div class="stage__layer stage__layer--bg"><img id="scene-img" alt="" width="1200" height="675" decoding="async"></div>
+        <div class="stage__glow" aria-hidden="true"></div>
+        <div class="stage__layer stage__layer--fx"><canvas id="stage-canvas" aria-hidden="true"></canvas></div>
+        <div class="stage__layer stage__layer--fg" id="stage-fg" aria-hidden="true"></div>
+        <div class="stage__char" id="stage-char" aria-hidden="true"></div>
+        <div class="stage__vignette" aria-hidden="true"></div>
+        <div class="stage__flash" id="stage-flash" aria-hidden="true"></div>
+        <div class="stage__wipe" id="stage-wipe" aria-hidden="true"></div>
+        <figcaption id="scene-cap"></figcaption>
+        <button class="stage__exit" id="btn-exit" type="button" aria-label="오늘의 시대 화면으로 돌아가기">‹ 나가기</button>
+        <p class="stage__era" id="era-mini"></p>
+        <p class="stage__keys" id="stage-keys" aria-hidden="true"><kbd>Space</kbd> 대사 · <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 선택지</p>
       </div>
-      <div class="ticks" id="ticks" aria-hidden="true"></div>
-      <div class="stats" id="stats"></div>
-      <p class="riskbadge" id="risk-badge" role="status" hidden></p>
-      <div class="destiny-bar destiny-bar--hud" id="destiny-bar"></div>
-    </div>
 
-    <figure class="scene">
-      <img id="scene-img" alt="" width="1200" height="675" decoding="async">
-      <figcaption id="scene-cap"></figcaption>
-    </figure>
+      <!-- 상단 HUD -->
+      <div class="stage__hud">
+        <div class="hud__top">
+          <span class="hud__turn"><b id="turn-label">1 / 10</b> 턴</span>
+          <span class="hud__mode" id="hud-mode" hidden></span>
+        </div>
+        <div class="ticks" id="ticks" aria-hidden="true"></div>
+        <div class="stats" id="stats"></div>
+        <p class="riskbadge" id="risk-badge" role="status" hidden></p>
+        <div class="destiny-bar destiny-bar--hud" id="destiny-bar"></div>
+      </div>
 
-    <p class="event__situation" id="situation"></p>
-    <div class="choices" id="choices"></div>
+      <!-- 하단 대화 · 선택지 (엄지 영역) -->
+      <div class="stage__panel" id="stage-panel">
+        <p class="sr-only" id="situation"></p>
+        <div class="dialog" id="dialog" role="button" tabindex="0" aria-label="대사 넘기기">
+          <div class="dialog__head">
+            <span class="dialog__tag" id="dlg-tag">내레이션</span>
+            <button class="dialog__skip" id="dlg-skip" type="button">건너뛰기 ›</button>
+          </div>
+          <p class="dialog__text" id="dlg-text" aria-live="polite"></p>
+          <span class="dialog__cue" id="dlg-cue" hidden aria-hidden="true">▾</span>
+        </div>
+        <div class="choices" id="choices" aria-hidden="true"></div>
+        <div class="outcome" id="outcome" hidden>
+          <p class="synergy" id="synergy-note" hidden></p>
+          <div class="risk-note" id="risk-note" hidden></div>
+          <p class="item-note" id="item-note" hidden></p>
+          <div class="deltas" id="deltas"></div>
+          <button class="btn btn--primary btn--next" id="btn-next" type="button" disabled>다음</button>
+        </div>
+        <p class="sr-only" id="outcome-text"></p>
+      </div>
 
-    <div class="outcome" id="outcome" hidden>
-      <p class="synergy" id="synergy-note" hidden></p>
+      <!-- 주사위 판정 오버레이 -->
       <div class="roll" id="roll" hidden aria-live="polite">
-        <span class="roll__face" aria-hidden="true"><span class="roll__num" id="roll-num">—</span></span>
-        <span class="roll__meta">
-          <span class="roll__tier" id="roll-tier"></span>
-          <span class="roll__of" id="roll-of"></span>
-        </span>
+        <div class="roll__stage" aria-hidden="true">
+          <svg class="roll__ring" viewBox="0 0 200 200" aria-hidden="true">
+            <circle class="roll__track" cx="100" cy="100" r="88"></circle>
+            <circle class="roll__arc" id="roll-arc" cx="100" cy="100" r="88" pathLength="100"></circle>
+          </svg>
+          <span class="roll__face"><span class="roll__num" id="roll-num">—</span></span>
+        </div>
+        <p class="roll__tier" id="roll-tier"></p>
+        <p class="roll__of" id="roll-of"></p>
       </div>
-      <p class="outcome__text" id="outcome-text"></p>
-      <div class="risk-note" id="risk-note" hidden></div>
-      <p class="item-note" id="item-note" hidden></p>
-      <div class="deltas" id="deltas"></div>
-      <button class="btn btn--primary" id="btn-next" type="button" disabled>다음</button>
+
     </div>
   </section>
 
@@ -313,7 +347,7 @@
       <button class="btn btn--sm" id="btn-emoji" type="button">궤적 복사</button>
     </div>
     <div class="actions actions--challenge">
-      <button class="btn btn--sm btn--challenge" id="btn-challenge" type="button">친구에게 도전장 보내기</button>
+      <button class="btn btn--sm btn--challenge" id="btn-challenge" type="button">친구 도발 링크 복사</button>
     </div>
     <div class="actions">
       <button class="btn btn--ghost" id="btn-retry" type="button">다시 하기</button>
