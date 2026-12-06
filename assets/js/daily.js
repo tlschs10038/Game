@@ -155,7 +155,7 @@
         if (Object.prototype.hasOwnProperty.call(record, k)) clean[k] = record[k];
       }
       store.set(daily.key(game), clean);
-      // 같은 origin 의 시대빙의(/possession/)에 "오늘 한 판 끝냈다"를 알린다.
+      // 같은 origin 의 타인의 오늘(/possession/)에 "오늘 한 판 끝냈다"를 알린다.
       store.set('daily.cleared', { date: kstDateKey(), game: game, at: Date.now() });
       return clean;
     }
@@ -178,7 +178,7 @@
         v.done[game] = Date.now();
         store.set('stamp', v);
       }
-      // 한 판을 끝냈으니 오늘을 연속 기록에 남긴다( 시대빙의와 공유 ).
+      // 한 판을 끝냈으니 오늘을 연속 기록에 남긴다( 타인의 오늘과 공유 ).
       streak.markToday();
       return stamp.count();
     },
@@ -193,7 +193,7 @@
     has: function (game) { return !!stamp.load().done[game]; }
   };
 
-  /* 연속 플레이 — 시대빙의(/Game/possession/)와 같은 키를 쓴다 */
+  /* 연속 플레이 — 타인의 오늘(/Game/possession/)와 같은 키를 쓴다 */
   var STREAK_KEY = 'streak.v1';
   var STREAK_TIERS = [
     { days: 30, title: '한 달의 손' },
