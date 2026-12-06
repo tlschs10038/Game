@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="모뎀과 CRT 모니터가 놓인 1999년의 방">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#16202a"/><stop offset="0.55" stop-color="#2b4049"/><stop offset="1" stop-color="#3d5a63"/>
+</linearGradient>
+<linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3d5a63" stop-opacity="0"/><stop offset="0.5" stop-color="#3d5a63" stop-opacity="0.85"/><stop offset="1" stop-color="#3d5a63" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0c1319"/><stop offset="1" stop-color="#060a0e"/>
+</linearGradient>
+<linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f2c98a" stop-opacity="0.55"/><stop offset="1" stop-color="#f2c98a" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#f5d4a1" stop-opacity="0.5"/><stop offset="1" stop-color="#f5d4a1" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2"><stop offset="0" stop-color="#f2c98a" stop-opacity="0.45"/><stop offset="1" stop-color="#f2c98a" stop-opacity="0"/></radialGradient>
+<style>
+@keyframes sb-fall { from { transform: translateY(-120px); } to { transform: translateY(800px); } }
+@keyframes sb-flick { 0%,100% { opacity: .45; } 50% { opacity: .9; } }
+@keyframes sb-twinkle { 0%,100% { opacity: .12; } 50% { opacity: .85; } }
+@keyframes sb-drift { 0% { transform: translate(0,0); } 100% { transform: translate(70px,-26px); } }
+@keyframes sb-rise { 0% { transform: translateY(10px); opacity: .3; } 100% { transform: translateY(-130px); opacity: 0; } }
+@keyframes sb-sway { 0%,100% { transform: rotate(-1.4deg); } 50% { transform: rotate(1.4deg); } }
+@keyframes sb-shimmer { 0%,100% { opacity: .25; } 50% { opacity: .55; } }
+.rain-line { animation: sb-fall 1.9s linear infinite; }
+.flick-dot { animation: sb-flick 2.6s ease-in-out infinite; }
+.star-dot { animation: sb-twinkle 3.4s ease-in-out infinite; }
+.dust-dot { animation: sb-drift 9s ease-in-out infinite alternate; }
+.steam-puff { animation: sb-rise 4.2s ease-out infinite; }
+.sway { animation: sb-sway 5.5s ease-in-out infinite; transform-origin: 880px 210px; }
+.shimmer { animation: sb-shimmer 3s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .rain-line, .flick-dot, .star-dot, .dust-dot, .steam-puff, .sway, .shimmer { animation: none !important; } }
+</style>
+<radialGradient id="vignette" cx="0.5" cy="0.45" r="0.78">
+<stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/>
+</radialGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="1200" height="675" fill="#080c10"/><rect x="760" y="120" width="300" height="220" fill="rgba(242,201,138,0.16)"/><rect x="782" y="142" width="256" height="176" fill="rgba(242,201,138,0.1)"/><rect x="0" y="520" width="1200" height="155" fill="#2b3f45"/><rect x="0" y="520" width="1200" height="8" fill="rgba(242,201,138,0.25)"/><rect x="330" y="250" width="420" height="300" rx="16" fill="#31484f"/><rect x="356" y="276" width="368" height="230" rx="8" fill="#635b4c"/><rect x="356" y="276" width="368" height="230" rx="8" fill="none" stroke="rgba(242,201,138,0.35)" stroke-width="3"/><rect x="372" y="292" width="131.6" height="7" fill="rgba(250,233,208,0.5) "/><rect x="372" y="315" width="179.5" height="7" fill="rgba(250,233,208,0.5) "/><rect x="372" y="338" width="304.5" height="7" fill="rgba(250,233,208,0.5) "/><rect x="372" y="361" width="133" height="7" fill="rgba(250,233,208,0.5) "/><rect x="372" y="384" width="134.2" height="7" fill="rgba(250,233,208,0.5) "/><rect x="372" y="407" width="186.9" height="7" fill="rgba(250,233,208,0.5) "/><rect x="372" y="430" width="251.5" height="7" fill="rgba(250,233,208,0.5) "/><rect x="372" y="453" width="157.8" height="7" fill="rgba(250,233,208,0.5) "/><rect x="372" y="476" width="206.4" height="7" fill="rgba(250,233,208,0.5) "/><rect x="420" y="560" width="240" height="92" fill="#2e444b"/><rect x="452" y="580" width="176" height="14" fill="rgba(242,201,138,0.4)"/><rect x="330" y="588" width="330" height="46" rx="4" fill="#293d43 "/><rect x="90" y="540" width="110" height="60" rx="8" fill="#30464d"/><rect x="720" y="548" width="52" height="58" rx="5" fill="#273a3f"/><ellipse cx="746" cy="548" rx="26" ry="6" fill="#1f2d32"/><rect x="0" y="0" width="1200" height="675" fill="url(#vignette)"/>
+<circle class="flick-dot" cx="721.4" cy="536.8" r="70.9" fill="url(#glow2)" opacity="0.3" style="animation-delay:0.70s"/><circle class="flick-dot" cx="786.5" cy="390.9" r="112.9" fill="url(#glow2)" opacity="0.3" style="animation-delay:0.61s"/><circle class="flick-dot" cx="217.9" cy="218.1" r="74.6" fill="url(#glow2)" opacity="0.3" style="animation-delay:0.74s"/><circle class="flick-dot" cx="975" cy="202.8" r="76.4" fill="url(#glow2)" opacity="0.3" style="animation-delay:0.18s"/>
+<rect width="1200" height="675" filter="url(#grain)" opacity="0.045"/>
+</svg>

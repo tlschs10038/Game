@@ -11,6 +11,14 @@ import {
   finalBonuses, pickEndingKey, scoreTable, endingGrade,
   totalItemCount, makeRng,
 } from './destiny.js';
+import {
+  codexCounts, MILESTONES, milestoneFor, nextMilestone, titleOf,
+  traitHint, itemHint, endingHint, endingKinds, endingKindOf,
+  ENDING_KINDS, ENDING_KIND_LABEL, ERA_LABEL,
+  readCodex as readCodexStore, writeCodex as writeCodexStore, normalizeCodex,
+} from './codex.js';
+import { epitaphFor, lifeTypeFor, rollNpc, npcChoices, npcEpilogue } from './flavor.js';
+import { narration } from './narration.js';
 import { sfx } from './sfx.js';
 import { mountAds } from './ads.js';
 import { mountFeedback } from './feedback.js';
@@ -21,6 +29,10 @@ const STAT_LABEL = { health: '체력', wealth: '재산', luck: '운', reputation
 const STAT_KEYS = ['health', 'wealth', 'luck', 'reputation'];
 const ACH_KEY = 'sb.achievements';
 const CODEX_KEY = 'sb.codex.v1';
+const MODE_KEY = 'sb.mode';
+const ARCADE_KEY = 'da.daily.cleared';
+const ARCADE_CHARM = 5;
+const WILD_LABEL = '야생 모드';
 const ENDING_LABEL = { legendary: '전설 엔딩', normal: '현실 엔딩', bad: '몰락 엔딩', hidden: '히든 엔딩' };
 const ENDING_COLOR = { legendary: '#a4402c', normal: '#3f6b60', bad: '#5a554b', gameover: '#5a554b', hidden: '#8a6a24' };
 const TIER_LABEL = { great: '대성공', success: '성공', fail: '실패' };
@@ -44,6 +56,11 @@ const state = {
   destiny: { traits: [], rerolls: 0, items: [], midApplied: false, finalApplied: false },
   table: null,
   lastRoll: null,
+  wild: false,
+  arcade: false,
+  npc: { data: null, turn: 0, action: null, shown: false },
+  newMilestone: null,
+  lastSynergy: null,
 };
 
 /* --------------------------------- 부팅 --------------------------------- */
@@ -53,7 +70,10 @@ async function boot() {
   mountAds();
   mountFeedback($('#feedback'));
   wireSound();
+  wireNarration();
   wireCodex();
+  state.wild = readMode();
+  state.arcade = arcadeClearedToday();
 
   const params = new URLSearchParams(location.search);
   const wanted = params.get('date');
@@ -155,7 +175,7 @@ function renderStart() {
   $('#era-intro').textContent = g.era_intro;
   $('#start-kicker').textContent = state.mode === 'past' ? '지난 인생' : '오늘의 시대';
 
-  if (!state.destiny.traits.length) state.destiny.traits = rollTraitPair(state.rng);
+  if (!state.destiny.traits.length) state.destiny.traits = rollTraitPair(state.rng, { wild: state.wild });
   renderTraits();
 
   const unlocked = countAchievements();
@@ -165,11 +185,14 @@ function renderStart() {
     note.hidden = !unlocked;
   }
   paintCodexNote();
+  paintCodexProgress();
+  paintMode();
+  paintArcadeNote();
 
   const reroll = $('#btn-reroll');
   if (reroll) reroll.onclick = () => {
     sfx.pick();
-    state.destiny.traits = rollTraitPair(state.rng);
+    state.destiny.traits = rollTraitPair(state.rng, { wild: state.wild });
     state.destiny.rerolls += 1;
     renderTraits(true);
   };
@@ -216,7 +239,7 @@ function renderTraits(animate = false) {
 }
 
 function formatOdds(trait) {
-  const pct = traitOdds(trait) * 100;
+  const pct = traitOdds(trait, { wild: state.wild }) * 100;
   const text = pct >= 10 ? String(Math.round(pct)) : pct.toFixed(1);
   return `${text}%`;
 }
@@ -250,6 +273,7 @@ function startGame() {
   const g = state.game.game_data;
   state.turn = 1;
   state.stats = startingStats(g, state.destiny.traits);
+  if (state.arcade) state.stats = applyChange(state.stats, { luck: ARCADE_CHARM });
   state.startStats = { ...state.stats };
   state.tags = {};
   state.path = [];
@@ -261,6 +285,9 @@ function startGame() {
   state.destiny.items = [];
   state.destiny.midApplied = false;
   state.destiny.finalApplied = false;
+  state.npc = { data: rollNpc(g.visual_era, state.rng), turn: 4 + Math.floor(state.rng() * 4), action: null, shown: false };
+  state.newMilestone = null;
+  state.lastSynergy = null;
 
   const ally = startingItem(g, state.destiny.traits);
   if (ally) state.destiny.items.push(ally);
@@ -268,6 +295,7 @@ function startGame() {
   $('#screen-start').hidden = true;
   $('#screen-end').hidden = true;
   $('#screen-mid').hidden = true;
+  $('#screen-npc').hidden = true;
   $('#screen-play').hidden = false;
   $('#era-mini').textContent = g.era_title;
 
@@ -306,12 +334,19 @@ function renderStats(prev) {
       num.classList.remove('pop');
       void num.offsetWidth;
       num.classList.add('pop');
+      const d = value - prev[k];
+      const badge = document.createElement('span');
+      badge.className = `floatdelta ${d > 0 ? 'up' : 'down'}`;
+      badge.textContent = `${d > 0 ? '+' : ''}${d}`;
+      badge.setAttribute('aria-hidden', 'true');
+      row.appendChild(badge);
+      setTimeout(() => badge.remove(), 1600);
     }
   }
 }
 
 function checkContext() {
-  return { stats: state.stats, traits: state.destiny.traits, items: state.destiny.items };
+  return { stats: state.stats, traits: state.destiny.traits, items: state.destiny.items, wild: state.wild };
 }
 
 function renderTurn(turn) {
@@ -370,11 +405,18 @@ function renderTurn(turn) {
   $('#outcome-text').textContent = '';
   $('#deltas').innerHTML = '';
   $('#item-note').hidden = true;
+  const synergy = $('#synergy-note');
+  if (synergy) { synergy.hidden = true; synergy.textContent = ''; }
   $('#btn-next').disabled = true;
   state.busy = false;
   renderStats();
   renderDestinyBar();
-  $('#screen-play').scrollIntoView({ block: 'start', behavior: 'smooth' });
+  const scr = $('#screen-play');
+  scr.classList.remove('is-enter');
+  void scr.offsetWidth;
+  scr.classList.add('is-enter');
+  narration.speak(ev.situation);
+  scr.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
 
 function renderDestinyBar() {
@@ -451,6 +493,13 @@ async function choose(index) {
   if (!got) playDeltaSound(prev, state.stats);
 
   $('#outcome-text').textContent = resolved.text;
+  const synergyText = synergyFor(ch, ctx);
+  const synergyEl = $('#synergy-note');
+  if (synergyEl) {
+    synergyEl.hidden = !synergyText;
+    synergyEl.textContent = synergyText || '';
+  }
+  narration.speak(`${resolved.text}${synergyText ? ` ${synergyText}` : ''}`);
   const deltas = $('#deltas');
   deltas.innerHTML = STAT_KEYS.filter((k) => state.stats[k] !== prev[k]).map((k) => {
     const d = state.stats[k] - prev[k];
@@ -500,6 +549,27 @@ function animateRoll(box, roll) {
   });
 }
 
+/**
+ * 시너지 대사: 고른 선택의 태그와 맞아떨어진 소지품·특성을 한 줄로 엮는다.
+ * (새 데이터 없이 destiny.js 의 태그·roll 값만으로 계산한다)
+ */
+function synergyFor(choice, ctx = {}) {
+  const bits = [];
+  const tags = choice?.tags || [];
+  const item = (ctx.items || []).find((it) => (it.tags || []).some((t) => tags.includes(t)));
+  if (item) bits.push(`『${item.name}』이(가) 이 판단을 거들었습니다.`);
+  const rollTraits = (ctx.traits || []).filter((t) => t.roll);
+  if (rollTraits.length) {
+    const sum = rollTraits.reduce((n, t) => n + t.roll, 0);
+    bits.push(`『${rollTraits.map((t) => t.name).join(' · ')}』 덕에 성공 확률 +${sum}%p.`);
+  }
+  const guarded = (ctx.traits || []).filter((t) => t.guard && Object.keys(t.guard).length);
+  if (!item && guarded.length && (choice?.stat_change?.health || 0) < 0) {
+    bits.push(`『${guarded[0].name}』이(가) 잃는 기력을 붙잡았습니다.`);
+  }
+  return bits.length ? bits.join(' ') : null;
+}
+
 function playDeltaSound(prev, next) {
   let up = 0;
   let down = 0;
@@ -517,7 +587,85 @@ function advance() {
   if (state.dead) return finish('gameover');
   if (state.turn === 10) return finish('finish');
   if (state.turn === 5) return showMid();
+  if (state.npc.data && !state.npc.shown && state.turn >= state.npc.turn) return showNpc();
   renderTurn(state.turn + 1);
+}
+
+/* ----------------------------- 길에서 만난 사람 ---------------------------- */
+function showNpc() {
+  const npc = state.npc.data;
+  if (!npc) { renderTurn(state.turn + 1); return; }
+  state.npc.shown = true;
+  state.busy = false;
+  $('#screen-play').hidden = true;
+  $('#screen-mid').hidden = true;
+  const screen = $('#screen-npc');
+  screen.hidden = false;
+  $('#npc-turn').textContent = `${state.turn}턴 뒤`;
+  $('#npc-name').textContent = npc.name;
+  $('#npc-role').textContent = npc.role;
+  $('#npc-situation').textContent = npc.situation;
+  $('#npc-outcome').hidden = true;
+  $('#npc-outcome-text').textContent = '';
+  $('#npc-deltas').innerHTML = '';
+  const box = $('#npc-choices');
+  box.innerHTML = '';
+  npcChoices().forEach((ch, i) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'choice';
+    btn.dataset.npc = ch.key;
+    btn.dataset.index = String(i);
+    btn.innerHTML = `<span class="choice__key">${String.fromCharCode(65 + i)}</span><span class="choice__label"></span>`;
+    btn.querySelector('.choice__label').textContent = ch.label;
+    btn.addEventListener('click', () => pickNpc(ch.key, i));
+    box.appendChild(btn);
+  });
+  narration.speak(`길에서 ${npc.name}을(를) 만났습니다. ${npc.situation}`);
+  screen.classList.remove('is-enter');
+  void screen.offsetWidth;
+  screen.classList.add('is-enter');
+  screen.scrollIntoView({ block: 'start', behavior: 'smooth' });
+}
+
+const NPC_ACTION_LINE = {
+  help: '손을 내밀었습니다. 값은 매기지 않았습니다.',
+  trade: '거래로 정리했습니다. 숫자는 남고 마음은 남지 않았습니다.',
+  ignore: '모른 척 지나갔습니다. 뒤에서 바람이 불었습니다.',
+};
+
+function pickNpc(action, index) {
+  const npc = state.npc.data;
+  const ch = npcChoices().find((c) => c.key === action) || npcChoices()[0];
+  const prev = { ...state.stats };
+  state.stats = applyChange(state.stats, ch.change);
+  state.npc.action = action;
+  state.dead = isDead(state.stats);
+  document.querySelectorAll('#npc-choices .choice').forEach((b) => {
+    b.disabled = true;
+    b.classList.toggle('is-picked', Number(b.dataset.index) === index);
+  });
+  const out = $('#npc-outcome');
+  out.hidden = false;
+  $('#npc-outcome-text').textContent = NPC_ACTION_LINE[action] || '';
+  $('#npc-deltas').innerHTML = STAT_KEYS.filter((k) => state.stats[k] !== prev[k]).map((k) => {
+    const d = state.stats[k] - prev[k];
+    return `<span class="chip ${d > 0 ? 'chip--up' : 'chip--down'}">${signed(d)} ${STAT_LABEL[k]}</span>`;
+  }).join('');
+  playDeltaSound(prev, state.stats);
+  narration.speak(`${npc.name}. ${NPC_ACTION_LINE[action] || ''}`);
+  const next = $('#btn-npc-next');
+  next.disabled = false;
+  next.textContent = state.dead ? '결과 보기' : '계속';
+  next.onclick = () => {
+    sfx.tap();
+    $('#screen-npc').hidden = true;
+    if (state.dead) return finish('gameover');
+    $('#screen-play').hidden = false;
+    if (state.turn === 5) return showMid();
+    renderTurn(state.turn + 1);
+  };
+  next.focus({ preventScroll: true });
 }
 
 /* -------------------------------- 5턴 결산 -------------------------------- */
@@ -598,16 +746,37 @@ function finish(kind) {
   const achUnlocked = survived && evaluateCondition(g.secret_achievement.condition, ctx);
   if (achUnlocked) rememberAchievement(g.secret_achievement, state.date);
 
-  // 희귀도: 오늘 시대의 가능한 인생들 사이에서의 위치
+  // 희귀도: 오늘 시대의 가능한 인생들 사이에서의 위치 (야생 모드는 야생 분포와 비교)
   const score = STAT_KEYS.reduce((n, k) => n + state.stats[k], 0);
-  if (!state.table) state.table = scoreTable(g, state.destiny.traits);
+  if (!state.table) state.table = scoreTable(g, state.destiny.traits, { wild: state.wild });
   const grade = survived ? endingGrade({ table: state.table, score, key: endingKey }) : null;
 
+  const beforeCodex = codexSummary();
   const codex = rememberCodex({
     traits: state.destiny.traits,
     items: state.destiny.items,
     ending: survived ? { key: endingKey, title: ending.title, grade, date: state.date, eraTitle: g.era_title } : null,
   });
+  const afterCodex = codexSummary(codex);
+  state.newMilestone = afterCodex.milestone && (!beforeCodex.milestone || afterCodex.milestone.pct > beforeCodex.milestone.pct)
+    ? afterCodex.milestone
+    : null;
+
+  const epitaph = epitaphFor({
+    stats: state.stats,
+    tags: state.tags,
+    traits: state.destiny.traits,
+    items: state.destiny.items,
+    endingKey: survived ? endingKey : 'gameover',
+    date: state.date,
+  });
+  const lifeType = lifeTypeFor({
+    stats: state.stats,
+    tags: state.tags,
+    traits: state.destiny.traits,
+    items: state.destiny.items,
+  });
+  const epilogue = state.npc?.data && state.npc.action ? npcEpilogue(state.npc.data, state.npc.action) : null;
 
   sfx.end(survived ? endingKey : 'gameover');
 
@@ -621,7 +790,7 @@ function finish(kind) {
   const desc = survived ? ending.description : g.game_over_reason;
   const tone = survived ? endingKey : 'gameover';
 
-  $('#end-kind').textContent = label;
+  $('#end-kind').textContent = state.wild ? `${label} · 야생` : label;
   $('#end-kind').className = `eyebrow eyebrow--${tone}`;
   $('#end-title').textContent = title;
   $('#end-desc').textContent = desc;
@@ -660,6 +829,36 @@ function finish(kind) {
     : `<div class="destiny-bar">${state.destiny.traits.map((t) => `<span class="pill pill--trait" data-rarity="${t.rarity}">${escapeHtml(t.name)}</span>`).join('')}</div>`;
   $('#end-destiny').innerHTML = heldItems;
 
+  const epitaphEl = $('#end-epitaph');
+  if (epitaphEl) epitaphEl.textContent = `“${epitaph}”`;
+  const typeEl = $('#end-type');
+  if (typeEl) {
+    typeEl.hidden = false;
+    typeEl.innerHTML = `<span class="lifetype__label">인생 유형</span><b>${escapeHtml(lifeType.name)}</b><i>${escapeHtml(lifeType.note)}</i>`;
+  }
+  const wildEl = $('#end-wild');
+  if (wildEl) wildEl.hidden = !state.wild;
+
+  const npcEl = $('#end-npc');
+  if (npcEl) {
+    npcEl.hidden = !epilogue;
+    if (epilogue) {
+      npcEl.innerHTML = `<span class="npc-epilogue__label">그날의 후일담</span>${epilogue.map((line) => `<span>${escapeHtml(line)}</span>`).join('')}`;
+    }
+  }
+
+  const msEl = $('#end-milestone');
+  if (msEl) {
+    msEl.hidden = !state.newMilestone;
+    if (state.newMilestone) {
+      msEl.innerHTML = `<span class="milestone-pop__glyph">${state.newMilestone.glyph}</span>` +
+        `<span><b>칭호 획득 — ${escapeHtml(state.newMilestone.title)}</b><i>${escapeHtml(state.newMilestone.perk)}</i></span>`;
+    }
+  }
+
+  paintEndCodex(afterCodex);
+
+
   const achBox = $('#end-ach');
   const ach = g.secret_achievement;
   if (achUnlocked) {
@@ -693,11 +892,17 @@ function finish(kind) {
     grade,
     traits: state.destiny.traits,
     items: state.destiny.items,
-    codex: codexCounts(codex),
+    codex: afterCodex,
+    wild: state.wild,
+    epitaph,
+    lifeType,
+    npc: epilogue,
   };
   drawResultCard(cardCanvas, cardData);
 
-  const shareText = buildShareText(g, label, title, achUnlocked ? ach.title : null, grade);
+  const shareText = buildShareText(g, label, title, achUnlocked ? ach.title : null, grade, {
+    epitaph, lifeType, codex: afterCodex, wild: state.wild,
+  });
   state.shareText = shareText;
 
   $('#btn-download').onclick = async () => {
@@ -724,6 +929,16 @@ function finish(kind) {
     toast(ok ? '복사했습니다' : '복사하지 못했습니다');
   };
 
+  const challenge = buildChallengeText(g, grade, afterCodex);
+  const challengeUrl = `${location.origin}${location.pathname}?date=${state.date}`;
+  $('#btn-challenge').onclick = async () => {
+    sfx.tap();
+    const result = await shareResult({ text: challenge, url: challengeUrl });
+    if (result === 'shared') toast('도전장을 보냈습니다');
+    if (result === 'copied') toast('도전장 문구를 복사했습니다');
+    if (result === 'failed') toast('공유할 수 없습니다. 문구 복사를 이용해 주세요.');
+  };
+
   $('#btn-retry').onclick = () => {
     sfx.tap();
     end.hidden = true;
@@ -738,14 +953,17 @@ function finish(kind) {
   };
 
   mountAds(end);
+  celebrate(survived && (grade?.key === 'mythic' || grade?.key === 'legendary' || endingKey === 'hidden' || !!state.newMilestone));
+  narration.speak(`${label}. ${title}. ${desc}`);
   end.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
 
 function replay({ rerollTraits }) {
   const g = state.game.game_data;
-  if (rerollTraits) state.destiny.traits = rollTraitPair(state.rng);
+  if (rerollTraits) state.destiny.traits = rollTraitPair(state.rng, { wild: state.wild });
   state.turn = 1;
   state.stats = startingStats(g, state.destiny.traits);
+  if (state.arcade) state.stats = applyChange(state.stats, { luck: ARCADE_CHARM });
   state.startStats = { ...state.stats };
   state.tags = {};
   state.path = [];
@@ -757,29 +975,116 @@ function replay({ rerollTraits }) {
   state.destiny.items = [];
   state.destiny.midApplied = false;
   state.destiny.finalApplied = false;
+  state.npc = { data: rollNpc(g.visual_era, state.rng), turn: 4 + Math.floor(state.rng() * 4), action: null, shown: false };
+  state.newMilestone = null;
   const ally = startingItem(g, state.destiny.traits);
   if (ally) state.destiny.items.push(ally);
   $('#screen-start').hidden = true;
   $('#screen-play').hidden = false;
   $('#screen-mid').hidden = true;
+  $('#screen-npc').hidden = true;
   buildStatRows();
   buildTicks();
   renderTurn(1);
 }
 
-function buildShareText(g, label, title, ach, grade) {
+function buildShareText(g, label, title, ach, grade, extra = {}) {
   const stats = STAT_KEYS.map((k) => `${STAT_LABEL[k]} ${state.stats[k]}`).join(' · ');
   const traits = state.destiny.traits.map((t) => t.name).join(' · ');
   const items = state.destiny.items.map((it) => it.name).join(' · ');
   return [
-    `${g.era_title}`,
+    `${extra.wild ? '[야생] ' : ''}${g.era_title}`,
     `${label} — ${title}${grade ? ` (${grade.label} · 상위 ${grade.pct}%)` : ''}`,
+    extra.epitaph ? `“${extra.epitaph}”` : null,
+    extra.lifeType ? `인생 유형: ${extra.lifeType.name}` : null,
     stats,
     `운명: ${traits}`,
     items ? `쥔 것: ${items}` : null,
     ach ? `히든 업적: ${ach}` : null,
+    extra.codex ? `도감 ${extra.codex.pct}%${extra.codex.title ? ` · ${extra.codex.title}` : ''}` : null,
     '#시대빙의 #10턴인생',
   ].filter(Boolean).join('\n');
+}
+
+/** 친구에게 보내는 도전장 한 줄 — 같은 날짜 링크와 함께 쓴다. */
+function buildChallengeText(g, grade, codex) {
+  const bit = grade ? `${grade.label} · 상위 ${grade.pct}%` : '중도 탈락';
+  const codexBit = codex?.title ? ` (도감 ${codex.pct}% · ${codex.title})` : '';
+  return `오늘의 시대빙의 [${g.era_title}] — 나는 [${bit}]${codexBit}! 너는 어디까지 가나 해봐`;
+}
+
+/* ----------------------------- 엔딩 도감 표시 ---------------------------- */
+function paintEndCodex(s) {
+  const badge = $('#end-codex-title');
+  if (badge) {
+    badge.hidden = !s.title;
+    badge.textContent = s.title ? `${s.milestone.glyph} ${s.title}` : '';
+    badge.dataset.level = String(s.milestone?.pct || 0);
+  }
+  const pct = $('#end-codex-pct');
+  if (pct) pct.textContent = `${s.pct}%`;
+  const bar = $('#end-codex-bar');
+  if (bar) {
+    bar.style.width = `${s.pct}%`;
+    bar.parentElement?.classList.toggle('is-gold', s.pct >= 70);
+  }
+  const note = $('#end-codex-note');
+  if (note) {
+    note.textContent = `특성 ${s.traits}/${s.traitsTotal} · 소지품 ${s.items}/${s.itemsTotal} · 엔딩 ${s.endingKinds}/${s.endingKindsTotal}종`
+      + (s.next ? ` · 다음 「${s.next.title}」까지 ${s.next.pct - s.pct}%p` : ' · 모두 모음');
+  }
+}
+
+/** 신화·전설·히든·새 칭호에만 쓰는 가벼운 축하 연출. 동작 줄이기 설정은 따라간다. */
+function celebrate(strong) {
+  const box = $('#particles');
+  if (!box) return;
+  box.innerHTML = '';
+  const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+  const n = strong ? 26 : 12;
+  for (let i = 0; i < n; i++) {
+    const s = document.createElement('i');
+    s.className = 'particle';
+    s.style.left = `${Math.round(Math.random() * 100)}%`;
+    s.style.animationDelay = `${(Math.random() * 1.4).toFixed(2)}s`;
+    s.style.animationDuration = `${(2.4 + Math.random() * 2).toFixed(2)}s`;
+    s.style.setProperty('--drift', `${Math.round((Math.random() - 0.5) * 140)}px`);
+    box.appendChild(s);
+  }
+  const gradeEl = $('#end-grade');
+  if (strong && gradeEl) {
+    gradeEl.classList.add('is-glow');
+    setTimeout(() => gradeEl.classList.remove('is-glow'), 3200);
+  }
+  setTimeout(() => { box.innerHTML = ''; }, 5200);
+}
+
+/* -------------------------------- 나레이션 ------------------------------- */
+function wireNarration() {
+  const btn = $('#btn-narr');
+  if (!btn) return;
+  const paint = () => {
+    const on = narration.enabled;
+    btn.setAttribute('aria-pressed', String(on));
+    btn.textContent = on ? '나레이션 켜짐' : (narration.supported ? '나레이션 꺼짐' : '나레이션 불가');
+    btn.classList.toggle('is-off', !on);
+  };
+  paint();
+  btn.addEventListener('click', () => {
+    if (!narration.supported) {
+      toast('이 브라우저는 나레이션을 지원하지 않습니다');
+      return;
+    }
+    const on = narration.toggle();
+    paint();
+    if (on) {
+      narration.speak('나레이션을 켰습니다. 오늘의 시대와 선택의 결과를 읽어 드립니다.');
+      toast('나레이션 켜짐');
+    } else {
+      toast('나레이션 꺼짐');
+    }
+  });
 }
 
 /* ------------------------------- 업적 저장 ------------------------------- */
@@ -799,17 +1104,87 @@ function countAchievements() {
   return Object.keys(readAchievements()).length;
 }
 
+/* ------------------------------ 모드 · 부적 ------------------------------ */
+function readMode() {
+  try { return localStorage.getItem(MODE_KEY) === 'wild'; } catch { return false; }
+}
+
+function writeMode(wild) {
+  try { localStorage.setItem(MODE_KEY, wild ? 'wild' : 'normal'); } catch { /* noop */ }
+}
+
+/** 한국 시간 기준 오늘 날짜(YYYY-MM-DD). */
+function kstDate() {
+  try {
+    return new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  } catch {
+    const d = new Date(Date.now() + 9 * 3600 * 1000);
+    return d.toISOString().slice(0, 10);
+  }
+}
+
+/**
+ * 같은 origin 의 데일리 아케이드에서 한 판을 끝냈는지.
+ *  1) da.daily.cleared  (새 아케이드가 남기는 날짜 키)
+ *  2) da.daily.<게임>.<오늘>  (지금 아케이드가 이미 남기는 기록 — 그대로 호환)
+ */
+function arcadeClearedToday() {
+  const today = kstDate();
+  try {
+    const raw = localStorage.getItem(ARCADE_KEY);
+    if (raw) {
+      let value = raw;
+      try { value = JSON.parse(raw); } catch { /* 문자열 그대로 */ }
+      const text = typeof value === 'object' && value ? String(value.date || value.at || '') : String(value);
+      if (text.includes(today)) return true;
+    }
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i) || '';
+      if (key.startsWith('da.daily.') && key.endsWith(today)) return true;
+    }
+  } catch { /* 저장소를 못 읽어도 게임은 돈다 */ }
+  return false;
+}
+
+function paintMode() {
+  const normal = $('#btn-mode-normal');
+  const wild = $('#btn-mode-wild');
+  if (!normal || !wild) return;
+  normal.classList.toggle('is-on', !state.wild);
+  wild.classList.toggle('is-on', state.wild);
+  normal.setAttribute('aria-pressed', String(!state.wild));
+  wild.setAttribute('aria-pressed', String(state.wild));
+  document.body.classList.toggle('is-wild', state.wild);
+  const setMode = (on) => {
+    if (state.wild === on) return;
+    state.wild = on;
+    writeMode(on);
+    paintMode();
+    state.destiny.traits = rollTraitPair(state.rng, { wild: state.wild });
+    renderTraits(true);
+    if (on) toast('야생 모드 — 손실이 커지고 희귀 운명이 두 배로 나옵니다');
+    else toast('일반 모드 — 손실과 확률이 원래대로 돌아갑니다');
+  };
+  normal.onclick = () => { sfx.tap(); setMode(false); };
+  wild.onclick = () => { sfx.tap(); setMode(true); };
+}
+
+function paintArcadeNote() {
+  const el = $('#arcade-note');
+  if (!el) return;
+  el.hidden = !state.arcade;
+  if (state.arcade) {
+    el.innerHTML = `<span class="charm__badge">아케이드 승리 부적</span> 오늘의 아케이드 1판을 끝냈습니다 — 시작 운 +${ARCADE_CHARM}`;
+  }
+}
+
 /* -------------------------------- 도감 저장 ------------------------------- */
 function readCodex() {
-  try {
-    const raw = JSON.parse(localStorage.getItem(CODEX_KEY) || 'null');
-    if (raw && raw.version === 1 && raw.traits && raw.items && raw.endings) return raw;
-  } catch { /* noop */ }
-  return { version: 1, traits: {}, items: {}, endings: {} };
+  return readCodexStore(localStorage);
 }
 
 function writeCodex(codex) {
-  try { localStorage.setItem(CODEX_KEY, JSON.stringify(codex)); } catch { /* noop */ }
+  return writeCodexStore(localStorage, normalizeCodex(codex));
 }
 
 function rememberCodex({ traits = [], items = [], ending = null }) {
@@ -829,6 +1204,7 @@ function rememberCodex({ traits = [], items = [], ending = null }) {
       pct: ending.grade?.pct ?? null,
       date: state.date,
       eraTitle: ending.eraTitle,
+      wild: !!state.wild,
       at,
     };
   }
@@ -836,23 +1212,45 @@ function rememberCodex({ traits = [], items = [], ending = null }) {
   return codex;
 }
 
-function codexCounts(codex = readCodex()) {
-  return {
-    traits: Object.keys(codex.traits).length,
-    traitsTotal: TRAITS.length,
-    items: Object.keys(codex.items).length,
-    itemsTotal: totalItemCount(),
-    endings: Object.keys(codex.endings).length,
-  };
+/** 시작 화면·도감 헤더·엔딩이 함께 쓰는 수집률 요약. */
+function codexSummary(codex = readCodex()) {
+  const c = codexCounts(codex);
+  const milestone = milestoneFor(c.pct);
+  const next = nextMilestone(c.pct);
+  return { ...c, milestone, next, title: milestone?.title || null };
 }
 
 function paintCodexNote(codex = readCodex()) {
   const c = codexCounts(codex);
-  const text = `도감 — 특성 ${c.traits}/${c.traitsTotal} · 소지품 ${c.items}/${c.itemsTotal} · 엔딩 ${c.endings}`;
+  const text = `도감 — 특성 ${c.traits}/${c.traitsTotal} · 소지품 ${c.items}/${c.itemsTotal} · 엔딩 ${c.endingKinds}/${c.endingKindsTotal}종`;
   const a = $('#codex-note');
   if (a) a.textContent = text;
-  const b = $('#end-codex');
-  if (b) b.textContent = text;
+}
+
+function paintCodexProgress(codex = readCodex()) {
+  const s = codexSummary(codex);
+  const badge = $('#codex-title-badge');
+  if (badge) {
+    badge.hidden = !s.title;
+    badge.textContent = s.title ? `${s.milestone.glyph} ${s.title}` : '';
+    badge.dataset.level = String(s.milestone?.pct || 0);
+  }
+  const pct = $('#codex-pct');
+  if (pct) pct.textContent = `${s.pct}%`;
+  const bar = $('#codex-bar');
+  if (bar) bar.style.width = `${s.pct}%`;
+  const wrap = $('#codex-bar-wrap');
+  if (wrap) {
+    wrap.setAttribute('aria-valuenow', String(s.pct));
+    wrap.classList.toggle('is-gold', s.pct >= 70);
+  }
+  const note = $('#codex-progress-note');
+  if (note) {
+    note.textContent = s.next
+      ? `다음 칭호 「${s.next.title}」까지 ${s.next.pct - s.pct}%p · ${s.got}/${s.total}칸`
+      : `모든 칸을 모았습니다 · ${s.got}/${s.total}칸`;
+  }
+  return s;
 }
 
 /* --------------------------------- 도감 UI -------------------------------- */
@@ -879,65 +1277,117 @@ function wireCodex() {
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && !modal.hidden) close();
   });
+  const body = $('#codex-body');
+  const toggleHint = (cell) => {
+    const more = cell?.querySelector('.codex__hint-more');
+    if (!more) return;
+    const open = more.hidden;
+    more.hidden = !open;
+    cell.classList.toggle('is-open', open);
+    cell.setAttribute('aria-expanded', String(open));
+  };
+  body?.addEventListener('click', (e) => {
+    const cell = e.target.closest('.codex__cell.is-locked');
+    if (cell) toggleHint(cell);
+  });
+  body?.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const cell = e.target.closest('.codex__cell.is-locked');
+    if (!cell) return;
+    e.preventDefault();
+    toggleHint(cell);
+  });
 }
 
 function renderCodex() {
   const codex = readCodex();
-  const c = codexCounts(codex);
+  const s = codexSummary(codex);
+  const kinds = endingKinds(codex);
+  const gd = state.game?.game_data;
+
   const traitGrid = TRAITS.map((t) => {
     const got = codex.traits[t.id];
     const r = traitRarity(t);
-    return `<li class="codex__cell ${got ? 'is-got' : 'is-locked'}" data-rarity="${t.rarity}">
+    if (got) {
+      return `<li class="codex__cell is-got" data-rarity="${t.rarity}">
+        <span class="codex__badge">${r.label}</span>
+        <span class="codex__name">${escapeHtml(t.name)}</span>
+        <span class="codex__sub">${escapeHtml(t.desc || '')}</span>
+      </li>`;
+    }
+    return `<li class="codex__cell is-locked" data-rarity="${t.rarity}" tabindex="0" role="button" aria-expanded="false">
       <span class="codex__badge">${r.label}</span>
-      <span class="codex__name">${got ? escapeHtml(t.name) : '???'}</span>
-      ${got ? `<span class="codex__sub">${escapeHtml(t.desc || '')}</span>` : `<span class="codex__sub">${formatOdds(t)}</span>`}
+      <span class="codex__name">???</span>
+      <span class="codex__sub">${escapeHtml(traitHint(t, { wild: state.wild }))}</span>
+      <span class="codex__hint-more" hidden>${escapeHtml(effectText(t))}</span>
     </li>`;
   }).join('');
 
   const itemGrid = Object.entries(itemsByEra()).map(([era, items]) => {
     const cells = items.map((it) => {
       const got = codex.items[it.id];
-      return `<li class="codex__cell ${got ? 'is-got' : 'is-locked'}">
+      if (got) {
+        return `<li class="codex__cell is-got">
+          <span class="codex__badge">${it.kind}</span>
+          <span class="codex__name">${escapeHtml(it.name)}</span>
+          <span class="codex__sub">${escapeHtml(it.desc || '')}</span>
+        </li>`;
+      }
+      return `<li class="codex__cell is-locked" tabindex="0" role="button" aria-expanded="false">
         <span class="codex__badge">${it.kind}</span>
-        <span class="codex__name">${got ? escapeHtml(it.name) : '???'}</span>
-        <span class="codex__sub">${got ? escapeHtml(it.desc || '') : '미발견'}</span>
+        <span class="codex__name">???</span>
+        <span class="codex__sub">${escapeHtml(itemHint(it, era))}</span>
+        <span class="codex__hint-more" hidden>${escapeHtml(`태그 ${(it.tags || []).join(' · ')} · 판정 +${it.roll || 0}%p`)}</span>
       </li>`;
     }).join('');
     return `<p class="codex__group">${ERA_LABEL[era] || era}</p><ul class="codex__grid">${cells}</ul>`;
   }).join('');
 
-  const endings = Object.entries(codex.endings).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at)));
-  const endingList = endings.length
-    ? `<ul class="codex__endings">${endings.slice(0, 12).map(([, e]) => `
-        <li><span class="codex__badge">${escapeHtml(e.grade || '')}</span>
-        <b>${escapeHtml(e.title)}</b>
-        <span class="codex__sub">${escapeHtml(e.eraTitle || '')} · ${escapeHtml(e.date)}${e.pct != null ? ` · 상위 ${e.pct}%` : ''}</span></li>`).join('')}</ul>`
-    : '<p class="codex__sub">아직 발견한 엔딩이 없습니다. 한 판을 끝까지 넘겨 보세요.</p>';
+  const endingRows = ENDING_KINDS.map((kind) => {
+    const found = Object.entries(codex.endings)
+      .filter(([key]) => endingKindOf(key) === kind)
+      .sort((a, b) => String(b[1].at).localeCompare(String(a[1].at)));
+    const unlocked = kinds.has(kind);
+    const titles = found.slice(0, 2).map(([, e]) => escapeHtml(e.title)).join(' · ');
+    return `<li class="codex__endingRow ${unlocked ? 'is-got' : 'is-locked'}">
+      <span class="codex__badge">${ENDING_KIND_LABEL[kind]}</span>
+      <b>${unlocked ? titles : '???'}</b>
+      <span class="codex__sub">${escapeHtml(endingHint(kind, gd))}</span>
+      ${found.length > 2 ? `<span class="codex__sub">외 ${found.length - 2}개 기록</span>` : ''}
+    </li>`;
+  }).join('');
+
+  const ladder = MILESTONES.map((m) => {
+    const on = s.pct >= m.pct;
+    return `<span class="ladder__step ${on ? 'is-on' : ''}" data-pct="${m.pct}">
+      <b>${m.glyph}</b><i>${m.pct}%</i><em>${m.title}</em></span>`;
+  }).join('');
 
   $('#codex-body').innerHTML = `
+    <div class="codex__prog">
+      <div class="codexprog__head">
+        <span class="codexprog__title" ${s.title ? '' : 'hidden'}>${s.title ? `${s.milestone.glyph} ${escapeHtml(s.title)}` : ''}</span>
+        <span class="codexprog__label">수집률</span>
+        <span class="codexprog__pct">${s.pct}%</span>
+      </div>
+      <div class="bar ${s.pct >= 70 ? 'is-gold' : ''}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${s.pct}"><i style="width:${s.pct}%"></i></div>
+      <p class="tiny">${s.next ? `다음 칭호 「${s.next.title}」까지 ${s.next.pct - s.pct}%p · ${s.got}/${s.total}칸` : `모든 칸을 모았습니다 · ${s.got}/${s.total}칸`}</p>
+      <div class="ladder">${ladder}</div>
+    </div>
     <div class="codex__totals">
-      <span><b>${c.traits}</b><i>/${c.traitsTotal}</i> 특성</span>
-      <span><b>${c.items}</b><i>/${c.itemsTotal}</i> 소지품·인연</span>
-      <span><b>${c.endings}</b> 엔딩</span>
+      <span><b>${s.traits}</b><i>/${s.traitsTotal}</i> 특성</span>
+      <span><b>${s.items}</b><i>/${s.itemsTotal}</i> 소지품·인연</span>
+      <span><b>${s.endingKinds}</b><i>/${s.endingKindsTotal}</i> 엔딩 종류</span>
     </div>
     <p class="codex__title">특성</p>
     <ul class="codex__grid">${traitGrid}</ul>
     <p class="codex__title">소지품 · 인연</p>
     ${itemGrid}
     <p class="codex__title">발견한 엔딩</p>
-    ${endingList}
-    <p class="codex__foot">기록은 이 브라우저에만 남습니다.</p>
+    <ul class="codex__endings">${endingRows}</ul>
+    <p class="codex__foot">잠근 칸을 누르면 힌트가 한 줄 더 열립니다. 기록은 이 브라우저에만 남습니다.</p>
   `;
 }
-
-const ERA_LABEL = {
-  joseon: '조선',
-  modern_korea: '근대·개화기',
-  contemporary: '현대',
-  sci_future: '미래',
-  fantasy: '판타지',
-  default: '기타',
-};
 
 function itemsByEra() {
   return ITEM_PACKS;

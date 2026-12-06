@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-11-30",
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T21:00:00+09:00",
+    "generator": "factory-v1",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1920년대 경성 인쇄공, 열 번의 활자",
+    "meta_description": "경성 활판 인쇄소의 조판공이 되어 보세요. 검열과 임금, 밤샘 조판 앞에서 열 번의 선택이 마지막 지면을 정합니다.",
+    "keywords": [
+      "1920년대 경성",
+      "활판 인쇄",
+      "조판공",
+      "시대 빙의",
+      "10턴 인생 시뮬레이션"
+    ],
+    "og_title": "1920년대 경성 인쇄공, 열 번의 활자",
+    "og_description": "경성 활판 인쇄소의 조판공이 되어 보세요. 검열과 임금, 밤샘 조판 앞에서 열 번의 선택이 마지막 지면을 정합니다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-11-30"
+  },
+  "sns_promo_post": {
+    "text": "활자 하나가 신문 한 장을 바꾸던 경성, 인쇄공의 열흘 #시대빙의 #10턴인생",
+    "hashtags": [
+      "#시대빙의",
+      "#10턴인생"
+    ]
+  },
+  "game_data": {
+    "era_title": "1920년대 경성, 활판 인쇄소",
+    "era_hook": "활자 하나가 신문 한 장을 바꾸고, 신문 한 장이 사람을 바꿨다.",
+    "era_intro": "경성 종로 뒤편, 작은 활판 인쇄소. 신문과 잡지와 책이 이 좁은 방에서 찍혀 나간다. 활자는 무겁고 잉크는 잘 지워지지 않는다. 오늘 밤에도 인쇄기는 돌아가야 하고, 조판 위에는 무엇을 찍을지가 아직 정해지지 않았다.",
+    "era_visual_style": "1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "검열 강화",
+      "임금 체불",
+      "독립 출판"
+    ],
+    "starting_stats": {
+      "health": 50,
+      "wealth": 38,
+      "luck": 48,
+      "reputation": 42
+    },
+    "game_over_reason": "인쇄기는 멈췄고, 다음 지면은 찍히지 않았다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "새벽 조판. 오늘 지면의 첫 기사를 어떤 활자로 올릴지 정해야 한다.",
+        "visual_prompt": "letterpress workshop at dawn, metal type cases, ink rollers, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "modern_korea",
+          "press",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "눈에 띄는 큰 활자로 올린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "지면이 눈에 띄었다. 주인은 웃었고, 누군가는 이름을 적어 두었다."
+          },
+          {
+            "id": "1B",
+            "label": "작게, 정확하게 올린다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "틀린 글자 없이 찍혔다. 읽는 사람은 그걸 알아챘다."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "출판사 사장이 돈이 없다며 책을 먼저 찍어 달라고 한다.",
+        "visual_prompt": "publisher in a worn coat holding manuscript, dim office, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "office",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "외상으로 찍는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 4,
+              "luck": -6,
+              "reputation": 1
+            },
+            "outcome_text": "책은 나왔다. 값은 다음 달로 미뤄졌고, 다음 달은 오지 않았다."
+          },
+          {
+            "id": "2B",
+            "label": "값을 받고 찍는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "사장은 한숨을 쉬고 지갑을 열었다. 인쇄기는 돌아갔다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "총독부 검열관이 조판에서 한 문단을 빼라고 한다. 그 문단은 오늘의 핵심이다.",
+        "visual_prompt": "censorship officer in a dark coat reading a proof sheet, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "censor",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "지운다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": -5
+            },
+            "outcome_text": "지면은 무사히 나갔다. 읽을거리가 줄어든 것을 독자들은 금세 알아챘다."
+          },
+          {
+            "id": "3B",
+            "label": "다른 문단으로 바꿔 뜻을 남긴다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -3,
+              "luck": -4,
+              "reputation": 4
+            },
+            "outcome_text": "검열관은 고개를 갸웃했다. 독자들은 읽고 웃었다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "밤 열두 시, 동료들과 국수 한 그릇. 인쇄기는 잠깐 쉰다.",
+        "visual_prompt": "late night workshop, bowls of noodles, tired workers, single bulb, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "night",
+          "meal"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "값을 나눠 내고 먹는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -8,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "국수는 뜨거웠다. 셋이 나눠 내니 부담도 적었다."
+          },
+          {
+            "id": "4B",
+            "label": "동료에게 한 그릇 사 준다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "동료는 말없이 고개를 끄덕였다. 다음 날 그가 대신 활자를 날라 왔다."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "폐지 더미에서 값나가는 옛 활자가 한 상자 나왔다.",
+        "visual_prompt": "stack of old newspaper bundles, dusty type tray, light through window, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "paper",
+          "find"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "팔아서 현금으로 만든다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 6,
+              "luck": -1,
+              "reputation": 0
+            },
+            "outcome_text": "활자는 좋은 값에 팔렸다. 대신 다시는 그 활자로 찍을 수 없다."
+          },
+          {
+            "id": "5B",
+            "label": "인쇄소에 남겨 둔다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -3,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "상자째 선반에 올렸다. 나중에 그 활자가 한 지면을 살렸다."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "문인 잡지 원고를 몰래 찍어 달라는 부탁이 왔다. 들키면 인쇄소가 문을 닫는다.",
+        "visual_prompt": "manuscript on a wooden table, closed shutters, candle, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "manuscript",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "찍는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 5,
+              "luck": -8,
+              "reputation": 4
+            },
+            "outcome_text": "밤새 찍어 냈다. 잡지는 돌았고, 인쇄소에는 낯선 손님이 늘었다."
+          },
+          {
+            "id": "6B",
+            "label": "거절한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -7,
+              "luck": 2,
+              "reputation": -2
+            },
+            "outcome_text": "문을 닫았다. 잡지는 다른 곳에서 찍혔고, 그 이름은 남의 것이 되었다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "동료들이 임금 인상을 요구하는 모임을 연다. 나가면 해고될 수 있다.",
+        "visual_prompt": "workers gathering in a narrow courtyard, raised hands, dusk, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "workers",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "모임에 나간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -8,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "목소리를 냈다. 주인은 명단을 만들었고, 동료들은 이름을 외웠다."
+          },
+          {
+            "id": "7B",
+            "label": "일을 계속한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": -4
+            },
+            "outcome_text": "인쇄기는 돌아갔다. 밖에서는 노랫소리가 들렸다."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "인쇄기 아래에서 기름이 새고 불꽃이 튄다.",
+        "visual_prompt": "printing press with sparks, smoke, hand reaching for a switch, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "press",
+          "fire"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "기계를 멈춘다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -11,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "주문이 밀렸다. 대신 인쇄소는 남았다."
+          },
+          {
+            "id": "8B",
+            "label": "불을 끄고 계속 찍는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -1,
+              "luck": -4,
+              "reputation": 1
+            },
+            "outcome_text": "손등에 화상을 입었다. 지면은 제때 나갔다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "주인이 사라지고 임금을 받지 못한 동료들이 문 앞에 모였다.",
+        "visual_prompt": "closed shop door, workers waiting, unpaid wage notices, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "shop",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "남은 종이와 활자를 팔아 나눈다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -12,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "나눌 수 있는 만큼 나눴다. 동료들은 그날의 몫을 오래 기억했다."
+          },
+          {
+            "id": "9B",
+            "label": "내 몫만 챙긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -7
+            },
+            "outcome_text": "몫을 챙겼다. 문 앞에 남은 사람들과 눈을 맞추지 않았다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "새벽, 첫 지면이 나간다. 거리에서 사람들이 그 신문을 펼쳐 든다.",
+        "visual_prompt": "dawn street, people reading a newspaper, tram wires, quiet city, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "street",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "거리에서 반응을 살핀다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "사람들이 그 문단을 소리 내 읽었다. 등 뒤에서 누군가 웃었다."
+          },
+          {
+            "id": "10B",
+            "label": "인쇄소로 돌아가 다음 지면을 준비한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "인쇄기는 다시 돌아갔다. 세상은 조금씩 바뀌고 있었다."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "mk-press-name",
+      "title": "지면에 남은 활자",
+      "hint": "지워 달라는 활자를 그냥 지우지 말고, 무엇이 남는지 보세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 44
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "이름 없는 조판공",
+      "description": "그 신문에는 당신 이름이 한 번도 나오지 않았다. 대신 당신이 남긴 활자가 사람들 입에 오래 남았다. 이름을 감춘 사람이 가장 오래 기억되는 법도 있다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 49,
+          "luck": 38
+        },
+        "items_all": [
+          "mk-notebook"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "경성에서 가장 정확한 활자",
+        "description": "당신이 조판한 지면은 틀린 글자가 없었다. 사람들은 그 신문을 믿고 읽었다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 51,
+            "wealth": 12
+          }
+        }
+      },
+      "normal": {
+        "title": "밤샘 조판공",
+        "description": "열흘 동안 인쇄기는 멈추지 않았다. 손끝은 검었고 지면은 깨끗했다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "찢긴 지면",
+        "description": "압수된 지면이 바닥에 흩어졌다. 활자는 다시 주워 담아야 했다.",
+        "condition": {}
+      }
+    }
+  }
+}

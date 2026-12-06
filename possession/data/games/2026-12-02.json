@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-02",
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T21:00:00+09:00",
+    "generator": "factory-v1",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1999년 PC통신 동호회, 열 번의 접속",
+    "meta_description": "모뎀 소리로 열리던 1999년 PC통신 동호회 운영자가 되어 보세요. 회선과 유료화, 명예훼손 앞에서 열 번의 선택.",
+    "keywords": [
+      "1999년 PC통신",
+      "동호회 운영자",
+      "모뎀 세대",
+      "시대 빙의",
+      "10턴 인생 시뮬레이션"
+    ],
+    "og_title": "1999년 PC통신 동호회, 열 번의 접속",
+    "og_description": "모뎀 소리로 열리던 1999년 PC통신 동호회 운영자가 되어 보세요. 회선과 유료화, 명예훼손 앞에서 열 번의 선택.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-02"
+  },
+  "sns_promo_post": {
+    "text": "모뎀 소리가 나면 세상이 한 줄씩 열렸다. 1999년 동호회 운영자의 열흘 #시대빙의 #10턴인생",
+    "hashtags": [
+      "#시대빙의",
+      "#10턴인생"
+    ]
+  },
+  "game_data": {
+    "era_title": "1999년, PC통신 동호회 운영자",
+    "era_hook": "모뎀 소리가 나면 세상이 한 줄씩 열렸다. 오늘은 내 게시판이 열린다.",
+    "era_intro": "1999년, 집집마다 전화선에 모뎀을 물리던 시절. 당신은 밤마다 켜지는 작은 동호회 게시판의 운영자다. 회선은 하나뿐이고, 글은 천천히 올라온다. 그래도 그 글을 기다리는 사람이 스무 명은 된다. 오늘 밤, 처음으로 게시판이 터질 것 같은 예감이 든다.",
+    "era_visual_style": "Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+    "visual_era": "contemporary",
+    "trending_keywords_used": [
+      "회선 독점",
+      "유료화 바람",
+      "온라인 명예훼손"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 40,
+      "luck": 50,
+      "reputation": 42
+    },
+    "game_over_reason": "회선이 끊겼다. 다음 접속은 아무도 하지 않았다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "밤 열한 시, 첫 접속음이 울린다. 오늘의 공지글을 올려야 한다.",
+        "visual_prompt": "1990s room with a CRT monitor, modem lights, telephone cable, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "contemporary",
+          "computer",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "자극적인 제목으로 조회수를 노린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "조회수가 순식간에 올라갔다. 댓글은 절반이 욕이었다."
+          },
+          {
+            "id": "1B",
+            "label": "짧아도 정확한 공지를 올린다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "조회수는 적었다. 대신 다음 날 정확한 질문이 올라왔다."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "통신망 업체가 게시판에 광고를 붙이면 돈을 주겠다고 한다.",
+        "visual_prompt": "two men at a table with a contract, CRT glow, evening, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "contract",
+          "office"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "광고를 받는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -4
+            },
+            "outcome_text": "게시판 위에 광고가 붙었다. 사람들은 처음엔 웃었다."
+          },
+          {
+            "id": "2B",
+            "label": "거절한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -8,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "게시판은 깨끗했다. 고지서는 그대로였다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "한 회원이 다른 회원의 실명을 올렸다. 삭제 요구가 들어온다.",
+        "visual_prompt": "screen full of text, two hands on a keyboard, dark room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "screen",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "삭제하고 조용히 넘긴다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": -3
+            },
+            "outcome_text": "글이 사라졌다. 쓴 사람은 다른 곳에서 계속했다."
+          },
+          {
+            "id": "3B",
+            "label": "전체 공지로 문제를 알린다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -6,
+              "luck": 0,
+              "reputation": 4
+            },
+            "outcome_text": "게시판이 시끄러웠다. 대신 규칙이 생겼다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "새벽 두 시, 회선이 느려진다. 잠깐 자리를 비울까.",
+        "visual_prompt": "dim room, monitor glowing, empty cup, telephone, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "room",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "그대로 밤을 새운다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "모든 글에 답했다. 아침에는 눈이 붓고 게시판은 깨끗했다."
+          },
+          {
+            "id": "4B",
+            "label": "잠깐 눕는다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -6,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "눈을 붙였다. 두 시간 뒤 게시판에 불만 글이 두 개 올라왔다."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "오래된 동호회 자료가 압축 파일로 발견되었다. 사람들이 찾는다.",
+        "visual_prompt": "old floppy disks and CD cases, CRT glow, desk, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "disk",
+          "find"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "유료로 공유한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "입금이 들어왔다. 무료로 기대했던 사람들이 조용히 나갔다."
+          },
+          {
+            "id": "5B",
+            "label": "무료로 풀어 놓는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "자료가 퍼졌다. 오늘 밤 접속자가 두 배가 되었다."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "모뎀 회선을 야간 전용으로 쓰겠다며 돈을 주는 사람이 왔다.",
+        "visual_prompt": "two people at a doorway, telephone cable, night street, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "doorway",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "허락한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 3,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "회선은 빨라졌다. 대신 내 접속 시간이 줄었다."
+          },
+          {
+            "id": "6B",
+            "label": "거절하고 시간을 지킨다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -9,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "느린 회선이었지만 약속은 지켜졌다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "오프라인 번개 모임 제안이 올라왔다. 절반은 나오자고, 절반은 무섭다고 한다.",
+        "visual_prompt": "crowded chat screen, names scrolling, then a cafe table, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "cafe",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "모임을 연다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "여덟 명이 나왔다. 어색했지만 다음 주에도 만났다."
+          },
+          {
+            "id": "7B",
+            "label": "온라인만 유지한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -4,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "게시판은 조용히 유지되었다. 대신 오프라인에서는 아무도 당신을 몰랐다."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "컴퓨터에서 연기가 난다. 하드디스크가 타고 있다.",
+        "visual_prompt": "CRT monitor with smoke, hand reaching for the power plug, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "fire",
+          "room"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "전원을 뽑고 데이터를 살린다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -11,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "하드는 살았다. 게시판은 그대로 남았다."
+          },
+          {
+            "id": "8B",
+            "label": "일단 글부터 백업한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -11,
+              "wealth": -9,
+              "luck": -2,
+              "reputation": 3
+            },
+            "outcome_text": "화상을 입었다. 글은 하나도 잃지 않았다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "전화요금 고지서가 왔다. 이번 달은 두 배다.",
+        "visual_prompt": "phone bill on a table, calculator, dim lamp, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "bill",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "게시판에 후원을 청한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "사람들이 조금씩 보냈다. 이름을 남긴 사람도, 남기지 않은 사람도 있었다."
+          },
+          {
+            "id": "9B",
+            "label": "유료 회원제로 바꾼다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -5
+            },
+            "outcome_text": "회원이 절반으로 줄었다. 고지서는 가벼워졌다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "새 천년이 다가온다. 게시판에 마지막 글을 남기자는 제안이 올라왔다.",
+        "visual_prompt": "screen with a countdown, many names in a list, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "countdown",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "긴 글을 남긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "글이 스무 개의 답글을 받았다. 새벽이 밝아 왔다."
+          },
+          {
+            "id": "10B",
+            "label": "다음 접속을 약속하고 끊는다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -3,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "접속이 끊기고 모뎀 소리가 멈췄다. 약속은 남았다."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "ct-board-name",
+      "title": "게시판의 마지막 글",
+      "hint": "조회수보다 남는 글을 남겨 보세요. 지우지 않으면 남습니다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 42
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "닉네임 뒤의 사람",
+      "description": "게시판은 사라졌다. 대신 그 게시판에서 만난 사람들이 십 년 뒤에도 서로의 이름을 기억했다. 당신의 닉네임은 한 번도 실명이 되지 않았지만, 모두가 그 사람을 알았다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 46,
+          "luck": 48
+        },
+        "items_all": [
+          "ct-receipt"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "가장 붐비는 게시판",
+        "description": "새벽에도 글이 올라왔다. 사람들은 그 게시판을 하나의 동네처럼 여겼다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 48,
+            "wealth": 8
+          }
+        }
+      },
+      "normal": {
+        "title": "새벽의 접속음",
+        "description": "회선은 느렸고 글은 짧았다. 그래도 열흘 동안 게시판은 살아 있었다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "끊긴 회선",
+        "description": "전화요금 고지서가 쌓이고 회선이 끊겼다. 게시판에는 마지막 글이 남았다.",
+        "condition": {}
+      }
+    }
+  }
+}

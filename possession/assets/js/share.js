@@ -102,10 +102,22 @@ export function drawResultCard(canvas, data) {
   ctx.lineTo(W - 96, 168);
   ctx.stroke();
 
-  // 엔딩 종류 + 희귀도
+  // 엔딩 종류 + 희귀도 (+ 야생 배지)
+  let kx = 96;
   ctx.fillStyle = MUTED;
   ctx.font = `500 24px ${SANS}`;
-  ctx.fillText(data.kindLabel || '엔딩', 96, 214);
+  ctx.fillText(data.kindLabel || '엔딩', kx, 214);
+  if (data.wild) {
+    ctx.font = `700 18px ${MONO}`;
+    const label = '야생';
+    const w = ctx.measureText(label).width + 24;
+    const x = kx + ctx.measureText(data.kindLabel || '엔딩').width + 18;
+    ctx.fillStyle = '#a4402c';
+    roundRect(ctx, x, 188, w, 34, 4);
+    ctx.fill();
+    ctx.fillStyle = '#f4f1ea';
+    ctx.fillText(label, x + 12, 212);
+  }
 
   if (data.grade) {
     const text = `${data.grade.label} · 상위 ${data.grade.pct}%`;
@@ -113,51 +125,70 @@ export function drawResultCard(canvas, data) {
     const w = ctx.measureText(text).width + 34;
     ctx.strokeStyle = data.grade.color || INK;
     ctx.lineWidth = 2;
-    roundRect(ctx, W - 200 - w, 188, w, 38, 19);
+    roundRect(ctx, W - 96 - w, 188, w, 38, 19);
     ctx.stroke();
     ctx.fillStyle = data.grade.color || INK;
     ctx.textAlign = 'right';
-    ctx.fillText(text, W - 200 - 17, 215);
+    ctx.fillText(text, W - 96 - 17, 215);
     ctx.textAlign = 'left';
   }
 
   // 시대
   ctx.fillStyle = INK;
-  ctx.font = `700 50px ${SERIF}`;
-  const eraLines = wrap(ctx, data.eraTitle, W - 200).slice(0, 2);
-  let y = 280;
+  ctx.font = `700 44px ${SERIF}`;
+  const eraLines = wrap(ctx, data.eraTitle, W - 220).slice(0, 2);
+  let y = 268;
   for (const line of eraLines) {
     ctx.fillText(line, 96, y);
-    y += 62;
+    y += 54;
   }
 
   // 엔딩 제목
-  y = 412;
+  y += 28;
   ctx.fillStyle = data.endingColor || INK;
-  ctx.font = `700 80px ${SERIF}`;
-  const endLines = wrap(ctx, data.endingTitle, W - 200).slice(0, 2);
+  ctx.font = `700 66px ${SERIF}`;
+  const endLines = wrap(ctx, data.endingTitle, W - 220).slice(0, 2);
   for (const line of endLines) {
     ctx.fillText(line, 96, y);
-    y += 92;
+    y += 74;
   }
 
-  // 설명
-  ctx.fillStyle = 'rgba(22,20,15,.68)';
-  ctx.font = `400 26px ${SANS}`;
-  const descLines = wrap(ctx, data.endingDesc, W - 210).slice(0, 3);
-  let dy = 566;
-  for (const line of descLines) {
-    ctx.fillText(line, 96, dy);
-    dy += 38;
+  // 한 줄 야사 평
+  if (data.epitaph) {
+    y += 12;
+    ctx.fillStyle = '#a4402c';
+    ctx.fillRect(96, y - 26, 4, 54);
+    ctx.fillStyle = 'rgba(22,20,15,.82)';
+    ctx.font = `400 25px ${SERIF}`;
+    const lines = wrap(ctx, `“${data.epitaph}”`, W - 240).slice(0, 2);
+    for (const line of lines) {
+      ctx.fillText(line, 116, y);
+      y += 32;
+    }
+  }
+
+  // 인생 유형
+  if (data.lifeType) {
+    y += 14;
+    ctx.font = `600 21px ${SANS}`;
+    const text = `인생 유형 · ${data.lifeType.name}`;
+    const w = ctx.measureText(text).width + 34;
+    ctx.strokeStyle = 'rgba(22,20,15,.34)';
+    ctx.lineWidth = 1.6;
+    roundRect(ctx, 96, y - 26, w, 38, 19);
+    ctx.stroke();
+    ctx.fillStyle = 'rgba(22,20,15,.8)';
+    ctx.fillText(text, 113, y);
+    y += 34;
   }
 
   // 수치
-  let sy = 700;
+  let sy = y + 46;
   const stats = data.stats || {};
   for (const key of ['health', 'wealth', 'luck', 'reputation']) {
     const v = Math.max(0, Math.min(100, Math.round(stats[key] ?? 0)));
     ctx.fillStyle = 'rgba(22,20,15,.6)';
-    ctx.font = `500 23px ${SANS}`;
+    ctx.font = `500 22px ${SANS}`;
     ctx.fillText(STAT_LABEL[key], 96, sy + 8);
 
     const barX = 196;
@@ -170,69 +201,95 @@ export function drawResultCard(canvas, data) {
     }
 
     ctx.fillStyle = INK;
-    ctx.font = `600 29px ${MONO}`;
+    ctx.font = `600 27px ${MONO}`;
     ctx.textAlign = 'right';
     ctx.fillText(String(v), W - 96, sy + 10);
     ctx.textAlign = 'left';
-    sy += 58;
+    sy += 42;
   }
 
-  // 운명(특성) · 소지품 · 업적
+  // 운명(특성) · 소지품
+  let py = sy + 12;
   const traits = (data.traits || []).map((t) => ({
     label: t.name,
     color: RARITY_COLOR[t.rarity] || 'rgba(22,20,15,.55)',
   }));
   if (traits.length) {
     ctx.fillStyle = 'rgba(22,20,15,.45)';
-    ctx.font = `600 18px ${SANS}`;
-    ctx.fillText('운명', 96, 930);
-    pills(ctx, traits, { x: 96, y: 942, maxX: W - 96, size: 19, rowH: 38 });
+    ctx.font = `600 17px ${SANS}`;
+    ctx.fillText('운명', 96, py);
+    pills(ctx, traits, { x: 160, y: py - 22, maxX: W - 96, size: 18, rowH: 36 });
+    py += 40;
   }
   const items = (data.items || []).map((it) => ({ label: it.name, color: '#8a6a24' }));
   if (items.length) {
-    pills(ctx, items, { x: 96, y: 988, maxX: W - 96, size: 19, rowH: 38 });
+    pills(ctx, items, { x: 96, y: py - 20, maxX: W - 96, size: 18, rowH: 36 });
+    py += 40;
   }
+
+  // 히든 업적
   if (data.achievement) {
     ctx.fillStyle = '#a4402c';
     ctx.font = `600 19px ${SANS}`;
-    ctx.fillText(`히든 업적 · ${data.achievement}`, 96, 1058);
+    ctx.fillText(`히든 업적 · ${data.achievement}`, 96, py + 4);
+    py += 30;
+  }
+
+  // 시대 한 줄 — 가운데 여백을 채운다
+  if (data.hook && py < 1000) {
+    const hookY = Math.min(1000, Math.max(py + 34, 880));
+    ctx.fillStyle = 'rgba(22,20,15,.42)';
+    ctx.font = `400 24px ${SERIF}`;
+    const hookLines = wrap(ctx, data.hook, W - 240).slice(0, 1);
+    ctx.fillText(hookLines[0] || '', 96, hookY);
   }
 
   // 선택 기록 (A/B 10개)
   if (Array.isArray(data.path) && data.path.length) {
-    const top = 1088;
+    const top = 1044;
     ctx.fillStyle = 'rgba(22,20,15,.5)';
-    ctx.font = `500 19px ${SANS}`;
-    ctx.fillText('선택의 기록', 96, top - 6);
+    ctx.font = `500 18px ${SANS}`;
+    ctx.fillText('선택의 기록', 96, top - 8);
     data.path.slice(0, 10).forEach((id, i) => {
       const key = String(id).slice(-1);
       const x = 96 + i * 84;
       ctx.strokeStyle = 'rgba(22,20,15,.35)';
       ctx.lineWidth = 1.5;
-      ctx.strokeRect(x, top, 62, 42);
+      ctx.strokeRect(x, top, 62, 38);
       ctx.fillStyle = 'rgba(22,20,15,.75)';
-      ctx.font = `600 22px ${MONO}`;
+      ctx.font = `600 21px ${MONO}`;
       ctx.textAlign = 'center';
-      ctx.fillText(key, x + 31, top + 29);
+      ctx.fillText(key, x + 31, top + 27);
       ctx.textAlign = 'left';
     });
   }
 
-  // 시대 한 줄
-  if (data.hook) {
-    ctx.fillStyle = 'rgba(22,20,15,.55)';
-    ctx.font = `400 24px ${SERIF}`;
-    const hookLines = wrap(ctx, data.hook, W - 220).slice(0, 1);
-    ctx.fillText(hookLines[0] || '', 96, 1186);
+  // 그날의 후일담 (NPC) — 아래쪽 고정 자리
+  if (Array.isArray(data.npc) && data.npc.length) {
+    ctx.fillStyle = 'rgba(22,20,15,.5)';
+    ctx.font = `600 17px ${SANS}`;
+    ctx.fillText('그날의 후일담', 96, 1162);
+    ctx.fillStyle = 'rgba(22,20,15,.72)';
+    ctx.font = `400 19px ${SANS}`;
+    const lines = wrap(ctx, data.npc.join(' '), W - 220).slice(0, 2);
+    let ny = 1186;
+    for (const line of lines) { ctx.fillText(line, 96, ny); ny += 24; }
   }
 
+  // 도감 수집률 + 칭호 (하단 고정)
   if (data.codex) {
-    ctx.fillStyle = 'rgba(22,20,15,.45)';
-    ctx.font = `400 19px ${MONO}`;
-    ctx.fillText(
-      `도감 — 특성 ${data.codex.traits}/${data.codex.traitsTotal} · 소지품 ${data.codex.items}/${data.codex.itemsTotal} · 엔딩 ${data.codex.endings}`,
-      96, 1220,
-    );
+    const c = data.codex;
+    const titleBit = c.title ? ` · ${c.title}` : '';
+    ctx.fillStyle = 'rgba(22,20,15,.55)';
+    ctx.font = `500 18px ${MONO}`;
+    ctx.fillText(`도감 ${c.pct}%${titleBit}`, 96, 1104);
+    ctx.textAlign = 'right';
+    ctx.fillText(`특성 ${c.traits}/${c.traitsTotal} · 소지품 ${c.items}/${c.itemsTotal} · 엔딩 ${c.endingKinds}/${c.endingKindsTotal}`, W - 96, 1104);
+    ctx.textAlign = 'left';
+    ctx.fillStyle = 'rgba(22,20,15,.12)';
+    ctx.fillRect(96, 1118, W - 192, 8);
+    ctx.fillStyle = c.pct >= 70 ? '#8a6a24' : '#3f6b60';
+    ctx.fillRect(96, 1118, Math.max(4, ((W - 192) * Math.min(100, c.pct)) / 100), 8);
   }
 
   // 하단
@@ -250,20 +307,6 @@ export function drawResultCard(canvas, data) {
   ctx.textAlign = 'right';
   ctx.fillText(`${data.turnLabel || ''}`, W - 96, 1298);
   ctx.textAlign = 'left';
-
-  // 도장
-  ctx.save();
-  ctx.translate(W - 148, 226);
-  ctx.rotate(-0.12);
-  ctx.strokeStyle = 'rgba(164,64,44,.75)';
-  ctx.lineWidth = 5;
-  ctx.strokeRect(-42, -42, 84, 84);
-  ctx.fillStyle = 'rgba(164,64,44,.85)';
-  ctx.font = `600 46px ${SERIF}`;
-  ctx.textAlign = 'center';
-  ctx.textBaseline = 'middle';
-  ctx.fillText('빙', 0, 2);
-  ctx.restore();
 }
 
 export function canvasToBlob(canvas) {

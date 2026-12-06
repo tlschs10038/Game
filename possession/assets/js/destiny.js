@@ -106,7 +106,26 @@ export const TRAITS = [
 
 const TRAIT_TOTAL = TRAITS.reduce((n, t) => n + t.weight, 0);
 
-export const traitOdds = (trait) => (trait?.weight || 0) / TRAIT_TOTAL;
+/* ------------------------------- 야생 모드 ------------------------------- */
+/**
+ * 야생(하드) 모드: 위기 손실이 커지고, 희귀·영웅·신화 특성이 두 배로 나온다.
+ * 게임 JSON 은 그대로 두고 클라이언트·시뮬레이터만 이 값을 함께 본다.
+ */
+export const WILD = { loss: 1.25, rareWeight: 2, commonScale: 0.718 };
+
+/**
+ * 야생 가중치: 희귀·영웅·신화는 두 배, 일반은 0.718배.
+ * 일반 합(780)×0.718 + 나머지(220)×2 = 1000 이 되어, 희귀 이상의 절대 확률이 정확히 두 배가 된다.
+ */
+export const wildWeight = (trait, wild = false) => {
+  const w = trait?.weight || 0;
+  if (!wild) return w;
+  return trait.rarity !== 'common' ? w * WILD.rareWeight : w * WILD.commonScale;
+};
+
+const traitTotalFor = (wild = false) => TRAITS.reduce((n, t) => n + wildWeight(t, wild), 0);
+
+export const traitOdds = (trait, { wild = false } = {}) => wildWeight(trait, wild) / traitTotalFor(wild);
 export const traitById = (id) => TRAITS.find((t) => t.id === id) || null;
 export const traitRarity = (trait) => RARITY[trait?.rarity] || RARITY.common;
 
@@ -116,6 +135,22 @@ export const traitRarity = (trait) => RARITY[trait?.rarity] || RARITY.common;
  * roll: 맞는 태그의 판정에서 +%p (+3) / final: 엔딩 수치 보정 / guard: 매 턴 손실 감소
  */
 export const ITEM_PACKS = {
+  ancient: [
+    { id: 'an-bronze', name: '청동 거울', kind: '소지품', tags: ['정직'], roll: 2, final: { reputation: 3 }, desc: '비추는 것은 얼굴이 아니라 흔적이라고 했다.' },
+    { id: 'an-wooden-tag', name: '목간', kind: '소지품', tags: ['순응'], roll: 1, guard: { wealth: 1 }, desc: '이름과 곡식을 함께 적어 둔 나무 조각.' },
+    { id: 'an-dagger', name: '청동 단검', kind: '소지품', tags: ['과감'], roll: 3, guard: { health: 1 }, desc: '날보다 손잡이가 반들반들하다.' },
+    { id: 'an-shaman', name: '마을 제관', kind: '인연', tags: ['의리'], roll: 2, final: { reputation: 4 }, desc: '풍년을 빌어 주던 사람이 사람을 먼저 기억한다.' },
+    { id: 'an-count-rope', name: '매듭 세는 줄', kind: '소지품', tags: ['계산'], final: { wealth: 3 }, desc: '곡식 섬을 매듭으로 세던 버릇.' },
+    { id: 'an-straw', name: '짚신 한 켤레', kind: '소지품', tags: ['안전'], guard: { health: 1 }, desc: '먼 길을 걷는 사람의 유일한 신발.' },
+  ],
+  goryeo: [
+    { id: 'gr-ledger', name: '세금 장부', kind: '소지품', tags: ['정직'], roll: 2, final: { reputation: 3 }, desc: '받은 것과 남긴 것이 같은 줄에 적혀 있다.' },
+    { id: 'gr-tally', name: '궁중 패', kind: '소지품', tags: ['순응'], roll: 1, guard: { wealth: 1 }, desc: '성문 하나가 열리는 작은 증표.' },
+    { id: 'gr-bow', name: '각궁', kind: '소지품', tags: ['과감'], roll: 3, guard: { health: 1 }, desc: '시위를 한 번 당기면 손끝이 기억한다.' },
+    { id: 'gr-merchant', name: '개경의 상단', kind: '인연', tags: ['의리'], roll: 2, final: { wealth: 4 }, desc: '값을 붙이지 않아도 정해지는 거래.' },
+    { id: 'gr-abacus', name: '주산', kind: '소지품', tags: ['계산'], final: { wealth: 3 }, desc: '솟을 세는 손이 가장 빠르다.' },
+    { id: 'gr-oilcoat', name: '유지 우비', kind: '소지품', tags: ['안전'], guard: { health: 1 }, desc: '기름 먹인 천은 비를 밀어낸다.' },
+  ],
   joseon: [
     { id: 'jo-ledger', name: '오래된 장부', kind: '소지품', tags: ['정직'], roll: 2, final: { reputation: 3 }, desc: '값과 이름을 적어 둔 장부. 잊지 않는다는 뜻이다.' },
     { id: 'jo-pass', name: '관아 통행패', kind: '소지품', tags: ['순응'], roll: 1, guard: { wealth: 1 }, desc: '길목마다 세를 묻지 않고 지나간다.' },
@@ -198,21 +233,21 @@ export function makeRng(seed) {
   };
 }
 
-function pickWeighted(list, rng) {
-  const total = list.reduce((n, t) => n + t.weight, 0);
+function pickWeighted(list, rng, wild = false) {
+  const total = list.reduce((n, t) => n + wildWeight(t, wild), 0);
   let r = rng() * total;
   for (const t of list) {
-    r -= t.weight;
+    r -= wildWeight(t, wild);
     if (r <= 0) return t;
   }
   return list[list.length - 1];
 }
 
-/** 두 특성을 중복 없이 뽑는다. */
-export function rollTraitPair(rng = Math.random) {
-  const first = pickWeighted(TRAITS, rng);
+/** 두 특성을 중복 없이 뽑는다. 야생 모드면 희귀 이상이 두 배 가중된다. */
+export function rollTraitPair(rng = Math.random, { wild = false } = {}) {
+  const first = pickWeighted(TRAITS, rng, wild);
   const rest = TRAITS.filter((t) => t.id !== first.id);
-  return [first, pickWeighted(rest, rng)];
+  return [first, pickWeighted(rest, rng, wild)];
 }
 
 /* ------------------------------- 특성 집계 ------------------------------- */
@@ -340,10 +375,11 @@ const dominant = (change) => {
 const pickFrom = (list, seed) => list[Math.floor(hash01(seed) * list.length) % list.length];
 
 /** 판정 등급별 수치 변화. guard(특성·소지품)는 손실만 줄이며 한 턴에 최대 2까지다. */
-export function statChangeFor(choice, tier, { traits = [], items = [] } = {}) {
+export function statChangeFor(choice, tier, { traits = [], items = [], wild = false } = {}) {
   const base = choice?.stat_change || {};
   const up = tier === 'great' ? 1.6 : tier === 'fail' ? 0.4 : 1;
   const down = tier === 'great' ? 0.5 : tier === 'fail' ? 1.3 : 1;
+  const lossScale = wild ? WILD.loss : 1;
   const tb = traitBundle(traits);
   const guard = {};
   for (const k of STAT_KEYS) {
@@ -352,7 +388,7 @@ export function statChangeFor(choice, tier, { traits = [], items = [] } = {}) {
   const out = {};
   for (const k of STAT_KEYS) {
     const v = base[k] || 0;
-    let next = v > 0 ? Math.round(v * up) : -Math.round(-v * down);
+    let next = v > 0 ? Math.round(v * up) : -Math.round(-v * down * lossScale);
     if (next < 0) next = Math.min(0, next + (guard[k] || 0));
     out[k] = next;
   }
@@ -457,7 +493,7 @@ export const ENDING_BONUS = { hidden: 48, legendary: 30, normal: 12, bad: 0 };
  * 오늘 시대의 가능한 인생(선택 조합)을 기대값으로 훑어
  * 살아난 경로들의 '희귀도 점수' 분포를 만든다. 특성·소지품이 경로에 반영된다.
  */
-export function scoreTable(gameData, traits = [], { max = 200000 } = {}) {
+export function scoreTable(gameData, traits = [], { max = 200000, wild = false } = {}) {
   const events = [...(gameData?.events || [])].sort((a, b) => a.turn - b.turn);
   if (!events.length) return null;
   const rad = events.map((e) => e.choices.length);
@@ -481,7 +517,7 @@ export function scoreTable(gameData, traits = [], { max = 200000 } = {}) {
     let dead = false;
     for (let t = 0; t < events.length; t++) {
       const ch = events[t].choices[digits[t]];
-      const change = outcomeChange(ch, { stats, traits, items });
+      const change = outcomeChange(ch, { stats, traits, items, wild });
       stats = applyChange(stats, change);
       for (const tag of ch.tags || []) tags[tag] = (tags[tag] || 0) + 1;
       const got = acquireItemFor(ch, { era: gameData.visual_era, owned: items });

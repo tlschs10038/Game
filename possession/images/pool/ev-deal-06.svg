@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="어둠 속 두 사람과 등불">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3b3a30"/><stop offset="0.55" stop-color="#776f59"/><stop offset="1" stop-color="#a89b7a"/>
+</linearGradient>
+<linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#a89b7a" stop-opacity="0"/><stop offset="0.5" stop-color="#a89b7a" stop-opacity="0.85"/><stop offset="1" stop-color="#a89b7a" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#25241e"/><stop offset="1" stop-color="#161612"/>
+</linearGradient>
+<linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e7c07a" stop-opacity="0.55"/><stop offset="1" stop-color="#e7c07a" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#eccd95" stop-opacity="0.5"/><stop offset="1" stop-color="#eccd95" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2"><stop offset="0" stop-color="#e7c07a" stop-opacity="0.45"/><stop offset="1" stop-color="#e7c07a" stop-opacity="0"/></radialGradient>
+<style>
+@keyframes sb-fall { from { transform: translateY(-120px); } to { transform: translateY(800px); } }
+@keyframes sb-flick { 0%,100% { opacity: .45; } 50% { opacity: .9; } }
+@keyframes sb-twinkle { 0%,100% { opacity: .12; } 50% { opacity: .85; } }
+@keyframes sb-drift { 0% { transform: translate(0,0); } 100% { transform: translate(70px,-26px); } }
+@keyframes sb-rise { 0% { transform: translateY(10px); opacity: .3; } 100% { transform: translateY(-130px); opacity: 0; } }
+@keyframes sb-sway { 0%,100% { transform: rotate(-1.4deg); } 50% { transform: rotate(1.4deg); } }
+@keyframes sb-shimmer { 0%,100% { opacity: .25; } 50% { opacity: .55; } }
+.rain-line { animation: sb-fall 1.9s linear infinite; }
+.flick-dot { animation: sb-flick 2.6s ease-in-out infinite; }
+.star-dot { animation: sb-twinkle 3.4s ease-in-out infinite; }
+.dust-dot { animation: sb-drift 9s ease-in-out infinite alternate; }
+.steam-puff { animation: sb-rise 4.2s ease-out infinite; }
+.sway { animation: sb-sway 5.5s ease-in-out infinite; transform-origin: 880px 210px; }
+.shimmer { animation: sb-shimmer 3s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .rain-line, .flick-dot, .star-dot, .dust-dot, .steam-puff, .sway, .shimmer { animation: none !important; } }
+</style>
+<radialGradient id="vignette" cx="0.5" cy="0.45" r="0.78">
+<stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/>
+</radialGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="1200" height="675" fill="#1b1a16"/><line x1="0" y1="0" x2="1200" y2="-6" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="38" x2="1200" y2="32" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="76" x2="1200" y2="70" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="114" x2="1200" y2="108" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="152" x2="1200" y2="146" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="190" x2="1200" y2="184" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="228" x2="1200" y2="222" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="266" x2="1200" y2="260" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="304" x2="1200" y2="298" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="342" x2="1200" y2="336" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="380" x2="1200" y2="374" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="418" x2="1200" y2="412" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="456" x2="1200" y2="450" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="494" x2="1200" y2="488" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="532" x2="1200" y2="526" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="570" x2="1200" y2="564" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="608" x2="1200" y2="602" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><line x1="0" y1="646" x2="1200" y2="640" stroke="rgba(168,155,122,0.1)" stroke-width="1"/><ellipse cx="600" cy="330" rx="340" ry="310" fill="url(#glow)"/><line x1="600" y1="0" x2="600" y2="236" stroke="#12120e" stroke-width="4"/><rect x="540" y="236" width="120" height="160" rx="24" fill="#efd4a5"/><rect x="560" y="252" width="80" height="128" rx="14" fill="#f4e3c3"/><line x1="600" y1="236" x2="600" y2="396" stroke="rgba(168,155,122,0.3)" stroke-width="2"/><line x1="540" y1="316" x2="660" y2="316" stroke="rgba(168,155,122,0.28)" stroke-width="2"/><rect x="588" y="396" width="24" height="12" fill="#14130f"/><ellipse cx="600" cy="556" rx="180" ry="30" fill="rgba(28,27,22,0.5)"/><ellipse cx="600" cy="520" rx="430" ry="180" fill="url(#glow2)" opacity="0.3"/><rect x="0" y="0" width="1200" height="675" fill="url(#vignette)"/>
+<circle class="flick-dot" cx="229.1" cy="393.1" r="100.9" fill="url(#glow2)" opacity="0.3" style="animation-delay:2.57s"/><circle class="flick-dot" cx="993.2" cy="437.7" r="83.2" fill="url(#glow2)" opacity="0.3" style="animation-delay:1.12s"/><circle class="flick-dot" cx="256.1" cy="487.2" r="113.5" fill="url(#glow2)" opacity="0.3" style="animation-delay:1.18s"/><circle class="flick-dot" cx="722.5" cy="504.2" r="67.8" fill="url(#glow2)" opacity="0.3" style="animation-delay:1.09s"/>
+<rect width="1200" height="675" filter="url(#grain)" opacity="0.045"/>
+</svg>

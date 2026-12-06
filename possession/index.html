@@ -57,6 +57,7 @@
     <nav class="nav" aria-label="주요 메뉴">
       <a href="archive.html">지난 인생</a>
       <a href="about.html">소개</a>
+      <button class="sound" id="btn-narr" type="button" aria-pressed="false" aria-label="한국어 나레이션 켜기/끄기">나레이션 꺼짐</button>
       <button class="sound" id="btn-sound" type="button" aria-pressed="true" aria-label="효과음 켜기/끄기">소리 켜짐</button>
     </nav>
   </div>
@@ -82,6 +83,25 @@
 
     <div class="start-stats" id="start-stats"></div>
 
+    <!-- 도감 수집률 · 칭호 -->
+    <section class="codexprog" id="codex-progress" aria-label="운명 도감 수집률">
+      <div class="codexprog__head">
+        <span class="codexprog__title" id="codex-title-badge" hidden></span>
+        <span class="codexprog__label">운명 도감</span>
+        <span class="codexprog__pct" id="codex-pct">0%</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="codex-bar-wrap">
+        <i id="codex-bar" style="width:0%"></i>
+      </div>
+      <p class="tiny" id="codex-progress-note"></p>
+    </section>
+
+    <!-- 일반 / 야생 모드 -->
+    <div class="modes" role="group" aria-label="모드 선택">
+      <button class="modes__btn is-on" id="btn-mode-normal" type="button" aria-pressed="true">일반</button>
+      <button class="modes__btn" id="btn-mode-wild" type="button" aria-pressed="false">야생 <i>리스크↑ · 희귀↑</i></button>
+    </div>
+
     <!-- 초기 운명(특성 2개) -->
     <section class="destiny" aria-labelledby="destiny-title">
       <div class="destiny__head">
@@ -95,6 +115,8 @@
       </div>
       <p class="tiny" id="codex-note"></p>
     </section>
+
+    <p class="charm" id="arcade-note" hidden></p>
 
     <div class="actions actions--start">
       <button class="btn btn--primary" id="btn-start" type="button">시작하기</button>
@@ -138,6 +160,18 @@
         <p>시작 화면에서 운명을 다시 뽑거나, 엔딩 화면에서 '운명 새로 뽑기'를 누르면 됩니다. 같은 운명으로 다시 하려면 '다시 하기'를 누릅니다.</p>
       </details>
       <details class="faq">
+        <summary>야생 모드는 무엇이 다른가요?</summary>
+        <p>시작 화면에서 고를 수 있는 하드 모드입니다. 위기 선택의 손실이 조금 커지고, 희귀·영웅·신화 등급의 초기 운명이 두 배 확률로 나옵니다. 결과 카드와 엔딩에 [야생] 표시가 붙고, 희귀도도 야생 판들 사이에서 비교됩니다.</p>
+      </details>
+      <details class="faq">
+        <summary>나레이션은 어떻게 켜나요?</summary>
+        <p>상단의 '나레이션' 버튼을 누르면 브라우저에 내장된 한국어 음성이 상황문·선택 결과·엔딩을 읽어 줍니다. 음성을 지원하지 않는 브라우저에서는 버튼이 '나레이션 불가'로 표시되고 게임은 그대로 진행됩니다.</p>
+      </details>
+      <details class="faq">
+        <summary>도감 수집률과 칭호는 무엇인가요?</summary>
+        <p>모은 특성·소지품·엔딩 종류를 합쳐 수집률을 계산합니다. 15%·40%·70%·100%마다 '견습 기록자', '운명 수집가', '시대의 목격자', '전생의 지배자' 칭호가 붙고, 시작 화면과 결과 카드에 함께 표시됩니다. ???로 잠긴 칸을 누르면 어떻게 얻는지 힌트가 열립니다.</p>
+      </details>
+      <details class="faq">
         <summary>도감은 어디에 저장되나요?</summary>
         <p>모은 특성·소지품·엔딩은 이 브라우저의 저장 공간에만 남습니다. 서버로 보내지 않고, 로그인도 필요 없습니다. 브라우저 기록을 지우면 함께 사라집니다.</p>
       </details>
@@ -173,6 +207,7 @@
     <div class="choices" id="choices"></div>
 
     <div class="outcome" id="outcome" hidden>
+      <p class="synergy" id="synergy-note" hidden></p>
       <div class="roll" id="roll" hidden aria-live="polite">
         <span class="roll__face" aria-hidden="true"><span class="roll__num" id="roll-num">—</span></span>
         <span class="roll__meta">
@@ -184,6 +219,20 @@
       <p class="item-note" id="item-note" hidden></p>
       <div class="deltas" id="deltas"></div>
       <button class="btn btn--primary" id="btn-next" type="button" disabled>다음</button>
+    </div>
+  </section>
+
+  <!-- 길에서 만난 사람 (4~7턴 사이 한 번) -->
+  <section id="screen-npc" class="screen npc" aria-labelledby="npc-name" hidden>
+    <p class="eyebrow">길에서 만난 사람 · <span id="npc-turn"></span></p>
+    <h2 class="npc__name" id="npc-name"></h2>
+    <p class="npc__role" id="npc-role"></p>
+    <p class="event__situation" id="npc-situation"></p>
+    <div class="choices" id="npc-choices"></div>
+    <div class="outcome" id="npc-outcome" hidden>
+      <p class="outcome__text" id="npc-outcome-text"></p>
+      <div class="deltas" id="npc-deltas"></div>
+      <button class="btn btn--primary" id="btn-npc-next" type="button">계속</button>
     </div>
   </section>
 
@@ -200,6 +249,10 @@
     <p class="grade" id="end-grade" hidden></p>
     <h2 class="ending__title" id="end-title"></h2>
     <p class="ending__desc" id="end-desc"></p>
+    <p class="epitaph" id="end-epitaph"></p>
+    <p class="lifetype" id="end-type" hidden></p>
+    <p class="wildtag" id="end-wild" hidden>야생 모드</p>
+    <div class="milestone-pop" id="end-milestone" hidden></div>
 
     <figure class="scene">
       <img id="end-img" alt="" width="1200" height="675" decoding="async">
@@ -207,8 +260,18 @@
 
     <div class="end-stats" id="end-stats"></div>
     <div class="end-destiny" id="end-destiny"></div>
-    <p class="tiny" id="end-codex"></p>
+    <div class="codexprog codexprog--end" id="end-codex">
+      <div class="codexprog__head">
+        <span class="codexprog__title" id="end-codex-title" hidden></span>
+        <span class="codexprog__label">운명 도감</span>
+        <span class="codexprog__pct" id="end-codex-pct">0%</span>
+      </div>
+      <div class="bar"><i id="end-codex-bar" style="width:0%"></i></div>
+      <p class="tiny" id="end-codex-note"></p>
+    </div>
+    <p class="npc-epilogue" id="end-npc" hidden></p>
     <div class="ach" id="end-ach"></div>
+    <div class="particles" id="particles" aria-hidden="true"></div>
 
     <div class="card-wrap">
       <canvas id="card" width="1080" height="1350" aria-label="결과 카드 미리보기"></canvas>
@@ -218,6 +281,9 @@
       <button class="btn btn--sm" id="btn-download" type="button">카드 저장</button>
       <button class="btn btn--sm btn--primary" id="btn-share" type="button">공유하기</button>
       <button class="btn btn--sm" id="btn-copy" type="button">문구 복사</button>
+    </div>
+    <div class="actions actions--challenge">
+      <button class="btn btn--sm btn--challenge" id="btn-challenge" type="button">친구에게 도전장 보내기</button>
     </div>
     <div class="actions">
       <button class="btn btn--ghost" id="btn-retry" type="button">다시 하기</button>

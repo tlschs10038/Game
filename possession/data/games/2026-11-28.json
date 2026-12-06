@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-11-28",
+    "date": "2026-11-28",
+    "generated_at": "2026-11-28T21:00:00+09:00",
+    "generator": "factory-v1",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "고려 개경 시전 상인, 열 번의 값",
+    "meta_description": "고려 개경 시전에서 값을 다투는 상인이 되어 보세요. 송 상인과 세금, 담합 앞에서 열 번의 선택이 마지막 장부를 정합니다.",
+    "keywords": [
+      "고려 개경",
+      "시전 상인",
+      "송 상인",
+      "시대 빙의",
+      "10턴 인생 시뮬레이션"
+    ],
+    "og_title": "고려 개경 시전 상인, 열 번의 값",
+    "og_description": "고려 개경 시전에서 값을 다투는 상인이 되어 보세요. 송 상인과 세금, 담합 앞에서 열 번의 선택이 마지막 장부를 정합니다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-11-28"
+  },
+  "sns_promo_post": {
+    "text": "개경 시전의 값은 하루에 세 번 바뀐다. 오늘의 고려 상인 #시대빙의 #10턴인생",
+    "hashtags": [
+      "#시대빙의",
+      "#10턴인생"
+    ]
+  },
+  "game_data": {
+    "era_title": "고려 개경, 시전의 값",
+    "era_hook": "송 상인의 배가 들어오면 먼저 값을 아는 사람이 이긴다.",
+    "era_intro": "개경의 시전은 하루에도 값이 세 번 바뀐다. 송에서 온 배가 들어오면 은과 비단이 풀리고, 값은 그 배의 돛을 보고 먼저 움직이는 사람이 가져간다. 당신은 시전 한 칸을 세로 얻은 상인이다. 오늘 아침, 부두에서 나팔이 울렸다. 배가 들어왔고, 모두가 당신의 얼굴을 본다.",
+    "era_visual_style": "Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+    "visual_era": "goryeo",
+    "trending_keywords_used": [
+      "값 폭등",
+      "세금 인상",
+      "상단 담합"
+    ],
+    "starting_stats": {
+      "health": 50,
+      "wealth": 42,
+      "luck": 50,
+      "reputation": 40
+    },
+    "game_over_reason": "장부는 남았지만 값을 물을 사람이 없었다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "부두에서 나팔이 울린다. 송의 배가 들어왔고, 시전 상인들이 한꺼번에 달려간다.",
+        "visual_prompt": "harbor with wooden pier, merchant ships, crates, morning fog, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "goryeo",
+          "harbor",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "가장 먼저 달려가 값을 잡는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": 0
+            },
+            "outcome_text": "첫 상자를 반값에 잡았다. 뒤따라온 상인들의 눈이 매서웠다."
+          },
+          {
+            "id": "1B",
+            "label": "다른 상인과 함께 값을 정한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": 3
+            },
+            "outcome_text": "값은 조금 낮았지만 아무도 뒤통수를 치지 않았다."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "비단 도매상이 오늘 밤 안으로 전량을 사 가면 값을 깎아 주겠다고 한다.",
+        "visual_prompt": "warehouse interior, stacked silk bolts, lantern light, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "silk",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "전량을 사들인다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 6,
+              "luck": -6,
+              "reputation": 1
+            },
+            "outcome_text": "창고가 가득 찼다. 값이 오르면 크게 벌고, 내리면 크게 잃는다."
+          },
+          {
+            "id": "2B",
+            "label": "절반만 사고 나머지는 남에게 넘긴다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "위험을 반으로 나눴다. 다른 상인이 고마워했다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "관청이 이번 달 세를 두 배로 올렸다. 이유는 적혀 있지 않다.",
+        "visual_prompt": "government office gate, official notices, crowd of merchants, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "office",
+          "notice"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "세를 그대로 낸다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -12,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "주머니가 얇아졌다. 대신 이름은 명단에서 지워지지 않았다."
+          },
+          {
+            "id": "3B",
+            "label": "상인들과 함께 항의한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -9,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "서리가 문을 닫았다. 대신 시전 사람들이 당신을 앞에 세웠다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "밤, 등불 아래 장부를 정리한다. 숫자가 맞지 않는 줄이 하나 있다.",
+        "visual_prompt": "night interior, ledger and abacus, oil lamp, wooden shelves, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "ledger",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "장부를 맞추느라 밤을 새운다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "새벽에야 숫자가 맞았다. 손해 한 줄을 찾아냈다."
+          },
+          {
+            "id": "4B",
+            "label": "장부를 덮고 잔다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "숫자는 내일도 거기 있었다. 몸은 회복되었다."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "송 상자의 밑에서 은괴 하나가 더 나왔다. 장부에는 없다.",
+        "visual_prompt": "open wooden crate, silver ingot, spilled fabric, dim warehouse, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "silver",
+          "windfall"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "조용히 챙긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 7,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "은괴는 주머니로 들어갔다. 장부는 아무것도 모른다."
+          },
+          {
+            "id": "5B",
+            "label": "송 상인에게 돌려준다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "송 상인은 한자를 섞어 고맙다고 했다. 다음 배에서 당신 몫이 먼저 내렸다."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "관청 서리가 장부 한 장을 내밀며 세금을 줄여 주겠다고 한다. 대신 이름 하나를 지우자고.",
+        "visual_prompt": "clerk in a corridor, folded ledger paper, shadowed stone wall, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "clerk",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "이름을 지운다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": -7
+            },
+            "outcome_text": "세금이 줄었다. 지워진 이름의 주인은 끝까지 몰랐다."
+          },
+          {
+            "id": "6B",
+            "label": "장부를 되돌려 준다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -8,
+              "luck": 0,
+              "reputation": 4
+            },
+            "outcome_text": "서리는 입을 다물었다. 시전 사람들이 그 이야기를 오래 했다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "시전 상인들이 값을 맞추자고 모였다. 참여하지 않으면 값으로 공격받는다.",
+        "visual_prompt": "gathering of merchants in a wooden hall, raised hands, lanterns, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "meeting",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "담합에 참여한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 4,
+              "luck": 0,
+              "reputation": -3
+            },
+            "outcome_text": "값이 고정되었다. 손님들은 값을 물을 때마다 한숨을 쉬었다."
+          },
+          {
+            "id": "7B",
+            "label": "혼자 값을 낮춰 판다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": -4,
+              "reputation": 2
+            },
+            "outcome_text": "손님이 몰렸다. 상인들은 당신 이름을 조용히 적어 두었다."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "성 밖에 도적 떼가 나타났다. 시전 사람들이 밤새 문을 지킨다.",
+        "visual_prompt": "city gate at night, torches, armed silhouettes, stone wall, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "gate",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "문을 지키는 데 나선다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "밤새 창을 들었다. 도적은 물러났고, 다음 날 모두가 이름을 불렀다."
+          },
+          {
+            "id": "8B",
+            "label": "창고를 지키러 간다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "내 물건은 지켰다. 성문 쪽 이야기는 남의 일이 되었다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "흉년이라 곡물값이 폭등했다. 시전에는 곡식을 사려는 사람이 줄을 섰다.",
+        "visual_prompt": "empty grain stalls, long line of people, thin sacks, grey sky, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "grain",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "값을 더 올린다",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 6,
+              "luck": -2,
+              "reputation": -9
+            },
+            "outcome_text": "줄은 더 길어졌다. 누군가는 빚을 내서 샀다."
+          },
+          {
+            "id": "9B",
+            "label": "값을 낮춰 조금씩 나눈다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "창고가 비었다. 대신 시전에서 가장 따뜻한 이름이 되었다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "왕의 사신이 시전 상인을 불러 새 화폐를 받으라고 한다. 값은 정해져 있다.",
+        "visual_prompt": "palace courtyard, official envoy, bronze coins on a tray, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "palace",
+          "envoy"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "받아들인다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "새 화폐가 장부에 들어왔다. 익숙해지는 데 시간이 걸릴 뿐이었다."
+          },
+          {
+            "id": "10B",
+            "label": "값을 다시 흥정한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 1
+            },
+            "outcome_text": "사신은 웃으며 값을 조금 올렸다. 대신 이름을 기억해 두었다."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "gr-ledger-name",
+      "title": "장부의 마지막 줄",
+      "hint": "세금 장부를 고치지 말고, 사람을 먼저 세어 보세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 36
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "값을 모르는 상인",
+      "description": "개경에서 값을 모르는 상인은 바보라 불린다. 그런데 이상하게, 그 바보에게만 사람이 먼저 물건을 맡겼다. 장부에 적히지 않은 신용이 개경에서 가장 비싼 값이 되었다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 42,
+          "luck": 44
+        },
+        "items_all": [
+          "gr-ledger"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "시전을 움직인 이름",
+        "description": "당신이 값을 부르면 시전이 따라 움직였다. 송 상인도, 서리도 당신의 이름을 먼저 확인했다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 45,
+            "wealth": 27
+          }
+        }
+      },
+      "normal": {
+        "title": "한 칸의 상인",
+        "description": "시전 한 칸, 장부 한 권. 크게 벌지 않았지만 값을 속이지도 않았다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 31
+          }
+        }
+      },
+      "bad": {
+        "title": "빈 시전",
+        "description": "값을 쫓다 사람을 잃었다. 시전 한 칸이 비었고, 문에는 자물쇠가 걸렸다.",
+        "condition": {}
+      }
+    }
+  }
+}

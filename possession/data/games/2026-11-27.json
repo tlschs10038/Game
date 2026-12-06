@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-11-27",
+    "date": "2026-11-27",
+    "generated_at": "2026-11-27T21:00:00+09:00",
+    "generator": "factory-v1",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "삼국 시대 철 장수, 열 번의 흥정",
+    "meta_description": "낙랑 길에서 철을 지고 걷는 장수가 되어 보세요. 철값과 세금, 전염병 앞에서 열 번의 선택이 마지막 등짐을 정합니다.",
+    "keywords": [
+      "삼국 시대",
+      "철 장수",
+      "낙랑 길",
+      "시대 빙의",
+      "10턴 인생 시뮬레이션"
+    ],
+    "og_title": "삼국 시대 철 장수, 열 번의 흥정",
+    "og_description": "낙랑 길에서 철을 지고 걷는 장수가 되어 보세요. 철값과 세금, 전염병 앞에서 열 번의 선택이 마지막 등짐을 정합니다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-11-27"
+  },
+  "sns_promo_post": {
+    "text": "쇠 한 덩이에 목숨이 오가던 삼국 시대, 철 장수의 열흘 #시대빙의 #10턴인생",
+    "hashtags": [
+      "#시대빙의",
+      "#10턴인생"
+    ]
+  },
+  "game_data": {
+    "era_title": "삼국 시대, 낙랑 길의 철 장수",
+    "era_hook": "쇠 한 덩이에 사람 목숨이 오갔다. 오늘은 내 몫을 지키는 날.",
+    "era_intro": "삼국이 국경을 맞대고 서로의 곡식과 쇠를 탐하던 시기. 낙랑으로 통하는 길목마다 세를 걷는 자들이 생겼다. 당신은 등에 철 덩이를 지고 장과 장을 잇는 장수다. 쇠는 값이 세고, 값이 센 물건은 사람을 바꾼다. 오늘 새벽, 첫 장터에서 누군가 당신의 철을 값으로 부르고 있다.",
+    "era_visual_style": "ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+    "visual_era": "ancient",
+    "trending_keywords_used": [
+      "철값 폭등",
+      "길목 세금",
+      "마을 이주"
+    ],
+    "starting_stats": {
+      "health": 52,
+      "wealth": 40,
+      "luck": 48,
+      "reputation": 42
+    },
+    "game_over_reason": "철은 남았지만 지고 갈 어깨가 없었다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "새벽 장터. 등짐의 철이 아직 차갑다. 첫 손님이 값을 묻고, 뒤에서 다른 상인이 눈치를 본다.",
+        "visual_prompt": "sunrise over a thatched village market, iron ingots on a wooden frame, few silhouettes, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "ancient",
+          "market",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "값을 낮게 불러 빨리 판다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 4,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "반나절 만에 절반이 나갔다. 손은 가벼워졌고 이름은 조금 가벼워졌다."
+          },
+          {
+            "id": "1B",
+            "label": "값을 지키고 기다린다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "아무도 사 가지 않았다. 대신 값을 함부로 부르지 않는 사람으로 기억되었다."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "마을 대장장이가 철을 먼저 가져가고 곡식으로 갚겠다고 한다. 그의 화덕은 이미 식어 있다.",
+        "visual_prompt": "blacksmith kneeling by a cold forge, iron ingot in hand, wooden fence, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "forge",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "외상으로 넘긴다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 6,
+              "luck": -6,
+              "reputation": 1
+            },
+            "outcome_text": "대장장이는 철을 안고 달려갔다. 갚겠다는 말은 바람에 남았다."
+          },
+          {
+            "id": "2B",
+            "label": "곡식과 곧바로 맞바꾼다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "곡식 자루가 등짐에 올랐다. 대장장이는 웃지 않았지만 손해는 없었다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "이웃 마을에 열병이 돌았다. 길이 막히고, 약초를 가진 사람만 길을 지날 수 있다.",
+        "visual_prompt": "blocked dirt road between villages, cloth banners, smoke in the distance, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "road",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "약초를 값 비싸게 판다",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 8,
+              "luck": -4,
+              "reputation": -10
+            },
+            "outcome_text": "값을 치른 사람만 길을 건넜다. 뒤에서 손가락질이 따라왔다."
+          },
+          {
+            "id": "3B",
+            "label": "약초를 나눠 주고 함께 지난다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -7,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "밤새 아이들의 이마를 식혔다. 다음 날 길이 열렸다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "국경 고갯길, 해가 진다. 객줏집은 값이 두 배이고, 바위 그늘은 무료다.",
+        "visual_prompt": "mountain pass at dusk, stone shelter, cold wind lines, distant lamp, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "pass",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "값을 치르고 객줏집에서 잔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -8,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "따뜻한 방에서 잤다. 다음 날 걸음이 가벼웠다."
+          },
+          {
+            "id": "4B",
+            "label": "바위 그늘에서 노숙한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "이불은 없었지만 등짐은 그대로였다. 별이 유난히 많았다."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "버려진 폐광에서 놋덩이를 찾았다. 아무도 보지 않았다.",
+        "visual_prompt": "abandoned mine entrance, scattered bronze pieces, dust beam of light, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "mine",
+          "bronze"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "몰래 가져다 판다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": -4
+            },
+            "outcome_text": "놋은 값이 나갔다. 광산 주인의 이름이 뒤늦게 떠올랐다."
+          },
+          {
+            "id": "5B",
+            "label": "마을에 알리고 나눈다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "마을 사람들이 함께 캤다. 당신 몫은 적었고, 이름은 커졌다."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "촌주가 세를 면제해 주겠다며 장부에서 이름 하나를 지우라고 한다. 지울 이름은 이웃이다.",
+        "visual_prompt": "village chief holding a wooden ledger, night interior, oil lamp, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "ledger",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "이름을 지워 준다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": -6
+            },
+            "outcome_text": "세금 고지서에서 이름이 사라졌다. 이웃은 끝까지 이유를 몰랐다."
+          },
+          {
+            "id": "6B",
+            "label": "장부를 그대로 둔다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -7,
+              "luck": 0,
+              "reputation": 4
+            },
+            "outcome_text": "촌주는 혀를 찼다. 다음 날 장터에서 사람들이 먼저 인사했다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "국경에 사신단이 들어온다. 철값이 하루 만에 오른다.",
+        "visual_prompt": "crowded market street, banners, cart frames, distant palanquin, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "market",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "지금 전부 판다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 5,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "값이 가장 높을 때 손을 털었다. 욕심은 없었다."
+          },
+          {
+            "id": "7B",
+            "label": "내일 값을 기다린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": -4,
+              "reputation": 1
+            },
+            "outcome_text": "다음 날 값은 더 올랐다. 대신 사신단이 길을 닫았다."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "길목에서 도둑 셋이 등짐을 노리고 따라온다. 해가 지고 있다.",
+        "visual_prompt": "narrow mountain trail, three silhouettes behind, long shadows, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "trail",
+          "threat"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "맞서 싸운다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": 3
+            },
+            "outcome_text": "철 덩이 하나를 잃고 이마를 다쳤다. 대신 등을 보이지 않았다."
+          },
+          {
+            "id": "8B",
+            "label": "절반을 내주고 간다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -11,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "도둑들은 만족했다. 남은 절반으로 다음 장을 열었다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "흉년이 들었다. 마을 창고가 비고, 곡식 값이 하늘을 본다.",
+        "visual_prompt": "dry field, empty grain sacks, thin livestock, grey sky, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "field",
+          "famine"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "곡식을 사재기한다",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 6,
+              "luck": -2,
+              "reputation": -8
+            },
+            "outcome_text": "창고를 채웠다. 마을 사람들이 창고 앞을 지나며 인사를 하지 않았다."
+          },
+          {
+            "id": "9B",
+            "label": "이웃과 나눈다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -9,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "한 끼를 나눴다. 그 겨울, 아무도 굶어 죽지 않았다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "새 촌주가 철 장수를 관에 붙여 세를 걷게 하겠다고 한다.",
+        "visual_prompt": "village gate, crowd of villagers, official banner, morning light, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "gate",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "관에 붙는다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "세를 걷는 사람이 되었다. 길이 편해졌고, 시선이 달라졌다."
+          },
+          {
+            "id": "10B",
+            "label": "장사를 계속한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "등짐을 다시 졌다. 길은 여전히 길었다."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "an-bronze-mirror",
+      "title": "거울에 남은 얼굴",
+      "hint": "값보다 사람을 먼저 고르고, 장부에 이름을 지우지 마세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 32
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "쇠보다 오래 남은 이름",
+      "description": "값을 낮추지 않아도 사람이 찾아왔고, 세를 면제받지 않아도 길이 열렸다. 마을 사람들이 당신 이름을 장부가 아니라 노래로 기억한다. 쇠는 녹슬어도 그 노래는 녹슬지 않는다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 39,
+          "luck": 43
+        },
+        "items_all": [
+          "an-bronze"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "철을 나눈 이름",
+        "description": "마을의 대장간과 장터가 모두 당신의 철을 기다린다. 값을 부르는 사람이 아니라 값을 지키는 사람으로 남았다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 41,
+            "wealth": 30
+          }
+        }
+      },
+      "normal": {
+        "title": "등짐 하나, 제 몫의 하루",
+        "description": "크게 벌지도 잃지도 않았다. 쇠는 무거웠고 밥은 맛있었다. 그것으로 충분한 열흘이었다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 27
+          }
+        }
+      },
+      "bad": {
+        "title": "녹슨 쇠",
+        "description": "값을 쫓다 길을 잃었다. 남은 철은 녹슬었고, 물어볼 사람도 남지 않았다.",
+        "condition": {}
+      }
+    }
+  }
+}

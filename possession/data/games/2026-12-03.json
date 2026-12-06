@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-03",
+    "date": "2026-12-03",
+    "generated_at": "2026-12-03T21:00:00+09:00",
+    "generator": "factory-v1",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "2026 첫 자취 인턴, 열 번의 월급",
+    "meta_description": "6평 자취방에서 첫 월급을 기다리는 인턴이 되어 보세요. 무급 야근과 전세 사기, 배달값 앞에서 열 번의 선택.",
+    "keywords": [
+      "2026 자취",
+      "인턴",
+      "월세 생활",
+      "시대 빙의",
+      "10턴 인생 시뮬레이션"
+    ],
+    "og_title": "2026 첫 자취 인턴, 열 번의 월급",
+    "og_description": "6평 자취방에서 첫 월급을 기다리는 인턴이 되어 보세요. 무급 야근과 전세 사기, 배달값 앞에서 열 번의 선택.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-03"
+  },
+  "sns_promo_post": {
+    "text": "월급은 열흘 뒤, 보증금은 어제. 2026 인턴의 열흘 #시대빙의 #10턴인생",
+    "hashtags": [
+      "#시대빙의",
+      "#10턴인생"
+    ]
+  },
+  "game_data": {
+    "era_title": "2026년, 첫 자취를 시작한 인턴",
+    "era_hook": "월급은 열흘 뒤, 보증금은 어제. 오늘은 냉장고를 사야 한다.",
+    "era_intro": "스물넷, 첫 자취방 6평. 보증금을 빼고 나면 통장에 43만 원이 남았다. 회사에서는 인턴 첫 주, 집에서는 아직 이불이 바닥에 있다. 사람들은 이 시기를 성장이라고 부르지만, 당사자에게는 매일이 예산 회의다.",
+    "era_visual_style": "Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+    "visual_era": "contemporary",
+    "trending_keywords_used": [
+      "전세 사기",
+      "배달값 인상",
+      "무급 야근"
+    ],
+    "starting_stats": {
+      "health": 50,
+      "wealth": 36,
+      "luck": 48,
+      "reputation": 42
+    },
+    "game_over_reason": "통장 잔고가 0이 되었다. 자취방 열쇠도 함께 반납했다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "이사 첫날. 짐은 세 상자, 이불은 아직 바닥에 있다. 근처 마트에서 뭘 살까.",
+        "visual_prompt": "small studio apartment with moving boxes, bare floor, evening window, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "contemporary",
+          "room",
+          "move"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "가장 싼 것만 산다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "몸이 조금 아팠다. 통장은 조금 두꺼워졌다."
+          },
+          {
+            "id": "1B",
+            "label": "좋은 이불을 산다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -9,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "첫날 밤은 따뜻했다. 대신 라면을 세 번 먹었다."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "중고 거래에서 냉장고를 반값에 사기로 했다. 판매자가 택배비를 따로 달라고 한다.",
+        "visual_prompt": "secondhand fridge on a handcart, phone in hand, street, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "deal",
+          "street"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "택배비를 주고 산다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "냉장고가 들어왔다. 문은 조금 안 닫혔다."
+          },
+          {
+            "id": "2B",
+            "label": "직접 옮긴다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -2,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "허리를 삐끗했다. 냉장고는 완벽했다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "인턴 첫 주, 팀장이 무급 야근을 당연하게 요구한다.",
+        "visual_prompt": "office desk at night, empty chairs, laptop glow, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "그대로 남는다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "새벽 두 시에 퇴근했다. 팀장은 다음 날 아무 말도 하지 않았다."
+          },
+          {
+            "id": "3B",
+            "label": "다음 날 정중히 물어본다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -5,
+              "luck": 1,
+              "reputation": 3
+            },
+            "outcome_text": "팀장은 잠깐 멈췄다. 그날부터 야근은 반으로 줄었다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "주말, 아무 약속이 없다. 이불을 빨래할까, 하루를 눕힐까.",
+        "visual_prompt": "studio room with sunlight, laundry basket, quiet afternoon, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "home",
+          "rest"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "집안일을 다 끝낸다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "방이 깨끗해졌다. 저녁에 혼자 웃었다."
+          },
+          {
+            "id": "4B",
+            "label": "하루를 통째로 눕는다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -5,
+              "luck": 1,
+              "reputation": 0
+            },
+            "outcome_text": "휴대폰만 봤다. 월요일이 조금 덜 무서웠다."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "팀 회식에서 사장이 \"인턴 중에 네가 제일 낫다\"고 크게 말했다.",
+        "visual_prompt": "team dinner table, raised glasses, warm light, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "dinner",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "그 자리에서 더 어필한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "눈에 띄었다. 다음 날 일이 두 배가 되었다."
+          },
+          {
+            "id": "5B",
+            "label": "조용히 고맙다고 한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "과하지 않았다. 팀 동료들이 편하게 말을 걸었다."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "친구가 전세 사기를 당하기 직전이라며 보증금 확인을 도와 달라고 한다.",
+        "visual_prompt": "two people with documents at a cafe table, phone lit, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "cafe",
+          "papers"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "계약서를 함께 본다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -7,
+              "luck": 1,
+              "reputation": 4
+            },
+            "outcome_text": "등기부에 문제가 있었다. 친구는 계약을 멈췄다."
+          },
+          {
+            "id": "6B",
+            "label": "잘 모른다고 한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": -3
+            },
+            "outcome_text": "친구는 혼자 계약했다. 석 달 뒤 연락이 끊겼다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "동료들이 배달 음식을 시키자고 한다. 한 명당 값이 적지 않다.",
+        "visual_prompt": "office desks with food app on screen, lunchtime, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "lunch"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "같이 시킨다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -9,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "식탁이 시끄러웠다. 오후가 견딜 만했다."
+          },
+          {
+            "id": "7B",
+            "label": "도시락을 꺼낸다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "통장은 지켰다. 대신 대화에서 빠졌다."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "월말 카드값과 관리비가 겹쳤다. 잔고가 4만 원 남았다.",
+        "visual_prompt": "phone banking screen, calculator, dim room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "bill",
+          "money"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "부모님께 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": -1
+            },
+            "outcome_text": "전화 너머로 한숨이 들렸다. 입금은 다음 날 아침이었다."
+          },
+          {
+            "id": "8B",
+            "label": "친구에게 빌린다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": 0
+            },
+            "outcome_text": "친구는 바로 보냈다. 갚는 날까지 마음이 무거웠다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "인턴 평가 주간. 발표 자료를 동료가 대신 내겠다고 한다.",
+        "visual_prompt": "presentation screen, two laptops, meeting room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "맡긴다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": -2
+            },
+            "outcome_text": "발표는 매끄러웠다. 질문은 동료가 받았다."
+          },
+          {
+            "id": "9B",
+            "label": "내가 발표한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -3,
+              "luck": -3,
+              "reputation": 4
+            },
+            "outcome_text": "목소리가 떨렸다. 대신 질문에 내 말로 답했다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "월급날. 통장에 첫 월급이 찍히고, 방 주인이 관리비를 올리겠다고 한다.",
+        "visual_prompt": "bank app on phone, small room, morning light, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "room",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "이사 갈 곳을 알아본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "새 방은 조금 넓었다. 이삿날이 열흘 뒤로 잡혔다."
+          },
+          {
+            "id": "10B",
+            "label": "협상해서 남는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "주인은 5만 원만 올리겠다고 했다. 6평은 그대로 남았다."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "ct-intern-name",
+      "title": "첫 월급날의 이름",
+      "hint": "도움을 청하고, 약속한 날짜를 지켜 보세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 46
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "6평의 어른",
+      "description": "통장은 두껍지 않았고 집은 좁았다. 그런데 그 방에 들어오면 모두가 한숨을 놓았다. 당신은 그 6평으로 사람을 쉬게 하는 법을 배웠다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 50,
+          "luck": 49
+        },
+        "items_all": [
+          "ct-receipt"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "6평에서 시작한 이름",
+        "description": "정규직 제안이 왔고 방은 그대로였다. 사람들은 당신을 그 방에서 먼저 떠올렸다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 51,
+            "wealth": 6
+          }
+        }
+      },
+      "normal": {
+        "title": "첫 자취의 열흘",
+        "description": "냉장고는 중고였고 밥은 직접 했다. 월급은 들어왔고 방은 아직 6평이다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 44
+          }
+        }
+      },
+      "bad": {
+        "title": "반납한 열쇠",
+        "description": "짐을 싸서 나왔다. 가장 아쉬운 것은 냉장고가 아니라 그 방의 조용함이었다.",
+        "condition": {}
+      }
+    }
+  }
+}

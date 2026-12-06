@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-05",
+    "date": "2026-12-05",
+    "generated_at": "2026-12-05T21:00:00+09:00",
+    "generator": "factory-v1",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "폐허 왕국 마지막 기사, 열 번의 맹세",
+    "meta_description": "무너진 왕국의 마지막 기사가 되어 보세요. 왕위 공백과 약탈단, 서약 앞에서 열 번의 선택이 마지막 이름을 정합니다.",
+    "keywords": [
+      "폐허 왕국",
+      "마지막 기사",
+      "서약",
+      "시대 빙의",
+      "10턴 인생 시뮬레이션"
+    ],
+    "og_title": "폐허 왕국 마지막 기사, 열 번의 맹세",
+    "og_description": "무너진 왕국의 마지막 기사가 되어 보세요. 왕위 공백과 약탈단, 서약 앞에서 열 번의 선택이 마지막 이름을 정합니다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-05"
+  },
+  "sns_promo_post": {
+    "text": "왕은 없고 맹세만 남았다. 폐허 왕국 마지막 기사의 열흘 #시대빙의 #10턴인생",
+    "hashtags": [
+      "#시대빙의",
+      "#10턴인생"
+    ]
+  },
+  "game_data": {
+    "era_title": "폐허 왕국, 이름을 잃은 기사",
+    "era_hook": "왕은 없고 맹세만 남았다. 오늘은 그 맹세를 지킬 사람을 고른다.",
+    "era_intro": "왕국은 무너졌지만 기사단의 맹세는 아직 문서에 남아 있다. 성벽은 반쯤 무너졌고, 남은 사람들은 이름 대신 서로의 자리를 부른다. 당신은 마지막 기사다. 오늘 아침, 폐허 성문 앞에 세 사람이 서 있다. 각자 다른 것을 청한다.",
+    "era_visual_style": "ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+    "visual_era": "fantasy",
+    "trending_keywords_used": [
+      "왕위 공백",
+      "곡식 부족",
+      "약탈단 출몰"
+    ],
+    "starting_stats": {
+      "health": 52,
+      "wealth": 38,
+      "luck": 50,
+      "reputation": 44
+    },
+    "game_over_reason": "성문이 무너졌고, 맹세를 들을 사람이 남지 않았다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "폐허 성문 앞, 세 사람이 각자 다른 것을 청한다. 먼저 누구를 볼까.",
+        "visual_prompt": "ruined castle gate, three figures waiting, grey morning, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "fantasy",
+          "gate",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "곡식을 달라는 농부를 먼저 본다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -7,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "곡식 자루 하나를 내주었다. 성문 안쪽에서 박수가 나왔다."
+          },
+          {
+            "id": "1B",
+            "label": "값을 제시하는 상인을 먼저 본다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "거래가 먼저 끝났다. 농부는 뒤에서 기다렸다."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "떠돌이 상단이 곡식을 주겠다며 성문 통행권을 요구한다.",
+        "visual_prompt": "merchant caravan at a broken wall, covered carts, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "caravan",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "통행권을 준다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": 0
+            },
+            "outcome_text": "곡식이 들어왔다. 성문에는 낯선 깃발이 걸렸다."
+          },
+          {
+            "id": "2B",
+            "label": "값을 정해 곡식만 받는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "상단은 값을 받고 곡식을 내렸다. 문은 그대로였다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "약탈단이 성벽 아래에 불을 피운다. 밤새 지켜야 한다.",
+        "visual_prompt": "raiders camped below a broken wall, fires, night, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "wall",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "성문을 닫고 버틴다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -5,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "문은 버텼다. 성 안의 사람들은 잠을 못 잤다."
+          },
+          {
+            "id": "3B",
+            "label": "나가서 정면으로 막는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -3,
+              "luck": -3,
+              "reputation": 4
+            },
+            "outcome_text": "칼이 부러졌다. 약탈단은 물러났다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "성 안의 낡은 예배당. 촛불 하나와 남은 빵 반 개.",
+        "visual_prompt": "chapel interior with candle, broken pews, cold light, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "chapel",
+          "rest"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "빵을 나눠 먹는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -7,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "아이들이 먼저 먹었다. 촛불이 오래 탔다."
+          },
+          {
+            "id": "4B",
+            "label": "혼자 먹고 잔다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "배는 불렀다. 예배당은 조용했다."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "무너진 탑에서 왕관 조각을 찾았다. 값이 나갈 만하다.",
+        "visual_prompt": "collapsed tower, glinting crown fragment, dust, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "tower",
+          "crown"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "팔아서 성을 고친다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 6,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "성벽 한 칸이 다시 섰다. 왕관은 사라졌다."
+          },
+          {
+            "id": "5B",
+            "label": "사람들에게 보여 준다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "사람들이 모여들었다. 왕국이 아직 있다고 믿는 얼굴이었다."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "남은 귀족이 당신을 왕으로 세우겠다며 서약서에 서명하라고 한다.",
+        "visual_prompt": "noble with a scroll and seal, candlelit hall, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "hall",
+          "scroll"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "서명한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": 1
+            },
+            "outcome_text": "왕관은 무거웠다. 귀족들이 먼저 절을 했다."
+          },
+          {
+            "id": "6B",
+            "label": "서약서를 되돌린다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -9,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "귀족은 얼굴이 굳었다. 대신 성 안 사람들이 고개를 들었다."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "성 안에 피난민이 몰려온다. 자리가 없고 곡식도 없다.",
+        "visual_prompt": "crowd at the gate, bundles, children, dusk, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "gate",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "받아들인다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -11,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "자리를 나눴다. 저녁 곡식이 모자랐다."
+          },
+          {
+            "id": "7B",
+            "label": "문을 반쯤 닫는다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -5
+            },
+            "outcome_text": "문이 반쯤 닫혔다. 밖에서 밤새 울음이 들렸다."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "성벽이 무너진다. 아래에 아이들이 있다.",
+        "visual_prompt": "collapsing stone wall, dust, children running, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "wall",
+          "danger"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "뛰어들어 끌어낸다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": 5
+            },
+            "outcome_text": "아이 셋을 끌어냈다. 등이 찢어졌다."
+          },
+          {
+            "id": "8B",
+            "label": "안전한 곳으로 물러난다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -4,
+              "luck": -2,
+              "reputation": -6
+            },
+            "outcome_text": "성벽은 무너졌다. 먼지가 하루 종일 가라앉지 않았다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "곡식 창고가 비었다. 남은 것은 씨앗뿐이다.",
+        "visual_prompt": "empty granary, seed sacks, cold light, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "granary",
+          "famine"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "씨앗을 먹는다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -3,
+              "luck": -2,
+              "reputation": -4
+            },
+            "outcome_text": "오늘은 배불렀다. 다음 봄이 사라졌다."
+          },
+          {
+            "id": "9B",
+            "label": "씨앗을 남기고 하루를 굶는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -11,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "배가 고팠다. 대신 창고에 봄이 남았다."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "새벽, 성문 앞에 사람들이 모인다. 왕관도 왕도 없지만 문은 서 있다.",
+        "visual_prompt": "gate at dawn, people gathered, repaired stone wall, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "gate",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "문을 활짝 연다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "사람들이 들어왔다. 성 안이 처음으로 붐볐다."
+          },
+          {
+            "id": "10B",
+            "label": "문을 지키고 이름을 확인한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "문은 안전했다. 사람들은 줄을 서서 기다렸다."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "fa-oath-name",
+      "title": "서약서의 서명",
+      "hint": "맹세를 쉽게 바꾸지 말고, 성문 앞 사람을 먼저 보세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 47
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "이름 없는 왕의 기사",
+      "description": "왕관은 아무에게도 가지 않았다. 대신 폐허에 사람이 돌아왔다. 그들은 당신을 왕이라 부르지 않았지만, 당신이 세운 성문 앞에서만 고개를 숙였다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 50,
+          "luck": 44
+        },
+        "items_all": [
+          "fa-oath"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "폐허에 남은 맹세",
+        "description": "왕국은 돌아오지 않았지만 성문은 다시 섰다. 사람들은 당신 이름을 기사단 문서에 다시 적었다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 51,
+            "wealth": 11
+          }
+        }
+      },
+      "normal": {
+        "title": "마지막 기사의 하루",
+        "description": "성문은 반쯤 섰고 곡식은 조금 남았다. 맹세는 지켜졌고 이름은 아직 있다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 43
+          }
+        }
+      },
+      "bad": {
+        "title": "부서진 서약",
+        "description": "맹세는 찢어졌고 성문은 무너졌다. 폐허 위에 까마귀만 남았다.",
+        "condition": {}
+      }
+    }
+  }
+}

@@ -1162,6 +1162,842 @@
       ],
       "preset": "storm",
       "seed": 150
+    },
+    {
+      "id": "era-ancient-01",
+      "file": "era-ancient-01.svg",
+      "category": "era",
+      "group": "ancient",
+      "tags": [
+        "ancient",
+        "temple",
+        "mist",
+        "mountain"
+      ],
+      "alt_ko": "새벽 안개 위로 산허리의 절과 탑이 보이는 풍경",
+      "prompt": "Dawn mist over a hillside temple and stone pagoda, thatched village roofs below, low mountain ridge, muted ochre palette, wide shot, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "temple-hills",
+      "seed": 901
+    },
+    {
+      "id": "era-ancient-02",
+      "file": "era-ancient-02.svg",
+      "category": "era",
+      "group": "ancient",
+      "tags": [
+        "ancient",
+        "temple",
+        "dusk",
+        "ridge"
+      ],
+      "alt_ko": "해 질 무렵 탑 그림자가 길게 누운 산허리",
+      "prompt": "Dusk light on a stone pagoda, long shadows across a hillside path, distant ridge, warm ochre and grey, flat vector illustration",
+      "palette": [
+        "#2c2a24",
+        "#8d7f63",
+        "#15140f",
+        "#f0cf8e"
+      ],
+      "preset": "temple-hills",
+      "seed": 902
+    },
+    {
+      "id": "era-ancient-03",
+      "file": "era-ancient-03.svg",
+      "category": "era",
+      "group": "ancient",
+      "tags": [
+        "ancient",
+        "market",
+        "stalls",
+        "crowd"
+      ],
+      "alt_ko": "짚으로 만든 좌판이 늘어선 옛 장터",
+      "prompt": "Ancient market lane with straw awnings and wooden stalls, iron ingots and grain sacks, sparse crowd, dusty light, flat vector illustration",
+      "palette": [
+        "#4a4436",
+        "#c0b28d",
+        "#232019",
+        "#e3b877"
+      ],
+      "preset": "market-street",
+      "seed": 903
+    },
+    {
+      "id": "era-ancient-04",
+      "file": "era-ancient-04.svg",
+      "category": "era",
+      "group": "ancient",
+      "tags": [
+        "ancient",
+        "field",
+        "harvest",
+        "path"
+      ],
+      "alt_ko": "이삭이 여문 들판과 흙길",
+      "prompt": "Ripened grain field crossed by a dirt path, low stone markers, dry wind, warm muted palette, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "field",
+      "seed": 904
+    },
+    {
+      "id": "era-ancient-05",
+      "file": "era-ancient-05.svg",
+      "category": "era",
+      "group": "ancient",
+      "tags": [
+        "ancient",
+        "tomb",
+        "stones",
+        "grass"
+      ],
+      "alt_ko": "풀에 덮인 고분과 돌무지",
+      "prompt": "Grass covered burial mound with scattered stones and a broken stone marker, overcast sky, muted earth tones, flat vector illustration",
+      "palette": [
+        "#2c2a24",
+        "#8d7f63",
+        "#15140f",
+        "#f0cf8e"
+      ],
+      "preset": "ruins-arch",
+      "seed": 905
+    },
+    {
+      "id": "era-ancient-06",
+      "file": "era-ancient-06.svg",
+      "category": "era",
+      "group": "ancient",
+      "tags": [
+        "ancient",
+        "harbor",
+        "boat",
+        "river"
+      ],
+      "alt_ko": "나루터에 매인 통나무 배",
+      "prompt": "Simple log boats moored at a river landing, wooden posts, low reeds, grey water, cold morning light, flat vector illustration",
+      "palette": [
+        "#4a4436",
+        "#c0b28d",
+        "#232019",
+        "#e3b877"
+      ],
+      "preset": "harbor",
+      "seed": 906
+    },
+    {
+      "id": "era-goryeo-01",
+      "file": "era-goryeo-01.svg",
+      "category": "era",
+      "group": "goryeo",
+      "tags": [
+        "goryeo",
+        "gate",
+        "wall",
+        "dawn"
+      ],
+      "alt_ko": "새벽 안개에 잠긴 개경 성문",
+      "prompt": "Goryeo era city gate in morning fog, crenellated wall, tiled roofs behind, torch glow, celadon palette, flat vector illustration",
+      "palette": [
+        "#243a3a",
+        "#9ab0a4",
+        "#111c1c",
+        "#f0cd92"
+      ],
+      "preset": "goryeo-gate",
+      "seed": 907
+    },
+    {
+      "id": "era-goryeo-02",
+      "file": "era-goryeo-02.svg",
+      "category": "era",
+      "group": "goryeo",
+      "tags": [
+        "goryeo",
+        "gate",
+        "night",
+        "torch"
+      ],
+      "alt_ko": "횃불이 흔들리는 밤의 성문",
+      "prompt": "Night view of a stone city gate with torches, deep shadows, tiled roofs, cold celadon sky, flat vector illustration",
+      "palette": [
+        "#1b2c34",
+        "#7f9a96",
+        "#0b1216",
+        "#e8c483"
+      ],
+      "preset": "goryeo-gate",
+      "seed": 908
+    },
+    {
+      "id": "era-goryeo-03",
+      "file": "era-goryeo-03.svg",
+      "category": "era",
+      "group": "goryeo",
+      "tags": [
+        "goryeo",
+        "market",
+        "silk",
+        "stalls"
+      ],
+      "alt_ko": "비단과 은을 파는 시전 거리",
+      "prompt": "Goryeo market street with silk bolts and silver trays, wooden stall frames, merchants in silhouette, warm lantern light, flat vector illustration",
+      "palette": [
+        "#3a3a2c",
+        "#b3ac8c",
+        "#1a1a13",
+        "#f2d5a0"
+      ],
+      "preset": "market-street",
+      "seed": 909
+    },
+    {
+      "id": "era-goryeo-04",
+      "file": "era-goryeo-04.svg",
+      "category": "era",
+      "group": "goryeo",
+      "tags": [
+        "goryeo",
+        "roofs",
+        "dawn",
+        "mist"
+      ],
+      "alt_ko": "개경의 기와지붕이 안개에 잠긴 새벽",
+      "prompt": "Tiled roofs of a Goryeo city in dawn mist, low hills behind, faint smoke, celadon and grey palette, flat vector illustration",
+      "palette": [
+        "#243a3a",
+        "#9ab0a4",
+        "#111c1c",
+        "#f0cd92"
+      ],
+      "preset": "hanok-dawn",
+      "seed": 910
+    },
+    {
+      "id": "era-goryeo-05",
+      "file": "era-goryeo-05.svg",
+      "category": "era",
+      "group": "goryeo",
+      "tags": [
+        "goryeo",
+        "harbor",
+        "ship",
+        "fog"
+      ],
+      "alt_ko": "송에서 온 배가 들어온 부두",
+      "prompt": "Wooden pier with a foreign merchant ship, stacked crates, morning fog, muted blue grey, flat vector illustration",
+      "palette": [
+        "#1b2c34",
+        "#7f9a96",
+        "#0b1216",
+        "#e8c483"
+      ],
+      "preset": "harbor",
+      "seed": 911
+    },
+    {
+      "id": "era-goryeo-06",
+      "file": "era-goryeo-06.svg",
+      "category": "era",
+      "group": "goryeo",
+      "tags": [
+        "goryeo",
+        "field",
+        "famine",
+        "grey"
+      ],
+      "alt_ko": "흉년의 들판과 빈 곡식 자루",
+      "prompt": "Dry field with empty grain sacks and thin livestock, grey sky, muted dust tones, flat vector illustration",
+      "palette": [
+        "#3a3a2c",
+        "#b3ac8c",
+        "#1a1a13",
+        "#f2d5a0"
+      ],
+      "preset": "field",
+      "seed": 912
+    },
+    {
+      "id": "era-joseon-05",
+      "file": "era-joseon-05.svg",
+      "category": "era",
+      "group": "joseon",
+      "tags": [
+        "joseon",
+        "alley",
+        "shop",
+        "lantern"
+      ],
+      "alt_ko": "한양 서촌 골목의 작은 필방",
+      "prompt": "Narrow Joseon alley with a small stationery shop, hanging brushes, paper lantern, ink wash palette, flat vector illustration",
+      "palette": [
+        "#2b3a45",
+        "#9aa294",
+        "#171d1c",
+        "#e8c98d"
+      ],
+      "preset": "market-street",
+      "seed": 913
+    },
+    {
+      "id": "era-joseon-06",
+      "file": "era-joseon-06.svg",
+      "category": "era",
+      "group": "joseon",
+      "tags": [
+        "joseon",
+        "roofs",
+        "hills",
+        "morning"
+      ],
+      "alt_ko": "필방 너머로 보이는 한양의 기와지붕",
+      "prompt": "Tiled roofs of Hanseong behind a shop sign, morning haze, distant hills, warm paper tones, flat vector illustration",
+      "palette": [
+        "#38403a",
+        "#abae9b",
+        "#1b1f1a",
+        "#eecb90"
+      ],
+      "preset": "hanok-dawn",
+      "seed": 914
+    },
+    {
+      "id": "era-modern_korea-05",
+      "file": "era-modern_korea-05.svg",
+      "category": "era",
+      "group": "modern_korea",
+      "tags": [
+        "modern_korea",
+        "press",
+        "type",
+        "interior"
+      ],
+      "alt_ko": "활자 케이스와 인쇄기가 놓인 경성 인쇄소",
+      "prompt": "1930s printing workshop interior, metal type cases, hand press, single hanging bulb, sepia palette, flat vector illustration",
+      "palette": [
+        "#4a3b2c",
+        "#b7a183",
+        "#1d1712",
+        "#f0bb72"
+      ],
+      "preset": "type-workshop",
+      "seed": 915
+    },
+    {
+      "id": "era-modern_korea-06",
+      "file": "era-modern_korea-06.svg",
+      "category": "era",
+      "group": "modern_korea",
+      "tags": [
+        "modern_korea",
+        "factory",
+        "night",
+        "machines"
+      ],
+      "alt_ko": "형광등 아래 돌아가는 야간 공장 라인",
+      "prompt": "1970s factory floor at night, fluorescent lamps, machine row, conveyor line, faded olive palette, flat vector illustration",
+      "palette": [
+        "#332f28",
+        "#8f8574",
+        "#151310",
+        "#e9b070"
+      ],
+      "preset": "factory-night",
+      "seed": 916
+    },
+    {
+      "id": "era-contemporary-05",
+      "file": "era-contemporary-05.svg",
+      "category": "era",
+      "group": "contemporary",
+      "tags": [
+        "contemporary",
+        "computer",
+        "night",
+        "desk"
+      ],
+      "alt_ko": "모뎀과 CRT 모니터가 놓인 1999년의 방",
+      "prompt": "1990s room with a CRT monitor, keyboard, telephone and modem lights, dim night light, muted teal palette, flat vector illustration",
+      "palette": [
+        "#16202a",
+        "#3d5a63",
+        "#080d11",
+        "#f2c98a"
+      ],
+      "preset": "pc-room",
+      "seed": 917
+    },
+    {
+      "id": "era-contemporary-06",
+      "file": "era-contemporary-06.svg",
+      "category": "era",
+      "group": "contemporary",
+      "tags": [
+        "contemporary",
+        "room",
+        "window",
+        "boxes"
+      ],
+      "alt_ko": "이삿짐 상자가 놓인 6평 원룸",
+      "prompt": "Small studio apartment with moving boxes, floor bedding, window light, narrow desk lamp, muted palette, flat vector illustration",
+      "palette": [
+        "#1b1e24",
+        "#4a5158",
+        "#0a0c0f",
+        "#e8b878"
+      ],
+      "preset": "studio-room",
+      "seed": 918
+    },
+    {
+      "id": "era-sci_future-05",
+      "file": "era-sci_future-05.svg",
+      "category": "era",
+      "group": "sci_future",
+      "tags": [
+        "sci_future",
+        "station",
+        "window",
+        "cargo"
+      ],
+      "alt_ko": "창밖으로 지구가 보이는 궤도 정거장",
+      "prompt": "Orbital station dock with a wide window, earth below, cargo crates, neon strip lights, cold cyan palette, flat vector illustration",
+      "palette": [
+        "#0d2330",
+        "#2f6b7a",
+        "#040d12",
+        "#8fe3e0"
+      ],
+      "preset": "orbital-dock",
+      "seed": 919
+    },
+    {
+      "id": "era-sci_future-06",
+      "file": "era-sci_future-06.svg",
+      "category": "era",
+      "group": "sci_future",
+      "tags": [
+        "sci_future",
+        "server",
+        "neon",
+        "corridor"
+      ],
+      "alt_ko": "푸른 표시등이 늘어선 서버 복도",
+      "prompt": "Data corridor lined with server racks, blue indicator lights, reflective floor, cold palette, flat vector illustration",
+      "palette": [
+        "#111a2a",
+        "#3f5f7a",
+        "#060a12",
+        "#b7d8f0"
+      ],
+      "preset": "server-room",
+      "seed": 920
+    },
+    {
+      "id": "era-fantasy-05",
+      "file": "era-fantasy-05.svg",
+      "category": "era",
+      "group": "fantasy",
+      "tags": [
+        "fantasy",
+        "gate",
+        "ruins",
+        "banner"
+      ],
+      "alt_ko": "깃발만 남은 폐허 왕국의 성문",
+      "prompt": "Ruined fantasy gate with torn banners, broken stone arches, mist, twilight palette, flat vector illustration",
+      "palette": [
+        "#3b3f36",
+        "#9a9d86",
+        "#171913",
+        "#d8bb84"
+      ],
+      "preset": "ruined-gate",
+      "seed": 921
+    },
+    {
+      "id": "era-fantasy-06",
+      "file": "era-fantasy-06.svg",
+      "category": "era",
+      "group": "fantasy",
+      "tags": [
+        "fantasy",
+        "arch",
+        "rubble",
+        "ruins"
+      ],
+      "alt_ko": "무너진 아치와 돌무더기",
+      "prompt": "Collapsed stone arch surrounded by rubble and dry vines, cold fog, muted green palette, flat vector illustration",
+      "palette": [
+        "#2a2f33",
+        "#707d78",
+        "#0e1112",
+        "#a9d8bb"
+      ],
+      "preset": "ruins-arch",
+      "seed": 922
+    },
+    {
+      "id": "ev-windfall-05",
+      "file": "ev-windfall-05.svg",
+      "category": "event",
+      "group": "windfall",
+      "tags": [
+        "windfall",
+        "coins",
+        "gold",
+        "closeup"
+      ],
+      "alt_ko": "천 위로 쏟아진 은화 더미",
+      "prompt": "Pile of plain silver coins on dark cloth, hard side light, deep shadow, macro composition, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "coins",
+      "seed": 923
+    },
+    {
+      "id": "ev-windfall-06",
+      "file": "ev-windfall-06.svg",
+      "category": "event",
+      "group": "windfall",
+      "tags": [
+        "windfall",
+        "sun",
+        "crest",
+        "hope"
+      ],
+      "alt_ko": "지평선 위로 떠오르는 해",
+      "prompt": "Sun cresting a low ridge with long light rays, open sky, warm highlight, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "crest-sun",
+      "seed": 924
+    },
+    {
+      "id": "ev-crisis-05",
+      "file": "ev-crisis-05.svg",
+      "category": "event",
+      "group": "crisis",
+      "tags": [
+        "crisis",
+        "storm",
+        "rain",
+        "dark"
+      ],
+      "alt_ko": "몰아치는 비바람과 어두운 하늘",
+      "prompt": "Hard storm over an empty road, slanted rain, black clouds, high contrast, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "storm",
+      "seed": 925
+    },
+    {
+      "id": "ev-crisis-06",
+      "file": "ev-crisis-06.svg",
+      "category": "event",
+      "group": "crisis",
+      "tags": [
+        "crisis",
+        "cart",
+        "empty",
+        "loss"
+      ],
+      "alt_ko": "짐을 잃은 빈 수레",
+      "prompt": "Empty wooden cart on a wet road, scattered straw, grey light, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "empty-cart",
+      "seed": 926
+    },
+    {
+      "id": "ev-deal-05",
+      "file": "ev-deal-05.svg",
+      "category": "event",
+      "group": "deal",
+      "tags": [
+        "deal",
+        "ledger",
+        "ink",
+        "table"
+      ],
+      "alt_ko": "등불 아래 펼쳐진 장부와 붓",
+      "prompt": "Open ledger and brush under an oil lamp, wooden table, deep shadow, warm light, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "ledger",
+      "seed": 927
+    },
+    {
+      "id": "ev-deal-06",
+      "file": "ev-deal-06.svg",
+      "category": "event",
+      "group": "deal",
+      "tags": [
+        "deal",
+        "lantern",
+        "night",
+        "meeting"
+      ],
+      "alt_ko": "어둠 속 두 사람과 등불",
+      "prompt": "Two silhouettes negotiating beside a paper lantern, dark interior, single warm light source, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "lantern",
+      "seed": 928
+    },
+    {
+      "id": "ev-rest-05",
+      "file": "ev-rest-05.svg",
+      "category": "event",
+      "group": "rest",
+      "tags": [
+        "rest",
+        "window",
+        "quiet",
+        "interior"
+      ],
+      "alt_ko": "창가에 놓인 식은 차 한 잔",
+      "prompt": "Quiet interior with a cup on a windowsill, city light outside, soft grey palette, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "office-window",
+      "seed": 929
+    },
+    {
+      "id": "ev-rest-06",
+      "file": "ev-rest-06.svg",
+      "category": "event",
+      "group": "rest",
+      "tags": [
+        "rest",
+        "field",
+        "grass",
+        "calm"
+      ],
+      "alt_ko": "바람이 지나는 빈 들판",
+      "prompt": "Empty field under a pale sky, bending grass, one tree, calm muted palette, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "field",
+      "seed": 930
+    },
+    {
+      "id": "ev-crowd-05",
+      "file": "ev-crowd-05.svg",
+      "category": "event",
+      "group": "crowd",
+      "tags": [
+        "crowd",
+        "people",
+        "street",
+        "noise"
+      ],
+      "alt_ko": "값을 외치는 사람들로 가득한 거리",
+      "prompt": "Dense crowd in a narrow street, raised hands, hanging signs, dusty light, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "crowd",
+      "seed": 931
+    },
+    {
+      "id": "ev-crowd-06",
+      "file": "ev-crowd-06.svg",
+      "category": "event",
+      "group": "crowd",
+      "tags": [
+        "crowd",
+        "market",
+        "stalls",
+        "busy"
+      ],
+      "alt_ko": "좌판 사이로 사람이 오가는 장터",
+      "prompt": "Busy market lane with stalls on both sides, moving figures, warm lanterns, flat vector illustration",
+      "palette": [
+        "#3b3a30",
+        "#a89b7a",
+        "#1c1b16",
+        "#e7c07a"
+      ],
+      "preset": "market-street",
+      "seed": 932
+    },
+    {
+      "id": "end-hidden-01",
+      "file": "end-hidden-01.svg",
+      "category": "ending",
+      "group": "hidden",
+      "tags": [
+        "hidden",
+        "sun",
+        "quiet",
+        "dawn"
+      ],
+      "alt_ko": "아무도 모르는 새벽의 빛",
+      "prompt": "Quiet dawn light over an empty ridge, faint mist, single warm glow, minimal composition, flat vector illustration",
+      "palette": [
+        "#1b2c34",
+        "#7f9a96",
+        "#0b1216",
+        "#e8c483"
+      ],
+      "preset": "crest-sun",
+      "seed": 933
+    },
+    {
+      "id": "end-hidden-02",
+      "file": "end-hidden-02.svg",
+      "category": "ending",
+      "group": "hidden",
+      "tags": [
+        "hidden",
+        "street",
+        "empty",
+        "morning"
+      ],
+      "alt_ko": "이름 없이 지나간 골목의 아침",
+      "prompt": "Empty alley at early morning, wet stones, one lit window, muted palette, flat vector illustration",
+      "palette": [
+        "#1b2c34",
+        "#7f9a96",
+        "#0b1216",
+        "#e8c483"
+      ],
+      "preset": "quiet-street",
+      "seed": 934
+    },
+    {
+      "id": "end-hidden-03",
+      "file": "end-hidden-03.svg",
+      "category": "ending",
+      "group": "hidden",
+      "tags": [
+        "hidden",
+        "arch",
+        "green",
+        "after"
+      ],
+      "alt_ko": "폐허 위로 다시 돋은 풀",
+      "prompt": "Stone arch overgrown with fresh grass, soft light, quiet composition, flat vector illustration",
+      "palette": [
+        "#1b2c34",
+        "#7f9a96",
+        "#0b1216",
+        "#e8c483"
+      ],
+      "preset": "ruins-arch",
+      "seed": 935
+    },
+    {
+      "id": "end-hidden-04",
+      "file": "end-hidden-04.svg",
+      "category": "ending",
+      "group": "hidden",
+      "tags": [
+        "hidden",
+        "grid",
+        "horizon",
+        "calm"
+      ],
+      "alt_ko": "꺼지지 않는 먼 불빛",
+      "prompt": "Distant grid of lights on a dark horizon, thin fog, calm cool palette, flat vector illustration",
+      "palette": [
+        "#1b2c34",
+        "#7f9a96",
+        "#0b1216",
+        "#e8c483"
+      ],
+      "preset": "future-grid",
+      "seed": 936
+    },
+    {
+      "id": "end-normal-04",
+      "file": "end-normal-04.svg",
+      "category": "ending",
+      "group": "normal",
+      "tags": [
+        "normal",
+        "street",
+        "daily",
+        "light"
+      ],
+      "alt_ko": "평범한 저녁의 골목",
+      "prompt": "Ordinary evening alley with low light, laundry lines, quiet doorway, muted palette, flat vector illustration",
+      "palette": [
+        "#1b2c34",
+        "#7f9a96",
+        "#0b1216",
+        "#e8c483"
+      ],
+      "preset": "quiet-street",
+      "seed": 937
+    },
+    {
+      "id": "end-bad-04",
+      "file": "end-bad-04.svg",
+      "category": "ending",
+      "group": "bad",
+      "tags": [
+        "bad",
+        "ash",
+        "field",
+        "cold"
+      ],
+      "alt_ko": "재가 내려앉은 빈 들판",
+      "prompt": "Ash covered field after a fire, cold grey sky, broken cart wheel, flat vector illustration",
+      "palette": [
+        "#1b2c34",
+        "#7f9a96",
+        "#0b1216",
+        "#e8c483"
+      ],
+      "preset": "ash-field",
+      "seed": 938
     }
   ]
 }

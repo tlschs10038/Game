@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "site": "시대빙의",
   "base_url": "https://tlschs10038.github.io/Game/possession/",
-  "updated_at": "2026-12-06T13:26:33.598Z",
-  "count": 1,
+  "updated_at": "2026-12-06T14:10:44.263Z",
+  "count": 10,
   "latest": "2026-12-06",
   "games": [
     {
@@ -36,6 +36,285 @@
       "source": "fallback-1",
       "is_fallback": false,
       "path": "data/games/2026-12-06.json"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "2026-12-05",
+      "era_title": "폐허 왕국, 이름을 잃은 기사",
+      "era_hook": "왕은 없고 맹세만 남았다. 오늘은 그 맹세를 지킬 사람을 고른다.",
+      "era_intro": "왕국은 무너졌지만 기사단의 맹세는 아직 문서에 남아 있다. 성벽은 반쯤 무너졌고, 남은 사람들은 이름 대신 서로의 자리를 부른다. 당신은 마지막 기사다. 오늘 아침, 폐허 성문 앞에 세 사람이 서 있다. 각자 다른 것을 청한다.",
+      "visual_era": "fantasy",
+      "keywords": [
+        "폐허 왕국",
+        "마지막 기사",
+        "서약",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "폐허 왕국 마지막 기사, 열 번의 맹세",
+      "meta_description": "무너진 왕국의 마지막 기사가 되어 보세요. 왕위 공백과 약탈단, 서약 앞에서 열 번의 선택이 마지막 이름을 정합니다.",
+      "trending_keywords_used": [
+        "왕위 공백",
+        "곡식 부족",
+        "약탈단 출몰"
+      ],
+      "ending_titles": {
+        "legendary": "폐허에 남은 맹세",
+        "normal": "마지막 기사의 하루",
+        "bad": "부서진 서약"
+      },
+      "secret_title": "서약서의 서명",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-05.json"
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "2026-12-04",
+      "era_title": "2086년, 궤도 데이터 배달원",
+      "era_hook": "데이터는 무게가 없다. 대신 값이 무겁다.",
+      "era_intro": "2086년, 지구와 궤도 사이를 오가는 데이터 배달은 여전히 사람이 한다. 자동화가 못 하는 마지막 구간이 있기 때문이다. 당신은 그 구간을 오가는 배달원이다. 오늘의 짐은 데이터 칩 하나, 수신인은 궤도 정거장 셋 중 어딘가에 있다.",
+      "visual_era": "sci_future",
+      "keywords": [
+        "2086 미래",
+        "데이터 배달원",
+        "궤도 정거장",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "2086 궤도 데이터 배달원, 열 번의 칩",
+      "meta_description": "궤도 정거장을 오가는 2086년 데이터 배달원이 되어 보세요. 검열과 요금, 자동화 앞에서 열 번의 선택.",
+      "trending_keywords_used": [
+        "데이터 검열",
+        "궤도 요금 인상",
+        "자동화 대체"
+      ],
+      "ending_titles": {
+        "legendary": "궤도의 마지막 배달",
+        "normal": "한 번의 무사고",
+        "bad": "회수된 칩"
+      },
+      "secret_title": "지워지지 않은 기록",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-04.json"
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": "2026-12-03",
+      "era_title": "2026년, 첫 자취를 시작한 인턴",
+      "era_hook": "월급은 열흘 뒤, 보증금은 어제. 오늘은 냉장고를 사야 한다.",
+      "era_intro": "스물넷, 첫 자취방 6평. 보증금을 빼고 나면 통장에 43만 원이 남았다. 회사에서는 인턴 첫 주, 집에서는 아직 이불이 바닥에 있다. 사람들은 이 시기를 성장이라고 부르지만, 당사자에게는 매일이 예산 회의다.",
+      "visual_era": "contemporary",
+      "keywords": [
+        "2026 자취",
+        "인턴",
+        "월세 생활",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "2026 첫 자취 인턴, 열 번의 월급",
+      "meta_description": "6평 자취방에서 첫 월급을 기다리는 인턴이 되어 보세요. 무급 야근과 전세 사기, 배달값 앞에서 열 번의 선택.",
+      "trending_keywords_used": [
+        "전세 사기",
+        "배달값 인상",
+        "무급 야근"
+      ],
+      "ending_titles": {
+        "legendary": "6평에서 시작한 이름",
+        "normal": "첫 자취의 열흘",
+        "bad": "반납한 열쇠"
+      },
+      "secret_title": "첫 월급날의 이름",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-03.json"
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": "2026-12-02",
+      "era_title": "1999년, PC통신 동호회 운영자",
+      "era_hook": "모뎀 소리가 나면 세상이 한 줄씩 열렸다. 오늘은 내 게시판이 열린다.",
+      "era_intro": "1999년, 집집마다 전화선에 모뎀을 물리던 시절. 당신은 밤마다 켜지는 작은 동호회 게시판의 운영자다. 회선은 하나뿐이고, 글은 천천히 올라온다. 그래도 그 글을 기다리는 사람이 스무 명은 된다. 오늘 밤, 처음으로 게시판이 터질 것 같은 예감이 든다.",
+      "visual_era": "contemporary",
+      "keywords": [
+        "1999년 PC통신",
+        "동호회 운영자",
+        "모뎀 세대",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "1999년 PC통신 동호회, 열 번의 접속",
+      "meta_description": "모뎀 소리로 열리던 1999년 PC통신 동호회 운영자가 되어 보세요. 회선과 유료화, 명예훼손 앞에서 열 번의 선택.",
+      "trending_keywords_used": [
+        "회선 독점",
+        "유료화 바람",
+        "온라인 명예훼손"
+      ],
+      "ending_titles": {
+        "legendary": "가장 붐비는 게시판",
+        "normal": "새벽의 접속음",
+        "bad": "끊긴 회선"
+      },
+      "secret_title": "게시판의 마지막 글",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-02.json"
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "2026-12-01",
+      "era_title": "1970년대, 수출 공장의 야간 반장",
+      "era_hook": "라인은 멈추지 않는다. 멈추는 것은 사람뿐이다.",
+      "era_intro": "서울 남쪽 공단, 밤에도 불이 꺼지지 않는 공장. 수출 선적 날짜가 벽에 붙어 있고, 라인은 그날을 향해 돌아간다. 당신은 야간 반장이다. 스물아홉 명의 손과 네 대의 기계, 그리고 하루 세 번 오는 납품 독촉이 당신 몫이다.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1970년대 산업화",
+        "공장 반장",
+        "야간 노동",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "1970년대 공장 야간 반장, 열 번의 라인",
+      "meta_description": "수출 공장의 야간 반장이 되어 보세요. 납품 독촉과 안전, 해고 앞에서 열 번의 선택이 마지막 라인을 정합니다.",
+      "trending_keywords_used": [
+        "수출 단가 인하",
+        "안전 설비 미비",
+        "해고 소문"
+      ],
+      "ending_titles": {
+        "legendary": "멈추지 않는 라인의 이름",
+        "normal": "야간 반장의 하루",
+        "bad": "꺼진 형광등"
+      },
+      "secret_title": "명단에 남은 이름",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-01.json"
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "2026-11-30",
+      "era_title": "1920년대 경성, 활판 인쇄소",
+      "era_hook": "활자 하나가 신문 한 장을 바꾸고, 신문 한 장이 사람을 바꿨다.",
+      "era_intro": "경성 종로 뒤편, 작은 활판 인쇄소. 신문과 잡지와 책이 이 좁은 방에서 찍혀 나간다. 활자는 무겁고 잉크는 잘 지워지지 않는다. 오늘 밤에도 인쇄기는 돌아가야 하고, 조판 위에는 무엇을 찍을지가 아직 정해지지 않았다.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1920년대 경성",
+        "활판 인쇄",
+        "조판공",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "1920년대 경성 인쇄공, 열 번의 활자",
+      "meta_description": "경성 활판 인쇄소의 조판공이 되어 보세요. 검열과 임금, 밤샘 조판 앞에서 열 번의 선택이 마지막 지면을 정합니다.",
+      "trending_keywords_used": [
+        "검열 강화",
+        "임금 체불",
+        "독립 출판"
+      ],
+      "ending_titles": {
+        "legendary": "경성에서 가장 정확한 활자",
+        "normal": "밤샘 조판공",
+        "bad": "찢긴 지면"
+      },
+      "secret_title": "지면에 남은 활자",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-11-30.json"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "2026-11-29",
+      "era_title": "조선 후기, 한양 서촌의 필방",
+      "era_hook": "붓 한 자루에 과거의 운명이 걸렸다. 오늘은 내 붓을 지키는 날.",
+      "era_intro": "한양 서촌 골목, 붓과 먹을 파는 작은 필방. 과거를 앞둔 선비들이 문을 두드리고, 그들 뒤로 서리와 상인과 관청이 줄을 잇는다. 붓은 값이 싸지만 붓을 쥔 사람의 이름은 비싸다. 오늘 아침, 문 밖에서 첫 손님이 문을 두드린다.",
+      "visual_era": "joseon",
+      "keywords": [
+        "조선 후기",
+        "한양 필방",
+        "붓 장인",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "조선 한양 필방 주인, 열 번의 붓",
+      "meta_description": "한양 서촌 필방 주인이 되어 보세요. 과거생과 서리, 관청의 요구 앞에서 열 번의 선택이 마지막 붓을 정합니다.",
+      "trending_keywords_used": [
+        "장인 수난",
+        "사대부 농간",
+        "과거 열풍"
+      ],
+      "ending_titles": {
+        "legendary": "한양에서 가장 값진 붓",
+        "normal": "골목 끝 필방",
+        "bad": "마른 먹"
+      },
+      "secret_title": "붓대에 새긴 이름",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-11-29.json"
+    },
+    {
+      "date": "2026-11-28",
+      "game_id": "2026-11-28",
+      "era_title": "고려 개경, 시전의 값",
+      "era_hook": "송 상인의 배가 들어오면 먼저 값을 아는 사람이 이긴다.",
+      "era_intro": "개경의 시전은 하루에도 값이 세 번 바뀐다. 송에서 온 배가 들어오면 은과 비단이 풀리고, 값은 그 배의 돛을 보고 먼저 움직이는 사람이 가져간다. 당신은 시전 한 칸을 세로 얻은 상인이다. 오늘 아침, 부두에서 나팔이 울렸다. 배가 들어왔고, 모두가 당신의 얼굴을 본다.",
+      "visual_era": "goryeo",
+      "keywords": [
+        "고려 개경",
+        "시전 상인",
+        "송 상인",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "고려 개경 시전 상인, 열 번의 값",
+      "meta_description": "고려 개경 시전에서 값을 다투는 상인이 되어 보세요. 송 상인과 세금, 담합 앞에서 열 번의 선택이 마지막 장부를 정합니다.",
+      "trending_keywords_used": [
+        "값 폭등",
+        "세금 인상",
+        "상단 담합"
+      ],
+      "ending_titles": {
+        "legendary": "시전을 움직인 이름",
+        "normal": "한 칸의 상인",
+        "bad": "빈 시전"
+      },
+      "secret_title": "장부의 마지막 줄",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-11-28.json"
+    },
+    {
+      "date": "2026-11-27",
+      "game_id": "2026-11-27",
+      "era_title": "삼국 시대, 낙랑 길의 철 장수",
+      "era_hook": "쇠 한 덩이에 사람 목숨이 오갔다. 오늘은 내 몫을 지키는 날.",
+      "era_intro": "삼국이 국경을 맞대고 서로의 곡식과 쇠를 탐하던 시기. 낙랑으로 통하는 길목마다 세를 걷는 자들이 생겼다. 당신은 등에 철 덩이를 지고 장과 장을 잇는 장수다. 쇠는 값이 세고, 값이 센 물건은 사람을 바꾼다. 오늘 새벽, 첫 장터에서 누군가 당신의 철을 값으로 부르고 있다.",
+      "visual_era": "ancient",
+      "keywords": [
+        "삼국 시대",
+        "철 장수",
+        "낙랑 길",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "삼국 시대 철 장수, 열 번의 흥정",
+      "meta_description": "낙랑 길에서 철을 지고 걷는 장수가 되어 보세요. 철값과 세금, 전염병 앞에서 열 번의 선택이 마지막 등짐을 정합니다.",
+      "trending_keywords_used": [
+        "철값 폭등",
+        "길목 세금",
+        "마을 이주"
+      ],
+      "ending_titles": {
+        "legendary": "철을 나눈 이름",
+        "normal": "등짐 하나, 제 몫의 하루",
+        "bad": "녹슨 쇠"
+      },
+      "secret_title": "거울에 남은 얼굴",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-11-27.json"
     }
   ]
 }

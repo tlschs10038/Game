@@ -5,6 +5,9 @@
 
 export const STAT_KEYS = ['health', 'wealth', 'luck', 'reputation'];
 
+/** 이미지 풀이 시대별로 나뉘는 축. 새 시대를 넣으면 여기에도 함께 넣는다. */
+export const IMAGE_ERAS = ['ancient', 'goryeo', 'joseon', 'modern_korea', 'contemporary', 'sci_future', 'fantasy'];
+
 export const clamp = (v, lo = 0, hi = 100) => Math.max(lo, Math.min(hi, v));
 
 /** 32-bit 문자열 해시 → 0..1 */
@@ -80,7 +83,7 @@ function scoreEntry(entry, ev, gameData) {
     if (entry.tags?.includes(t)) s += 1.25;
   }
   // 다른 시대 전용 그림은 감점 (조선 게임에 사무실 창가가 나오지 않게)
-  for (const era of ['joseon', 'modern_korea', 'contemporary', 'sci_future', 'fantasy']) {
+  for (const era of IMAGE_ERAS) {
     if (era !== gameData.visual_era && entry.tags?.includes(era)) s -= 10;
   }
   const gid = gameData.meta?.game_id || 'game';
@@ -127,10 +130,12 @@ export function assignImages(gameData, manifest) {
   });
 
   const endings = {};
-  for (const kind of ['legendary', 'normal', 'bad']) {
+  for (const kind of ['legendary', 'normal', 'bad', 'hidden']) {
     const pool = all.filter((e) => e.category === 'ending' && e.group === kind);
-    if (!pool.length) continue;
-    const pick = pool[Math.floor(hash01(`${gameData.meta?.game_id || ''}:ending:${kind}`) * pool.length) % pool.length];
+    const fallback = all.filter((e) => e.category === 'ending' && e.group === 'legendary');
+    const usable = pool.length ? pool : (kind === 'hidden' ? fallback : []);
+    if (!usable.length) continue;
+    const pick = usable[Math.floor(hash01(`${gameData.meta?.game_id || ''}:ending:${kind}`) * usable.length) % usable.length];
     endings[kind] = { id: pick.id, path: base + pick.file, alt: pick.alt_ko || '' };
   }
 
