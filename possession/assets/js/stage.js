@@ -471,9 +471,14 @@ export class Stage {
       this.frames = 0;
       this.fpsAt = now;
       // 느린 기기(또는 소프트웨어 렌더링)에서는 입자를 줄여 60fps 를 지킨다.
-      if (this.fps < 42 && this.particles.length > 26 && now - (this._lastDrop || 0) > 2200) {
-        this.particles.length = Math.max(26, Math.floor(this.particles.length * 0.72));
+      if (this.fps < 42 && this.particles.length > 0 && now - (this._lastDrop || 0) > 2200) {
+        this._drops = (this._drops || 0) + 1;
         this._lastDrop = now;
+        if (this.fps < 30 && this._drops >= 2) {
+          this.particles = [];
+        } else {
+          this.particles.length = Math.max(24, Math.floor(this.particles.length * 0.72));
+        }
         this.quality = (this.quality || 1) * 0.72;
       }
     }

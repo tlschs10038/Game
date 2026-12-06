@@ -815,7 +815,7 @@ body.is-critical .stage__scene::before {
   place-content: center;
   justify-items: center;
   gap: 6px;
-  background: radial-gradient(60% 50% at 50% 50%, rgba(4, 5, 7, .86), rgba(4, 5, 7, .97));
+  background: radial-gradient(62% 52% at 50% 50%, rgba(4, 5, 7, .7), rgba(4, 5, 7, .93));
   animation: rollIn .25s ease-out;
 }
 @keyframes rollIn { from { opacity: 0; } to { opacity: 1; } }
@@ -1206,7 +1206,7 @@ body.is-playing #screen-npc #btn-npc-next { width: 100%; min-height: 52px; borde
     background: rgba(255, 255, 255, .05);
   }
 
-  .roll { background: radial-gradient(60% 60% at 50% 50%, rgba(4, 5, 7, .7), rgba(4, 5, 7, .93)); }
+  .roll { background: radial-gradient(62% 62% at 50% 50%, rgba(4, 5, 7, .62), rgba(4, 5, 7, .9)); }
   .roll__stage { width: min(30vw, 300px); }
   .roll__num { font-size: clamp(64px, 7vw, 96px); }
   .roll__tier { font-size: 24px; }
