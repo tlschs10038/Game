@@ -6,7 +6,9 @@
 ## 현재 배포 상태
 
 - 저장소: <https://github.com/tlschs10038/Game>
-- 사이트: <https://tlschs10038.github.io/Game/> (GitHub Pages, `main` 브랜치 `/` 루트)
+- 라이브 사이트: <https://tlschs10038.github.io/Game/> (2026-12-06 19:55 KST 확인, 모든 페이지 HTTP 200)
+- GitHub Pages 소스: **`gh-pages` 브랜치 `/` 루트**. 이 저장소는 `main`이 아니라 `gh-pages`에서 배포됩니다.
+  수정한 뒤에는 배포 브랜치도 함께 갱신하세요: `git push origin main:gh-pages`
 - 사이트 주소(canonical · og:url · JSON-LD · `sitemap.xml` · `robots.txt` · `assets/js/daily.js`의 `SITE_URL`)는 위 주소로 교체 완료.
 - **문의 이메일은 아직 자리표시자입니다**: `contact@daily-arcade.example.com` (실제로 받지 못하는 주소). 실제 수신 이메일로 바꿔야 합니다.
 
