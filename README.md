@@ -153,3 +153,14 @@ DA.dailyRng('2048')   // 오늘 날짜로 고정된 난수기
 node tests/smoke.mjs          # 12개 검사
 node tests/smoke.mjs --shots  # tests/screens/ 에 스크린샷
 ```
+
+## 시대빙의 (/possession/)
+
+<https://tlschs10038.github.io/Game/possession/> — 매일 자정 새 시대·신분으로 바뀌는 10턴 인생 시뮬레이션.
+
+- **v6 (2026-12-07)**: 모바일 세로 풀스크린 비주얼노벨 무대 + 데스크톱 가로 시네마틱 무대로 분리.
+  Canvas 파티클·패럴랙스·와이프 전환, Web Audio 자체 합성 효과음, 주사위 판정 연출,
+  체력 25 이하 심장박동 비네팅, 문장 단위 대화 비트, `Space`/`Enter`/`1·2·3` 키보드 조작,
+  1080×1350 결과 카드 PNG 저장·도발 링크 복사.
+- 게임 본편은 `gh-pages` 브랜치 `possession/` 경로에 배포된다(이 저장소의 GitHub Pages 소스).
+- 시대별 세로 배경 10종은 `possession/images/stage/*.webp` (자체 생성, 외부 이미지 없음).
