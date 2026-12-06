@@ -153,14 +153,15 @@ export function drawResultCard(canvas, data) {
     y += 74;
   }
 
-  // 한 줄 야사 평
-  if (data.epitaph) {
+  // 사인(실패 원인) 또는 한 줄 야사 평 — 실패한 생은 웃긴 사인을 앞세운다
+  const flavorLine = data.cause ? `사인 — ${data.cause}` : (data.epitaph ? `“${data.epitaph}”` : null);
+  if (flavorLine) {
     y += 12;
     ctx.fillStyle = '#a4402c';
     ctx.fillRect(96, y - 26, 4, 54);
-    ctx.fillStyle = 'rgba(22,20,15,.82)';
+    ctx.fillStyle = data.cause ? '#a4402c' : 'rgba(22,20,15,.82)';
     ctx.font = `400 25px ${SERIF}`;
-    const lines = wrap(ctx, `“${data.epitaph}”`, W - 240).slice(0, 2);
+    const lines = wrap(ctx, flavorLine, W - 240).slice(0, 2);
     for (const line of lines) {
       ctx.fillText(line, 116, y);
       y += 32;
@@ -290,6 +291,16 @@ export function drawResultCard(canvas, data) {
     ctx.fillRect(96, 1118, W - 192, 8);
     ctx.fillStyle = c.pct >= 70 ? '#8a6a24' : '#3f6b60';
     ctx.fillRect(96, 1118, Math.max(4, ((W - 192) * Math.min(100, c.pct)) / 100), 8);
+  }
+
+  // 10턴 궤적 — 한 줄 이모지 블록
+  if (data.emoji) {
+    ctx.fillStyle = 'rgba(22,20,15,.45)';
+    ctx.font = `600 15px ${SANS}`;
+    ctx.fillText('이번 생의 궤적', 96, 1166);
+    ctx.fillStyle = INK;
+    ctx.font = `400 30px "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif`;
+    ctx.fillText(String(data.emoji), 96, 1204);
   }
 
   // 하단

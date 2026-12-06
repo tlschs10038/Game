@@ -455,6 +455,14 @@ export function finalBonuses({ traits = [], items = [] } = {}) {
 }
 
 /* --------------------------------- 엔딩 --------------------------------- */
+/**
+ * 조건부(자물쇠) 선택지 choice.requires 를 지금 고를 수 있는지.
+ * 요구 조건은 min_stats · items_all · traits_any 만 쓴다(tags 는 고른 뒤에나 쌓이므로 제외).
+ */
+export const choiceOpen = (choice, ctx = {}) => (
+  !choice?.requires ? true : evaluateCondition(choice.requires, ctx)
+);
+
 /** game_data.hidden_ending 이 조건을 만족하면 그 엔딩을 쓴다. */
 export function hiddenEnding(gameData, ctx) {
   const h = gameData?.hidden_ending;
@@ -515,8 +523,11 @@ export function scoreTable(gameData, traits = [], { max = 200000, wild = false }
     let items = seedItem ? [seedItem] : [];
     const tags = {};
     let dead = false;
+    let blocked = false;
     for (let t = 0; t < events.length; t++) {
       const ch = events[t].choices[digits[t]];
+      // 잠긴 선택지는 그 자리에서 고를 수 없다 — 이 경로는 세지 않는다.
+      if (!choiceOpen(ch, { stats, tags, items, traits })) { blocked = true; break; }
       const change = outcomeChange(ch, { stats, traits, items, wild });
       stats = applyChange(stats, change);
       for (const tag of ch.tags || []) tags[tag] = (tags[tag] || 0) + 1;
@@ -524,7 +535,7 @@ export function scoreTable(gameData, traits = [], { max = 200000, wild = false }
       if (got) items = [...items, got];
       if (isDead(stats)) { dead = true; break; }
     }
-    if (dead) continue;
+    if (dead || blocked) continue;
     const bonus = finalBonuses({ traits, items });
     if (STAT_KEYS.some((k) => bonus[k])) stats = applyChange(stats, bonus);
     const key = pickEndingKey(gameData, { stats, tags, items, traits });

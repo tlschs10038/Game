@@ -175,6 +175,26 @@
               "reputation": -3
             },
             "outcome_text": "비는 그쳤지만 장이 반쯤 끝나 있었다. 남은 무명은 눅눅했다."
+          },
+          {
+            "id": "3C",
+            "label": "장부에 적힌 단골에게 미리 연락해 짐을 맡긴다",
+            "tags": [
+              "계산",
+              "의리"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 6,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "단골이 짐을 맡아 주었다. 비는 짐 대신 나를 적셨다.",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
           }
         ]
       },
@@ -317,6 +337,26 @@
               "reputation": 10
             },
             "outcome_text": "값은 오르는데 우리만 제값에 팔았다. 누군가는 고맙다 했고, 누군가는 바보라 했다."
+          },
+          {
+            "id": "6C",
+            "label": "값이 오를 자리를 읽고 조합에 먼저 제안한다",
+            "tags": [
+              "계산",
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 10,
+              "luck": -2,
+              "reputation": 5
+            },
+            "outcome_text": "값이 오를 자리를 미리 말했고, 사람들은 반쯤 믿고 반쯤 따라왔다.",
+            "requires": {
+              "traits_any": [
+                "merchant-nose"
+              ]
+            }
           }
         ]
       },
@@ -458,6 +498,25 @@
               "reputation": 2
             },
             "outcome_text": "하루를 잃었다. 대신 몸을 녹였고, 길에서 무리하지 않았다."
+          },
+          {
+            "id": "9C",
+            "label": "이름이 알려진 장꾼들에게 길을 부탁한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 6,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "장꾼들이 길을 알려 주고, 짐 하나를 대신 져 주었다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
           }
         ]
       },

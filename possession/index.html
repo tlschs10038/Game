@@ -117,11 +117,13 @@
     </section>
 
     <p class="charm" id="arcade-note" hidden></p>
+    <p class="heirloom-note" id="heirloom-note" hidden></p>
 
     <div class="actions actions--start">
       <button class="btn btn--primary" id="btn-start" type="button">시작하기</button>
     </div>
     <p class="tiny">10턴 · 2분 · 로그인 없음 · <a href="archive.html">지난 인생</a> <span id="ach-note" hidden></span></p>
+    <p class="save-note" id="save-note">도감·유물·기록은 현재 브라우저에 자동 저장되며, 기기 변경이나 시크릿 모드에서는 초기화됩니다.</p>
 
     <!-- 검색엔진·심사용 본문 -->
     <section class="prose" id="about-game" style="margin-top:34px">
@@ -129,6 +131,7 @@
       <p>매일 자정, 새로운 시대와 신분이 하나씩 열립니다. 조선 후기의 보부상, 1999년 PC통신 동호회 운영자, 2086년 데이터 배달원처럼, 오늘의 사회 이슈를 그 시대의 언어로 비튼 시나리오가 준비됩니다. 플레이어는 체력·재산·운·평판 네 가지 수치를 들고 열 번의 선택을 지납니다.</p>
       <p>시작할 때 두 가지 <b>초기 운명</b>을 뽑습니다. 일반부터 신화까지 희귀도가 있고, 시작 수치와 판정 성공률을 바꿉니다. 마음에 들지 않으면 몇 번이든 다시 뽑을 수 있습니다. 위험한 선택에는 <b>성공 확률</b>이 표시되고, 고르면 주사위가 굴러가 대성공·성공·실패로 결과와 수치가 갈립니다. 선택에 따라 <b>소지품과 인연</b>을 최대 세 가지까지 얻고, 이는 판정과 엔딩 조건에 영향을 줍니다.</p>
       <p>선택마다 결과 문장과 수치 변화가 바로 나오고, 체력이나 재산이 0이 되면 그 자리에서 인생이 끝납니다. 열 번을 버티면 전설·현실·몰락, 그리고 특별한 조건에서만 열리는 히든 엔딩 중 하나에 닿습니다. 엔딩에는 <b>희귀도 등급</b>과 오늘의 가능한 인생들 사이에서의 위치가 붙고, 모은 특성·소지품·엔딩은 브라우저에 <b>도감</b>으로 쌓입니다. 결과는 카드 이미지로 저장하거나 공유할 수 있습니다.</p>
+      <p>때때로 <b>자물쇠 선택지</b>가 나옵니다. 특정 운명(특성)이나 소지품, 혹은 충분히 올린 수치가 있어야만 금빛으로 열리는 세 번째 선택지입니다. 열리지 않으면 다음 판을 노려 보세요. 한 판을 마치면 이번 생에 쥔 것 중 <b>하나를 다음 생의 유물</b>로 넘길 수 있고, 재산이나 평판이 92를 넘으면 표적이 되어 돌발 패널티를 받습니다. 엔딩에는 실패 원인인 <b>사인</b> 한 줄과 열 번의 선택을 요약한 <b>이모지 궤적</b>이 붙습니다.</p>
 
       <h2>규칙</h2>
       <ul>
@@ -139,6 +142,8 @@
         <li>판정은 대성공·성공·실패로 갈리고, 대성공은 이득이 커지고 손실이 줄며 실패는 반대입니다.</li>
         <li>엔딩은 히든 → 전설 → 현실 → 몰락 순서로 조건을 먼저 만족하는 쪽으로 정해집니다.</li>
         <li>히든 업적과 히든 엔딩은 선택의 태그, 최종 수치, 소지품으로 판정됩니다. 힌트는 엔딩 화면에 나옵니다.</li>
+        <li>자물쇠 선택지는 조건(특성·소지품·수치)을 만족하면 열리고, 아니면 🔒 표시로 잠깁니다.</li>
+        <li>한 판이 끝나면 쥔 것 중 하나를 다음 생 유물로 계승할 수 있습니다. 유물은 1턴부터 소지품으로 시작합니다.</li>
         <li>지난 날짜의 게임은 <a href="archive.html">지난 인생</a>에서 다시 플레이할 수 있습니다.</li>
       </ul>
 
@@ -173,7 +178,7 @@
       </details>
       <details class="faq">
         <summary>도감은 어디에 저장되나요?</summary>
-        <p>모은 특성·소지품·엔딩은 이 브라우저의 저장 공간에만 남습니다. 서버로 보내지 않고, 로그인도 필요 없습니다. 브라우저 기록을 지우면 함께 사라집니다.</p>
+        <p>모은 특성·소지품·엔딩과 계승 유물은 이 브라우저의 저장 공간에만 남습니다. 서버로 보내지 않고, 로그인도 필요 없습니다. 기기를 바꾸거나 시크릿 모드를 쓰면 초기화되고, 브라우저 기록을 지우면 함께 사라집니다.</p>
       </details>
       <details class="faq">
         <summary>결과가 마음에 안 드는데 다시 할 수 있나요?</summary>
@@ -182,6 +187,10 @@
       <details class="faq">
         <summary>버그나 이상한 문장을 발견했어요.</summary>
         <p>아래 피드백으로 알려 주세요. 매일 아침 확인합니다.</p>
+      </details>
+      <details class="faq">
+        <summary>계승 유물은 어떻게 다음 생으로 넘어가나요?</summary>
+        <p>엔딩 화면의 '유물 계승'에서 이번 생에 쥔 소지품·인연 중 하나를 고르면 다음 판 시작 시 1턴부터 소지품으로 들고 시작합니다. 한 판에 하나뿐이고, 고르지 않으면 사라집니다.</p>
       </details>
     </section>
   </section>
@@ -195,6 +204,7 @@
       </div>
       <div class="ticks" id="ticks" aria-hidden="true"></div>
       <div class="stats" id="stats"></div>
+      <p class="riskbadge" id="risk-badge" role="status" hidden></p>
       <div class="destiny-bar destiny-bar--hud" id="destiny-bar"></div>
     </div>
 
@@ -216,6 +226,7 @@
         </span>
       </div>
       <p class="outcome__text" id="outcome-text"></p>
+      <p class="risk-note" id="risk-note" hidden></p>
       <p class="item-note" id="item-note" hidden></p>
       <div class="deltas" id="deltas"></div>
       <button class="btn btn--primary" id="btn-next" type="button" disabled>다음</button>
@@ -249,6 +260,7 @@
     <p class="grade" id="end-grade" hidden></p>
     <h2 class="ending__title" id="end-title"></h2>
     <p class="ending__desc" id="end-desc"></p>
+    <p class="cause" id="end-cause" hidden></p>
     <p class="epitaph" id="end-epitaph"></p>
     <p class="lifetype" id="end-type" hidden></p>
     <p class="wildtag" id="end-wild" hidden>야생 모드</p>
@@ -260,6 +272,11 @@
 
     <div class="end-stats" id="end-stats"></div>
     <div class="end-destiny" id="end-destiny"></div>
+    <div class="journey" id="end-journey">
+      <p class="journey__label">이번 생의 궤적</p>
+      <p class="journey__emoji" id="end-emoji"></p>
+      <p class="journey__legend tiny" id="end-emoji-legend"></p>
+    </div>
     <div class="codexprog codexprog--end" id="end-codex">
       <div class="codexprog__head">
         <span class="codexprog__title" id="end-codex-title" hidden></span>
@@ -271,6 +288,7 @@
     </div>
     <p class="npc-epilogue" id="end-npc" hidden></p>
     <div class="ach" id="end-ach"></div>
+    <div class="heirloom" id="end-heirloom"></div>
     <div class="particles" id="particles" aria-hidden="true"></div>
 
     <div class="card-wrap">
@@ -281,6 +299,7 @@
       <button class="btn btn--sm" id="btn-download" type="button">카드 저장</button>
       <button class="btn btn--sm btn--primary" id="btn-share" type="button">공유하기</button>
       <button class="btn btn--sm" id="btn-copy" type="button">문구 복사</button>
+      <button class="btn btn--sm" id="btn-emoji" type="button">궤적 복사</button>
     </div>
     <div class="actions actions--challenge">
       <button class="btn btn--sm btn--challenge" id="btn-challenge" type="button">친구에게 도전장 보내기</button>
@@ -331,6 +350,7 @@
         </div>
         <button class="btn btn--sm" id="btn-codex-close" type="button">닫기</button>
       </div>
+      <p class="save-note save-note--codex">도감·유물·기록은 현재 브라우저에 자동 저장되며, 기기 변경이나 시크릿 모드에서는 초기화됩니다.</p>
       <div class="codex__scroll" id="codex-body"></div>
     </div>
   </section>

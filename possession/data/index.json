@@ -2,10 +2,41 @@
   "schema_version": "1.0.0",
   "site": "시대빙의",
   "base_url": "https://tlschs10038.github.io/Game/possession/",
-  "updated_at": "2026-12-06T14:20:59.505Z",
-  "count": 10,
-  "latest": "2026-12-06",
+  "updated_at": "2026-12-06T14:49:15.155Z",
+  "count": 11,
+  "latest": "2026-12-07",
   "games": [
+    {
+      "date": "2026-12-07",
+      "game_id": "2026-12-07",
+      "era_title": "1966년, 산골 우체국의 우편집배원",
+      "era_hook": "자전거 바퀴 하나로 산을 넘는다. 오늘은 주소 없는 소포가 하나 있다.",
+      "era_intro": "1966년, 산 아래 작은 우체국. 하루에 두 번 자전거가 산을 넘고, 편지보다 사람 이름을 먼저 외운다. 번지수가 새로 붙기 시작한 마을에는 아직 숫자를 믿지 않는 집이 많다. 오늘 아침, 창고에 편지가 쌓였고 가방에는 주소 없는 소포가 하나 들어 있다. 당신은 이 마을의 우편집배원이다. 걸음이 곧 배달이고, 이름이 곧 주소다.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1966년 우편집배원",
+        "산골 우체국",
+        "주소 없는 소포",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "1966년 우편집배원, 열 번의 산길",
+      "meta_description": "1966년 산골 우체국의 우편집배원이 되어 보세요. 주소 없는 소포와 눈보라 앞에서 열 번의 선택이 마을을 잇습니다.",
+      "trending_keywords_used": [
+        "배달 지연",
+        "주소 없는 집",
+        "분실 신고"
+      ],
+      "ending_titles": {
+        "legendary": "산을 넘는 이름",
+        "normal": "하루 두 번의 자전거",
+        "bad": "멈춘 바퀴"
+      },
+      "secret_title": "마지막 한 집",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-07.json"
+    },
     {
       "date": "2026-12-06",
       "game_id": "2026-12-06",

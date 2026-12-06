@@ -5,9 +5,9 @@
 import { SITE } from './config.js';
 import { assignImages, evaluateCondition, applyChange, isDead } from './match-core.js';
 import {
-  TRAITS, ITEM_PACKS, traitOdds, traitRarity,
+  TRAITS, ITEM_PACKS, traitOdds, traitRarity, traitById,
   rollTraitPair, startingStats, startingItem, traitBundle,
-  successChance, resolveOutcome, acquireItemFor,
+  successChance, resolveOutcome, acquireItemFor, choiceOpen,
   finalBonuses, pickEndingKey, scoreTable, endingGrade,
   totalItemCount, makeRng,
 } from './destiny.js';
@@ -23,6 +23,12 @@ import { sfx } from './sfx.js';
 import { mountAds } from './ads.js';
 import { mountFeedback } from './feedback.js';
 import { drawResultCard, downloadCard, shareResult, copyText } from './share.js';
+import {
+  OVERFLOW_AT, OVERFLOW_REARM, EMOJI_LEGEND,
+  readHeirloom, writeHeirloom, clearHeirloom, heirloomBadge,
+  choiceRequirement, overflowRisks, overflowPenalty,
+  funnyCause, journeyEmojis,
+} from './v4.js';
 
 const $ = (sel) => document.querySelector(sel);
 const STAT_LABEL = { health: '체력', wealth: '재산', luck: '운', reputation: '평판' };
@@ -61,6 +67,11 @@ const state = {
   npc: { data: null, turn: 0, action: null, shown: false },
   newMilestone: null,
   lastSynergy: null,
+  turns: [],
+  forcedTraits: null,
+  inheritedId: null,
+  riskArmed: { wealth: true, reputation: true },
+  riskCount: 0,
 };
 
 /* --------------------------------- 부팅 --------------------------------- */
@@ -79,6 +90,24 @@ async function boot() {
   const wanted = params.get('date');
   state.seed = params.get('seed');
   if (state.seed) state.rng = makeRng(state.seed);
+  // ?traits=값을-아는-코,... — 테스트·재현용으로 초기 운명을 고정한다.
+  const forced = params.get('traits');
+  if (forced) {
+    const picked = forced.split(',').map((id) => traitById(id.trim())).filter(Boolean).slice(0, 2);
+    if (picked.length) state.forcedTraits = picked;
+  }
+  // ?debug=1 — QA·재현용. 수치를 직접 밀어 과잉 리스크·사인을 확인한다.
+  if (params.get('debug') === '1') {
+    window.__sb = {
+      state,
+      apply(delta) {
+        state.stats = applyChange(state.stats, delta);
+        renderStats();
+        paintRiskBadge();
+        return { ...state.stats };
+      },
+    };
+  }
 
   try {
     const index = await fetch('data/index.json', { cache: 'no-cache' }).then((r) => {
@@ -175,7 +204,11 @@ function renderStart() {
   $('#era-intro').textContent = g.era_intro;
   $('#start-kicker').textContent = state.mode === 'past' ? '지난 인생' : '오늘의 시대';
 
-  if (!state.destiny.traits.length) state.destiny.traits = rollTraitPair(state.rng, { wild: state.wild });
+  if (!state.destiny.traits.length) {
+    state.destiny.traits = state.forcedTraits?.length
+      ? [...state.forcedTraits]
+      : rollTraitPair(state.rng, { wild: state.wild });
+  }
   renderTraits();
 
   const unlocked = countAchievements();
@@ -188,6 +221,7 @@ function renderStart() {
   paintCodexProgress();
   paintMode();
   paintArcadeNote();
+  paintHeirloomNote();
 
   const reroll = $('#btn-reroll');
   if (reroll) reroll.onclick = () => {
@@ -293,9 +327,13 @@ function startGame() {
   state.npc = { data: rollNpc(g.visual_era, state.rng), turn: 4 + Math.floor(state.rng() * 4), action: null, shown: false };
   state.newMilestone = null;
   state.lastSynergy = null;
+  state.turns = [];
+  state.riskArmed = { wealth: true, reputation: true };
+  state.riskCount = 0;
 
   const ally = startingItem(g, state.destiny.traits);
   if (ally) state.destiny.items.push(ally);
+  equipHeirloom();
 
   $('#screen-start').hidden = true;
   $('#screen-end').hidden = true;
@@ -309,7 +347,14 @@ function startGame() {
   renderTurn(1);
 }
 
-/* --------------------------------- 게임 화면 ------------------------------ */
+/** 저장된 계승 유물을 이번 생 소지품에 장착한다(1턴부터). */
+function equipHeirloom() {
+  const item = readHeirloom(localStorage);
+  state.inheritedId = item?.id || null;
+  if (item && !state.destiny.items.some((it) => it.id === item.id)) state.destiny.items.push(item);
+}
+
+/** --------------------------------- 게임 화면 ------------------------------ */
 function buildStatRows() {
   $('#stats').innerHTML = STAT_KEYS.map((k) => `
     <div class="stat" role="img" data-stat="${k}">
@@ -379,12 +424,28 @@ function renderTurn(turn) {
   const box = $('#choices');
   box.innerHTML = '';
   ev.choices.forEach((ch, i) => {
+    const req = choiceRequirement(ch, ctx);
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'choice';
+    if (req.gated) btn.classList.add('choice--sealed', req.open ? 'is-open' : 'is-locked');
     btn.dataset.index = String(i);
     btn.innerHTML = `<span class="choice__key">${String.fromCharCode(65 + i)}</span><span class="choice__label"></span>`;
     btn.querySelector('.choice__label').textContent = ch.label;
+
+    if (req.gated) {
+      const lock = document.createElement('span');
+      lock.className = 'choice__lock';
+      lock.textContent = req.open ? `✨ 자물쇠 열림 — ${req.label}` : `🔒 [${req.label}] 필요`;
+      btn.appendChild(lock);
+      btn.setAttribute('data-lock', req.label);
+      if (!req.open) {
+        btn.disabled = true;
+        btn.setAttribute('aria-disabled', 'true');
+        btn.setAttribute('aria-label', `${ch.label} — 잠김, ${req.label} 필요`);
+        btn.title = `${req.summary} 조건이면 열립니다`;
+      }
+    }
 
     const chance = successChance(ch, ctx);
     if (chance) {
@@ -396,9 +457,9 @@ function renderTurn(turn) {
       odds.innerHTML = `<b>성공 ${chance.p}%</b>${parts ? `<i>${parts}</i>` : ''}`;
       btn.appendChild(odds);
       btn.classList.add('choice--risk');
-      btn.setAttribute('aria-label', `${ch.label} — 성공 확률 ${chance.p}%`);
+      if (!req.gated || req.open) btn.setAttribute('aria-label', `${ch.label} — 성공 확률 ${chance.p}%`);
     }
-    btn.addEventListener('click', () => choose(i));
+    if (!req.gated || req.open) btn.addEventListener('click', () => choose(i));
     box.appendChild(btn);
   });
 
@@ -410,12 +471,15 @@ function renderTurn(turn) {
   $('#outcome-text').textContent = '';
   $('#deltas').innerHTML = '';
   $('#item-note').hidden = true;
+  const riskNote = $('#risk-note');
+  if (riskNote) { riskNote.hidden = true; riskNote.textContent = ''; }
   const synergy = $('#synergy-note');
   if (synergy) { synergy.hidden = true; synergy.textContent = ''; }
   $('#btn-next').disabled = true;
   state.busy = false;
   renderStats();
   renderDestinyBar();
+  paintRiskBadge();
   const scr = $('#screen-play');
   scr.classList.remove('is-enter');
   void scr.offsetWidth;
@@ -431,18 +495,69 @@ function renderDestinyBar() {
     const r = traitRarity(t);
     return `<span class="pill pill--trait" data-rarity="${t.rarity}" title="${escapeHtml(r.label)} · ${escapeHtml(effectText(t))}">${escapeHtml(t.name)}</span>`;
   });
-  const items = state.destiny.items.map((it) => `<span class="pill pill--item" title="${escapeHtml(it.desc || '')}">${it.kind === '인연' ? '인연' : '소지품'} · ${escapeHtml(it.name)}</span>`);
+  const items = state.destiny.items.map((it) => `<span class="pill pill--item" title="${escapeHtml(it.desc || '')}">${it.heirloom ? '✨ 계승 · ' : (it.kind === '인연' ? '인연 · ' : '소지품 · ')}${escapeHtml(it.name)}</span>`);
   bar.innerHTML = [...traits, ...items].join('');
   bar.dataset.count = String(state.destiny.items.length);
 }
 
+/**
+ * 재산·평판이 92를 처음 넘는 순간의 돌발 패널티.
+ * 넘고 있는 동안에는 배지만 남고, 86 아래로 내려가면 다시 경계한다(재무장).
+ */
+function fireOverflow(prev) {
+  const fired = [];
+  let next = { ...state.stats };
+  for (const risk of overflowRisks(next)) {
+    if (!state.riskArmed[risk.key]) continue;
+    if ((prev[risk.key] ?? 0) >= OVERFLOW_AT) continue;
+    const pen = overflowPenalty(risk.key, `${state.date}:${state.turn}:${risk.key}`);
+    if (!pen) continue;
+    next = applyChange(next, pen.change);
+    state.riskArmed[risk.key] = false;
+    state.riskCount += 1;
+    fired.push({ ...risk, line: pen.line, change: pen.change });
+  }
+  for (const key of Object.keys(state.riskArmed)) {
+    if ((next[key] ?? 0) < OVERFLOW_REARM) state.riskArmed[key] = true;
+  }
+  state.stats = next;
+  return fired;
+}
+
+/** 92 이상인 수치가 있으면 HUD 에 경고 배지를 띄운다. */
+function paintRiskBadge() {
+  const el = $('#risk-badge');
+  if (!el) return;
+  const risks = overflowRisks(state.stats || {});
+  el.hidden = !risks.length;
+  if (!risks.length) { el.textContent = ''; return; }
+  el.textContent = risks.map((r) => `⚠ ${STAT_LABEL[r.key]} ${r.value} — ${r.short}`).join(' · ');
+}
+
+/** 돌발 리스크 결과를 결과 문장 아래에 한 줄로 붙인다. */
+function paintOverflowNote(fired = []) {
+  const el = $('#risk-note');
+  if (!el) return;
+  if (!fired.length) { el.hidden = true; el.textContent = ''; return; }
+  const chips = fired.map((f) => STAT_KEYS.filter((k) => f.change[k])
+    .map((k) => `<span class="chip chip--down">${signed(f.change[k])} ${STAT_LABEL[k]}</span>`).join('')).join('');
+  el.hidden = false;
+  el.innerHTML = `<b>💥 ${fired[0].label} — 표적이 되었습니다</b><span>${escapeHtml(fired[0].line)}</span><div class="deltas">${chips}</div>`;
+  toast(`${fired[0].label} — 돌발 패널티`);
+  sfx.lose();
+}
+
 async function choose(index) {
   if (state.busy) return;
-  state.busy = true;
 
   const ev = state.game.game_data.events[state.turn - 1];
   const ch = ev.choices[index];
+  if (!ch) return;
   const ctx = checkContext();
+  // 화면이 잠가 둔 선택지는 규칙으로도 한 번 더 막는다.
+  if (!choiceOpen(ch, ctx)) return;
+  state.busy = true;
+
   const prev = { ...state.stats };
   const chance = successChance(ch, ctx);
 
@@ -494,6 +609,17 @@ async function choose(index) {
     sfx.gain();
   }
 
+  // 재산·평판이 92를 넘으면 표적이 된다(Reigns 식 과잉 리스크).
+  const overflow = fireOverflow(prev);
+
+  state.turns.push({
+    turn: state.turn,
+    tier: resolved.tier || 'plain',
+    change: Object.fromEntries(STAT_KEYS.map((k) => [k, state.stats[k] - prev[k]])),
+    item: got?.id || null,
+    dead: state.dead,
+  });
+
   renderStats(prev);
   if (!got) playDeltaSound(prev, state.stats);
 
@@ -512,6 +638,8 @@ async function choose(index) {
   }).join('');
 
   renderDestinyBar();
+  paintRiskBadge();
+  paintOverflowNote(overflow);
 
   const next = $('#btn-next');
   next.textContent = state.dead || state.turn === 10 ? '결과 보기' : '다음';
@@ -700,7 +828,7 @@ function showMid() {
 
   const destiny = [
     ...state.destiny.traits.map((t) => `<span class="pill pill--trait" data-rarity="${t.rarity}">${escapeHtml(t.name)}</span>`),
-    ...state.destiny.items.map((it) => `<span class="pill pill--item">${it.kind === '인연' ? '인연' : '소지품'} · ${escapeHtml(it.name)}</span>`),
+    ...state.destiny.items.map((it) => `<span class="pill pill--item">${it.heirloom ? '✨ 계승 · ' : (it.kind === '인연' ? '인연 · ' : '소지품 · ')}${escapeHtml(it.name)}</span>`),
   ].join('');
 
   $('#mid-body').innerHTML = `
@@ -783,6 +911,22 @@ function finish(kind) {
   });
   const epilogue = state.npc?.data && state.npc.action ? npcEpilogue(state.npc.data, state.npc.action) : null;
 
+  // 이번 생에 들고 온 계승 유물은 여기서 소모된다. 고르면 다음 생에 다시 이어진다.
+  if (state.inheritedId) {
+    clearHeirloom(localStorage);
+    state.inheritedId = null;
+  }
+
+  const cause = funnyCause({
+    survived,
+    endingKey: survived ? endingKey : 'gameover',
+    stats: state.stats,
+    tags: state.tags,
+    turn: state.turn,
+    date: state.date,
+  });
+  const journey = journeyEmojis(state.turns, { survived, endingKey: survived ? endingKey : 'bad' });
+
   sfx.end(survived ? endingKey : 'gameover');
 
   $('#screen-play').hidden = true;
@@ -800,6 +944,16 @@ function finish(kind) {
   $('#end-title').textContent = title;
   $('#end-desc').textContent = desc;
   $('#end-desc').classList.toggle('is-go', !survived);
+
+  const causeEl = $('#end-cause');
+  if (causeEl) {
+    causeEl.hidden = !cause;
+    causeEl.textContent = cause ? `사인 — ${cause}` : '';
+  }
+  const emojiEl = $('#end-emoji');
+  if (emojiEl) emojiEl.textContent = journey.text;
+  const emojiLegend = $('#end-emoji-legend');
+  if (emojiLegend) emojiLegend.textContent = EMOJI_LEGEND.map(([e, t]) => `${e} ${t}`).join(' · ');
 
   const gradeEl = $('#end-grade');
   if (grade) {
@@ -830,7 +984,7 @@ function finish(kind) {
   }).join('');
 
   const heldItems = state.destiny.items.length
-    ? `<p class="destiny__label">쥔 것</p><div class="destiny-bar">${state.destiny.traits.map((t) => `<span class="pill pill--trait" data-rarity="${t.rarity}">${escapeHtml(t.name)}</span>`).join('')}${state.destiny.items.map((it) => `<span class="pill pill--item">${it.kind === '인연' ? '인연' : '소지품'} · ${escapeHtml(it.name)}</span>`).join('')}</div>`
+    ? `<p class="destiny__label">쥔 것</p><div class="destiny-bar">${state.destiny.traits.map((t) => `<span class="pill pill--trait" data-rarity="${t.rarity}">${escapeHtml(t.name)}</span>`).join('')}${state.destiny.items.map((it) => `<span class="pill pill--item">${it.heirloom ? '✨ 계승 · ' : (it.kind === '인연' ? '인연 · ' : '소지품 · ')}${escapeHtml(it.name)}</span>`).join('')}</div>`
     : `<div class="destiny-bar">${state.destiny.traits.map((t) => `<span class="pill pill--trait" data-rarity="${t.rarity}">${escapeHtml(t.name)}</span>`).join('')}</div>`;
   $('#end-destiny').innerHTML = heldItems;
 
@@ -902,11 +1056,13 @@ function finish(kind) {
     epitaph,
     lifeType,
     npc: epilogue,
+    cause,
+    emoji: journey.text,
   };
   drawResultCard(cardCanvas, cardData);
 
   const shareText = buildShareText(g, label, title, achUnlocked ? ach.title : null, grade, {
-    epitaph, lifeType, codex: afterCodex, wild: state.wild,
+    epitaph, lifeType, codex: afterCodex, wild: state.wild, emoji: journey.text, cause,
   });
   state.shareText = shareText;
 
@@ -934,7 +1090,7 @@ function finish(kind) {
     toast(ok ? '복사했습니다' : '복사하지 못했습니다');
   };
 
-  const challenge = buildChallengeText(g, grade, afterCodex);
+  const challenge = buildChallengeText(g, grade, afterCodex, journey.text);
   const challengeUrl = `${location.origin}${location.pathname}?date=${state.date}`;
   $('#btn-challenge').onclick = async () => {
     sfx.tap();
@@ -949,6 +1105,15 @@ function finish(kind) {
     end.hidden = true;
     replay({ rerollTraits: false });
   };
+
+  const emojiBtn = $('#btn-emoji');
+  if (emojiBtn) emojiBtn.onclick = async () => {
+    sfx.tap();
+    const ok = await copyText(`${journey.text}\n${state.game.seo_meta.canonical}`);
+    toast(ok ? '이모지 궤적을 복사했습니다' : '복사하지 못했습니다');
+  };
+
+  renderHeirloomPanel();
 
   const rerollEnd = $('#btn-reroll-end');
   if (rerollEnd) rerollEnd.onclick = () => {
@@ -981,8 +1146,12 @@ function replay({ rerollTraits }) {
   state.destiny.finalApplied = false;
   state.npc = { data: rollNpc(g.visual_era, state.rng), turn: 4 + Math.floor(state.rng() * 4), action: null, shown: false };
   state.newMilestone = null;
+  state.turns = [];
+  state.riskArmed = { wealth: true, reputation: true };
+  state.riskCount = 0;
   const ally = startingItem(g, state.destiny.traits);
   if (ally) state.destiny.items.push(ally);
+  equipHeirloom();
   $('#screen-start').hidden = true;
   $('#screen-play').hidden = false;
   $('#screen-mid').hidden = true;
@@ -990,6 +1159,48 @@ function replay({ rerollTraits }) {
   buildStatRows();
   buildTicks();
   renderTurn(1);
+}
+
+/* ------------------------------ 유물 계승 UI ----------------------------- */
+/** 엔딩 화면에서 이번 생의 소지품 중 1개를 골라 다음 생으로 넘긴다. */
+function renderHeirloomPanel() {
+  const box = $('#end-heirloom');
+  if (!box) return;
+  const items = state.destiny.items || [];
+  const saved = readHeirloom(localStorage);
+  box.hidden = false;
+  if (!items.length) {
+    box.innerHTML = `<p class="heirloom__title">✨ 유물 계승</p>
+      <p class="heirloom__desc">이번 생에는 남길 만한 물건이 없었습니다. 다음 생은 빈손으로 시작합니다.</p>`;
+    return;
+  }
+  box.innerHTML = `
+    <p class="heirloom__title">✨ 유물 계승</p>
+    <p class="heirloom__desc">이번 생이 끝나면 쥔 것은 사라집니다. <b>1개</b>를 골라 다음 생 1턴부터 들고 시작하세요.</p>
+    <div class="heirloom__list">${items.map((it) => `
+      <button class="heirloom__pick${it.heirloom ? ' is-heir' : ''}${saved?.id === it.id ? ' is-on' : ''}" type="button" data-item="${escapeHtml(it.id)}">
+        <b>${escapeHtml(it.name)}</b><i>${it.kind === '인연' ? '인연' : '소지품'}${it.heirloom ? ' · 계승 중' : ''}</i>
+      </button>`).join('')}</div>
+    <p class="heirloom__status tiny" id="heirloom-status">${saved ? `지금 지정된 유물 — ${escapeHtml(saved.name)}` : '아직 고르지 않았습니다.'}</p>`;
+  box.querySelectorAll('.heirloom__pick').forEach((btn) => {
+    btn.addEventListener('click', () => chooseHeirloom(btn.dataset.item));
+  });
+}
+
+function chooseHeirloom(id) {
+  const item = (state.destiny.items || []).find((it) => it.id === id);
+  if (!item) return;
+  const ok = writeHeirloom(localStorage, item, state.date);
+  const box = $('#end-heirloom');
+  box?.querySelectorAll('.heirloom__pick').forEach((b) => b.classList.toggle('is-on', b.dataset.item === id));
+  const status = $('#heirloom-status');
+  if (status) status.textContent = ok
+    ? `다음 생은 『${item.name}』과(와) 함께 시작합니다.`
+    : '저장하지 못했습니다(시크릿 모드일 수 있습니다).';
+  if (ok) {
+    sfx.gain();
+    toast(`계승 유물 지정 — ${item.name}`);
+  }
 }
 
 function buildShareText(g, label, title, ach, grade, extra = {}) {
@@ -1004,6 +1215,8 @@ function buildShareText(g, label, title, ach, grade, extra = {}) {
     stats,
     `운명: ${traits}`,
     items ? `쥔 것: ${items}` : null,
+    extra.cause ? `사인 — ${extra.cause}` : null,
+    extra.emoji ? `이번 생의 궤적 ${extra.emoji}` : null,
     ach ? `히든 업적: ${ach}` : null,
     extra.codex ? `도감 ${extra.codex.pct}%${extra.codex.title ? ` · ${extra.codex.title}` : ''}` : null,
     grade ? `나는 [${grade.label} · 상위 ${grade.pct}%]! 너는 어디까지 가나 해봐` : null,
@@ -1012,10 +1225,10 @@ function buildShareText(g, label, title, ach, grade, extra = {}) {
 }
 
 /** 친구에게 보내는 도전장 한 줄 — 같은 날짜 링크와 함께 쓴다. */
-function buildChallengeText(g, grade, codex) {
+function buildChallengeText(g, grade, codex, emoji = '') {
   const bit = grade ? `${grade.label} · 상위 ${grade.pct}%` : '중도 탈락';
   const codexBit = codex?.title ? ` (도감 ${codex.pct}% · ${codex.title})` : '';
-  return `오늘의 시대빙의 [${g.era_title}] — 나는 [${bit}]${codexBit}! 너는 어디까지 가나 해봐`;
+  return `오늘의 시대빙의 [${g.era_title}] — 나는 [${bit}]${codexBit}! ${emoji} 너는 어디까지 가나 해봐`;
 }
 
 /* ----------------------------- 엔딩 도감 표시 ---------------------------- */
@@ -1181,6 +1394,17 @@ function paintArcadeNote() {
   if (state.arcade) {
     el.innerHTML = `<span class="charm__badge">아케이드 승리 부적</span> 오늘의 아케이드 1판을 끝냈습니다 — 시작 운 +${ARCADE_CHARM}`;
   }
+}
+
+/** 지난 생에서 넘긴 유물. 다음 판 1턴부터 소지품으로 들고 시작한다. */
+function paintHeirloomNote() {
+  const el = $('#heirloom-note');
+  if (!el) return;
+  const item = readHeirloom(localStorage);
+  el.hidden = !item;
+  if (!item) { el.innerHTML = ''; return; }
+  el.innerHTML = `<span class="heirloom__badge">${heirloomBadge(item)}</span>`
+    + `<span class="heirloom__sub">1턴부터 ${item.kind === '인연' ? '인연' : '소지품'}으로 들고 시작합니다. 이번 생이 끝나면 소모됩니다.</span>`;
 }
 
 /* -------------------------------- 도감 저장 ------------------------------- */
