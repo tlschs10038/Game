@@ -1867,9 +1867,11 @@ body.is-wild .modes__btn.is-on { background: var(--accent); border-color: var(--
 .guide table.data { width: 100%; border-collapse: collapse; font-size: 13.5px; }
 .guide table.data caption { text-align: left; font-size: 11.5px; color: var(--muted); padding-bottom: 6px; }
 .guide table.data th,
-.guide table.data td { border-bottom: 1px solid var(--line); padding: 9px 8px; text-align: left; vertical-align: top; }
+.guide table.data td { border-bottom: 1px solid var(--line); padding: 9px 10px; text-align: left; vertical-align: top; }
 .guide table.data th { font-size: 11.5px; letter-spacing: .06em; color: var(--muted); font-weight: 600; white-space: nowrap; }
-.guide table.data td:first-child { white-space: nowrap; color: var(--muted); }
+.guide table.data td:first-child { color: var(--muted); }
+.guide table.data td:first-child b { color: var(--ink); font-size: 14px; }
+.guide table.data td b { font-weight: 600; }
 .guide .note-box {
   border: 1px dashed var(--line-strong);
   border-radius: 3px;
