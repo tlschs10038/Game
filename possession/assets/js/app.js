@@ -200,9 +200,15 @@ function renderStart() {
   startBtn.onclick = startGame;
 }
 
+/** 시작 수치 + 아케이드 부적(시작 운 +5). 화면과 실제 시작값이 같은 함수를 쓴다. */
+function startStatsWithCharm(g) {
+  const base = startingStats(g, state.destiny.traits);
+  return state.arcade ? applyChange(base, { luck: ARCADE_CHARM }) : base;
+}
+
 function renderTraits(animate = false) {
   const g = state.game.game_data;
-  const adj = startingStats(g, state.destiny.traits);
+  const adj = startStatsWithCharm(g);
   const wrapEl = $('#start-traits');
 
   wrapEl.innerHTML = state.destiny.traits.map((t) => {
@@ -272,8 +278,7 @@ function startGame() {
   sfx.tap();
   const g = state.game.game_data;
   state.turn = 1;
-  state.stats = startingStats(g, state.destiny.traits);
-  if (state.arcade) state.stats = applyChange(state.stats, { luck: ARCADE_CHARM });
+  state.stats = startStatsWithCharm(g);
   state.startStats = { ...state.stats };
   state.tags = {};
   state.path = [];
@@ -962,8 +967,7 @@ function replay({ rerollTraits }) {
   const g = state.game.game_data;
   if (rerollTraits) state.destiny.traits = rollTraitPair(state.rng, { wild: state.wild });
   state.turn = 1;
-  state.stats = startingStats(g, state.destiny.traits);
-  if (state.arcade) state.stats = applyChange(state.stats, { luck: ARCADE_CHARM });
+  state.stats = startStatsWithCharm(g);
   state.startStats = { ...state.stats };
   state.tags = {};
   state.path = [];
@@ -1002,6 +1006,7 @@ function buildShareText(g, label, title, ach, grade, extra = {}) {
     items ? `쥔 것: ${items}` : null,
     ach ? `히든 업적: ${ach}` : null,
     extra.codex ? `도감 ${extra.codex.pct}%${extra.codex.title ? ` · ${extra.codex.title}` : ''}` : null,
+    grade ? `나는 [${grade.label} · 상위 ${grade.pct}%]! 너는 어디까지 가나 해봐` : null,
     '#시대빙의 #10턴인생',
   ].filter(Boolean).join('\n');
 }
