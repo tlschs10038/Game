@@ -419,7 +419,7 @@ async function choose(index) {
     box.hidden = false;
     box.dataset.tier = '';
     $('#roll-of').textContent = `${chance.p} 이하 성공 · 대성공 ${chance.greatAt} 이하`;
-    await animateRoll(box, roll, chance);
+    await animateRoll(box, roll);
     resolved = resolveOutcome(ch, roll, ctx);
     $('#roll').dataset.tier = resolved.tier;
     $('#roll-tier').textContent = TIER_LABEL[resolved.tier];
@@ -466,26 +466,32 @@ async function choose(index) {
   next.focus({ preventScroll: true });
 }
 
-function animateRoll(box, roll, chance) {
+function animateRoll(box, roll) {
   return new Promise((resolve) => {
     const num = $('#roll-num');
-    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) {
+    let done = false;
+    const land = () => {
+      if (done) return;
+      done = true;
       num.textContent = String(roll);
       resolve();
-      return;
-    }
+    };
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { land(); return; }
+
+    // 굴리는 숫자는 연출일 뿐이라 게임 난수(state.rng)를 쓰지 않는다.
     const start = performance.now();
     const tick = (now) => {
-      const dt = now - start;
-      if (dt < 380) {
-        num.textContent = String(1 + Math.floor(state.rng() * 100));
+      if (done) return;
+      if (now - start < 380) {
+        num.textContent = String(1 + Math.floor(Math.random() * 100));
         requestAnimationFrame(tick);
       } else {
-        num.textContent = String(roll);
-        resolve();
+        land();
       }
     };
+    // 탭이 가려져 rAF 가 멈추는 경우에도 판정은 진행된다.
+    setTimeout(land, 800);
     box.classList.remove('is-rolling');
     void box.offsetWidth;
     box.classList.add('is-rolling');
