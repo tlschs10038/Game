@@ -104,20 +104,20 @@ export function drawResultCard(canvas, data) {
 
   // 엔딩 종류 + 희귀도 (+ 야생 배지)
   let kx = 96;
+  if (data.wild) {
+    ctx.font = `700 17px ${MONO}`;
+    const label = '야생';
+    const w = ctx.measureText(label).width + 22;
+    ctx.fillStyle = '#a4402c';
+    roundRect(ctx, kx, 190, w, 30, 4);
+    ctx.fill();
+    ctx.fillStyle = '#f4f1ea';
+    ctx.fillText(label, kx + 11, 212);
+    kx += w + 14;
+  }
   ctx.fillStyle = MUTED;
   ctx.font = `500 24px ${SANS}`;
   ctx.fillText(data.kindLabel || '엔딩', kx, 214);
-  if (data.wild) {
-    ctx.font = `700 18px ${MONO}`;
-    const label = '야생';
-    const w = ctx.measureText(label).width + 24;
-    const x = kx + ctx.measureText(data.kindLabel || '엔딩').width + 18;
-    ctx.fillStyle = '#a4402c';
-    roundRect(ctx, x, 188, w, 34, 4);
-    ctx.fill();
-    ctx.fillStyle = '#f4f1ea';
-    ctx.fillText(label, x + 12, 212);
-  }
 
   if (data.grade) {
     const text = `${data.grade.label} · 상위 ${data.grade.pct}%`;
@@ -235,13 +235,25 @@ export function drawResultCard(canvas, data) {
     py += 30;
   }
 
-  // 시대 한 줄 — 가운데 여백을 채운다
-  if (data.hook && py < 1000) {
-    const hookY = Math.min(1000, Math.max(py + 34, 880));
+  // 가운데 여백: 시대 한 줄 + 그날의 후일담
+  const bandTop = Math.min(Math.max(py + 26, 888), 946);
+  if (data.hook) {
     ctx.fillStyle = 'rgba(22,20,15,.42)';
     ctx.font = `400 24px ${SERIF}`;
     const hookLines = wrap(ctx, data.hook, W - 240).slice(0, 1);
-    ctx.fillText(hookLines[0] || '', 96, hookY);
+    ctx.fillText(hookLines[0] || '', 96, bandTop);
+  }
+  if (Array.isArray(data.npc) && data.npc.length) {
+    const labelY = bandTop + 44;
+    ctx.fillStyle = 'rgba(22,20,15,.5)';
+    ctx.font = `600 17px ${SANS}`;
+    ctx.fillText('그날의 후일담', 96, labelY);
+    const maxLines = labelY + 52 <= 1034 ? 2 : 1;
+    ctx.fillStyle = 'rgba(22,20,15,.72)';
+    ctx.font = `400 19px ${SANS}`;
+    const lines = wrap(ctx, data.npc.join(' '), W - 220).slice(0, maxLines);
+    let ny = labelY + 24;
+    for (const line of lines) { ctx.fillText(line, 96, ny); ny += 24; }
   }
 
   // 선택 기록 (A/B 10개)
@@ -262,18 +274,6 @@ export function drawResultCard(canvas, data) {
       ctx.fillText(key, x + 31, top + 27);
       ctx.textAlign = 'left';
     });
-  }
-
-  // 그날의 후일담 (NPC) — 아래쪽 고정 자리
-  if (Array.isArray(data.npc) && data.npc.length) {
-    ctx.fillStyle = 'rgba(22,20,15,.5)';
-    ctx.font = `600 17px ${SANS}`;
-    ctx.fillText('그날의 후일담', 96, 1162);
-    ctx.fillStyle = 'rgba(22,20,15,.72)';
-    ctx.font = `400 19px ${SANS}`;
-    const lines = wrap(ctx, data.npc.join(' '), W - 220).slice(0, 2);
-    let ny = 1186;
-    for (const line of lines) { ctx.fillText(line, 96, ny); ny += 24; }
   }
 
   // 도감 수집률 + 칭호 (하단 고정)
