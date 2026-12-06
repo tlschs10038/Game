@@ -123,7 +123,7 @@
     DA.on(document, 'da:played', render);
   }
 
-  /* ---------- 연속 플레이 (시대빙의와 같은 기록) ---------- */
+  /* ---------- 연속 플레이 (타인의 오늘과 같은 기록) ---------- */
 
   var streakSlot = document.querySelector('[data-streak]');
   if (streakSlot && DA.streak) {
