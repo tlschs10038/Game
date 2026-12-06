@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="빈 수레와 길게 늘어진 그림자">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#4b3f4e"/><stop offset="0.55" stop-color="#76625d"/><stop offset="1" stop-color="#9a7f6a"/>
+</linearGradient>
+<linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#9a7f6a" stop-opacity="0"/><stop offset="0.5" stop-color="#9a7f6a" stop-opacity="0.85"/><stop offset="1" stop-color="#9a7f6a" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#2e262e"/><stop offset="1" stop-color="#1b161a"/>
+</linearGradient>
+<linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#e6b67a" stop-opacity="0.55"/><stop offset="1" stop-color="#e6b67a" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ebc595" stop-opacity="0.5"/><stop offset="1" stop-color="#ebc595" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2"><stop offset="0" stop-color="#e6b67a" stop-opacity="0.45"/><stop offset="1" stop-color="#e6b67a" stop-opacity="0"/></radialGradient>
+<radialGradient id="vignette" cx="0.5" cy="0.45" r="0.78">
+<stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.38"/>
+</radialGradient>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#sky)"/><path d="M0 675 L0 430 L0 429.8 L130 417.6 L260 437.2 L390 425 L520 422.8 L650 429.6 L780 417.8 L910 416 L1040 410.8 L1170 410.9 L1200 675 Z" fill="#68554b"/><rect x="0" y="470" width="1200" height="205" fill="#584841"/><path d="M380 566 L990 546 L1120 620 L420 636 Z" fill="rgba(34,27,32,0.3)"/><path d="M470 420 L820 410 L832 520 L480 530 Z" fill="#1c161a"/><path d="M470 420 L820 410 L820 434 L470 444 Z" fill="#987856"/><line x1="480" y1="470" x2="828" y2="462" stroke="rgba(154,127,106,0.35)" stroke-width="2"/><circle cx="546" cy="542" r="50" fill="none" stroke="#161215" stroke-width="9"/><line x1="556" y1="542" x2="592" y2="542" stroke="#191418" stroke-width="4"/><line x1="551" y1="550.7" x2="569" y2="581.8" stroke="#191418" stroke-width="4"/><line x1="541" y1="550.7" x2="523" y2="581.8" stroke="#191418" stroke-width="4"/><line x1="536" y1="542" x2="500" y2="542" stroke="#191418" stroke-width="4"/><line x1="541" y1="533.3" x2="523" y2="502.2" stroke="#191418" stroke-width="4"/><line x1="551" y1="533.3" x2="569" y2="502.2" stroke="#191418" stroke-width="4"/><circle cx="764" cy="542" r="50" fill="none" stroke="#161215" stroke-width="9"/><line x1="774" y1="542" x2="810" y2="542" stroke="#191418" stroke-width="4"/><line x1="769" y1="550.7" x2="787" y2="581.8" stroke="#191418" stroke-width="4"/><line x1="759" y1="550.7" x2="741" y2="581.8" stroke="#191418" stroke-width="4"/><line x1="754" y1="542" x2="718" y2="542" stroke="#191418" stroke-width="4"/><line x1="759" y1="533.3" x2="741" y2="502.2" stroke="#191418" stroke-width="4"/><line x1="769" y1="533.3" x2="787" y2="502.2" stroke="#191418" stroke-width="4"/><line x1="470" y1="442" x2="330" y2="492" stroke="#1b1519" stroke-width="10" stroke-linecap="round"/><path d="M899.9 183 Q905 174.2 910.2 183 Q915.4 174.2 920.5 183" fill="none" stroke="rgba(34,27,32,0.45)" stroke-width="1.5" stroke-linecap="round"/><path d="M1043.4 177.2 Q1049.1 167.5 1054.7 177.2 Q1060.4 167.5 1066.1 177.2" fill="none" stroke="rgba(34,27,32,0.45)" stroke-width="1.5" stroke-linecap="round"/><path d="M888.3 199.4 Q891.3 194.2 894.4 199.4 Q897.5 194.2 900.6 199.4" fill="none" stroke="rgba(34,27,32,0.45)" stroke-width="1.5" stroke-linecap="round"/><rect x="0" y="0" width="1200" height="675" fill="url(#vignette)"/>
+<rect width="1200" height="675" filter="url(#grain)" opacity="0.045"/>
+</svg>

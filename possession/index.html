@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>시대빙의 — 매일 바뀌는 10턴 인생 시뮬레이션</title>
+<meta name="description" content="매일 자정 새로운 시대와 신분으로 바뀌는 10턴 인생 시뮬레이션. 체력·재산·운·평판을 들고 열 번의 선택을 지나면, 엔딩과 히든 업적이 남습니다.">
+<meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://tlschs10038.github.io/Game/possession/">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시대빙의">
+<meta property="og:title" content="시대빙의 — 오늘의 시대에 당신이 산다면">
+<meta property="og:description" content="매일 바뀌는 시대와 신분, 열 번의 선택. 오늘은 어떤 인생이 기다릴까요.">
+<meta property="og:url" content="https://tlschs10038.github.io/Game/possession/">
+<meta property="og:image" content="https://tlschs10038.github.io/Game/possession/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="시대빙의 — 오늘의 시대에 당신이 산다면">
+<meta name="twitter:description" content="매일 바뀌는 시대와 신분, 열 번의 선택.">
+<meta name="twitter:image" content="https://tlschs10038.github.io/Game/possession/images/og-card.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "시대빙의",
+  "alternateName": "Era Possession",
+  "description": "매일 바뀌는 시대와 신분으로 10턴을 사는 텍스트 인생 시뮬레이션.",
+  "genre": ["Text adventure", "Simulation", "Casual"],
+  "gamePlatform": "Web browser",
+  "playMode": "SinglePlayer",
+  "inLanguage": "ko-KR",
+  "isAccessibleForFree": true,
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "url": "https://tlschs10038.github.io/Game/possession/",
+  "publisher": { "@type": "Organization", "name": "시대빙의", "email": "tlschs10038@gmail.com" }
+}
+</script>
+
+<meta name="google-adsense-account" content="ca-pub-3579535751257390">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로</a>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="logo" href="./">시대빙의</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="archive.html">지난 인생</a>
+      <a href="about.html">소개</a>
+      <button class="sound" id="btn-sound" type="button" aria-pressed="true" aria-label="효과음 켜기/끄기">소리 켜짐</button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="ad ad-slot--top" data-ad-slot="top" aria-hidden="true"></div>
+</div>
+
+<main id="main" class="wrap">
+
+  <!-- 시작 화면 -->
+  <section id="screen-start" class="screen" aria-labelledby="era-title" hidden>
+    <figure class="hero">
+      <img id="hero-img" alt="" width="1200" height="675" decoding="async">
+      <span class="hero__date"><span id="date-label">오늘</span></span>
+    </figure>
+
+    <p class="eyebrow" id="start-kicker">오늘의 시대</p>
+    <h1 class="era__title" id="era-title">불러오는 중</h1>
+    <p class="hook" id="era-hook"></p>
+    <p class="intro" id="era-intro"></p>
+
+    <div class="start-stats" id="start-stats"></div>
+
+    <div class="actions actions--start">
+      <button class="btn btn--primary" id="btn-start" type="button">시작하기</button>
+    </div>
+    <p class="tiny">10턴 · 2분 · 로그인 없음 · <a href="archive.html">지난 인생</a> <span id="ach-note" hidden></span></p>
+
+    <!-- 검색엔진·심사용 본문 -->
+    <section class="prose" id="about-game" style="margin-top:34px">
+      <h2>시대빙의는 어떤 게임인가</h2>
+      <p>매일 자정, 새로운 시대와 신분이 하나씩 열립니다. 조선 후기의 보부상, 1999년 PC통신 동호회 운영자, 2086년 데이터 배달원처럼, 오늘의 사회 이슈를 그 시대의 언어로 비튼 시나리오가 준비됩니다. 플레이어는 체력·재산·운·평판 네 가지 수치를 들고 열 번의 선택을 지납니다.</p>
+      <p>선택마다 결과 문장과 수치 변화가 바로 나오고, 체력이나 재산이 0이 되면 그 자리에서 인생이 끝납니다. 열 번을 버티면 전설·현실·몰락 중 하나의 엔딩과, 조건을 만족했을 때만 열리는 히든 업적이 남습니다. 결과는 카드 이미지로 저장하거나 공유할 수 있습니다.</p>
+
+      <h2>규칙</h2>
+      <ul>
+        <li>모든 게임은 10턴으로 끝납니다. 선택지는 보통 두 개입니다.</li>
+        <li>수치는 0에서 100 사이이며, 체력 또는 재산이 0이 되면 중도 탈락입니다.</li>
+        <li>엔딩은 전설 → 현실 → 몰락 순서로 조건을 먼저 만족하는 쪽으로 정해집니다.</li>
+        <li>히든 업적은 특정 선택의 태그와 최종 수치로 판정됩니다. 힌트는 엔딩 화면에 나옵니다.</li>
+        <li>지난 날짜의 게임은 <a href="archive.html">지난 인생</a>에서 다시 플레이할 수 있습니다.</li>
+      </ul>
+
+      <h2>자주 묻는 질문</h2>
+      <details class="faq">
+        <summary>설치나 로그인이 필요한가요?</summary>
+        <p>아니요. 브라우저에서 바로 열리고, 계정·결제·개인정보 입력이 없습니다. 업적 기록은 그 브라우저에만 저장됩니다.</p>
+      </details>
+      <details class="faq">
+        <summary>게임은 언제 바뀌나요?</summary>
+        <p>한국 시간 자정을 기준으로 새 날짜의 시나리오가 열립니다. 지난 시나리오는 아카이브에 그대로 남습니다.</p>
+      </details>
+      <details class="faq">
+        <summary>실제 인물이나 기업이 나오나요?</summary>
+        <p>나오지 않습니다. 모든 시대와 사건은 보편적인 사회 현상을 각색한 가상의 이야기이며, 실존 인물·브랜드·저작권 캐릭터를 쓰지 않습니다.</p>
+      </details>
+      <details class="faq">
+        <summary>결과가 마음에 안 드는데 다시 할 수 있나요?</summary>
+        <p>같은 날의 게임은 몇 번이든 다시 할 수 있습니다. 선택 조합에 따라 1,024가지 경로가 있고, 엔딩도 달라집니다.</p>
+      </details>
+      <details class="faq">
+        <summary>버그나 이상한 문장을 발견했어요.</summary>
+        <p>아래 피드백으로 알려 주세요. 매일 아침 확인합니다.</p>
+      </details>
+    </section>
+  </section>
+
+  <!-- 플레이 화면 -->
+  <section id="screen-play" class="screen" aria-label="게임 진행" hidden>
+    <div class="hud">
+      <div class="hud__top">
+        <span id="turn-label">1 / 10</span>
+        <span id="era-mini"></span>
+      </div>
+      <div class="ticks" id="ticks" aria-hidden="true"></div>
+      <div class="stats" id="stats"></div>
+    </div>
+
+    <figure class="scene">
+      <img id="scene-img" alt="" width="1200" height="675" decoding="async">
+      <figcaption id="scene-cap"></figcaption>
+    </figure>
+
+    <p class="event__situation" id="situation"></p>
+    <div class="choices" id="choices"></div>
+
+    <div class="outcome" id="outcome" hidden>
+      <p class="outcome__text" id="outcome-text"></p>
+      <div class="deltas" id="deltas"></div>
+      <button class="btn btn--primary" id="btn-next" type="button">다음</button>
+    </div>
+  </section>
+
+  <!-- 5턴 결산 -->
+  <section id="screen-mid" class="screen mid" aria-label="5턴 결산" hidden>
+    <div id="mid-body"></div>
+    <div class="ad ad-slot--mid" data-ad-slot="mid" aria-hidden="true"></div>
+    <button class="btn btn--primary" id="btn-mid-next" type="button">이어서 하기</button>
+  </section>
+
+  <!-- 엔딩 -->
+  <section id="screen-end" class="screen" aria-label="엔딩" hidden>
+    <p class="eyebrow" id="end-kind"></p>
+    <h2 class="ending__title" id="end-title"></h2>
+    <p class="ending__desc" id="end-desc"></p>
+
+    <figure class="scene">
+      <img id="end-img" alt="" width="1200" height="675" decoding="async">
+    </figure>
+
+    <div class="end-stats" id="end-stats"></div>
+    <div class="ach" id="end-ach"></div>
+
+    <div class="card-wrap">
+      <canvas id="card" width="1080" height="1350" aria-label="결과 카드 미리보기"></canvas>
+    </div>
+
+    <div class="end-actions end-actions--row">
+      <button class="btn btn--sm" id="btn-download" type="button">카드 저장</button>
+      <button class="btn btn--sm btn--primary" id="btn-share" type="button">공유하기</button>
+      <button class="btn btn--sm" id="btn-copy" type="button">문구 복사</button>
+    </div>
+    <div class="actions">
+      <button class="btn btn--ghost" id="btn-retry" type="button">다시 하기</button>
+      <a class="btn btn--ghost" href="archive.html">지난 인생</a>
+      <a class="btn btn--ghost" href="#feedback">의견 보내기</a>
+    </div>
+
+    <div class="ad ad-slot--end" data-ad-slot="end" aria-hidden="true"></div>
+  </section>
+
+  <noscript>
+    <div class="prose">
+      <h2>자바스크립트가 필요합니다</h2>
+      <p>시대빙의는 브라우저에서 바로 도는 텍스트 게임입니다. 스크립트를 켜면 오늘의 시대가 열립니다.</p>
+    </div>
+  </noscript>
+
+  <div id="feedback"></div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <nav class="site-foot__links" aria-label="바닥글 메뉴">
+      <a href="./">오늘의 게임</a>
+      <a href="archive.html">지난 인생</a>
+      <a href="about.html">소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="mailto:tlschs10038@gmail.com">문의</a>
+    </nav>
+    <p>시대빙의 · 매일 바뀌는 10턴 인생 시뮬레이션<br>
+    모든 이야기와 이미지는 자체 제작한 가상의 콘텐츠입니다. © 2026</p>
+  </div>
+</footer>
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

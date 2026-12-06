@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>지난 인생 아카이브 | 시대빙의</title>
+<meta name="description" content="지난 날짜의 시대 빙의 시나리오를 날짜별로 다시 플레이하세요. 조선 후기 보부상부터 근미래 데이터 배달원까지, 열 번의 선택이 남은 기록.">
+<meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://tlschs10038.github.io/Game/possession/archive.html">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시대빙의">
+<meta property="og:title" content="지난 인생 아카이브 | 시대빙의">
+<meta property="og:description" content="날짜별 시대 시나리오를 다시 플레이하세요.">
+<meta property="og:url" content="https://tlschs10038.github.io/Game/possession/archive.html">
+<meta property="og:image" content="https://tlschs10038.github.io/Game/possession/images/og-card.png">
+<meta name="google-adsense-account" content="ca-pub-3579535751257390">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로</a>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="logo" href="./">시대빙의</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="./">오늘의 게임</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="ad ad-slot--top" data-ad-slot="top" aria-hidden="true"></div>
+</div>
+
+<main id="main" class="wrap">
+  <h1 class="page-title">지난 인생</h1>
+  <p class="page-sub">날짜를 골라 다시 살아 보세요. 오늘의 게임은 첫 번째 줄에 있습니다.</p>
+
+  <label class="skip" for="archive-search">검색</label>
+  <input class="search" id="archive-search" type="search" placeholder="시대, 키워드로 찾기 (예: 보부상, PC통신)" autocomplete="off">
+  <p class="archive__count" id="archive-count">불러오는 중</p>
+
+  <div id="archive-list" aria-live="polite"></div>
+  <p class="archive__error" id="archive-empty" hidden>조건에 맞는 기록이 없습니다.</p>
+
+  <div id="feedback"></div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <nav class="site-foot__links" aria-label="바닥글 메뉴">
+      <a href="./">오늘의 게임</a>
+      <a href="about.html">소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="mailto:tlschs10038@gmail.com">문의</a>
+    </nav>
+    <p>시대빙의 · 매일 바뀌는 10턴 인생 시뮬레이션 © 2026</p>
+  </div>
+</footer>
+
+<script type="module" src="assets/js/archive.js"></script>
+</body>
+</html>

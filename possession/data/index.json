@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "site": "시대빙의",
+  "base_url": "https://tlschs10038.github.io/Game/possession/",
+  "updated_at": "2026-12-06T11:50:02.627Z",
+  "count": 1,
+  "latest": "2026-12-06",
+  "games": [
+    {
+      "date": "2026-12-06",
+      "game_id": "2026-12-06",
+      "era_title": "조선 후기, 장시를 떠도는 보부상",
+      "era_hook": "등짐 하나에 전 재산을 싣고, 장시에서 장시로.",
+      "era_intro": "조선 후기, 장은 닷새마다 열린다. 소금과 무명을 등에 지고 장과 장 사이를 걷는 사람들이 있었다. 값은 흥정으로 정해지고, 신용은 장부에 남는다. 오늘 당신은 스물여덟 살 보부상이다. 등짐 하나와 장부 한 권, 그리고 아직 이름이 없는 장시가 기다린다.",
+      "visual_era": "joseon",
+      "keywords": [
+        "조선 후기",
+        "보부상",
+        "장시",
+        "시대 빙의",
+        "10턴 인생 시뮬레이션"
+      ],
+      "page_title": "조선 후기 보부상, 장시에서 열 번의 선택",
+      "meta_description": "등짐 하나로 장시를 떠도는 보부상이 되어 보세요. 통행세, 쌀값, 상권 독점 앞에서 열 번의 선택이 당신의 마지막 등짐을 결정합니다.",
+      "trending_keywords_used": [
+        "통행세 인상",
+        "쌀값 폭등",
+        "상권 독점"
+      ],
+      "ending_titles": {
+        "legendary": "장시를 잇는 이름",
+        "normal": "등짐 하나, 제 몫의 삶",
+        "bad": "빈 등짐"
+      },
+      "secret_title": "장부에 남은 이름",
+      "source": "fallback-1",
+      "is_fallback": false,
+      "path": "data/games/2026-12-06.json"
+    }
+  ]
+}

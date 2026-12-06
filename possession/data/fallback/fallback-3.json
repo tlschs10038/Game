@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "fallback-3",
+    "date": null,
+    "generated_at": "2026-12-06T20:44:00+09:00",
+    "generator": "manual",
+    "source": "fallback-3",
+    "is_fallback": true,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "2086년, 데이터 배달원의 열 번의 배차",
+    "meta_description": "평판 점수로 배차가 정해지는 도시. 구독형 주거와 자율 배송 로봇 사이에서, 사람 배달원의 열 번의 선택.",
+    "keywords": ["근미래", "스마트시티", "데이터 배달원", "시대 빙의", "10턴 인생 시뮬레이션"],
+    "og_title": "2086년, 데이터 배달원의 하루",
+    "og_description": "점수가 낮으면 배차가 끊긴다. 오늘 당신의 큐브에는 무엇이 들어 있을까.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/archive.html"
+  },
+  "sns_promo_post": {
+    "text": "2086년, 평판 점수로 배차가 정해지는 도시의 데이터 배달원. 열 번의 선택이 골목에 남을 이름을 결정합니다. #시대빙의 #근미래 #10턴인생",
+    "hashtags": ["#시대빙의", "#근미래", "#10턴인생"]
+  },
+  "game_data": {
+    "era_title": "2086년, 데이터 배달원의 하루",
+    "era_hook": "점수가 낮으면, 배차가 끊긴다.",
+    "era_intro": "2086년, 도시의 거리는 조용하다. 자율 배송 로봇이 대부분의 큐브를 나르고, 사람 배달원은 골목과 계단과 손도장이 필요한 곳에만 남았다. 당신은 스물일곱 살, 구역 42의 마지막 사람 배달원 중 하나다. 오늘 아침, 시민 앱이 당신의 평판 점수를 띄운다. 41점. 어제보다 3점 낮다.",
+    "era_visual_style": "cold cyan and pale sand palette, glass domes and thin towers, wet asphalt reflections, minimal interior detail, flat vector illustration, limited palette",
+    "visual_era": "sci_future",
+    "trending_keywords_used": ["구독형 주거", "알고리즘 심사", "자동화 대체"],
+    "starting_stats": { "health": 40, "wealth": 36, "luck": 48, "reputation": 40 },
+    "game_over_reason": "앱이 배차를 끊었다. 몸도, 통장도 더는 버티지 못한다. 구역 42의 골목은 조용해졌다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "시민 앱이 오늘의 평판 점수를 띄운다. 41점. 점수가 낮으면 배차가 줄어든다. 큐브 여섯 개가 대기 중이다.",
+        "visual_prompt": "Cold morning city street with delivery cubes lined up, thin towers above, faint interface glow on a wrist, minimal composition, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": ["scifi", "city", "dawn"],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "무리해서라도 배차를 다 받는다",
+            "tags": ["과감"],
+            "stat_change": { "health": -9, "wealth": 8, "luck": 0, "reputation": 4 },
+            "outcome_text": "열두 건을 돌았다. 다리는 저리고, 점수는 3점 올랐다."
+          },
+          {
+            "id": "1B",
+            "label": "적게 받고 점수를 관리한다",
+            "tags": ["신중"],
+            "stat_change": { "health": 3, "wealth": -4, "luck": 1, "reputation": 6 },
+            "outcome_text": "여섯 건만 돌았다. 대신 늦은 배송이 없었고, 앱은 조용했다."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "큐브 하나가 이상하다. 수취인 정보가 비어 있고, 발신인은 익명으로만 적혀 있다. 규정집은 즉시 신고하라고 한다.",
+        "visual_prompt": "Single delivery cube on wet pavement, blank label, cold streetlight, long reflection, suspenseful minimal composition, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": ["scifi", "deal", "night"],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "규정대로 신고한다",
+            "tags": ["원칙"],
+            "stat_change": { "health": 0, "wealth": -3, "luck": -2, "reputation": 7 },
+            "outcome_text": "신고 접수번호가 떨어졌다. 큐브는 회수됐고, 배차는 하루 줄었다."
+          },
+          {
+            "id": "2B",
+            "label": "열어 본다",
+            "tags": ["호기심"],
+            "stat_change": { "health": 0, "wealth": 7, "luck": 6, "reputation": -6 },
+            "outcome_text": "안엔 오래된 사진과 편지가 들었다. 다음 날 익명의 송금이 들어왔다."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "situation": "자율 배송 로봇이 골목을 막고 섰다. 손으로 밀면 규정 위반, 기다리면 지각이다. 뒤에서 큐브가 쌓인다.",
+        "visual_prompt": "Narrow alley blocked by a stalled delivery robot, stacked cubes behind, cold blue shade, flat vector illustration, tense composition",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": ["scifi", "alley", "crisis"],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "로봇을 밀어 치운다",
+            "tags": ["과감"],
+            "stat_change": { "health": -5, "wealth": 6, "luck": -4, "reputation": 3 },
+            "outcome_text": "지각은 면했다. 로봇은 삐 소리를 내며 다시 줄을 섰다."
+          },
+          {
+            "id": "3B",
+            "label": "기다리며 지각을 택한다",
+            "tags": ["원칙"],
+            "stat_change": { "health": 1, "wealth": -6, "luck": 0, "reputation": 5 },
+            "outcome_text": "이십 분을 기다렸다. 앱에 지각 하나가 찍혔다."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": true,
+        "situation": "집주인이 구독료를 올린다고 한다. 방 하나에 월 소득의 절반. 계약은 앱 안에서 세 번의 탭이면 끝난다.",
+        "visual_prompt": "Tiny capsule apartment, bed and stacked boxes, window showing distant towers, flat vector illustration, cold light with one warm lamp",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": ["scifi", "home", "crisis"],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "더 싼 구역으로 이사한다",
+            "tags": ["이동"],
+            "stat_change": { "health": -6, "wealth": 6, "luck": 3, "reputation": -3 },
+            "outcome_text": "이삿짐은 큐브 두 개였다. 새 구역은 밤에도 시끄러웠다."
+          },
+          {
+            "id": "4B",
+            "label": "버티며 다른 일을 구한다",
+            "tags": ["인내"],
+            "stat_change": { "health": -4, "wealth": -10, "luck": 0, "reputation": 4 },
+            "outcome_text": "구독료는 냈지만 저녁을 걸렀다. 앱은 식사 패턴 이상을 알렸다."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "같은 구역 동료가 점수 미달로 배차를 잃었다. 내 큐브를 나누면 나도 위험하다. 그의 손은 떨린다.",
+        "visual_prompt": "Two delivery workers in a stairwell, one leaning on the wall, cubes between them, dim light, flat vector illustration, muted palette",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": ["scifi", "rest", "people"],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "큐브를 나눠 준다",
+            "tags": ["의리"],
+            "stat_change": { "health": -7, "wealth": -5, "luck": 1, "reputation": 11 },
+            "outcome_text": "두 사람 몫을 혼자 돌았다. 저녁에 그가 큐브 하나를 밀어 넣고 갔다."
+          },
+          {
+            "id": "5B",
+            "label": "내 몫만 지킨다",
+            "tags": ["이기"],
+            "stat_change": { "health": 2, "wealth": 7, "luck": 0, "reputation": -8 },
+            "outcome_text": "오늘 점수는 올랐다. 그의 이름은 앱 목록에서 사라졌다."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "앱이 나를 재검토 대상으로 올렸다. 이유는 알려주지 않는다. 배차는 멈췄고, 이의 제기 창은 사흘간 열린다.",
+        "visual_prompt": "Blank interface panel glowing in a dark room, waiting indicator, reflected face, cold blue light, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": ["scifi", "interface", "night"],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "이의를 정식으로 제기한다",
+            "tags": ["원칙"],
+            "stat_change": { "health": -3, "wealth": -4, "luck": -4, "reputation": 8 },
+            "outcome_text": "사흘 뒤 답이 왔다. 오류였습니다. 점수는 돌아왔고, 사흘은 사라졌다."
+          },
+          {
+            "id": "6B",
+            "label": "점수를 올릴 일만 골라 받는다",
+            "tags": ["계산"],
+            "stat_change": { "health": 0, "wealth": 9, "luck": 4, "reputation": -6 },
+            "outcome_text": "쉬운 배차만 골랐다. 점수는 올랐지만 동료들이 나를 피했다."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "구역 전체가 정전됐다. 냉동 큐브가 녹고 있고, 앱은 아무 말도 하지 않는다. 손전등 하나가 남았다.",
+        "visual_prompt": "Blackout in a city alley, one handheld light, frost melting from a cube, faint reflections, high contrast, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": ["scifi", "night", "crisis"],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "직접 큐브를 옮겨 냉동고로 간다",
+            "tags": ["책임"],
+            "stat_change": { "health": -12, "wealth": -6, "luck": 0, "reputation": 9 },
+            "outcome_text": "새벽까지 왕복했다. 손은 얼었고, 사람들은 이름을 외웠다."
+          },
+          {
+            "id": "7B",
+            "label": "집에 남아 전기가 돌아오길 기다린다",
+            "tags": ["안전"],
+            "stat_change": { "health": 4, "wealth": -9, "luck": 0, "reputation": -5 },
+            "outcome_text": "전기는 아침에 돌아왔다. 녹은 큐브의 책임은 배달원 몫이었다."
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "situation": "시가 새 로봇 200대를 들여온다. 사람 배달원은 절반만 남는다. 관리직 지원 창이 오늘 밤 닫힌다.",
+        "visual_prompt": "Rows of identical delivery robots parked at night, one human silhouette walking between them, cold teal light, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": ["scifi", "machine", "crowd"],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "로봇 관리직에 지원한다",
+            "tags": ["적응"],
+            "stat_change": { "health": 1, "wealth": 5, "luck": 5, "reputation": -3 },
+            "outcome_text": "교육을 받고 로봇 열 대를 맡았다. 큐브는 이제 내가 들지 않는다."
+          },
+          {
+            "id": "8B",
+            "label": "사람 배달원으로 남는다",
+            "tags": ["자존"],
+            "stat_change": { "health": -5, "wealth": -8, "luck": 0, "reputation": 9 },
+            "outcome_text": "남은 사람은 열 명이었다. 골목의 어른들이 우리를 불렀다."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "situation": "무릎에서 소리가 난다. 클리닉은 예약이 두 달 밀렸고, 민간 시술은 이번 달 수입의 절반이다.",
+        "visual_prompt": "Empty clinic corridor with a queue screen, one seated figure holding a knee, cold white light, flat vector illustration, sparse composition",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": ["scifi", "rest", "body"],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "사비로 민간 클리닉에 간다",
+            "tags": ["건강"],
+            "stat_change": { "health": 9, "wealth": -9, "luck": 0, "reputation": 2 },
+            "outcome_text": "진단은 과사용. 주사 한 대에 이틀을 쉬었다."
+          },
+          {
+            "id": "9B",
+            "label": "참고 계속 뛴다",
+            "tags": ["과감"],
+            "stat_change": { "health": -11, "wealth": 6, "luck": -3, "reputation": 0 },
+            "outcome_text": "걸음이 조금 느려졌다. 앱은 배송 시간을 그대로 요구했다."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "올해 마지막 배차. 큐브 위에 마지막입니다라는 손글씨가 붙어 있다. 보낸 사람은 같은 구역 노인이다.",
+        "visual_prompt": "Last delivery of the year, a cube with a handwritten note, warm light from a doorway in a cold street, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": ["scifi", "city", "dusk"],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "이 구역에 남아 사람 배달원을 모은다",
+            "tags": ["의리"],
+            "stat_change": { "health": -3, "wealth": -9, "luck": 2, "reputation": 12 },
+            "outcome_text": "열 명이 모였다. 이름과 번호를 적은 종이가 벽에 붙었다."
+          },
+          {
+            "id": "10B",
+            "label": "새 구역으로 옮겨 처음부터 시작한다",
+            "tags": ["이동"],
+            "stat_change": { "health": -4, "wealth": 10, "luck": 5, "reputation": 0 },
+            "outcome_text": "새 구역의 앱은 내 이름을 몰랐다. 0점부터 다시 시작."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "alley-map",
+      "title": "골목의 지도",
+      "hint": "의리를 두 번 이상 지키고, 끝까지 구역에 이름을 남겨 보세요.",
+      "condition": { "min_stats": { "reputation": 65, "luck": 52 }, "tags_all": ["의리"], "tags_min": 2 }
+    },
+    "endings": {
+      "legendary": {
+        "title": "구역을 아는 사람",
+        "description": "앱은 골목을 모른다. 당신은 안다. 로봇이 지나가지 못하는 계단과, 문 앞에 두고 가야 하는 집들을. 구역 42는 이제 당신의 이름으로 불린다.",
+        "condition": { "min_stats": { "reputation": 62, "wealth": 38 } }
+      },
+      "normal": {
+        "title": "큐브 하나의 하루",
+        "description": "오늘도 큐브를 나르고, 오늘도 점수를 확인했다. 크게 오르지도 내리지도 않은 하루. 그래도 문 앞에서 누군가 고맙다고 했다.",
+        "condition": { "min_stats": { "reputation": 32 } }
+      },
+      "bad": {
+        "title": "신호 끊김",
+        "description": "앱에서 이름이 사라지면, 골목에서도 사라진다. 마지막 큐브는 끝내 배달되지 못했다.",
+        "condition": {}
+      }
+    }
+  }
+}

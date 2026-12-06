@@ -1,0 +1,1167 @@
+{
+  "schema_version": "1.0.0",
+  "size": [
+    1200,
+    675
+  ],
+  "base_path": "images/pool/",
+  "note": "모든 프롬프트는 작가명·스튜디오명·작품명 없이 화풍, 구도, 색감, 조명만 영문으로 적는다. 실제 파일은 build-image-pool.mjs 가 preset/palette/seed 로 결정적으로 그린 SVG다.",
+  "entries": [
+    {
+      "id": "era-joseon-01",
+      "file": "era-joseon-01.svg",
+      "category": "era",
+      "group": "joseon",
+      "tags": [
+        "joseon",
+        "dawn",
+        "roofs",
+        "mist",
+        "mountain"
+      ],
+      "alt_ko": "새벽 안개 아래로 기와지붕 마을이 이어지는 풍경",
+      "prompt": "Dawn over a low mountain ridge and clustered tiled roofs, thin mist, muted celadon sky, one warm paper lantern, wide establishing shot, soft ambient light, flat vector illustration, limited palette, subtle grain",
+      "palette": [
+        "#2b3a45",
+        "#9aa294",
+        "#171d1c",
+        "#e8c98d"
+      ],
+      "preset": "hanok-dawn",
+      "seed": 101
+    },
+    {
+      "id": "era-joseon-02",
+      "file": "era-joseon-02.svg",
+      "category": "era",
+      "group": "joseon",
+      "tags": [
+        "joseon",
+        "market",
+        "dusk",
+        "lantern",
+        "crowd"
+      ],
+      "alt_ko": "해질녘 장시의 천막과 등불, 오가는 사람들",
+      "prompt": "Crowded open-air market street at dusk, fabric awnings, hanging lanterns, silhouetted shoppers, warm ochre against deep indigo, low eye-level view, soft rim light, flat vector illustration, limited palette",
+      "palette": [
+        "#1d2637",
+        "#6b5a48",
+        "#14151a",
+        "#f0b466"
+      ],
+      "preset": "market-street",
+      "seed": 102
+    },
+    {
+      "id": "era-joseon-03",
+      "file": "era-joseon-03.svg",
+      "category": "era",
+      "group": "joseon",
+      "tags": [
+        "joseon",
+        "field",
+        "summer",
+        "path",
+        "rural"
+      ],
+      "alt_ko": "여름 논길과 멀리 보이는 초가집",
+      "prompt": "Terraced rice fields in late summer, narrow footpath, distant thatched roof, hazy horizon, sage green and pale gold, high vantage point, diffused daylight, flat vector illustration, limited palette",
+      "palette": [
+        "#a9b7ad",
+        "#e0d6b4",
+        "#4a5a48",
+        "#c9a45c"
+      ],
+      "preset": "field",
+      "seed": 103
+    },
+    {
+      "id": "era-joseon-04",
+      "file": "era-joseon-04.svg",
+      "category": "era",
+      "group": "joseon",
+      "tags": [
+        "joseon",
+        "harbor",
+        "fog",
+        "boat",
+        "water"
+      ],
+      "alt_ko": "안개 낀 갯가에 매어 둔 나룻배",
+      "prompt": "Small wooden harbor on a foggy morning, moored boats, coiled rope and nets, low tide mudflat, gray blue with rusty brown, wide shot, soft fog layers, flat vector illustration",
+      "palette": [
+        "#7d8a90",
+        "#c3c3b6",
+        "#2a3336",
+        "#a9603c"
+      ],
+      "preset": "harbor",
+      "seed": 104
+    },
+    {
+      "id": "era-modern-01",
+      "file": "era-modern-01.svg",
+      "category": "era",
+      "group": "modern_korea",
+      "tags": [
+        "modern",
+        "station",
+        "steam",
+        "dusk",
+        "rail"
+      ],
+      "alt_ko": "증기 기차가 떠나는 간이역 승강장",
+      "prompt": "Steam-era railway platform, iron canopy, departing train silhouette, coal smoke, sepia and slate gray, one-point perspective, strong backlight, flat vector illustration, limited palette",
+      "palette": [
+        "#6d6254",
+        "#c9b795",
+        "#241f1a",
+        "#e4b06a"
+      ],
+      "preset": "rail-station",
+      "seed": 105
+    },
+    {
+      "id": "era-modern-02",
+      "file": "era-modern-02.svg",
+      "category": "era",
+      "group": "modern_korea",
+      "tags": [
+        "modern",
+        "alley",
+        "lamp",
+        "night",
+        "brick"
+      ],
+      "alt_ko": "전등이 켜진 벽돌 골목과 전선",
+      "prompt": "Narrow brick alley with telegraph poles and laundry lines, early electric street lamp, dusty rose and charcoal, eye-level view, single side light, flat vector illustration",
+      "palette": [
+        "#33302f",
+        "#6e5147",
+        "#1a1717",
+        "#f2c680"
+      ],
+      "preset": "brick-alley",
+      "seed": 106
+    },
+    {
+      "id": "era-modern-03",
+      "file": "era-modern-03.svg",
+      "category": "era",
+      "group": "modern_korea",
+      "tags": [
+        "modern",
+        "port",
+        "night",
+        "boat",
+        "water"
+      ],
+      "alt_ko": "밤 항구의 배와 부두 불빛",
+      "prompt": "Working port at night, fishing boats and dock cranes, reflections on black water, cold blue with warm sodium lights, wide shot, low horizon, flat vector illustration",
+      "palette": [
+        "#101c28",
+        "#2c4256",
+        "#070c11",
+        "#e9a94f"
+      ],
+      "preset": "harbor",
+      "seed": 107
+    },
+    {
+      "id": "era-modern-04",
+      "file": "era-modern-04.svg",
+      "category": "era",
+      "group": "modern_korea",
+      "tags": [
+        "modern",
+        "town",
+        "dusk",
+        "roof",
+        "smoke"
+      ],
+      "alt_ko": "해질녘 낮은 지붕들이 늘어선 동네",
+      "prompt": "Low-rise town at dusk, tiled and tin roofs, chimney smoke, muted violet sky, wide shot, soft haze, flat vector illustration, limited palette",
+      "palette": [
+        "#3c3350",
+        "#a4737a",
+        "#1a1620",
+        "#f0b884"
+      ],
+      "preset": "city-towers",
+      "seed": 108
+    },
+    {
+      "id": "era-contemporary-01",
+      "file": "era-contemporary-01.svg",
+      "category": "era",
+      "group": "contemporary",
+      "tags": [
+        "contemporary",
+        "city",
+        "night",
+        "lights",
+        "skyline"
+      ],
+      "alt_ko": "불 켜진 도시의 밤 스카이라인",
+      "prompt": "Dense modern city at night, lit windows, layered skyline, deep blue haze, wide shot, tiny warm light points, flat vector illustration",
+      "palette": [
+        "#0d1522",
+        "#28405c",
+        "#060a10",
+        "#f5c46b"
+      ],
+      "preset": "city-towers",
+      "seed": 109
+    },
+    {
+      "id": "era-contemporary-02",
+      "file": "era-contemporary-02.svg",
+      "category": "era",
+      "group": "contemporary",
+      "tags": [
+        "contemporary",
+        "office",
+        "desk",
+        "night",
+        "window"
+      ],
+      "alt_ko": "야근하는 사무실 창가와 책상",
+      "prompt": "Late-night office interior, single desk lamp, scattered papers and a cold cup, city lights through a large window, warm pool of light in a dark room, eye-level, flat vector illustration",
+      "palette": [
+        "#12161d",
+        "#2b3646",
+        "#0a0d12",
+        "#e8b56a"
+      ],
+      "preset": "office-window",
+      "seed": 110
+    },
+    {
+      "id": "era-contemporary-03",
+      "file": "era-contemporary-03.svg",
+      "category": "era",
+      "group": "contemporary",
+      "tags": [
+        "contemporary",
+        "subway",
+        "platform",
+        "commute",
+        "crowd"
+      ],
+      "alt_ko": "사람들로 붐비는 지하철 승강장",
+      "prompt": "Busy underground platform, tiled wall, fluorescent strips, queue of commuters, cool gray and muted yellow, corridor perspective, flat vector illustration",
+      "palette": [
+        "#4a4f52",
+        "#8b8f8c",
+        "#22262a",
+        "#dfd6a8"
+      ],
+      "preset": "subway-platform",
+      "seed": 111
+    },
+    {
+      "id": "era-contemporary-04",
+      "file": "era-contemporary-04.svg",
+      "category": "era",
+      "group": "contemporary",
+      "tags": [
+        "contemporary",
+        "alley",
+        "rain",
+        "night",
+        "sign"
+      ],
+      "alt_ko": "비 내리는 골목 상가의 불빛",
+      "prompt": "Rainy back alley at night, low shop fronts, wet asphalt reflections, sparse glowing signs without text, teal and amber contrast, eye-level, flat vector illustration",
+      "palette": [
+        "#0f1a1f",
+        "#23343a",
+        "#070c0e",
+        "#e8a765"
+      ],
+      "preset": "brick-alley",
+      "seed": 112
+    },
+    {
+      "id": "era-future-01",
+      "file": "era-future-01.svg",
+      "category": "era",
+      "group": "sci_future",
+      "tags": [
+        "scifi",
+        "dome",
+        "towers",
+        "grid",
+        "dusk"
+      ],
+      "alt_ko": "돔과 솟은 탑이 늘어선 미래 도시",
+      "prompt": "Future city of glass domes and thin towers, pale grid sky, low sun behind haze, cool cyan and warm sand, wide establishing shot, flat vector illustration",
+      "palette": [
+        "#12303b",
+        "#7f9aa0",
+        "#08161b",
+        "#f0c894"
+      ],
+      "preset": "future-grid",
+      "seed": 113
+    },
+    {
+      "id": "era-future-02",
+      "file": "era-future-02.svg",
+      "category": "era",
+      "group": "sci_future",
+      "tags": [
+        "scifi",
+        "server",
+        "interior",
+        "blue",
+        "machine"
+      ],
+      "alt_ko": "푸른 빛이 새는 서버실 복도",
+      "prompt": "Server hall corridor, stacked racks with tiny indicator lights, cold blue spill, reflective floor, one-point perspective, deep shadow, flat vector illustration",
+      "palette": [
+        "#0a1520",
+        "#1d3b52",
+        "#050a0f",
+        "#63c7e0"
+      ],
+      "preset": "server-room",
+      "seed": 114
+    },
+    {
+      "id": "era-future-03",
+      "file": "era-future-03.svg",
+      "category": "era",
+      "group": "sci_future",
+      "tags": [
+        "scifi",
+        "towers",
+        "fog",
+        "skyline",
+        "dawn"
+      ],
+      "alt_ko": "안개 위로 솟은 초고층 타워들",
+      "prompt": "Ultra-tall towers rising above a sea of fog, thin bridges between them, pale dawn, minimal detail, cool gray with a warm rim, flat vector illustration",
+      "palette": [
+        "#2b3d4a",
+        "#a9b6b8",
+        "#101a20",
+        "#e7cba4"
+      ],
+      "preset": "city-towers",
+      "seed": 115
+    },
+    {
+      "id": "era-future-04",
+      "file": "era-future-04.svg",
+      "category": "era",
+      "group": "sci_future",
+      "tags": [
+        "scifi",
+        "subway",
+        "platform",
+        "machine",
+        "night"
+      ],
+      "alt_ko": "무인 열차가 서는 조용한 승강장",
+      "prompt": "Empty automated train platform, sealed glass doors, thin light strips, clean concrete, cool gray and mint accent, symmetrical perspective, flat vector illustration",
+      "palette": [
+        "#1b2429",
+        "#5d747a",
+        "#0d1316",
+        "#a8e0cf"
+      ],
+      "preset": "subway-platform",
+      "seed": 116
+    },
+    {
+      "id": "era-fantasy-01",
+      "file": "era-fantasy-01.svg",
+      "category": "era",
+      "group": "fantasy",
+      "tags": [
+        "fantasy",
+        "ruins",
+        "arch",
+        "fog",
+        "stone"
+      ],
+      "alt_ko": "무너진 아치와 안개 낀 폐허",
+      "prompt": "Broken stone arch in a misty ruin, scattered blocks, vines, cold gray green, low angle, pale diffuse light, flat vector illustration",
+      "palette": [
+        "#4a4f46",
+        "#9aa091",
+        "#1d211e",
+        "#c8b07a"
+      ],
+      "preset": "ruins-arch",
+      "seed": 117
+    },
+    {
+      "id": "era-fantasy-02",
+      "file": "era-fantasy-02.svg",
+      "category": "era",
+      "group": "fantasy",
+      "tags": [
+        "fantasy",
+        "field",
+        "dead",
+        "tree",
+        "ash"
+      ],
+      "alt_ko": "메마른 들판과 한 그루 마른 나무",
+      "prompt": "Barren field with a single bare tree, cracked earth, distant dead hills, ash gray and dull ochre, wide shot, heavy sky, flat vector illustration",
+      "palette": [
+        "#6a6a63",
+        "#b0aa9a",
+        "#2a2a26",
+        "#8a6a45"
+      ],
+      "preset": "field",
+      "seed": 118
+    },
+    {
+      "id": "era-fantasy-03",
+      "file": "era-fantasy-03.svg",
+      "category": "era",
+      "group": "fantasy",
+      "tags": [
+        "fantasy",
+        "harbor",
+        "mist",
+        "boat",
+        "ruin"
+      ],
+      "alt_ko": "잊힌 항구에 남은 낡은 배",
+      "prompt": "Forgotten harbor in heavy mist, a listing wooden boat, broken pier posts, desaturated teal and rust, wide shot, flat vector illustration",
+      "palette": [
+        "#5c6a68",
+        "#a8b3ad",
+        "#1b2321",
+        "#9a5f3e"
+      ],
+      "preset": "harbor",
+      "seed": 119
+    },
+    {
+      "id": "era-fantasy-04",
+      "file": "era-fantasy-04.svg",
+      "category": "era",
+      "group": "fantasy",
+      "tags": [
+        "fantasy",
+        "towers",
+        "ruin",
+        "night",
+        "skyline"
+      ],
+      "alt_ko": "반쯤 무너진 탑들의 실루엣",
+      "prompt": "Half-collapsed towers against a dark sky, jagged silhouettes, faint green glow on the horizon, low camera, flat vector illustration",
+      "palette": [
+        "#141a1c",
+        "#3d4a45",
+        "#080b0c",
+        "#9fd0a8"
+      ],
+      "preset": "city-towers",
+      "seed": 120
+    },
+    {
+      "id": "ev-windfall-01",
+      "file": "ev-windfall-01.svg",
+      "category": "event",
+      "group": "windfall",
+      "tags": [
+        "windfall",
+        "coins",
+        "gold",
+        "dark",
+        "closeup"
+      ],
+      "alt_ko": "어둠 위로 쏟아진 금화 더미",
+      "prompt": "Pile of plain gold coins scattered on dark cloth, single hard light from the left, strong rim highlight, deep shadow, macro composition, flat vector illustration",
+      "palette": [
+        "#1a1710",
+        "#3a2f1c",
+        "#0b0906",
+        "#f2c45c"
+      ],
+      "preset": "coins",
+      "seed": 121
+    },
+    {
+      "id": "ev-windfall-02",
+      "file": "ev-windfall-02.svg",
+      "category": "event",
+      "group": "windfall",
+      "tags": [
+        "windfall",
+        "sunrise",
+        "light",
+        "hills",
+        "hope"
+      ],
+      "alt_ko": "지평선 위로 터지는 아침 빛",
+      "prompt": "Sunburst over low hills, long soft rays, warm amber sky fading to pale blue, minimal foreground, wide shot, flat vector illustration",
+      "palette": [
+        "#5d4a3a",
+        "#f0c37a",
+        "#2b2118",
+        "#fff1cf"
+      ],
+      "preset": "crest-sun",
+      "seed": 122
+    },
+    {
+      "id": "ev-windfall-03",
+      "file": "ev-windfall-03.svg",
+      "category": "event",
+      "group": "windfall",
+      "tags": [
+        "windfall",
+        "crowd",
+        "celebration",
+        "night",
+        "light"
+      ],
+      "alt_ko": "빛을 등지고 환호하는 사람들의 실루엣",
+      "prompt": "Celebrating crowd silhouettes against a bright backlight, raised arms, confetti specks, night setting, strong contrast, flat vector illustration",
+      "palette": [
+        "#1b1a22",
+        "#7a5f3f",
+        "#0c0b10",
+        "#ffd98a"
+      ],
+      "preset": "crowd",
+      "seed": 123
+    },
+    {
+      "id": "ev-windfall-04",
+      "file": "ev-windfall-04.svg",
+      "category": "event",
+      "group": "windfall",
+      "tags": [
+        "windfall",
+        "market",
+        "warm",
+        "trade",
+        "evening"
+      ],
+      "alt_ko": "값이 오르는 장터의 뜨거운 열기",
+      "prompt": "Busy market scene in warm evening light, hands exchanging goods, awnings overhead, orange and deep brown, slight low angle, flat vector illustration",
+      "palette": [
+        "#3a2a22",
+        "#8a5a33",
+        "#1a120d",
+        "#ffc06a"
+      ],
+      "preset": "market-street",
+      "seed": 124
+    },
+    {
+      "id": "ev-crisis-01",
+      "file": "ev-crisis-01.svg",
+      "category": "event",
+      "group": "crisis",
+      "tags": [
+        "crisis",
+        "storm",
+        "tree",
+        "rain",
+        "wind",
+        "mountain"
+      ],
+      "alt_ko": "빗줄기 속에서 휘어진 나무",
+      "prompt": "Bent bare tree in heavy slanted rain, dark storm sky, wind streaks, high contrast silhouette, flat vector illustration",
+      "palette": [
+        "#20262b",
+        "#4a555c",
+        "#0a0d0f",
+        "#c9d4d6"
+      ],
+      "preset": "storm",
+      "seed": 125
+    },
+    {
+      "id": "ev-crisis-02",
+      "file": "ev-crisis-02.svg",
+      "category": "event",
+      "group": "crisis",
+      "tags": [
+        "crisis",
+        "cart",
+        "empty",
+        "shadow",
+        "dusk"
+      ],
+      "alt_ko": "빈 수레와 길게 늘어진 그림자",
+      "prompt": "Empty wooden handcart on flat ground, long hard shadow, low dusk light, empty space around it, muted brown and violet, flat vector illustration",
+      "palette": [
+        "#4b3f4e",
+        "#9a7f6a",
+        "#221b20",
+        "#e6b67a"
+      ],
+      "preset": "empty-cart",
+      "seed": 126
+    },
+    {
+      "id": "ev-crisis-03",
+      "file": "ev-crisis-03.svg",
+      "category": "event",
+      "group": "crisis",
+      "tags": [
+        "crisis",
+        "window",
+        "rain",
+        "blur",
+        "interior",
+        "contemporary"
+      ],
+      "alt_ko": "비가 흐르는 창과 흐릿한 바깥 불빛",
+      "prompt": "Rain running down a dark window, blurred warm lights outside, interior silhouette, shallow focus feel, flat vector illustration",
+      "palette": [
+        "#131a20",
+        "#2c3a44",
+        "#080c0f",
+        "#d99a5b"
+      ],
+      "preset": "window-rain",
+      "seed": 127
+    },
+    {
+      "id": "ev-crisis-04",
+      "file": "ev-crisis-04.svg",
+      "category": "event",
+      "group": "crisis",
+      "tags": [
+        "crisis",
+        "hill",
+        "path",
+        "storm",
+        "dusk"
+      ],
+      "alt_ko": "폭풍이 몰려오는 언덕길",
+      "prompt": "Winding path up a bare hill, heavy clouds gathering, thin light at the horizon, wind-blown grass, muted green gray, flat vector illustration",
+      "palette": [
+        "#2e3733",
+        "#6f7a6d",
+        "#101512",
+        "#cfd0b6"
+      ],
+      "preset": "road-hill",
+      "seed": 128
+    },
+    {
+      "id": "ev-deal-01",
+      "file": "ev-deal-01.svg",
+      "category": "event",
+      "group": "deal",
+      "tags": [
+        "deal",
+        "ledger",
+        "ink",
+        "seal",
+        "desk"
+      ],
+      "alt_ko": "장부와 붓, 붉게 찍힌 도장",
+      "prompt": "Open ledger on a wooden desk, brush and ink stone, red seal mark, single candle light, warm cream paper on dark ground, overhead angle, flat vector illustration",
+      "palette": [
+        "#1b1712",
+        "#3b3227",
+        "#0c0a08",
+        "#e9d6ac"
+      ],
+      "preset": "ledger",
+      "seed": 129
+    },
+    {
+      "id": "ev-deal-02",
+      "file": "ev-deal-02.svg",
+      "category": "event",
+      "group": "deal",
+      "tags": [
+        "deal",
+        "lantern",
+        "night",
+        "shadow",
+        "quiet"
+      ],
+      "alt_ko": "어둠 속에 홀로 놓인 등불",
+      "prompt": "Single paper lantern glowing in near darkness, faint textured wall behind, warm pool of light, centered composition, flat vector illustration",
+      "palette": [
+        "#100e0c",
+        "#2a231c",
+        "#050404",
+        "#f6c471"
+      ],
+      "preset": "lantern",
+      "seed": 130
+    },
+    {
+      "id": "ev-deal-03",
+      "file": "ev-deal-03.svg",
+      "category": "event",
+      "group": "deal",
+      "tags": [
+        "deal",
+        "night",
+        "rain",
+        "window",
+        "whisper"
+      ],
+      "alt_ko": "비 오는 밤 창가에서 오가는 이야기",
+      "prompt": "Two silhouetted figures at a rainy window at night, warm lamp behind them, raindrops on glass, low key lighting, flat vector illustration",
+      "palette": [
+        "#101720",
+        "#2a3a48",
+        "#060a0d",
+        "#e0a863"
+      ],
+      "preset": "window-rain",
+      "seed": 131
+    },
+    {
+      "id": "ev-deal-04",
+      "file": "ev-deal-04.svg",
+      "category": "event",
+      "group": "deal",
+      "tags": [
+        "deal",
+        "market",
+        "bargain",
+        "hands",
+        "closeup"
+      ],
+      "alt_ko": "값을 두고 다투는 두 사람의 손",
+      "prompt": "Close view of two negotiating hands over a counter, warm hanging light above, shallow depth, ochre and umber, flat vector illustration",
+      "palette": [
+        "#241a14",
+        "#5b4028",
+        "#0f0a08",
+        "#f2b06a"
+      ],
+      "preset": "market-street",
+      "seed": 132
+    },
+    {
+      "id": "ev-rest-01",
+      "file": "ev-rest-01.svg",
+      "category": "event",
+      "group": "rest",
+      "tags": [
+        "rest",
+        "lantern",
+        "warm",
+        "night",
+        "calm",
+        "generic"
+      ],
+      "alt_ko": "따뜻한 등잔 아래의 조용한 밤",
+      "prompt": "Warm lantern light in a quiet room, soft shadow edges, deep brown background, centered still composition, flat vector illustration",
+      "palette": [
+        "#171310",
+        "#33291f",
+        "#0a0806",
+        "#f7d29a"
+      ],
+      "preset": "lantern",
+      "seed": 133
+    },
+    {
+      "id": "ev-rest-02",
+      "file": "ev-rest-02.svg",
+      "category": "event",
+      "group": "rest",
+      "tags": [
+        "rest",
+        "field",
+        "afternoon",
+        "calm",
+        "path"
+      ],
+      "alt_ko": "조용한 들길의 오후",
+      "prompt": "Quiet country path in soft afternoon light, low grass, distant tree line, warm green and straw, wide shot, flat vector illustration",
+      "palette": [
+        "#9aa98c",
+        "#dfd4ac",
+        "#445140",
+        "#c8a45e"
+      ],
+      "preset": "field",
+      "seed": 134
+    },
+    {
+      "id": "ev-rest-03",
+      "file": "ev-rest-03.svg",
+      "category": "event",
+      "group": "rest",
+      "tags": [
+        "rest",
+        "harbor",
+        "dawn",
+        "water",
+        "still"
+      ],
+      "alt_ko": "고요한 새벽 갯가",
+      "prompt": "Still harbor at first light, flat water with a single boat, pale pink and gray sky, wide empty composition, flat vector illustration",
+      "palette": [
+        "#8a8f95",
+        "#d8c8bb",
+        "#2b3336",
+        "#c08a6a"
+      ],
+      "preset": "harbor",
+      "seed": 135
+    },
+    {
+      "id": "ev-rest-04",
+      "file": "ev-rest-04.svg",
+      "category": "event",
+      "group": "rest",
+      "tags": [
+        "rest",
+        "office",
+        "empty",
+        "night",
+        "window",
+        "contemporary"
+      ],
+      "alt_ko": "불 꺼진 사무실의 창가",
+      "prompt": "Dark empty office, monitor off, city lights through the window, one cold blue glow, quiet composition, flat vector illustration",
+      "palette": [
+        "#0f141a",
+        "#26333f",
+        "#06090c",
+        "#8fb6cc"
+      ],
+      "preset": "office-window",
+      "seed": 136
+    },
+    {
+      "id": "ev-crowd-01",
+      "file": "ev-crowd-01.svg",
+      "category": "event",
+      "group": "crowd",
+      "tags": [
+        "crowd",
+        "gate",
+        "people",
+        "evening",
+        "silhouette"
+      ],
+      "alt_ko": "성문 앞에 모여든 사람들",
+      "prompt": "Crowd gathered in front of a tall gate, backlit silhouettes, dusty evening light, layered depth, flat vector illustration",
+      "palette": [
+        "#3a3630",
+        "#8a7860",
+        "#15120f",
+        "#ecc98f"
+      ],
+      "preset": "crowd",
+      "seed": 137
+    },
+    {
+      "id": "ev-crowd-02",
+      "file": "ev-crowd-02.svg",
+      "category": "event",
+      "group": "crowd",
+      "tags": [
+        "crowd",
+        "market",
+        "dense",
+        "day",
+        "noise"
+      ],
+      "alt_ko": "빽빽하게 들어찬 장터 인파",
+      "prompt": "Dense market crowd from behind, heads and baskets, awnings overhead, cluttered composition, warm dust light, flat vector illustration",
+      "palette": [
+        "#4a3c2c",
+        "#a3825c",
+        "#1d1610",
+        "#f0c68a"
+      ],
+      "preset": "market-street",
+      "seed": 138
+    },
+    {
+      "id": "ev-crowd-03",
+      "file": "ev-crowd-03.svg",
+      "category": "event",
+      "group": "crowd",
+      "tags": [
+        "crowd",
+        "square",
+        "city",
+        "night",
+        "protest",
+        "contemporary"
+      ],
+      "alt_ko": "광장을 가득 채운 사람들의 물결",
+      "prompt": "Large crowd filling a city square at night, scattered lights, tall buildings behind, high vantage point, cool blue with warm sparks, flat vector illustration",
+      "palette": [
+        "#101823",
+        "#2b3c52",
+        "#070b10",
+        "#f2c06a"
+      ],
+      "preset": "crowd",
+      "seed": 139
+    },
+    {
+      "id": "ev-crowd-04",
+      "file": "ev-crowd-04.svg",
+      "category": "event",
+      "group": "crowd",
+      "tags": [
+        "crowd",
+        "subway",
+        "commute",
+        "morning",
+        "queue",
+        "contemporary"
+      ],
+      "alt_ko": "출근길 승강장의 사람들",
+      "prompt": "Morning platform queue, people in coats seen from behind, fluorescent ceiling light, gray tile, flat vector illustration",
+      "palette": [
+        "#575d60",
+        "#9aa09c",
+        "#23282c",
+        "#e2d9b0"
+      ],
+      "preset": "subway-platform",
+      "seed": 140
+    },
+    {
+      "id": "end-legendary-01",
+      "file": "end-legendary-01.svg",
+      "category": "ending",
+      "group": "legendary",
+      "tags": [
+        "ending",
+        "sunrise",
+        "hills",
+        "birds",
+        "triumph"
+      ],
+      "alt_ko": "해 위로 솟은 언덕과 날아오르는 새들",
+      "prompt": "Hilltop above a rising sun, long rays, small birds scattering, warm gold and deep blue, wide heroic composition, flat vector illustration",
+      "palette": [
+        "#3a4c66",
+        "#f2c37c",
+        "#161d26",
+        "#fff0c9"
+      ],
+      "preset": "crest-sun",
+      "seed": 141
+    },
+    {
+      "id": "end-legendary-02",
+      "file": "end-legendary-02.svg",
+      "category": "ending",
+      "group": "legendary",
+      "tags": [
+        "ending",
+        "sunset",
+        "red",
+        "peak",
+        "achievement"
+      ],
+      "alt_ko": "붉은 하늘 아래 우뚝 선 정상",
+      "prompt": "Lone peak under a deep red sunset, layered clouds, rim light on the ridge, monumental scale, flat vector illustration",
+      "palette": [
+        "#40202a",
+        "#c4643f",
+        "#150a0d",
+        "#ffd08a"
+      ],
+      "preset": "crest-sun",
+      "seed": 142
+    },
+    {
+      "id": "end-legendary-03",
+      "file": "end-legendary-03.svg",
+      "category": "ending",
+      "group": "legendary",
+      "tags": [
+        "ending",
+        "city",
+        "dawn",
+        "light",
+        "success"
+      ],
+      "alt_ko": "빛으로 물든 도시의 새벽",
+      "prompt": "City skyline at sunrise, gold light on glass towers, thin mist, wide shot, flat vector illustration",
+      "palette": [
+        "#2b3a4a",
+        "#d9a468",
+        "#0c1319",
+        "#ffe9b5"
+      ],
+      "preset": "city-towers",
+      "seed": 143
+    },
+    {
+      "id": "end-legendary-04",
+      "file": "end-legendary-04.svg",
+      "category": "ending",
+      "group": "legendary",
+      "tags": [
+        "ending",
+        "road",
+        "hill",
+        "sunrise",
+        "climb"
+      ],
+      "alt_ko": "빛을 향해 언덕을 오르는 길",
+      "prompt": "Path climbing toward a low sun, long shadows behind, open sky, warm light with cool shade, flat vector illustration",
+      "palette": [
+        "#4a5566",
+        "#e8b878",
+        "#1a1e22",
+        "#fff2d2"
+      ],
+      "preset": "road-hill",
+      "seed": 144
+    },
+    {
+      "id": "end-normal-01",
+      "file": "end-normal-01.svg",
+      "category": "ending",
+      "group": "normal",
+      "tags": [
+        "ending",
+        "street",
+        "morning",
+        "quiet",
+        "ordinary"
+      ],
+      "alt_ko": "아침 햇살이 드는 조용한 골목",
+      "prompt": "Quiet residential street in early morning light, low buildings, one walking figure, long soft shadows, warm gray and sage, flat vector illustration",
+      "palette": [
+        "#b9bdb0",
+        "#efe6cf",
+        "#5a5e55",
+        "#d9b382"
+      ],
+      "preset": "quiet-street",
+      "seed": 145
+    },
+    {
+      "id": "end-normal-02",
+      "file": "end-normal-02.svg",
+      "category": "ending",
+      "group": "normal",
+      "tags": [
+        "ending",
+        "office",
+        "morning",
+        "desk",
+        "routine"
+      ],
+      "alt_ko": "햇살 드는 창가 책상",
+      "prompt": "Morning light on a tidy desk by a window, mug and papers, calm neutral colors, flat vector illustration",
+      "palette": [
+        "#d8d2c4",
+        "#f3ecdc",
+        "#6b6357",
+        "#c9a06a"
+      ],
+      "preset": "office-window",
+      "seed": 146
+    },
+    {
+      "id": "end-normal-03",
+      "file": "end-normal-03.svg",
+      "category": "ending",
+      "group": "normal",
+      "tags": [
+        "ending",
+        "field",
+        "walk",
+        "day",
+        "life"
+      ],
+      "alt_ko": "일상을 걷는 들길",
+      "prompt": "Person walking a field path at noon, wide open landscape, soft green and straw, gentle light, flat vector illustration",
+      "palette": [
+        "#9fb09a",
+        "#e6dcb8",
+        "#4d5a49",
+        "#c8a76a"
+      ],
+      "preset": "field",
+      "seed": 147
+    },
+    {
+      "id": "end-bad-01",
+      "file": "end-bad-01.svg",
+      "category": "ending",
+      "group": "bad",
+      "tags": [
+        "ending",
+        "ash",
+        "ruin",
+        "gray",
+        "loss"
+      ],
+      "alt_ko": "재와 연기만 남은 들판",
+      "prompt": "Barren field covered in ash, broken pillar, drifting smoke, desaturated gray with a dull ember, wide shot, flat vector illustration",
+      "palette": [
+        "#5a5a58",
+        "#9a9891",
+        "#262524",
+        "#8a5b3a"
+      ],
+      "preset": "ash-field",
+      "seed": 148
+    },
+    {
+      "id": "end-bad-02",
+      "file": "end-bad-02.svg",
+      "category": "ending",
+      "group": "bad",
+      "tags": [
+        "ending",
+        "cart",
+        "empty",
+        "dusk",
+        "alone"
+      ],
+      "alt_ko": "해 질 녘 홀로 남은 빈 수레",
+      "prompt": "Empty cart on a dark road at dusk, one faint light far away, cold violet and brown, minimal composition, flat vector illustration",
+      "palette": [
+        "#2e2836",
+        "#6d5a4d",
+        "#141018",
+        "#c99a68"
+      ],
+      "preset": "empty-cart",
+      "seed": 149
+    },
+    {
+      "id": "end-bad-03",
+      "file": "end-bad-03.svg",
+      "category": "ending",
+      "group": "bad",
+      "tags": [
+        "ending",
+        "storm",
+        "night",
+        "rain",
+        "end"
+      ],
+      "alt_ko": "끝나지 않는 밤비",
+      "prompt": "Heavy night rain over an empty road, faint reflection, almost monochrome blue, low contrast, flat vector illustration",
+      "palette": [
+        "#161d22",
+        "#323d44",
+        "#070a0c",
+        "#8ea3ad"
+      ],
+      "preset": "storm",
+      "seed": 150
+    }
+  ]
+}

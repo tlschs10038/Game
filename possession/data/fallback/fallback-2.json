@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "fallback-2",
+    "date": null,
+    "generated_at": "2026-12-06T20:42:00+09:00",
+    "generator": "manual",
+    "source": "fallback-2",
+    "is_fallback": true,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1999년, PC통신 밤샘과 벤처 바람",
+    "meta_description": "낮에는 세무사 사무실, 밤에는 PC통신 동호회. 외환 위기와 벤처 열풍이 교차하던 1999년, 스물넷의 열 번의 밤.",
+    "keywords": ["1999년", "PC통신", "벤처", "시대 빙의", "10턴 인생 시뮬레이션"],
+    "og_title": "1999년, 모뎀 소리와 함께한 스물넷",
+    "og_description": "삐- 소리와 함께 세상이 좁아지던 밤. 당신의 게시판은 살아남을까요.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/archive.html"
+  },
+  "sns_promo_post": {
+    "text": "1999년, 낮에는 장부 밤에는 모뎀. 외환 위기와 벤처 열풍 사이에서 열 번의 선택을 해보세요. #시대빙의 #PC통신 #10턴인생",
+    "hashtags": ["#시대빙의", "#PC통신", "#10턴인생"]
+  },
+  "game_data": {
+    "era_title": "1999년, PC통신 밤샘과 벤처 바람",
+    "era_hook": "낮에는 장부, 밤에는 모뎀.",
+    "era_intro": "1999년. 나라가 흔들린 다음 해, 거리에는 아직 빈 사무실이 남아 있다. 집에는 14.4k 모뎀이 있고, 밤이 되면 전화선을 타고 사람들이 들어온다. 당신은 스물넷, 낮에는 세무사 사무실에서 장부를 맞추고 밤에는 동호회 게시판을 지킨다. 내일 아침, 회사 게시판에 명예퇴직 신청서가 붙는다.",
+    "era_visual_style": "sepia and desaturated teal palette, cramped interiors, monitor and lamp glow, low light, telephone wires, flat vector illustration, subtle grain",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": ["통신망 유료화", "명예퇴직", "벤처 투자 열풍"],
+    "starting_stats": { "health": 36, "wealth": 36, "luck": 52, "reputation": 36 },
+    "game_over_reason": "몸이 먼저 꺼졌다. 모뎀은 아직 켜져 있지만, 당신의 밤은 여기서 끝났다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "밤 열한 시, 모뎀이 삐- 소리를 낸다. 게시판에 처음 쓴 글에 답글이 세 개 붙었다. 손가락이 먼저 움직인다.",
+        "visual_prompt": "Cramped room at night, old desktop computer with a glowing monitor, single desk lamp, telephone cable across the floor, warm light in darkness, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": ["modern", "desk", "night"],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "답글마다 정성스럽게 다시 쓴다",
+            "tags": ["성실"],
+            "stat_change": { "health": -6, "wealth": 0, "luck": 2, "reputation": 8 },
+            "outcome_text": "새벽 세 시까지 키보드를 두드렸다. 다음 날 눈이 붓고, 게시판엔 내 이름이 남았다."
+          },
+          {
+            "id": "1B",
+            "label": "좋은 글만 골라 짧게 답한다",
+            "tags": ["계산"],
+            "stat_change": { "health": 1, "wealth": 2, "luck": 1, "reputation": 3 },
+            "outcome_text": "적당한 거리. 사람들은 그 거리를 센스라고 불렀다."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "사무실엔 밀린 장부가 쌓였다. 부장은 말없이 자리를 비우고, 시계는 여섯 시를 가리킨다.",
+        "visual_prompt": "Empty office at dusk, stacked ledgers on a desk, one chair pushed back, cold fluorescent light, muted colors, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": ["modern", "office", "dusk"],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "밤새 장부를 맞춘다",
+            "tags": ["성실"],
+            "stat_change": { "health": -8, "wealth": 5, "luck": 0, "reputation": 6 },
+            "outcome_text": "아침에 장부가 맞았다. 상사는 고맙다는 말 대신 다음 일을 놓고 갔다."
+          },
+          {
+            "id": "2B",
+            "label": "적당히 하고 퇴근한다",
+            "tags": ["안전"],
+            "stat_change": { "health": 4, "wealth": -3, "luck": 2, "reputation": -4 },
+            "outcome_text": "정시에 나왔다. 대신 이번 달 상여 이야기에서 내 이름은 빠졌다."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "situation": "동호회 사람이 중고 모뎀을 싸게 넘긴다. 지금 가진 돈의 절반. 서버를 세워야 사람이 모인다.",
+        "visual_prompt": "Second-hand computer parts spread on a blanket, a modem and tangled cables, hands exchanging cash, dim room, flat vector illustration, muted palette",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": ["modern", "deal", "machine"],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "산다. 서버라도 세워야 사람이 모인다",
+            "tags": ["과감"],
+            "stat_change": { "health": -3, "wealth": -10, "luck": 6, "reputation": 5 },
+            "outcome_text": "모뎀이 식탁에 올라갔다. 전화 요금 고지서도 같이 올라왔다."
+          },
+          {
+            "id": "3B",
+            "label": "일단 빌려서 쓴다",
+            "tags": ["안전"],
+            "stat_change": { "health": 0, "wealth": -2, "luck": 3, "reputation": -3 },
+            "outcome_text": "빌린 모뎀은 자주 끊겼다. 사람들은 조금씩 다른 게시판으로 옮겨 갔다."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": true,
+        "situation": "통신망이 게시판을 유료로 바꾼다. 회원 수만큼 돈을 내라는 공지가 떴다. 새벽 두 시, 게시판이 조용해진다.",
+        "visual_prompt": "User interface of a plain text bulletin board on a dark monitor, rows of anonymous posts, blue glow on a face, flat vector illustration, minimal detail",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": ["modern", "crowd", "night"],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "회비를 걷어 유료 게시판으로 옮긴다",
+            "tags": ["결단"],
+            "stat_change": { "health": -3, "wealth": 8, "luck": -4, "reputation": 4 },
+            "outcome_text": "절반은 남고 절반은 떠났다. 남은 사람들이 회비를 냈다."
+          },
+          {
+            "id": "4B",
+            "label": "무료 게시판으로 남는다",
+            "tags": ["안전"],
+            "stat_change": { "health": 0, "wealth": -2, "luck": 4, "reputation": -6 },
+            "outcome_text": "무료였지만 광고 글이 절반을 채웠다. 조용해진 게시판을 매일 열어 봤다."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "첫 오프라인 모임. 스무 명이 맥주잔을 들고 각자 아이디어를 말한다. 내 차례가 다가온다.",
+        "visual_prompt": "Small meeting in a dim pub, round tables, people talking, warm amber light, candid composition, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": ["modern", "crowd", "night"],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "내 아이디어를 먼저 꺼낸다",
+            "tags": ["과감"],
+            "stat_change": { "health": -4, "wealth": 0, "luck": 3, "reputation": 9 },
+            "outcome_text": "말하는 동안 손이 떨렸다. 끝나고 두 사람이 명함을 건넸다."
+          },
+          {
+            "id": "5B",
+            "label": "듣기만 하고 이름을 외운다",
+            "tags": ["관망"],
+            "stat_change": { "health": 1, "wealth": 0, "luck": 5, "reputation": 2 },
+            "outcome_text": "이름 스무 개를 수첩에 적었다. 그중 하나가 나중에 나를 불렀다."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "나라 전체가 흔들린다. 사무실 게시판에 명예퇴직 신청서가 붙었다. 정산금은 두 달치 월급이다.",
+        "visual_prompt": "A single notice pinned on an office board, blurred workers in the background, cold light, desaturated palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": ["modern", "office", "crisis"],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "신청서에 이름을 쓴다",
+            "tags": ["과감"],
+            "stat_change": { "health": -8, "wealth": 14, "luck": -2, "reputation": -5 },
+            "outcome_text": "마지막 날 책상을 비웠다. 통장에 숫자가 찍혔고, 아침에 갈 곳이 없었다."
+          },
+          {
+            "id": "6B",
+            "label": "버틴다. 남은 사람이 되려 한다",
+            "tags": ["인내"],
+            "stat_change": { "health": -8, "wealth": -6, "luck": -4, "reputation": 7 },
+            "outcome_text": "살아남았다. 대신 두 사람 몫의 일을 하며 밤을 새웠다."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "서버를 맡아 준다던 사람이 돈을 받고 사라졌다. 연락처는 삐삐뿐이고, 답은 없다.",
+        "visual_prompt": "Empty chair and a silent pager on a desk, scattered receipts, single lamp, cold blue shadows, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": ["modern", "deal", "night"],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "동호회에 사실을 알린다",
+            "tags": ["정직"],
+            "stat_change": { "health": 0, "wealth": -8, "luck": -3, "reputation": 7 },
+            "outcome_text": "게시판에 글이 올라갔다. 욕도 있었고, 다른 사람의 피해 사실도 나왔다."
+          },
+          {
+            "id": "7B",
+            "label": "조용히 혼자 메꾼다",
+            "tags": ["침묵"],
+            "stat_change": { "health": -5, "wealth": -12, "luck": 0, "reputation": -2 },
+            "outcome_text": "구멍은 내 주머니로 막았다. 아무도 몰랐고, 아무도 고맙다고 하지 않았다."
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "situation": "요즘은 이름 앞에 벤처라는 말만 붙이면 돈이 온다. 투자자가 사무실을 보겠다고 한다. 사무실은 아직 없다.",
+        "visual_prompt": "Bare office room with one desk and a whiteboard, investor silhouette at the door, hard afternoon light, flat vector illustration, muted palette",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": ["modern", "office", "deal"],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "사무실을 세우고 투자를 받는다",
+            "tags": ["과감"],
+            "stat_change": { "health": -6, "wealth": 16, "luck": -7, "reputation": 3 },
+            "outcome_text": "계약서에 도장을 찍었다. 월세와 인건비가 다음 달부터 시작된다."
+          },
+          {
+            "id": "8B",
+            "label": "천천히 하겠다고 말한다",
+            "tags": ["신중"],
+            "stat_change": { "health": 0, "wealth": -3, "luck": 4, "reputation": 6 },
+            "outcome_text": "투자자는 다른 곳으로 갔다. 게시판엔 저 사람은 욕심이 없다는 글이 올라왔다."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "situation": "새벽 네 시. 눈이 따갑고 모뎀 소리가 벽에서 울린다. 내일 아침에 중요한 약속이 있다.",
+        "visual_prompt": "Dark bedroom lit by a monitor, tangled blanket, telephone glowing, exhausted stillness, flat vector illustration, deep shadows",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": ["modern", "night", "rest"],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "오늘은 끄고 잔다",
+            "tags": ["균형"],
+            "stat_change": { "health": 7, "wealth": -2, "luck": 0, "reputation": -3 },
+            "outcome_text": "처음으로 전원을 껐다. 다음 날 게시판엔 어제 왜 없었냐는 글이 스물세 개."
+          },
+          {
+            "id": "9B",
+            "label": "한 시간만 더",
+            "tags": ["몰입"],
+            "stat_change": { "health": -8, "wealth": 4, "luck": 2, "reputation": 4 },
+            "outcome_text": "한 시간은 네 시간이 됐다. 아침에 세운 약속을 하나 잊었다."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "1999년의 마지막 밤. 게시판에 내년에도 여기 있겠습니다라는 글이 올라왔다. 답글을 달아야 한다.",
+        "visual_prompt": "Year-end night, dark room with a monitor, city lights beyond the window, quiet reflection, warm and cold contrast, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": ["modern", "night", "window"],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "동호회를 정식 서비스로 만든다",
+            "tags": ["결단"],
+            "stat_change": { "health": -2, "wealth": -10, "luck": 3, "reputation": 12 },
+            "outcome_text": "이름을 걸고 서비스를 열었다. 회원이 백 명을 넘은 건 봄이었다."
+          },
+          {
+            "id": "10B",
+            "label": "회사를 다시 다니며 밤에만 운영한다",
+            "tags": ["균형"],
+            "stat_change": { "health": 2, "wealth": 9, "luck": 0, "reputation": -2 },
+            "outcome_text": "두 개의 삶을 오갔다. 통장은 안정됐고, 게시판은 조금 조용해졌다."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "dawn-record",
+      "title": "새벽의 기록자",
+      "hint": "성실함을 두 번 이상 쌓고, 게시판에 이름을 남겨 보세요.",
+      "condition": { "min_stats": { "reputation": 62, "luck": 58 }, "tags_all": ["성실"], "tags_min": 2 }
+    },
+    "endings": {
+      "legendary": {
+        "title": "그 해의 밤을 만든 사람",
+        "description": "전화선 하나로 모인 사람들이 당신의 이름을 부른다. 다음 해, 그 게시판은 회사가 되었다. 삐- 소리는 이제 알람이 되었다.",
+        "condition": { "min_stats": { "reputation": 64, "wealth": 46 } }
+      },
+      "normal": {
+        "title": "모뎀 소리와 함께한 스물넷",
+        "description": "크게 뜨지도, 완전히 지지도 않았다. 낮의 장부와 밤의 게시판 사이에서, 그해의 밤은 조용히 지나갔다.",
+        "condition": { "min_stats": { "reputation": 34 } }
+      },
+      "bad": {
+        "title": "로그아웃",
+        "description": "전원이 꺼지면 남는 것은 없다. 다음 접속은 없었다. 게시판은 누군가의 글로 천천히 채워졌다.",
+        "condition": {}
+      }
+    }
+  }
+}
