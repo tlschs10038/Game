@@ -80,11 +80,21 @@ const state = {
   dialog: null,
 };
 
+/* --------------------------------- PWA ---------------------------------- */
+/** 홈 화면 설치·오프라인·TWA(구글 플레이) 준비. 실패해도 게임은 그대로 돈다. */
+function registerServiceWorker() {
+  if (!('serviceWorker' in navigator)) return;
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js', { scope: './' }).catch(() => {});
+  });
+}
+
 /* --------------------------------- 부팅 --------------------------------- */
 boot();
 
 async function boot() {
   window.__sfx = sfx;
+  registerServiceWorker();
   mountAds();
   mountFeedback($('#feedback'));
   wireSound();
@@ -1237,7 +1247,7 @@ function finish(kind) {
 
   $('#btn-download').onclick = async () => {
     sfx.tap();
-    const ok = await downloadCard(cardCanvas, `시대빙의-${state.date}-${endingKey}.png`);
+    const ok = await downloadCard(cardCanvas, `타인의 오늘-${state.date}-${endingKey}.png`);
     toast(ok ? '카드를 저장했습니다' : '저장하지 못했습니다. 길게 눌러 저장해 주세요.');
   };
 
@@ -1247,7 +1257,7 @@ function finish(kind) {
       text: shareText,
       url: state.game.seo_meta.canonical,
       canvas: cardCanvas,
-      filename: `시대빙의-${state.date}.png`,
+      filename: `타인의 오늘-${state.date}.png`,
     });
     if (result === 'copied') toast('공유 문구를 복사했습니다');
     if (result === 'failed') toast('공유할 수 없습니다. 카드를 저장해 주세요.');
@@ -1397,7 +1407,7 @@ function buildShareText(g, label, title, ach, grade, extra = {}) {
     ach ? `히든 업적: ${ach}` : null,
     extra.codex ? `도감 ${extra.codex.pct}%${extra.codex.title ? ` · ${extra.codex.title}` : ''}` : null,
     grade ? `나는 [${grade.label} · 상위 ${grade.pct}%]! 너는 어디까지 가나 해봐` : null,
-    '#시대빙의 #10턴인생',
+    '#타인의오늘 #10턴인생',
   ].filter(Boolean).join('\n');
 }
 
@@ -1405,7 +1415,7 @@ function buildShareText(g, label, title, ach, grade, extra = {}) {
 function buildChallengeText(g, grade, codex, emoji = '') {
   const bit = grade ? `${grade.label} · 상위 ${grade.pct}%` : '중도 탈락';
   const codexBit = codex?.title ? ` (도감 ${codex.pct}% · ${codex.title})` : '';
-  return `오늘의 시대빙의 [${g.era_title}] — 나는 [${bit}]${codexBit}! ${emoji} 너는 어디까지 가나 해봐`;
+  return `타인의 오늘 [${g.era_title}] — 나는 [${bit}]${codexBit}! ${emoji} 너는 어디까지 가나 해봐`;
 }
 
 /* ----------------------------- 엔딩 도감 표시 ---------------------------- */

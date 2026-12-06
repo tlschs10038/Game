@@ -119,7 +119,7 @@ export function drawResultCard(canvas, data) {
   /* ---------- 헤더 ---------- */
   ctx.fillStyle = '#f4ecd8';
   ctx.font = `700 34px ${SERIF}`;
-  ctx.fillText('시대빙의', 88, 128);
+  ctx.fillText('타인의 오늘', 88, 128);
 
   ctx.fillStyle = 'rgba(244,236,216,.5)';
   ctx.font = `400 20px ${MONO}`;
@@ -264,10 +264,10 @@ export function drawResultCard(canvas, data) {
   emojis.slice(0, 10).forEach((em, i) => {
     const x = 88 + i * (cellW + 8);
     const c = JOURNEY[em] || '#6b6456';
-    ctx.fillStyle = 'rgba(255,255,255,.035)';
+    ctx.fillStyle = hexA(c, .42);
     roundRect(ctx, x, stripTop + 14, cellW, 62, 10);
     ctx.fill();
-    ctx.strokeStyle = 'rgba(255,255,255,.09)';
+    ctx.strokeStyle = hexA(c, .7);
     ctx.lineWidth = 1;
     ctx.stroke();
     ctx.fillStyle = '#f4ecd8';

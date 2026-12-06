@@ -1,0 +1,36 @@
+{
+  "id": "/Game/possession/",
+  "name": "타인의 오늘",
+  "short_name": "타인의 오늘",
+  "description": "매일 자정 새로운 시대와 신분으로 바뀌는 10턴 인터랙티브 스토리. 열 번의 선택이 한 사람의 하루를 만듭니다.",
+  "lang": "ko-KR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#07080b",
+  "theme_color": "#07080b",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "images/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "images/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "images/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "images/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "오늘의 시대",
+      "short_name": "오늘",
+      "url": "./?utm_source=shortcut",
+      "icons": [{ "src": "images/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "지난 인생",
+      "short_name": "아카이브",
+      "url": "./archive.html",
+      "icons": [{ "src": "images/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
