@@ -349,7 +349,7 @@ function renderTurn(turn) {
     const chance = successChance(ch, ctx);
     if (chance) {
       const parts = chance.parts.slice(0, 3)
-        .map((p) => `${escapeHtml(p.label)}${signed(p.value)}`)
+        .map((p) => `${escapeHtml(p.label)} ${signed(p.value)}%`)
         .join(' · ');
       const odds = document.createElement('span');
       odds.className = 'choice__odds';
