@@ -155,6 +155,8 @@
         if (Object.prototype.hasOwnProperty.call(record, k)) clean[k] = record[k];
       }
       store.set(daily.key(game), clean);
+      // 같은 origin 의 시대빙의(/possession/)에 "오늘 한 판 끝냈다"를 알린다.
+      store.set('daily.cleared', { date: kstDateKey(), game: game, at: Date.now() });
       return clean;
     }
   };
