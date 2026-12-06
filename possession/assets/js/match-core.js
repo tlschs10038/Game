@@ -17,8 +17,11 @@ export function hash01(str) {
   return h / 4294967296;
 }
 
-/** { min_stats, tags_all, tags_min } 조건 판정 */
-export function evaluateCondition(condition, { stats = {}, tags = {} } = {}) {
+/**
+ * { min_stats, tags_all, tags_min, items_all, traits_any } 조건 판정
+ * items_all / traits_any 는 id 또는 이름으로 대조한다(둘 다 허용).
+ */
+export function evaluateCondition(condition, { stats = {}, tags = {}, items = [], traits = [] } = {}) {
   if (!condition) return true;
   const min = condition.min_stats || {};
   for (const [k, v] of Object.entries(min)) {
@@ -30,6 +33,18 @@ export function evaluateCondition(condition, { stats = {}, tags = {} } = {}) {
     for (const t of list) {
       if ((tags[t] || 0) < need) return false;
     }
+  }
+  const itemsAll = condition.items_all || [];
+  if (itemsAll.length) {
+    const have = new Set();
+    for (const it of items) { have.add(it.id); have.add(it.name); }
+    for (const want of itemsAll) if (!have.has(want)) return false;
+  }
+  const traitsAny = condition.traits_any || [];
+  if (traitsAny.length) {
+    const have = new Set();
+    for (const t of traits) { have.add(t.id); have.add(t.name); }
+    if (!traitsAny.some((want) => have.has(want))) return false;
   }
   return true;
 }

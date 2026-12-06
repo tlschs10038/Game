@@ -50,6 +50,11 @@ export const sfx = {
   tap() { blip({ freq: 520, dur: 0.05, type: 'triangle', gain: 0.035 }); },
   pick() { blip({ freq: 320, dur: 0.08, type: 'sine', gain: 0.05, slide: 60 }); },
   gain() { blip({ freq: 620, dur: 0.07, type: 'triangle', gain: 0.045 }); blip({ freq: 880, dur: 0.09, gain: 0.03, delay: 0.06 }); },
+  roll() {
+    [0, 0.07, 0.14, 0.21].forEach((delay, i) => {
+      blip({ freq: 420 + i * 90, dur: 0.03, type: 'square', gain: 0.018, delay });
+    });
+  },
   lose() { blip({ freq: 240, dur: 0.12, type: 'sine', gain: 0.05, slide: -60 }); },
   end(kind) {
     const notes = kind === 'legendary' ? [523, 659, 784, 1046] : kind === 'bad' || kind === 'gameover' ? [330, 262, 196] : [392, 494, 587];
