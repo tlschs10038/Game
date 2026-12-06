@@ -178,6 +178,8 @@
         v.done[game] = Date.now();
         store.set('stamp', v);
       }
+      // 한 판을 끝냈으니 오늘을 연속 기록에 남긴다( 시대빙의와 공유 ).
+      streak.markToday();
       return stamp.count();
     },
     count: function () {
@@ -189,6 +191,61 @@
       return n;
     },
     has: function (game) { return !!stamp.load().done[game]; }
+  };
+
+  /* 연속 플레이 — 시대빙의(/Game/possession/)와 같은 키를 쓴다 */
+  var STREAK_KEY = 'streak.v1';
+  var STREAK_TIERS = [
+    { days: 30, title: '한 달의 손' },
+    { days: 14, title: '보름의 손' },
+    { days: 7, title: '일주일의 손' },
+    { days: 3, title: '사흘의 손' }
+  ];
+
+  function addDays(dateKey, delta) {
+    var parts = String(dateKey).split('-');
+    var t = Date.UTC(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2])) + delta * 86400000;
+    var d = new Date(t);
+    return d.getUTCFullYear() + '-' + pad2(d.getUTCMonth() + 1) + '-' + pad2(d.getUTCDate());
+  }
+
+  function streakInfo(state, today) {
+    var set = {};
+    for (var i = 0; i < state.days.length; i++) set[state.days[i]] = true;
+    var cursor = set[today] ? today : addDays(today, -1);
+    var count = 0;
+    while (set[cursor]) {
+      count++;
+      cursor = addDays(cursor, -1);
+    }
+    var title = '';
+    for (var k = 0; k < STREAK_TIERS.length; k++) {
+      if (count >= STREAK_TIERS[k].days) { title = STREAK_TIERS[k].title; break; }
+    }
+    return { count: count, best: Math.max(state.best || 0, count), todayMarked: !!set[today], title: title };
+  }
+
+  var streak = {
+    load: function () {
+      var v = store.get(STREAK_KEY, null);
+      if (!v || !Array.isArray(v.days)) return { v: 1, days: [], best: 0 };
+      return { v: 1, days: v.days.slice(), best: Number(v.best) || 0 };
+    },
+    mark: function (dateKey) {
+      var today = dateKey || kstDateKey();
+      var v = streak.load();
+      if (v.days.indexOf(today) < 0) {
+        v.days.push(today);
+        v.days.sort();
+        if (v.days.length > 120) v.days = v.days.slice(-120);
+        var info = streakInfo(v, today);
+        v.best = Math.max(v.best || 0, info.count);
+        store.set(STREAK_KEY, v);
+      }
+      return streak.info();
+    },
+    markToday: function () { return streak.mark(kstDateKey()); },
+    info: function () { return streakInfo(streak.load(), kstDateKey()); }
   };
 
   /* ---------- 결과 공유 ---------- */
@@ -263,6 +320,7 @@
         '<h2 id="da-modal-title">결과</h2>' +
         '<p class="modal__score" id="da-modal-score">0</p>' +
         '<p class="modal__sub" id="da-modal-sub"></p>' +
+        '<p class="modal__streak" id="da-modal-streak" hidden></p>' +
         '<div class="modal__share" id="da-modal-share"></div>' +
         '<div class="modal__actions">' +
           '<button type="button" class="btn btn--primary" id="da-modal-share-btn">결과 공유하기</button>' +
@@ -299,6 +357,14 @@
     score.textContent = opts.score === undefined || opts.score === null ? '' : String(opts.score);
     score.style.display = score.textContent ? '' : 'none';
     sub.textContent = opts.sub || '';
+    var streakEl = document.getElementById('da-modal-streak');
+    if (streakEl) {
+      var si = DA.streak ? DA.streak.info() : null;
+      streakEl.hidden = !(si && si.count);
+      if (si && si.count) {
+        streakEl.textContent = '🔥 ' + si.count + '일 연속' + (si.title ? ' · ' + si.title : '');
+      }
+    }
     box.textContent = opts.shareText || '';
     box.style.display = opts.shareText ? '' : 'none';
 
@@ -376,6 +442,7 @@
   DA.best = best;
   DA.daily = daily;
   DA.stamp = stamp;
+  DA.streak = streak;
   DA.GAMES = GAMES;
   DA.copyText = copyText;
   DA.toast = toast;
