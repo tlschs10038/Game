@@ -5,8 +5,8 @@
 
 ## 현재 배포 상태
 
-- 저장소: <https://github.com/tlschs10038/daily-arcade>
-- 사이트: <https://tlschs10038.github.io/daily-arcade/> (GitHub Pages, `main` 브랜치 `/` 루트)
+- 저장소: <https://github.com/tlschs10038/Game>
+- 사이트: <https://tlschs10038.github.io/Game/> (GitHub Pages, `main` 브랜치 `/` 루트)
 - 사이트 주소(canonical · og:url · JSON-LD · `sitemap.xml` · `robots.txt` · `assets/js/daily.js`의 `SITE_URL`)는 위 주소로 교체 완료.
 - **문의 이메일은 아직 자리표시자입니다**: `contact@daily-arcade.example.com` (실제로 받지 못하는 주소). 실제 수신 이메일로 바꿔야 합니다.
 
@@ -65,7 +65,7 @@ Cloudflare Pages / Netlify도 동일하게 폴더를 그대로 올리면 됩니�
 
 | 무엇 | 현재 값 | 바꿀 값 |
 | --- | --- | --- |
-| 사이트 주소 | ✅ `https://tlschs10038.github.io/daily-arcade` | (교체 완료) |
+| 사이트 주소 | ✅ `https://tlschs10038.github.io/Game` | (교체 완료) |
 | 문의 이메일 | ⬜ `contact@daily-arcade.example.com` | 실제로 받을 이메일 — **아직 남은 작업** |
 
 주소는 canonical, og:url, JSON-LD, sitemap.xml, robots.txt, `assets/js/daily.js`의 `SITE_URL`에 들어 있습니다. 한 번에 바꾸려면:
@@ -109,7 +109,7 @@ grep -rl "contact@daily-arcade.example.com" . | xargs sed -i 's#contact@daily-ar
 - [x] 명확한 내비게이션과 사이트맵
 - [x] 모바일 대응, 빠른 로딩(외부 요청 0건), 접근성(건너뛰기 링크, 키보드 조작, 대비)
 - [x] 콘텐츠와 무관한 자동 생성 페이지·빈 페이지 없음
-- [x] 배포 도메인으로 canonical/sitemap 교체 (`https://tlschs10038.github.io/daily-arcade`)
+- [x] 배포 도메인으로 canonical/sitemap 교체 (`https://tlschs10038.github.io/Game`)
 - [ ] 실제 문의 이메일로 교체
 - [ ] Search Console 등록 + AdSense 신청
 

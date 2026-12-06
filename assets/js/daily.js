@@ -10,7 +10,7 @@
 
   var DA = {};
   var PREFIX = 'da.';
-  var SITE_URL = 'https://tlschs10038.github.io/daily-arcade/';
+  var SITE_URL = 'https://tlschs10038.github.io/Game/';
 
   /* ---------- 숫자/날짜 ---------- */
 
