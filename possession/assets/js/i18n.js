@@ -633,6 +633,42 @@ export function enEpitaph(kind, seed = '') {
   return rows[h % rows.length];
 }
 
+/** 영어 사인 — 중도 탈락·몰락 엔딩에 한 줄. 한국어 funnyCause 와 같은 입력을 받는다. */
+const EN_CAUSES = {
+  health: [
+    'The body kept the accounts that ambition would not.',
+    'Two days of sleep were owed, and the debt was called in.',
+    'The shoulders gave out before the plan did.',
+  ],
+  wealth: [
+    'The purse emptied before the month did.',
+    'One more payment, and there was no more.',
+    'The ledger closed itself.',
+  ],
+  reputation: [
+    'A name spent too often at the market.',
+    'People stopped asking, and the road emptied.',
+    'The last person who would have vouched for you had already left.',
+  ],
+  general: [
+    'The day ended before the argument did.',
+    'One turn short of the story you had in mind.',
+    'Nothing dramatic. The road simply stopped.',
+  ],
+};
+
+export function enCause({ survived = false, endingKey = 'bad', stats = {}, turn = 0, date = '' } = {}) {
+  if (survived && endingKey !== 'bad') return null;
+  const seed = `${date}:${endingKey}:${turn}:${Math.round(stats.health ?? 0)}:${Math.round(stats.wealth ?? 0)}`;
+  const dominant = ['health', 'wealth', 'reputation']
+    .map((k) => ({ k, v: stats[k] ?? 100 }))
+    .sort((a, b) => a.v - b.v)[0];
+  const pool = (dominant && EN_CAUSES[dominant.k]) || EN_CAUSES.general;
+  let h = 0;
+  for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) % 997;
+  return pool[h % pool.length];
+}
+
 /** 영어 인생 유형 */
 const EN_LIFE_TYPES = [
   { name: 'The Keeper', note: 'You kept what others let go.' },

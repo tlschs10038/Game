@@ -87,7 +87,8 @@ export function crossroadsFor(gameData, run, opts = {}) {
     if (!others.length) continue;
 
     // 다른 길 중 '가장 다른' 쪽 — 자물쇠가 있던 턴이면 그 문을 먼저 본다.
-    const pool = others.filter((c) => c.requires).concat(others.filter((c) => !c.requires));
+    const gated = others.filter((c) => c.requires);
+    const pool = (!chosen.requires && gated.length) ? gated : others;
     const best = pool.slice().sort((a, b) => (
       (difference(b, chosen) + (b.requires ? 6 : 0) + sumAbs(b.stat_change) / 3)
       - (difference(a, chosen) + (a.requires ? 6 : 0) + sumAbs(a.stat_change) / 3)

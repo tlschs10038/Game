@@ -34,7 +34,7 @@ import { Stage, weatherFor, stageBgFor, STAGE_BG } from './stage.js';
 import { Dialog, splitBeats } from './dialog.js';
 import {
   t, pick, isEN, LANG, traitName, traitDesc, itemName, itemDesc, kindLabel, translateLabel,
-  streakLine as localStreakLine, enEpitaph, enLifeType, enNpc, EN_NPC_LINES, hintFor,
+  streakLine as localStreakLine, enEpitaph, enLifeType, enNpc, enCause, EN_NPC_LINES, hintFor,
   STREAK_EN, MILESTONE_EN,
 } from './i18n.js';
 import { bgm } from './bgm.js';
@@ -1202,14 +1202,15 @@ function finish(kind) {
     state.inheritedId = null;
   }
 
-  const cause = funnyCause({
+  const causeArgs = {
     survived,
     endingKey: survived ? endingKey : 'gameover',
     stats: state.stats,
     tags: state.tags,
     turn: state.turn,
     date: state.date,
-  });
+  };
+  const cause = isEN ? enCause(causeArgs) : funnyCause(causeArgs);
   const journey = journeyEmojis(state.turns, { survived, endingKey: survived ? endingKey : 'bad' });
 
   sfx.end(survived ? endingKey : 'gameover');
@@ -1902,10 +1903,17 @@ function displayNames() {
   };
 }
 
-/** 잠금 선택지의 짧은 조건 이름 — 화면과 같은 번역을 거친다. */
+/** 잠금 선택지의 짧은 조건 이름 — 소지품·특성 이름까지 화면 언어로 바꾼다. */
 function needLabelOf(choice) {
-  if (!choice?.requires) return '';
-  return translateLabel(requirementLabel(choice.requires));
+  const cond = choice?.requires;
+  if (!cond) return '';
+  const names = [
+    ...(cond.items_all || []).map((id) => { const it = itemById(id); return it ? itemName(it) : id; }),
+    ...(cond.traits_any || []).map((id) => { const tr = traitById(id); return tr ? traitName(tr) : id; }),
+  ];
+  if (names.length) return names.join(pick(' 또는 ', ' or '));
+  return Object.entries(cond.min_stats || {}).map(([k, v]) => `${STAT_LABEL[k] || k} ${v}`).join(' · ')
+    || translateLabel(requirementLabel(cond));
 }
 
 /** 잠금 엔딩의 조건을 이 시대 데이터에서 사람말로. */
