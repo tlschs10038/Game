@@ -1,0 +1,901 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-08",
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T06:40:00+09:00",
+    "generator": "manual-translation-v11",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "2086: The Station That Closes Tomorrow",
+    "meta_description": "Six hours to decommissioning. My name is on a sealed manifest. An interactive story that changes every midnight.",
+    "keywords": [
+      "orbital station",
+      "reprint labour",
+      "science fiction mystery",
+      "interactive story",
+      "foreshadow"
+    ],
+    "og_title": "2086: The Station That Closes Tomorrow",
+    "og_description": "My name is on a sealed manifest. The signature is dated today.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-08"
+  },
+  "sns_promo_post": {
+    "text": "Six hours to decommissioning. My name is on the sealed manifest, signed today. #AnUnlivedToday #OrbitalStation",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#OrbitalStation",
+      "#InteractiveStory"
+    ]
+  },
+  "game_data": {
+    "era_title": "2086: The Station That Closes Tomorrow",
+    "era_hook": "My name is on a sealed manifest. The signature is dated today.",
+    "era_intro": "8 December 2086, low-orbit station Han River 4. Six hours to decommissioning.\n\nI am the night inspector here. Three crew: me, Ma the supervisor who has held on for twelve years, and the oxygen recycler. Today the recycler spoke for the first time, and it found my name on a sealed cargo manifest.\n\nThe manifest is signed today. I have not signed anything. The station does not remember me, and the company does not count me twice.\n\nIn six hours I have to find out how many of me have been on this station.",
+    "era_visual_style": "cold orbital interior, steel and teal, single warm light, film grain, cinematic diorama",
+    "visual_era": "sci_future",
+    "trending_keywords_used": [
+      "reprint labour",
+      "contract trap",
+      "decommission notice"
+    ],
+    "starting_stats": {
+      "health": 52,
+      "wealth": 44,
+      "luck": 48,
+      "reputation": 40
+    },
+    "game_over_reason": "The air of the station erased you first.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "scene": "Dawn · Oxygen recycler",
+        "situation": "The oxygen stopped for forty-seven seconds. I counted my breaths the whole time. One, two, thirty... when the air came back at forty-eight, the skin under my nails had gone blue.\n\nStation Han River 4 has been waiting for decommissioning for twelve years. Three crew: me, Ma the supervisor, and the recycler. Today the recycler spoke for the first time. \"Inspector 047. Identity check required.\"\n\nThe manifest on screen was the cargo list sealed twelve years ago. My name was on the last line. The signature was dated today. I hadn't signed anything today.",
+        "visual_prompt": "night cargo deck of an orbital station, one open freeze capsule, severed seal tape, bare wet footprints, harsh rim light, muted steel palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "station"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Read the sealed manifest to the end",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "The manifest ran to about forty lines. My hand stopped at the twenty-ninth. \"Specimen 047, reprint cycle 7.\" The number stamped on my arm is 047. The word reprint stuck in my eye. I read it and hoped nothing would happen. Nothing happened. Only my breathing went shallow.",
+            "flag": "read-manifest"
+          },
+          {
+            "id": "1B",
+            "label": "Pull the recycler log first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "The log was honest. The forty-seven second stop was caused by \"external interruption\". Nobody had opened a door. Someone had pulled the circuit by hand. The recycler room only opens from the inside. I am the only person in this section. The back of my neck went cold.",
+            "flag": "read-log"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": true,
+        "scene": "Dawn · Cargo deck",
+        "situation": "Half the lights on the cargo deck are dead. One sealed crate is open. The twelve-year-old seal tape is cut clean, as if with a knife, and the freezing capsule inside is empty.\n\nThere is writing scratched into the inside of the capsule with a fingernail. \"When you get out, don't trust the name.\"\n\nWet footprints lead from the deck toward the recycler. They are bare feet. I am wearing boots.",
+        "visual_prompt": "inspection corridor at dawn, two crew silhouettes, paper cup of coffee, long shadows, cold teal and rust palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "crate",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Feel inside the capsule",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "I peeled the name tag off the capsule wall. \"Specimen 047 — first registered 2074.\" Twelve years ago. On the back, in the same fingernail scratch, one more number. \"47 seconds.\" Exactly how long the oxygen stopped this morning. Someone came all this way to show me that number.",
+            "flag": "opened-crate"
+          },
+          {
+            "id": "2B",
+            "label": "Do not follow the footprints",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": 0
+            },
+            "outcome_text": "I shut the deck door and locked it. The footprints stopped at the threshold. Something knocked three times from inside. There was no fourth. Sweat ran down my back as I called for Ma. No answer. They told me there were three of us. Now it seems I am the only one who can answer.",
+            "flag": "kept-door"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Morning · Inspection corridor",
+        "situation": "Ma was standing at the end of the corridor with a coffee. Coffee on a twelve-year-old station was strange. Stranger still, he used my nickname.\n\n\"You're late, Magpie.\"\n\nMagpie. I have never used that name. But hearing it made something hot under my throat. As if someone had called me that twelve years ago. No memory, only a body that recognised it first. Ma saw my face and wiped off his smile.",
+        "visual_prompt": "water reclaim tank interior, silver ring on the tank floor, seven scratched tally marks, filtered green light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "corridor"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Ask where the nickname came from",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "Ma put the coffee down instead of answering. \"Someone who worked here a long time gave it to you.\" \"Where is that person now.\" He looked out of the window. Earth was outside. Earth, in the same place for twelve years. \"Went back.\" While he said it, he adjusted his grip on the cup twice.",
+            "flag": "asked-nickname"
+          },
+          {
+            "id": "3B",
+            "label": "Laugh it off and give the shift report",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -7
+            },
+            "outcome_text": "I reported the forty-seven second stop and the opened crate. Ma nodded. \"Just follow standard procedure. That sort of thing doesn't get recorded.\" The phrase 'doesn't get recorded' stayed with me far too long. How many things on this station don't get recorded.",
+            "flag": "stayed-quiet"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Noon · Reclaim tank",
+        "situation": "The reclaim tank is the quietest place on the station. Today we cleared what had sunk to the bottom. Rusted screws, a cracked gauge, and a ring.\n\nThere are initials inside the silver ring. Not mine. But when I held it, my left ring finger curled on its own. Like a hand that had worn it for twelve years.\n\nThere are seven tally marks scratched into the tank wall. I did not need to count them to be afraid.",
+        "visual_prompt": "comms room screen with a broken video call, static and scanlines, dark blue light on a face, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "station"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Keep the ring",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I threaded the ring onto my necklace cord. The cold metal sat against my chest. I did not know whose it was, but I was certain I must not throw it away. Certainty doesn't last long on this station. This one was strangely solid.",
+            "flag": "kept-ring"
+          },
+          {
+            "id": "4B",
+            "label": "Drain the tank and leave a mark",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "I drained the tank and chalked seven tallies on the floor, leaving room for an eighth. If you leave a number, someone comes to erase it. If someone comes to erase it, I will see who. I left the tank door half open behind me.",
+            "flag": "marked-tank"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Afternoon · Comms room",
+        "situation": "One delayed message was waiting in the comms room. Sent 8 December 2074. Twelve years ago today.\n\nThe video cuts out at thirty seconds. A young man is hitting the camera. Half his face is cropped out of frame. His voice crackles.\n\n\"—if anyone hears this. Do not sign the extension contract. Once you sign, the next reprint—\"\n\nIt cuts. On his wrist: 047.",
+        "visual_prompt": "dark hangar, single flashlight beam over dust and wall marks, escape craft silhouette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sci_future",
+          "screen"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Restore the whole clip",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "In the last three restored seconds, the man laughs. \"Magpie, did you eat?\" That one line outlasted the thirty-second warning. I locked the clip on the console and pressed play three times. The same sentence came out all three times.",
+            "flag": "read-message"
+          },
+          {
+            "id": "5B",
+            "label": "Delete the clip",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -8
+            },
+            "outcome_text": "Deleting took four seconds. I held my breath for all four. My hands shook afterwards. What I deleted might not have been the clip but the fear of something I had not yet seen. Ma opened the comms room door. \"What did you do?\" \"Nothing.\" ",
+            "flag": "erased-message"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Night · Hangar",
+        "situation": "Hangar lights are dead. I sweep the wall with a flashlight. Nobody has wiped this wall in twelve years. The dust is two fingers deep.\n\nOn the dust, fresh marks. Someone touched this wall. Tonight.\n\nThere is one escape craft with two seats. The station holds three people. No matter how I do the arithmetic, it comes out three.",
+        "visual_prompt": "small quarters washroom, cracked mirror reassembled in three pieces, single lamp, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "hangar",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Follow the marks on the wall",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "The marks start at a line measured for an adult's height and run into a locker. Inside, height marks for a small child, and beside the top one: \"No.3.\" No.3 is not a name. It is a number. I could not close the locker door.",
+            "flag": "saw-locker"
+          },
+          {
+            "id": "6B",
+            "label": "Check the escape craft seats",
+            "tags": [
+              "계산",
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "One seat was torn out. The harness was cut with a knife. The second seat had the wear of someone sitting there a long time. A small wear. Child height. The craft was built to carry two. One of them was already in a state that could not leave.",
+            "flag": "saw-craft"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Cycle the manual hangar lock",
+          "hint": "Stop when the marker touches green. (Space / tap)",
+          "data": {},
+          "win": {
+            "text": "The lock clanked open. Cold air came out of the dark.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 0
+            }
+          },
+          "lose": {
+            "text": "The lock spun free. My fingertips stung.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Night · Living quarters",
+        "situation": "At the washbasin in the living quarters. The mirror is broken and glued back in three pieces. My face appears three times. Two pieces look at me. One moves half a beat behind me.\n\nI rolled up my sleeve. There is a scar on the inside of my forearm. The scar from a childhood fall. It should be on the right arm. It is on the left.\n\nI looked at my right arm. Clean. Which means this body has not been used for twelve years.",
+        "visual_prompt": "medical bay terminal glowing in the dark, seven identical records on screen, cold white light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "mirror",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Take the mirror piece out",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I took out the piece that moved half a beat late. A small board is stuck behind it. A recorder. At every reprint this piece leaves half a beat of the previous one behind. Seven times in twelve years. I put the board in my pocket. I was afraid, and I needed evidence.",
+            "flag": "saw-mirror"
+          },
+          {
+            "id": "7B",
+            "label": "Open the basin drawer",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "Seven toothbrushes in the drawer. All laid the same way, each handle with a different number. 041, 042, 043... six of them before 047. The seventh is new. Still sealed. Someone staged this room as if seven people had used it. Or seven people really had.",
+            "flag": "saw-brushes"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "Dawn · Medical bay",
+        "situation": "The med bay terminal was not locked. Twelve years old and it answered fast. One search was enough. \"Specimen 047.\"\n\nSeven lines came back. The same DNA, different registration numbers. 041 through 047. Six carried a \"deceased\" mark. The last line, 047, updated today at 5:12 a.m.\n\nSix people with my body had died. The seventh was standing here now.",
+        "visual_prompt": "admin office with paper files on a steel desk, one old supervisor, morning light through a porthole, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "medical",
+          "screen"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Read all six death records",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "Each cause of death was different. Decompression, burns, asphyxia, and for number 044, \"voluntary disposal.\" Voluntary. Ended by choice. 044's last record was one line of audio. \"Please stop making me.\" After I read it I put my hand on the med bay wall. The wall was cold. Only the wall had not betrayed me.",
+            "flag": "read-deaths"
+          },
+          {
+            "id": "8B",
+            "label": "Copy only the reprint logs",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "I copied all seven lines to my wrist unit. Before the copy finished, the screen blinked once. Someone had looked in remotely. I split the copy in two and put one inside my boot. Where did I learn the habit of preparing to be caught. This body learned it, I suppose.",
+            "flag": "copied-records"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Morning · Admin block",
+        "situation": "The admin block door was open. Ma sat at the table sorting papers. Actual paper. He is the only one on this station who uses it.\n\n\"Sit down, Magpie.\"\n\nToday the nickname sounds like a blade. He looks at the 047 on my wrist and says nothing. I put my hand in my pocket. I need to decide what to show him.",
+        "visual_prompt": "central control room, contract glowing on a huge screen, countdown, empty chairs, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "office"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Show him the half-beat mirror board",
+            "tags": [
+              "과감",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "He looked at the board and closed his eyes. \"Seven years ago there was one who brought me this too.\" \"What happened to them.\" \"They sat right there. Like you.\" He stopped sorting and looked at me straight for the first time. \"You are the seventh. I won't say I'm sorry. It wouldn't be meant for you.\" ",
+            "flag": "confronted"
+          },
+          {
+            "id": "9B",
+            "label": "Show him the seven reprint records",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "He went through the copies one by one and stopped at 044. \"I sealed this one myself.\" His voice cracked. \"Cut their own oxygen. The company sent a new specimen the next day, and I took it out and gave it a name. Magpie.\" He did not look at me. Only at the table.",
+            "flag": "confronted"
+          },
+          {
+            "id": "9C",
+            "label": "Ask about the person he named me after",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": " \"Who was Magpie.\" Ma was silent for a long time. \"My partner. Came up with me in 2074. Funniest person on this station. They never sent the distress call. Knew what the company would do to us if they did.\" His hand shook over the papers. \"If I call you by that name, then in my memory at least, they are still alive.\" ",
+            "flag": "heard-story",
+            "requires": {
+              "min_stats": {
+                "reputation": 43
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Noon · Central control",
+        "situation": "The main screen in central control shows a contract. \"Crew extension consent — signing grants reprint priority.\"\n\nThere is small print. \"The neural profile of a signing crew member becomes company property, and disposal requires no separate notice.\"\n\nDisposal. The word I saw in the med bay before dawn. A countdown runs in the corner. 05:59:58. Six hours until the station closes.",
+        "visual_prompt": "sealed section with seven capsules, six empty, one holding a sleeping man, frost and blue light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "screen"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Refuse to sign and seal the screen",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I covered the signature field with my hand and locked it with admin rights. The screen flashed red. \"Without a signature, reprint priority is void.\" Reprint priority. The right to beg to be made again. I refused it. Someone who was never born had just declined to be born again.",
+            "flag": "refused-sign"
+          },
+          {
+            "id": "10B",
+            "label": "Sign, and buy time",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": -7
+            },
+            "outcome_text": "I reached for the signature field. My hand shook and failed three times. On the fourth it went through. The screen turned green. \"Reprint priority granted.\" I had bought six hours and sold myself to the company forever. I knew it was a bad trade while I made it.",
+            "flag": "signed"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Afternoon · Sealed section",
+        "situation": "The sealed section opened with admin rights. The air inside had been still for twelve years. Seven freezing capsules stand along the wall, the first six empty.\n\nThe last one holds a man. Forty or so. His face is mine.\n\nThere is writing scratched into his chest. \"When you get out, don't trust the name.\" The same writing as the capsule on the cargo deck. The same fingernail. My fingernail.",
+        "visual_prompt": "control room window with Earth outside, empty chair, dim red emergency light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "capsule",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Look at the man for a long time",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "He is older than me. Twelve years have been added to the face of a man who died twelve years ago. The company never reprinted him. You don't reprint the original. You copy it seven times. I put my hand on the capsule glass. It was warm. The only warm thing on the station was his last sleep.",
+            "flag": "met-original"
+          },
+          {
+            "id": "11B",
+            "label": "Read the plate beside the capsule",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "The plate explains the reprint procedure. \"Extract memory from the original neural profile; replace gaps with company standard memory.\" Standard memory. That is why my childhood is neat as a film. Only the scar from falling was real, and even that landed on the wrong arm.",
+            "flag": "read-plate"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Evening · Control room",
+        "situation": "A call from Earth is holding in the control room. A voice without a face. \"Han River 4, decommissioning notice. Station power cuts at 06:00. Remaining specimens will be disposed of.\"\n\n\"There are three remaining specimens.\"\n\nA pause. \"Records show two.\"\n\nRecords show two. Which means one of the three does not exist in the records. No.3. The name behind the locker came into focus.",
+        "visual_prompt": "oxygen recycler room, small child sitting on the floor with a tube on the wrist, green indicator light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "window",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Say you will find the one missing from the records",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": " \"And what will you do when I find them.\" The voice answered. \"Disposal procedure allows no exceptions.\" The line went dead. I looked out of the control room window. Earth was still there. As if it had not moved in twelve years. But Earth keeps turning. The one standing still was me.",
+            "flag": "promised-find"
+          },
+          {
+            "id": "12B",
+            "label": "Quietly close the record",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -7
+            },
+            "outcome_text": "I closed the call without a word. Pretending not to know is how you survive a day like this. But my hand moved toward the locker on its own. The body had already decided. Only the head was still pretending.",
+            "flag": "stayed-silent"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Night · Oxygen recycler",
+        "situation": "A small person is sitting on the recycler room floor. About ten. Knees up, fiddling with a tube taped to the wrist. The tube is half folded. If the oxygen was cut for forty-seven seconds, the one who folded it was this child.\n\n\"You're 047.\" The child speaks. \"I'm No.3. The third one they made.\"\n\nFour hours until 06:00. The recycler has already halved the child's oxygen.",
+        "visual_prompt": "escape craft bay with two seats, one cut away, cutter on the floor, low amber light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "child",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Patch the child onto my oxygen",
+            "tags": [
+              "의리",
+              "책임"
+            ],
+            "stat_change": {
+              "health": -13,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I twisted the tube onto my own intake. The air thinned to a share for two. My head swam. The child looked up at me. \"Why. You'll die.\" \"I've died once already.\" It was a joke; the child did not laugh. Instead they took my hand. Small and hot.",
+            "flag": "helped-no3"
+          },
+          {
+            "id": "13B",
+            "label": "Give the child the escape seat",
+            "tags": [
+              "과감",
+              "책임"
+            ],
+            "stat_change": {
+              "health": -11,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": " \"Get in the craft. The second seat.\" \"And you?\" \"I stay and see what arrives at six.\" The child shook their head. \"Stay and you're disposed. A kid who isn't in the records goes faster.\" I lifted them up. Lighter than I expected. A third-made child, light as paper folded three times.",
+            "flag": "saved-seat"
+          },
+          {
+            "id": "13C",
+            "label": "Leave the child and fix the recycler",
+            "tags": [
+              "계산",
+              "안전"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -8
+            },
+            "outcome_text": "I opened the recycler panel. To route oxygen back to the child I had to raise output. Raise output and they will notice. Then all three of us are finished. I turned my back to the child and worked. Behind me the child said nothing. That silence hurt more than cursing.",
+            "flag": "left-no3"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Pre-dawn · Escape craft",
+        "situation": "05:40. Ma is standing in front of the escape craft with a cutter. He means to cut out one of the seats.\n\n\"If I can't take both of you, then no one goes.\" His voice is wet. \"I've been here twelve years. Go back to Earth and no one remembers me. So neither will you—\"\n\nBefore he finishes, I know I have to show him what I am holding.",
+        "visual_prompt": "station going dark section by section, antenna turned by hand, last light in a corridor, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "hangar",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Show him the plate from the original",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "The plate carries Ma's name. \"Supervisor Ma, reprint request denied.\" Twelve applications, twelve refusals. The company judged him not worth reprinting. The cutter hit the floor. \"So I'm... only once.\" He smiled for the first time. Crying, smiling.",
+            "flag": "showed-ma"
+          },
+          {
+            "id": "14B",
+            "label": "Show him the ring",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "The initials inside the ring belong to Ma's partner. He turned it over for a long time. \"Where did you get this.\" \"Bottom of the reclaim tank.\" \"They wore this on a cord.\" His voice collapsed. He put the cutter down and leaned on the wall. For the first time in twelve years, it looked like leaning on something.",
+            "flag": "showed-ring"
+          },
+          {
+            "id": "14C",
+            "label": "Say the name",
+            "tags": [
+              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": " \"Magpie never called me that.\" I said his name. Ma's face came apart. No one had used his name in twelve years. \"Don't call me that.\" He said it, but his hand had already let go of the cutter.",
+            "flag": "called-name",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Dawn · Last inspection",
+        "situation": "05:58. Station power steps down one section at a time. Corridors go dark one by one. The recycler stops. The control room screens drop.\n\nTwo seats in the escape craft. Here are me, Ma, and No.3.\n\nThree people, two seats. And six o'clock.\n\nI open my wrist unit. Seven lines of reprint records, a mirror board half a beat late, and one transmission not yet sent. This station holds a truth that has never once left it.",
+        "visual_prompt": "two empty seats and one hand on a cold window as the station powers down, dawn over a planet rim, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "window",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Transmit the reprint records to Earth",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 6
+            },
+            "outcome_text": "I turned the antenna by hand. No power, so by hand. Seven lines went out. One of them mine, one No.3's, one Ma's. It took forty-seven seconds for the confirmation to come back. This time I did not count my breaths.",
+            "flag": "broadcast"
+          },
+          {
+            "id": "15B",
+            "label": "Put the child in the craft and stay",
+            "tags": [
+              "희생",
+              "책임"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "I put No.3 in the second seat. Ma gave up his own place instead of cutting one out. \"I'm the one who was here,\" he said. \"You're the one who was never here.\" The craft door closed. Behind the glass the child waved. Small, hot hands.",
+            "flag": "gave-seat"
+          },
+          {
+            "id": "15C",
+            "label": "Leave alone",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -9
+            },
+            "outcome_text": "I strapped myself into one seat. The launch count began. Ma's face passed the control room window. He did not raise a hand. Earth grew beyond the glass. I lived. I did not know living was this heavy. I carried nothing out, and my back hurt.",
+            "flag": "left-alone"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "seven-lines",
+      "title": "Witness of Seven Lines",
+      "hint": "Confirm the reprint records and build honesty and loyalty together. Investigation and evidence raise your standing.",
+      "condition": {
+        "min_stats": {
+          "reputation": 52
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "Testimony of the Seventh",
+        "description": "The station went dark at 06:00, but seven lines of record stayed on Earth. The company quietly withdrew its decommissioning notice, and the next year an audit report listed, for the first time, the labour hours of seven unnamed crew. Nobody read the names. The numbers were not erased.",
+        "condition": {
+          "min_stats": {
+            "reputation": 64,
+            "luck": 60
+          }
+        }
+      },
+      "normal": {
+        "title": "The Day After the Lights",
+        "description": "The station went dark on schedule. Instead of the craft, I stayed in the last corridor and helped switch off the lights one by one. I changed nothing, but the hand that pulled the final switch was mine. Back on Earth, the feel of it still comes back sometimes.",
+        "condition": {
+          "min_stats": {
+            "reputation": 44
+          }
+        }
+      },
+      "bad": {
+        "title": "Disposed",
+        "description": "06:00. Power down, corridor by corridor. What was left was the low hum of the recycler and one screen that never sent. The station record reads \"no remaining specimens.\" There were three.",
+        "condition": {}
+      }
+    },
+    "hidden_ending": {
+      "title": "The One Who Did Not Trust the Name",
+      "description": "Instead of the craft I went to the admin block. At the bottom of the paper pile was a single sheet Ma had guarded for twelve years. A 2074 distress call, folded away unsent. I transmitted it with the seven lines of record. The name belonged to the company. The signal was ours.",
+      "condition": {
+        "min_stats": {
+          "reputation": 54,
+          "luck": 50
+        },
+        "items_all": [
+          "sf-chip"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    }
+  }
+}

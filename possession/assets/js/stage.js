@@ -9,6 +9,7 @@
  */
 
 import { artKeyFor } from './era-art.js';
+import { createStage3D } from './stage3d.js';
 
 const PRESET = {
   ancient: { tint: '#1a1410', glow: '#e8b26a', accents: ['dust', 'ember', 'firefly'], weather: 'wind' },
@@ -139,15 +140,190 @@ export class Stage {
     this._hb = 0;
     this._listeners = [];
     this._sceneToken = 0;
+    // v12 — Three.js 디오라마(전경/중경/원경 Z축). 못 만들면 기존 2D 무대 그대로.
+    this.stage3d = null;
+    this.canvas3dEl = root.querySelector('#stage-3d');
+    this.lookEl = root.querySelector('#stage-look');
+    this.artKey = 'joseon';
+    this.sceneText = '';
+    this.turn = 1;
+    this.onSecret = null;
+    this.quiet = document.body.classList.contains('is-quiet');
 
     this.mountCharacter(this.charEl);
     this._bind();
     this.resize();
     this.running = true;
-    this.quiet = document.body.classList.contains('is-quiet');
     this.last = performance.now();
     this.loop = this.loop.bind(this);
-    if (!this.quiet) this.raf = requestAnimationFrame(this.loop);
+    if (!this.quiet) {
+      this.raf = requestAnimationFrame(this.loop);
+      this.init3d();
+    }
+  }
+
+  /* --------------------------- 3D 디오라마 (v12) --------------------------- */
+
+  /** 3D 무대를 붙인다. 실패하면 null 이 오고 2D 그대로 — 빈 화면이 되지 않는다. */
+  async init3d() {
+    if (this.stage3d || !this.canvas3dEl || this.reduce) return;
+    const dio = await createStage3D({
+      canvas: this.canvas3dEl,
+      surface: this.sceneEl,
+      mode: 'play',
+      reduce: this.reduce,
+      onFallback: () => this.drop3d(),
+      onSecret: () => this.onSecret?.(),
+      onLook: () => this.hideLookHint(),
+      onTap: (x, y) => {
+        const id = this.stage3d?.hitClue?.(x, y);
+        if (id) this.onClue?.(id);
+      },
+    });
+    if (!dio) return;
+    this.stage3d = dio;
+    window.__stage3d = dio;
+    this.root.classList.add('is-3d');
+    this.sync3d();
+    this.showLookHint();
+  }
+
+  /** 3D 를 접었을 때 — 정지 그림(2D)으로 조용히 되돌아간다. */
+  drop3d() {
+    this.stage3d = null;
+    this.root.classList.remove('is-3d');
+    if (this.canvas3dEl) this.canvas3dEl.style.opacity = '0';
+    this.hideLookHint();
+    window.__stage3d = null;
+  }
+
+  /** 지금까지 쌓인 장면 상태를 3D 에 한 번에 민다. */
+  sync3d() {
+    const s3 = this.stage3d;
+    if (!s3) return;
+    s3.setEra(this.era, this.artKey);
+    s3.setPhase(this.phase || 'night');
+    s3.setWeather(this.weather);
+    s3.setScene({ text: this.sceneText, turn: this.turn });
+    const img = this.root.querySelector('#scene-img');
+    s3.setArt(img?.getAttribute('src') || this.portraitSrc || '');
+  }
+
+  setArtKey(key) {
+    if (key) this.artKey = key;
+    this.stage3d?.setEra(this.era, this.artKey);
+  }
+
+  showLookHint() {
+    if (!this.lookEl) return;
+    this.hideLookHint();
+    this._hintShow = setTimeout(() => this.lookEl?.classList.add('is-on'), 1200);
+    this._lookTimer = setTimeout(() => this.hideLookHint(), 13000);
+  }
+
+  hideLookHint() {
+    clearTimeout(this._hintShow);
+    clearTimeout(this._lookTimer);
+    this.lookEl?.classList.remove('is-on');
+  }
+
+  /** 숨은 연출 — 하늘과 등불이 금빛·오로라로 물든다. */
+  secretAura(on = true) {
+    this.stage3d?.secretAura(on);
+    if (on) this.root.classList.add('is-mystic');
+    else this.root.classList.remove('is-mystic');
+    this.root.dataset.aura = on ? 'on' : '';
+  }
+
+  /** 숨은 연출 손가락(5번 톡)을 앱에 알린다. */
+  onSecretTap(fn) {
+    this.onSecret = fn;
+  }
+
+  /* ------------------- v13: 단서 핫스팟 · 줌인 조사 · 손전등 ------------------- */
+
+  /** 이 장면의 3D 단서를 무대에 세운다. */
+  setClues(list = []) {
+    this.stage3d?.setClues(list);
+  }
+
+  onClueTap(fn) {
+    this.onClue = fn;
+  }
+
+  /** 단서 하나로 카메라를 다가가게 한다. */
+  probeClue(id) {
+    return this.stage3d?.probeTo(id) || false;
+  }
+
+  releaseProbe() {
+    this.stage3d?.releaseProbe();
+  }
+
+  markClueFound(id) {
+    this.stage3d?.markClueFound(id);
+  }
+
+  clueScreenAll() {
+    return this.stage3d?.clueScreenAll?.() || [];
+  }
+
+  /** 손전등 — 불빛은 포인터를 따라오고, 가까이 비치면 흔적이 드러난다. */
+  startScan(spots) {
+    const s3 = this.stage3d;
+    if (!s3) return false;
+    s3.startScan(spots);
+    this._scanOn = true;
+    if (!this._scanMove) {
+      this._scanMove = (e) => this.updateScan(e.clientX ?? 0, e.clientY ?? 0);
+      this._on(this.root, 'pointermove', this._scanMove, { passive: true });
+      this._on(this.root, 'touchmove', (e) => {
+        const t = e.touches[0];
+        if (t) this.updateScan(t.clientX, t.clientY);
+      }, { passive: true });
+    }
+    const r = this.sceneEl.getBoundingClientRect();
+    this.updateScan(r.left + r.width / 2, r.top + r.height * 0.42);
+    return true;
+  }
+
+  updateScan(cx, cy) {
+    const s3 = this.stage3d;
+    const r = this.sceneEl?.getBoundingClientRect();
+    if (!s3 || !this._scanOn || !r) return;
+    const nx = ((cx - r.left) / r.width) * 2 - 1;
+    const ny = -(((cy - r.top) / r.height) * 2 - 1);
+    s3.aimTorch(nx, ny);
+    this.scanPointer = { x: cx - r.left, y: cy - r.top };
+    this.onScanMove?.(this.scanPointer, s3.scanPositions());
+  }
+
+  scanPositions() {
+    return this.stage3d?.scanPositions?.() || [];
+  }
+
+  markScanFound(id) {
+    return this.stage3d?.markScanFound?.(id) || false;
+  }
+
+  stopScan() {
+    this._scanOn = false;
+    this.stage3d?.stopScan?.();
+  }
+
+  /** 방금 드래그였는지 — 드래그 끝의 클릭이 대사 넘김으로 새지 않게. */
+  consumedDrag() {
+    return this.stage3d?.look?.consumedDrag?.() || false;
+  }
+
+  /** 단서·소지품 획득, 인터랙션 성공 — 3D 광원이 크게 숨쉰다. */
+  pulse(kind = 'gain') {
+    this.stage3d?.pulse(kind);
+  }
+
+  /** 선택지 고를 때 살짝 다가가는 포커스 줌. */
+  focusChoice(on) {
+    this.stage3d?.focus(!!on);
   }
 
   /**
@@ -259,9 +435,11 @@ export class Stage {
     this.canvas.height = Math.round(this.h * this.dpr);
     if (this.ctx) this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
     this.build(this.weather);
+    this.stage3d?.resize();
   }
 
   startLoop() {
+    this.stage3d?.setPaused(false);
     if (this.raf) return;
     if (document.body.classList.contains('is-quiet')) return;
     this.last = performance.now();
@@ -271,11 +449,14 @@ export class Stage {
   stopLoop() {
     cancelAnimationFrame(this.raf);
     this.raf = 0;
+    this.stage3d?.setPaused(true);
   }
 
   destroy() {
     this.running = false;
     this.stopLoop();
+    this.stage3d?.dispose?.();
+    this.stage3d = null;
     this.clearCritical();
     for (const [t, ty, fn, opts] of this._listeners) t.removeEventListener(ty, fn, opts);
     this._listeners = [];
@@ -286,6 +467,7 @@ export class Stage {
   setEra(era) {
     this.era = PRESET[era] ? era : 'joseon';
     const p = PRESET[this.era];
+    this.stage3d?.setEra(this.era, this.artKey);
     this.root.dataset.era = this.era;
     this.root.style.setProperty('--stage-glow', p.glow);
     this.root.style.setProperty('--st-glow', p.glow);
@@ -293,11 +475,13 @@ export class Stage {
   }
 
   /** 세로(모바일) 무대 배경. 한 판에 한 번. */
-  setBackdrop(src, alt = '') {
+  setBackdrop(src, alt = '', key = '') {
     if (!src) return;
     this.portraitSrc = src;
     this.backdropAlt = alt;
+    if (key) this.artKey = key;
     this.applyImg(true);
+    this.stage3d?.setArt(this.root.querySelector('#scene-img')?.getAttribute('src') || src);
   }
 
   /** 화면 폭에 맞는 배경을 고른다 — 모바일은 세로 그림, 데스크톱은 16:9 그림. */
@@ -331,7 +515,7 @@ export class Stage {
   /**
    * 장면 전환 — 와이프·카메라·캡션. src 를 주면 그 장면으로 배경도 교체한다.
    */
-  setScene({ src, alt = '', turn = 1, issue = false, caption = '', chapter = '' } = {}) {
+  setScene({ src, alt = '', turn = 1, issue = false, caption = '', chapter = '', situation = '' } = {}) {
     const img = this.root.querySelector('#scene-img');
     const token = ++this._sceneToken;
     if (!img) return;
@@ -339,6 +523,7 @@ export class Stage {
       if (token !== this._sceneToken) return;
       if (src) this.wideSrc = src;
       this.applyImg();
+      this.stage3d?.setArt(img.getAttribute('src') || '');
       const cam = CAM[(turn - 1) % CAM.length];
       const scale = this.wide ? Math.max(1, cam[0] - 0.05) : cam[0];
       img.style.transform = `translate(${cam[1]}%, ${cam[2]}%) scale(${scale})`;
@@ -356,6 +541,9 @@ export class Stage {
       setTimeout(() => this.wipeEl?.classList.remove('is-in'), 640);
       if (window.__sfx) window.__sfx.whoosh?.();
     }
+    this.turn = turn;
+    this.sceneText = `${caption || chapter || ''} ${situation || ''}`.trim();
+    this.stage3d?.setScene({ text: this.sceneText, turn });
     const cap = this.root.querySelector('#scene-cap');
     if (cap) {
       // 장면 캡션 — 작품의 장면 이름이 있으면 그것을, 없으면 장(章) 표기를 쓴다.
@@ -369,6 +557,7 @@ export class Stage {
     if (next === this.weather) return;
     this.weather = next;
     this.build(next);
+    this.stage3d?.setWeather(next);
   }
 
   /** 턴에 따른 무대 조명 — 색온도·광원 위치·미세 줌을 바꾼다. */
@@ -377,6 +566,7 @@ export class Stage {
     if (next === this.phase) return;
     this.phase = next;
     this.root.dataset.phase = next;
+    this.stage3d?.setPhase(next);
   }
 
   /** 스탯 분위기 — crisis(위기) · golden(순조) · ''(보통). */
@@ -393,7 +583,8 @@ export class Stage {
   build(weather) {
     if (!this.ctx) return;
     const area = this.w * this.h;
-    const density = this.reduce ? 0 : clamp(Math.round(area / 14000), 28, 80);
+    const near = this.stage3d ? 0.4 : 1;
+    const density = this.reduce ? 0 : Math.max(18, Math.round(clamp(Math.round(area / 14000), 28, 80) * near));
     this.particles = [];
     const p = PRESET[this.era];
     const accents = p.accents;
@@ -531,13 +722,16 @@ export class Stage {
       this.frames = 0;
       this.fpsAt = now;
       // 느린 기기(또는 소프트웨어 렌더링)에서는 입자를 줄여 60fps 를 지킨다.
+      // 3D 가 켜져 있으면 먼저 3D 품질을 낮춘다(2D 근경 입자는 그대로).
+      if (this.stage3d) this.stage3d.noteFps(this.fps);
       if (this.fps < 42 && this.particles.length > 0 && now - (this._lastDrop || 0) > 2200) {
         this._drops = (this._drops || 0) + 1;
         this._lastDrop = now;
         if (this.fps < 30 && this._drops >= 2) {
           this.particles = [];
-        } else {
-          this.particles.length = Math.max(24, Math.floor(this.particles.length * 0.72));
+        } else if (this.particles.length > 24) {
+          // 빈 배열에 length 를 주면 구멍(undefined)이 생긴다 — 개수를 줄일 때만.
+          this.particles.length = Math.floor(this.particles.length * 0.72);
         }
         this.quality = (this.quality || 1) * 0.72;
       }
@@ -564,9 +758,16 @@ export class Stage {
 
     if (this.reduce) return;
 
+    // 3D 가 배경을 맡으면 2D 근경 입자는 한 프레임 걸러 그린다(같은 화면, 절반의 부하).
+    if (this.stage3d) {
+      this._fxPhase = ((this._fxPhase || 0) + 1) % 2;
+      if (this._fxPhase === 0) return;
+    }
+
     const wind = Math.sin(now / 4200) * 0.6 + 0.4;
     for (let i = 0; i < this.particles.length; i++) {
       const p = this.particles[i];
+      if (!p) continue;
       p.life += dt;
       const depth = p.depth;
       switch (p.kind) {

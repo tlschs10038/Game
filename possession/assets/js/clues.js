@@ -1,0 +1,138 @@
+/**
+ * clues.js — 3D 조사 단서 · 손전등 탐색 · 증거 제시 · 수집 세트의 데이터.
+ *
+ *  · 장면(날짜+턴)마다 3D 공간 좌표를 가진 단서 핫스팟을 둔다.
+ *    좌표는 디오라마 월드 좌표(x 좌우, y 상하, z 깊이). 화면 중앙에서 조금 벗어나
+ *    드래그로 시점을 돌려야 잘 보이는 자리도 섞어 둔다.
+ *  · 어두운 장면(밤·창고)에는 손전등으로 비춰야 보이는 흔적을 둔다.
+ *  · 핵심 장면에서는 소지품/단서를 '증거'로 내미는 선택을 연다.
+ *  · 데이터는 전부 이 파일에 모아 두고, 게임 JSON 스키마는 건드리지 않는다.
+ *
+ * 수치 보너스는 판정·자물쇠 조건(min_stats)에 그대로 쓰인다 — 조사가 곧 전략이 된다.
+ */
+
+/** 단서 세트 — 날짜별 · 턴별. at 은 디오라마 월드 좌표. */
+export const CLUE_SETS = {
+  '2026-12-07': {
+    2: [
+      { id: 'dp-envelope', at: [-16, 8, -38], glyph: '✉', stat: { luck: 2 }, flag: 'clue-envelope' },
+      { id: 'dp-stamp', at: [15, -4, -32], glyph: '🔖', stat: { reputation: 2 }, flag: 'clue-stamp' },
+    ],
+    5: [
+      { id: 'dp-bowl', at: [-14, -8, -36], glyph: '🍚', stat: { health: 2 }, flag: 'clue-bowl' },
+      { id: 'dp-photo', at: [14, 7, -40], glyph: '📷', stat: { reputation: 2 }, flag: 'clue-photo' },
+    ],
+    12: [
+      { id: 'dp-lock', at: [-12, -3, -30], glyph: '🔐', stat: { luck: 3 }, flag: 'clue-lock' },
+      { id: 'dp-note', at: [16, 10, -38], glyph: '📝', stat: { reputation: 2 }, flag: 'clue-note' },
+    ],
+  },
+  '2026-12-08': {
+    2: [
+      { id: 'st-capsule', at: [-16, 6, -38], glyph: '❄', stat: { luck: 3 }, flag: 'clue-capsule' },
+      { id: 'st-manifest', at: [17, 9, -34], glyph: '📋', stat: { reputation: 2 }, flag: 'clue-manifest' },
+    ],
+    5: [
+      { id: 'st-video', at: [16, 3, -36], glyph: '📺', stat: { luck: 2 }, flag: 'clue-video' },
+      { id: 'st-wrist', at: [-15, -6, -40], glyph: '⌚', stat: { reputation: 2 }, flag: 'clue-wrist' },
+    ],
+    11: [
+      { id: 'st-original', at: [-14, 4, -34], glyph: '🧊', stat: { reputation: 3 }, flag: 'clue-original' },
+      { id: 'st-plate', at: [15, -8, -38], glyph: '🔖', stat: { health: 2 }, flag: 'clue-plate' },
+    ],
+  },
+};
+
+/** 손전등 탐색 — 어두운 장면에서만. spots 의 at 도 월드 좌표. */
+export const SCAN_SETS = {
+  '2026-12-07': {
+    7: { spots: [{ id: 'sc-snow', at: [-14, -6, -34], glyph: '👣' }, { id: 'sc-wall', at: [14, 6, -38], glyph: '✍' }, { id: 'sc-lamp', at: [0, 12, -42], glyph: '🏮' }] },
+  },
+  '2026-12-08': {
+    6: { spots: [{ id: 'sc-locker', at: [-15, -4, -36], glyph: '🔒' }, { id: 'sc-marks', at: [14, 8, -34], glyph: '✍' }, { id: 'sc-seat', at: [0, -9, -30], glyph: '🪑' }] },
+    11: { spots: [{ id: 'sc-caps', at: [-14, 3, -34], glyph: '🧊' }, { id: 'sc-name', at: [15, -5, -38], glyph: '🏷' }, { id: 'sc-frost', at: [3, 11, -42], glyph: '❄' }] },
+  },
+};
+
+/**
+ * 증거 제시 — 상대에게 내 소지품·단서를 들이미는 장면.
+ * accept.any 에는 소지품 id 또는 단서 flag 를 넣는다.
+ */
+export const EVIDENCE = {
+  '2026-12-07': {
+    12: {
+      any: ['clue-lock', 'mk-lantern', 'clue-envelope'],
+      stat: { reputation: 4, luck: 2 },
+      flag: 'parcel-open',
+    },
+  },
+  '2026-12-08': {
+    9: { any: ['clue-manifest', 'clue-capsule', 'sf-chip'], stat: { reputation: 5 }, flag: 'confronted' },
+    14: { any: ['clue-original', 'clue-plate', 'sf-chip'], stat: { reputation: 4, health: 2 } },
+  },
+};
+
+/** 수집 세트 — 모으면 배경 로어가 열리고 시작 보너스가 붙는다. */
+export const SETS = [
+  { id: 'postman', ids: ['mk-notebook', 'mk-lantern', 'mk-badge'], bonus: { luck: 2 } },
+  { id: 'orbit', ids: ['sf-chip', 'sf-orbital', 'sf-oxygen'], bonus: { reputation: 2 } },
+  { id: 'joseon', ids: ['jo-ledger', 'jo-sword', 'jo-abacus'], bonus: { luck: 1 } },
+];
+
+const has = (row, id) => !!row && Object.prototype.hasOwnProperty.call(row, id);
+
+/** 이 장면의 3D 단서 목록. */
+export function cluesFor(date, turn) {
+  const set = CLUE_SETS[date];
+  if (!set) return [];
+  return (set[turn] || []).map((c) => ({ ...c }));
+}
+
+/** 이 장면의 손전등 탐색 설정(없으면 null). */
+export function scanFor(date, turn) {
+  const set = SCAN_SETS[date];
+  if (!set || !set[turn]) return null;
+  return { spots: set[turn].spots.map((s) => ({ ...s })) };
+}
+
+/** 이 장면의 증거 제시 설정(없으면 null). */
+export function evidenceFor(date, turn) {
+  const set = EVIDENCE[date];
+  if (!set || !set[turn]) return null;
+  return { ...set[turn], turn, date };
+}
+
+/** 제시한 것이 정답인가 — 소지품 id 또는 단서 flag 로 맞춘다. */
+export function evidenceMatches(cfg, pick) {
+  if (!cfg || !pick) return false;
+  return (cfg.accept = cfg.accept || cfg.any || []).includes(pick);
+}
+
+/**
+ * 지금까지 모은 코드스로 완성된 세트.
+ * @param {{items?:object, traits?:object}} codex
+ */
+export function completedSets(codex) {
+  const items = codex?.items || {};
+  return SETS.filter((s) => s.ids.every((id) => has(items, id)));
+}
+
+/** 완성된 세트의 시작 보너스 합. */
+export function setBonus(codex) {
+  const out = { health: 0, wealth: 0, luck: 0, reputation: 0 };
+  for (const s of completedSets(codex)) {
+    for (const [k, v] of Object.entries(s.bonus || {})) out[k] = (out[k] || 0) + v;
+  }
+  return out;
+}
+
+/** 세트 진행도 — 도감 화면 표시용. */
+export function setProgress(codex) {
+  const items = codex?.items || {};
+  return SETS.map((s) => ({
+    id: s.id,
+    have: s.ids.filter((id) => has(items, id)).length,
+    total: s.ids.length,
+    done: s.ids.every((id) => has(items, id)),
+  }));
+}

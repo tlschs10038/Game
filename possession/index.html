@@ -59,6 +59,7 @@
 <link rel="stylesheet" href="assets/css/stage.css?v=9">
 <link rel="stylesheet" href="assets/css/v9.css?v=12">
 <link rel="stylesheet" href="assets/css/interact.css?v=10">
+<link rel="stylesheet" href="assets/css/stage3d.css?v=2">
 </head>
 <body class="is-title">
 <a class="skip" href="#main">본문으로</a>
@@ -80,6 +81,7 @@
 <!-- 시작 화면 = 게임 타이틀 스크린 -->
   <section id="screen-start" class="screen title" aria-labelledby="era-title" hidden>
     <div class="title__poster" aria-hidden="true">
+      <canvas id="title-3d" class="title__3d"></canvas>
       <picture>
         <source media="(min-width: 768px)" id="hero-wide" srcset="">
         <img id="hero-img" alt="" width="900" height="1125" decoding="async">
@@ -87,6 +89,7 @@
     </div>
     <div class="title__wash" aria-hidden="true"></div>
     <div class="title__grain" aria-hidden="true"></div>
+    <p class="look-hint look-hint--title" id="title-look" hidden><span aria-hidden="true">↔</span> <span data-look-text>드래그해서 둘러보기</span></p>
 
     <div class="title__frame">
       <header class="title__bar">
@@ -109,7 +112,7 @@
 
       <div class="title__main">
         <p class="title__kicker"><span id="start-kicker">오늘의 시대</span><i aria-hidden="true"></i><span id="date-label">오늘</span></p>
-        <p class="title__logo">살아본 적 없는 오늘</p>
+        <p class="title__logo" data-secret-logo aria-label="살아본 적 없는 오늘">살아본 적 없는 오늘</p>
         <p class="title__latin" aria-hidden="true">AN UNLIVED TODAY</p>
         <h1 class="title__era" id="era-title">불러오는 중</h1>
         <p class="title__hook" id="era-hook"></p>
@@ -117,6 +120,8 @@
       </div>
 
       <div class="title__dock">
+        <p class="lobby__meta" id="lobby-meta"></p>
+        <nav class="lobby__strip" id="lobby-strip" aria-label="지난 인생 바로 가기"></nav>
         <p class="bonus-line" id="heirloom-note" hidden></p>
         <p class="bonus-line" id="streak-note" hidden></p>
         <p class="bonus-line" id="arcade-note" hidden></p>
@@ -288,6 +293,7 @@
       <!-- 무대: 배경 → 빛 → 파티클 → 실루엣 → 전경 -->
       <div class="stage__scene" id="stage-scene">
         <div class="stage__layer stage__layer--bg"><div class="stage__drift"><img id="scene-img" alt="" width="1200" height="675" decoding="async"></div></div>
+        <canvas id="stage-3d" class="stage__3d" aria-hidden="true"></canvas>
         <div class="stage__glow" aria-hidden="true"></div>
         <div class="stage__layer stage__layer--fx"><canvas id="stage-canvas" aria-hidden="true"></canvas></div>
         <div class="stage__layer stage__layer--fg" id="stage-fg" aria-hidden="true"></div>
@@ -296,6 +302,27 @@
         <div class="stage__flash" id="stage-flash" aria-hidden="true"></div>
         <div class="stage__wipe" id="stage-wipe" aria-hidden="true"></div>
         <figcaption id="scene-cap"></figcaption>
+        <p class="look-hint look-hint--stage" id="stage-look" hidden><span aria-hidden="true">↔</span> <span data-look-text>드래그해서 둘러보기</span></p>
+
+        <!-- 손전등 탐색 (어두운 장면) -->
+        <div class="scan" id="scan" hidden>
+          <div class="scan__dark" id="scan-dark" aria-hidden="true"></div>
+          <div class="scan__traces" id="scan-traces" aria-hidden="true"></div>
+          <div class="scan__bar">
+            <span class="scan__count" id="scan-count">0/3</span>
+            <button class="scan__skip" id="scan-skip" type="button">건너뛰기</button>
+          </div>
+          <p class="scan__hint" id="scan-hint">손전등을 움직여 어둠 속 흔적을 비춰 보세요</p>
+        </div>
+
+        <!-- 3D 조사 카드 -->
+        <div class="cluecard" id="clue-card" hidden>
+          <p class="cluecard__kicker" id="clue-kicker">조사</p>
+          <h3 class="cluecard__title" id="clue-title"></h3>
+          <p class="cluecard__line" id="clue-line"></p>
+          <p class="cluecard__bonus" id="clue-bonus"></p>
+          <button class="cluecard__close" id="clue-close" type="button">돌아가기</button>
+        </div>
       </div>
 
       <!-- 상단 HUD -->
@@ -313,6 +340,7 @@
 
           <div class="hud__tools">
             <span class="hud__mode" id="hud-mode" hidden></span>
+            <button class="hud__inv" id="btn-inv" type="button" aria-label="수첩 열기" aria-haspopup="dialog">수첩 <b id="inv-badge">0</b></button>
             <button class="hud__gear" type="button" data-open-settings aria-label="설정" aria-haspopup="dialog">
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3.1"/><path d="M12 3.2v2.1M12 18.7v2.1M4.8 7.9l1.8 1.05M17.4 15.05l1.8 1.05M4.8 16.1l1.8-1.05M17.4 8.95l1.8-1.05"/></svg>
             </button>
@@ -338,6 +366,8 @@
           <div class="dialog__text" id="dlg-text" aria-live="polite"></div>
           <span class="dialog__cue" id="dlg-cue" hidden aria-hidden="true">▾</span>
         </div>
+        <button class="evidence-btn" id="btn-evidence" type="button" hidden>증거 제시</button>
+        <p class="evidence-note" id="evidence-note" hidden></p>
         <div class="choices" id="choices" aria-hidden="true"></div>
         <div class="outcome" id="outcome" hidden>
           <p class="synergy" id="synergy-note" hidden></p>
@@ -407,6 +437,7 @@
       <p class="cause" id="end-cause" hidden></p>
       <p class="epitaph" id="end-epitaph"></p>
       <p class="lifetype" id="end-type" hidden></p>
+      <div class="secret-stamp" id="end-secret" hidden></div>
       <p class="streak-note streak-note--end" id="end-streak" hidden></p>
 
       <div class="end__summary">
@@ -436,6 +467,7 @@
           <p class="npc-epilogue" id="end-npc" hidden></p>
         </div>
         <div class="end__panel" data-panel="paths" role="tabpanel" hidden>
+          <div class="endmap" id="end-map" hidden></div>
           <div class="crossroads" id="end-cross" hidden></div>
           <div class="collect" id="end-collect" hidden></div>
         </div>
@@ -565,7 +597,33 @@
     </div>
   </section>
 
+  <!-- 수첩 — 소지품·인연·단서 (증거 제시와 공유) -->
+  <section class="inv" id="inv" role="dialog" aria-modal="true" aria-labelledby="inv-title" hidden>
+    <div class="inv__panel">
+      <div class="inv__head">
+        <div>
+          <p class="eyebrow" id="inv-kicker">수첩</p>
+          <h2 class="inv__title" id="inv-title">이번 생에 쥔 것</h2>
+        </div>
+        <button class="btn btn--sm" id="inv-close" type="button">닫기</button>
+      </div>
+      <p class="inv__note" id="inv-note" hidden></p>
+      <div class="inv__body" id="inv-body"></div>
+    </div>
+  </section>
 
-<script type="module" src="assets/js/app.js?v=12"></script>
+  <!-- 숨은 쪽지 (이스터에그) — 공식 UI 어디에도 안내하지 않는다 -->
+  <section class="secretnote" id="secret-note" role="dialog" aria-modal="true" aria-labelledby="secret-note-title" hidden>
+    <div class="secretnote__panel">
+      <p class="secretnote__kicker" id="secret-note-kicker">숨은 쪽지</p>
+      <h2 class="secretnote__title" id="secret-note-title">어느 평행세계의 쪽지</h2>
+      <p class="secretnote__body" id="secret-note-body"></p>
+      <p class="secretnote__sign" id="secret-note-sign"></p>
+      <button class="btn btn--sm" id="secret-note-close" type="button">덮어 두기</button>
+    </div>
+  </section>
+
+
+<script type="module" src="assets/js/app.js?v=14"></script>
 </body>
 </html>

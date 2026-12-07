@@ -159,6 +159,17 @@ export const sfx = {
     burst({ dur: 0.16, gain: 0.02, type: 'highpass', freq: 3200 });
   },
 
+  /** 숨은 연출 — 어긋난 배음이 겹치는 신비로운 화음(파일 없음). */
+  secretChime() {
+    const notes = [392, 523.25, 622.25, 783.99, 932.33];
+    notes.forEach((f, i) => tone({
+      freq: f, dur: 1.7 - i * 0.14, type: 'sine', gain: 0.03 - i * 0.002,
+      delay: i * 0.105, partials: [1, 2.01, 3.02], pan: (i - 2) * 0.22,
+    }));
+    tone({ freq: 196, dur: 2.3, type: 'triangle', gain: 0.018, partials: [1, 1.5] });
+    burst({ dur: 1.1, gain: 0.012, type: 'highpass', freq: 5200 });
+  },
+
   /* --- 수치 --- */
   gain(power = 1) {
     const base = [523.25, 659.25, 783.99];

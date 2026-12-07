@@ -2,10 +2,41 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-07T13:51:11.203Z",
-  "count": 11,
-  "latest": "2026-12-07",
+  "updated_at": "2026-12-07T22:28:46.927Z",
+  "count": 12,
+  "latest": "2026-12-08",
   "games": [
+    {
+      "date": "2026-12-08",
+      "game_id": "2026-12-08",
+      "era_title": "2086: The Station That Closes Tomorrow",
+      "era_hook": "My name is on a sealed manifest. The signature is dated today.",
+      "era_intro": "8 December 2086, low-orbit station Han River 4. Six hours to decommissioning.\n\nI am the night inspector here. Three crew: me, Ma the supervisor who has held on for twelve years, and the oxygen recycler. Today the recycler spoke for the first time, and it found my name on a sealed cargo manifest.\n\nThe manifest is signed today. I have not signed anything. The station does not remember me, and the company does not count me twice.\n\nIn six hours I have to find out how many of me have been on this station.",
+      "visual_era": "sci_future",
+      "keywords": [
+        "orbital station",
+        "reprint labour",
+        "science fiction mystery",
+        "interactive story",
+        "foreshadow"
+      ],
+      "page_title": "2086: The Station That Closes Tomorrow",
+      "meta_description": "Six hours to decommissioning. My name is on a sealed manifest. An interactive story that changes every midnight.",
+      "trending_keywords_used": [
+        "reprint labour",
+        "contract trap",
+        "decommission notice"
+      ],
+      "ending_titles": {
+        "legendary": "Testimony of the Seventh",
+        "normal": "The Day After the Lights",
+        "bad": "Disposed"
+      },
+      "secret_title": "Witness of Seven Lines",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-08.en.json"
+    },
     {
       "date": "2026-12-07",
       "game_id": "2026-12-07",

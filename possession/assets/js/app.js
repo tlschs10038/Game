@@ -30,7 +30,7 @@ import {
   funnyCause, journeyEmojis,
 } from './v4.js';
 import { markToday, readStreak, streakLine, nextTier } from './streak.js';
-import { Stage, weatherFor, stageBgFor, STAGE_BG } from './stage.js';
+import { Stage, weatherFor, stageBgFor, STAGE_BG } from './stage.js?v=12';
 import { Dialog, splitBeats } from './dialog.js?v=12';
 import {
   t, pick, isEN, LANG, traitName, traitDesc, itemName, itemDesc, kindLabel, translateLabel,
@@ -42,6 +42,10 @@ import { flagOf, echoesFor, echoChoices, echoLines } from './foreshadow.js';
 import { challengeFor, challengePassed, readCleared, markCleared } from './challenge.js';
 import { crossroadsFor, collectionTargets, conditionBits } from './crossroads.js';
 import { mountActivity, activityOf } from './interact.js';
+import { createStage3D } from './stage3d.js';
+import { secretStampFor, noteSecret, readSecrets, SKY_SECRET_LUCK } from './secrets.js';
+import { cluesFor, scanFor, evidenceFor, setBonus, setProgress } from './clues.js';
+import { createExtras } from './v13.js';
 
 const $ = (sel) => document.querySelector(sel);
 const STAT_LABEL = {
@@ -104,6 +108,22 @@ const state = {
   challenge: null,
   challengeCleared: false,
   acts: [],
+  // v12 — 3D 무대 · 숨은 연출
+  title3d: null,
+  title3dOff: false,
+  secretLuckGiven: false,
+  secretAuraOn: false,
+  // v13 — 조사 단서 · 손전등 · 수첩/증거 · 분기 지도
+  clues: [],
+  foundClues: [],
+  clueOpen: null,
+  clueHintShown: false,
+  scanActive: false,
+  evidence: null,
+  evidenceUsed: false,
+  invMode: null,
+  snapshots: {},
+  extras: null,
 };
 
 /* --------------------------------- PWA ---------------------------------- */
@@ -128,6 +148,25 @@ async function boot() {
   wireSound();
   paintBgm();
   wireStageChrome();
+  wireSecrets();
+  state.extras = createExtras({
+    state,
+    toast,
+    escapeHtml,
+    applyChange,
+    renderStats,
+    sfx,
+    pickEvidence,
+    resumeFrom,
+    readCodex,
+    paintDestiny: renderDestinyBar,
+    noteClue: (c) => {
+      c.done = true;
+      state.foundClues = state.foundClues || [];
+      if (!state.foundClues.some((x) => x.id === c.id)) state.foundClues.push({ ...c, done: true });
+    },
+  });
+  state.extras.wire();
   wireNarration();
   wireCodex();
   wireSheets();
@@ -153,11 +192,20 @@ async function boot() {
   if (params.get('debug') === '1') {
     window.__sb = {
       state,
+      get extras() { return state.extras; },
       apply(delta) {
         state.stats = applyChange(state.stats, delta);
         renderStats();
         paintRiskBadge();
         return { ...state.stats };
+      },
+      // QA: 특정 장면으로 바로 이동(단서·손전등·증거 장면 확인용).
+      goto(turn) {
+        const total = state.game?.game_data?.events?.length || 1;
+        const n = Math.max(1, Math.min(total, Number(turn) || 1));
+        state.busy = false;
+        renderTurn(n);
+        return n;
       },
     };
   }
@@ -327,6 +375,8 @@ function renderStart() {
   paintChallenge();
   paintFast();
   paintLangNote();
+  state.extras?.lobby.render(state.index, state.date, state.game);
+  ensureTitle3D(g, poster);
 
   const reroll = $('#btn-reroll');
   if (reroll) reroll.onclick = () => {
@@ -345,7 +395,9 @@ function renderStart() {
 function startStatsWithCharm(g) {
   const base = startingStats(g, state.destiny.traits);
   const charm = (state.arcade ? ARCADE_CHARM : 0) + (state.streak?.bonus || 0);
-  return charm ? applyChange(base, { luck: charm }) : base;
+  const setB = setBonus(readCodex());
+  const withCharm = charm ? applyChange(base, { luck: charm }) : base;
+  return Object.values(setB).some(Boolean) ? applyChange(withCharm, setB) : withCharm;
 }
 
 function renderTraits(animate = false) {
@@ -453,6 +505,16 @@ function startGame() {
   state.echoes = [];
   state.riskArmed = { wealth: true, reputation: true };
   state.riskCount = 0;
+  state.secretLuckGiven = false;
+  state.secretAuraOn = false;
+  state.clues = [];
+  state.foundClues = [];
+  state.clueOpen = null;
+  state.clueHintShown = false;
+  state.evidence = null;
+  state.evidenceUsed = false;
+  state.snapshots = {};
+  state.extras?.evidence.show(null);
 
   const ally = startingItem(g, state.destiny.traits);
   if (ally) state.destiny.items.push(ally);
@@ -468,6 +530,7 @@ function startGame() {
   document.body.classList.add('is-playing', 'is-entering');
   setTimeout(() => document.body.classList.remove('is-entering'), 900);
 
+  state.title3d?.setPaused(true);
   ensureStage();
   state.dialog?.setSpeed(state.fast ? 4 : 1);
   buildStatRows();
@@ -561,6 +624,100 @@ function checkContext() {
   return { stats: state.stats, traits: state.destiny.traits, items: state.destiny.items, wild: state.wild };
 }
 
+/* --------------------- v13: 장면별 조사 · 손전등 · 증거 --------------------- */
+
+/** 이 턴 시작 시점의 상태를 남긴다 — 엔딩 화면에서 그 장면부터 다시 하기 위해. */
+function snapshotTurn() {
+  state.snapshots[state.turn] = {
+    stats: { ...state.stats },
+    tags: { ...state.tags },
+    items: state.destiny.items.map((i) => ({ ...i })),
+    flags: { ...state.flags },
+    path: [...state.path],
+    turns: state.turns.map((x) => ({ ...x })),
+    acts: [...state.acts],
+    echoes: [...state.echoes],
+    clues: (state.clues || []).map((c) => ({ ...c })),
+    foundClues: (state.foundClues || []).map((c) => ({ ...c })),
+  };
+}
+
+/** 장면에 붙은 단서·손전등·증거를 준비한다. */
+function setupSceneExtras(ev, turn) {
+  const date = state.date;
+  state.clues = cluesFor(date, turn).map((c) => ({ ...c, done: false }));
+  state.stage?.setClues(state.clues);
+
+  const scanCfg = scanFor(date, turn);
+  if (scanCfg && (state.scanCount || 0) < 2 && !document.body.classList.contains('is-quiet') && state.stage?.stage3d) {
+    state.scanCount = (state.scanCount || 0) + 1;
+    setTimeout(() => {
+      if (state.turn !== turn || !state.stage) return;
+      state.extras?.scan.init(scanCfg.spots);
+    }, 1400);
+  }
+
+  state.extras?.evidence.show(evidenceFor(date, turn));
+  paintInvBadge();
+}
+
+function paintInvBadge() {
+  const el = $('#inv-badge');
+  if (!el) return;
+  const n = (state.destiny?.items?.length || 0) + (state.foundClues || []).filter((c) => c.done).length;
+  el.textContent = String(n);
+}
+
+/** 선택지 방향 배지 — 어떤 수치가 오르고 내리는지 은은하게. */
+function choiceDirection(ch, ctx) {
+  const sc = ch.stat_change || {};
+  const bits = Object.entries(sc)
+    .filter(([, v]) => v !== 0)
+    .sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]))
+    .slice(0, 2)
+    .map(([k, v]) => `<span class="${v > 0 ? 'is-up' : 'is-down'}">${v > 0 ? '↑' : '↓'} ${escapeHtml(STAT_SHORT[k])}</span>`);
+  if (!bits.length) return '';
+  const risky = successChance(ch, ctx) ? `<span title="${escapeHtml(t('choice.uncertain'))}">?</span>` : '';
+  return bits.join('') + risky;
+}
+
+/** 증거로 내민 것. */
+function pickEvidence(id) {
+  state.extras?.evidence.pick(id);
+}
+
+/** 엔딩 화면의 분기 지도에서 '이 장면부터' 다시. */
+function resumeFrom(turn) {
+  const snap = state.snapshots?.[turn];
+  if (!snap) return;
+  state.stats = { ...snap.stats };
+  state.tags = { ...snap.tags };
+  state.destiny.items = snap.items.map((i) => ({ ...i }));
+  state.flags = { ...snap.flags };
+  state.path = [...snap.path];
+  state.turns = snap.turns.map((x) => ({ ...x }));
+  state.acts = [...snap.acts];
+  state.echoes = [...snap.echoes];
+  state.clues = (snap.clues || []).map((c) => ({ ...c }));
+  state.foundClues = (snap.foundClues || []).map((c) => ({ ...c }));
+  state.dead = false;
+  state.busy = false;
+  state.table = null;
+  state.lastRoll = null;
+  state.ending = null;
+  state.scanCount = 0;
+  $('#screen-end').hidden = true;
+  $('#screen-mid').hidden = true;
+  document.body.classList.remove('is-ended');
+  document.body.classList.add('is-playing');
+  $('#screen-play').hidden = false;
+  ensureStage();
+  buildStatRows();
+  buildTicks();
+  sfx.pick();
+  renderTurn(turn);
+}
+
 /** 무대·대화창은 한 번만 만든다. */
 function ensureStage() {
   if (!state.stage) {
@@ -579,6 +736,8 @@ function ensureStage() {
   state.stage.resize();
   state.stage.startLoop();
   state.stage.charEl?.classList.add('is-in');
+  state.stage.onSecretTap(() => triggerSkySecret('play'));
+  state.stage.onClueTap((id) => state.extras?.clues.open(id));
   window.__stage = state.stage;
 }
 
@@ -613,8 +772,21 @@ function renderTurn(turn) {
   ensureStage();
   state.stage.setEra(g.visual_era);
   const bgKey = stageBgFor(g);
-  state.stage.setBackdrop(STAGE_BG[bgKey], g.era_title);
-  state.stage.setScene({ src: img?.path, turn, issue: ev.is_issue_event, alt: img?.alt || '', caption: ev.scene || '', chapter: isEN ? `Chapter ${turn}` : `${turn}장` });
+  state.stage.setBackdrop(STAGE_BG[bgKey], g.era_title, bgKey);
+  state.stage.setScene({
+    src: img?.path,
+    turn,
+    issue: ev.is_issue_event,
+    alt: img?.alt || '',
+    caption: ev.scene || '',
+    situation: ev.situation || '',
+    chapter: isEN ? `Chapter ${turn}` : `${turn}장`,
+  });
+  state.stage.focusChoice(false);
+  if (state.extras) {
+    snapshotTurn();
+    setupSceneExtras(ev, turn);
+  }
   state.stage.setPhase(turn, total);
   state.stage.setMood('calm');
   const weather = weatherFor(g.visual_era, ev.situation, monthOf(state.date));
@@ -692,6 +864,13 @@ function openChoices(ev) {
     btn.dataset.index = String(i);
     btn.innerHTML = `<span class="choice__key">${String.fromCharCode(65 + i)}</span><span class="choice__label"></span>`;
     btn.querySelector('.choice__label').textContent = ch.label;
+    const dir = choiceDirection(ch, req);
+    if (dir) {
+      const dirBox = document.createElement('span');
+      dirBox.className = 'choice__dir';
+      dirBox.innerHTML = dir;
+      btn.appendChild(dirBox);
+    }
     if (ch.echo) {
       const tag = document.createElement('span');
       tag.className = 'choice__echo';
@@ -849,6 +1028,7 @@ function applyActivity(act, res) {
   const down = STAT_KEYS.some((k) => state.stats[k] < prev[k]);
   if (up || down) playDeltaSound(prev, state.stats);
   if (state.stage) state.stage.react(down && !up ? 'loss' : up && !down ? 'gain' : 'hit');
+  if (res.tier !== 'skip') state.stage?.pulse(good ? 'gain' : 'fail');
 }
 
 function renderDestinyBar() {
@@ -859,8 +1039,11 @@ function renderDestinyBar() {
     return `<span class="pill pill--trait" data-rarity="${tr.rarity}" title="${escapeHtml(t(`rarity.${r.key}`))} · ${escapeHtml(effectText(tr))}">${escapeHtml(traitName(tr))}</span>`;
   });
   const items = state.destiny.items.map((it) => `<span class="pill pill--item" title="${escapeHtml(itemDesc(it))}">${it.heirloom ? `✨ ${pick('계승', 'heirloom')} · ` : `${kindLabel(it.kind)} · `}${escapeHtml(itemName(it))}</span>`);
-  bar.innerHTML = [...traits, ...items].join('');
+  const found = (state.foundClues || []).filter((c) => c.done)
+    .map((c) => `<span class="pill pill--clue" title="${escapeHtml(t(`clue.${c.id}.line`))}">✦ ${escapeHtml(t(`clue.${c.id}.title`))}</span>`);
+  bar.innerHTML = [...traits, ...items, ...found].join('');
   bar.dataset.count = String(state.destiny.items.length);
+  paintInvBadge();
 }
 
 /**
@@ -930,6 +1113,7 @@ async function choose(index) {
     b.disabled = true;
     b.classList.toggle('is-picked', Number(b.dataset.index) === index);
   });
+  state.stage?.focusChoice(true);
   sfx.pick();
   // 선택지가 아래로 접히고 결과 대화가 시작된다.
   const box = $('#choices');
@@ -1027,6 +1211,7 @@ function revealOutcome(prev, got, overflow) {
   }).join('');
 
   if (got) {
+    state.stage?.pulse('gain');
     const note = $('#item-note');
     note.hidden = false;
     note.innerHTML = `<span class="pill pill--item">${kindLabel(got.kind)} · ${escapeHtml(itemName(got))}</span><span>${pick('을(를) 얻었습니다', ' gained')}</span>`;
@@ -1494,6 +1679,22 @@ function finish(kind) {
   const wildEl = $('#end-wild');
   if (wildEl) wildEl.hidden = !state.wild;
 
+  const stampEl = $('#end-secret');
+  if (stampEl) {
+    const stamp = secretStampFor({ survived, items: state.destiny.items, traits: state.destiny.traits });
+    if (stamp) {
+      stampEl.hidden = false;
+      stampEl.innerHTML = `<span class="secret-stamp__seal" aria-hidden="true">${escapeHtml(stamp.glyph)}</span>`
+        + `<span class="secret-stamp__body"><span class="secret-stamp__label">${escapeHtml(t('secret.stampLabel'))}</span>`
+        + `<b class="secret-stamp__title">${escapeHtml(t(`secret.stamp.${stamp.id}.title`))}</b>`
+        + `<span class="secret-stamp__line">${escapeHtml(t(`secret.stamp.${stamp.id}.line`))}</span></span>`;
+      noteSecret(stamp.id);
+    } else {
+      stampEl.hidden = true;
+      stampEl.innerHTML = '';
+    }
+  }
+
   const npcEl = $('#end-npc');
   if (npcEl) {
     npcEl.hidden = !epilogue;
@@ -1512,6 +1713,7 @@ function finish(kind) {
   }
 
   paintEndCodex(afterCodex);
+  state.extras?.map.render(endingKey, survived);
   paintCrossroads();
   paintCollectTargets(afterCodex);
 
@@ -2314,6 +2516,7 @@ function renderCodex() {
     ${itemGrid}
     <p class="codex__title">${t('codex.endings')}</p>
     <ul class="codex__endings">${endingRows}</ul>
+    ${state.extras?.sets.html(codex) || ''}
     <p class="codex__foot">${t('codex.foot')}</p>
   `;
 }
@@ -2394,6 +2597,8 @@ function wireStageChrome() {
   // 비주얼 노벨처럼 무대를 눌러도 대사가 넘어간다(선택지·주사위 위에서는 제외).
   $('#stage-scene')?.addEventListener('click', (e) => {
     if (e.target.closest('#btn-exit')) return;
+    // 무대를 드래그해 둘러본 직후의 클릭은 대사 넘김으로 치지 않는다.
+    if (state.stage?.consumedDrag?.()) return;
     if ($('#choices')?.classList.contains('is-open')) return;
     state.dialog?.tap();
   });
@@ -2432,6 +2637,151 @@ function returnToStart() {
   $('#screen-start').hidden = false;
   document.body.classList.add('is-title');
   document.body.classList.remove('is-ended');
+  state.title3d?.setPaused(false);
+}
+
+/* ----------------------- v12: 3D 무대 · 숨은 연출 ----------------------- */
+
+const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches || false;
+
+/** 지금 시각의 하루 구간 — 타이틀 무대의 빛. */
+function phaseOfHour(h = new Date().getHours()) {
+  if (h < 5 || h >= 22) return 'night';
+  if (h < 9) return 'dawn';
+  if (h < 12) return 'morning';
+  if (h < 17) return 'noon';
+  return 'dusk';
+}
+
+/** 타이틀 화면의 3D 배경 — 오늘 시대의 키 아트를 디오라마로 세운다. */
+async function ensureTitle3D(g, poster) {
+  const surface = $('#screen-start');
+  const canvas = document.getElementById('title-3d');
+  if (!surface || !canvas || state.title3d || state.title3dOff) return;
+  // QA·빠른 재생 모드(is-quiet)에서는 3D 를 세우지 않는다 — 정지 그림 그대로.
+  if (document.body.classList.contains('is-quiet')) { state.title3dOff = true; return; }
+  const dio = await createStage3D({
+    canvas,
+    surface,
+    mode: 'title',
+    reduce: reducedMotion(),
+    onSecret: () => triggerSkySecret('title'),
+    onLook: () => hideTitleHint(),
+  });
+  if (!dio) { state.title3dOff = true; return; }
+  state.title3d = dio;
+  window.__title3d = dio;
+  surface.classList.add('is-3d');
+  dio.setEra(g.visual_era, stageBgFor(g));
+  const wide = window.matchMedia?.('(min-width: 768px)').matches;
+  dio.setArt(wide ? poster.wide : poster.tall);
+  dio.setPhase(phaseOfHour());
+  dio.setWeather(weatherFor(g.visual_era, `${g.era_title} ${g.era_hook || ''}`, monthOf(state.date)));
+  showTitleHint();
+}
+
+function showTitleHint() {
+  const el = $('#title-look');
+  if (!el) return;
+  el.hidden = false;
+  clearTimeout(state._titleHintOn);
+  clearTimeout(state._titleHintOff);
+  state._titleHintOn = setTimeout(() => el.classList.add('is-on'), 1500);
+  state._titleHintOff = setTimeout(() => hideTitleHint(), 16000);
+}
+
+function hideTitleHint() {
+  const el = $('#title-look');
+  if (!el) return;
+  clearTimeout(state._titleHintOn);
+  clearTimeout(state._titleHintOff);
+  el.classList.remove('is-on');
+}
+
+/**
+ * 숨은 연출 ① — 3D 배경(하늘·등불)을 2.6초 안에 다섯 번 톡.
+ * 조명이 금빛·오로라로 물들고 신비로운 화음이 울린다. 한 판에 한 번 운 +1.
+ */
+function triggerSkySecret(where = 'play') {
+  const now = performance.now();
+  if (now - (state._skyAt || 0) < 2200) return;
+  state._skyAt = now;
+  // 3D 가 없어도(2D 폴백) 연출은 그대로 — 무대가 금빛으로 물든다.
+  const target = where === 'title' ? state.title3d : state.stage;
+  target?.secretAura?.(true);
+  state.secretAuraOn = true;
+  sfx.secretChime?.();
+  clearTimeout(state._auraTimer);
+  state._auraTimer = setTimeout(() => {
+    target?.secretAura?.(false);
+    state.secretAuraOn = false;
+  }, 5400);
+  noteSecret('sky');
+
+  if (where === 'title' || !state.stats) {
+    toast(t('secret.skyLine'), { type: 'trophy', icon: '✦', title: t('secret.skyTitle') });
+    return;
+  }
+  if (!state.secretLuckGiven) {
+    state.secretLuckGiven = true;
+    const prev = { ...state.stats };
+    state.stats = applyChange(state.stats, { luck: SKY_SECRET_LUCK });
+    renderStats(prev);
+    state.stage?.pulse('gain');
+    toast(t('secret.skyLine'), { type: 'trophy', icon: '✦', title: t('secret.skyTitle') });
+  } else {
+    toast(t('secret.skySeen'), { type: 'trophy', icon: '✦', title: t('secret.skyTitle') });
+  }
+}
+
+/** 숨은 연출 ② — '어느 평행세계의 쪽지'. */
+function openSecretNote() {
+  const el = $('#secret-note');
+  if (!el) return;
+  $('#secret-note-kicker').textContent = t('secret.noteKicker');
+  $('#secret-note-title').textContent = t('secret.noteTitle');
+  $('#secret-note-body').textContent = t('secret.noteBody');
+  $('#secret-note-sign').textContent = t('secret.noteSign');
+  $('#secret-note-close').textContent = t('secret.noteClose');
+  el.hidden = false;
+  document.documentElement.classList.add('is-sheet');
+  sfx.secretChime?.();
+  noteSecret('note');
+  $('#secret-note-close')?.focus({ preventScroll: true });
+}
+
+function closeSecretNote() {
+  const el = $('#secret-note');
+  if (!el || el.hidden) return;
+  el.hidden = true;
+  document.documentElement.classList.remove('is-sheet');
+}
+
+/** 숨은 연출 배선 — 공식 UI 에는 아무 안내도 남기지 않는다. */
+function wireSecrets() {
+  document.querySelectorAll('[data-look-text]').forEach((el) => { el.textContent = t('look.hint'); });
+  document.querySelectorAll('.look-hint').forEach((el) => el.setAttribute('aria-hidden', 'true'));
+
+  const logo = document.querySelector('[data-secret-logo]');
+  if (logo) {
+    let taps = [];
+    const bump = () => {
+      const now = performance.now();
+      taps.push(now);
+      taps = taps.filter((x) => now - x < 4200);
+      if (taps.length >= 7) { taps = []; openSecretNote(); }
+    };
+    logo.addEventListener('click', bump);
+    logo.style.cursor = 'default';
+  }
+
+  $('#secret-note-close')?.addEventListener('click', closeSecretNote);
+  $('#secret-note')?.addEventListener('click', (e) => {
+    if (e.target && e.target.id === 'secret-note') closeSecretNote();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && $('#secret-note') && !$('#secret-note').hidden) { e.stopPropagation(); closeSecretNote(); }
+  });
 }
 
 /* ------------------------- v9: 설정·이야기 시트 · 엔딩 탭 ------------------------- */

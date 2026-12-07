@@ -1,0 +1,901 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-08",
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T06:40:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "2086년, 폐쇄 하루 전 궤도 정거장",
+    "meta_description": "정거장 폐쇄까지 여섯 시간. 봉인 화물 목록에 내 이름이 있다. 매일 바뀌는 인터랙티브 스토리, 오늘의 시대.",
+    "keywords": [
+      "궤도 정거장",
+      "재생 노동",
+      "SF 미스터리",
+      "인터랙티브 스토리",
+      "복선"
+    ],
+    "og_title": "2086년, 폐쇄 하루 전 궤도 정거장",
+    "og_description": "내 이름이 봉인 화물 목록에 있다. 서명은 오늘로 되어 있다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-08"
+  },
+  "sns_promo_post": {
+    "text": "폐쇄까지 여섯 시간. 봉인 화물 목록에 내 이름이 있고, 서명은 오늘이다. #살아본적없는오늘 #궤도정거장",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#궤도정거장",
+      "#인터랙티브스토리"
+    ]
+  },
+  "game_data": {
+    "era_title": "2086년, 폐쇄 하루 전 궤도 정거장",
+    "era_hook": "내 이름이 봉인된 화물 목록에 있다. 서명은 오늘로 되어 있다.",
+    "era_intro": "2086년 12월 8일, 지구 저궤도 정거장 ‘한강 4호’. 폐쇄까지 여섯 시간.\n\n나는 이 정거장의 야간 점검원이다. 승무원은 셋. 나와, 십이 년째 관리자로 남은 마 서방과, 산소 재생기. 재생기는 오늘 처음으로 말을 걸었고, 봉인 화물 목록에서 내 이름을 찾아냈다.\n\n목록의 서명은 오늘 날짜다. 나는 서명한 적이 없다. 정거장은 나를 기억하지 못하고, 회사는 나를 두 번 세지 않는다.\n\n여섯 시간 안에, 나는 이 정거장에 내가 몇 명 있었는지 알아내야 한다.",
+    "era_visual_style": "cold orbital interior, steel and teal, single warm light, film grain, cinematic diorama",
+    "visual_era": "sci_future",
+    "trending_keywords_used": [
+      "재생 노동",
+      "계약서 함정",
+      "폐쇄 통보"
+    ],
+    "starting_stats": {
+      "health": 52,
+      "wealth": 44,
+      "luck": 48,
+      "reputation": 40
+    },
+    "game_over_reason": "정거장의 공기가 먼저 너를 지웠다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "scene": "새벽 · 산소 재생실",
+        "situation": "산소가 사십칠 초 동안 멈췄다. 그동안 나는 숨을 세었다. 하나, 둘, 서른… 마흔여덟에서 공기가 돌아왔을 때, 내 손톱 밑이 파래져 있었다.\n\n정거장 '한강 4호'는 십이 년째 폐쇄 대기 중이다. 승무원은 셋. 나와, 마 서방과, 산소 재생기. 재생기가 오늘 처음으로 말을 걸었다. “점검자 047. 신원 확인 요망.”\n\n화면에 뜬 명단은 십이 년 전에 봉인된 화물 목록이었다. 맨 아래 줄에 내 이름이 있었다. 서명은 오늘 날짜. 나는 오늘 아직 아무것도 서명하지 않았다.",
+        "visual_prompt": "night cargo deck of an orbital station, one open freeze capsule, severed seal tape, bare wet footprints, harsh rim light, muted steel palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "station"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "봉인 목록을 끝까지 읽는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "목록은 마흔 줄 남짓이었다. 스물아홉 번째 줄에서 손이 멈췄다. ‘표본 047, 재생 7회차.’ 내 팔에 찍힌 번호가 047이다. 재생이라는 단어가 눈에 박혔다. 나는 그 단어를 읽고도 아무 일도 일어나지 않기를 바랐다. 아무 일도 일어나지 않았다. 다만 숨이 조금 얕아졌다.",
+            "flag": "read-manifest"
+          },
+          {
+            "id": "1B",
+            "label": "재생기 로그부터 뽑는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "로그는 정직했다. 사십칠 초 정지의 원인은 ‘외부 차단’이었다. 누가 문을 열었다 닫은 게 아니라, 누가 손으로 회로를 뽑았다. 재생실 문은 안쪽에서만 열린다. 지금 이 구역에 있는 사람은 나 하나다. 뒤통수가 서늘했다.",
+            "flag": "read-log"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": true,
+        "scene": "새벽 · 화물 갑판",
+        "situation": "화물 갑판의 조명은 절반이 죽었다. 봉인 화물 하나가 열려 있었다. 십이 년 묵은 봉인 테이프가 칼로 그은 것처럼 깔끔하게 잘려 있고, 안쪽 냉동 캡슐은 비어 있다.\n\n캡슐 안쪽에 손톱으로 긁어 쓴 글씨가 있다. ‘여기서 나오면, 이름을 믿지 마.’\n\n바닥에는 젖은 발자국이 재생실 쪽으로 이어져 있다. 발자국은 맨발이다. 나는 부츠를 신고 있다.",
+        "visual_prompt": "inspection corridor at dawn, two crew silhouettes, paper cup of coffee, long shadows, cold teal and rust palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "crate",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "캡슐 안쪽을 손으로 더듬는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "캡슐 벽에 붙은 명찰을 떼었다. ‘표본 047 — 최초 등록 2074.’ 십이 년 전이다. 명찰 뒷면에 같은 손톱 글씨로 숫자가 하나 더 있다. ‘47초.’ 오늘 아침 산소가 멈춘 시간과 똑같다. 누군가 나에게 이 숫자를 보여 주려고 여기까지 왔다.",
+            "flag": "opened-crate"
+          },
+          {
+            "id": "2B",
+            "label": "발자국을 따라가지 않는다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": 0
+            },
+            "outcome_text": "나는 갑판 철문을 닫고 잠갔다. 발자국은 문 앞에서 멈췄다. 안쪽에서 문을 두드리는 소리가 세 번 났다. 네 번째는 없었다. 나는 등에 땀을 흘리며 마 서방을 불렀다. 대답이 없다. 정거장에 셋이라고 했는데, 대답할 수 있는 사람은 이제 나 하나인 것 같았다.",
+            "flag": "kept-door"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "아침 · 점검 통로",
+        "situation": "마 서방은 통로 끝에서 커피를 들고 서 있었다. 십이 년 된 정거장에 커피가 있다는 게 이상했지만, 그보다 이상한 건 그가 내 별명을 부른 것이다.\n\n“늦었네, 까치.”\n\n까치. 나는 그 별명을 쓴 적이 없다. 그런데 그 소리를 듣자 목젖 아래가 뜨거워졌다. 십이 년 전에 누군가 그렇게 나를 불렀던 것 같았다. 기억은 없는데 몸이 먼저 알아보는 기분. 마 서방은 내 표정을 보고 웃음을 지웠다.",
+        "visual_prompt": "water reclaim tank interior, silver ring on the tank floor, seven scratched tally marks, filtered green light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "corridor"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "별명의 출처를 캐묻는다",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "마 서방은 대답 대신 커피를 내려놓았다. “여기서 오래 일한 사람이 붙인 거야.” “그 사람은 어디 있습니까.” 그는 창밖을 봤다. 창밖에는 지구가 있다. 십이 년 동안 같은 자리에 있는 지구. “돌아갔지.” 그 말을 하는 동안 그의 손이 컵을 두 번이나 고쳐 잡았다.",
+            "flag": "asked-nickname"
+          },
+          {
+            "id": "3B",
+            "label": "웃어넘기고 근무 보고를 한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -7
+            },
+            "outcome_text": "나는 산소 정지 사십칠 초와 열린 화물을 보고했다. 마 서방은 고개를 끄덕였다. “표준 절차대로 하면 돼. 그런 건 기록되지 않아.” 기록되지 않는다는 말이 이상하게 오래 남았다. 기록되지 않는 일이 이 정거장에 몇 개나 있는 걸까.",
+            "flag": "stayed-quiet"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "낮 · 재활용 수조",
+        "situation": "물을 재활용하는 수조는 정거장에서 제일 조용한 곳이다. 바닥에 가라앉은 것들을 걷어내는 날이었다. 녹슨 나사, 깨진 계기판, 그리고 반지 하나.\n\n은반지 안쪽에 이니셜이 새겨져 있다. 내 이니셜이 아니다. 그런데 반지를 쥐자 왼손 약지가 저절로 구부러졌다. 십이 년 동안 그 자리에 있었던 손처럼.\n\n수조 벽에는 손톱으로 그은 막대기가 일곱 개 있다. 하나씩 세어 볼 필요도 없이 무서웠다.",
+        "visual_prompt": "comms room screen with a broken video call, static and scanlines, dark blue light on a face, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "station"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "반지를 챙긴다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "반지를 목걸이 줄에 걸었다. 차가운 금속이 명치에 닿았다. 누구의 것인지도 모르는 물건이었지만, 버리면 안 된다는 확신이 있었다. 이 정거장에서 확신은 오래 못 가지만, 이것만은 이상하게 단단했다.",
+            "flag": "kept-ring"
+          },
+          {
+            "id": "4B",
+            "label": "수조를 비운 채 표시만 남긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "수조를 비우고 바닥에 분필로 일곱 개의 막대기를 그렸다. 여덟 번째를 그릴 자리는 비워 두었다. 숫자를 남기면 누군가 지우러 온다. 지우러 오는 사람을 보면, 그 사람이 누구인지 알 수 있다. 나는 수조실 문을 반쯤 열어 두고 나왔다.",
+            "flag": "marked-tank"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "낮 · 통신실",
+        "situation": "통신실에 지연 수신이 한 건 떠 있었다. 발신 시각 2074년 12월 8일. 십이 년 전 오늘이다.\n\n영상은 삼십 초에서 끊긴다. 젊은 남자가 카메라를 두드리고 있다. 얼굴이 반쯤 잘려 있어서 잘 보이지 않는다. 목소리는 지직거린다.\n\n“—들은 사람, 있으면. 연장 계약서에 서명하지 마. 그거 서명하면 다음 재생 때— ”\n\n거기서 끊긴다. 남자의 손목에 047이 찍혀 있다.",
+        "visual_prompt": "dark hangar, single flashlight beam over dust and wall marks, escape craft silhouette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sci_future",
+          "screen"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "영상을 끝까지 복원한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "복원한 마지막 삼 초에 남자가 웃는다. “까치야, 밥은 먹었냐.” 그 한마디가 삼십 초의 경고보다 오래 남았다. 나는 영상을 통신실 콘솔에 잠그고, 재생 버튼을 세 번 눌렀다. 세 번 다 같은 문장이 나왔다.",
+            "flag": "read-message"
+          },
+          {
+            "id": "5B",
+            "label": "영상을 지운다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -8
+            },
+            "outcome_text": "지우는 데 사 초 걸렸다. 그 사 초 동안 나는 숨을 참았다. 지우고 나서도 손이 떨렸다. 지운 것은 영상이 아니라, 내가 아직 보지 않은 무언가에 대한 두려움이었을지도 모른다. 마 서방이 통신실 문을 열고 들어왔다. “뭐 했어?” “아무것도요.”",
+            "flag": "erased-message"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "밤 · 격납고",
+        "situation": "격납고 조명은 고장이다. 손전등 하나로 벽을 훑는다. 십이 년 동안 아무도 이 벽을 닦지 않았다. 먼지가 손가락 두께다.\n\n그 먼지 위에 최근에 그은 자국이 있다. 누군가 이 벽을 만졌다. 오늘 밤에.\n\n탈출정은 하나뿐이고, 좌석은 두 개다. 정거장 인원은 셋이다. 이 arithmetic은 아무리 다시 해도 셋이 나온다.",
+        "visual_prompt": "small quarters washroom, cracked mirror reassembled in three pieces, single lamp, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "hangar",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "벽의 자국을 따라간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "자국은 사람 키를 표시한 선에서 시작해, 벽장 속으로 이어졌다. 벽장 안에는 어린아이 키를 잰 눈금이 있고, 맨 위 눈금 옆에 ‘노3’이라고 적혀 있다. 노3은 사람 이름이 아니다. 번호다. 나는 벽장 문을 닫지 못했다.",
+            "flag": "saw-locker"
+          },
+          {
+            "id": "6B",
+            "label": "탈출정 좌석을 확인한다",
+            "tags": [
+              "계산",
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "좌석 하나는 뜯겨 있었다. 안전벨트가 칼로 잘려 있다. 두 번째 좌석에는 누군가 오래 앉아 있던 자국이 있다. 작은 자국. 어린아이 엉덩이가 닿는 높이다. 탈출정은 두 명을 태울 수 있게 만들어졌는데, 한 명은 이미 내릴 수 없는 상태였다.",
+            "flag": "saw-craft"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "격납고 수동 잠금장치를 열어라",
+          "hint": "표시가 초록에 닿을 때 멈춘다. (Space / 탭)",
+          "data": {},
+          "win": {
+            "text": "잠금장치가 철컥 열렸다. 안쪽에서 찬 공기가 흘러나왔다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 0
+            }
+          },
+          "lose": {
+            "text": "잠금장치가 헛돌았다. 손끝이 얼얼했다.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "밤 · 거주 구역",
+        "situation": "거주 구역 세면대 앞. 거울이 깨져서 세 조각으로 붙여 놓았다. 세 조각에 내 얼굴이 세 번 비친다. 그중 두 조각은 나를 보고, 한 조각은 나보다 반 박자 늦게 움직인다.\n\n나는 소매를 걷었다. 팔뚝 안쪽에 흉터가 있다. 어릴 때 넘어져서 생긴 흉터. 오른팔에 있어야 할 흉터가 왼팔에 있다.\n\n오른팔을 봤다. 깨끗하다. 십이 년 동안 이 몸을 쓰지 않았다는 뜻이다.",
+        "visual_prompt": "medical bay terminal glowing in the dark, seven identical records on screen, cold white light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "mirror",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "거울 조각을 떼어 낸다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "반 박자 늦게 움직이는 조각을 떼어 냈다. 조각 뒤에 작은 기판이 붙어 있다. 기록 장치다. 재생할 때마다 이 조각은 이전 재생의 잔상을 반 박자 남긴다. 십이 년 동안 일곱 번. 나는 그 기판을 주머니에 넣었다. 무섭고, 증거가 필요했다.",
+            "flag": "saw-mirror"
+          },
+          {
+            "id": "7B",
+            "label": "세면대 서랍을 연다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "서랍에는 칫솔이 일곱 개 있었다. 전부 같은 방향으로 눕혀 있고, 손잡이마다 번호가 다르다. 041, 042, 043… 047 앞까지 여섯 개. 일곱 번째는 새것이다. 포장도 뜯지 않았다. 누가 이 방을 일곱 명이 쓴 방처럼 꾸며 놓은 것인가, 아니면 정말 그랬던 것인가.",
+            "flag": "saw-brushes"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "새벽 · 의무실",
+        "situation": "의무실 단말은 잠겨 있지 않았다. 십이 년 된 기계 주제에 반응이 빨랐다. 검색어 하나면 충분했다. ‘표본 047.’\n\n결과가 일곱 줄 나온다. DNA가 전부 같은데 등록 번호가 다르다. 041부터 047까지. ‘사망’ 표시가 붙은 줄은 여섯. 마지막 줄, 047, 오늘 새벽 5시 12분 갱신.\n\n나와 같은 몸을 가진 사람이 여섯 번 죽었고, 일곱 번째가 지금 서 있다.",
+        "visual_prompt": "admin office with paper files on a steel desk, one old supervisor, morning light through a porthole, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "medical",
+          "screen"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "사망 기록 여섯 건을 다 읽는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "사인은 전부 달랐다. 감압, 화상, 질식… 그리고 044번은 ‘자진 폐기’. 자진 폐기. 스스로 끝냈다는 뜻이다. 044의 마지막 기록은 한 줄짜리 음성이었다. “나 좀 그만 만들어 줘.” 나는 그 문장을 읽고 의무실 벽에 손을 짚었다. 벽이 차가웠다. 벽만은 나를 배신하지 않았다.",
+            "flag": "read-deaths"
+          },
+          {
+            "id": "8B",
+            "label": "재생 기록만 복사한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "일곱 줄 전부를 손목 단말에 복사했다. 복사가 끝나기 전에 화면이 한 번 깜빡였다. 누군가 원격으로 들여다본 것이다. 나는 복사본을 두 개로 나눠 하나는 신발 안에 넣었다. 들킬 것을 대비하는 습관은 어디서 배운 걸까. 이 몸이 배운 거겠지.",
+            "flag": "copied-records"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "아침 · 관리동",
+        "situation": "관리동 문은 열려 있었다. 마 서방이 탁자에 앉아 서류를 정리하고 있다. 종이 서류다. 이 정거장에서 종이를 쓰는 사람은 그 하나뿐이다.\n\n“앉게, 까치.”\n\n오늘은 그 별명이 칼처럼 들린다. 그는 내 손목의 047을 보고도 아무 말이 없다. 나는 주머니에 손을 넣었다. 무엇을 꺼내 보일지 정해야 한다.",
+        "visual_prompt": "central control room, contract glowing on a huge screen, countdown, empty chairs, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "office"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "반 박자 늦는 거울 조각을 내민다",
+            "tags": [
+              "과감",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "그는 기판을 보고 눈을 감았다. “칠 년 전에도 이걸 들고 온 애가 있었어.” “그 애는요.” “여기 앉아 있었지. 지금처럼.” 그는 서류를 정리하던 손을 멈추고, 처음으로 나를 똑바로 봤다. “네가 일곱 번째야. 미안하다는 말은 하지 않겠네. 그건 너한테 하는 말이 아니니까.”",
+            "flag": "confronted"
+          },
+          {
+            "id": "9B",
+            "label": "재생 기록 일곱 줄을 내민다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "그는 복사본을 한 장씩 넘겼다. 044에서 손이 멈췄다. “이 아이는 내가 봉인했어.” 목소리가 갈라졌다. “산소를 스스로 끊었어. 회사는 다음 날 새 표본을 보냈고, 나는 그걸 꺼내서 이름을 붙였지. 까치라고.” 그는 나를 보지 않았다. 탁자만 봤다.",
+            "flag": "confronted"
+          },
+          {
+            "id": "9C",
+            "label": "그가 붙인 이름의 주인을 묻는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "“까치가 누구였습니까.” 마 서방은 오래 침묵했다. “내 짝이었어. 2074년에 같이 왔지. 이 정거장에서 제일 웃긴 사람이었어. 위에서 구조 신호를 안 보냈어. 보내면 회사가 우리를 어떻게 할지 알아서.” 그의 손이 서류 위에서 떨렸다. “그 사람 이름으로 너를 부르면, 적어도 내 기억에서는 아직 살아 있으니까.”",
+            "flag": "heard-story",
+            "requires": {
+              "min_stats": {
+                "reputation": 43
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "낮 · 중앙 제어",
+        "situation": "중앙 제어의 큰 화면에 계약서가 떠 있다. ‘승무원 연장 근무 동의서 — 서명 시 재생 우선권 부여.’\n\n작은 글씨가 있다. ‘본 동의서에 서명한 승무원의 신경 프로필은 회사 자산으로 귀속되며, 폐기 시 별도 통지하지 않는다.’\n\n폐기. 오늘 새벽 의무실에서 본 단어다. 화면 한쪽에는 카운트다운이 있다. 05:59:58. 정거장 폐쇄까지 여섯 시간.",
+        "visual_prompt": "sealed section with seven capsules, six empty, one holding a sleeping man, frost and blue light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "screen"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "서명하지 않고 화면을 봉인한다",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 서명란을 손으로 가리고 관리자 권한을 걸었다. 화면이 붉게 깜빡였다. “서명하지 않으면 재생 우선권이 소멸합니다.” 재생 우선권. 다시 만들어 달라고 begging하는 권리. 나는 그 권리를 거절했다. 태어난 적도 없는 내가, 다시 태어나지 않겠다고 한 셈이다.",
+            "flag": "refused-sign"
+          },
+          {
+            "id": "10B",
+            "label": "서명하고 시간을 번다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": -7
+            },
+            "outcome_text": "서명란에 손을 댔다. 손가락이 떨려서 세 번 실패했다. 네 번째에 서명이 들어갔다. 화면이 초록으로 바뀌었다. ‘재생 우선권이 부여되었습니다.’ 나는 여섯 시간을 벌었고, 그 대가로 영원히 회사 것이 되었다. 나쁜 거래인 줄 알면서 했다.",
+            "flag": "signed"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "오후 · 폐쇄 구역",
+        "situation": "폐쇄 구역의 문은 관리자 권한으로 열렸다. 안은 십이 년 동안 공기가 멈춰 있었다. 냉동 캡슐 일곱 개가 벽에 세워져 있고, 앞의 여섯은 비어 있다.\n\n맨 끝 캡슐에는 사람이 들어 있다. 마흔 살쯤의 남자. 얼굴이 나와 똑같다.\n\n가슴팍에 손톱으로 긁은 글씨가 있다. ‘여기서 나오면, 이름을 믿지 마.’ 화물 갑판 캡슐에 있던 것과 같은 글씨. 같은 손톱. 내 손톱이다.",
+        "visual_prompt": "control room window with Earth outside, empty chair, dim red emergency light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "capsule",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "캡슐의 남자를 오래 본다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "그는 나보다 나이가 많다. 십이 년 전에 죽은 사람의 얼굴에 십이 년이 더해져 있다. 회사는 그를 재생하지 않았다. 원본은 재생하지 않는다. 대신 일곱 번 복제했다. 나는 캡슐 유리에 손을 댔다. 유리가 따뜻했다. 정거장에서 유일하게 따뜻한 것이 그 사람의 마지막 잠이었다.",
+            "flag": "met-original"
+          },
+          {
+            "id": "11B",
+            "label": "캡슐 옆 기록판을 읽는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "기록판에는 재생 절차가 적혀 있었다. ‘원본 신경 프로필에서 기억을 적출, 결손부는 회사 표준 기억으로 대체.’ 표준 기억. 그래서 내 어린 시절은 전부 영화처럼 반듯하다. 넘어져서 생긴 흉터만 진짜였고, 그 흉터조차 반대쪽 팔에 붙었다.",
+            "flag": "read-plate"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "저녁 · 관제실",
+        "situation": "관제실에 지구에서 온 통신이 걸려 있다. 얼굴 없는 음성이다. “한강 4호, 폐쇄 절차 안내. 06:00부로 정거장 전력 차단. 잔류 표본은 폐기 처리됩니다.”\n\n“잔류 표본이 셋입니다.”\n\n잠깐의 침묵. “기록상 두 개입니다.”\n\n기록상 두 개. 그 말은, 셋 중 하나는 기록에 없는 존재라는 뜻이다. 노3. 벽장 문 뒤에 있던 이름이 머릿속에서 또렷해졌다.",
+        "visual_prompt": "oxygen recycler room, small child sitting on the floor with a tube on the wrist, green indicator light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "window",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "기록에 없는 하나를 찾겠다고 말한다",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": " “찾아서 어쩌실 겁니까.” 음성이 대답했다. “폐기 절차는 예외를 두지 않습니다.” 끊겼다. 나는 관제실 창밖을 봤다. 지구가 아직 거기 있다. 십이 년 동안 한 번도 움직이지 않은 것처럼. 그런데 지구는 계속 돌고 있다. 움직이지 않는 건 나였다.",
+            "flag": "promised-find"
+          },
+          {
+            "id": "12B",
+            "label": "기록을 조용히 덮는다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -7
+            },
+            "outcome_text": "나는 아무 말도 하지 않고 통신을 종료했다. 모르는 척하는 것이 오늘 하루를 버티는 방법이다. 그런데 손이 저절로 벽장 쪽으로 향했다. 몸은 이미 결정을 내린 것 같았다. 머리만 아직 모르는 척하고 있었다.",
+            "flag": "stayed-silent"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "밤 · 산소 재생실",
+        "situation": "산소 재생실 바닥에 작은 사람이 앉아 있다. 열 살쯤. 무릎을 세우고, 손목에 붙은 관을 만지작거린다. 관은 반쯤 접혀 있다. 사십칠 초 동안 산소를 막았으면, 이 관을 접은 사람은 이 아이였을 것이다.\n\n“너, 047이지.” 아이가 말한다. “나는 노3이야. 세 번째로 만든 애.”\n\n06:00까지 네 시간. 재생기는 아이의 산소를 이미 반으로 줄여 놓았다.",
+        "visual_prompt": "escape craft bay with two seats, one cut away, cutter on the floor, low amber light, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "child",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "아이의 관을 내 산소에 연결한다",
+            "tags": [
+              "의리",
+              "책임"
+            ],
+            "stat_change": {
+              "health": -13,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "관을 비틀어 내 호흡구에 물렸다. 숨이 두 사람 몫으로 줄었다. 머리가 어지러웠다. 아이가 나를 올려다봤다. “왜 이래. 너 죽어.” “한 번은 죽어 봤어.” 농담이었는데 아이가 웃지 않았다. 대신 손을 잡았다. 작고 뜨거운 손이었다.",
+            "flag": "helped-no3"
+          },
+          {
+            "id": "13B",
+            "label": "아이에게 탈출정 자리를 준다",
+            "tags": [
+              "과감",
+              "책임"
+            ],
+            "stat_change": {
+              "health": -11,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": " “탈출정에 앉아. 두 번째 좌석.” “너는?” “나는 여기 남아서 6시에 뭐가 오는지 볼 거야.” 아이가 고개를 저었다. “여기 남으면 폐기야. 기록에도 없는 애는 더 빨리.” 나는 아이를 일으켜 세웠다. 생각보다 가벼웠다. 세 번째로 만들어진 아이는, 세 번 접힌 종이처럼 가벼웠다.",
+            "flag": "saved-seat"
+          },
+          {
+            "id": "13C",
+            "label": "아이를 두고 재생기를 고친다",
+            "tags": [
+              "계산",
+              "안전"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -8
+            },
+            "outcome_text": "나는 재생기 패널을 열었다. 아이의 산소를 돌리려면 출력을 올려야 한다. 출력을 올리면 발각된다. 발각되면 셋 다 끝이다. 나는 아이에게 등을 보이고 패널을 만졌다. 등 뒤에서 아이가 아무 말도 하지 않았다. 그 침묵이 욕보다 아팠다.",
+            "flag": "left-no3"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "새벽 · 탈출정",
+        "situation": "05:40. 탈출정 앞에 마 서방이 서 있다. 손에 절단기를 들고 있다. 탈출정 좌석 하나를 잘라 내려는 것 같다.\n\n“둘 다 못 가져갈 거면, 아무도 못 가게 해야지.” 목소리가 젖어 있다. “나는 여기 십이 년 있었어. 지구에 돌아가 봤자 아무도 나를 기억 못 해. 그러니 너희도—”\n\n말이 끝나기 전에, 나는 손에 쥔 것을 보여 줘야 한다는 것을 알았다.",
+        "visual_prompt": "station going dark section by section, antenna turned by hand, last light in a corridor, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "hangar",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "원본의 기록판을 내민다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "기록판에는 마 서방의 이름이 있었다. ‘관리자 마, 재생 신청 반려.’ 그는 열두 번 신청하고 열두 번 거절당했다. 회사는 그를 재생할 가치가 없다고 판단했다. 절단기가 바닥에 떨어졌다. “그럼 나는… 한 번뿐인 거네.” 그가 처음으로 웃었다. 울면서 웃었다.",
+            "flag": "showed-ma"
+          },
+          {
+            "id": "14B",
+            "label": "반지를 보여 준다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "반지 안쪽 이니셜은 마 서방의 짝이었던 사람 것이다. 그는 반지를 받아 들고 한참을 뒤집어 봤다. “이걸 어디서.” “수조 바닥에서.” “이 사람이 목에 걸고 있었는데.” 그의 목소리가 무너졌다. 그는 절단기를 내려놓고 벽에 기댔다. 십이 년 만에 처음 기대는 것처럼.",
+            "flag": "showed-ring"
+          },
+          {
+            "id": "14C",
+            "label": "이름을 부른다",
+            "tags": [
+              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": " “까치는 나를 그렇게 부르지 않았습니다.” 나는 그의 이름을 불렀다. 마 서방의 얼굴이 무너졌다. 십이 년 동안 아무도 그를 이름으로 부르지 않았다. “나를 그 이름으로 부르지 마.” 그는 말했지만, 손은 이미 절단기를 놓고 있었다.",
+            "flag": "called-name",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "아침 · 마지막 점검",
+        "situation": "05:58. 정거장 전원이 한 단계씩 꺼진다. 복도가 하나씩 어두워진다. 재생기 소리가 멎고, 관제실 화면이 내려간다.\n\n탈출정 좌석은 두 개다. 여기에 내가 있고, 마 서방이 있고, 노3이 있다.\n\n세 명, 두 좌석. 그리고 6시.\n\n나는 손목 단말을 열었다. 일곱 줄의 재생 기록, 반 박자 늦는 거울 조각, 그리고 아직 보내지 않은 통신 한 건. 이 정거장에는 아직 한 번도 밖으로 나간 적 없는 진실이 있다.",
+        "visual_prompt": "two empty seats and one hand on a cold window as the station powers down, dawn over a planet rim, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "window",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "재생 기록을 지구로 전송한다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 6
+            },
+            "outcome_text": "안테나를 수동으로 돌렸다. 전력이 없어서 손으로 돌려야 했다. 일곱 줄이 나갔다. 그중 한 줄은 내 것이고, 한 줄은 노3의 것이고, 한 줄은 마 서방의 것이다. 발신 확인이 뜨기까지 사십칠 초가 걸렸다. 이번 사십칠 초에는 숨을 세지 않았다.",
+            "flag": "broadcast"
+          },
+          {
+            "id": "15B",
+            "label": "탈출정에 아이를 태우고 남는다",
+            "tags": [
+              "희생",
+              "책임"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "노3을 두 번째 좌석에 앉혔다. 마 서방이 좌석 하나를 뜯어내는 대신, 자기 자리를 비웠다. “나는 여기 있던 사람이야.” 그가 말했다. “너는 아직 여기 없던 사람이고.” 탈출정 문이 닫혔다. 아이가 유리 너머로 손을 흔들었다. 작고 뜨거운 손이었다.",
+            "flag": "gave-seat"
+          },
+          {
+            "id": "15C",
+            "label": "나 혼자 탈출한다",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -9
+            },
+            "outcome_text": "좌석 하나에 나를 묶었다. 발진 카운트가 시작됐다. 관제실 창에 마 서방의 얼굴이 지나갔다. 그는 손을 들지 않았다. 유리 너머로 지구가 커졌다. 나는 살았다. 사는 것이 이렇게 무거운 줄 몰랐다. 아무것도 들고 나오지 않았는데 등이 아팠다.",
+            "flag": "left-alone"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "seven-lines",
+      "title": "일곱 줄의 증인",
+      "hint": "재생 기록을 확인하고, 정직과 의리를 함께 쌓으면 열립니다. 조사와 증거 제시로 평판을 올려 보세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 52
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "일곱 번째의 증언",
+        "description": "정거장은 06:00에 꺼졌지만, 일곱 줄의 기록은 지구에 남았다. 회사는 폐쇄 공지를 조용히 내렸고, 다음 해 감사 보고서에는 이름 없는 승무원 일곱 명의 노동时间이 처음으로 숫자로 적혔다. 아무도 그 이름을 읽지 않았지만, 숫자는 지워지지 않았다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 64,
+            "luck": 60
+          }
+        }
+      },
+      "normal": {
+        "title": "꺼진 뒤의 하루",
+        "description": "정거장은 예정대로 꺼졌다. 나는 탈출정 대신 마지막 복도에 남아 불을 하나씩 끄는 일을 도왔다. 아무것도 바꾸지 못했지만, 마지막까지 스위치를 내린 손은 내 손이었다. 지구로 돌아간 뒤에도 그 손의 감각이 가끔 떠오른다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 44
+          }
+        }
+      },
+      "bad": {
+        "title": "폐기 처리",
+        "description": "06:00. 전원이 내려가고, 복도가 하나씩 어두워졌다. 마지막으로 남은 것은 재생기의 낮은 소리와, 아직 발신되지 않은 화면 하나였다. 정거장 기록에는 ‘잔류 표본 없음’이라고 적혔다. 세 명이 있었는데.",
+        "condition": {}
+      }
+    },
+    "hidden_ending": {
+      "title": "이름을 믿지 않은 사람",
+      "description": "나는 탈출정 대신 관리동으로 갔다. 서류 더미 맨 아래, 마 서방이 십이 년 동안 지키던 종이 한 장이 있었다. 2074년 구조 신호 전문. 보내지 못한 채 접혀 있었다. 나는 그 종이와 일곱 줄의 기록을 함께 발신했다. 이름은 회사 것이었지만, 신호는 우리 것이었다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 54,
+          "luck": 50
+        },
+        "items_all": [
+          "sf-chip"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    }
+  }
+}
