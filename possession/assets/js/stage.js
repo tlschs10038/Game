@@ -28,6 +28,13 @@ const WEATHER_TINT = {
   petal: 'rgba(255,180,200,.85)',
 };
 
+/** 데스크톱 와이드 배경은 미리 구운 정적 WebP 를 쓴다(SVG 애니메이션이 60fps 를 잡아먹는다). */
+function wideWebp(p) {
+  return p && p.includes('images/pool/')
+    ? p.replace('images/pool/', 'images/stage/wide/').replace(/\.svg$/, '.webp')
+    : p;
+}
+
 function rand(a, b) { return a + Math.random() * (b - a); }
 function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
 
@@ -273,7 +280,16 @@ export class Stage {
   applyImg(animate = false) {
     const img = this.root.querySelector('#scene-img');
     if (!img) return;
-    const want = this.wide ? (this.wideSrc || this.portraitSrc) : (this.portraitSrc || this.wideSrc);
+    let want = this.wide ? (this.wideSrc || this.portraitSrc) : (this.portraitSrc || this.wideSrc);
+    if (this.wide && want && !this._wideFallback) want = wideWebp(want);
+    if (img.dataset.fb !== '1') {
+      img.dataset.fb = '1';
+      img.addEventListener('error', () => {
+        if (!this.wide || this._wideFallback) return;
+        this._wideFallback = true;
+        if (this.wideSrc) img.src = this.wideSrc;
+      });
+    }
     const mode = this.wide ? 'wide' : 'portrait';
     const changed = img.dataset.mode !== mode || img.getAttribute('src') !== want;
     if (!want || !changed) return;

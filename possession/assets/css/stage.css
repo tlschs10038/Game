@@ -88,15 +88,7 @@ body.is-playing main.wrap { max-width: none; padding: 0; }
   transition: transform .4s cubic-bezier(.2, .7, .2, 1);
 }
 
-.stage__glow {
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(60% 40% at 22% 68%, color-mix(in srgb, var(--st-glow) 26%, transparent), transparent 70%),
-    radial-gradient(50% 36% at 78% 30%, color-mix(in srgb, var(--st-glow) 16%, transparent), transparent 72%);
-  opacity: .8;
-  pointer-events: none;
-}
+.stage__glow { display: none; }
 @keyframes stageGlow {
   0%, 100% { opacity: .68; }
   50% { opacity: .95; }
@@ -107,6 +99,8 @@ body.is-playing main.wrap { max-width: none; padding: 0; }
   inset: 0;
   pointer-events: none;
   background:
+    radial-gradient(60% 40% at 22% 68%, color-mix(in srgb, var(--st-glow) 21%, transparent), transparent 70%),
+    radial-gradient(50% 36% at 78% 30%, color-mix(in srgb, var(--st-glow) 13%, transparent), transparent 72%),
     radial-gradient(120% 85% at 50% 42%, transparent 42%, rgba(0, 0, 0, .55) 100%),
     linear-gradient(to bottom, rgba(0, 0, 0, .55), transparent 22%, transparent 55%, rgba(0, 0, 0, .8));
 }
