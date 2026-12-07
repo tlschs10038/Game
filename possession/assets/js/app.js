@@ -31,7 +31,7 @@ import {
 } from './v4.js';
 import { markToday, readStreak, streakLine, nextTier } from './streak.js';
 import { Stage, weatherFor, stageBgFor, STAGE_BG } from './stage.js';
-import { Dialog, splitBeats } from './dialog.js';
+import { Dialog, splitBeats } from './dialog.js?v=12';
 import {
   t, pick, isEN, LANG, traitName, traitDesc, itemName, itemDesc, kindLabel, translateLabel,
   streakLine as localStreakLine, enEpitaph, enLifeType, enNpc, enCause, EN_NPC_LINES, hintFor,
