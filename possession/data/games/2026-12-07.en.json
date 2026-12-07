@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-07",
     "date": "2026-12-07",
-    "generated_at": "2026-12-07T22:49:31+09:00",
+    "generated_at": "2026-12-07T23:04:10+09:00",
     "generator": "manual-translation-v11",
     "source": "archive-backfill",
     "is_fallback": false,
@@ -572,7 +572,7 @@
               "luck": -1,
               "reputation": -1
             },
-            "outcome_text": "The locks stayed shut. In the register, beside 017, I found a small pencil mark. Only the first syllable of Yun remained. Someone had rubbed it out long ago. Next to it, very small, another word. Sorry. I closed the register. My hands shook enough to make the cover sound."
+            "outcome_text": "The locks stayed shut. In the register, beside Yun Deoksu's name, I found a small pencil mark. Only the first syllable of Yun remained. Someone had rubbed it out long ago. Next to it, very small, another word. Sorry. I closed the register. My hands shook enough to make the cover sound."
           }
         ],
         "interactive": {
@@ -601,7 +601,7 @@
         "turn": 7,
         "is_issue_event": false,
         "scene": "Night · Blizzard",
-        "situation": "Nine at night. Snow hammered the window. The storeroom door opened and a wet man came in — a runner from the township office, snow stacked on his shoulders.\n\n“Registered letter. They told me it had to go tonight.”\n\nOnly one line on the envelope: To my father. The address was 017. Two stamps, double the ordinary rate. I did the arithmetic without wanting to — how long a child saves for two stamps. The runner rubbed his hands. “They wouldn't tell me who sent it. But the kid was crying when he handed it over. Tonight, he kept saying. Tonight.”\n\n“So I go now.”\n\n“The bridge is thawed. I saw it at noon. Water to the knee.”\n\nOutside was white, and under the white, water. A single log bridge. In the bag, the parcel shifted its weight.",
+        "situation": "Nine at night. Snow hammered the window. The storeroom door opened and a wet man came in — a runner from the township office, snow stacked on his shoulders.\n\n“Registered letter. They told me it had to go tonight.”\n\nOnly one line on the envelope: To my father. The address was 23. Two stamps, double the ordinary rate. I did the arithmetic without wanting to — how long a child saves for two stamps. The runner rubbed his hands. “They wouldn't tell me who sent it. But the kid was crying when he handed it over. Tonight, he kept saying. Tonight.”\n\n“So I go now.”\n\n“The bridge is thawed. I saw it at noon. Water to the knee.”\n\nOutside was white, and under the white, water. A single log bridge. In the bag, the parcel shifted its weight.",
         "visual_prompt": "snowstorm at night outside a small post office, wet messenger at the door, single lamp, deep blue darkness, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -626,16 +626,16 @@
               "base": 50,
               "stat": "luck"
             },
-            "outcome_text": "I slipped three times on the logs. The last time I went down on one knee, but the letter was inside my coat. A lamp was burning at 017. As if it had been waiting. I raised my hand to knock, and heard steps inside before I touched the door.",
+            "outcome_text": "I slipped three times on the logs. The last time I went down on one knee, but the letter was inside my coat. A lamp was burning at 23. As if it had been waiting. I raised my hand to knock, and heard steps inside before I touched the door.",
             "outcomes": {
               "great": {
-                "text": "Halfway across, the wind dropped. One star showed. I crossed the rest almost at a run. A lamp burned at 017. The door opened before I knocked, and the woman looked from my wet coat to the envelope at my chest. “At this hour… you brought this?”"
+                "text": "Halfway across, the wind dropped. One star showed. I crossed the rest almost at a run. A lamp burned at 23. The door opened before I knocked, and the woman looked from my wet coat to the envelope at my chest. “At this hour… you brought this?”"
               },
               "success": {
-                "text": "I slipped three times on the logs. The last time I went down on one knee, but the letter was inside my coat. A lamp burned at 017. I raised my hand to knock, and heard steps inside before I touched the door. A child's voice, through the wood. “Grandfather?”"
+                "text": "I slipped three times on the logs. The last time I went down on one knee, but the letter was inside my coat. A lamp burned at 23. I raised my hand to knock, and heard steps inside before I touched the door. A child's voice, through the wood. “Grandfather?”"
               },
               "fail": {
-                "text": "My foot went. My left leg dropped into the water and the cold came up my trousers like a hand. The letter was still at my chest. I crawled the rest of the way. 017 was dark. The lamp had gone out. I left the letter at the door and came back. In the morning it was gone.",
+                "text": "My foot went. My left leg dropped into the water and the cold came up my trousers like a hand. The letter was still at my chest. I crawled the rest of the way. 23 was dark. The lamp had gone out. I left the letter at the door and came back. In the morning it was gone.",
                 "stat_change": {
                   "health": -12,
                   "wealth": 0,
@@ -688,8 +688,8 @@
       {
         "turn": 8,
         "is_issue_event": false,
-        "scene": "Before dawn · Number 017",
-        "situation": "017 stood at the end of the village where the stream bent. The wall had fallen in. A lamp burned in the window, and the smell of woodsmoke reached the road. A woman answered. Past forty, with eyes like eighty.\n\n“Who is it.”\n\n“Registered letter. To my father.”\n\nShe didn't look at the sender's line. She held the envelope a long moment, hands shaking, the corner bending. Then she smiled. It was the way people smile at a funeral. “My Dori sent this. To his grandfather.”\n\nOn the wall inside was a drawing. One light on a ridge, done in crayon. Beside the light, in a child's crooked hand: Grandfather. She followed my eyes to it. “He draws it every day. He's never seen the man.”",
+        "scene": "Before dawn · Number 23",
+        "situation": "23 stood at the end of the village where the stream bent. The wall had fallen in. A lamp burned in the window, and the smell of woodsmoke reached the road. A woman answered. Past forty, with eyes like eighty.\n\n“Who is it.”\n\n“Registered letter. To my father.”\n\nShe didn't look at the sender's line. She held the envelope a long moment, hands shaking, the corner bending. Then she smiled. It was the way people smile at a funeral. “My Dori sent this. To his grandfather.”\n\nOn the wall inside was a drawing. One light on a ridge, done in crayon. Beside the light, in a child's crooked hand: Grandfather. She followed my eyes to it. “He draws it every day. He's never seen the man.”",
         "visual_prompt": "broken earthen wall house by a stream at dawn, small warm window, child crayon drawing of a ridge light, snow, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -710,7 +710,7 @@
               "luck": 3,
               "reputation": 3
             },
-            "outcome_text": "I put the other two letters in their boxes. One house opened the door and took theirs by hand. The other box had a lock on it. The woman spoke behind me. “That house has been empty ten years.” I touched the lock once and turned away. Rust came off on my fingers. That night a lamp went on in that window, and then out."
+            "outcome_text": "I put the other two letters in their boxes. One house opened the door and took theirs by hand. The other box had a lock on it. The woman spoke behind me. “That house has been empty ten years.” I touched the lock once and turned away. Rust came off on my fingers. When I turned back she was standing with the door held open. “Come in. One cup. You're the first visitor in twenty years.”"
           },
           {
             "id": "8B",
@@ -767,7 +767,7 @@
               {
                 "id": "t3",
                 "label": "Yun Deoksu",
-                "note": "Number 017",
+                "note": "Number 23",
                 "bin": "yoon"
               }
             ]
@@ -1034,7 +1034,7 @@
               "luck": 3,
               "reputation": 4
             },
-            "outcome_text": "I turned the bag over. Letters, the registered receipt, the parcel — all of it on the snow. “That letter went to 017 last night. Here's the receipt.” The market went quiet. Park stepped back first. Someone said, “Park. Then what exactly did you see.” Park didn't answer. He went out through the crowd."
+            "outcome_text": "I turned the bag over. Letters, the registered receipt, the parcel — all of it on the snow. “That letter went to 23 last night. Here's the receipt.” The market went quiet. Park stepped back first. Someone said, “Park. Then what exactly did you see.” Park didn't answer. He went out through the crowd."
           },
           {
             "id": "11C",
@@ -1061,7 +1061,7 @@
         "turn": 12,
         "is_issue_event": false,
         "scene": "Night · Post office storeroom",
-        "situation": "Night. Alone in the storeroom. I put the parcel on the table and unwrapped the oilcloth. A brass lock, three digits. Each number clicked small in the quiet. The inside of the cloth was stitched and restitched, thread new in places, old in others. Someone had wrapped this parcel over and over for twenty years.\n\n017. Where had I seen it. The ledger, the envelopes, the cabinet. A number he had chosen himself. A man who cut his old postal district into a lock.\n\nWhen the lock opened, twenty years would open with it. My hands shook. The wind pushed once at the door. The door held. I held my hands to the stove until the fingers straightened.",
+        "situation": "Night. Alone in the storeroom. I put the parcel on the table and unwrapped the oilcloth. A brass lock, three digits. Each number clicked small in the quiet. The inside of the cloth was stitched and restitched, thread new in places, old in others. Someone had wrapped this parcel over and over for twenty years.\n\n017. Where had I seen it. The ledger, the cabinet. A number he had chosen himself. A man who cut his old postal district into a lock.\n\nWhen the lock opened, twenty years would open with it. My hands shook. The wind pushed once at the door. The door held. I held my hands to the stove until the fingers straightened.",
         "visual_prompt": "post office storeroom at night, parcel wrapped in oilcloth on a wooden table, brass three digit lock, single lamp, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
