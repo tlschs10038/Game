@@ -583,7 +583,7 @@ export class Stage {
   build(weather) {
     if (!this.ctx) return;
     const area = this.w * this.h;
-    const near = this.stage3d ? 0.4 : 1;
+    const near = this.stage3d ? 0.34 : 1;
     const density = this.reduce ? 0 : Math.max(18, Math.round(clamp(Math.round(area / 14000), 28, 80) * near));
     this.particles = [];
     const p = PRESET[this.era];

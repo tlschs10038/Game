@@ -110,7 +110,7 @@ const PARTICLE_STYLE = {
 
 /** 적응 품질 — 느린 기기에서는 해상도와 갱신률을 함께 낮춘다. */
 const Q_STEPS = [1, 0.85, 0.7, 0.58, 0.48, 0.4];
-const Q_FPS = [30, 26, 24, 20, 16, 12];
+const Q_FPS = [30, 26, 24, 20, 16, 10];
 
 const MAX_YAW = (25 * Math.PI) / 180;
 const MAX_PITCH = (12 * Math.PI) / 180;

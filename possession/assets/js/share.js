@@ -183,6 +183,36 @@ export function drawResultCard(canvas, data) {
     y += 52;
   }
 
+  /* ---------- 배지 — 찾은 단서 · 판정 ---------- */
+  {
+    const badges = [];
+    const en = data.lang === 'en';
+    if (data.clues && data.clues.total) badges.push(`${en ? 'CLUES' : '단서'} ${data.clues.found}/${data.clues.total}`);
+    if (data.tiers) {
+      const T = en
+        ? { great: 'PERFECT', success: 'SUCCESS', fail: 'FAIL' }
+        : { great: '대성공', success: '성공', fail: '실패' };
+      for (const k of ['great', 'success', 'fail']) if (data.tiers[k]) badges.push(`${T[k]} ${data.tiers[k]}`);
+    }
+    if (badges.length) {
+      ctx.font = `600 20px ${SANS}`;
+      let bx = 88;
+      for (const b of badges) {
+        const w = ctx.measureText(b).width + 34;
+        ctx.fillStyle = 'rgba(255,255,255,.07)';
+        roundRect(ctx, bx, y - 22, w, 40, 20);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(255,255,255,.16)';
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+        ctx.fillStyle = 'rgba(255,255,255,.8)';
+        ctx.fillText(b, bx + 17, y + 5);
+        bx += w + 10;
+      }
+      y += 56;
+    }
+  }
+
   /* ---------- 엔딩 제목 ---------- */
   ctx.save();
   ctx.shadowColor = hexA(tone, 0.5);

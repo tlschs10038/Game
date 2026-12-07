@@ -54,7 +54,7 @@
         "turn": 1,
         "is_issue_event": false,
         "scene": "Dawn · Oxygen recycler",
-        "situation": "The oxygen stopped for forty-seven seconds. I counted my breaths the whole time. One, two, thirty... when the air came back at forty-eight, the skin under my nails had gone blue.\n\nStation Han River 4 has been waiting for decommissioning for twelve years. Three crew: me, Ma the supervisor, and the recycler. Today the recycler spoke for the first time. \"Inspector 047. Identity check required.\"\n\nThe manifest on screen was the cargo list sealed twelve years ago. My name was on the last line. The signature was dated today. I hadn't signed anything today.",
+        "situation": "When the air stopped, I did not look at the clock. I counted breaths. One, two, three— at forty-eight the oxygen came back and the skin under my nails was already blue. Forty-seven seconds. On station Han River 4, that is always enough time to die.\n\nThree crew: me, Ma the supervisor, and the recycler. It has been waiting twelve years to be shut down, and today the recycler spoke for the first time. \"Inspector 047. Identity check required.\"\n\nWhat came up was the cargo manifest sealed twelve years ago. Line twenty-nine: \"Specimen 047, reprint cycle 7.\" And at the bottom, my signature. Dated today. I have not held a pen today.",
         "visual_prompt": "night cargo deck of an orbital station, one open freeze capsule, severed seal tape, bare wet footprints, harsh rim light, muted steel palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_group": "crisis",
@@ -323,6 +323,28 @@
             "flag": "saw-craft"
           }
         ],
+        "echoes": [
+          {
+            "flag": "read-log",
+            "label": "The forty-seven second circuit",
+            "line": "The recycler log is still under my fingertips. Forty-seven seconds was not a fault, it was a hand. That hand has left marks on this hangar too.",
+            "choice": {
+              "id": "6E",
+              "label": "Follow the hand that pulled the circuit",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 3,
+                "reputation": 2
+              },
+              "outcome_text": "Inside the locker, beside the cut harness, a small handprint. Not an adult's. Not a hand grown enough to pull a recycler circuit either. Someone on this station gave a child an adult's work.",
+              "flag": "followed-hand"
+            }
+          }
+        ],
         "interactive": {
           "type": "key_turn",
           "prompt": "Cycle the manual hangar lock",
@@ -352,7 +374,7 @@
         "turn": 7,
         "is_issue_event": false,
         "scene": "Night · Living quarters",
-        "situation": "At the washbasin in the living quarters. The mirror is broken and glued back in three pieces. My face appears three times. Two pieces look at me. One moves half a beat behind me.\n\nI rolled up my sleeve. There is a scar on the inside of my forearm. The scar from a childhood fall. It should be on the right arm. It is on the left.\n\nI looked at my right arm. Clean. Which means this body has not been used for twelve years.",
+        "situation": "The mirror above the basin is broken and glued back in three pieces. My face appears three times. Two pieces look at me. One follows half a beat late.\n\nI rolled up my sleeve. The scar on the inside of my forearm, from a fall when I was small. It is on the left arm. It should be on the right. It is on the left.\n\nThe right arm is clean. Not one mark. Like flesh nobody has used for twelve years.",
         "visual_prompt": "medical bay terminal glowing in the dark, seven identical records on screen, cold white light, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_group": "crisis",
@@ -504,6 +526,13 @@
               }
             }
           }
+        ],
+        "echoes": [
+          {
+            "flag": "asked-nickname",
+            "label": "The name Magpie",
+            "line": "He called me Magpie. Twelve years ago someone carried that name, and he is still calling me by it."
+          }
         ]
       },
       {
@@ -549,13 +578,35 @@
             "outcome_text": "I reached for the signature field. My hand shook and failed three times. On the fourth it went through. The screen turned green. \"Reprint priority granted.\" I had bought six hours and sold myself to the company forever. I knew it was a bad trade while I made it.",
             "flag": "signed"
           }
+        ],
+        "echoes": [
+          {
+            "flag": "read-message",
+            "label": "Do not sign",
+            "line": "The voice from the clip is still in my ear. \"Do not sign the extension contract.\" That contract is on the screen in front of me.",
+            "choice": {
+              "id": "10E",
+              "label": "Read the voice from the clip aloud",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 3
+              },
+              "outcome_text": "\"—do not sign.\" The control room speakers pushed my voice out into the empty corridor. Nobody will have heard it. It is in the record now. Someone left this sentence twelve years ago; today it was left a second time.",
+              "flag": "spoke-aloud"
+            }
+          }
         ]
       },
       {
         "turn": 11,
         "is_issue_event": false,
         "scene": "Afternoon · Sealed section",
-        "situation": "The sealed section opened with admin rights. The air inside had been still for twelve years. Seven freezing capsules stand along the wall, the first six empty.\n\nThe last one holds a man. Forty or so. His face is mine.\n\nThere is writing scratched into his chest. \"When you get out, don't trust the name.\" The same writing as the capsule on the cargo deck. The same fingernail. My fingernail.",
+        "situation": "The sealed section opened with admin rights. Twelve-year-old air came out first. Seven freezing capsules along the wall. The first six stand open and empty.\n\nThe last one holds a man. About forty. His face is mine. Or rather, my face is a copy of his.\n\nThere is writing scratched into his chest. \"When you get out, don't trust the name.\" The same writing as the inside of the cargo capsule, the same fingernail. My fingernail.",
         "visual_prompt": "control room window with Earth outside, empty chair, dim red emergency light, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_group": "crisis",
@@ -648,7 +699,7 @@
         "turn": 13,
         "is_issue_event": false,
         "scene": "Night · Oxygen recycler",
-        "situation": "A small person is sitting on the recycler room floor. About ten. Knees up, fiddling with a tube taped to the wrist. The tube is half folded. If the oxygen was cut for forty-seven seconds, the one who folded it was this child.\n\n\"You're 047.\" The child speaks. \"I'm No.3. The third one they made.\"\n\nFour hours until 06:00. The recycler has already halved the child's oxygen.",
+        "situation": "A small person sits on the recycler room floor. About ten. Knees up, working a tube taped to one wrist. The tube is folded half shut. That tube cut the oxygen for forty-seven seconds. This child folded it.\n\n\"You're 047.\" The child speaks. \"I'm No.3. The third one they made.\"\n\nThe child wears the face of someone who knows their oxygen is already halved. Four hours until 06:00. The youngest person on this station will be erased first.",
         "visual_prompt": "escape craft bay with two seats, one cut away, cutter on the floor, low amber light, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_group": "crisis",
@@ -705,6 +756,13 @@
             },
             "outcome_text": "I opened the recycler panel. To route oxygen back to the child I had to raise output. Raise output and they will notice. Then all three of us are finished. I turned my back to the child and worked. Behind me the child said nothing. That silence hurt more than cursing.",
             "flag": "left-no3"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "saw-locker",
+            "label": "No.3",
+            "line": "The name from behind the locker door is here. Written beside a child's height marks, a name that appears in no company record."
           }
         ]
       },
@@ -774,13 +832,35 @@
               }
             }
           }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-ring",
+            "label": "The ring the finger remembers",
+            "line": "The ring on my cord presses against my chest. An object whose owner I do not know is the only evidence that can stop this man.",
+            "choice": {
+              "id": "14E",
+              "label": "Read the initials inside the ring aloud",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 0,
+                "luck": 3,
+                "reputation": 4
+              },
+              "outcome_text": "When I read the initials, the cutter hit the floor. Those two letters exist in no record on this station, only in this man's memory and inside this ring. Ma's knees gave way.",
+              "flag": "read-initials"
+            }
+          }
         ]
       },
       {
         "turn": 15,
         "is_issue_event": false,
         "scene": "Dawn · Last inspection",
-        "situation": "05:58. Station power steps down one section at a time. Corridors go dark one by one. The recycler stops. The control room screens drop.\n\nTwo seats in the escape craft. Here are me, Ma, and No.3.\n\nThree people, two seats. And six o'clock.\n\nI open my wrist unit. Seven lines of reprint records, a mirror board half a beat late, and one transmission not yet sent. This station holds a truth that has never once left it.",
+        "situation": "05:58. Station power steps down one section at a time. Corridors darken, the recycler stops, the control room screens drop.\n\nTwo seats in the craft. Here are me, Ma, and No.3. Three people, two seats. And six o'clock.\n\nI open my wrist unit. Seven lines of reprint record. A mirror board half a beat late. One transmission not yet sent. This station still holds a truth that has never once left it.",
         "visual_prompt": "two empty seats and one hand on a cold window as the station powers down, dawn over a planet rim, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_group": "crisis",
@@ -837,6 +917,13 @@
             "outcome_text": "I strapped myself into one seat. The launch count began. Ma's face passed the control room window. He did not raise a hand. Earth grew beyond the glass. I lived. I did not know living was this heavy. I carried nothing out, and my back hurt.",
             "flag": "left-alone"
           }
+        ],
+        "echoes": [
+          {
+            "flag": "helped-no3",
+            "label": "Breath for two",
+            "line": "The hand that patched the child's tube onto mine is still numb. I got here breathing half a lung, shared with someone else."
+          }
         ]
       }
     ],
@@ -857,7 +944,7 @@
     "endings": {
       "legendary": {
         "title": "Testimony of the Seventh",
-        "description": "The station went dark at 06:00, but seven lines of record stayed on Earth. The company quietly withdrew its decommissioning notice, and the next year an audit report listed, for the first time, the labour hours of seven unnamed crew. Nobody read the names. The numbers were not erased.",
+        "description": "The station went dark at 06:00. But before that, seven lines left for Earth. The company withdrew its decommissioning notice without a word, and the next year an audit report listed, for the first time, the labour hours of seven unnamed crew. Nobody read the names. The numbers were not erased.",
         "condition": {
           "min_stats": {
             "reputation": 64,

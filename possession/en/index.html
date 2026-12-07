@@ -64,7 +64,7 @@
 <link rel="stylesheet" href="assets/css/stage.css?v=9">
 <link rel="stylesheet" href="assets/css/v9.css?v=12">
 <link rel="stylesheet" href="assets/css/interact.css?v=10">
-<link rel="stylesheet" href="assets/css/stage3d.css?v=2">
+<link rel="stylesheet" href="assets/css/stage3d.css?v=3">
 </head>
 <body class="is-title">
 <a class="skip" href="#main">Skip to content</a>
@@ -124,6 +124,7 @@
       </div>
 
       <div class="title__dock">
+        <p class="countdown" id="lobby-countdown" hidden></p>
         <p class="lobby__meta" id="lobby-meta"></p>
         <nav class="lobby__strip" id="lobby-strip" aria-label="Jump to a past life"></nav>
         <p class="bonus-line" id="heirloom-note" hidden></p>
@@ -425,6 +426,7 @@
       <p class="lifetype" id="end-type" hidden></p>
       <div class="secret-stamp" id="end-secret" hidden></div>
       <p class="streak-note streak-note--end" id="end-streak" hidden></p>
+      <p class="countdown countdown--end" id="end-countdown" hidden></p>
 
       <div class="end__summary">
         <div class="end-stats" id="end-stats"></div>
@@ -475,8 +477,9 @@
         </div>
       </div>
 
+      <button class="btn btn--primary end-share__main" id="btn-share-quick" type="button">Share in one tap</button>
       <div class="end-share">
-        <button class="btn btn--sm btn--primary" id="btn-share" type="button">Share</button>
+        <button class="btn btn--sm" id="btn-share" type="button">Share</button>
         <button class="btn btn--sm" id="btn-download" type="button">Save card</button>
         <button class="btn btn--sm" id="btn-copy" type="button">Copy text</button>
         <button class="btn btn--sm" id="btn-emoji" type="button">Copy path</button>
@@ -529,6 +532,10 @@
         <div class="set__row">
           <span class="set__label">Sound effects</span>
           <button class="switch" id="btn-sound" type="button" aria-pressed="true" aria-label="Toggle sound effects"><span>Sound on</span><span class="switch__track"><span class="switch__knob"></span></span></button>
+        </div>
+        <div class="set__row">
+          <span class="set__label">Haptics</span>
+          <button class="switch" id="btn-haptic" type="button" aria-pressed="true" aria-label="Toggle haptics"><span>Haptics on</span><span class="switch__track"><span class="switch__knob"></span></span></button>
         </div>
         <div class="set__row">
           <span class="set__label">Narration</span>
@@ -610,6 +617,6 @@
   </section>
 
 
-<script type="module" src="assets/js/app.js?v=14"></script>
+<script type="module" src="assets/js/app.js?v=15"></script>
 </body>
 </html>

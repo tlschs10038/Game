@@ -159,6 +159,8 @@ async function boot() {
     pickEvidence,
     resumeFrom,
     readCodex,
+    haptic,
+    copyText,
     paintDestiny: renderDestinyBar,
     noteClue: (c) => {
       c.done = true;
@@ -167,6 +169,8 @@ async function boot() {
     },
   });
   state.extras.wire();
+  state.extras.boot();
+  wireHaptic();
   wireNarration();
   wireCodex();
   wireSheets();
@@ -478,6 +482,9 @@ function effectText(tr) {
 
 function startGame() {
   sfx.tap();
+  // 첫 터치에서 조용한 환경음이 자연스럽게 깔린다(날씨 앰비언스는 장면이 이어받는다).
+  sfx.unlock();
+  sfx.ambient('wind');
   const g = state.game.game_data;
   state.turn = 1;
   state.stats = startStatsWithCharm(g);
@@ -1114,6 +1121,7 @@ async function choose(index) {
     b.classList.toggle('is-picked', Number(b.dataset.index) === index);
   });
   state.stage?.focusChoice(true);
+  haptic(10);
   sfx.pick();
   // 선택지가 아래로 접히고 결과 대화가 시작된다.
   const box = $('#choices');
@@ -1139,6 +1147,7 @@ async function choose(index) {
     if (arc) arc.style.strokeDashoffset = String(Math.max(0, 100 - roll));
     state.lastRoll = { roll, p: chance.p, tier: resolved.tier };
     sfx.diceLand(resolved.tier);
+    haptic(resolved.tier === 'great' ? 26 : resolved.tier === 'fail' ? 34 : 14);
     if (resolved.tier === 'great') state.stage?.flash('gold', 560);
     else if (resolved.tier === 'fail') { state.stage?.flash('red', 480); state.stage?.shake(1.7); }
     else state.stage?.flash('white', 240);
@@ -1752,6 +1761,11 @@ function finish(kind) {
   const turnLabel = survived ? t('end.turnDone', { n: totalScenes }) : t('end.turnStop', { n: state.turn, total: totalScenes });
   const url = 'tlschs10038.github.io/Game';
   const cardCanvas = $('#card');
+  const tierCounts = { great: 0, success: 0, fail: 0 };
+  for (const tn of state.turns) if (Object.prototype.hasOwnProperty.call(tierCounts, tn.tier)) tierCounts[tn.tier] += 1;
+  let clueTotal = 0;
+  for (let i = 1; i <= totalScenes; i++) clueTotal += cluesFor(state.date, i).length;
+  const clueFound = (state.foundClues || []).length;
   const cardData = {
     date: state.date,
     kindLabel: label,
@@ -1779,6 +1793,9 @@ function finish(kind) {
     siteName: t('site.name'),
     challenge: state.challengePassed ? { text: t(state.challenge.key), date: state.date } : null,
     echoes: state.echoes.length,
+    clues: { found: clueFound, total: clueTotal },
+    tiers: tierCounts,
+    choices: state.turns.length,
   };
   drawResultCard(cardCanvas, cardData);
 
@@ -1793,6 +1810,31 @@ function finish(kind) {
     const ok = await downloadCard(cardCanvas, `${pick('살아본 적 없는 오늘', 'An-Unlived-Today')}-${state.date}-${endingKey}.png`);
     toast(ok ? t('card.saveOk') : t('card.saveFail'));
   };
+
+  const quickShare = $('#btn-share-quick');
+  if (quickShare) {
+    quickShare.textContent = t('share.quick');
+    const tease = (state.extras?.share.text({
+      ending: title,
+      grade: state.wild ? `${label}${t('end.wildSuffix')}` : label,
+      percent: grade ? `· ${t('end.gradeUpper', { pct: grade.pct })}` : '',
+      clueFound,
+      clueTotal,
+      emoji: journey.text,
+    }) || '').replace(/\s·\s(?=·)/g, ' ');
+    quickShare.onclick = async () => {
+      sfx.tap();
+      haptic(18);
+      const result = await shareResult({
+        text: tease,
+        url: state.game.seo_meta.canonical,
+        canvas: cardCanvas,
+        filename: `${pick('살아본 적 없는 오늘', 'An-Unlived-Today')}-${state.date}.png`,
+      });
+      if (result === 'copied') toast(t('card.shareOk'));
+      if (result === 'failed') toast(t('card.shareFail'));
+    };
+  }
 
   $('#btn-share').onclick = async () => {
     sfx.tap();
@@ -2082,6 +2124,36 @@ function wireNarration() {
       toast(t('narr.offToast'));
     }
   });
+}
+
+/* --------------------------------- 햅틱 --------------------------------- */
+const HAPTIC_KEY = 'sb.haptic';
+function haptic(ms = 12) {
+  try {
+    if (localStorage.getItem(HAPTIC_KEY) === 'off') return;
+    navigator.vibrate?.(ms);
+  } catch { /* 미지원 기기 — 조용히 무시 */ }
+}
+function readHaptic() {
+  try { return localStorage.getItem(HAPTIC_KEY) !== 'off'; } catch { return true; }
+}
+function paintHaptic() {
+  const btn = $('#btn-haptic');
+  if (!btn) return;
+  const on = readHaptic();
+  btn.setAttribute('aria-pressed', String(on));
+  setToggleLabel(btn, on ? t('haptic.on') : t('haptic.off'));
+}
+function wireHaptic() {
+  const btn = $('#btn-haptic');
+  if (!btn) return;
+  paintHaptic();
+  btn.onclick = () => {
+    const next = !readHaptic();
+    try { localStorage.setItem(HAPTIC_KEY, next ? 'on' : 'off'); } catch { /* noop */ }
+    paintHaptic();
+    if (next) haptic(18);
+  };
 }
 
 /* ------------------------------- 업적 저장 ------------------------------- */

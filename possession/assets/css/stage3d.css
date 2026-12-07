@@ -611,3 +611,44 @@ button.inv__row:hover { border-color: rgba(217, 176, 106, .45); background: rgba
 @media (prefers-reduced-motion: reduce) {
   .cluecard, .inv__panel, .scan__trace { animation: none; transition: none; }
 }
+
+/* --------------------------- 자정 카운트다운 · 한 번에 공유 --------------------------- */
+.countdown {
+  margin: 0 0 8px;
+  font-size: 11px;
+  letter-spacing: .08em;
+  color: rgba(243, 217, 164, .72);
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.countdown[hidden] { display: none; }
+.countdown::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 10px currentColor;
+  opacity: .8;
+}
+.countdown--end {
+  justify-content: center;
+  margin: 10px 0 4px;
+  color: rgba(243, 217, 164, .6);
+}
+
+.end-share__main {
+  display: block;
+  width: 100%;
+  margin: 14px 0 10px;
+  letter-spacing: .02em;
+}
+.end-share__main:active { transform: translateY(1px); }
+
+/* 눌렀을 때의 손맛 — 버튼이 살짝 가라앉는다 */
+.choice:active, .btn:active, .tool:active, .hud__inv:active, .cluecard__close:active,
+.evidence-btn:active, .scan__skip:active, .inv__row:active, .lobby__ep:active, .endmap__resume:active {
+  transform: translateY(1px) scale(.995);
+}

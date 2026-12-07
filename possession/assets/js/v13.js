@@ -64,6 +64,7 @@ export function createExtras(api) {
         if (d < 92 && state.stage.markScanFound(p.id)) {
           this.found += 1;
           this.updateCount();
+          api.haptic?.(14);
           sfx?.unlockChime?.();
           const el = $(`#scan-traces .scan__trace[data-spot="${p.id}"]`);
           el?.classList.add('is-found');
@@ -109,6 +110,7 @@ export function createExtras(api) {
       found.done = true;
       state.stage?.probeClue(id);
       state.stage?.markClueFound(id);
+      api.haptic?.(22);
       sfx?.unlockChime?.();
       const stats = found.stat || {};
       const before = { ...state.stats };
@@ -324,6 +326,60 @@ export function createExtras(api) {
     return Object.entries(bonus).map(([k, v]) => `${s[k] || k} +${v}`).join(' · ');
   };
 
+  /* --------------------------- 자정 카운트다운 --------------------------- */
+  const countdown = {
+    timer: 0,
+    start() {
+      const els = ['#lobby-countdown', '#end-countdown'].map((sel) => $(sel)).filter(Boolean);
+      if (!els.length) return;
+      const tick = () => {
+        const now = new Date();
+        // 한국 시간 자정까지 남은 시간
+        const kst = new Date(now.getTime() + 9 * 3600 * 1000);
+        const next = Date.UTC(kst.getUTCFullYear(), kst.getUTCMonth(), kst.getUTCDate() + 1);
+        const left = Math.max(0, next - kst.getTime());
+        const h = String(Math.floor(left / 3600000)).padStart(2, '0');
+        const m = String(Math.floor((left % 3600000) / 60000)).padStart(2, '0');
+        const sec = String(Math.floor((left % 60000) / 1000)).padStart(2, '0');
+        const text = t('countdown', { time: `${h}:${m}:${sec}` });
+        for (const el of els) {
+          if (!el) continue;
+          el.hidden = false;
+          el.textContent = text;
+        }
+      };
+      tick();
+      clearInterval(this.timer);
+      this.timer = setInterval(tick, 1000);
+    },
+  };
+
+  /* --------------------------- 한 번에 공유 --------------------------- */
+  const share = {
+    text(data) {
+      const parts = [];
+      parts.push(`『${pick('살아본 적 없는 오늘', 'An Unlived Today')}』 ${t('share.tease', { ending: data.ending || '' })}`);
+      if (data.grade) parts.push(`${data.grade}${data.percent ? ` · ${data.percent}` : ''}`);
+      if (data.clueTotal) parts.push(t('share.found', { found: data.clueFound, total: data.clueTotal }));
+      if (data.emoji) parts.push(data.emoji);
+      return parts.join('\n');
+    },
+    async run(data) {
+      const text = this.text(data);
+      const url = data.url || location.href;
+      api.haptic?.(18);
+      try {
+        if (navigator.share) {
+          await navigator.share({ text, url });
+          return 'shared';
+        }
+      } catch { /* 사용자가 취소했거나 미지원 */ }
+      const ok = await api.copyText?.(`${text}\n${url}`);
+      toast(ok ? t('card.shareOk') : t('card.shareFail'));
+      return ok ? 'copied' : 'failed';
+    },
+  };
+
   /* ------------------------------ 배선 ------------------------------ */
   function wire() {
     $('#inv-close')?.addEventListener('click', () => inv.close());
@@ -340,5 +396,10 @@ export function createExtras(api) {
     api.state.stage?.onClueTap?.((id) => clues.open(id));
   }
 
-  return { scan, clues, inv, evidence, map, lobby, sets, wire, fmtBonus };
+  /** 화면이 처음 뜰 때 자정 카운트다운을 건다. */
+  function boot() {
+    countdown.start();
+  }
+
+  return { scan, clues, inv, evidence, map, lobby, sets, countdown, share, wire, boot, fmtBonus };
 }
