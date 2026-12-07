@@ -518,6 +518,7 @@ export class Stage {
   }
 
   loop(now) {
+    if (document.body.classList.contains('is-quiet')) { this.raf = 0; return; }
     this.raf = requestAnimationFrame(this.loop);
     const dt = Math.min(0.05, (now - this.last) / 1000 || 0.016);
     this.last = now;
