@@ -2000,3 +2000,20 @@ body.is-playing #screen-mid .ad-slot--mid { margin: 12px 0 0; order: 3; }
 body.is-playing #screen-mid .ad-slot--mid .ad-ph { min-height: 90px; border-color: rgba(246, 240, 226, .14); background: rgba(255, 255, 255, .02); color: var(--v9-dim); }
 body.is-playing #screen-npc { background-image: none !important; background-color: #07080a !important; }
 body.is-playing #screen-mid { background-image: none !important; background-color: #07080a !important; }
+
+/* 피드백 블록 — 어두운 화면 고정 */
+body.is-ended #feedback,
+body.is-title #feedback,
+body.is-playing #feedback { background: transparent; }
+body.is-ended #feedback .fb,
+body.is-title #feedback .fb {
+  background: #101116 !important;
+  border-color: rgba(246, 240, 226, .16) !important;
+  color: #f0e8d8 !important;
+}
+body.is-ended #feedback .fb * ,
+body.is-title #feedback .fb * { color: #cdc4b4 !important; }
+body.is-ended #feedback .fb__summary,
+body.is-title #feedback .fb__summary { color: #f0e8d8 !important; }
+body.is-ended #feedback .fb__note,
+body.is-title #feedback .fb__note { background: #16171c !important; border-color: rgba(246, 240, 226, .2) !important; }
