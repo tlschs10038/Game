@@ -1,7 +1,7 @@
 {
   "id": "/Game/possession/",
-  "name": "타인의 오늘",
-  "short_name": "타인의 오늘",
+  "name": "살아본 적 없는 오늘",
+  "short_name": "살아본 적 없는 오늘",
   "description": "매일 자정 새로운 시대와 신분으로 바뀌는 10턴 인터랙티브 스토리. 열 번의 선택이 한 사람의 하루를 만듭니다.",
   "lang": "ko-KR",
   "dir": "ltr",

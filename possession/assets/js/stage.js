@@ -28,9 +28,16 @@ const WEATHER_TINT = {
   petal: 'rgba(255,180,200,.85)',
 };
 
-/** 데스크톱 와이드 배경은 미리 구운 정적 WebP 를 쓴다(SVG 애니메이션이 60fps 를 잡아먹는다). */
+/**
+ * 데스크톱 와이드 배경은 미리 구운 정적 WebP 를 쓴다(SVG 애니메이션이 60fps 를 잡아먹는다).
+ *  · 시대 무대 배경(images/stage/*.webp, 9:16) → 16:9 전용 와이드 아트(stage-wide, 1600x900)
+ *  · 삽화(images/pool/*.svg) → 같은 그림의 16:9 래스터
+ */
 function wideWebp(p) {
-  return p && p.includes('images/pool/')
+  if (!p) return p;
+  const stage = String(p).match(/^images\/stage\/([a-z-]+)\.webp$/);
+  if (stage) return `images/stage/wide/stage-${stage[1]}.webp`;
+  return p.includes('images/pool/')
     ? p.replace('images/pool/', 'images/stage/wide/').replace(/\.svg$/, '.webp')
     : p;
 }
@@ -142,6 +149,7 @@ export class Stage {
   mountCharacter(el) {
     if (!el || el.dataset.mounted === '1') return;
     el.dataset.mounted = '1';
+    el.dataset.mood = 'calm';
     el.innerHTML = `
       <svg viewBox="0 0 300 260" fill="none" role="presentation" preserveAspectRatio="xMidYMax meet">
         <defs>
@@ -171,6 +179,27 @@ export class Stage {
           <path d="M104 76 C97 94 99 116 110 132 L122 120 C112 106 109 92 113 78 Z" fill="#07090c"/>
           <path d="M129 100 C137 114 163 114 171 100 C162 94 138 94 129 100 Z" fill="#04050a"/>
           <path d="M118 98 C131 110 169 110 182 98" stroke="#1b222b" stroke-width="2" fill="none" opacity=".9"/>
+
+          <!-- 표정 3단: 평온 · 위기 · 환희 (같은 실루엣 위에 빛으로만 그린다) -->
+          <g class="ch-face ch-face--calm">
+            <path d="M130 72 q7 -4 13 0" stroke="var(--ch-eye, #f0c07a)" stroke-width="2.6" stroke-linecap="round" opacity=".95"/>
+            <path d="M157 72 q7 -4 13 0" stroke="var(--ch-eye, #f0c07a)" stroke-width="2.6" stroke-linecap="round" opacity=".95"/>
+            <path d="M142 89 q8 2.5 16 0" stroke="var(--ch-eye, #f0c07a)" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
+          </g>
+          <g class="ch-face ch-face--tense">
+            <path d="M129 76 l15 -5" stroke="#ff9a6a" stroke-width="3" stroke-linecap="round"/>
+            <path d="M171 76 l-15 -5" stroke="#ff9a6a" stroke-width="3" stroke-linecap="round"/>
+            <path d="M142 91 q8 -3 16 0" stroke="#ff9a6a" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+            <path d="M112 58 q-6 12 -2 24" stroke="#ff7a52" stroke-width="2" opacity=".5"/>
+            <path d="M188 58 q6 12 2 24" stroke="#ff7a52" stroke-width="2" opacity=".5"/>
+          </g>
+          <g class="ch-face ch-face--joy">
+            <path d="M130 75 q6.5 -9 13 0" stroke="#ffe2a6" stroke-width="3" stroke-linecap="round"/>
+            <path d="M157 75 q6.5 -9 13 0" stroke="#ffe2a6" stroke-width="3" stroke-linecap="round"/>
+            <path d="M140 87 q10 9 20 0" stroke="#ffe2a6" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M150 30 q14 -14 28 -2" stroke="#ffe2a6" stroke-width="1.6" opacity=".45"/>
+            <path d="M150 30 q-14 -14 -28 -2" stroke="#ffe2a6" stroke-width="1.6" opacity=".45"/>
+          </g>
           <path d="M121 110 L150 154 L179 110" stroke="#2a2724" stroke-width="8" fill="none" stroke-linecap="round"/>
           <path d="M94 138 L208 254" stroke="#2c2519" stroke-width="9"/>
           <path d="M94 138 L208 254" stroke="var(--st-glow)" stroke-width="1.3" opacity=".45"/>
@@ -280,7 +309,8 @@ export class Stage {
   applyImg(animate = false) {
     const img = this.root.querySelector('#scene-img');
     if (!img) return;
-    let want = this.wide ? (this.wideSrc || this.portraitSrc) : (this.portraitSrc || this.wideSrc);
+    // 데스크톱도 그 시대의 16:9 아트를 쓴다 — 장면 삽화(정사각 톤)보다 무대가 깊고 덜 답답하다.
+    let want = this.wide ? wideWebp(this.portraitSrc || this.wideSrc) : (this.portraitSrc || this.wideSrc);
     if (this.wide && want && !this._wideFallback) want = wideWebp(want);
     if (img.dataset.fb !== '1') {
       img.dataset.fb = '1';
@@ -640,11 +670,28 @@ export class Stage {
     if (!el) return;
     el.classList.remove('is-react-gain', 'is-react-loss', 'is-react-hit');
     void el.offsetWidth;
-    if (kind === 'gain') el.classList.add('is-react-gain');
-    else if (kind === 'loss') el.classList.add('is-react-loss');
-    else if (kind === 'hit') el.classList.add('is-react-hit');
+    if (kind === 'gain') { el.classList.add('is-react-gain'); this.setMood('joy', 2200); }
+    else if (kind === 'loss') { el.classList.add('is-react-loss'); this.setMood('tense', 2000); }
+    else if (kind === 'hit') { el.classList.add('is-react-hit'); this.setMood('tense', 1400); }
     setTimeout(() => el.classList?.remove('is-react-gain', 'is-react-loss', 'is-react-hit'), 900);
   }
+
+  /**
+   * 표정·자세 3단 — calm(평온) · tense(위기/긴장) · joy(환희/성공).
+   * ms 를 주면 그 시간 뒤 calm 으로 돌아간다.
+   */
+  setMood(mood = 'calm', ms = 0) {
+    const el = this.charEl;
+    if (!el) return;
+    const next = ['calm', 'tense', 'joy'].includes(mood) ? mood : 'calm';
+    el.dataset.mood = next;
+    clearTimeout(this._moodTimer);
+    if (ms > 0 && next !== 'calm') {
+      this._moodTimer = setTimeout(() => { if (el.dataset.mood === next) el.dataset.mood = 'calm'; }, ms);
+    }
+  }
+
+  get mood() { return this.charEl?.dataset.mood || 'calm'; }
 
   /** 체력 25 이하 — 화면 가장자리가 심장박동처럼 붉어진다. */
   setCritical(on) {

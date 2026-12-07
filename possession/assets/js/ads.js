@@ -3,6 +3,7 @@
  * 승인 전에는 높이가 고정된 빈 자리만 그려 레이아웃이 흔들리지 않는다(CLS 0).
  */
 import { ADS } from './config.js';
+import { isEN } from './i18n.js';
 
 let scriptLoaded = false;
 
@@ -26,7 +27,7 @@ export function mountAds(root = document) {
       // 승인 전: 광고 자리임을 숨기지 않고, 클릭을 유도하지 않는다.
       const ph = document.createElement('div');
       ph.className = 'ad-ph';
-      ph.innerHTML = '<span>광고</span>';
+      ph.innerHTML = `<span>${isEN ? 'Advertisement' : '광고'}</span>`;
       el.appendChild(ph);
       el.classList.add('ad--off');
       return;

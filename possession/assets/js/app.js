@@ -32,19 +32,32 @@ import {
 import { markToday, readStreak, streakLine, nextTier } from './streak.js';
 import { Stage, weatherFor, stageBgFor, STAGE_BG } from './stage.js';
 import { Dialog, splitBeats } from './dialog.js';
+import {
+  t, pick, isEN, LANG, traitName, traitDesc, itemName, itemDesc, kindLabel, translateLabel,
+  streakLine as localStreakLine, enEpitaph, enLifeType, enNpc, EN_NPC_LINES, hintFor,
+  STREAK_EN, MILESTONE_EN,
+} from './i18n.js';
+import { bgm } from './bgm.js';
+import { flagOf, echoesFor, echoChoices, echoLines } from './foreshadow.js';
+import { challengeFor, challengePassed, readCleared, markCleared } from './challenge.js';
 
 const $ = (sel) => document.querySelector(sel);
-const STAT_LABEL = { health: '체력', wealth: '재산', luck: '운', reputation: '평판' };
+const STAT_LABEL = {
+  health: t('stat.health'), wealth: t('stat.wealth'), luck: t('stat.luck'), reputation: t('stat.reputation'),
+};
 const STAT_KEYS = ['health', 'wealth', 'luck', 'reputation'];
 const ACH_KEY = 'sb.achievements';
 const CODEX_KEY = 'sb.codex.v1';
 const MODE_KEY = 'sb.mode';
+const FAST_KEY = 'sb.fast';
 const ARCADE_KEY = 'da.daily.cleared';
 const ARCADE_CHARM = 5;
-const WILD_LABEL = '야생 모드';
-const ENDING_LABEL = { legendary: '전설 엔딩', normal: '현실 엔딩', bad: '몰락 엔딩', hidden: '히든 엔딩' };
+const WILD_LABEL = t('mode.wild');
+const ENDING_LABEL = {
+  legendary: t('ending.legendary'), normal: t('ending.normal'), bad: t('ending.bad'), hidden: t('ending.hidden'),
+};
 const ENDING_COLOR = { legendary: '#a4402c', normal: '#3f6b60', bad: '#5a554b', gameover: '#5a554b', hidden: '#8a6a24' };
-const TIER_LABEL = { great: '대성공', success: '성공', fail: '실패' };
+const TIER_LABEL = { great: t('tier.great'), success: t('tier.success'), fail: t('tier.fail') };
 
 const state = {
   game: null,
@@ -78,6 +91,11 @@ const state = {
   streak: null,
   stage: null,
   dialog: null,
+  flags: {},
+  echoes: [],
+  fast: false,
+  challenge: null,
+  challengeCleared: false,
 };
 
 /* --------------------------------- PWA ---------------------------------- */
@@ -94,16 +112,20 @@ boot();
 
 async function boot() {
   window.__sfx = sfx;
+  window.__bgm = bgm;
+  window.__i18n = { lang: LANG, isEN };
   registerServiceWorker();
   mountAds();
   mountFeedback($('#feedback'));
   wireSound();
+  paintBgm();
   wireStageChrome();
   wireNarration();
   wireCodex();
   state.wild = readMode();
   state.arcade = arcadeClearedToday();
   state.streak = readStreak(localStorage, kstDate());
+  state.fast = readFast();
 
   const params = new URLSearchParams(location.search);
   const wanted = params.get('date');
@@ -129,8 +151,15 @@ async function boot() {
   }
 
   try {
-    const index = await fetch('data/index.json', { cache: 'no-cache' }).then((r) => {
-      if (!r.ok) throw new Error(r.status);
+    const indexFile = isEN ? 'data/index.en.json' : 'data/index.json';
+    const index = await fetch(indexFile, { cache: 'no-cache' }).then(async (r) => {
+      if (!r.ok) {
+        if (!isEN) throw new Error(r.status);
+        return fetch('data/index.json', { cache: 'no-cache' }).then((x) => {
+          if (!x.ok) throw new Error(x.status);
+          return x.json();
+        });
+      }
       return r.json();
     });
     state.index = index;
@@ -144,14 +173,29 @@ async function boot() {
 }
 
 async function loadGame(entry, index) {
-  const [game, manifest] = await Promise.all([
-    fetch(entry.path, { cache: 'no-cache' }).then((r) => r.json()),
-    fetch('data/image-manifest.json', { cache: 'force-cache' }).then((r) => r.json()),
-  ]);
+  let game;
+  try {
+    game = await fetch(entry.path, { cache: 'no-cache' }).then((r) => {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    });
+  } catch (e) {
+    if (!isEN) throw e;
+    // 영어판이 아직 없는 날짜 — 한국어 원문으로 플레이하고 화면에 안내한다.
+    const ko = entry.path.replace(/\.en\.json$/, '.json');
+    game = await fetch(ko, { cache: 'no-cache' }).then((r) => {
+      if (!r.ok) throw e;
+      return r.json();
+    });
+    state.enFallback = true;
+  }
+  const manifest = await fetch('data/image-manifest.json', { cache: 'force-cache' }).then((r) => r.json());
   state.game = game;
   state.date = entry.date;
   state.images = assignImages(game.game_data, manifest);
   state.startStats = { ...game.game_data.starting_stats };
+  state.challenge = challengeFor(entry.date);
+  state.challengeCleared = !!readCleared(localStorage, entry.date);
   document.body.dataset.ready = '1';
   applySeo(game, entry, index);
   renderStart();
@@ -164,26 +208,28 @@ function showBootError(e, wanted) {
   const box = document.createElement('section');
   box.className = 'screen is-on';
   box.innerHTML = wanted
-    ? `<h1 class="era__title">그 날짜의 게임이 없습니다</h1>
-       <p class="intro">${escapeHtml(wanted)} 은(는) 아카이브에 없습니다.</p>
-       <p><a class="btn btn--primary" href="./">오늘의 게임으로</a>
-          <a class="btn btn--ghost" href="archive.html">지난 인생 보기</a></p>`
-    : `<h1 class="era__title">게임을 불러오지 못했습니다</h1>
-       <p class="intro">잠시 뒤 다시 열어 주세요. 계속되면 ${escapeHtml(SITE.email)} 로 알려 주세요.</p>
-       <p><a class="btn btn--primary" href="./">다시 열기</a></p>`;
+    ? `<h1 class="era__title">${t('boot.notFoundTitle')}</h1>
+       <p class="intro">${t('boot.notFoundBody', { date: escapeHtml(wanted) })}</p>
+       <p><a class="btn btn--primary" href="./">${t('boot.today')}</a>
+          <a class="btn btn--ghost" href="archive.html">${t('boot.archive')}</a></p>`
+    : `<h1 class="era__title">${t('boot.failTitle')}</h1>
+       <p class="intro">${t('boot.failBody', { email: escapeHtml(SITE.email) })}</p>
+       <p><a class="btn btn--primary" href="./">${t('boot.retry')}</a></p>`;
   main.insertBefore(box, main.firstChild);
   console.error(e);
 }
 
 function applySeo(game, entry, index) {
   const s = game.seo_meta;
-  document.title = `${s.page_title} | ${SITE.name}`;
+  document.title = `${s.page_title} | ${t('site.name')}`;
   setMeta('name', 'description', s.meta_description);
   setMeta('property', 'og:title', s.og_title);
   setMeta('property', 'og:description', s.og_description);
   setMeta('property', 'og:url', s.canonical);
+  setMeta('property', 'og:locale', isEN ? 'en_US' : 'ko_KR');
   setMeta('name', 'twitter:title', s.og_title);
   setMeta('name', 'twitter:description', s.og_description);
+  setMeta('name', 'twitter:image', 'https://tlschs10038.github.io/Game/possession/images/og-card.png');
   const canon = document.querySelector('link[rel="canonical"]');
   if (canon) canon.href = s.canonical;
   const dateLabel = $('#date-label');
@@ -191,7 +237,7 @@ function applySeo(game, entry, index) {
   const badge = $('#mode-badge');
   if (badge) {
     const isPast = state.mode === 'past';
-    badge.textContent = isPast ? '지난 인생' : '오늘의 시대';
+    badge.textContent = isPast ? t('mode.past') : t('mode.today');
     badge.hidden = false;
   }
 }
@@ -221,7 +267,7 @@ function renderStart() {
   $('#era-title').textContent = g.era_title;
   $('#era-hook').textContent = g.era_hook;
   $('#era-intro').textContent = g.era_intro;
-  $('#start-kicker').textContent = state.mode === 'past' ? '지난 인생' : '오늘의 시대';
+  $('#start-kicker').textContent = state.mode === 'past' ? t('mode.past') : t('mode.today');
 
   if (!state.destiny.traits.length) {
     state.destiny.traits = state.forcedTraits?.length
@@ -233,7 +279,7 @@ function renderStart() {
   const unlocked = countAchievements();
   const note = $('#ach-note');
   if (note) {
-    note.textContent = unlocked ? `해금한 히든 업적 ${unlocked}개` : '';
+    note.textContent = unlocked ? t('start.achNote', { n: unlocked }) : '';
     note.hidden = !unlocked;
   }
   paintCodexNote();
@@ -242,6 +288,9 @@ function renderStart() {
   paintArcadeNote();
   paintHeirloomNote();
   paintStreakNote();
+  paintChallenge();
+  paintFast();
+  paintLangNote();
 
   const reroll = $('#btn-reroll');
   if (reroll) reroll.onclick = () => {
@@ -252,6 +301,8 @@ function renderStart() {
   };
   const startBtn = $('#btn-start');
   startBtn.onclick = startGame;
+  const fastBtn = $('#btn-fast');
+  if (fastBtn) fastBtn.onclick = toggleFast;
 }
 
 /** 시작 수치 + 아케이드 부적(시작 운 +5) + 연속 플레이 부적(3일부터 +3). 화면과 실제 시작값이 같은 함수를 쓴다. */
@@ -266,13 +317,13 @@ function renderTraits(animate = false) {
   const adj = startStatsWithCharm(g);
   const wrapEl = $('#start-traits');
 
-  wrapEl.innerHTML = state.destiny.traits.map((t) => {
-    const rarity = traitRarity(t);
-    return `<article class="trait trait--${t.rarity}" data-trait="${escapeHtml(t.id)}">
-      <p class="trait__rarity"><span class="trait__badge">${rarity.label}</span><span class="trait__odds">${formatOdds(t)}</span></p>
-      <h3 class="trait__name">${escapeHtml(t.name)}</h3>
-      <p class="trait__desc">${escapeHtml(t.desc || '')}</p>
-      <p class="trait__effect">${escapeHtml(effectText(t))}</p>
+  wrapEl.innerHTML = state.destiny.traits.map((tr) => {
+    const rarity = traitRarity(tr);
+    return `<article class="trait trait--${tr.rarity}" data-trait="${escapeHtml(tr.id)}">
+      <p class="trait__rarity"><span class="trait__badge">${t(`rarity.${rarity.key}`)}</span><span class="trait__odds">${formatOdds(tr)}</span></p>
+      <h3 class="trait__name">${escapeHtml(traitName(tr))}</h3>
+      <p class="trait__desc">${escapeHtml(traitDesc(tr))}</p>
+      <p class="trait__effect">${escapeHtml(effectText(tr))}</p>
     </article>`;
   }).join('');
 
@@ -293,17 +344,17 @@ function renderTraits(animate = false) {
 
   const line = $('#trait-line');
   if (line) {
-    line.innerHTML = '초기 운명 · ' + state.destiny.traits.map((t) => {
-      const r = traitRarity(t);
-      return `<b>${escapeHtml(t.name)}</b><span class="trait-line__rarity trait-line__rarity--${t.rarity}">${r.label}</span>`;
+    line.innerHTML = `${t('start.traitLine')} · ` + state.destiny.traits.map((tr) => {
+      const r = traitRarity(tr);
+      return `<b>${escapeHtml(traitName(tr))}</b><span class="trait-line__rarity trait-line__rarity--${tr.rarity}">${t(`rarity.${r.key}`)}</span>`;
     }).join(' ');
   }
 
   const note = $('#reroll-note');
   if (note) {
     note.textContent = state.destiny.rerolls
-      ? `${state.destiny.rerolls}번 다시 뽑았습니다 · 횟수 제한 없음`
-      : '마음에 들지 않으면 몇 번이든 다시 뽑으세요.';
+      ? t('start.rerollCount', { n: state.destiny.rerolls })
+      : t('start.rerollNote');
   }
 }
 
@@ -317,24 +368,24 @@ function signed(n) {
   return `${n > 0 ? '+' : ''}${n}`;
 }
 
-function effectText(t) {
+function effectText(tr) {
   const bits = [];
   for (const k of STAT_KEYS) {
-    const v = t.stat?.[k];
-    if (v) bits.push(`시작 ${STAT_LABEL[k]} ${signed(v)}`);
+    const v = tr.stat?.[k];
+    if (v) bits.push(isEN ? `${STAT_LABEL[k]} ${signed(v)} at start` : `시작 ${STAT_LABEL[k]} ${signed(v)}`);
   }
   for (const k of STAT_KEYS) {
-    const v = t.guard?.[k];
-    if (v) bits.push(`${STAT_LABEL[k]} 손실 -${v}`);
+    const v = tr.guard?.[k];
+    if (v) bits.push(isEN ? `${STAT_LABEL[k]} loss -${v}` : `${STAT_LABEL[k]} 손실 -${v}`);
   }
-  if (t.roll) bits.push(`판정 성공 +${t.roll}%`);
-  if (t.great) bits.push(`대성공 구간 +${t.great}%`);
-  if (t.items) bits.push(`인연 ${t.items}명과 시작`);
+  if (tr.roll) bits.push(isEN ? `success +${tr.roll}%` : `판정 성공 +${tr.roll}%`);
+  if (tr.great) bits.push(isEN ? `critical range +${tr.great}%` : `대성공 구간 +${tr.great}%`);
+  if (tr.items) bits.push(isEN ? `starts with ${tr.items} bond` : `인연 ${tr.items}명과 시작`);
   for (const k of STAT_KEYS) {
-    const v = t.mid?.[k];
-    if (v) bits.push(`5턴에 ${STAT_LABEL[k]} ${signed(v)}`);
+    const v = tr.mid?.[k];
+    if (v) bits.push(isEN ? `${STAT_LABEL[k]} ${signed(v)} at turn 5` : `5턴에 ${STAT_LABEL[k]} ${signed(v)}`);
   }
-  return bits.join(' · ') || '수치 변화 없음';
+  return bits.join(' · ') || (isEN ? 'No stat change' : '수치 변화 없음');
 }
 
 function startGame() {
@@ -374,8 +425,11 @@ function startGame() {
   document.body.classList.add('is-playing');
 
   ensureStage();
+  state.dialog?.setSpeed(state.fast ? 4 : 1);
   buildStatRows();
   buildTicks();
+  bgm.start(g.visual_era);
+  paintChallengeHud();
   renderTurn(1);
 }
 
@@ -488,9 +542,12 @@ function renderTurn(turn) {
   const bgKey = stageBgFor(g);
   state.stage.setBackdrop(STAGE_BG[bgKey], g.era_title);
   state.stage.setScene({ src: img?.path, turn, issue: ev.is_issue_event, alt: img?.alt || '' });
+  state.stage.setMood('calm');
   const weather = weatherFor(g.visual_era, ev.situation, monthOf(state.date));
   state.stage.setWeather(weather);
   sfx.ambient(weather === 'rain' ? 'rain' : weather === 'snow' ? 'snow' : weather === 'mist' || weather === 'dust' ? 'wind' : 'none');
+  bgm.start(g.visual_era);
+  paintChallengeHud();
 
   $('#situation').textContent = ev.situation;
 
@@ -521,11 +578,27 @@ function renderTurn(turn) {
   renderDestinyBar();
   paintRiskBadge();
 
-  const beats = splitBeats(ev.situation).map((text) => ({ tag: '내레이션', kind: 'narration', text }));
+  const beats = splitBeats(ev.situation).map((text) => ({ tag: t('play.narration'), kind: 'narration', text }));
+  const echoes = echoesFor(ev, state.flags);
+  for (const e of echoes) {
+    if (e.line) beats.push({ tag: t('play.echoTag'), kind: 'echo', text: e.line });
+  }
+  if (echoes.length) {
+    sfx.unlockChime();
+    toast(t('play.echoToast'), { type: 'trophy', icon: '🦋', title: t('play.echoToastTitle') });
+  }
   state.dialog.play(beats, { auto: false, onDone: () => openChoices(ev) });
 
   narration.speak(ev.situation);
   sfx.page();
+}
+
+/** 이 턴의 선택지 목록 — 데이터 선택지 + 회수된 복선이 여는 선택지. 한 턴 안에서는 고정. */
+function choicesOf(ev) {
+  if (state.choiceTurn === state.turn && state.choiceList) return state.choiceList;
+  state.choiceTurn = state.turn;
+  state.choiceList = [...ev.choices, ...echoChoices(ev, state.flags)];
+  return state.choiceList;
 }
 
 /** 대화가 끝나면 선택지를 무대 위로 슬라이드업. */
@@ -533,7 +606,9 @@ function openChoices(ev) {
   const ctx = checkContext();
   const box = $('#choices');
   box.innerHTML = '';
-  ev.choices.forEach((ch, i) => {
+  const list = choicesOf(ev);
+  let sawRisk = false;
+  list.forEach((ch, i) => {
     const req = choiceRequirement(ch, ctx);
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -543,43 +618,52 @@ function openChoices(ev) {
     btn.dataset.index = String(i);
     btn.innerHTML = `<span class="choice__key">${String.fromCharCode(65 + i)}</span><span class="choice__label"></span>`;
     btn.querySelector('.choice__label').textContent = ch.label;
+    if (ch.echo) {
+      const tag = document.createElement('span');
+      tag.className = 'choice__echo';
+      tag.textContent = `🦋 ${pick('복선', 'Echo')} — ${escapeHtml(ch.echoLabel || '')}`;
+      btn.appendChild(tag);
+      btn.classList.add('choice--echo');
+    }
 
     if (req.gated) {
       const lock = document.createElement('span');
       lock.className = 'choice__lock';
-      lock.textContent = req.open ? `✨ 자물쇠 열림 — ${req.label}` : `🔒 [${req.label}] 필요`;
+      lock.textContent = req.open ? t('play.lockOpen', { label: translateLabel(req.label) }) : t('play.lockNeed', { label: translateLabel(req.label) });
       btn.appendChild(lock);
       btn.setAttribute('data-lock', req.label);
       if (!req.open) {
         btn.disabled = true;
         btn.setAttribute('aria-disabled', 'true');
-        btn.setAttribute('aria-label', `${ch.label} — 잠김, ${req.label} 필요`);
-        btn.title = `${req.summary} 조건이면 열립니다`;
+        btn.setAttribute('aria-label', t('play.lockAria', { label: ch.label, need: translateLabel(req.label) }));
+        btn.title = t('play.lockCond', { summary: translateLabel(req.summary) });
       } else {
         sfx.unlockChime();
-        toast('자물쇠가 열렸습니다', { type: 'trophy', icon: '✨', title: `${req.label} — 해금` });
+        toast(t('play.lockToast'), { type: 'trophy', icon: '✨', title: t('play.lockToastTitle', { label: translateLabel(req.label) }) });
       }
     }
 
     const chance = successChance(ch, ctx);
     if (chance) {
+      sawRisk = true;
       const parts = chance.parts.slice(0, 3)
         .map((p) => `${escapeHtml(p.label)} ${signed(p.value)}%`)
         .join(' · ');
       const odds = document.createElement('span');
       odds.className = 'choice__odds';
-      odds.innerHTML = `<b>성공 ${chance.p}%</b>${parts ? `<i>${parts}</i>` : ''}`;
+      odds.innerHTML = `<b>${t('play.success', { p: chance.p })}</b>${parts ? `<i>${parts}</i>` : ''}`;
       btn.appendChild(odds);
       btn.classList.add('choice--risk');
-      if (!req.gated || req.open) btn.setAttribute('aria-label', `${ch.label} — 성공 확률 ${chance.p}%`);
+      if (!req.gated || req.open) btn.setAttribute('aria-label', t('play.chanceAria', { label: ch.label, p: chance.p }));
     }
     btn.addEventListener('pointerenter', () => { if (!btn.disabled) sfx.hover(); });
     if (!req.gated || req.open) btn.addEventListener('click', () => choose(i));
     box.appendChild(btn);
   });
+  if (sawRisk) state.stage?.setMood('tense');
   box.classList.add('is-open');
   box.setAttribute('aria-hidden', 'false');
-  box.style.setProperty('--count', String(ev.choices.length));
+  box.style.setProperty('--count', String(list.length));
   state.busy = false;
   const first = box.querySelector('.choice:not([disabled])');
   // 데스크톱에서만 첫 선택지에 키보드 포커스(모바일은 선택 상태처럼 보이지 않게).
@@ -589,11 +673,11 @@ function openChoices(ev) {
 function renderDestinyBar() {
   const bar = $('#destiny-bar');
   if (!bar) return;
-  const traits = state.destiny.traits.map((t) => {
-    const r = traitRarity(t);
-    return `<span class="pill pill--trait" data-rarity="${t.rarity}" title="${escapeHtml(r.label)} · ${escapeHtml(effectText(t))}">${escapeHtml(t.name)}</span>`;
+  const traits = state.destiny.traits.map((tr) => {
+    const r = traitRarity(tr);
+    return `<span class="pill pill--trait" data-rarity="${tr.rarity}" title="${escapeHtml(t(`rarity.${r.key}`))} · ${escapeHtml(effectText(tr))}">${escapeHtml(traitName(tr))}</span>`;
   });
-  const items = state.destiny.items.map((it) => `<span class="pill pill--item" title="${escapeHtml(it.desc || '')}">${it.heirloom ? '✨ 계승 · ' : (it.kind === '인연' ? '인연 · ' : '소지품 · ')}${escapeHtml(it.name)}</span>`);
+  const items = state.destiny.items.map((it) => `<span class="pill pill--item" title="${escapeHtml(itemDesc(it))}">${it.heirloom ? `✨ ${pick('계승', 'heirloom')} · ` : `${kindLabel(it.kind)} · `}${escapeHtml(itemName(it))}</span>`);
   bar.innerHTML = [...traits, ...items].join('');
   bar.dataset.count = String(state.destiny.items.length);
 }
@@ -629,7 +713,7 @@ function paintRiskBadge() {
   const risks = overflowRisks(state.stats || {});
   el.hidden = !risks.length;
   if (!risks.length) { el.textContent = ''; return; }
-  el.textContent = risks.map((r) => `⚠ ${STAT_LABEL[r.key]} ${r.value} — ${r.short}`).join(' · ');
+  el.textContent = risks.map((r) => t('play.riskBadge', { stat: STAT_LABEL[r.key], value: r.value, short: translateLabel(r.short) })).join(' · ');
 }
 
 /** 돌발 리스크 결과를 결과 문장 아래에 한 줄로 붙인다. */
@@ -640,8 +724,8 @@ function paintOverflowNote(fired = []) {
   const chips = fired.map((f) => STAT_KEYS.filter((k) => f.change[k])
     .map((k) => `<span class="chip chip--down">${signed(f.change[k])} ${STAT_LABEL[k]}</span>`).join('')).join('');
   el.hidden = false;
-  el.innerHTML = `<b>💥 ${fired[0].label} — 표적이 되었습니다</b><span>${escapeHtml(fired[0].line)}</span><div class="deltas">${chips}</div>`;
-  toast(`${fired[0].label} — 돌발 패널티`);
+  el.innerHTML = `<b>${t('play.riskTitle', { label: translateLabel(fired[0].label) })}</b><span>${escapeHtml(fired[0].line)}</span><div class="deltas">${chips}</div>`;
+  toast(t('play.riskToast', { label: translateLabel(fired[0].label) }));
   sfx.lose();
 }
 
@@ -651,7 +735,7 @@ async function choose(index) {
   if (state.busy) return;
 
   const ev = state.game.game_data.events[state.turn - 1];
-  const ch = ev.choices[index];
+  const ch = choicesOf(ev)[index];
   if (!ch) return;
   const ctx = checkContext();
   // 화면이 잠가 둔 선택지는 규칙으로도 한 번 더 막는다.
@@ -693,7 +777,7 @@ async function choose(index) {
     if (resolved.tier === 'great') state.stage?.flash('gold', 560);
     else if (resolved.tier === 'fail') { state.stage?.flash('red', 480); state.stage?.shake(1.7); }
     else state.stage?.flash('white', 240);
-    await wait(resolved.tier === 'fail' ? 900 : 760);
+    await wait((resolved.tier === 'fail' ? 900 : 760) / (state.fast ? 3 : 1));
     rbox.hidden = true;
     rbox.classList.remove('is-rolling');
   } else {
@@ -703,8 +787,13 @@ async function choose(index) {
 
   state.stats = applyChange(state.stats, resolved.change);
   for (const t of ch.tags || []) state.tags[t] = (state.tags[t] || 0) + 1;
+  const flag = flagOf(ch);
+  if (flag) state.flags[flag] = true;
+  if (ch.echo) state.echoes.push({ turn: state.turn, flag: ch.echo, label: ch.echoLabel || '' });
   state.path.push(ch.id || `${state.turn}${String.fromCharCode(65 + index)}`);
   state.dead = isDead(state.stats);
+  if (resolved.tier === 'great') state.stage?.setMood('joy', 2800);
+  else if (resolved.tier === 'fail') state.stage?.setMood('tense', 2600);
 
   const got = acquireItemFor(ch, { era: state.game.game_data.visual_era, owned: state.destiny.items });
   if (got) state.destiny.items.push(got);
@@ -741,7 +830,7 @@ async function choose(index) {
   paintOverflowNote(overflow);
 
   // 결과도 1~2줄씩 — 자동으로 넘어가되 탭하면 더 빠르다.
-  const beats = splitBeats(resolved.text).map((text) => ({ tag: '결과', kind: 'result', text }));
+  const beats = splitBeats(resolved.text).map((text) => ({ tag: t('play.result'), kind: 'result', text }));
   state.dialog.play(beats, { auto: true, onDone: () => revealOutcome(prev, got, overflow) });
 }
 
@@ -756,9 +845,9 @@ function revealOutcome(prev, got, overflow) {
   if (got) {
     const note = $('#item-note');
     note.hidden = false;
-    note.innerHTML = `<span class="pill pill--item">${got.kind === '인연' ? '인연' : '소지품'} · ${escapeHtml(got.name)}</span><span>을(를) 얻었습니다</span>`;
-    toast(`${got.kind === '인연' ? '인연' : '소지품'} 획득 — ${got.name}`, {
-      type: 'trophy', icon: got.kind === '인연' ? '🤝' : '🎒', title: '쥔 것이 늘었습니다',
+    note.innerHTML = `<span class="pill pill--item">${kindLabel(got.kind)} · ${escapeHtml(itemName(got))}</span><span>${pick('을(를) 얻었습니다', ' gained')}</span>`;
+    toast(t('play.itemToast', { kind: kindLabel(got.kind), name: itemName(got) }), {
+      type: 'trophy', icon: got.kind === '인연' ? '🤝' : '🎒', title: t('play.itemToastTitle'),
     });
   }
 
@@ -767,11 +856,11 @@ function revealOutcome(prev, got, overflow) {
   if (big.length) {
     const text = big.map((k) => `${STAT_LABEL[k]} ${signed(state.stats[k] - prev[k])}`).join(' · ');
     const gain = big.some((k) => state.stats[k] > prev[k]);
-    toast(text, { type: gain ? 'gain' : 'loss', icon: gain ? '▲' : '▼', title: gain ? '형세가 기울었습니다' : '대가를 치렀습니다' });
+    toast(text, { type: gain ? 'gain' : 'loss', icon: gain ? '▲' : '▼', title: gain ? t('play.bigUp') : t('play.bigDown') });
   }
 
   const next = $('#btn-next');
-  next.textContent = state.dead || state.turn === 10 ? '결과 보기' : '다음';
+  next.textContent = state.dead || state.turn === 10 ? t('play.resultView') : t('play.next');
   next.disabled = false;
   next.onclick = () => advance();
   next.focus({ preventScroll: true });
@@ -789,7 +878,7 @@ function animateDice(roll, chance) {
   void box.offsetWidth;
   box.classList.add('is-rolling');
   $('#roll-tier').textContent = '';
-  $('#roll-of').textContent = `${chance.p} 이하 성공 · 대성공 ${chance.greatAt} 이하`;
+  $('#roll-of').textContent = t('play.rollOf', { p: chance.p, great: chance.greatAt });
   const arc = $('#roll-arc');
   if (arc) arc.style.strokeDashoffset = '100';
   sfx.diceStart();
@@ -805,7 +894,7 @@ function animateDice(roll, chance) {
     };
     if (reduce) { land(); return; }
     const start = performance.now();
-    const total = 1150;
+    const total = state.fast ? 360 : 1150;
     let lastTick = 0;
     const tick = (now) => {
       if (done) return;
@@ -834,16 +923,16 @@ function animateDice(roll, chance) {
 function synergyFor(choice, ctx = {}) {
   const bits = [];
   const tags = choice?.tags || [];
-  const item = (ctx.items || []).find((it) => (it.tags || []).some((t) => tags.includes(t)));
-  if (item) bits.push(`『${item.name}』이(가) 이 판단을 거들었습니다.`);
-  const rollTraits = (ctx.traits || []).filter((t) => t.roll);
+  const item = (ctx.items || []).find((it) => (it.tags || []).some((tg) => tags.includes(tg)));
+  if (item) bits.push(t('play.synergyItem', { name: itemName(item) }));
+  const rollTraits = (ctx.traits || []).filter((tr) => tr.roll);
   if (rollTraits.length) {
-    const sum = rollTraits.reduce((n, t) => n + t.roll, 0);
-    bits.push(`『${rollTraits.map((t) => t.name).join(' · ')}』 덕에 성공 확률 +${sum}%p.`);
+    const sum = rollTraits.reduce((n, tr) => n + tr.roll, 0);
+    bits.push(t('play.synergyRoll', { name: rollTraits.map((tr) => traitName(tr)).join(' · '), sum }));
   }
-  const guarded = (ctx.traits || []).filter((t) => t.guard && Object.keys(t.guard).length);
+  const guarded = (ctx.traits || []).filter((tr) => tr.guard && Object.keys(tr.guard).length);
   if (!item && guarded.length && (choice?.stat_change?.health || 0) < 0) {
-    bits.push(`『${guarded[0].name}』이(가) 잃는 기력을 붙잡았습니다.`);
+    bits.push(t('play.synergyGuard', { name: traitName(guarded[0]) }));
   }
   return bits.length ? bits.join(' ') : null;
 }
@@ -870,6 +959,17 @@ function advance() {
 }
 
 /* ----------------------------- 길에서 만난 사람 ---------------------------- */
+/** 영어판은 영어 NPC 풀에서, 한국어판은 시대별 NPC 풀에서 고른다. */
+function rollNpcFor(g) {
+  return isEN ? enNpc(`${state.date}:${state.turn}:npc`) : rollNpc(g.visual_era, state.rng);
+}
+
+function npcEpilogueFor(action) {
+  if (!action) return null;
+  if (!isEN) return npcEpilogue(state.npc.data, action);
+  return [npcLine(action), 'That day was never written in a ledger, but people remembered it.'];
+}
+
 function showNpc() {
   const npc = state.npc.data;
   if (!npc) { renderTurn(state.turn + 1); return; }
@@ -885,7 +985,7 @@ function showNpc() {
   screen.hidden = false;
   hideToast();
   sfx.page();
-  $('#npc-turn').textContent = `${state.turn}턴 뒤`;
+  $('#npc-turn').textContent = t('npc.after', { n: state.turn });
   $('#npc-name').textContent = npc.name;
   $('#npc-role').textContent = npc.role;
   $('#npc-situation').textContent = npc.situation;
@@ -901,11 +1001,11 @@ function showNpc() {
     btn.dataset.npc = ch.key;
     btn.dataset.index = String(i);
     btn.innerHTML = `<span class="choice__key">${String.fromCharCode(65 + i)}</span><span class="choice__label"></span>`;
-    btn.querySelector('.choice__label').textContent = ch.label;
+    btn.querySelector('.choice__label').textContent = isEN ? NPC_CHOICE_EN[ch.key] : ch.label;
     btn.addEventListener('click', () => pickNpc(ch.key, i));
     box.appendChild(btn);
   });
-  narration.speak(`길에서 ${npc.name}을(를) 만났습니다. ${npc.situation}`);
+  narration.speak(t('npc.meet', { name: npc.name, situation: npc.situation }));
   screen.classList.remove('is-enter');
   void screen.offsetWidth;
   screen.classList.add('is-enter');
@@ -917,6 +1017,8 @@ const NPC_ACTION_LINE = {
   trade: '거래로 정리했습니다. 숫자는 남고 마음은 남지 않았습니다.',
   ignore: '모른 척 지나갔습니다. 뒤에서 바람이 불었습니다.',
 };
+const NPC_CHOICE_EN = { help: 'Offer a hand', trade: 'Make it a trade', ignore: 'Walk past' };
+const npcLine = (action) => (isEN ? EN_NPC_LINES[action] || '' : NPC_ACTION_LINE[action] || '');
 
 function pickNpc(action, index) {
   const npc = state.npc.data;
@@ -931,16 +1033,16 @@ function pickNpc(action, index) {
   });
   const out = $('#npc-outcome');
   out.hidden = false;
-  $('#npc-outcome-text').textContent = NPC_ACTION_LINE[action] || '';
+  $('#npc-outcome-text').textContent = npcLine(action);
   $('#npc-deltas').innerHTML = STAT_KEYS.filter((k) => state.stats[k] !== prev[k]).map((k) => {
     const d = state.stats[k] - prev[k];
     return `<span class="chip ${d > 0 ? 'chip--up' : 'chip--down'}">${signed(d)} ${STAT_LABEL[k]}</span>`;
   }).join('');
   playDeltaSound(prev, state.stats);
-  narration.speak(`${npc.name}. ${NPC_ACTION_LINE[action] || ''}`);
+  narration.speak(`${npc.name}. ${npcLine(action)}`);
   const next = $('#btn-npc-next');
   next.disabled = false;
-  next.textContent = state.dead ? '결과 보기' : '계속';
+  next.textContent = state.dead ? t('play.resultView') : t('play.continue');
   next.onclick = () => {
     sfx.tap();
     $('#screen-npc').hidden = true;
@@ -981,24 +1083,25 @@ function showMid() {
       const d = state.stats[k] - state.startStats[k];
       return `<span class="chip ${d > 0 ? 'chip--up' : 'chip--down'}">${signed(d)} ${STAT_LABEL[k]}</span>`;
     }).join('')
-    : '<span class="chip">변화 없음</span>';
+    : `<span class="chip">${t('mid.noChange')}</span>`;
 
   const destiny = [
-    ...state.destiny.traits.map((t) => `<span class="pill pill--trait" data-rarity="${t.rarity}">${escapeHtml(t.name)}</span>`),
-    ...state.destiny.items.map((it) => `<span class="pill pill--item">${it.heirloom ? '✨ 계승 · ' : (it.kind === '인연' ? '인연 · ' : '소지품 · ')}${escapeHtml(it.name)}</span>`),
+    ...state.destiny.traits.map((tr) => `<span class="pill pill--trait" data-rarity="${tr.rarity}">${escapeHtml(traitName(tr))}</span>`),
+    ...state.destiny.items.map((it) => `<span class="pill pill--item">${it.heirloom ? `✨ ${pick('계승', 'heirloom')} · ` : `${kindLabel(it.kind)} · `}${escapeHtml(itemName(it))}</span>`),
   ].join('');
 
   $('#mid-body').innerHTML = `
-    <p class="eyebrow">5턴 결산</p>
-    <h2 class="mid__title">절반을 지났습니다</h2>
-    <p class="mid__line">${escapeHtml(g.era_title)}에서 다섯 번의 선택.</p>
+    <p class="eyebrow">${t('mid.eyebrow')}</p>
+    <h2 class="mid__title">${t('mid.title')}</h2>
+    <p class="mid__line">${escapeHtml(t('mid.line', { era: g.era_title }))}</p>
     <div class="deltas">${summary}</div>
-    ${midGain.length ? `<p class="mid__trait">늦게 피는 힘이 붙었습니다 — ${midGain.map((k) => `${STAT_LABEL[k]} ${signed(state.stats[k] - before[k])}`).join(' · ')}</p>` : ''}
-    ${destiny ? `<p class="mid__label">지금까지 쥔 것</p><div class="destiny-bar destiny-bar--mid">${destiny}</div>` : ''}
-    <p class="mid__hint">${state.stats.health <= 20 ? '체력이 얇습니다. 남은 다섯 턴은 몸을 먼저 보세요.' : state.stats.wealth <= 15 ? '재산이 바닥에 가깝습니다. 큰 지출은 피하는 편이 낫습니다.' : '아직 버틸 만합니다. 무엇을 남길지가 남았습니다.'}</p>
+    ${midGain.length ? `<p class="mid__trait">${t('mid.trait', { list: midGain.map((k) => `${STAT_LABEL[k]} ${signed(state.stats[k] - before[k])}`).join(' · ') })}</p>` : ''}
+    ${destiny ? `<p class="mid__label">${t('mid.held')}</p><div class="destiny-bar destiny-bar--mid">${destiny}</div>` : ''}
+    <p class="mid__hint">${state.stats.health <= 20 ? t('mid.hintHealth') : state.stats.wealth <= 15 ? t('mid.hintWealth') : t('mid.hintOk')}</p>
   `;
 
   mountAds(screen);
+  $('#btn-mid-next').textContent = t('mid.next');
   $('#btn-mid-next').onclick = () => {
     sfx.tap();
     screen.hidden = true;
@@ -1055,21 +1158,38 @@ function finish(kind) {
     ? afterCodex.milestone
     : null;
 
-  const epitaph = epitaphFor({
+  const epitaph = isEN
+    ? enEpitaph(survived ? endingKey : 'gameover', `${state.date}:${state.turn}`)
+    : epitaphFor({
+      stats: state.stats,
+      tags: state.tags,
+      traits: state.destiny.traits,
+      items: state.destiny.items,
+      endingKey: survived ? endingKey : 'gameover',
+      date: state.date,
+    });
+  const lifeType = isEN
+    ? enLifeType(`${state.date}:${state.path.join('')}`)
+    : lifeTypeFor({
+      stats: state.stats,
+      tags: state.tags,
+      traits: state.destiny.traits,
+      items: state.destiny.items,
+    });
+  const epilogue = state.npc?.data && state.npc.action ? npcEpilogueFor(state.npc.action) : null;
+
+  // 오늘의 챌린지 — 10턴을 끝낸 판에서만 달성된다.
+  const runInfo = {
+    survived,
     stats: state.stats,
-    tags: state.tags,
-    traits: state.destiny.traits,
-    items: state.destiny.items,
-    endingKey: survived ? endingKey : 'gameover',
-    date: state.date,
-  });
-  const lifeType = lifeTypeFor({
-    stats: state.stats,
-    tags: state.tags,
-    traits: state.destiny.traits,
-    items: state.destiny.items,
-  });
-  const epilogue = state.npc?.data && state.npc.action ? npcEpilogue(state.npc.data, state.npc.action) : null;
+    wild: state.wild,
+    items: state.destiny.items.length,
+    endingKey: survived ? endingKey : 'bad',
+    echoes: state.echoes.length,
+  };
+  state.challengePassed = challengePassed(state.challenge, runInfo);
+  if (state.challengePassed) markCleared(localStorage, state.date, state.challenge.id);
+  markPlayed();
 
   // 이번 생에 들고 온 계승 유물은 여기서 소모된다. 고르면 다음 생에 다시 이어진다.
   if (state.inheritedId) {
@@ -1097,16 +1217,17 @@ function finish(kind) {
   state.stage?.stopLoop();
   state.dialog?.reset();
   sfx.stopAmbience();
+  bgm.stop();
   const end = $('#screen-end');
   end.hidden = false;
   hideToast();
 
-  const label = survived ? ENDING_LABEL[endingKey] : '중도 탈락';
-  const title = survived ? ending.title : '여기서 끝났습니다';
+  const label = survived ? ENDING_LABEL[endingKey] : t('ending.gameover');
+  const title = survived ? ending.title : t('end.gameoverTitle');
   const desc = survived ? ending.description : g.game_over_reason;
   const tone = survived ? endingKey : 'gameover';
 
-  $('#end-kind').textContent = state.wild ? `${label} · 야생` : label;
+  $('#end-kind').textContent = state.wild ? `${label}${t('end.wildSuffix')}` : label;
   $('#end-kind').className = `eyebrow eyebrow--${tone}`;
   const endStreak = $('#end-streak');
   if (endStreak) {
@@ -1115,7 +1236,9 @@ function finish(kind) {
     endStreak.hidden = !show;
     if (show) {
       const next = nextTier(info.count);
-      endStreak.textContent = `${streakLine(info)}${next ? ` · ${next.title}까지 ${next.days - info.count}일` : ''}`;
+      const line = localStreakLine(info);
+      const until = next ? (isEN ? ` · ${next.days - info.count} days to ${streakTitle(next)}` : ` · ${next.title}까지 ${next.days - info.count}일`) : '';
+      endStreak.textContent = `${line}${until}`;
     } else {
       endStreak.textContent = '';
     }
@@ -1127,22 +1250,22 @@ function finish(kind) {
   const causeEl = $('#end-cause');
   if (causeEl) {
     causeEl.hidden = !cause;
-    causeEl.textContent = cause ? `사인 — ${cause}` : '';
+    causeEl.textContent = cause ? t('end.cause', { cause }) : '';
   }
   const emojiEl = $('#end-emoji');
   if (emojiEl) emojiEl.textContent = journey.text;
   const emojiLegend = $('#end-emoji-legend');
-  if (emojiLegend) emojiLegend.textContent = EMOJI_LEGEND.map(([e, t]) => `${e} ${t}`).join(' · ');
+  if (emojiLegend) emojiLegend.textContent = (isEN ? EMOJI_LEGEND.map(([e, txt]) => `${e} ${(EMOJI_LEGEND_EN[txt] || txt)}`) : EMOJI_LEGEND.map(([e, txt]) => `${e} ${txt}`)).join(' · ');
 
   const gradeEl = $('#end-grade');
   if (grade) {
     gradeEl.hidden = false;
     gradeEl.className = `grade grade--${grade.key}`;
-    gradeEl.innerHTML = `<span class="grade__label">${grade.label}</span><span class="grade__pct">상위 ${grade.pct}%</span><span class="grade__hint">오늘 끝까지 간 ${state.table ? state.table.length : '—'}가지 중</span>`;
+    gradeEl.innerHTML = `<span class="grade__label">${gradeLabel(grade)}</span><span class="grade__pct">${t('end.gradeUpper', { pct: grade.pct })}</span><span class="grade__hint">${t('end.gradeHint', { n: state.table ? state.table.length : '—' })}</span>`;
   } else {
     gradeEl.hidden = false;
     gradeEl.className = 'grade grade--gameover';
-    gradeEl.innerHTML = `<span class="grade__label">여기서 끝</span><span class="grade__pct">${state.turn}턴</span><span class="grade__hint">끝까지 가지 못했습니다</span>`;
+    gradeEl.innerHTML = `<span class="grade__label">${t('end.here')}</span><span class="grade__pct">${t('end.turnCount', { n: state.turn })}</span><span class="grade__hint">${t('end.notFinished')}</span>`;
   }
 
   const imgKey = survived ? (endingKey === 'hidden' ? 'legendary' : endingKey) : 'bad';
@@ -1163,8 +1286,8 @@ function finish(kind) {
   }).join('');
 
   const heldItems = state.destiny.items.length
-    ? `<p class="destiny__label">쥔 것</p><div class="destiny-bar">${state.destiny.traits.map((t) => `<span class="pill pill--trait" data-rarity="${t.rarity}">${escapeHtml(t.name)}</span>`).join('')}${state.destiny.items.map((it) => `<span class="pill pill--item">${it.heirloom ? '✨ 계승 · ' : (it.kind === '인연' ? '인연 · ' : '소지품 · ')}${escapeHtml(it.name)}</span>`).join('')}</div>`
-    : `<div class="destiny-bar">${state.destiny.traits.map((t) => `<span class="pill pill--trait" data-rarity="${t.rarity}">${escapeHtml(t.name)}</span>`).join('')}</div>`;
+    ? `<p class="destiny__label">${t('end.held')}</p><div class="destiny-bar">${state.destiny.traits.map((tr) => `<span class="pill pill--trait" data-rarity="${tr.rarity}">${escapeHtml(traitName(tr))}</span>`).join('')}${state.destiny.items.map((it) => `<span class="pill pill--item">${it.heirloom ? `✨ ${pick('계승', 'heirloom')} · ` : `${kindLabel(it.kind)} · `}${escapeHtml(itemName(it))}</span>`).join('')}</div>`
+    : `<div class="destiny-bar">${state.destiny.traits.map((tr) => `<span class="pill pill--trait" data-rarity="${tr.rarity}">${escapeHtml(traitName(tr))}</span>`).join('')}</div>`;
   $('#end-destiny').innerHTML = heldItems;
 
   const epitaphEl = $('#end-epitaph');
@@ -1172,7 +1295,7 @@ function finish(kind) {
   const typeEl = $('#end-type');
   if (typeEl) {
     typeEl.hidden = false;
-    typeEl.innerHTML = `<span class="lifetype__label">인생 유형</span><b>${escapeHtml(lifeType.name)}</b><i>${escapeHtml(lifeType.note)}</i>`;
+    typeEl.innerHTML = `<span class="lifetype__label">${t('end.lifeType')}</span><b>${escapeHtml(lifeType.name)}</b><i>${escapeHtml(lifeType.note)}</i>`;
   }
   const wildEl = $('#end-wild');
   if (wildEl) wildEl.hidden = !state.wild;
@@ -1181,7 +1304,7 @@ function finish(kind) {
   if (npcEl) {
     npcEl.hidden = !epilogue;
     if (epilogue) {
-      npcEl.innerHTML = `<span class="npc-epilogue__label">그날의 후일담</span>${epilogue.map((line) => `<span>${escapeHtml(line)}</span>`).join('')}`;
+      npcEl.innerHTML = `<span class="npc-epilogue__label">${t('end.epilogue')}</span>${epilogue.map((line) => `<span>${escapeHtml(line)}</span>`).join('')}`;
     }
   }
 
@@ -1190,7 +1313,7 @@ function finish(kind) {
     msEl.hidden = !state.newMilestone;
     if (state.newMilestone) {
       msEl.innerHTML = `<span class="milestone-pop__glyph">${state.newMilestone.glyph}</span>` +
-        `<span><b>칭호 획득 — ${escapeHtml(state.newMilestone.title)}</b><i>${escapeHtml(state.newMilestone.perk)}</i></span>`;
+        `<span><b>${t('end.milestone', { title: milestoneTitle(state.newMilestone) })}</b><i>${escapeHtml(state.newMilestone.perk)}</i></span>`;
     }
   }
 
@@ -1201,17 +1324,33 @@ function finish(kind) {
   const ach = g.secret_achievement;
   if (achUnlocked) {
     achBox.className = 'ach ach--on';
-    achBox.innerHTML = `<p class="ach__label">히든 업적 해금</p><p class="ach__title">${escapeHtml(ach.title)}</p>
-      <p class="ach__note">다음 판에도 기록에 남습니다.</p>`;
+    achBox.innerHTML = `<p class="ach__label">${t('end.achUnlocked')}</p><p class="ach__title">${escapeHtml(ach.title)}</p>
+      <p class="ach__note">${t('end.achNote')}</p>`;
   } else {
     achBox.className = 'ach';
-    achBox.innerHTML = `<p class="ach__label">히든 업적 <span>${survived ? '미해금' : '도전 전'}</span></p>
-      <p class="ach__hint">힌트 — ${escapeHtml(ach.hint)}</p>`;
+    achBox.innerHTML = `<p class="ach__label">${t('end.achMissed')} <span>${survived ? pick('미해금', 'not yet') : t('end.achBefore')}</span></p>
+      <p class="ach__hint">${t('end.achHint', { hint: ach.hint })}</p>`;
+  }
+
+  const chBox = $('#end-challenge');
+  if (chBox && state.challenge) {
+    chBox.hidden = false;
+    chBox.className = `challenge-end${state.challengePassed ? ' is-clear' : ''}`;
+    chBox.innerHTML = `<span class="challenge-end__label">${state.challengePassed ? t('end.challengeClear') : t('end.challengeMissed')}</span>`
+      + `<b>${escapeHtml(t(state.challenge.key))}</b>`
+      + (state.challengePassed ? '<i class="challenge-end__seal">✦</i>' : '');
+  }
+  const echoBox = $('#end-echo');
+  if (echoBox) {
+    echoBox.hidden = !state.echoes.length;
+    if (state.echoes.length) {
+      echoBox.innerHTML = state.echoes.map((e) => `<span class="echo-line">🦋 ${escapeHtml(e.label)}</span>`).join('');
+    }
   }
 
   paintCodexNote(codex);
 
-  const turnLabel = survived ? '10턴 완주' : `${state.turn}턴에서 중단`;
+  const turnLabel = survived ? t('end.turnDone') : t('end.turnStop', { n: state.turn });
   const url = 'tlschs10038.github.io/Game';
   const cardCanvas = $('#card');
   const cardData = {
@@ -1227,9 +1366,9 @@ function finish(kind) {
     turnLabel,
     path: state.path,
     hook: g.era_hook,
-    grade,
-    traits: state.destiny.traits,
-    items: state.destiny.items,
+    grade: grade ? { ...grade, label: gradeLabel(grade) } : null,
+    traits: state.destiny.traits.map((tr) => ({ ...tr, display: traitName(tr) })),
+    items: state.destiny.items.map((it) => ({ ...it, display: itemName(it) })),
     codex: afterCodex,
     wild: state.wild,
     epitaph,
@@ -1237,18 +1376,23 @@ function finish(kind) {
     npc: epilogue,
     cause,
     emoji: journey.text,
+    lang: isEN ? 'en' : 'ko',
+    siteName: t('site.name'),
+    challenge: state.challengePassed ? { text: t(state.challenge.key), date: state.date } : null,
+    echoes: state.echoes.length,
   };
   drawResultCard(cardCanvas, cardData);
 
   const shareText = buildShareText(g, label, title, achUnlocked ? ach.title : null, grade, {
     epitaph, lifeType, codex: afterCodex, wild: state.wild, emoji: journey.text, cause,
+    challenge: state.challengePassed ? t(state.challenge.key) : null, echoes: state.echoes.length,
   });
   state.shareText = shareText;
 
   $('#btn-download').onclick = async () => {
     sfx.tap();
-    const ok = await downloadCard(cardCanvas, `타인의 오늘-${state.date}-${endingKey}.png`);
-    toast(ok ? '카드를 저장했습니다' : '저장하지 못했습니다. 길게 눌러 저장해 주세요.');
+    const ok = await downloadCard(cardCanvas, `${pick('살아본 적 없는 오늘', 'An-Unlived-Today')}-${state.date}-${endingKey}.png`);
+    toast(ok ? t('card.saveOk') : t('card.saveFail'));
   };
 
   $('#btn-share').onclick = async () => {
@@ -1257,16 +1401,16 @@ function finish(kind) {
       text: shareText,
       url: state.game.seo_meta.canonical,
       canvas: cardCanvas,
-      filename: `타인의 오늘-${state.date}.png`,
+      filename: `${pick('살아본 적 없는 오늘', 'An-Unlived-Today')}-${state.date}.png`,
     });
-    if (result === 'copied') toast('공유 문구를 복사했습니다');
-    if (result === 'failed') toast('공유할 수 없습니다. 카드를 저장해 주세요.');
+    if (result === 'copied') toast(t('card.shareOk'));
+    if (result === 'failed') toast(t('card.shareFail'));
   };
 
   $('#btn-copy').onclick = async () => {
     sfx.tap();
     const ok = await copyText(`${shareText}\n${state.game.seo_meta.canonical}`);
-    toast(ok ? '복사했습니다' : '복사하지 못했습니다');
+    toast(ok ? t('card.copyOk') : t('card.copyFail'));
   };
 
   const challenge = buildChallengeText(g, grade, afterCodex, journey.text);
@@ -1274,8 +1418,8 @@ function finish(kind) {
   $('#btn-challenge').onclick = async () => {
     sfx.pick();
     const ok = await copyText(`${challenge}\n${challengeUrl}`);
-    toast(ok ? '도발 링크를 복사했습니다. 붙여넣기만 하면 끝.' : '복사하지 못했습니다. 문구 복사를 이용해 주세요.', {
-      type: 'trophy', icon: '🔗', title: ok ? '친구 도발 링크' : '복사 실패',
+    toast(ok ? t('card.challengeOk') : t('card.challengeFail'), {
+      type: 'trophy', icon: '🔗', title: ok ? t('card.challengeTitle') : t('card.copyFailTitle'),
     });
   };
 
@@ -1285,11 +1429,21 @@ function finish(kind) {
     replay({ rerollTraits: false });
   };
 
+  // 엔딩 화면에서도 바로 쾌속 재생을 켜고 다음 판을 시작할 수 있다.
+  const fastEnd = $('#btn-fast-end');
+  if (fastEnd) {
+    fastEnd.hidden = false;
+    fastEnd.setAttribute('aria-pressed', String(state.fast));
+    fastEnd.textContent = state.fast ? t('start.fastOn') : t('start.fast');
+    fastEnd.classList.toggle('is-on', state.fast);
+    fastEnd.onclick = () => { toggleFast(); fastEnd.classList.toggle('is-on', state.fast); fastEnd.textContent = state.fast ? t('start.fastOn') : t('start.fast'); };
+  }
+
   const emojiBtn = $('#btn-emoji');
   if (emojiBtn) emojiBtn.onclick = async () => {
     sfx.tap();
     const ok = await copyText(`${journey.text}\n${state.game.seo_meta.canonical}`);
-    toast(ok ? '이모지 궤적을 복사했습니다' : '복사하지 못했습니다');
+    toast(ok ? t('card.emojiOk') : t('card.emojiFail'));
   };
 
   renderHeirloomPanel();
@@ -1303,8 +1457,8 @@ function finish(kind) {
 
   mountAds(end);
   if (state.newMilestone) {
-    setTimeout(() => toast(`${state.newMilestone.glyph} ${state.newMilestone.title}`, {
-      type: 'trophy', icon: '🏆', title: '칭호 획득',
+      setTimeout(() => toast(`${state.newMilestone.glyph} ${milestoneTitle(state.newMilestone)}`, {
+      type: 'trophy', icon: '🏆', title: t('card.milestoneTitle'),
     }), 700);
   }
   celebrate(survived && (grade?.key === 'mythic' || grade?.key === 'legendary' || endingKey === 'hidden' || !!state.newMilestone));
@@ -1328,11 +1482,16 @@ function replay({ rerollTraits }) {
   state.destiny.items = [];
   state.destiny.midApplied = false;
   state.destiny.finalApplied = false;
-  state.npc = { data: rollNpc(g.visual_era, state.rng), turn: 4 + Math.floor(state.rng() * 4), action: null, shown: false };
+  state.npc = { data: rollNpcFor(g), turn: 4 + Math.floor(state.rng() * 4), action: null, shown: false };
   state.newMilestone = null;
   state.turns = [];
   state.riskArmed = { wealth: true, reputation: true };
   state.riskCount = 0;
+  state.flags = {};
+  state.echoes = [];
+  state.challengePassed = false;
+  state.choiceTurn = 0;
+  state.choiceList = null;
   const ally = startingItem(g, state.destiny.traits);
   if (ally) state.destiny.items.push(ally);
   equipHeirloom();
@@ -1343,8 +1502,11 @@ function replay({ rerollTraits }) {
   document.body.classList.remove('is-ended');
   document.body.classList.add('is-playing');
   ensureStage();
+  state.dialog?.setSpeed(state.fast ? 4 : 1);
   buildStatRows();
   buildTicks();
+  bgm.start(g.visual_era);
+  paintChallengeHud();
   renderTurn(1);
 }
 
@@ -1357,18 +1519,18 @@ function renderHeirloomPanel() {
   const saved = readHeirloom(localStorage);
   box.hidden = false;
   if (!items.length) {
-    box.innerHTML = `<p class="heirloom__title">✨ 유물 계승</p>
-      <p class="heirloom__desc">이번 생에는 남길 만한 물건이 없었습니다. 다음 생은 빈손으로 시작합니다.</p>`;
+    box.innerHTML = `<p class="heirloom__title">${t('heir.title')}</p>
+      <p class="heirloom__desc">${t('heir.empty')}</p>`;
     return;
   }
   box.innerHTML = `
-    <p class="heirloom__title">✨ 유물 계승</p>
-    <p class="heirloom__desc">이번 생이 끝나면 쥔 것은 사라집니다. <b>1개</b>를 골라 다음 생 1턴부터 들고 시작하세요.</p>
+    <p class="heirloom__title">${t('heir.title')}</p>
+    <p class="heirloom__desc">${t('heir.desc')}</p>
     <div class="heirloom__list">${items.map((it) => `
       <button class="heirloom__pick${it.heirloom ? ' is-heir' : ''}${saved?.id === it.id ? ' is-on' : ''}" type="button" data-item="${escapeHtml(it.id)}">
-        <b>${escapeHtml(it.name)}</b><i>${it.kind === '인연' ? '인연' : '소지품'}${it.heirloom ? ' · 계승 중' : ''}</i>
+        <b>${escapeHtml(itemName(it))}</b><i>${kindLabel(it.kind)}${it.heirloom ? ` · ${t('heir.keeping')}` : ''}</i>
       </button>`).join('')}</div>
-    <p class="heirloom__status tiny" id="heirloom-status">${saved ? `지금 지정된 유물 — ${escapeHtml(saved.name)}` : '아직 고르지 않았습니다.'}</p>`;
+    <p class="heirloom__status tiny" id="heirloom-status">${saved ? t('heir.picked', { name: escapeHtml(itemName(saved)) }) : t('heir.none')}</p>`;
   box.querySelectorAll('.heirloom__pick').forEach((btn) => {
     btn.addEventListener('click', () => chooseHeirloom(btn.dataset.item));
   });
@@ -1382,18 +1544,37 @@ function chooseHeirloom(id) {
   box?.querySelectorAll('.heirloom__pick').forEach((b) => b.classList.toggle('is-on', b.dataset.item === id));
   const status = $('#heirloom-status');
   if (status) status.textContent = ok
-    ? `다음 생은 『${item.name}』과(와) 함께 시작합니다.`
-    : '저장하지 못했습니다(시크릿 모드일 수 있습니다).';
+    ? t('heir.next', { name: itemName(item) })
+    : t('heir.saveFail');
   if (ok) {
     sfx.gain();
-    toast(`계승 유물 지정 — ${item.name}`);
+    toast(t('heir.toast', { name: itemName(item) }));
   }
 }
 
 function buildShareText(g, label, title, ach, grade, extra = {}) {
   const stats = STAT_KEYS.map((k) => `${STAT_LABEL[k]} ${state.stats[k]}`).join(' · ');
-  const traits = state.destiny.traits.map((t) => t.name).join(' · ');
-  const items = state.destiny.items.map((it) => it.name).join(' · ');
+  const traits = state.destiny.traits.map((tr) => traitName(tr)).join(' · ');
+  const items = state.destiny.items.map((it) => itemName(it)).join(' · ');
+  if (isEN) {
+    return [
+      `${extra.wild ? '[Wild] ' : ''}${g.era_title}`,
+      `${label} — ${title}${grade ? ` (${gradeLabel(grade)} · top ${grade.pct}%)` : ''}`,
+      extra.epitaph ? `“${extra.epitaph}”` : null,
+      extra.lifeType ? `Life type: ${extra.lifeType.name}` : null,
+      stats,
+      `Fate: ${traits}`,
+      items ? `Held: ${items}` : null,
+      extra.cause ? `Cause — ${extra.cause}` : null,
+      extra.emoji ? `Path of this life ${extra.emoji}` : null,
+      ach ? `Hidden achievement: ${ach}` : null,
+      extra.challenge ? `Challenge cleared: ${extra.challenge}` : null,
+      extra.echoes ? `Butterfly echoes: ${extra.echoes}` : null,
+      extra.codex ? `Codex ${extra.codex.pct}%` : null,
+      grade ? `I got [${gradeLabel(grade)} · top ${grade.pct}%]! How far can you go?` : null,
+      '#AnUnlivedToday #10turnlife',
+    ].filter(Boolean).join('\n');
+  }
   return [
     `${extra.wild ? '[야생] ' : ''}${g.era_title}`,
     `${label} — ${title}${grade ? ` (${grade.label} · 상위 ${grade.pct}%)` : ''}`,
@@ -1405,17 +1586,23 @@ function buildShareText(g, label, title, ach, grade, extra = {}) {
     extra.cause ? `사인 — ${extra.cause}` : null,
     extra.emoji ? `이번 생의 궤적 ${extra.emoji}` : null,
     ach ? `히든 업적: ${ach}` : null,
+    extra.challenge ? `오늘의 챌린지 클리어: ${extra.challenge}` : null,
+    extra.echoes ? `나비효과 복선 ${extra.echoes}개 회수` : null,
     extra.codex ? `도감 ${extra.codex.pct}%${extra.codex.title ? ` · ${extra.codex.title}` : ''}` : null,
     grade ? `나는 [${grade.label} · 상위 ${grade.pct}%]! 너는 어디까지 가나 해봐` : null,
-    '#타인의오늘 #10턴인생',
+    '#살아본적없는오늘 #10턴인생',
   ].filter(Boolean).join('\n');
 }
 
 /** 친구에게 보내는 도전장 한 줄 — 같은 날짜 링크와 함께 쓴다. */
 function buildChallengeText(g, grade, codex, emoji = '') {
+  if (isEN) {
+    const bit = grade ? `${gradeLabel(grade)} · top ${grade.pct}%` : 'life cut short';
+    return `An Unlived Today [${g.era_title}] — I got [${bit}]! ${emoji} How far can you go?`;
+  }
   const bit = grade ? `${grade.label} · 상위 ${grade.pct}%` : '중도 탈락';
   const codexBit = codex?.title ? ` (도감 ${codex.pct}% · ${codex.title})` : '';
-  return `타인의 오늘 [${g.era_title}] — 나는 [${bit}]${codexBit}! ${emoji} 너는 어디까지 가나 해봐`;
+  return `살아본 적 없는 오늘 [${g.era_title}] — 나는 [${bit}]${codexBit}! ${emoji} 너는 어디까지 가나 해봐`;
 }
 
 /* ----------------------------- 엔딩 도감 표시 ---------------------------- */
@@ -1435,8 +1622,11 @@ function paintEndCodex(s) {
   }
   const note = $('#end-codex-note');
   if (note) {
-    note.textContent = `특성 ${s.traits}/${s.traitsTotal} · 소지품 ${s.items}/${s.itemsTotal} · 엔딩 ${s.endingKinds}/${s.endingKindsTotal}종`
-      + (s.next ? ` · 다음 「${s.next.title}」까지 ${s.next.pct - s.pct}%p` : ' · 모두 모음');
+    note.textContent = t('codex.counts', {
+      traits: s.traits, traitsTotal: s.traitsTotal,
+      items: s.items, itemsTotal: s.itemsTotal,
+      kinds: s.endingKinds, kindsTotal: s.endingKindsTotal,
+    }) + (s.next ? (isEN ? ` · ${s.next.pct - s.pct}%p to “${milestoneTitle(s.next)}”` : ` · 다음 「${s.next.title}」까지 ${s.next.pct - s.pct}%p`) : (isEN ? ' · all collected' : ' · 모두 모음'));
   }
 }
 
@@ -1472,22 +1662,22 @@ function wireNarration() {
   const paint = () => {
     const on = narration.enabled;
     btn.setAttribute('aria-pressed', String(on));
-    btn.textContent = on ? '나레이션 켜짐' : (narration.supported ? '나레이션 꺼짐' : '나레이션 불가');
+    btn.textContent = on ? t('narr.on') : (narration.supported ? t('narr.off') : t('narr.no'));
     btn.classList.toggle('is-off', !on);
   };
   paint();
   btn.addEventListener('click', () => {
     if (!narration.supported) {
-      toast('이 브라우저는 나레이션을 지원하지 않습니다');
+      toast(t('narr.unsupported'));
       return;
     }
     const on = narration.toggle();
     paint();
     if (on) {
-      narration.speak('나레이션을 켰습니다. 오늘의 시대와 선택의 결과를 읽어 드립니다.');
-      toast('나레이션 켜짐');
+      narration.speak(t('narr.welcome'));
+      toast(t('narr.onToast'));
     } else {
-      toast('나레이션 꺼짐');
+      toast(t('narr.offToast'));
     }
   });
 }
@@ -1567,8 +1757,8 @@ function paintMode() {
     paintMode();
     state.destiny.traits = rollTraitPair(state.rng, { wild: state.wild });
     renderTraits(true);
-    if (on) toast('야생 모드 — 손실이 커지고 희귀 운명이 두 배로 나옵니다');
-    else toast('일반 모드 — 손실과 확률이 원래대로 돌아갑니다');
+    if (on) toast(t('wild.on'));
+    else toast(t('wild.off'));
   };
   normal.onclick = () => { sfx.tap(); setMode(false); };
   wild.onclick = () => { sfx.tap(); setMode(true); };
@@ -1579,7 +1769,7 @@ function paintArcadeNote() {
   if (!el) return;
   el.hidden = !state.arcade;
   if (state.arcade) {
-    el.innerHTML = `<span class="charm__badge">아케이드 승리 부적</span> 오늘의 아케이드 1판을 끝냈습니다 — 시작 운 +${ARCADE_CHARM}`;
+    el.innerHTML = `<span class="charm__badge">${t('start.arcadeCharm')}</span> ${t('start.arcadeNote', { n: ARCADE_CHARM })}`;
   }
 }
 
@@ -1595,11 +1785,15 @@ function paintStreakNote() {
   }
   el.hidden = false;
   const next = nextTier(info.count);
+  const nextTitle = isEN && next ? (STREAK_EN[next.title] || next.title) : (next?.title || '');
   const line = info.todayMarked
-    ? '오늘 한 판을 마쳤습니다.'
-    : `오늘 한 판이면 ${info.count + 1}일째${next && next.days === info.count + 1 ? ` · ${next.title}` : ''}.`;
-  const bonus = info.bonus ? ` 시작 운 +${info.bonus}` : '';
-  el.innerHTML = `<span class="streak-note__badge">${streakLine(info)}</span> ${escapeHtml(line)}${escapeHtml(bonus)}`;
+    ? t('streak.today')
+    : t('streak.tomorrow', {
+      n: info.count + 1,
+      title: next && next.days === info.count + 1 ? ` · ${nextTitle}` : '',
+    });
+  const bonus = info.bonus ? t('streak.bonus', { n: info.bonus }) : '';
+  el.innerHTML = `<span class="streak-note__badge">${localStreakLine(info)}</span> ${escapeHtml(line)}${escapeHtml(bonus)}`;
 }
 
 /** 지난 생에서 넘긴 유물. 다음 판 1턴부터 소지품으로 들고 시작한다. */
@@ -1609,8 +1803,9 @@ function paintHeirloomNote() {
   const item = readHeirloom(localStorage);
   el.hidden = !item;
   if (!item) { el.innerHTML = ''; return; }
-  el.innerHTML = `<span class="heirloom__badge">${heirloomBadge(item)}</span>`
-    + `<span class="heirloom__sub">1턴부터 ${item.kind === '인연' ? '인연' : '소지품'}으로 들고 시작합니다. 이번 생이 끝나면 소모됩니다.</span>`;
+  const badge = isEN ? `✨ Heirloom: ${itemName(item)}` : heirloomBadge(item);
+  el.innerHTML = `<span class="heirloom__badge">${escapeHtml(badge)}</span>`
+    + `<span class="heirloom__sub">${t('heir.sub', { kind: kindLabel(item.kind) })}</span>`;
 }
 
 /* -------------------------------- 도감 저장 ------------------------------- */
@@ -1657,7 +1852,11 @@ function codexSummary(codex = readCodex()) {
 
 function paintCodexNote(codex = readCodex()) {
   const c = codexCounts(codex);
-  const text = `도감 — 특성 ${c.traits}/${c.traitsTotal} · 소지품 ${c.items}/${c.itemsTotal} · 엔딩 ${c.endingKinds}/${c.endingKindsTotal}종`;
+  const text = t('start.codexNote', {
+    traits: c.traits, traitsTotal: c.traitsTotal,
+    items: c.items, itemsTotal: c.itemsTotal,
+    kinds: c.endingKinds, kindsTotal: c.endingKindsTotal,
+  });
   const a = $('#codex-note');
   if (a) a.textContent = text;
 }
@@ -1682,8 +1881,8 @@ function paintCodexProgress(codex = readCodex()) {
   const note = $('#codex-progress-note');
   if (note) {
     note.textContent = s.next
-      ? `다음 칭호 「${s.next.title}」까지 ${s.next.pct - s.pct}%p · ${s.got}/${s.total}칸`
-      : `모든 칸을 모았습니다 · ${s.got}/${s.total}칸`;
+      ? t('codex.next', { title: milestoneTitle(s.next), left: s.next.pct - s.pct, got: s.got, total: s.total })
+      : t('codex.all', { got: s.got, total: s.total });
   }
   return s;
 }
@@ -1740,21 +1939,21 @@ function renderCodex() {
   const kinds = endingKinds(codex);
   const gd = state.game?.game_data;
 
-  const traitGrid = TRAITS.map((t) => {
-    const got = codex.traits[t.id];
-    const r = traitRarity(t);
+  const traitGrid = TRAITS.map((tr) => {
+    const got = codex.traits[tr.id];
+    const r = traitRarity(tr);
     if (got) {
-      return `<li class="codex__cell is-got" data-rarity="${t.rarity}">
-        <span class="codex__badge">${r.label}</span>
-        <span class="codex__name">${escapeHtml(t.name)}</span>
-        <span class="codex__sub">${escapeHtml(t.desc || '')}</span>
+      return `<li class="codex__cell is-got" data-rarity="${tr.rarity}">
+        <span class="codex__badge">${t(`rarity.${r.key}`)}</span>
+        <span class="codex__name">${escapeHtml(traitName(tr))}</span>
+        <span class="codex__sub">${escapeHtml(traitDesc(tr))}</span>
       </li>`;
     }
-    return `<li class="codex__cell is-locked" data-rarity="${t.rarity}" tabindex="0" role="button" aria-expanded="false">
-      <span class="codex__badge">${r.label}</span>
-      <span class="codex__name">???</span>
-      <span class="codex__sub">${escapeHtml(traitHint(t, { wild: state.wild }))}</span>
-      <span class="codex__hint-more" hidden>${escapeHtml(effectText(t))}</span>
+    return `<li class="codex__cell is-locked" data-rarity="${tr.rarity}" tabindex="0" role="button" aria-expanded="false">
+      <span class="codex__badge">${t(`rarity.${r.key}`)}</span>
+      <span class="codex__name">${t('codex.locked')}</span>
+      <span class="codex__sub">${escapeHtml(isEN ? hintFor('trait') : traitHint(tr, { wild: state.wild }))}</span>
+      <span class="codex__hint-more" hidden>${escapeHtml(effectText(tr))}</span>
     </li>`;
   }).join('');
 
@@ -1763,19 +1962,19 @@ function renderCodex() {
       const got = codex.items[it.id];
       if (got) {
         return `<li class="codex__cell is-got">
-          <span class="codex__badge">${it.kind}</span>
-          <span class="codex__name">${escapeHtml(it.name)}</span>
-          <span class="codex__sub">${escapeHtml(it.desc || '')}</span>
+          <span class="codex__badge">${kindLabel(it.kind)}</span>
+          <span class="codex__name">${escapeHtml(itemName(it))}</span>
+          <span class="codex__sub">${escapeHtml(itemDesc(it))}</span>
         </li>`;
       }
       return `<li class="codex__cell is-locked" tabindex="0" role="button" aria-expanded="false">
-        <span class="codex__badge">${it.kind}</span>
-        <span class="codex__name">???</span>
-        <span class="codex__sub">${escapeHtml(itemHint(it, era))}</span>
-        <span class="codex__hint-more" hidden>${escapeHtml(`태그 ${(it.tags || []).join(' · ')} · 판정 +${it.roll || 0}%p`)}</span>
+        <span class="codex__badge">${kindLabel(it.kind)}</span>
+        <span class="codex__name">${t('codex.locked')}</span>
+        <span class="codex__sub">${escapeHtml(isEN ? hintFor('item') : itemHint(it, era))}</span>
+        <span class="codex__hint-more" hidden>${escapeHtml(t('codex.tags', { tags: (it.tags || []).join(' · '), roll: it.roll || 0 }))}</span>
       </li>`;
     }).join('');
-    return `<p class="codex__group">${ERA_LABEL[era] || era}</p><ul class="codex__grid">${cells}</ul>`;
+    return `<p class="codex__group">${isEN ? eraLabelEn(era) : (ERA_LABEL[era] || era)}</p><ul class="codex__grid">${cells}</ul>`;
   }).join('');
 
   const endingRows = ENDING_KINDS.map((kind) => {
@@ -1785,42 +1984,42 @@ function renderCodex() {
     const unlocked = kinds.has(kind);
     const titles = found.slice(0, 2).map(([, e]) => escapeHtml(e.title)).join(' · ');
     return `<li class="codex__endingRow ${unlocked ? 'is-got' : 'is-locked'}">
-      <span class="codex__badge">${ENDING_KIND_LABEL[kind]}</span>
-      <b>${unlocked ? titles : '???'}</b>
-      <span class="codex__sub">${escapeHtml(endingHint(kind, gd))}</span>
-      ${found.length > 2 ? `<span class="codex__sub">외 ${found.length - 2}개 기록</span>` : ''}
+      <span class="codex__badge">${isEN ? endingKindEn(kind) : ENDING_KIND_LABEL[kind]}</span>
+      <b>${unlocked ? titles : t('codex.locked')}</b>
+      <span class="codex__sub">${escapeHtml(isEN ? hintFor('ending') : endingHint(kind, gd))}</span>
+      ${found.length > 2 ? `<span class="codex__sub">${t('codex.other', { n: found.length - 2 })}</span>` : ''}
     </li>`;
   }).join('');
 
   const ladder = MILESTONES.map((m) => {
     const on = s.pct >= m.pct;
     return `<span class="ladder__step ${on ? 'is-on' : ''}" data-pct="${m.pct}">
-      <b>${m.glyph}</b><i>${m.pct}%</i><em>${m.title}</em></span>`;
+      <b>${m.glyph}</b><i>${m.pct}%</i><em>${milestoneTitle(m)}</em></span>`;
   }).join('');
 
   $('#codex-body').innerHTML = `
     <div class="codex__prog">
       <div class="codexprog__head">
-        <span class="codexprog__title" ${s.title ? '' : 'hidden'}>${s.title ? `${s.milestone.glyph} ${escapeHtml(s.title)}` : ''}</span>
-        <span class="codexprog__label">수집률</span>
+        <span class="codexprog__title" ${s.title ? '' : 'hidden'}>${s.title ? `${s.milestone.glyph} ${escapeHtml(milestoneTitle(s.milestone))}` : ''}</span>
+        <span class="codexprog__label">${t('codex.rate')}</span>
         <span class="codexprog__pct">${s.pct}%</span>
       </div>
       <div class="bar ${s.pct >= 70 ? 'is-gold' : ''}" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${s.pct}"><i style="width:${s.pct}%"></i></div>
-      <p class="tiny">${s.next ? `다음 칭호 「${s.next.title}」까지 ${s.next.pct - s.pct}%p · ${s.got}/${s.total}칸` : `모든 칸을 모았습니다 · ${s.got}/${s.total}칸`}</p>
+      <p class="tiny">${s.next ? t('codex.next', { title: milestoneTitle(s.next), left: s.next.pct - s.pct, got: s.got, total: s.total }) : t('codex.all', { got: s.got, total: s.total })}</p>
       <div class="ladder">${ladder}</div>
     </div>
     <div class="codex__totals">
-      <span><b>${s.traits}</b><i>/${s.traitsTotal}</i> 특성</span>
-      <span><b>${s.items}</b><i>/${s.itemsTotal}</i> 소지품·인연</span>
-      <span><b>${s.endingKinds}</b><i>/${s.endingKindsTotal}</i> 엔딩 종류</span>
+      <span><b>${s.traits}</b><i>/${s.traitsTotal}</i> ${t('codex.traits')}</span>
+      <span><b>${s.items}</b><i>/${s.itemsTotal}</i> ${t('codex.items')}</span>
+      <span><b>${s.endingKinds}</b><i>/${s.endingKindsTotal}</i> ${pick('엔딩 종류', 'endings')}</span>
     </div>
-    <p class="codex__title">특성</p>
+    <p class="codex__title">${t('codex.traits')}</p>
     <ul class="codex__grid">${traitGrid}</ul>
-    <p class="codex__title">소지품 · 인연</p>
+    <p class="codex__title">${t('codex.items')}</p>
     ${itemGrid}
-    <p class="codex__title">발견한 엔딩</p>
+    <p class="codex__title">${t('codex.endings')}</p>
     <ul class="codex__endings">${endingRows}</ul>
-    <p class="codex__foot">잠근 칸을 누르면 힌트가 한 줄 더 열립니다. 기록은 이 브라우저에만 남습니다.</p>
+    <p class="codex__foot">${t('codex.foot')}</p>
   `;
 }
 
@@ -1834,20 +2033,61 @@ function wireSound() {
   if (!btn) return;
   const paint = () => {
     btn.setAttribute('aria-pressed', String(sfx.enabled));
-    btn.textContent = sfx.enabled ? '소리 켜짐' : '소리 꺼짐';
+    btn.textContent = sfx.enabled ? t('sound.on') : t('sound.off');
   };
   paint();
   btn.addEventListener('click', () => {
     sfx.toggle();
+    bgm.sync();
     paint();
+    paintBgm();
     if (sfx.enabled) sfx.tap();
   });
+  wireBgm();
+}
+
+/** 배경 음악 — 효과음과 별개로 켜고 끄고, 볼륨을 기억한다. */
+function wireBgm() {
+  const btn = $('#btn-bgm');
+  const range = $('#bgm-vol');
+  if (range) {
+    range.value = String(Math.round(bgm.volume * 100));
+    range.addEventListener('input', () => {
+      bgm.setVolume(Number(range.value) / 100);
+      paintBgm();
+    });
+  }
+  if (!btn) return;
+  btn.addEventListener('click', () => {
+    sfx.unlock();
+    if (bgm.volume > 0 && bgm.playing) {
+      bgm.setVolume(0);
+      if (range) range.value = '0';
+    } else {
+      bgm.setVolume(0.55);
+      if (range) range.value = '55';
+      bgm.start(state.game?.game_data?.visual_era || 'default');
+    }
+    paintBgm();
+    sfx.tap();
+  });
+}
+
+function paintBgm() {
+  const btn = $('#btn-bgm');
+  if (btn) {
+    const on = bgm.volume > 0;
+    btn.setAttribute('aria-pressed', String(on));
+    btn.textContent = on ? t('bgm.on') : t('bgm.off');
+  }
+  const label = $('#bgm-vol-label');
+  if (label) label.textContent = `${t('bgm.volume')} ${Math.round(bgm.volume * 100)}`;
 }
 
 /* ------------------------------ 무대 크롬 ------------------------------ */
 function wireStageChrome() {
   $('#btn-exit')?.addEventListener('click', () => {
-    if (window.confirm('오늘의 시대 화면으로 돌아갈까요? 이번 판의 진행은 저장되지 않습니다.')) returnToStart();
+    if (window.confirm(t('play.exitConfirm'))) returnToStart();
   });
   // 비주얼 노벨처럼 무대를 눌러도 대사가 넘어간다(선택지·주사위 위에서는 제외).
   $('#stage-scene')?.addEventListener('click', (e) => {
@@ -1883,11 +2123,120 @@ function returnToStart() {
   state.stage?.clearCritical();
   state.stage?.stopLoop();
   sfx.stopAmbience();
+  bgm.stop();
   state.busy = false;
   document.body.classList.remove('is-playing', 'is-critical', 'is-beat', 'is-ended');
   $('#screen-play').hidden = true;
   $('#screen-start').hidden = false;
 }
+
+/* ---------------------- v7: 쾌속 재생 · 오늘의 챌린지 · 언어 ---------------------- */
+function readFast() {
+  try { return localStorage.getItem(FAST_KEY) === '1'; } catch { return false; }
+}
+
+function writeFast(on) {
+  try { localStorage.setItem(FAST_KEY, on ? '1' : '0'); } catch { /* noop */ }
+}
+
+/** 한 번이라도 엔딩을 봤는가 — 쾌속 모드 해금 조건. */
+function playedBefore() {
+  try { return localStorage.getItem('sb.played.v1') === '1'; } catch { return false; }
+}
+
+function markPlayed() {
+  try { localStorage.setItem('sb.played.v1', '1'); } catch { /* noop */ }
+}
+
+function paintFast() {
+  const wrap = $('#fast-row');
+  const btn = $('#btn-fast');
+  if (!wrap || !btn) return;
+  const unlocked = playedBefore();
+  wrap.hidden = !unlocked;
+  if (!unlocked) return;
+  btn.setAttribute('aria-pressed', String(state.fast));
+  btn.textContent = state.fast ? t('start.fastOn') : t('start.fast');
+  btn.classList.toggle('is-on', state.fast);
+  const hint = $('#fast-hint');
+  if (hint) hint.textContent = state.fast ? t('start.fastHint') : '';
+}
+
+function toggleFast() {
+  state.fast = !state.fast;
+  writeFast(state.fast);
+  state.dialog?.setSpeed(state.fast ? 4 : 1);
+  paintFast();
+  sfx.tap();
+  toast(t(state.fast ? 'start.fastOn' : 'start.normalSpeed'));
+}
+
+/** 시작 화면의 오늘의 챌린지 카드. */
+function paintChallenge() {
+  const el = $('#challenge-chip');
+  if (!el || !state.challenge) return;
+  el.hidden = false;
+  const done = state.challengeCleared;
+  el.className = `challenge-chip${done ? ' is-clear' : ''}`;
+  el.innerHTML = `<span class="challenge-chip__label">${done ? t('start.challengeDone') : t('start.challenge')}</span>`
+    + `<b>${escapeHtml(t(state.challenge.key))}</b>`
+    + (done ? '<span class="challenge-chip__seal">✦</span>' : '');
+}
+
+/** HUD 안의 작은 챌린지 표시 — 한 줄만. */
+function paintChallengeHud() {
+  const el = $('#hud-challenge');
+  if (!el || !state.challenge) return;
+  el.hidden = false;
+  el.textContent = `✦ ${t(state.challenge.key)}`;
+}
+
+/** 영어판인데 그 날짜의 영어 원고가 없을 때 한 줄 안내. */
+function paintLangNote() {
+  const el = $('#en-note');
+  if (!el) return;
+  el.hidden = !(isEN && state.enFallback);
+  el.textContent = isEN && state.enFallback ? t('boot.enMissing') : '';
+}
+
+function milestoneTitle(m) {
+  if (!m) return '';
+  if (!isEN) return m.title || '';
+  const i = MILESTONES.indexOf(m);
+  return (i >= 0 && MILESTONE_EN[i]) || m.title || '';
+}
+
+const GRADE_EN = { mythic: 'Mythic', legendary: 'Legendary', epic: 'Heroic', rare: 'Rare', common: 'Ordinary' };
+function gradeLabel(grade) {
+  if (!grade) return '';
+  return isEN ? (GRADE_EN[grade.key] || grade.label) : grade.label;
+}
+
+function streakTitle(tier) {
+  if (!tier) return '';
+  return isEN ? (STREAK_EN[tier.title] || tier.title) : tier.title;
+}
+
+function eraLabelEn(era) {
+  return {
+    ancient: 'Three Kingdoms', goryeo: 'Goryeo', joseon: 'Joseon', modern_korea: 'Modern Korea',
+    contemporary: 'Contemporary', sci_future: '2086', fantasy: 'Fallen Kingdom', default: 'Times past',
+  }[era] || era;
+}
+
+function endingKindEn(kind) {
+  return { legendary: t('ending.legendary'), normal: t('ending.normal'), bad: t('ending.bad'), hidden: t('ending.hidden'), gameover: t('ending.gameover') }[kind] || kind;
+}
+
+const EMOJI_LEGEND_EN = {
+  '크게 나아간 턴': 'a big step forward',
+  '조금 나아갔거나 오르내린 턴': 'a small gain or a swing',
+  '손해 본 턴': 'a loss',
+  '소지품·인연을 얻은 턴': 'an item or bond gained',
+  '전설·히든 엔딩': 'legendary or hidden ending',
+  '중도 탈락': 'life cut short',
+  '끝난 뒤의 턴': 'turns after the end',
+};
 
 /* --------------------------------- 유틸 --------------------------------- */
 let toastTimer = null;

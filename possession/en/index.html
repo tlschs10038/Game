@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>An Unlived Today — a ten-turn life simulation that changes every midnight</title>
+<meta name="description" content="A ten-turn life simulation that opens a new era and a new life every midnight. Draw a starting fate, roll for risky choices, collect items and endings, and see how far you get.">
+<meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<base href="../">
+<link rel="canonical" href="https://tlschs10038.github.io/Game/possession/en/">
+<link rel="alternate" hreflang="ko" href="https://tlschs10038.github.io/Game/possession/">
+<link rel="alternate" hreflang="en" href="https://tlschs10038.github.io/Game/possession/en/">
+<link rel="alternate" hreflang="x-default" href="https://tlschs10038.github.io/Game/possession/">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.en.json">
+<link rel="apple-touch-icon" href="images/icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="An Unlived Today">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="An Unlived Today">
+<meta property="og:title" content="An Unlived Today — what if today were someone else's">
+<meta property="og:description" content="A new era and a new life every day, ten choices each time. Whose today will you live?">
+<meta property="og:url" content="https://tlschs10038.github.io/Game/possession/en/">
+<meta property="og:image" content="https://tlschs10038.github.io/Game/possession/images/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="An Unlived Today">
+<meta name="twitter:description" content="A new era, ten choices, every day.">
+<meta name="twitter:image" content="https://tlschs10038.github.io/Game/possession/images/og-card.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "An Unlived Today",
+  "alternateName": "살아본 적 없는 오늘",
+  "description": "A ten-turn interactive life story that opens a new era and identity every midnight.",
+  "genre": ["Text adventure", "Simulation", "Casual"],
+  "gamePlatform": "Web browser",
+  "playMode": "SinglePlayer",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "url": "https://tlschs10038.github.io/Game/possession/en/",
+  "publisher": { "@type": "Organization", "name": "An Unlived Today", "email": "tlschs10038@gmail.com" }
+}
+</script>
+
+<meta name="google-adsense-account" content="ca-pub-3579535751257390">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/stage.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="logo" href="./">An Unlived Today</a>
+    <nav class="nav" aria-label="Main menu">
+      <a href="archive.html">Past lives</a>
+      <a href="#about-game">How it works</a>
+      <a class="lang" href="../" hreflang="ko" lang="ko" title="Korean edition">KO</a>
+      <div class="nav__audio">
+      <button class="sound" id="btn-bgm" type="button" aria-pressed="true" aria-label="Toggle background music">Music on</button>
+      <button class="sound" id="btn-narr" type="button" aria-pressed="false" aria-label="Toggle narration">Narration off</button>
+      <button class="sound" id="btn-sound" type="button" aria-pressed="true" aria-label="Toggle sound effects">Sfx on</button></div>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="ad ad-slot--top" data-ad-slot="top" aria-hidden="true"></div>
+</div>
+
+<main id="main" class="wrap">
+
+  <!-- 시작 화면 -->
+  <section id="screen-start" class="screen" aria-labelledby="era-title" hidden>
+    <figure class="hero">
+      <img id="hero-img" alt="" width="1200" height="675" decoding="async">
+      <span class="hero__date"><span id="date-label">Today</span></span>
+    </figure>
+
+    <p class="eyebrow" id="start-kicker">Today's era</p>
+    <h1 class="era__title" id="era-title">Loading</h1>
+    <p class="hook hook--lead" id="era-hook"></p>
+
+    <div class="start-stats" id="start-stats"></div>
+
+    <details class="intro-more" id="intro-more">
+      <summary>Read the background <span class="intro-more__hint">30 sec</span></summary>
+      <p class="intro" id="era-intro"></p>
+    </details>
+
+    <p class="charm" id="arcade-note" hidden></p>
+    <p class="heirloom-note" id="heirloom-note" hidden></p>
+    <p class="streak-note" id="streak-note" hidden></p>
+
+    <!-- 오늘의 챌린지 -->
+    <div class="challenge-chip" id="challenge-chip" hidden></div>
+
+    <!-- 한 번 엔딩을 본 뒤 열리는 쾌속 재생 -->
+    <div class="fast-row" id="fast-row" hidden>
+      <button class="fast-btn" id="btn-fast" type="button" aria-pressed="false">⚡ Fast replay</button>
+      <span class="tiny" id="fast-hint"></span>
+    </div>
+    <p class="en-note" id="en-note" hidden></p>
+
+    <!-- 배경 음악 볼륨 -->
+    <div class="bgmbar">
+      <span class="bgmbar__label" id="bgm-vol-label">Music volume 55</span>
+      <input type="range" id="bgm-vol" min="0" max="100" step="5" value="55" aria-label="Background music volume">
+    </div>
+
+    <p class="trait-line" id="trait-line"></p>
+
+    <!-- 일반 / 야생 모드 -->
+    <div class="modes" role="group" aria-label="Mode">
+      <button class="modes__btn is-on" id="btn-mode-normal" type="button" aria-pressed="true">Normal</button>
+      <button class="modes__btn" id="btn-mode-wild" type="button" aria-pressed="false">Wild <i>risk↑ · rare↑</i></button>
+    </div>
+
+    <div class="actions actions--start">
+      <button class="btn btn--primary" id="btn-start" type="button">Live this era</button>
+    </div>
+
+    <!-- 초기 운명(특성 2개) -->
+    <section class="destiny" aria-labelledby="destiny-title">
+      <div class="destiny__head">
+        <p class="eyebrow" id="destiny-title">Starting fate</p>
+        <button class="linkbtn" id="btn-codex" type="button">Open the codex</button>
+      </div>
+      <div class="traits" id="start-traits"></div>
+      <div class="destiny__actions">
+        <button class="btn btn--sm" id="btn-reroll" type="button">Reroll fate</button>
+        <span class="tiny" id="reroll-note"></span>
+      </div>
+      <p class="tiny" id="codex-note"></p>
+    </section>
+
+
+
+
+    <!-- 도감 수집률 · 칭호 -->
+    <section class="codexprog" id="codex-progress" aria-label="Fate codex collection">
+      <div class="codexprog__head">
+        <span class="codexprog__title" id="codex-title-badge" hidden></span>
+        <span class="codexprog__label">Fate codex</span>
+        <span class="codexprog__pct" id="codex-pct">0%</span>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="codex-bar-wrap">
+        <i id="codex-bar" style="width:0%"></i>
+      </div>
+      <p class="tiny" id="codex-progress-note"></p>
+    </section>
+    <p class="tiny">10 turns · 2 minutes · no login · <a href="archive.html">Past lives</a> <span id="ach-note" hidden></span></p>
+    <p class="dub-note">🎧 Synthesized soundtrack and effects · no audio files needed</p>
+    <p class="save-note" id="save-note">Your codex, heirloom and records are saved in this browser. Changing devices or using private mode resets them.</p>
+
+    <!-- 본문 (검색·심사용) -->
+    <section class="prose" id="about-game" style="margin-top:34px">
+      <h2>What is An Unlived Today?</h2>
+      <p>Every midnight a new era and a new life open. A peddler in late Joseon, a night shift leader in a 1970s export factory, a data courier in 2086: each story bends a present-day social issue into the language of its time. You carry four stats — Health, Wealth, Luck and Standing — through ten choices.</p>
+      <p>At the start you draw two <b>starting fates</b>. They range from common to mythic, change your opening stats and your odds on risky choices, and can be rerolled as often as you like. Risky choices show a <b>success chance</b>; once you choose, the dice roll and the outcome splits into a critical, a success or a failure. Choices can leave you with up to three <b>items and bonds</b> that change rolls and endings.</p>
+      <p>Every choice returns an outcome line and a stat change. If Health or Wealth reaches zero, the life ends there. Survive ten turns and you reach a legendary, realistic or downfall ending — or, under special conditions, a hidden one. Each ending receives a <b>rarity grade</b> against every other possible life of that day, and your fates, items and endings accumulate in a browser-local <b>codex</b>. The result can be saved or shared as a card image.</p>
+      <p>Some choices are <b>locked</b>. A third option opens in gold only when you have the right fate, item or stat. Some choices from earlier turns return later as a <b>butterfly echo</b>: a line of dialogue, an extra option, a different ending aftertaste. Finish one run and you may carry a single item into your next life as an <b>heirloom</b>. Cross 92 in Wealth or Standing and you become a target for a sudden penalty. Each ending also carries a one-line cause and an emoji trace of your ten turns.</p>
+      <p>Since v7 there is also <b>Today's Challenge</b>: one seeded mission per day, shown on the start screen and the HUD, stamped onto your result card when you clear it. Once you have finished a run, <b>⚡ Fast replay</b> can skip the typing and resolve rolls instantly for codex hunting.</p>
+
+      <h2>Rules</h2>
+      <ul>
+        <li>Every game lasts 10 turns. Most turns offer two choices, sometimes more.</li>
+        <li>Stats run from 0 to 100. If Health or Wealth reaches 0, the run is over.</li>
+        <li>Two starting fates are drawn and may be rerolled at any time. Rarer fates appear less often.</li>
+        <li>Risky choices show a success chance built from Luck, the relevant stat, your fates and matching items.</li>
+        <li>Rolls split into critical, success and failure. Criticals raise gains and soften losses; failures do the reverse.</li>
+        <li>Endings are decided in the order hidden → legendary → realistic → downfall.</li>
+        <li>Hidden achievements and endings are decided by choice tags, final stats and items. Hints appear on the ending screen.</li>
+        <li>Locked choices open when their condition (fate, item or stat) is met; otherwise they stay sealed.</li>
+        <li>After a run you may carry one item into the next life. It starts in your bag from turn 1.</li>
+        <li>Past dates can be replayed from <a href="archive.html">Past lives</a>.</li>
+      </ul>
+
+      <h2>Frequently asked</h2>
+      <details class="faq">
+        <summary>Do I need to install anything or sign in?</summary>
+        <p>No. It runs in the browser with no account, payment or personal data. Records stay in your browser.</p>
+      </details>
+      <details class="faq">
+        <summary>When does the story change?</summary>
+        <p>A new story opens at midnight Korea time. Earlier stories remain in the archive.</p>
+      </details>
+      <details class="faq">
+        <summary>Are real people or companies included?</summary>
+        <p>No. Every era and event is fictional, adapted from broad social phenomena, with no real people, brands or copyrighted characters.</p>
+      </details>
+      <details class="faq">
+        <summary>What is Wild mode?</summary>
+        <p>A hard mode. Crisis losses are a little larger, and rare, heroic and mythic fates appear twice as often. The card and ending carry a [Wild] mark, and rarity is compared among wild runs.</p>
+      </details>
+      <details class="faq">
+        <summary>Why is there Korean in some places?</summary>
+        <p>Today's story and several classics are fully translated. If a date has no English edition yet, the original Korean story plays with this English interface, and a note says so.</p>
+      </details>
+      <details class="faq">
+        <summary>Where is my codex stored?</summary>
+        <p>Only in this browser's local storage. Nothing is sent to a server. Changing devices, using private mode or clearing browser data resets it.</p>
+      </details>
+      <details class="faq">
+        <summary>I found a bug or an odd sentence.</summary>
+        <p>Send it through the feedback form below. It is read every morning.</p>
+      </details>
+    </section>
+  </section>
+  </section>
+
+  <!-- 플레이 화면 · 2.5D 스토리 무대 -->
+  <section id="screen-play" class="screen stage" aria-label="Playing" hidden data-era="joseon">
+    <div class="stage__wrap" id="stage-wrap">
+
+      <!-- 무대: 배경 → 빛 → 파티클 → 실루엣 → 전경 -->
+      <div class="stage__scene" id="stage-scene">
+        <div class="stage__layer stage__layer--bg"><img id="scene-img" alt="" width="1200" height="675" decoding="async"></div>
+        <div class="stage__glow" aria-hidden="true"></div>
+        <div class="stage__layer stage__layer--fx"><canvas id="stage-canvas" aria-hidden="true"></canvas></div>
+        <div class="stage__layer stage__layer--fg" id="stage-fg" aria-hidden="true"></div>
+        <div class="stage__char" id="stage-char" aria-hidden="true"></div>
+        <div class="stage__vignette" aria-hidden="true"></div>
+        <div class="stage__flash" id="stage-flash" aria-hidden="true"></div>
+        <div class="stage__wipe" id="stage-wipe" aria-hidden="true"></div>
+        <figcaption id="scene-cap"></figcaption>
+        <button class="stage__exit" id="btn-exit" type="button" aria-label="Return to the era screen">‹ Leave</button>
+        <p class="stage__era" id="era-mini"></p>
+        <p class="stage__keys" id="stage-keys" aria-hidden="true"><kbd>Space</kbd> dialogue · <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> choices</p>
+      </div>
+
+      <!-- 상단 HUD -->
+      <div class="stage__hud">
+        <div class="hud__top">
+          <span class="hud__turn"><b id="turn-label">1 / 10</b> turn</span>
+          <span class="hud__mode" id="hud-mode" hidden></span>
+        </div>
+        <div class="ticks" id="ticks" aria-hidden="true"></div>
+        <div class="stats" id="stats"></div>
+        <p class="hud-challenge" id="hud-challenge" hidden></p>
+        <p class="riskbadge" id="risk-badge" role="status" hidden></p>
+        <div class="destiny-bar destiny-bar--hud" id="destiny-bar"></div>
+      </div>
+
+      <!-- 하단 대화 · 선택지 (엄지 영역) -->
+      <div class="stage__panel" id="stage-panel">
+        <p class="sr-only" id="situation"></p>
+        <div class="dialog" id="dialog" role="button" tabindex="0" aria-label="Advance dialogue">
+          <div class="dialog__head">
+            <span class="dialog__tag" id="dlg-tag">Narration</span>
+            <button class="dialog__skip" id="dlg-skip" type="button">Skip ›</button>
+          </div>
+          <p class="dialog__text" id="dlg-text" aria-live="polite"></p>
+          <span class="dialog__cue" id="dlg-cue" hidden aria-hidden="true">▾</span>
+        </div>
+        <div class="choices" id="choices" aria-hidden="true"></div>
+        <div class="outcome" id="outcome" hidden>
+          <p class="synergy" id="synergy-note" hidden></p>
+          <div class="risk-note" id="risk-note" hidden></div>
+          <p class="item-note" id="item-note" hidden></p>
+          <div class="deltas" id="deltas"></div>
+          <button class="btn btn--primary btn--next" id="btn-next" type="button" disabled>Next</button>
+        </div>
+        <p class="sr-only" id="outcome-text"></p>
+      </div>
+
+      <!-- 주사위 판정 오버레이 -->
+      <div class="roll" id="roll" hidden aria-live="polite">
+        <div class="roll__stage" aria-hidden="true">
+          <svg class="roll__ring" viewBox="0 0 200 200" aria-hidden="true">
+            <circle class="roll__track" cx="100" cy="100" r="88"></circle>
+            <circle class="roll__arc" id="roll-arc" cx="100" cy="100" r="88" pathLength="100"></circle>
+          </svg>
+          <span class="roll__face"><span class="roll__num" id="roll-num">—</span></span>
+        </div>
+        <p class="roll__tier" id="roll-tier"></p>
+        <p class="roll__of" id="roll-of"></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 길에서 만난 사람 (4~7턴 사이 한 번) -->
+  <section id="screen-npc" class="screen npc" aria-labelledby="npc-name" hidden>
+    <p class="eyebrow">Someone on the road · <span id="npc-turn"></span></p>
+    <h2 class="npc__name" id="npc-name"></h2>
+    <p class="npc__role" id="npc-role"></p>
+    <p class="event__situation" id="npc-situation"></p>
+    <div class="choices" id="npc-choices"></div>
+    <div class="outcome" id="npc-outcome" hidden>
+      <p class="outcome__text" id="npc-outcome-text"></p>
+      <div class="deltas" id="npc-deltas"></div>
+      <button class="btn btn--primary" id="btn-npc-next" type="button">Continue</button>
+    </div>
+  </section>
+
+  <!-- 5턴 결산 -->
+  <section id="screen-mid" class="screen mid" aria-label="Halfway summary" hidden>
+    <div id="mid-body"></div>
+    <div class="ad ad-slot--mid" data-ad-slot="mid" aria-hidden="true"></div>
+    <button class="btn btn--primary" id="btn-mid-next" type="button">Continue</button>
+  </section>
+
+  <!-- 엔딩 -->
+  <section id="screen-end" class="screen" aria-label="Ending" hidden>
+    <p class="eyebrow" id="end-kind"></p>
+    <p class="streak-note streak-note--end" id="end-streak" hidden></p>
+    <p class="grade" id="end-grade" hidden></p>
+    <h2 class="ending__title" id="end-title"></h2>
+    <p class="ending__desc" id="end-desc"></p>
+    <p class="cause" id="end-cause" hidden></p>
+    <p class="epitaph" id="end-epitaph"></p>
+    <p class="lifetype" id="end-type" hidden></p>
+    <p class="wildtag" id="end-wild" hidden>Wild mode</p>
+    <div class="challenge-end" id="end-challenge" hidden></div>
+    <div class="echo-list" id="end-echo" hidden></div>
+    <div class="milestone-pop" id="end-milestone" hidden></div>
+
+    <figure class="scene">
+      <img id="end-img" alt="" width="1200" height="675" decoding="async">
+    </figure>
+
+    <div class="end-stats" id="end-stats"></div>
+    <div class="end-destiny" id="end-destiny"></div>
+    <div class="journey" id="end-journey">
+      <p class="journey__label">The path of this life</p>
+      <p class="journey__emoji" id="end-emoji"></p>
+      <p class="journey__legend tiny" id="end-emoji-legend"></p>
+    </div>
+    <div class="codexprog codexprog--end" id="end-codex">
+      <div class="codexprog__head">
+        <span class="codexprog__title" id="end-codex-title" hidden></span>
+        <span class="codexprog__label">Fate codex</span>
+        <span class="codexprog__pct" id="end-codex-pct">0%</span>
+      </div>
+      <div class="bar"><i id="end-codex-bar" style="width:0%"></i></div>
+      <p class="tiny" id="end-codex-note"></p>
+    </div>
+    <p class="npc-epilogue" id="end-npc" hidden></p>
+    <div class="ach" id="end-ach"></div>
+    <div class="heirloom" id="end-heirloom"></div>
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <div class="card-wrap">
+      <canvas id="card" width="1080" height="1350" aria-label="Result card preview"></canvas>
+    </div>
+
+    <div class="end-actions end-actions--row">
+      <button class="btn btn--sm" id="btn-download" type="button">Save card</button>
+      <button class="btn btn--sm btn--primary" id="btn-share" type="button">Share</button>
+      <button class="btn btn--sm" id="btn-copy" type="button">Copy text</button>
+      <button class="btn btn--sm" id="btn-emoji" type="button">Copy path</button>
+    </div>
+    <div class="actions actions--challenge">
+      <button class="btn btn--sm btn--challenge" id="btn-challenge" type="button">Copy a dare for a friend</button>
+      <button class="btn btn--sm fast-btn" id="btn-fast-end" type="button" aria-pressed="false" hidden>⚡ Fast replay</button>
+    </div>
+    <div class="actions">
+      <button class="btn btn--ghost" id="btn-retry" type="button">Play again</button>
+      <button class="btn btn--ghost" id="btn-reroll-end" type="button">New fate</button>
+      <button class="btn btn--ghost" id="btn-codex-end" type="button">Fate codex</button>
+      <a class="btn btn--ghost" href="archive.html">Past lives</a>
+      <a class="btn btn--ghost" href="#feedback">Send feedback</a>
+    </div>
+
+    <div class="ad ad-slot--end" data-ad-slot="end" aria-hidden="true"></div>
+  </section>
+
+  <noscript>
+    <div class="prose">
+      <h2>JavaScript is required</h2>
+      <p>An Unlived Today is a browser story game. Enable scripts and today's era will open.</p>
+    </div>
+  </noscript>
+
+  <div id="feedback"></div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <nav class="site-foot__links" aria-label="Footer menu">
+      <a href="./">Today's story</a>
+      <a href="archive.html">Past lives</a>
+      <a href="#about-game">How it works</a>
+      <a href="archive.html">Past lives</a>
+      <a href="en/privacy.html">Privacy</a>
+      <a href="en/terms.html">Terms</a>
+      <a href="mailto:tlschs10038@gmail.com">Contact</a>
+    </nav>
+    <p>An Unlived Today · a ten-turn life simulation that changes every midnight<br>
+    All stories and images are original fictional work. © 2026</p>
+  </div>
+</footer>
+
+  <!-- 운명 도감 -->
+  <section class="codex" id="codex" role="dialog" aria-modal="true" aria-labelledby="codex-title" hidden>
+    <div class="codex__panel">
+      <div class="codex__head">
+        <div>
+          <p class="eyebrow">Fate codex</p>
+          <h2 class="codex__title-main" id="codex-title">Fates collected</h2>
+        </div>
+        <button class="btn btn--sm" id="btn-codex-close" type="button">Close</button>
+      </div>
+      <p class="save-note save-note--codex">Codex, heirlooms and records are saved in this browser. Changing devices or using private mode resets them.</p>
+      <div class="codex__scroll" id="codex-body"></div>
+    </div>
+  </section>
+
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

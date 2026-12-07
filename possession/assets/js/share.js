@@ -117,9 +117,12 @@ export function drawResultCard(canvas, data) {
   ctx.textAlign = 'left';
 
   /* ---------- 헤더 ---------- */
+  const L = data.lang === 'en'
+    ? { kicker: "Today's era", upper: 'Top', cause: 'Cause', life: 'Life type', path: 'The path of this life', fate: 'Fate', choices: 'Choices', ach: 'Hidden achievement', codex: 'Codex', tagline: 'Live ten turns of your own', total: 'Total', challenge: 'CHALLENGE CLEAR', echoes: 'echoes recalled', fates: 'Fates', items: 'Items', endings: 'Endings', stats: { health: 'Health', wealth: 'Wealth', luck: 'Luck', reputation: 'Standing' } }
+    : { kicker: '오늘의 시대', upper: '상위', cause: '사인', life: '인생 유형', path: '이번 생의 궤적', fate: '운명', choices: '선택', ach: '히든 업적', codex: '도감', tagline: '너도 열 번 살아봐', total: '합계', challenge: '챌린지 클리어', echoes: '개의 복선 회수', fates: '특성', items: '소지품', endings: '엔딩', stats: STAT_LABEL };
   ctx.fillStyle = '#f4ecd8';
   ctx.font = `700 34px ${SERIF}`;
-  ctx.fillText('타인의 오늘', 88, 128);
+  ctx.fillText(data.siteName || '살아본 적 없는 오늘', 88, 128);
 
   ctx.fillStyle = 'rgba(244,236,216,.5)';
   ctx.font = `400 20px ${MONO}`;
@@ -135,7 +138,7 @@ export function drawResultCard(canvas, data) {
   // 키커
   ctx.fillStyle = 'rgba(244,236,216,.55)';
   ctx.font = `600 18px ${SANS}`;
-  const kicker = `오늘의 시대 · ${data.turnLabel || '10턴'}`;
+  const kicker = `${L.kicker} · ${data.turnLabel || ''}`;
   ctx.fillText(kicker, 88, 190);
   if (data.wild) {
     const w = ctx.measureText(kicker).width;
@@ -161,7 +164,7 @@ export function drawResultCard(canvas, data) {
 
   /* ---------- 등급 ---------- */
   if (data.grade) {
-    const label = `${data.grade.label} · 상위 ${data.grade.pct}%`;
+    const label = `${data.grade.label} · ${L.upper} ${data.grade.pct}%`;
     ctx.font = `700 23px ${SANS}`;
     const w = ctx.measureText(label).width + 46;
     ctx.fillStyle = hexA(gradeColor, 0.16);
@@ -176,7 +179,7 @@ export function drawResultCard(canvas, data) {
   } else {
     ctx.fillStyle = 'rgba(255,255,255,.45)';
     ctx.font = `600 21px ${SANS}`;
-    ctx.fillText('끝까지 가지 못한 생', 88, y + 6);
+    ctx.fillText(data.lang === 'en' ? 'A life that did not reach the end' : '끝까지 가지 못한 생', 88, y + 6);
     y += 52;
   }
 
@@ -193,7 +196,7 @@ export function drawResultCard(canvas, data) {
   ctx.restore();
 
   /* ---------- 한 줄 평 ---------- */
-  const flavor = data.cause ? `사인 — ${data.cause}` : (data.epitaph ? `“${data.epitaph}”` : '');
+  const flavor = data.cause ? `${L.cause} — ${data.cause}` : (data.epitaph ? `“${data.epitaph}”` : '');
   if (flavor) {
     y += 26;
     ctx.fillStyle = data.cause ? '#e05a41' : '#d9b46c';
@@ -210,7 +213,7 @@ export function drawResultCard(canvas, data) {
   /* ---------- 인생 유형 ---------- */
   if (data.lifeType) {
     ctx.font = `600 20px ${SANS}`;
-    const text = `인생 유형 · ${data.lifeType.name}`;
+    const text = `${L.life} · ${data.lifeType.name}`;
     const w = ctx.measureText(text).width + 38;
     ctx.strokeStyle = 'rgba(217,180,108,.45)';
     ctx.fillStyle = 'rgba(217,180,108,.09)';
@@ -253,7 +256,7 @@ export function drawResultCard(canvas, data) {
   /* ---------- 궤적 ---------- */
   ctx.fillStyle = 'rgba(244,236,216,.42)';
   ctx.font = `600 16px ${SANS}`;
-  ctx.fillText('이번 생의 궤적', 88, stripTop);
+  ctx.fillText(L.path, 88, stripTop);
 
   const JOURNEY = {
     '🟩': '#4f9c6b', '🟨': '#c7a13f', '🟥': '#b8452e', '🟦': '#4f5f96',
@@ -270,11 +273,8 @@ export function drawResultCard(canvas, data) {
     ctx.strokeStyle = hexA(c, .7);
     ctx.lineWidth = 1;
     ctx.stroke();
-    ctx.fillStyle = '#f4ecd8';
-    ctx.font = `400 34px ${EMOJI}`;
-    ctx.textAlign = 'center';
-    ctx.fillText(em, x + cellW / 2, stripTop + 58);
-    ctx.textAlign = 'left';
+    // 이모지 글리프 대신 직접 그린다 — 리눅스 헤드리스에서도 빈 네모가 나오지 않는다.
+    drawJourneyGlyph(ctx, em, x + cellW / 2, stripTop + 45, Math.min(26, cellW * 0.42));
   });
 
   /* ---------- 수치 ---------- */
@@ -290,7 +290,7 @@ export function drawResultCard(canvas, data) {
     const v = Math.max(0, Math.min(100, Math.round(stats[key] ?? 0)));
     ctx.fillStyle = 'rgba(244,236,216,.55)';
     ctx.font = `500 17px ${SANS}`;
-    ctx.fillText(STAT_LABEL[key], x, yy + 12);
+    ctx.fillText((L.stats && L.stats[key]) || STAT_LABEL[key], x, yy + 12);
     ctx.fillStyle = '#f4ecd8';
     ctx.font = `700 22px ${MONO}`;
     ctx.textAlign = 'right';
@@ -306,19 +306,19 @@ export function drawResultCard(canvas, data) {
   });
   ctx.fillStyle = 'rgba(244,236,216,.35)';
   ctx.font = `500 14px ${MONO}`;
-  ctx.fillText(`합계 ${total}`, W - 96 - 70, statsTop - 8);
+  ctx.fillText(`${L.total} ${total}`, W - 96 - 70, statsTop - 14);
 
   /* ---------- 운명 · 소지품 ---------- */
   let py = statsTop + 104;
-  const traits = (data.traits || []).map((t) => ({ label: t.name, color: RARITY_COLOR[t.rarity] || 'rgba(244,236,216,.6)' }));
+  const traits = (data.traits || []).map((t) => ({ label: t.display || t.name, color: RARITY_COLOR[t.rarity] || 'rgba(244,236,216,.6)' }));
   if (traits.length) {
     ctx.fillStyle = 'rgba(244,236,216,.4)';
     ctx.font = `600 15px ${SANS}`;
-    ctx.fillText('운명', 88, py);
+    ctx.fillText(L.fate, 88, py);
     pills(ctx, traits, { x: 136, y: py - 20, maxX: W - 88, size: 16, rowH: 34, dark: true });
     py += 40;
   }
-  const items = (data.items || []).map((it) => ({ label: it.name, color: '#d9b46c' }));
+  const items = (data.items || []).map((it) => ({ label: it.display || it.name, color: '#d9b46c' }));
   if (items.length) {
     pills(ctx, items, { x: 88, y: py - 18, maxX: W - 88, size: 16, rowH: 34, dark: true });
     py += 40;
@@ -328,7 +328,7 @@ export function drawResultCard(canvas, data) {
   if (Array.isArray(data.path) && data.path.length) {
     ctx.fillStyle = 'rgba(244,236,216,.4)';
     ctx.font = `600 15px ${SANS}`;
-    ctx.fillText('선택', 88, py + 4);
+    ctx.fillText(L.choices, 88, py + 4);
     data.path.slice(0, 10).forEach((id, i) => {
       const key = String(id).slice(-1);
       const x = 140 + i * 82;
@@ -346,13 +346,38 @@ export function drawResultCard(canvas, data) {
   }
 
   if (data.achievement) {
+    const aw = data.challenge ? W - 176 - 282 : W - 176;
     ctx.fillStyle = 'rgba(217,180,108,.14)';
-    roundRect(ctx, 88, py - 6, W - 176, 38, 8);
+    roundRect(ctx, 88, py - 6, aw, 38, 8);
     ctx.fill();
     ctx.fillStyle = '#f7e3b4';
     ctx.font = `600 17px ${SANS}`;
-    ctx.fillText(`히든 업적 · ${fit(ctx, data.achievement, W - 300)}`, 104, py + 19);
+    ctx.fillText(`${L.ach} · ${fit(ctx, data.achievement, aw - 110)}`, 104, py + 19);
     py += 48;
+  }
+
+  /* ---------- 오늘의 챌린지 도장 ---------- */
+  if (data.challenge) {
+    const cw = 262;
+    const cx = W - 88 - cw;
+    const cy = 1122;
+    ctx.save();
+    ctx.strokeStyle = 'rgba(201,162,74,.9)';
+    ctx.fillStyle = 'rgba(201,162,74,.12)';
+    roundRect(ctx, cx, cy, cw, 44, 7);
+    ctx.fill();
+    ctx.lineWidth = 1.6;
+    ctx.stroke();
+    ctx.strokeStyle = 'rgba(201,162,74,.45)';
+    roundRect(ctx, cx + 4, cy + 4, cw - 8, 36, 5);
+    ctx.stroke();
+    ctx.fillStyle = '#f0d491';
+    ctx.font = `700 13px ${SANS}`;
+    ctx.fillText(`✦ ${L.challenge}`, cx + 14, cy + 19);
+    ctx.fillStyle = 'rgba(244,236,216,.72)';
+    ctx.font = `400 10.5px ${SANS}`;
+    ctx.fillText(fit(ctx, data.challenge.text || '', cw - 28), cx + 14, cy + 33);
+    ctx.restore();
   }
 
   /* ---------- 도감 ---------- */
@@ -361,11 +386,11 @@ export function drawResultCard(canvas, data) {
     const c = data.codex;
     ctx.fillStyle = 'rgba(244,236,216,.5)';
     ctx.font = `500 16px ${MONO}`;
-    ctx.fillText(`도감 ${c.pct}%${c.title ? ` · ${c.title}` : ''}`, 88, codexY);
+    ctx.fillText(`${L.codex} ${c.pct}%${c.title ? ` · ${c.title}` : ''}`, 88, codexY);
     ctx.textAlign = 'right';
     ctx.fillStyle = 'rgba(244,236,216,.34)';
     ctx.font = `400 14px ${MONO}`;
-    ctx.fillText(`특성 ${c.traits}/${c.traitsTotal} · 소지품 ${c.items}/${c.itemsTotal} · 엔딩 ${c.endingKinds}/${c.endingKindsTotal}`, W - 88, codexY);
+    ctx.fillText(`${L.fates} ${c.traits}/${c.traitsTotal} · ${L.items} ${c.items}/${c.itemsTotal} · ${L.endings} ${c.endingKinds}/${c.endingKindsTotal}`, W - 88, codexY);
     ctx.textAlign = 'left';
     ctx.fillStyle = 'rgba(255,255,255,.10)';
     roundRect(ctx, 88, codexY + 14, W - 176, 8, 4);
@@ -381,7 +406,7 @@ export function drawResultCard(canvas, data) {
 
   ctx.fillStyle = '#f4ecd8';
   ctx.font = `600 26px ${SERIF}`;
-  ctx.fillText('너도 열 번 살아봐', 88, 1264);
+  ctx.fillText(L.tagline, 88, 1264);
   ctx.fillStyle = 'rgba(244,236,216,.55)';
   ctx.font = `400 18px ${MONO}`;
   ctx.fillText(data.url || 'tlschs10038.github.io/Game/possession', 88, 1296);
@@ -406,6 +431,67 @@ export function drawResultCard(canvas, data) {
   ctx.font = `400 10px ${MONO}`;
   ctx.fillText(String(data.date || '').replace(/-/g, '.'), seal / 2, 66);
   ctx.textAlign = 'left';
+  ctx.restore();
+}
+
+/** 궤적 글리프를 Canvas 로 직접 그린다(이모지 폰트 의존 없음). */
+function drawJourneyGlyph(ctx, em, cx, cy, r) {
+  const set = {
+    '🟩': ['#4f9c6b', 'plus'], '🟨': ['#c7a13f', 'wave'], '🟥': ['#b8452e', 'minus'],
+    '🟦': ['#4f5f96', 'gem'], '🟧': ['#c07a3a', 'wave'], '🟪': ['#7a5a96', 'wave'],
+    '⭐': ['#e0bf78', 'star'], '💀': ['#8a8578', 'skull'], '⬛': ['#2a2a30', 'empty'],
+    '⬜': ['#4a4a52', 'outline'],
+  };
+  const [color, kind] = set[em] || ['#6b6456', 'wave'];
+  ctx.save();
+  ctx.strokeStyle = color;
+  ctx.fillStyle = color;
+  ctx.lineWidth = 2.2;
+  ctx.lineCap = 'round';
+  if (kind === 'star') {
+    ctx.beginPath();
+    for (let i = 0; i < 10; i++) {
+      const a = -Math.PI / 2 + i * Math.PI / 5;
+      const rr = i % 2 === 0 ? r : r * 0.45;
+      const px = cx + Math.cos(a) * rr;
+      const py = cy + Math.sin(a) * rr;
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    }
+    ctx.closePath();
+    ctx.fill();
+  } else if (kind === 'skull') {
+    ctx.beginPath();
+    ctx.arc(cx, cy - 2, r * 0.72, Math.PI * 0.1, Math.PI * 0.9 * -1, true);
+    ctx.arc(cx, cy - 2, r * 0.72, Math.PI * 1.9, Math.PI * 0.1, true);
+    ctx.closePath();
+    ctx.fill();
+    ctx.fillStyle = '#121218';
+    ctx.beginPath(); ctx.arc(cx - r * 0.28, cy - 3, r * 0.15, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(cx + r * 0.28, cy - 3, r * 0.15, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = color; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(cx - r * 0.3, cy + r * 0.55); ctx.lineTo(cx + r * 0.3, cy + r * 0.55); ctx.stroke();
+  } else if (kind === 'plus') {
+    ctx.beginPath();
+    ctx.moveTo(cx - r * 0.55, cy); ctx.lineTo(cx + r * 0.55, cy);
+    ctx.moveTo(cx, cy - r * 0.55); ctx.lineTo(cx, cy + r * 0.55);
+    ctx.stroke();
+  } else if (kind === 'minus') {
+    ctx.beginPath(); ctx.moveTo(cx - r * 0.55, cy); ctx.lineTo(cx + r * 0.55, cy); ctx.stroke();
+  } else if (kind === 'wave') {
+    ctx.beginPath();
+    ctx.moveTo(cx - r * 0.5, cy + r * 0.32);
+    ctx.lineTo(cx + r * 0.5, cy - r * 0.32);
+    ctx.stroke();
+  } else if (kind === 'gem') {
+    ctx.beginPath();
+    ctx.moveTo(cx, cy - r * 0.65); ctx.lineTo(cx + r * 0.55, cy); ctx.lineTo(cx, cy + r * 0.65); ctx.lineTo(cx - r * 0.55, cy);
+    ctx.closePath(); ctx.stroke();
+  } else if (kind === 'empty') {
+    ctx.globalAlpha = 0.5;
+    ctx.beginPath(); ctx.arc(cx, cy, r * 0.18, 0, Math.PI * 2); ctx.fill();
+  } else {
+    ctx.beginPath(); ctx.arc(cx, cy, r * 0.45, 0, Math.PI * 2); ctx.stroke();
+  }
   ctx.restore();
 }
 

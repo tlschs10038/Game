@@ -24,9 +24,9 @@
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-07"
   },
   "sns_promo_post": {
-    "text": "1966년 산골 우체국의 우편집배원. 주소 없는 소포와 눈보라 사이에서 열 번의 선택. 오늘은 누구의 이름을 기억할까요. #타인의오늘 #우편집배원 #10턴인생",
+    "text": "1966년 산골 우체국의 우편집배원. 주소 없는 소포와 눈보라 사이에서 열 번의 선택. 오늘은 누구의 이름을 기억할까요. #살아본적없는오늘 #우편집배원 #10턴인생",
     "hashtags": [
-      "#타인의오늘",
+      "#살아본적없는오늘",
       "#우편집배원",
       "#10턴인생"
     ]
@@ -116,7 +116,8 @@
               "luck": -2,
               "reputation": -3
             },
-            "outcome_text": "가방이 무거워졌다. 편지보다 전단이 먼저 눈에 띄었다."
+            "outcome_text": "가방이 무거워졌다. 편지보다 전단이 먼저 눈에 띄었다.",
+            "flag": "leaflet-deal"
           },
           {
             "id": "2B",
@@ -130,7 +131,8 @@
               "luck": 2,
               "reputation": 3
             },
-            "outcome_text": "가방은 가벼웠다. 대신 다음 달 인쇄 값은 내 몫이었다."
+            "outcome_text": "가방은 가벼웠다. 대신 다음 달 인쇄 값은 내 몫이었다.",
+            "flag": "clean-bag"
           }
         ],
         "visual_group": "deal"
@@ -341,7 +343,8 @@
               "items_all": [
                 "mk-notebook"
               ]
-            }
+            },
+            "flag": "shared-mail"
           }
         ],
         "visual_group": "deal"
@@ -387,7 +390,14 @@
             "outcome_text": "아침에 갔더니 집이 비어 있었다. 등기는 사흘을 더 가방에 있었다."
           }
         ],
-        "visual_group": "crisis"
+        "visual_group": "crisis",
+        "echoes": [
+          {
+            "flag": "clean-bag",
+            "label": "가볍게 지킨 가방",
+            "line": "산길이 유난히 길다. 문가에 서 있던 노인이 전단은 넣지 않고 편지만 다니던 집배원을 기억한다며 윗길로 가 보라고 손짓한다."
+          }
+        ]
       },
       {
         "turn": 8,
@@ -492,7 +502,34 @@
             }
           }
         ],
-        "visual_group": "windfall"
+        "visual_group": "windfall",
+        "echoes": [
+          {
+            "flag": "leaflet-deal",
+            "label": "인쇄소 장부",
+            "line": "인쇄소 주인은 전단을 받아 간 집을 장부에 적어 두었다. 이 이름이 있다면 그 책 안에 있다.",
+            "choice": {
+              "id": "9D",
+              "label": "인쇄소에 가서 장부를 펼쳐 본다",
+              "tags": [
+                "계산",
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 4
+              },
+              "outcome_text": "장부에는 전단을 받아 간 집이 집집마다 적혀 있었다. 이름은 주인의 필체로 맨 끝에 있었다."
+            }
+          },
+          {
+            "flag": "clean-bag",
+            "label": "편지만 넣던 버릇",
+            "line": "전단을 섞지 않았던 덕에, 마을의 늙은이들은 누가 보냈는지 묻기 전에 먼저 문을 열어 준다."
+          }
+        ]
       },
       {
         "turn": 10,
@@ -536,7 +573,14 @@
             "outcome_text": "바퀴가 반들반들해졌다. 세 통은 서랍에 들어갔다."
           }
         ],
-        "visual_group": "rest"
+        "visual_group": "rest",
+        "echoes": [
+          {
+            "flag": "shared-mail",
+            "label": "편지를 대신 받아 준 열 집",
+            "line": "한때 내 대신 편지를 받아 주었던 열 집이 장터 문 앞에 서서, 마지막 편지를 하나씩 들고 기다리고 있다."
+          }
+        ]
       }
     ],
     "secret_achievement": {

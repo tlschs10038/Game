@@ -1,0 +1,657 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-06",
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T11:25:37.834Z",
+    "generator": "manual",
+    "source": "fallback-1",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "Late Joseon peddler, ten choices at the market",
+    "meta_description": "Become a peddler carrying salt and cotton between markets in late Joseon. Ten choices before tolls, rice prices and a guild.",
+    "keywords": [
+      "Joseon peddler",
+      "market day",
+      "rice price",
+      "interactive story",
+      "life simulation"
+    ],
+    "og_title": "Late Joseon, the peddler on the market road",
+    "og_description": "Everything you own on your back, ten choices from market to market.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-06"
+  },
+  "sns_promo_post": {
+    "text": "Everything you own on your back, ten choices from market to market. #AnUnlivedToday #Joseon #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Joseon",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "Late Joseon, a peddler on the market road",
+    "era_hook": "Everything you own rides on your back, from market to market.",
+    "era_intro": "Late Joseon. Markets open every five days. Men carried salt and cotton cloth on their backs and walked from one market town to the next. Prices were settled by bargaining, and credit was kept in a ledger. Today you are a twenty-eight-year-old peddler. One pack, one ledger, and a market that does not know your name yet are waiting.",
+    "era_visual_style": "muted celadon and ochre palette, wide establishing shots, layered mountain silhouettes, paper lantern warm accents, flat vector illustration, limited palette, subtle grain",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "통행세 인상",
+      "쌀값 폭등",
+      "상권 독점"
+    ],
+    "starting_stats": {
+      "health": 42,
+      "wealth": 40,
+      "luck": 50,
+      "reputation": 38
+    },
+    "game_over_reason": "You could no longer walk even with the pack on. The market is still open, but your share of it is over.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "A field where the market has gathered. Your pack is half salt, half cotton. At sunrise the crowd surges and the first customer asks your price.",
+        "visual_prompt": "Korean market field at dawn, wooden carrying frames stacked with salt sacks and fabric bolts, crowd gathering, misty mountain ridge, warm lantern light, wide establishing shot, flat vector illustration, muted palette",
+        "visual_category": "era",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Price low and turn it over fast",
+            "tags": [
+              "검소"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 9,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "Half of it was gone by noon. Your hands ached and the chest grew light."
+          },
+          {
+            "id": "1B",
+            "label": "Take the price written in your ledger",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 1,
+              "reputation": 7
+            },
+            "outcome_text": "People bargained, and some did not look back. Still, the principle remained."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "At night the innkeeper offers you credit. Take it now, he says, and you can make a killing at tomorrow's market. But a debt is a debt.",
+        "visual_prompt": "Night interior of a Korean inn, ledger and ink stone on a low wooden table, warm oil lamp, two silhouettes negotiating, deep shadow, close composition, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "joseon",
+          "ledger",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Take the credit and grow the stake",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 13,
+              "luck": -8,
+              "reputation": 0
+            },
+            "outcome_text": "The stake grew. Your sleep grew shallow, and one more name was added to the bottom of the ledger.",
+            "flag": "big-stake"
+          },
+          {
+            "id": "2B",
+            "label": "Buy only as much as you own",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "It was small, but it was mine. My steps back home were light.",
+            "flag": "no-debt"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "situation": "Rain pours down on the road between markets. You have only one cloth to cover the load. Protect your body and the goods get wet.",
+        "visual_prompt": "Heavy rain on a mountain path, a lone figure carrying a pack, wet ground reflections, dark storm clouds, bent grass, flat vector illustration, high contrast silhouettes",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "rain",
+          "mountain"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Cover the load and walk through the rain",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": 4
+            },
+            "outcome_text": "The next day your body ached. The load was fine, and your companions reached out first."
+          },
+          {
+            "id": "3B",
+            "label": "Shelter under a tree",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -8,
+              "luck": 3,
+              "reputation": -3
+            },
+            "outcome_text": "The rain stopped, but half the market was over. The remaining cotton was damp."
+          },
+          {
+            "id": "3C",
+            "label": "Send word to a regular and leave the load with him",
+            "tags": [
+              "계산",
+              "의리"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 6,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "The regular took the load. The rain soaked me instead of the goods.",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": true,
+        "situation": "The magistrate's office has set a new toll on every road into the market. Twice last month's. The peddlers at the checkpoint are muttering.",
+        "visual_prompt": "Crowd of merchants waiting at a toll gate, low wooden fence, dust in cold morning light, resentful silhouettes, wide shot, flat vector illustration, muted earth tones",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "joseon",
+          "crowd",
+          "gate"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Pay the toll and enter",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -11,
+              "luck": -2,
+              "reputation": 3
+            },
+            "outcome_text": "You paid and went in. You traded for a day, but a large part of the chest went out at the checkpoint."
+          },
+          {
+            "id": "4B",
+            "label": "Take the back road around",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 6,
+              "luck": -6,
+              "reputation": -2
+            },
+            "outcome_text": "The side road was long and rough. You saved the toll, but word spread that someone had informed the magistrate."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "A peddler who walks with you has twisted his ankle. Carrying his load too will slow you down.",
+        "visual_prompt": "Two travelers resting on a roadside, one seated with a wrapped ankle, packs on the ground, long evening shadows, quiet composition, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "joseon",
+          "rest",
+          "road"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Carry his load with him",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -4,
+              "luck": 1,
+              "reputation": 11
+            },
+            "outcome_text": "The day stretched like half a week. But his family learned my name.",
+            "flag": "shared-load"
+          },
+          {
+            "id": "5B",
+            "label": "Hurry ahead and claim a good spot",
+            "tags": [
+              "이기"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 7,
+              "luck": -3,
+              "reputation": -9
+            },
+            "outcome_text": "I got a good spot. He arrived later and sat down on empty ground."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "It is a bad harvest year and the price of rice has doubled in three days. People buy millet instead. The rice stacked in your chest weighs on your mind.",
+        "visual_prompt": "Empty grain sacks and a nearly empty market stall, worried buyers, cold gray light, sparse composition, flat vector illustration, muted palette",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Hold the rice and sell when it rises more",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 15,
+              "luck": -5,
+              "reputation": -10
+            },
+            "outcome_text": "The price rose further. The chest grew heavy, but familiar faces began avoiding my eyes.",
+            "check": {
+              "base": 46,
+              "stat": "wealth"
+            },
+            "outcomes": {
+              "great": {
+                "text": "값이 세 배까지 뛰었다. 통이 무거워졌지만, 아는 얼굴들이 하나둘 눈을 피했다."
+              },
+              "fail": {
+                "text": "값은 오르다 꺾였고, 쌓아 둔 쌀은 눅눅해졌다. 욕심이 먼저 상했다."
+              }
+            }
+          },
+          {
+            "id": "6B",
+            "label": "Sell the rice at its fair price",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 9,
+              "luck": 1,
+              "reputation": 10
+            },
+            "outcome_text": "The price was rising and only we sold fair. Someone thanked us; someone called us fools."
+          },
+          {
+            "id": "6C",
+            "label": "Read where the price will go and propose it to the guild first",
+            "tags": [
+              "계산",
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 10,
+              "luck": -2,
+              "reputation": 5
+            },
+            "outcome_text": "I named the turn before it came. People half believed me, half followed.",
+            "requires": {
+              "traits_any": [
+                "merchant-nose"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "You fall asleep in the inn courtyard and hear someone going through your pack. The yard is dark and the dog does not bark.",
+        "visual_prompt": "Dark courtyard at night, silhouetted figure crouching beside a travel pack, faint lamp from a window, long shadows, tense low light, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "night",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Shout and wake the yard",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 6
+            },
+            "outcome_text": "The thief went over the wall. With a bruised shoulder, the neighbours called my name."
+          },
+          {
+            "id": "7B",
+            "label": "Hold your breath and watch",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -9,
+              "luck": 4,
+              "reputation": -6
+            },
+            "outcome_text": "One roll of the finest cotton disappeared. I told nobody the next day."
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "situation": "A large inn has bought up half the market. Now nothing can be sold without passing through its hands.",
+        "visual_prompt": "Large wooden warehouse dominating a small market street, tiny merchants in its shadow, cold overcast light, wide low angle, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Join the guild and take a place",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 9,
+              "luck": 1,
+              "reputation": -5
+            },
+            "outcome_text": "I got a place. But the voice that set my prices grew quieter every day."
+          },
+          {
+            "id": "8B",
+            "label": "Move to a smaller market",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -8,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "Fewer people and a longer road. But the voice calling the price was still mine."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "no-debt",
+            "label": "A ledger with no debt",
+            "line": "The guild man opens his book and finds no loan under your name. He cannot press you the way he presses the others.",
+            "choice": {
+              "id": "8C",
+              "label": "Refuse the guild with a clean ledger",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": -4,
+                "luck": 4,
+                "reputation": 7
+              },
+              "outcome_text": "He closed his book. Without a debt to hold over me, he had nothing to sell but his own price."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "situation": "Snow has come. The dawn road is frozen and the pack is heavier than in summer. One day is left before the next market.",
+        "visual_prompt": "Snowy mountain path before sunrise, single figure with a heavy pack, blue shadows, faint warm light ahead, minimal composition, flat vector illustration",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "snow",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Push on and cross in one day",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": 8,
+              "luck": -4,
+              "reputation": 0
+            },
+            "outcome_text": "We reached the market at dusk. My fingertips were too frozen to untie the cotton sack.",
+            "check": {
+              "base": 52,
+              "stat": "health"
+            },
+            "outcomes": {
+              "great": {
+                "text": "해가 지기 전에 장에 닿았다. 손끝이 얼었지만 등짐은 온전했다."
+              },
+              "fail": {
+                "text": "길을 잃고 밤을 넘겼다. 장은 끝나 있었고, 몸은 얼어붙었다."
+              }
+            }
+          },
+          {
+            "id": "9B",
+            "label": "Stay a day at the inn",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 6,
+              "wealth": -7,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "One day lost. But I warmed my body and did not force the road."
+          },
+          {
+            "id": "9C",
+            "label": "Ask the well-known peddlers for the way",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 6,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "The peddlers marked the path and one of them carried a load for me.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "The last market. People recognize your pack. One name in the ledger is still unpaid.",
+        "visual_prompt": "End of a market day, empty stalls, low sun through dust, one merchant closing a ledger, long shadows, warm and muted, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Close the ledger and pay every debt",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 12
+            },
+            "outcome_text": "No debt was left in the ledger. The pack was light and the name was heavy."
+          },
+          {
+            "id": "10B",
+            "label": "Keep seed money for the next season",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 11,
+              "luck": 0,
+              "reputation": -3
+            },
+            "outcome_text": "I promised myself the next season. One unpaid name stayed in the corner of the ledger."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "shared-load",
+            "label": "The family of the man you carried",
+            "line": "At the market gate, the family of the peddler whose load you carried waits with a jar of rice and a place already cleared for your pack."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "ledger-name",
+      "title": "The Name Left in the Ledger",
+      "hint": "Choose people before price, and carry the market through to the end.",
+      "condition": {
+        "min_stats": {
+          "reputation": 70,
+          "luck": 55
+        },
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "A Name That Connects Markets",
+        "description": "People remember your name before your price. A man who began with one pack has become the measure of the market. Next season, and the season after.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "wealth": 42
+          }
+        }
+      },
+      "normal": {
+        "title": "One Pack, One Honest Life",
+        "description": "You neither made a fortune nor lost one. Ten days traded meals for credit. The numbers in the ledger are small, but there is no name you want erased.",
+        "condition": {
+          "min_stats": {
+            "reputation": 30
+          }
+        }
+      },
+      "bad": {
+        "title": "An Empty Pack",
+        "description": "The pack is light on the way home. All that remains is a damp ledger and a few names. Who will remember you at the next market?",
+        "condition": {}
+      }
+    },
+    "hidden_ending": {
+      "title": "The Man Who Left People, Not Numbers",
+      "description": "People come back without asking for a discount, and a name passes checkpoints without a toll. The pack is light and the ledger owes nothing. Next season the market will remember you first.",
+      "condition": {
+        "min_stats": {
+          "reputation": 70,
+          "luck": 55
+        },
+        "items_all": [
+          "jo-ledger"
+        ],
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 2
+      }
+    }
+  }
+}

@@ -1,5 +1,5 @@
 /**
- * sw.js — 타인의 오늘 PWA 서비스 워커.
+ * sw.js — 살아본 적 없는 오늘 PWA 서비스 워커.
  *
  * 원칙
  *  · 항상 네트워크를 먼저 본다. 성공하면 캐시를 갱신하고, 실패할 때만 캐시를 쓴다.
@@ -7,7 +7,7 @@
  *  · 오프라인이어도 마지막으로 연 화면과 자산은 열린다.
  *  · TWA(구글 플레이) 요구사항: fetch 핸들러 + 오프스크린 시작 화면 + 아이콘은 manifest.json.
  */
-const CACHE = 'tone-today-v1';
+const CACHE = 'unlived-today-v2';
 const SHELL = [
   './',
   './index.html',
@@ -34,6 +34,10 @@ const SHELL = [
   './assets/js/ads.js',
   './assets/js/feedback.js',
   './assets/js/config.js',
+  './assets/js/bgm.js',
+  './assets/js/i18n.js',
+  './assets/js/foreshadow.js',
+  './assets/js/challenge.js',
   './images/favicon.svg',
   './images/icons/icon-192.png',
   './images/icons/icon-512.png',

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   stage.css — 타인의 오늘 v6 '스토리 무대'
+   stage.css — 살아본 적 없는 오늘 v6 '스토리 무대'
    게임 본편(#screen-play)만 담당한다. 시작·엔딩 화면은 style.css 그대로.
    모바일 퍼스트 · 100dvh · 엄지 영역 하단 고정 · 다크 시네마틱.
    ========================================================================== */
@@ -61,6 +61,7 @@ body.is-playing main.wrap { max-width: none; padding: 0; }
 .stage__layer--bg {
   transform: translate3d(calc(var(--px) * -9px), calc(var(--py) * -7px), 0) scale(1.06);
   transition: transform .35s cubic-bezier(.2, .7, .2, 1);
+  background-color: #0a0a0c;
 }
 .stage__layer--bg img {
   width: 100%;
@@ -138,6 +139,28 @@ body.is-playing main.wrap { max-width: none; padding: 0; }
 }
 .stage__char svg .ch-rim { animation: rimPulse 4.2s ease-in-out infinite; }
 @keyframes rimPulse { 0%, 100% { opacity: .38; } 50% { opacity: .72; } }
+/* 표정·자세 3단 — 평온 / 위기·긴장 / 환희·성공 */
+.stage__char .ch-face { opacity: 0; transition: opacity .35s ease; }
+.stage__char[data-mood="calm"] .ch-face--calm { opacity: .9; }
+.stage__char[data-mood="tense"] .ch-face--tense { opacity: 1; }
+.stage__char[data-mood="joy"] .ch-face--joy { opacity: 1; }
+.stage__char[data-mood="tense"] { --ch-eye: #ff8a5c; }
+.stage__char[data-mood="joy"] { --ch-eye: #ffe2a6; }
+.stage__char[data-mood="tense"] svg .ch-breathe {
+  animation: charBreatheTense 2.4s ease-in-out infinite;
+  filter: brightness(.92);
+}
+.stage__char[data-mood="joy"] svg .ch-breathe { animation: charBreatheJoy 1.9s ease-in-out infinite; }
+.stage__char[data-mood="tense"] .ch-face--tense { filter: drop-shadow(0 0 6px rgba(255,122,82,.55)); }
+.stage__char[data-mood="joy"] .ch-face--joy { filter: drop-shadow(0 0 8px rgba(255,226,166,.65)); }
+@keyframes charBreatheTense {
+  0%, 100% { transform: scaleY(.975) translateY(3px) rotate(-1.2deg); }
+  50% { transform: scaleY(.99) translateY(1px) rotate(-1.6deg); }
+}
+@keyframes charBreatheJoy {
+  0%, 100% { transform: translateY(-3px) scaleY(1.015) rotate(.6deg); }
+  50% { transform: translateY(-9px) scaleY(1.03) rotate(1deg); }
+}
 .stage__char.is-react-gain { animation: charGain .8s ease-out; }
 .stage__char.is-react-loss { animation: charLoss .6s cubic-bezier(.36, .07, .19, .97); }
 .stage__char.is-react-hit { animation: charHit .5s cubic-bezier(.36, .07, .19, .97); }
@@ -704,6 +727,17 @@ body.is-critical .stage__scene::before {
 }
 
 .choice--sealed { border-style: dashed; }
+/* 무대(다크) 위에서는 잠긴 선택지도 종이색이 아니라 어두운 판으로 — 이전 라이트 테마 규칙을 덮는다. */
+#screen-play .choice--sealed.is-locked,
+#screen-play .choice--sealed.is-locked:disabled {
+  opacity: .55;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .01)), rgba(14, 17, 22, .72);
+  border-color: rgba(255, 255, 255, .18);
+  color: #f4efe4;
+  cursor: not-allowed;
+}
+#screen-play .choice--sealed.is-locked .choice__label { color: rgba(255, 255, 255, .52); }
+#screen-play .choice--sealed.is-locked .choice__key { color: rgba(255, 255, 255, .45); border-color: rgba(255, 255, 255, .2); }
 .choice--sealed.is-locked { opacity: .5; }
 .choice--sealed.is-locked .choice__lock { color: rgba(255, 255, 255, .38); }
 .choice--sealed.is-open {
@@ -1247,6 +1281,7 @@ body.is-playing #screen-npc #btn-npc-next { width: 100%; min-height: 52px; borde
   .stage__glow,
   .stage__char svg .ch-breathe,
   .stage__char svg .ch-rim,
+  .stage__char[data-mood] svg .ch-breathe,
   .dialog[data-state="typing"] .dialog__text::after,
   .dialog__cue,
   .ticks i.is-now,
@@ -1408,7 +1443,7 @@ body.is-ended .grade {
 /* 플레이·결산·조우 화면에서는 피드백 위젯을 숨긴다(엔딩·시작 화면에서만). */
 body.is-playing #feedback { display: none; }
 
-/* 긴 이름(타인의 오늘)이 좁은 화면에서 로고를 두 줄로 깨뜨리지 않게 */
+/* 긴 이름(살아본 적 없는 오늘)이 좁은 화면에서 로고를 두 줄로 깨뜨리지 않게 */
 @media (max-width: 460px) {
   .site-head__in {
     flex-wrap: wrap;

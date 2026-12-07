@@ -62,6 +62,7 @@ export class Dialog {
     this._last = 0;
     this._soundAt = 0;
     this._doneOnce = false;
+    this.speed = 1;
 
     box?.addEventListener('click', (e) => {
       if (e.target.closest('#dlg-skip')) return;
@@ -120,9 +121,15 @@ export class Dialog {
     const now = performance.now();
     const dt = now - this._last;
     this._last = now;
-    const per = 26; // ms per char
+    if (this.speed >= 4) { this.paint(this.chars); return; }
+    const per = 26 / this.speed; // ms per char
     const add = Math.max(1, Math.round(dt / per));
     this.paint(this.shown + add);
+  }
+
+  /** 대사 속도 — 1 = 보통, 4 = 쾌속(사실상 즉시). */
+  setSpeed(mult = 1) {
+    this.speed = Math.max(1, Number(mult) || 1);
   }
 
   paint(n) {
@@ -151,7 +158,7 @@ export class Dialog {
     if (this.cueEl) this.cueEl.hidden = false;
     if (this.skipEl) this.skipEl.hidden = this.i >= this.beats.length - 1;
     if (this.auto) {
-      const delay = Math.min(2600, 900 + [... beat.text].length * 34);
+      const delay = Math.min(2600, 900 + [...beat.text].length * 34) / this.speed;
       this._autoTimer = setTimeout(() => this.next(), delay);
     }
   }

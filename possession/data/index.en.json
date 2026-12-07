@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "site": "An Unlived Today",
+  "base_url": "https://tlschs10038.github.io/Game/possession/en/",
+  "updated_at": "2026-12-07T09:00:00.000Z",
+  "count": 3,
+  "latest": "2026-12-07",
+  "games": [
+    {
+      "date": "2026-12-07",
+      "game_id": "2026-12-07",
+      "era_title": "1966, the postman of a mountain village",
+      "era_hook": "One bicycle wheel over the ridge. Today there is a parcel with no address.",
+      "era_intro": "1966, a small post office below the mountain. Twice a day a bicycle crosses the ridge, and you learn people's names before their street numbers. In a village that has only just begun to use house numbers, many doors still trust names over digits. This morning the storeroom is full of letters, and one parcel in your bag has no address at all. You are the postman of this village. A step is a delivery, and a name is an address.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1966 postman",
+        "mountain post office",
+        "parcel without address",
+        "life simulation",
+        "interactive story"
+      ],
+      "page_title": "1966 postman, ten turns over the mountain",
+      "meta_description": "Become a postman in a 1966 mountain village. Ten choices between a nameless parcel and a snowstorm.",
+      "trending_keywords_used": [
+        "배달 지연",
+        "주소 없는 집",
+        "분실 신고"
+      ],
+      "ending_titles": {
+        "legendary": "A Name That Crosses Mountains",
+        "normal": "Twice a Day on One Bicycle",
+        "bad": "The Wheel That Stopped"
+      },
+      "path": "data/games/2026-12-07.en.json"
+    },
+    {
+      "date": "2026-12-06",
+      "game_id": "2026-12-06",
+      "era_title": "Late Joseon, a peddler on the market road",
+      "era_hook": "Everything you own rides on your back, from market to market.",
+      "era_intro": "Late Joseon. Markets open every five days. Men carried salt and cotton cloth on their backs and walked from one market town to the next. Prices were settled by bargaining, and credit was kept in a ledger. Today you are a twenty-eight-year-old peddler. One pack, one ledger, and a market that does not know your name yet are waiting.",
+      "visual_era": "joseon",
+      "keywords": [
+        "Joseon peddler",
+        "market day",
+        "rice price",
+        "interactive story",
+        "life simulation"
+      ],
+      "page_title": "Late Joseon peddler, ten choices at the market",
+      "meta_description": "Become a peddler carrying salt and cotton between markets in late Joseon. Ten choices before tolls, rice prices and a guild.",
+      "trending_keywords_used": [
+        "통행세 인상",
+        "쌀값 폭등",
+        "상권 독점"
+      ],
+      "ending_titles": {
+        "legendary": "A Name That Connects Markets",
+        "normal": "One Pack, One Honest Life",
+        "bad": "An Empty Pack"
+      },
+      "path": "data/games/2026-12-06.en.json"
+    },
+    {
+      "date": "2026-12-04",
+      "game_id": "2026-12-04",
+      "era_title": "2086, a data courier in orbit",
+      "era_hook": "Data has no weight. Its price does.",
+      "era_intro": "2086. Data still travels between Earth and orbit by hand, because there is a last stretch that automation cannot take. You are the courier who crosses that stretch. Today's load is a single data chip, and the recipient is somewhere among three orbital stations.",
+      "visual_era": "sci_future",
+      "keywords": [
+        "2086 courier",
+        "orbital station",
+        "data chip",
+        "sci-fi story",
+        "interactive fiction"
+      ],
+      "page_title": "2086 orbital data courier, ten turns of chips",
+      "meta_description": "Become a 2086 data courier between orbital stations. Ten choices before censorship, fares and automation.",
+      "trending_keywords_used": [
+        "데이터 검열",
+        "궤도 요금 인상",
+        "자동화 대체"
+      ],
+      "ending_titles": {
+        "legendary": "The Last Delivery in Orbit",
+        "normal": "One Clean Run",
+        "bad": "The Recovered Chip"
+      },
+      "path": "data/games/2026-12-04.en.json"
+    }
+  ]
+}

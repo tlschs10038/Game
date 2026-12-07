@@ -5,6 +5,7 @@
 import { SITE } from './config.js';
 import { mountAds } from './ads.js';
 import { mountFeedback } from './feedback.js';
+import { isEN, t } from './i18n.js';
 
 const listEl = document.querySelector('#archive-list');
 const countEl = document.querySelector('#archive-count');
@@ -19,12 +20,12 @@ async function boot() {
   mountAds();
   mountFeedback(document.querySelector('#feedback'));
   try {
-    const index = await fetch('data/index.json', { cache: 'no-cache' }).then((r) => {
+    const index = await fetch(isEN ? 'data/index.en.json' : 'data/index.json', { cache: 'no-cache' }).then((r) => {
       if (!r.ok) throw new Error(r.status);
       return r.json();
     });
     games = index.games || [];
-    document.title = `지난 인생 아카이브 | ${SITE.name}`;
+    document.title = isEN ? `Past lives archive | ${t('site.name')}` : `지난 인생 아카이브 | ${t('site.name')}`;
     render(games);
     if (searchEl) {
       searchEl.addEventListener('input', () => {
@@ -36,13 +37,13 @@ async function boot() {
       });
     }
   } catch (e) {
-    listEl.innerHTML = `<p class="archive__error">아카이브를 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</p>`;
+    listEl.innerHTML = `<p class="archive__error">${isEN ? 'Could not load the archive. Please try again in a moment.' : '아카이브를 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.'}</p>`;
     console.error(e);
   }
 }
 
 function render(items) {
-  countEl.textContent = `${items.length}편`;
+  countEl.textContent = isEN ? `${items.length} stories` : `${items.length}편`;
   emptyEl.hidden = items.length !== 0;
   if (!items.length) {
     listEl.innerHTML = '';
@@ -58,7 +59,7 @@ function render(items) {
 
   listEl.innerHTML = [...groups.entries()].map(([month, list]) => `
     <section class="month">
-      <h2 class="month__title">${month.replace('-', '년 ')}월</h2>
+      <h2 class="month__title">${isEN ? monthText(month) : month.replace('-', '년 ') + '월'}</h2>
       ${list.map(card).join('')}
     </section>
   `).join('');
@@ -69,16 +70,22 @@ function card(g) {
   const keywords = (g.keywords || []).slice(0, 3).map((k) => `<span class="tag">${esc(k)}</span>`).join('');
   return `
     <article class="entry">
-      <a class="entry__link" href="./?date=${encodeURIComponent(g.date)}">
+      <a class="entry__link" href="${isEN ? 'en/' : './'}?date=${encodeURIComponent(g.date)}">
         <span class="entry__date">${d}</span>
         <h3 class="entry__title">${esc(g.era_title)}</h3>
         <p class="entry__hook">${esc(g.era_hook)}</p>
         <p class="entry__desc">${esc(excerpt(g.meta_description, 90))}</p>
         <span class="entry__tags">${keywords}</span>
-        <span class="entry__go">플레이 →</span>
+        <span class="entry__go">${isEN ? 'Play →' : '플레이 →'}</span>
       </a>
     </article>
   `;
+}
+
+function monthText(month) {
+  const [y, m] = String(month).split('-');
+  const names = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  return `${names[Number(m) - 1] || m} ${y}`;
 }
 
 function excerpt(s, n) {

@@ -1,0 +1,648 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-04",
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T21:00:00+09:00",
+    "generator": "factory-v1",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "2086 orbital data courier, ten turns of chips",
+    "meta_description": "Become a 2086 data courier between orbital stations. Ten choices before censorship, fares and automation.",
+    "keywords": [
+      "2086 courier",
+      "orbital station",
+      "data chip",
+      "sci-fi story",
+      "interactive fiction"
+    ],
+    "og_title": "2086, the data courier in orbit",
+    "og_description": "A weightless chip with a heavy price. Ten choices across the orbital stations.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-04"
+  },
+  "sns_promo_post": {
+    "text": "A weightless chip with a heavy price. Ten choices across the orbital stations. #AnUnlivedToday #scifi #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#scifi",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "2086, a data courier in orbit",
+    "era_hook": "Data has no weight. Its price does.",
+    "era_intro": "2086. Data still travels between Earth and orbit by hand, because there is a last stretch that automation cannot take. You are the courier who crosses that stretch. Today's load is a single data chip, and the recipient is somewhere among three orbital stations.",
+    "era_visual_style": "orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+    "visual_era": "sci_future",
+    "trending_keywords_used": [
+      "데이터 검열",
+      "궤도 요금 인상",
+      "자동화 대체"
+    ],
+    "starting_stats": {
+      "health": 50,
+      "wealth": 40,
+      "luck": 48,
+      "reputation": 40
+    },
+    "game_over_reason": "The chip was recovered and your name was erased from the delivery record.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "Pre-flight inspection. One chip, one oxygen tank, and today's route on the screen.",
+        "visual_prompt": "orbital dock, cargo crates, holographic route, cold light, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "sci_future",
+          "dock",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Take the fastest route",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": 1
+            },
+            "outcome_text": "You arrived early. But you passed two inspections on the way.",
+            "flag": "fast-route"
+          },
+          {
+            "id": "1B",
+            "label": "Take the route that leaves a record",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "Slow, but the route was logged. That record saved you later.",
+            "flag": "recorded-route"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "A station trader offers double the fee if you let him copy the chip once.",
+        "visual_prompt": "narrow station corridor, glowing chip in a case, two figures, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "corridor",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Allow the copy",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 7,
+              "luck": -6,
+              "reputation": -4
+            },
+            "outcome_text": "The fee doubled. The recipient's warning alarm went off the next day.",
+            "flag": "copied-chip"
+          },
+          {
+            "id": "2B",
+            "label": "Refuse",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "The trader shrugged. The chip stayed original.",
+            "flag": "no-copy"
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "An orbital inspection crew wants to see the contents of the chip. It is not in the regulations, but their guns are.",
+        "visual_prompt": "checkpoint with scanners, uniformed figures, cold neon, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "checkpoint",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Show them",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": -5
+            },
+            "outcome_text": "The inspection passed. The recipient said the data had shrunk."
+          },
+          {
+            "id": "3B",
+            "label": "Hide the encryption key",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -2,
+              "luck": -4,
+              "reputation": 4
+            },
+            "outcome_text": "The scanner beeped three times. It never opened."
+          },
+          {
+            "id": "3C",
+            "label": "Hand over a blank chip and hide the real one in the oxygen tank",
+            "tags": [
+              "과감",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 3
+            },
+            "outcome_text": "The crew stared at the blank chip for a long time, then returned it. The gun lowered.",
+            "requires": {
+              "traits_any": [
+                "nameless-prodigy",
+                "golden-spoon"
+              ]
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "In the station waiting room there are three hours until the next shuttle. Your oxygen is running a little short.",
+        "visual_prompt": "waiting lounge with oxygen gauge, long window, stars, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "lounge",
+          "rest"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Buy a new oxygen tank",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -10,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "Breathing came easy. The account grew a little lighter."
+          },
+          {
+            "id": "4B",
+            "label": "Conserve and push through",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 0
+            },
+            "outcome_text": "Your head swam. The shuttle arrived on time."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "You find usable parts in an abandoned cargo bay.",
+        "visual_prompt": "abandoned cargo bay, scattered components, dim light, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "cargo",
+          "find"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Sell them for cash",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 7,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "The parts fetched a good price. But the repair shop remembered my name."
+          },
+          {
+            "id": "5B",
+            "label": "Donate them to the repair shop",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "The mechanic bowed. The next repair was free."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "An automation company says it will cut couriers. Hand over your route and there is a bonus.",
+        "visual_prompt": "corporate office with holographic charts, two chairs, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "office",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Hand over the route",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 5,
+              "luck": 0,
+              "reputation": -5
+            },
+            "outcome_text": "The bonus arrived. The next week, three colleagues disappeared from the delivery list."
+          },
+          {
+            "id": "6B",
+            "label": "Refuse and talk to the others",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "The couriers gathered. The company postponed its decision."
+          },
+          {
+            "id": "6C",
+            "label": "Copy the record and leave it behind instead",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 4
+            },
+            "outcome_text": "The company took the route; the couriers kept the record. Both remembered my name.",
+            "requires": {
+              "items_all": [
+                "sf-chip"
+              ]
+            }
+          }
+        ],
+        "visual_group": "deal",
+        "echoes": [
+          {
+            "flag": "no-copy",
+            "label": "The chip you never copied",
+            "line": "One of the couriers heard you refused the copy at the station. They let you into the meeting without asking why.",
+            "choice": {
+              "id": "6D",
+              "label": "Speak for the couriers with a clean chip",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": -2,
+                "luck": 3,
+                "reputation": 7
+              },
+              "outcome_text": "I had never sold a copy of a chip. That was enough for them to trust my record as evidence."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "A crowd fills the station plaza. They are protesting a fare increase.",
+        "visual_prompt": "station plaza, crowd, banners, neon reflections, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "plaza",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Stand with the protest",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "You raised your voice. The next day the fare was unchanged."
+          },
+          {
+            "id": "7B",
+            "label": "Carry the load past the crowd",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": -3
+            },
+            "outcome_text": "The delivery was on time. The noise of the plaza fell away behind me."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "Micro-debris grazes the delivery craft outside orbit. The oxygen alarm sounds.",
+        "visual_prompt": "damaged delivery pod, flashing warning, debris field, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "pod",
+          "danger"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Patch it and keep going",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -2,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "The patch held. My hands shook; the chip was safe."
+          },
+          {
+            "id": "8B",
+            "label": "Turn back to the station",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -10,
+              "luck": 1,
+              "reputation": -1
+            },
+            "outcome_text": "The delivery was a day late. The recipient waited."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "The recipient has disappeared. There is nowhere to deliver the chip, and only a recall request comes in.",
+        "visual_prompt": "empty station locker, chip in hand, red notice, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "locker",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Answer the recall",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": -4
+            },
+            "outcome_text": "The chip was recovered. The record shows it undelivered."
+          },
+          {
+            "id": "9B",
+            "label": "Go looking for another recipient",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": -3,
+              "reputation": 5
+            },
+            "outcome_text": "You found a name. The chip was delivered and the record erased."
+          },
+          {
+            "id": "9C",
+            "label": "Refuse the recall and go to the recipient's last coordinates",
+            "tags": [
+              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 6
+            },
+            "outcome_text": "No one was in the empty room to take the chip. A child opened the door.",
+            "requires": {
+              "min_stats": {
+                "wealth": 55
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis",
+        "echoes": [
+          {
+            "flag": "recorded-route",
+            "label": "The route that was logged",
+            "line": "The route record you chose on the first day is the only proof that this recipient ever existed.",
+            "choice": {
+              "id": "9D",
+              "label": "Submit the route record as proof",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "The record showed every checkpoint and every hour. The recall was withdrawn, and the recipient had a name again."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "The last shuttle back to Earth. The station people see you off.",
+        "visual_prompt": "boarding gate, small crowd, shuttle window with earth below, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "sci_future",
+          "gate",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Promise the next delivery",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "People waved. The promise stayed in the record."
+          },
+          {
+            "id": "10B",
+            "label": "Sit down quietly",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "Earth grew larger outside the window. My body was easy and my mind quiet."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "sf-chip-name",
+      "title": "A Record That Was Not Erased",
+      "hint": "Choose the road that leaves a record rather than the fastest one.",
+      "condition": {
+        "min_stats": {
+          "reputation": 37
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "A Name Without Weight",
+      "description": "The data was erased, but the memory of those who received it was not. Somewhere in orbit your name remains, not as a file but as a person.",
+      "condition": {
+        "min_stats": {
+          "reputation": 42,
+          "luck": 42
+        },
+        "items_all": [
+          "sf-chip"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Last Delivery in Orbit",
+        "description": "The censors could not read your route. The data arrived on time, and your name stayed outside the record.",
+        "condition": {
+          "min_stats": {
+            "reputation": 44,
+            "wealth": 26
+          }
+        }
+      },
+      "normal": {
+        "title": "One Clean Run",
+        "description": "The chip arrived and the body returned. Orbit turned quietly again today.",
+        "condition": {
+          "min_stats": {
+            "reputation": 32
+          }
+        }
+      },
+      "bad": {
+        "title": "The Recovered Chip",
+        "description": "The chip was recovered and the route deleted. All that remained was an empty oxygen tank.",
+        "condition": {}
+      }
+    }
+  }
+}

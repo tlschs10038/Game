@@ -24,9 +24,9 @@
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-04"
   },
   "sns_promo_post": {
-    "text": "데이터는 무게가 없다, 대신 값이 무겁다. 2086 궤도 배달원의 열흘 #타인의오늘 #10턴인생",
+    "text": "데이터는 무게가 없다, 대신 값이 무겁다. 2086 궤도 배달원의 열흘 #살아본적없는오늘 #10턴인생",
     "hashtags": [
-      "#타인의오늘",
+      "#살아본적없는오늘",
       "#10턴인생"
     ]
   },
@@ -73,7 +73,8 @@
               "luck": -3,
               "reputation": 1
             },
-            "outcome_text": "예정보다 일찍 도착했다. 대신 검문을 두 번 통과했다."
+            "outcome_text": "예정보다 일찍 도착했다. 대신 검문을 두 번 통과했다.",
+            "flag": "fast-route"
           },
           {
             "id": "1B",
@@ -87,7 +88,8 @@
               "luck": 1,
               "reputation": 2
             },
-            "outcome_text": "느려도 경로가 남았다. 나중에 그 기록이 당신을 살렸다."
+            "outcome_text": "느려도 경로가 남았다. 나중에 그 기록이 당신을 살렸다.",
+            "flag": "recorded-route"
           }
         ]
       },
@@ -115,7 +117,8 @@
               "luck": -6,
               "reputation": -4
             },
-            "outcome_text": "값은 두 배가 되었다. 수신인의 경고음이 다음 날 울렸다."
+            "outcome_text": "값은 두 배가 되었다. 수신인의 경고음이 다음 날 울렸다.",
+            "flag": "copied-chip"
           },
           {
             "id": "2B",
@@ -129,7 +132,8 @@
               "luck": 2,
               "reputation": 3
             },
-            "outcome_text": "상인은 어깨를 으쓱했다. 칩은 원본 그대로였다."
+            "outcome_text": "상인은 어깨를 으쓱했다. 칩은 원본 그대로였다.",
+            "flag": "no-copy"
           }
         ],
         "visual_group": "deal"
@@ -345,7 +349,28 @@
             }
           }
         ],
-        "visual_group": "deal"
+        "visual_group": "deal",
+        "echoes": [
+          {
+            "flag": "no-copy",
+            "label": "복제하지 않은 칩",
+            "line": "정거장에서 복제를 거절했다는 말이 동료들 사이에 돌았다. 회의실 문이 묻지도 않고 열렸다.",
+            "choice": {
+              "id": "6D",
+              "label": "깨끗한 칩을 근거로 동료들을 대변한다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": -2,
+                "luck": 3,
+                "reputation": 7
+              },
+              "outcome_text": "한 번도 칩을 복제해 팔지 않았다. 그 사실 하나로 내 기록이 증거가 되었다."
+            }
+          }
+        ]
       },
       {
         "turn": 7,
@@ -494,7 +519,28 @@
             }
           }
         ],
-        "visual_group": "crisis"
+        "visual_group": "crisis",
+        "echoes": [
+          {
+            "flag": "recorded-route",
+            "label": "기록이 남는 경로",
+            "line": "첫날 고른 기록 경로가, 이 수신인이 존재했다는 유일한 증거로 남아 있다.",
+            "choice": {
+              "id": "9D",
+              "label": "경로 기록을 증거로 제출한다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "기록에는 검문과 시각이 모두 남아 있었다. 회수 요청이 철회되고, 수신인에게 다시 이름이 생겼다."
+            }
+          }
+        ]
       },
       {
         "turn": 10,

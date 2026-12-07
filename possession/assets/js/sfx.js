@@ -111,6 +111,16 @@ function burst({
 
 /* -------------------------------- 바깥 API -------------------------------- */
 
+/**
+ * BGM·앰비언스가 함께 쓰는 오디오 버스. 첫 제스처 전에는 null 일 수 있다.
+ * 같은 AudioContext·마스터 게인을 공유하므로 '소리' 토글이 모든 소리를 함께 끈다.
+ */
+export function audioBus() {
+  const ac = context();
+  if (!ac || !master) return null;
+  return { ac, master };
+}
+
 export const sfx = {
   get enabled() { return enabled; },
   get ready() { return !!ctx; },

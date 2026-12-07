@@ -2,7 +2,7 @@
  * config.js — 배포할 때 손대는 유일한 파일.
  */
 export const SITE = {
-  name: '타인의 오늘',
+  name: '살아본 적 없는 오늘',
   tagline: '매일 바뀌는 10턴 인생 시뮬레이션',
   baseUrl: 'https://tlschs10038.github.io/Game/possession/',
   email: 'tlschs10038@gmail.com',

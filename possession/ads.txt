@@ -1,2 +1,2 @@
-# ads.txt — 타인의 오늘 (https://tlschs10038.github.io/Game/possession/)
+# ads.txt — 살아본 적 없는 오늘 (https://tlschs10038.github.io/Game/possession/)
 google.com, pub-3579535751257390, DIRECT, f08c47fec0942fa0
