@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-07",
     "date": "2026-12-07",
-    "generated_at": "2026-12-07T23:15:36+09:00",
+    "generated_at": "2026-12-08T04:13:05+09:00",
     "generator": "manual-translation-v11",
     "source": "archive-backfill",
     "is_fallback": false,
@@ -1304,7 +1304,7 @@
         "turn": 15,
         "is_issue_event": false,
         "scene": "Afternoon · The last round",
-        "situation": "The last day. The snow stopped. The sky was a blue that didn't belong. Every roof held its snow, so that from a distance the village looked asleep under a white quilt.\n\nThree letters in the bag. Yun Deoksu walked beside me. No uniform. A padded coat gone thin at the elbows. But the walk was still a postman's. At every rise he turned to see if I was still behind him. He took a letter from my bag and turned it over in his hands, and smelled the paper. A thing he hadn't done in twenty years.\n\n“You know the names?”\n\n“Yes.”\n\n“Then that's enough.” He smiled. His eyes were white, but the smile showed. “Forget the addresses. Keep the names.”\n\nWater ran under our boots where the snow was going. Spring was coming. The first one this village had seen, it felt like.",
+        "situation": "The last day. The snow stopped. The sky was a blue that didn't belong. Every roof held its snow, so that from a distance the village looked asleep under a white quilt.\n\nThree letters in the bag. Yun Deoksu walked beside me. No uniform. A padded coat gone thin at the elbows. But the walk was still a postman's. At every rise he turned to see if I was still behind him. He took a letter from my bag and turned it over in his hands, and smelled the paper. A thing he hadn't done in twenty years.\n\n“You know the names?”\n\n“Yes.”\n\n“Then that's enough.” He smiled. His eyes were clouded, but the smile showed. “Forget the addresses. Keep the names.”\n\nWater ran under our boots where the snow was going. Spring was coming. The first one this village had seen, it felt like.",
         "visual_prompt": "clear winter afternoon on a mountain ridge, old postman and young postman walking with a bicycle, village below, long shadows, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [

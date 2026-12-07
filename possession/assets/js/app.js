@@ -571,7 +571,10 @@ function ensureStage() {
       tagEl: $('#dlg-tag'),
       cueEl: $('#dlg-cue'),
       skipEl: $('#dlg-skip'),
+      hintEl: $('#dlg-hint'),
     });
+    const hint = $('#dlg-hint');
+    if (hint) hint.textContent = t('play.fullHint');
   }
   state.stage.resize();
   state.stage.startLoop();

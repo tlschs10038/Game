@@ -1304,7 +1304,7 @@
         "turn": 15,
         "is_issue_event": false,
         "scene": "낮 · 마지막 배달",
-        "situation": "마지막 날. 눈이 그쳤다. 하늘이 이상하게 파랬다. 마을 지붕마다 눈이 얹혀 있어서, 멀리서 보면 마을이 하얀 이불을 덮고 자는 것 같았다.\n\n가방에는 편지 세 통. 윤덕수 옆에 서 있었다. 제복은 없었다. 낡은 누비옷. 그래도 걸음은 아직 집배원이었다. 그가 능선을 넘을 때마다 뒤를 돌아 나를 봤다. 내가 따라오는지.\n\n그가 내 가방에서 편지 한 통을 꺼내 손으로 만지작거렸다. 종이 냄새를 맡았다. 그가 오래 하지 못한 동작이었다.\n\n“이름은 외웠어?”\n\n“네.”\n\n“그럼 됐어.” 그가 웃었다. 눈이 하얗지만, 웃는 건 보였다. “주소는 잊어도 돼. 이름만 기억해.”\n\n눈이 녹아 발밑에서 물소리가 났다. 봄이 오고 있었다. 이 마을에서 처음 맞는 봄 같았다.",
+        "situation": "마지막 날. 눈이 그쳤다. 하늘이 이상하게 파랬다. 마을 지붕마다 눈이 얹혀 있어서, 멀리서 보면 마을이 하얀 이불을 덮고 자는 것 같았다.\n\n가방에는 편지 세 통. 윤덕수 옆에 서 있었다. 제복은 없었다. 낡은 누비옷. 그래도 걸음은 아직 집배원이었다. 그가 능선을 넘을 때마다 뒤를 돌아 나를 봤다. 내가 따라오는지.\n\n그가 내 가방에서 편지 한 통을 꺼내 손으로 만지작거렸다. 종이 냄새를 맡았다. 그가 오래 하지 못한 동작이었다.\n\n“이름은 외웠어?”\n\n“네.”\n\n“그럼 됐어.” 그가 웃었다. 눈은 멀었지만, 웃는 건 보였다. “주소는 잊어도 돼. 이름만 기억해.”\n\n눈이 녹아 발밑에서 물소리가 났다. 봄이 오고 있었다. 이 마을에서 처음 맞는 봄 같았다.",
         "visual_prompt": "clear winter afternoon on a mountain ridge, old postman and young postman walking with a bicycle, village below, long shadows, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [

@@ -3,7 +3,7 @@
  */
 export const SITE = {
   name: '살아본 적 없는 오늘',
-  tagline: '매일 바뀌는 10턴 인생 시뮬레이션',
+  tagline: '매일 바뀌는 인터랙티브 스토리',
   baseUrl: 'https://tlschs10038.github.io/Game/possession/',
   email: 'tlschs10038@gmail.com',
   issuesUrl: 'https://github.com/tlschs10038/Game/issues/new',

@@ -2,7 +2,7 @@
   "id": "/Game/possession/en/",
   "name": "An Unlived Today",
   "short_name": "An Unlived Today",
-  "description": "A ten-turn interactive life story that changes every midnight. Ten choices make one person's day.",
+  "description": "An interactive life story that changes every midnight. The choices in each scene make one person's day.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "en/",

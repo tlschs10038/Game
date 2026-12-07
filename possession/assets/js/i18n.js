@@ -16,7 +16,7 @@ export const isEN = LANG === 'en';
 
 const KO = {
   'site.name': '살아본 적 없는 오늘',
-  'site.tagline': '매일 바뀌는 10턴 인생 시뮬레이션',
+  'site.tagline': '매일 바뀌는 인터랙티브 스토리',
   'mode.today': '오늘의 시대',
   'mode.past': '지난 인생',
   'mode.wild': '야생 모드',
@@ -68,6 +68,7 @@ const KO = {
   // 진행
   'play.narration': '내레이션',
   'play.result': '결과',
+  'play.fullHint': '전문 펼침 · 스크롤해서 읽기',
   'play.continue': '계속',
   'play.next': '다음',
   'play.resultView': '결과 보기',
@@ -311,7 +312,7 @@ const KO = {
 
 const EN = {
   'site.name': 'An Unlived Today',
-  'site.tagline': 'A ten-turn life simulation that changes every midnight',
+  'site.tagline': 'An interactive story that changes every midnight',
   'mode.today': "Today's era",
   'mode.past': 'Past lives',
   'mode.wild': 'Wild mode',
@@ -361,6 +362,7 @@ const EN = {
 
   'play.narration': 'Narration',
   'play.result': 'Outcome',
+  'play.fullHint': 'Full scene · scroll to read',
   'play.continue': 'Continue',
   'play.next': 'Next',
   'play.resultView': 'See the ending',

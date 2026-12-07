@@ -2323,6 +2323,33 @@ body.is-title #feedback .fb__note { background: #16171c !important; border-color
   .dialog__text { scroll-behavior: auto; }
 }
 
+/* ================= v11.1 — '건너뛰기'는 장면 전문 펼침 ================= */
+/* 건너뛰기를 눌러도 남은 문단(핵심 사건·복선)을 지우지 않는다.
+   이 장면의 문단 전부를 대화창 안에 펼치고, 스크롤로 읽게 한다. */
+.dialog.is-full .dialog__text {
+  min-height: 0;
+  max-height: min(34vh, 280px);
+}
+.dialog__para { margin: 0 0 .9em; }
+.dialog__para:last-child { margin-bottom: 0; }
+.dialog__para--echo { color: #e8cf95; }
+.dialog__para--echo::before { content: "🦋 "; opacity: .8; }
+.dialog__hint {
+  margin-left: auto;
+  font-size: 10px;
+  letter-spacing: .04em;
+  color: rgba(244, 236, 220, .4);
+  white-space: nowrap;
+}
+@media (min-width: 768px) {
+  .dialog.is-full .dialog__text { max-height: min(34vh, 300px); }
+  /* 전문 펼침 동안에는 하단 패널이 더 높이 열려 대화창과 선택지가 함께 들어온다 */
+  body.is-dlg-full .stage__panel { max-height: 78vh; overflow-y: auto; }
+}
+@media (max-width: 480px) {
+  .dialog.is-full .dialog__text { max-height: 32vh; }
+}
+
 /* 막간 결산 — 남는 세로 공간을 버튼이 삼키지 않게(내용이 짧은 장편에서도 56px 유지) */
 body.is-playing #screen-mid #btn-mid-next {
   flex: 0 0 auto;
