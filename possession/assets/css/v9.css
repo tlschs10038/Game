@@ -2280,3 +2280,53 @@ body.is-title #feedback .fb__note { background: #16171c !important; border-color
   #screen-play[data-climate="crisis"] .stage__vignette::before { animation: none !important; }
   .stage__drift { transform: none !important; }
 }
+
+/* ======================= v11 — 장편 서사 대화창 ======================= */
+/* 한 장면이 4~8문장이 되어도 390px 무대 안에서 숨 막히지 않게:
+   문단 간격(white-space: pre-wrap) · 넉넉한 줄간격 · 자연스러운 내부 스크롤 */
+.dialog__text {
+  white-space: pre-wrap;
+  line-height: 1.86;
+  letter-spacing: -.012em;
+  min-height: 6.4em;
+  max-height: min(42vh, 340px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(217, 176, 106, .32) transparent;
+  padding-right: 3px;
+}
+.dialog__text::-webkit-scrollbar { width: 3px; }
+.dialog__text::-webkit-scrollbar-thumb { background: rgba(217, 176, 106, .32); border-radius: 2px; }
+.dialog { padding: 13px 17px 15px; }
+#hud-scene {
+  display: block;
+  margin-top: 2px;
+  font-size: 10px;
+  letter-spacing: .08em;
+  color: rgba(244, 236, 220, .44);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 60vw;
+  margin-left: auto;
+  margin-right: auto;
+}
+@media (max-width: 480px) {
+  .dialog__text { font-size: 15.5px; line-height: 1.84; min-height: 6em; max-height: 40vh; }
+  #hud-scene { max-width: 52vw; }
+}
+@media (min-width: 768px) {
+  .dialog__text { font-size: 19px; line-height: 1.8; min-height: 5.4em; max-height: 38vh; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dialog__text { scroll-behavior: auto; }
+}
+
+/* 막간 결산 — 남는 세로 공간을 버튼이 삼키지 않게(내용이 짧은 장편에서도 56px 유지) */
+body.is-playing #screen-mid #btn-mid-next {
+  flex: 0 0 auto;
+  height: 56px;
+  min-height: 56px;
+  align-self: center;
+}

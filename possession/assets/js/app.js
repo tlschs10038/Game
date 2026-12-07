@@ -294,6 +294,13 @@ function renderStart() {
   if (sheetTitle) sheetTitle.textContent = g.era_title;
   const dateLabel = $('#date-label');
   if (dateLabel) dateLabel.textContent = String(state.date || '').replace(/-/g, '.');
+  // 장면 수에 맞춘 실제 플레이 길이 — '10턴' 고정 표기를 없앤다.
+  const fine = $('#title-fine');
+  if (fine) {
+    const scenes = g.events?.length || 10;
+    const mins = Math.max(2, Math.round(scenes * 0.35));
+    fine.textContent = isEN ? `${scenes} scenes · ${mins} min · no login` : `${scenes}장면 · ${mins}분 · 로그인 없음`;
+  }
   $('#era-hook').textContent = g.era_hook;
   $('#era-intro').textContent = g.era_intro;
   $('#start-kicker').textContent = state.mode === 'past' ? t('mode.past') : t('mode.today');
@@ -412,7 +419,7 @@ function effectText(tr) {
   if (tr.items) bits.push(isEN ? `starts with ${tr.items} bond` : `인연 ${tr.items}명과 시작`);
   for (const k of STAT_KEYS) {
     const v = tr.mid?.[k];
-    if (v) bits.push(isEN ? `${STAT_LABEL[k]} ${signed(v)} at turn 5` : `5턴에 ${STAT_LABEL[k]} ${signed(v)}`);
+    if (v) bits.push(isEN ? `${STAT_LABEL[k]} ${signed(v)} midway` : `${STAT_LABEL[k]} ${signed(v)} (중반)`);
   }
   return bits.join(' · ') || (isEN ? 'No stat change' : '수치 변화 없음');
 }
@@ -433,7 +440,11 @@ function startGame() {
   state.destiny.items = [];
   state.destiny.midApplied = false;
   state.destiny.finalApplied = false;
-  state.npc = { data: rollNpc(g.visual_era, state.rng), turn: 4 + Math.floor(state.rng() * 4), action: null, shown: false };
+  // 스토리 원고가 있는 시대는 장면 사이에 무작위 조우를 끼워 넣지 않는다(이야기 흐름 보호).
+  const authored = g.events.every((e) => e.scene);
+  state.npc = authored
+    ? { data: null, turn: 0, action: null, shown: true }
+    : { data: rollNpc(g.visual_era, state.rng), turn: Math.floor(g.events.length / 2) + 1 + Math.floor(state.rng() * 2), action: null, shown: false };
   state.newMilestone = null;
   state.lastSynergy = null;
   state.turns = [];
@@ -495,7 +506,9 @@ function buildStatRows() {
 }
 
 function buildTicks() {
-  $('#ticks').innerHTML = Array.from({ length: 10 }, (_, i) => `<i data-tick="${i + 1}"></i>`).join('');
+  const total = state.game.game_data.events.length;
+  $('#ticks').innerHTML = Array.from({ length: total }, (_, i) => `<i data-tick="${i + 1}"></i>`).join('');
+  $('#ticks').setAttribute('aria-hidden', 'true');
 }
 
 function renderStats(prev) {
@@ -574,10 +587,14 @@ function monthOf(date) {
 function renderTurn(turn) {
   state.turn = turn;
   const g = state.game.game_data;
+  const total = g.events.length;
   const ev = g.events[turn - 1];
   const img = state.images?.turns.find((t) => t.turn === turn);
 
-  $('#turn-label').textContent = `${turn} / 10`;
+  $('#turn-label').textContent = isEN ? `Chapter ${turn}` : `제 ${turn}장`;
+  const cap = $('#hud-scene');
+  if (cap) cap.textContent = ev.scene || '';
+  $('#turn-label')?.setAttribute('aria-label', isEN ? `Chapter ${turn} of ${total}` : `${total}장 중 ${turn}장`);
   document.querySelectorAll('#ticks i').forEach((el, i) => {
     el.classList.toggle('is-done', i + 1 < turn);
     el.classList.toggle('is-now', i + 1 === turn);
@@ -594,8 +611,8 @@ function renderTurn(turn) {
   state.stage.setEra(g.visual_era);
   const bgKey = stageBgFor(g);
   state.stage.setBackdrop(STAGE_BG[bgKey], g.era_title);
-  state.stage.setScene({ src: img?.path, turn, issue: ev.is_issue_event, alt: img?.alt || '' });
-  state.stage.setPhase(turn);
+  state.stage.setScene({ src: img?.path, turn, issue: ev.is_issue_event, alt: img?.alt || '', caption: ev.scene || '', chapter: isEN ? `Chapter ${turn}` : `${turn}장` });
+  state.stage.setPhase(turn, total);
   state.stage.setMood('calm');
   const weather = weatherFor(g.visual_era, ev.situation, monthOf(state.date));
   state.stage.setWeather(weather);
@@ -1024,7 +1041,7 @@ function revealOutcome(prev, got, overflow) {
   }
 
   const next = $('#btn-next');
-  next.textContent = state.dead || state.turn === 10 ? t('play.resultView') : t('play.next');
+  next.textContent = state.dead || state.turn === state.game.game_data.events.length ? t('play.resultView') : t('play.next');
   next.disabled = false;
   next.onclick = () => advance();
   next.focus({ preventScroll: true });
@@ -1116,8 +1133,10 @@ function playDeltaSound(prev, next) {
 
 function advance() {
   if (state.dead) return finish('gameover');
-  if (state.turn === 10) return finish('finish');
-  if (state.turn === 5) return showMid();
+  const total = state.game.game_data.events.length;
+  const mid = Math.floor(total / 2);
+  if (state.turn === total) return finish('finish');
+  if (state.turn === mid) return showMid(mid);
   if (state.npc.data && !state.npc.shown && state.turn >= state.npc.turn) return showNpc();
   renderTurn(state.turn + 1);
 }
@@ -1212,14 +1231,14 @@ function pickNpc(action, index) {
     $('#screen-npc').hidden = true;
     if (state.dead) return finish('gameover');
     $('#screen-play').hidden = false;
-    if (state.turn === 5) return showMid();
+    if (state.turn === Math.floor(state.game.game_data.events.length / 2)) return showMid();
     renderTurn(state.turn + 1);
   };
   next.focus({ preventScroll: true });
 }
 
-/* -------------------------------- 5턴 결산 -------------------------------- */
-function showMid() {
+/* -------------------------------- 막간 결산 -------------------------------- */
+function showMid(at = Math.floor(state.game.game_data.events.length / 2)) {
   const g = state.game.game_data;
   const mid = traitBundle(state.destiny.traits).mid;
   const before = { ...state.stats };
@@ -1257,7 +1276,7 @@ function showMid() {
   $('#mid-body').innerHTML = `
     <p class="eyebrow">${t('mid.eyebrow')}</p>
     <h2 class="mid__title">${t('mid.title')}</h2>
-    <p class="mid__line">${escapeHtml(t('mid.line', { era: g.era_title }))}</p>
+    <p class="mid__line">${escapeHtml(t('mid.line', { era: g.era_title, n: at }))}</p>
     <div class="deltas">${summary}</div>
     ${midGain.length ? `<p class="mid__trait">${t('mid.trait', { list: midGain.map((k) => `${STAT_LABEL[k]} ${signed(state.stats[k] - before[k])}`).join(' · ') })}</p>` : ''}
     ${destiny ? `<p class="mid__label">${t('mid.held')}</p><div class="destiny-bar destiny-bar--mid">${destiny}</div>` : ''}
@@ -1270,7 +1289,7 @@ function showMid() {
     sfx.tap();
     screen.hidden = true;
     $('#screen-play').hidden = false;
-    renderTurn(6);
+    renderTurn(at + 1);
   };
   screen.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
@@ -1429,7 +1448,8 @@ function finish(kind) {
   if (grade) {
     gradeEl.hidden = false;
     gradeEl.className = `grade grade--${grade.key}`;
-    gradeEl.innerHTML = `<span class="grade__label">${gradeLabel(grade)}</span><span class="grade__pct">${t('end.gradeUpper', { pct: grade.pct })}</span><span class="grade__hint">${t('end.gradeHint', { n: state.table ? state.table.length : '—' })}</span>`;
+    gradeEl.innerHTML = `<span class="grade__label">${gradeLabel(grade)}</span><span class="grade__pct">${t('end.gradeUpper', { pct: grade.pct })}</span>`
+      + (state.table ? `<span class="grade__hint">${t('end.gradeHint', { n: state.table.length })}</span>` : '');
   } else {
     gradeEl.hidden = false;
     gradeEl.className = 'grade grade--gameover';
@@ -1523,7 +1543,8 @@ function finish(kind) {
 
   paintCodexNote(codex);
 
-  const turnLabel = survived ? t('end.turnDone') : t('end.turnStop', { n: state.turn });
+  const totalScenes = state.game.game_data.events.length;
+  const turnLabel = survived ? t('end.turnDone', { n: totalScenes }) : t('end.turnStop', { n: state.turn, total: totalScenes });
   const url = 'tlschs10038.github.io/Game';
   const cardCanvas = $('#card');
   const cardData = {

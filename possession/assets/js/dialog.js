@@ -1,36 +1,47 @@
 /**
  * dialog.js — 비주얼 노벨 대화창.
  *
- *  · 긴 문장을 1~2줄 단위 '비트'로 쪼개어 타이핑한다(한글 조합 중에도 안전).
- *  · 탭 한 번 = 타이핑 즉시 완성, 한 번 더 = 다음 비트. '건너뛰기'는 선택지까지.
- *  · 결과 문장은 자동으로 넘어가고, 상황 문장은 손가락을 기다린다.
- *  · 화면에는 항상 한 비트만 보여 준다 — 글 부담을 없애는 것이 목적이다.
+ *  · 글은 '문단' 단위로 넘긴다. 한 문단은 웹소설 한 호흡(3~5문장)이라
+ *    화면에 한 번에 들어오고, 탭하면 다음 문단이 이어진다.
+ *  · 문단 구분(\n\n)은 그대로 살린다. 문단이 지나치게 길면 문장 경계에서 한 번 더 나눈다.
+ *  · 탭 한 번 = 타이핑 즉시 완성, 한 번 더 = 다음 문단. '건너뛰기'는 선택지까지.
+ *  · 결과 문장은 자동으로 넘어가되, 길이에 맞춰 읽을 시간을 준다.
  */
 import { sfx } from './sfx.js';
 
-const BEAT_MAX = 42;
+const BEAT_MAX = 260;
 
-/** 문장을 대화 비트로 자른다. 너무 길면 쉼표·접속부에서 한 번 더 나눈다. */
+/** 글을 문단 단위 비트로 나눈다. 문단이 길면 문장·쉼표 경계에서 한 번 더 자른다. */
 export function splitBeats(text, max = BEAT_MAX) {
-  const clean = String(text || '').replace(/\s+/g, ' ').trim();
-  if (!clean) return [];
-  // 문장 단위 1차 분리 (마침표·물음표·느낌표 뒤 공백)
-  const sentences = clean.match(/[^.!?。]+[.!?。]?/g)?.map((s) => s.trim()).filter(Boolean) || [clean];
+  const raw = String(text || '').replace(/\r/g, '').trim();
+  if (!raw) return [];
+  const paras = raw.split(/\n{2,}/).map((s) => s.replace(/[ \t]+/g, ' ').trim()).filter(Boolean);
   const out = [];
-  for (const s of sentences) {
-    if (s.length <= max) { out.push(s); continue; }
-    // 쉼표·연결어미 기준 2차 분리
-    let rest = s;
-    while (rest.length > max) {
-      let cut = -1;
-      const window = rest.slice(0, max + 6);
-      const marks = [...window.matchAll(/[,，·—]|고 |며 |지만 |는데 |서 |야 /g)];
-      if (marks.length) cut = marks[marks.length - 1].index + marks[marks.length - 1][0].length;
-      if (cut < 8) cut = max;
-      out.push(rest.slice(0, cut).trim());
-      rest = rest.slice(cut).trim();
+  for (const p of paras) {
+    if ([...p].length <= max) { out.push(p); continue; }
+    // 문장 단위 1차 묶음 (마침표·물음표·느낌표·말줄임 뒤)
+    const sents = p.match(/[^.!?。…]+[.!?。…]?[”’"']?/g)?.map((s) => s.trim()).filter(Boolean) || [p];
+    let buf = '';
+    for (const s of sents) {
+      if (buf && [...buf].length + [...s].length > max) { out.push(buf); buf = ''; }
+      if ([...s].length > max) {
+        // 한 문장이 통째로 길면 쉼표·연결어미에서 나눈다.
+        let rest = s;
+        while ([...rest].length > max) {
+          let cut = -1;
+          const window = rest.slice(0, max + 20);
+          const marks = [...window.matchAll(/[,，·—]|고 |며 |지만 |는데 |서 |야 /g)];
+          if (marks.length) cut = marks[marks.length - 1].index + marks[marks.length - 1][0].length;
+          if (cut < 10) cut = max;
+          out.push(rest.slice(0, cut).trim());
+          rest = rest.slice(cut).trim();
+        }
+        buf = rest;
+      } else {
+        buf = buf ? `${buf} ${s}` : s;
+      }
     }
-    if (rest) out.push(rest);
+    if (buf) out.push(buf);
   }
   return out.filter(Boolean);
 }
@@ -105,7 +116,7 @@ export class Dialog {
       this.tagEl.textContent = beat.tag || '내레이션';
       this.tagEl.dataset.kind = beat.kind || 'narration';
     }
-    if (this.textEl) this.textEl.textContent = '';
+    if (this.textEl) { this.textEl.textContent = ''; this.textEl.scrollTop = 0; }
     this.box?.setAttribute('data-state', 'typing');
     this.box?.classList.remove('is-done');
     if (this.cueEl) this.cueEl.hidden = true;
@@ -122,7 +133,7 @@ export class Dialog {
     const dt = now - this._last;
     this._last = now;
     if (this.speed >= 4) { this.paint(this.chars); return; }
-    const per = 26 / this.speed; // ms per char
+    const per = 13 / this.speed; // ms per char — 문단이 길어도 3~4초 안에 흐른다
     const add = Math.max(1, Math.round(dt / per));
     this.paint(this.shown + add);
   }
@@ -140,6 +151,10 @@ export class Dialog {
     if (next === this.shown) return;
     this.shown = next;
     this.textEl.textContent = chars.slice(0, next).join('');
+    // 문단이 화면보다 길면 마지막 줄이 보이게 따라 내려간다.
+    if (this.textEl.scrollHeight > this.textEl.clientHeight + 4) {
+      this.textEl.scrollTop = this.textEl.scrollHeight;
+    }
     if (next % 3 === 0 && window.__sfx?.enabled) {
       const t = performance.now();
       if (t - this._soundAt > 55) { this._soundAt = t; sfx.text(); }
@@ -158,7 +173,8 @@ export class Dialog {
     if (this.cueEl) this.cueEl.hidden = false;
     if (this.skipEl) this.skipEl.hidden = this.i >= this.beats.length - 1;
     if (this.auto) {
-      const delay = Math.min(2600, 900 + [...beat.text].length * 34) / this.speed;
+      // 긴 결과 문장은 천천히, 짧은 문장은 짧게 — 읽을 시간을 준다.
+      const delay = Math.min(9000, 1500 + [...beat.text].length * 42) / this.speed;
       this._autoTimer = setTimeout(() => this.next(), delay);
     }
   }

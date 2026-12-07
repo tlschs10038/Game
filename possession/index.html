@@ -57,7 +57,7 @@
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="assets/css/style.css?v=9">
 <link rel="stylesheet" href="assets/css/stage.css?v=9">
-<link rel="stylesheet" href="assets/css/v9.css?v=10">
+<link rel="stylesheet" href="assets/css/v9.css?v=11">
 <link rel="stylesheet" href="assets/css/interact.css?v=10">
 </head>
 <body class="is-title">
@@ -144,7 +144,7 @@
             <button class="modes__btn is-on" id="btn-mode-normal" type="button" aria-pressed="true">일반</button>
             <button class="modes__btn" id="btn-mode-wild" type="button" aria-pressed="false">야생</button>
           </div>
-          <p class="title__fine">10턴 · 2분 · 로그인 없음</p>
+          <p class="title__fine" id="title-fine">15장면 · 5분 · 로그인 없음</p>
           <button class="title__more" type="button" data-open-sheet>이 시대 이야기</button>
         </div>
       </div>
@@ -308,7 +308,7 @@
 
           <div class="hud__turn">
             <p class="hud__era" id="era-mini"></p>
-            <p class="hud__count"><b id="turn-label">1 / 10</b><i>턴</i></p>
+            <p class="hud__count"><b id="turn-label">제 1장</b><i id="hud-scene">새벽 · 우체국 창고</i></p>
           </div>
 
           <div class="hud__tools">
@@ -381,8 +381,8 @@
     </div>
   </section>
 
-  <!-- 5턴 결산 -->
-  <section id="screen-mid" class="screen mid" aria-label="5턴 결산" hidden>
+  <!-- 막간 결산 -->
+  <section id="screen-mid" class="screen mid" aria-label="막간 결산" hidden>
     <div id="mid-body"></div>
     <div class="ad ad-slot--mid" data-ad-slot="mid" aria-hidden="true"></div>
     <button class="btn btn--primary" id="btn-mid-next" type="button">이어서 하기</button>
@@ -565,6 +565,6 @@
   </section>
 
 
-<script type="module" src="assets/js/app.js?v=10"></script>
+<script type="module" src="assets/js/app.js?v=11"></script>
 </body>
 </html>

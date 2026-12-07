@@ -254,8 +254,10 @@ function cellFor(record) {
  */
 export function journeyEmojis(records = [], { survived = true, endingKey = 'bad' } = {}) {
   const byTurn = new Map((records || []).map((r) => [r.turn, r]));
+  // 장면 수는 이야기가 정한다 — 기록된 마지막 장면까지 궤적을 그린다(최소 10칸).
+  const last = Math.max(10, ...(records || []).map((r) => Number(r.turn) || 0));
   const cells = [];
-  for (let turn = 1; turn <= 10; turn++) {
+  for (let turn = 1; turn <= last; turn++) {
     const rec = byTurn.get(turn);
     cells.push(rec ? cellFor(rec) : '⬛');
   }

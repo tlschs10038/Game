@@ -67,15 +67,17 @@ export function stageBgFor(game) {
 }
 
 /**
- * 10턴을 다섯 구간의 빛으로 나눈다 — 새벽 · 아침 · 한낮 · 저녁 · 밤.
- * 1~2턴은 푸른 새벽, 3~4턴은 아침, 5~6턴은 한낮, 7~8턴은 노을, 9~10턴은 긴장된 밤.
+ * 하루의 빛을 장면 수에 맞춰 다섯 구간으로 나눈다 — 새벽 · 아침 · 한낮 · 저녁 · 밤.
+ * 10장면이든 15장면이든 같은 비율로 흐른다.
  */
-export function phaseFor(turn = 1) {
-  const n = Math.max(1, Math.min(10, Number(turn) || 1));
-  if (n <= 2) return 'dawn';
-  if (n <= 4) return 'morning';
-  if (n <= 6) return 'noon';
-  if (n <= 8) return 'dusk';
+export function phaseFor(turn = 1, total = 10) {
+  const n = Math.max(1, Number(turn) || 1);
+  const t = Math.max(2, Number(total) || 10);
+  const r = (Math.min(n, t) - 1) / (t - 1);
+  if (r < 0.2) return 'dawn';
+  if (r < 0.4) return 'morning';
+  if (r < 0.6) return 'noon';
+  if (r < 0.8) return 'dusk';
   return 'night';
 }
 
@@ -329,7 +331,7 @@ export class Stage {
   /**
    * 장면 전환 — 와이프·카메라·캡션. src 를 주면 그 장면으로 배경도 교체한다.
    */
-  setScene({ src, alt = '', turn = 1, issue = false } = {}) {
+  setScene({ src, alt = '', turn = 1, issue = false, caption = '', chapter = '' } = {}) {
     const img = this.root.querySelector('#scene-img');
     const token = ++this._sceneToken;
     if (!img) return;
@@ -356,7 +358,8 @@ export class Stage {
     }
     const cap = this.root.querySelector('#scene-cap');
     if (cap) {
-      cap.textContent = issue ? `ISSUE · ${turn}` : `TURN ${String(turn).padStart(2, '0')}`;
+      // 장면 캡션 — 작품의 장면 이름이 있으면 그것을, 없으면 장(章) 표기를 쓴다.
+      cap.textContent = caption || chapter || (issue ? `전환점 · ${turn}` : `${turn}장`);
       cap.classList.toggle('is-issue', !!issue);
     }
   }
@@ -369,8 +372,8 @@ export class Stage {
   }
 
   /** 턴에 따른 무대 조명 — 색온도·광원 위치·미세 줌을 바꾼다. */
-  setPhase(turn = 1) {
-    const next = phaseFor(turn);
+  setPhase(turn = 1, total = 10) {
+    const next = phaseFor(turn, total);
     if (next === this.phase) return;
     this.phase = next;
     this.root.dataset.phase = next;

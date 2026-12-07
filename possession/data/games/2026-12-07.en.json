@@ -3,44 +3,44 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-07",
     "date": "2026-12-07",
-    "generated_at": "2026-12-07T17:31:15+09:00",
-    "generator": "manual-translation-v10",
+    "generated_at": "2026-12-07T22:49:31+09:00",
+    "generator": "manual-translation-v11",
     "source": "archive-backfill",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "1966 Postman, Ten Roads Over the Ridge",
-    "meta_description": "Play the postman of a mountain post office in 1966. Ten choices, one parcel with no address, and a village that still trusts a name over a number.",
+    "page_title": "1966: The Postman in the Snow",
+    "meta_description": "A mountain post office, 1966. A new postman, a parcel with no address, and a name that vanished twenty years ago. Fifteen scenes, one village.",
     "keywords": [
       "1966 postman",
       "mountain post office",
-      "parcel without address",
+      "parcel with no address",
       "era possession",
-      "10-turn life sim"
+      "story game"
     ],
-    "og_title": "1966, the Postman of a Mountain Village",
-    "og_description": "One bicycle wheel over the ridge, ten choices. Today there is a parcel with no address.",
+    "og_title": "1966: The Postman in the Snow",
+    "og_description": "One parcel with no address. One name twenty years gone. Fifteen choices on a road under snow.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-07"
   },
   "sns_promo_post": {
-    "text": "The postman of a mountain post office, 1966. A parcel with no address and a blizzard, ten choices. Whose name will you remember today? #AnUnlivedToday #Postman #10TurnLife",
+    "text": "A mountain post office, 1966. One parcel with no address wakes a name twenty years gone. #AnUnlivedToday #Postman #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
       "#Postman",
-      "#10TurnLife"
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "1966, Postman of a Mountain Post Office",
-    "era_hook": "One bicycle, one ridge, and a parcel with no address on it.",
-    "era_intro": "In 1966 a small post office sits at the foot of the mountain. Twice a day a bicycle crosses the ridge, and you learn people's names before you learn their house numbers. In the village where number plates have only just gone up, plenty of doors still trust a name more than a digit. This morning the storeroom is stacked with letters, and one parcel in your bag has no address at all. You are the postman here. A step is a delivery, and a name is a direction. Ten turns, ten things to do with your hands, ten names to remember.",
+    "era_title": "1966: The Postman in the Snow",
+    "era_hook": "One parcel with no address. One name twenty years gone.",
+    "era_intro": "December 1966, deep in the mountains of Gangwon. The bus comes once a day, and not at all when it snows.\n\nI am the new postman at this village post office. There was no one before me. The job had stood empty three years, and no one had applied.\n\nOn my first day, Postmaster Bae said: “Here a name travels faster than an address. Get one name wrong and it's you who freezes on the mountain.”\n\nThe storeroom is stacked with returned letters. Twenty years of them, all to the same man. Yun Deoksu — the postman who disappeared from this village.\n\nAnd this morning a parcel arrived with no address and no stamp. One name on the cloth. Yun Deoksu.\n\nIt is snowing. I still don't know where to take that name.",
     "era_visual_style": "muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
     "visual_era": "modern_korea",
     "trending_keywords_used": [
-      "배달 지연",
-      "주소 없는 집",
-      "분실 신고"
+      "주소 없는 소포",
+      "눈보라",
+      "이십 년 전 실종"
     ],
     "starting_stats": {
       "health": 44,
@@ -53,48 +53,50 @@
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "“Twice up the ridge is too much,” the postmaster says, rolling the bicycle wheel with his foot. The storeroom is stacked with today's letters. “Sort them first. Get it wrong and I'm the one walking.”",
-        "visual_prompt": "small rural post office in winter morning, canvas mail bag, one bicycle leaning on the wall, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "Dawn · Post office storeroom",
+        "situation": "Five in the morning. The bulb in the post office storeroom shivered like a fly. Oil, dust, wet paper — the smell went straight down my throat. Postmaster Bae pushed the pile of returned letters with the toe of his boot, without taking his gloves off.\n\n“Burn these. Twenty years old. They keep coming for a man who isn't here.”\n\nEvery envelope carried the same name. Yun Deoksu. The same hand on all of them — a woman's, cramped and crooked, the paper gone yellow where thumbs had worn it. I lifted the bottom envelope and stopped. The postmark was from last week. For twenty years someone had been writing to a dead man, and the post office kept answering.\n\n“Sir. This one came last week.”\n\n“That's why I said burn it.” He didn't look at me. “No address. Where would you take it? Bury it on the mountain?”\n\nThen someone knocked. Three times, quick. I opened the door. No one. A square of oilcloth lay on the snow, small as a palm and heavier than it looked. One name was written on it. Yun Deoksu. Three days in this village, and I still had not said that name out loud.",
+        "visual_prompt": "small rural post office in winter before dawn, canvas mail bag, one bicycle leaning on the wall, stacked returned letters, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "era",
         "visual_tags": [
           "modern_korea",
           "post_office",
-          "morning"
+          "dawn"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "Take the far ridge road first",
+            "label": "Burn the returned pile",
             "tags": [
-              "책임"
+              "순응"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": 3,
-              "luck": 2,
-              "reputation": 1
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -1
             },
-            "outcome_text": "You crossed the ridge twice. Not one envelope was creased."
+            "outcome_text": "It caught quickly. Burning paper smells like a meat house, and I held my breath. The postmaster stamped the ash out without a word. “Good.” That word stayed with me longer than it should have. That night I dreamed of letters burning. In the dream the postmark was still last week's."
           },
           {
             "id": "1B",
-            "label": "Clear the village lanes first",
+            "label": "Save the letters, and put the parcel in my bag",
             "tags": [
-              "계산"
+              "의리"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 5,
-              "luck": -1,
-              "reputation": -2
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 3
             },
-            "outcome_text": "By the time the village was done the sun had tilted. The ridge can wait for tomorrow."
+            "outcome_text": "I slid the envelopes into my coat pocket. The paper rustled over my heart. The parcel went to the bottom of the bag, on the heavy side. The postmaster only turned his paper. His hand moved a little too fast. “We'll see about it in the morning.” He said it and left first. The door closed more quietly than I expected.",
+            "flag": "kept-letters"
           }
         ],
         "interactive": {
           "type": "mail_sort",
-          "prompt": "Put the three letters in the right slots.",
-          "hint": "Read the name and the village on each envelope. No address goes to hold.",
+          "prompt": "Sort three of the returned letters into the right slots.",
+          "hint": "Read the name and the village on each envelope. No address goes to the hold slot.",
           "data": {
             "variant": "bin",
             "bins": [
@@ -140,22 +142,23 @@
               "luck": 3,
               "reputation": 2
             },
-            "text": "Three letters, three right slots. The postmaster nodded once."
+            "text": "Three letters, three right slots. The postmaster looked at my hands once, then opened his paper. “Quick hands.”"
           },
           "lose": {
             "stat_change": {
               "luck": -2,
               "reputation": -1
             },
-            "text": "One letter went into the wrong slot. The postmaster clicked his tongue."
+            "text": "One letter went into the wrong slot. The postmaster clicked his tongue. “That's why nobody comes here.”"
           }
         }
       },
       {
         "turn": 2,
         "is_issue_event": false,
-        "situation": "Park at the print shop holds out a bundle of leaflets. “Slip them in with the post. Five jeon a sheet.” The postmaster turns a page as if he heard nothing. The registered-mail notice still has no seal on it.",
-        "visual_prompt": "printing shop counter, stacks of leaflets, oil lamp, winter afternoon, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "Morning · The print shop",
+        "situation": "Frost clouded the print shop window. Inside smelled of type metal and press oil. Park held out a bundle of leaflets, grinning, his nails black to the quick.\n\n“Slip these in with the mail. Five jeon a sheet. Twenty houses and I make a day's wage.”\n\nAcross the top: A Guide to Seorigol Development. Under it, in small type, the name of the trading company. The paper was too fine for this village.\n\n“The company ordered these?”\n\n“A customer orders, I print.” He shrugged. “Money isn't a sin, son.” He pressed the bundle into my hand. The paper was thicker than it had any right to be.\n\nThe postmaster turned a page as if he'd heard nothing, and took longer over that page than he should have. Then he slid the registered notice in front of me. No seal yet. “Stamp it today. If you don't, I'll be asking you about it.” Park's eyes went from the notice to my hand and back. He was smiling. His eyes weren't.",
+        "visual_prompt": "printing shop counter in a snowy mountain village, stacks of leaflets, oil lamp, winter morning, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
@@ -165,37 +168,37 @@
         "choices": [
           {
             "id": "2A",
-            "label": "Slip the leaflets in and take the money",
+            "label": "Take the leaflets and the money",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -2,
+              "health": -3,
               "wealth": 7,
               "luck": -2,
               "reputation": -3
             },
-            "outcome_text": "The bag got heavier. The leaflets caught the eye before the letters did.",
+            "outcome_text": "Three notes stuck to my palm. The bag got heavier. From that day Park called me “my boy.” Odd how a name like that sticks to your back and won't come off. That evening one leaflet was left over, so I unfolded it. On the back, house names in pencil. The ones I had walked.",
             "flag": "leaflet-deal"
           },
           {
             "id": "2B",
-            "label": "Letters only",
+            "label": "No leaflets. Just the seal.",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": -5,
+              "health": 0,
+              "wealth": -2,
               "luck": 2,
               "reputation": 3
             },
-            "outcome_text": "The bag stayed light. The print bill next month was mine to pay.",
+            "outcome_text": "Park's smile dropped half a beat late. “Stiff neck.” The glass door shut. But the notice took its seal clean and red. The postmaster nodded once. “That's all.” That was all. Except that evening the print shop light stayed on late. I looked through the window. It was Choi's shoes on the floor.",
             "flag": "clean-bag"
           },
           {
             "id": "2C",
-            "label": "Read the contract's flaw and name it out loud: no unsolicited leaflets",
+            "label": "Read him the clause and hand the leaflets back",
             "tags": [
               "계산",
               "의리"
@@ -206,7 +209,7 @@
               "luck": 3,
               "reputation": 6
             },
-            "outcome_text": "Park laughed, then stopped. One line and the five jeon a sheet were gone.",
+            "outcome_text": "“Advertising mixed into mail carries a five-won fine.” His face set. “Who still keeps that clause?” “I do.” Five jeon a sheet went out of the world. He shoved the bundle into a drawer. That afternoon the postmaster left a cigarette on my desk and said nothing about it.",
             "requires": {
               "traits_any": [
                 "merchant-nose",
@@ -216,11 +219,10 @@
             "flag": "clean-bag"
           }
         ],
-        "visual_group": "deal",
         "interactive": {
           "type": "stamp_press",
           "prompt": "Press the seal in the right spot with the right weight.",
-          "hint": "Drag the seal into place, then hold to press.",
+          "hint": "Drag the stamp into place, then hold to press.",
           "data": {
             "x": 0.62,
             "y": 0.48,
@@ -231,82 +233,83 @@
               "reputation": 2,
               "wealth": 1
             },
-            "text": "The seal came out clean. Park shrugged as if he had expected it."
+            "text": "The seal came out sharp. Red rim biting the paper. Park shrugged one shoulder."
           },
           "lose": {
             "stat_change": {
               "reputation": -2
             },
-            "text": "The seal smeared. The notice turned into a red blot."
+            "text": "The seal smeared. The notice turned into a red stain. The postmaster sighed and took fresh paper."
           }
         }
       },
       {
         "turn": 3,
         "is_issue_event": false,
-        "situation": "Letters on the left of the bag, the parcel on the right. The bicycle leans and corrects itself. “Balance it first,” the postmaster says, kicking the scale. That is when the smell of the soil on the ridge changed.",
-        "visual_prompt": "mountain path with cracked soil, wet slope, lone postman with mail bag, grey sky, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "Late morning · The ridge road",
+        "situation": "The wind changed the moment I reached the ridge. What had pushed at my back now hit my face. Letters on the left of the bag, the parcel on the right. The bicycle kept pulling right. I held the bars with both hands and the front wheel still ploughed into the snow.\n\n“Balance it first!” The postmaster's voice came up from below, torn in half by the wind. “If you fall, it isn't you that gets buried. It's the letters.”\n\nThere were footprints in the snow. A person's, barefoot. Five toes, clear as writing. In that cold. They went over the ridge and did not come back.\n\nI got off and stood in snow to the ankle. The strap cut into my shoulder. I was catching my breath when the dogs started below — one, then five, all at once. Someone was walking through the village.",
+        "visual_prompt": "snow covered mountain ridge path, single postman with canvas mail bag, bare footprints in snow, grey winter sky, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
           "mountain",
-          "rain"
+          "snow"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "Push on through the rain",
+            "label": "Balance the bag and go all the way",
             "tags": [
               "책임"
             ],
             "stat_change": {
-              "health": -12,
-              "wealth": 0,
-              "luck": -2,
+              "health": -10,
+              "wealth": 3,
+              "luck": 1,
               "reputation": 3
             },
-            "outcome_text": "I crawled over the broken road. The letters were soaked; the talk about me was good."
+            "outcome_text": "When the scales levelled the bicycle ran straight. The footprints never broke the whole way over. As if they were following me. At the top I turned. They stopped there. Wind filled them with snow. When I looked again there was nothing. I stood holding the bicycle until my chest stopped hurting."
           },
           {
             "id": "3B",
-            "label": "Turn back and come tomorrow",
+            "label": "Carry half the bag and come down",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": -9,
-              "luck": 3,
-              "reputation": -4
+              "health": 2,
+              "wealth": -4,
+              "luck": -2,
+              "reputation": -2
             },
-            "outcome_text": "Safe. A day late, the word that was being waited for arrived."
+            "outcome_text": "Half the weight and my step quickened. Two houses below got their letters a day late. One shut the door in my face. An old man in the other stood in his gateway and watched me a long time without a word. Next morning the letter I had left him was back in his box. Thumbprints on the envelope."
           },
           {
             "id": "3C",
-            "label": "Read the soil and take the long way around",
+            "label": "Follow the footprints",
             "tags": [
-              "계산"
+              "과감"
             ],
             "stat_change": {
-              "health": 2,
-              "wealth": 4,
+              "health": -3,
+              "wealth": 2,
               "luck": 6,
               "reputation": 4
             },
-            "outcome_text": "I turned one bend early. The road gave way behind me.",
+            "outcome_text": "The prints stopped under a rock. Oil had stained the stone. Someone lights a lantern here. I wrote it on the first page of my notebook. The pencil was wet with snow and the letters ran. Behind the rock, charcoal crumbs had fallen. Black, and very fresh.",
             "requires": {
               "traits_any": [
-                "street-smart",
-                "sharp-eye"
+                "sharp-eye",
+                "street-smart"
               ]
-            }
+            },
+            "flag": "saw-tracks"
           }
         ],
-        "visual_group": "crisis",
         "interactive": {
           "type": "scale_balance",
-          "prompt": "Set the weights to balance the load.",
-          "hint": "Tap weights onto the right pan. Level the beam, then check it.",
+          "prompt": "Balance the bag with the weights.",
+          "hint": "Tap a weight to set it on the right pan, then confirm when the beam is level.",
           "data": {
             "left": 7,
             "weights": [
@@ -323,373 +326,72 @@
               "health": 3,
               "luck": 2
             },
-            "text": "The bag sat square. For the first time the bicycle went straight."
+            "text": "The bag sat square. For the first time the bicycle ran true, snow hissing off the wheel."
           },
           "lose": {
             "stat_change": {
               "health": -3
             },
-            "text": "The load pulled the wheel out from under me."
+            "text": "The bag pulled to one side and took the wheel with it. The bicycle went down and my knee went into the snow."
           }
         }
       },
       {
         "turn": 4,
         "is_issue_event": true,
-        "situation": "New house numbers have gone up in the village. The register is half buried under dust and ink. “You trust the numbers?” the postmaster asks. “No. I trust the names.”",
-        "visual_prompt": "village lane with fresh number plates on gates, postman checking a notebook, winter light, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "village",
-          "gate"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "Go by the numbers alone",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 2,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "The numbers were exact. Two houses that had not changed their plates went past me."
-          },
-          {
-            "id": "4B",
-            "label": "Memorise the names and write them beside the numbers",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -1,
-              "luck": 3,
-              "reputation": 4
-            },
-            "outcome_text": "The notebook got thicker. Not one house was missed."
-          },
-          {
-            "id": "4C",
-            "label": "Learn the whole register by memory",
-            "tags": [
-              "정직",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 1,
-              "luck": 5,
-              "reputation": 5
-            },
-            "outcome_text": "Fifty-three names lined up in my head. I left the register in the storeroom.",
-            "requires": {
-              "traits_any": [
-                "ledger-memory"
-              ]
-            }
-          }
-        ],
-        "visual_group": "crowd",
-        "interactive": {
-          "type": "wipe_reveal",
-          "prompt": "Rub the register until the number shows.",
-          "hint": "Rub the covered part with your finger. (Keyboard: arrows + Enter)",
-          "data": {
-            "text": "Yun Deoksu — new number 017",
-            "cover": "mud"
-          },
-          "win": {
-            "stat_change": {
-              "luck": 3,
-              "reputation": 2
-            },
-            "flag": "knows-017",
-            "text": "The dust came away and there it was. 017. That house still has not changed its nameplate."
-          },
-          "lose": {
-            "stat_change": {
-              "luck": -2
-            },
-            "text": "The register tore. Only half the number was left."
-          }
-        }
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "The floor heat at the soup house has gone out. The woman who runs it holds out a wet match. “The wind keeps taking it. Just once, please.” I crossed the threshold on a swollen ankle.",
-        "visual_prompt": "small soup restaurant, steam, bandaged ankle, winter morning window, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "restaurant",
-          "steam"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "Take the day off",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 4,
-              "wealth": -8,
-              "luck": 0,
-              "reputation": -3
-            },
-            "outcome_text": "I slept. The next day the bag was twice as heavy."
-          },
-          {
-            "id": "5B",
-            "label": "Eat and go back out",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 0,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "I left before finishing the broth. The ankle hurt; the promise held."
-          }
-        ],
-        "visual_group": "rest",
-        "interactive": {
-          "type": "ignite_hold",
-          "prompt": "Hold the flame against the wind.",
-          "hint": "Keep the match pressed. Gusts will drag the heat down.",
-          "data": {
-            "seconds": 12,
-            "gusts": 3
-          },
-          "win": {
-            "stat_change": {
-              "health": 4
-            },
-            "text": "The fire caught. The broth began to move and the ankle let go a little."
-          },
-          "lose": {
-            "stat_change": {
-              "health": -2
-            },
-            "text": "Every match was soaked. She laughed and set down cold soup."
-          }
-        }
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "A single-log bridge under snow, and water that has not frozen below it. “The bus will carry it. Half a month's pay.” The postmaster's voice comes from behind me. My foot is already on the bridge.",
-        "visual_prompt": "bus stop on a mountain road, mail bundle handed through a window, cold morning, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "bus",
-          "road"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "Pay the bus to take it",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": -12,
-              "luck": 2,
-              "reputation": 1
-            },
-            "outcome_text": "The letters arrived early. My bag stayed empty for a long time."
-          },
-          {
-            "id": "6B",
-            "label": "Carry every letter myself",
-            "tags": [
-              "책임"
-            ],
-            "stat_change": {
-              "health": -10,
-              "wealth": -1,
-              "luck": -1,
-              "reputation": 4
-            },
-            "outcome_text": "My knees shook. Every envelope carried the print of my hands."
-          },
-          {
-            "id": "6C",
-            "label": "Leave them with the regulars in my notebook",
-            "tags": [
-              "계산",
-              "의리"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": 6,
-              "luck": 3,
-              "reputation": 7
-            },
-            "outcome_text": "Ten houses took the post in for me. I would owe them on the next page.",
-            "requires": {
-              "items_all": [
-                "mk-notebook"
-              ]
-            },
-            "flag": "shared-mail"
-          }
-        ],
-        "visual_group": "deal",
-        "interactive": {
-          "type": "balance_timing",
-          "prompt": "Step before the balance goes.",
-          "hint": "Tap when the marker crosses the safe band.",
-          "data": {
-            "target": 0.55,
-            "span": 0.13,
-            "period": 2200
-          },
-          "win": {
-            "stat_change": {
-              "health": 3,
-              "luck": 3
-            },
-            "text": "One step, another. At the end of the bridge I let out the breath I had been holding."
-          },
-          "lose": {
-            "stat_change": {
-              "health": -6
-            },
-            "text": "My foot slipped. I kept the bag. I did not keep my knee."
-          }
-        }
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "Snow hits the window. One registered letter sits in the locked chest in the storeroom. The key is on the postmaster's desk, with twelve others.",
-        "visual_prompt": "snowstorm on a village road, single lamp, postman silhouette, deep blue evening, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "snow",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "Go tonight anyway",
-            "tags": [
-              "책임"
-            ],
-            "stat_change": {
-              "health": -11,
-              "wealth": 0,
-              "luck": -2,
-              "reputation": 4
-            },
-            "outcome_text": "My hands froze at the door. The envelope was warm.",
-            "flag": "night-delivery"
-          },
-          {
-            "id": "7B",
-            "label": "Go in the morning",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 1,
-              "wealth": -3,
-              "luck": 1,
-              "reputation": -4
-            },
-            "outcome_text": "In the morning the house was empty. The letter stayed in my bag three more days."
-          }
-        ],
-        "visual_group": "crisis",
-        "interactive": {
-          "type": "key_turn",
-          "prompt": "Find the right key and open the lock.",
-          "hint": "Drag the key into the keyhole, then turn the handle.",
-          "data": {
-            "cue": "The key is on his desk, one of twelve."
-          },
-          "win": {
-            "stat_change": {
-              "luck": 2,
-              "reputation": 2
-            },
-            "text": "The lock rang softly. The registered envelope said only: To Father."
-          },
-          "lose": {
-            "stat_change": {
-              "luck": -1
-            },
-            "text": "The key turned on nothing. The chest stayed shut; the snow kept rising."
-          }
-        }
-      },
-      {
-        "turn": 8,
-        "is_issue_event": true,
-        "situation": "Choi from the trading company lays out the papers. “Sign, and your pay doubles.” The exchange lights blink. If I follow the line, I might learn who is buying this village's list of names.",
-        "visual_prompt": "village meeting room, paper contract on a table, cautious villagers, winter light, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "Midday · Village hall",
+        "situation": "Twenty people in the village hall. The stove ticked and spat, tobacco smoke hung against the ceiling, and every time the door opened the cold came in and heads turned.\n\nThe stranger spread his papers. City suit, city shoes. Nothing about him belonged here. “Choi Dusik. I'm with the trading company. We're buying the land. All of it. The price will be generous.”\n\n“How generous.” Someone in the back.\n\n“Twice the going rate. With the papers in order, cash on the spot.”\n\nGrandmother Jeomsun set down her soup bowl. “And what do we eat after we sell the ground?” Choi smiled. “That's our concern.” Then he looked at me. “Postman. Give me the household list and I'll double your wages.”\n\nTwenty pairs of eyes. Postmaster Bae looked only out the window. Snow was falling.",
+        "visual_prompt": "village meeting hall with a wood stove, villagers seated along the wall, a city man in a suit holding papers, winter light, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
           "meeting",
-          "contract"
+          "crowd"
         ],
         "choices": [
           {
-            "id": "8A",
-            "label": "Sign it",
+            "id": "4A",
+            "label": "Hand over the list and take the raise",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": -2,
+              "health": -5,
               "wealth": 9,
-              "luck": -2,
+              "luck": -3,
               "reputation": -6
             },
-            "outcome_text": "My pay went up. The villagers gave their letters to someone else.",
+            "outcome_text": "The signature took less time than I thought. Choi patted my shoulder twice. By that evening the village was avoiding me. No letters, no nod in the lane. A letter I put in a box on Monday was still there on Tuesday. The postmaster said nothing. He only moved the registered notice off my desk into his drawer.",
             "flag": "signed-deal"
           },
           {
-            "id": "8B",
-            "label": "Refuse and keep carrying the village post",
+            "id": "4B",
+            "label": "Say there is no list",
             "tags": [
               "자립"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -9,
+              "wealth": -3,
               "luck": 3,
               "reputation": 5
             },
-            "outcome_text": "The company moved to the next village. Ours still came through my bag."
+            "outcome_text": "Choi's smile dropped half a beat late. “Think it over.” The papers folded. The hall door opened and the wind came in. Grandmother Jeomsun set a second bowl in front of me. Without a word. That was all. Except that night someone left a sack of potatoes at my gate, snow heaped on the sack."
           },
           {
-            "id": "8C",
-            "label": "Take the list to the village meeting",
+            "id": "4C",
+            "label": "Read out the leaflet ledger instead",
             "tags": [
-              "의리",
-              "정직"
+              "계산",
+              "의리"
             ],
             "stat_change": {
-              "health": -3,
+              "health": -1,
               "wealth": 1,
               "luck": 4,
               "reputation": 7
             },
-            "outcome_text": "The meeting room went quiet. Choi folded the papers into his pocket and left.",
+            "outcome_text": "I opened Park's ledger and the hall went quiet. Which house took a leaflet, who was paid for walking it — all of it in columns. Choi folded his papers into his pocket and left. The door shut and someone laughed. That laugh stayed a while. Late that night Park came to my gate, didn't knock, smoked one cigarette in the dark, and went.",
             "requires": {
               "min_stats": {
                 "reputation": 48
@@ -698,11 +400,10 @@
             "flag": "exposed-deal"
           }
         ],
-        "visual_group": "crowd",
         "interactive": {
           "type": "sequence_tap",
-          "prompt": "Press the lights in the order they come on.",
-          "hint": "Watch the order, then repeat it. (1–4)",
+          "prompt": "Press the switchboard lights in the order they flash.",
+          "hint": "Watch the order, then press the same pads in the same sequence. (1–4)",
           "data": {
             "rounds": [
               [
@@ -722,228 +423,331 @@
               "reputation": 2
             },
             "flag": "heard-deal",
-            "text": "A voice came through the receiver. ‘Every house that took a leaflet, put it on the list.’"
+            "text": "A voice came down the line. “Put every house that took a leaflet on the list. The ones that didn't, we deal with later.” I set the receiver down and had to hold my hand still."
           },
           "lose": {
             "stat_change": {
               "luck": -2
             },
-            "text": "The line snagged. The operator asked, ‘Who is this?’"
+            "text": "The line tangled. The operator asked who was calling. I hung up without answering. But I kept the shape of that voice."
           }
         }
       },
       {
-        "turn": 9,
+        "turn": 5,
         "is_issue_event": false,
-        "situation": "A parcel with no address. The name on it is Yun Deoksu. The old lock has three digits. The postmaster looks over my shoulder. “That name. I forgot it myself.”",
-        "visual_prompt": "parcel wrapped in cloth on a post office counter, faded ink name, winter window, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "Afternoon · The soup house",
+        "situation": "The floor of the soup house was cold. The pot had gone cold too, and the room felt like newsprint. Grandmother Jeomsun held out a box of wet matches. Her fingers shook.\n\n“The wind got in. Just once. Light it for me.”\n\nThe matchbox was worn smooth. On the wall hung one photograph: a man of about twenty in uniform, leaning on a bicycle, the post office badge on his chest. The corner had worn away where it touched the nail.\n\n“Your son?”\n\nShe stopped. “…He had good hands. Never creased a single letter.” She turned her back and wiped a pot that did not need wiping. The firewood was wet. Match after match went out. The room felt one breath from freezing.",
+        "visual_prompt": "small soup restaurant interior, cold hearth, wet matches on a wooden table, old photo of a young postman on the wall, winter afternoon, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
-          "parcel",
-          "counter"
+          "restaurant",
+          "warmth"
         ],
         "choices": [
           {
-            "id": "9A",
-            "label": "Ask at every door with the name",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -1,
-              "luck": 4,
-              "reputation": 4
-            },
-            "outcome_text": "Three days later I found it. The house looked at me before it looked at the parcel."
-          },
-          {
-            "id": "9B",
-            "label": "Store it and post a notice",
+            "id": "5A",
+            "label": "Light the fire, eat, and go",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 1,
-              "luck": -2,
-              "reputation": -2
+              "health": 4,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 2
             },
-            "outcome_text": "The parcel wintered in the storeroom. Nobody came."
+            "outcome_text": "The broth went down warm. She picked the meat out of the pot and put it in my bowl. At the door she said it to my back. “My Deoksu ate like that.” I couldn't answer. I opened the door and the wind hit my cheek. My shadow lay long on the snow, and for a moment it looked like somebody else's."
           },
           {
-            "id": "9C",
-            "label": "Go by the number I read today instead of the name",
+            "id": "5B",
+            "label": "Light it and leave at once",
             "tags": [
-              "계산",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "The match caught and she smiled. I left half the soup and went. From outside I looked back: she was still watching the fire. Her back had bent a lot. That evening she came to the post office and left the matchbox on the counter as if it were nothing. Three matches left inside."
+          },
+          {
+            "id": "5C",
+            "label": "Point at the photograph and show her the parcel",
+            "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": 2,
-              "luck": 5,
-              "reputation": 5
+              "health": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 6
             },
-            "outcome_text": "The nameplate on 017 belonged to someone else. When I knocked, an old woman cried.",
+            "outcome_text": "She turned the envelope over in her fingers. Her hands shook. “That's my writing. But why is it still…” She didn't finish. That day four boiled potatoes went into my bag. She walked me to the gate, brushed the snow off my shoulders, and went in. “If you see my Deoksu,” she said. “Tell him to eat.”",
             "requires": {
               "min_stats": {
-                "luck": 46
+                "reputation": 46
               }
-            }
+            },
+            "flag": "met-jeomsun"
           }
         ],
-        "visual_group": "windfall",
         "interactive": {
-          "type": "cipher_dial",
-          "prompt": "Set the three-digit lock.",
-          "hint": "The house number you read in the register today is the clue.",
+          "type": "ignite_hold",
+          "prompt": "Hold the match against the wind until it catches.",
+          "hint": "Press and hold the match. Gusts will cut the heat — don't let go.",
           "data": {
-            "answer": "017",
-            "clue": "the house number you read in the register today"
+            "seconds": 12,
+            "gusts": 3
           },
           "win": {
             "stat_change": {
-              "luck": 4,
-              "reputation": 2
+              "health": 4
             },
-            "item": "mk-lantern",
-            "flag": "parcel-open",
-            "text": "The lock opened. Inside were a letter returned twenty years ago, and an oil lamp that had not yet gone dry."
+            "text": "The fire caught. Wet wood smoked, then went red at the heart. The room warmed by degrees. She spread her hands over the flame."
           },
           "lose": {
             "stat_change": {
-              "luck": -2
+              "health": -2
             },
-            "text": "The lock caught. The parcel went back into the storeroom."
+            "text": "Every match went out. She laughed and set cold soup in front of me. “Never mind. We'll eat it like this.”"
           }
-        },
-        "echoes": [
-          {
-            "flag": "leaflet-deal",
-            "label": "The print shop ledger",
-            "line": "Every house that took a leaflet is written in the print shop ledger. This name might be in it too.",
-            "choice": {
-              "id": "9E",
-              "label": "Open the ledger at the print shop",
-              "tags": [
-                "계산",
-                "의리"
-              ],
-              "stat_change": {
-                "health": -2,
-                "wealth": 3,
-                "luck": 5,
-                "reputation": 5
-              },
-              "outcome_text": "At the back of the ledger, in the owner's hand: Yun Deoksu. A name instead of an address."
-            }
-          },
-          {
-            "flag": "knows-017",
-            "label": "The number from the register",
-            "line": "The number I rubbed clear this morning is still on my fingers. 017.",
-            "choice": {
-              "id": "9D",
-              "label": "Go straight to number 017",
-              "tags": [
-                "계산",
-                "의리"
-              ],
-              "stat_change": {
-                "health": -2,
-                "wealth": 4,
-                "luck": 6,
-                "reputation": 6
-              },
-              "outcome_text": "The plate had changed; the person had not. The woman who took the parcel knew the name before she opened it."
-            }
-          }
-        ]
+        }
       },
       {
-        "turn": 10,
+        "turn": 6,
         "is_issue_event": false,
-        "situation": "The last day. From the top of the ridge the whole village is visible. Three letters left in the bag. The postmaster waves from below. “Did you learn the names?”",
-        "visual_prompt": "hilltop overlooking a small village at sunset, bicycle and empty mail bag, long shadow, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "Evening · Post office storeroom",
+        "situation": "Dark by the time the storeroom went quiet. The postmaster pulled on his coat, stopped in the doorway, wound his scarf twice and unwound it again.\n\n“Don't open that cabinet. It isn't only returned mail in there.”\n\n“What is in it?”\n\n“Don't ask.” He shut the door. His steps crossed the yard and faded.\n\nAfter he left I looked at the cabinet. Three padlocks. Twelve keys on the desk, all alike, one worn black at the grip. A corner of the cabinet was dark with the same wear. Someone had touched it for years. An envelope stuck out at the back. Yun Deoksu, it said, and beside it, faint in pencil, my own name.\n\nSomeone had called me here. The stove ticked as it cooled. Nothing else made a sound.",
+        "visual_prompt": "post office storeroom at dusk, locked cabinet with three padlocks, twelve keys on a desk, single hanging bulb, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
-          "hill",
-          "sunset"
+          "post_office",
+          "keys"
         ],
         "choices": [
           {
-            "id": "10A",
-            "label": "Deliver all three, then put the bicycle away",
+            "id": "6A",
+            "label": "Try the keys until the cabinet opens",
             "tags": [
-              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "The lock rang softly. Twenty bundles of returned letters. Oil rose off them. On the top envelope, a number in pencil. 017. Beside my name, in the same hand. I turned the envelopes over. Every postmark was winter. Twenty years, and not one summer.",
+            "flag": "knows-017"
+          },
+          {
+            "id": "6B",
+            "label": "Ask the postmaster straight out",
+            "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": -2,
+              "health": -1,
+              "wealth": -1,
               "luck": 2,
-              "reputation": 5
+              "reputation": 4
             },
-            "outcome_text": "All delivered before dark. The village called me by name."
+            "outcome_text": "He came back, took off his coat, and sat. For a while he said nothing. Then: “I don't open that cabinet either. If it opens, I come apart.” He held his hand out to the stove. There was a burn scar on the back of it. “When you've been here longer than me, ask again.” He drank. The glass was already empty.",
+            "flag": "asked-chief"
           },
           {
-            "id": "10B",
-            "label": "Leave it for tomorrow and clean the bicycle",
+            "id": "6C",
+            "label": "Leave the cabinet and read the register",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "The locks stayed shut. In the register, beside 017, I found a small pencil mark. Only the first syllable of Yun remained. Someone had rubbed it out long ago. Next to it, very small, another word. Sorry. I closed the register. My hands shook enough to make the cover sound."
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Find the right key and open the lock.",
+          "hint": "Drag the key into the hole, then turn the handle slowly.",
+          "data": {
+            "cue": "One of twelve. The one with the dark grip."
+          },
+          "win": {
+            "stat_change": {
+              "luck": 2,
+              "reputation": 2
+            },
+            "text": "The lock opened. Twenty bundles of envelopes, stacked square. On the top one, a number in pencil. 017."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -1
+            },
+            "text": "The key turned in air. The postmaster's steps sounded in the yard. I put my back to the cabinet and made my face blank."
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Night · Blizzard",
+        "situation": "Nine at night. Snow hammered the window. The storeroom door opened and a wet man came in — a runner from the township office, snow stacked on his shoulders.\n\n“Registered letter. They told me it had to go tonight.”\n\nOnly one line on the envelope: To my father. The address was 017. Two stamps, double the ordinary rate. I did the arithmetic without wanting to — how long a child saves for two stamps. The runner rubbed his hands. “They wouldn't tell me who sent it. But the kid was crying when he handed it over. Tonight, he kept saying. Tonight.”\n\n“So I go now.”\n\n“The bridge is thawed. I saw it at noon. Water to the knee.”\n\nOutside was white, and under the white, water. A single log bridge. In the bag, the parcel shifted its weight.",
+        "visual_prompt": "snowstorm at night outside a small post office, wet messenger at the door, single lamp, deep blue darkness, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "snow",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Cross the log bridge now",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 5
+            },
+            "check": {
+              "base": 50,
+              "stat": "luck"
+            },
+            "outcome_text": "I slipped three times on the logs. The last time I went down on one knee, but the letter was inside my coat. A lamp was burning at 017. As if it had been waiting. I raised my hand to knock, and heard steps inside before I touched the door.",
+            "outcomes": {
+              "great": {
+                "text": "Halfway across, the wind dropped. One star showed. I crossed the rest almost at a run. A lamp burned at 017. The door opened before I knocked, and the woman looked from my wet coat to the envelope at my chest. “At this hour… you brought this?”"
+              },
+              "success": {
+                "text": "I slipped three times on the logs. The last time I went down on one knee, but the letter was inside my coat. A lamp burned at 017. I raised my hand to knock, and heard steps inside before I touched the door. A child's voice, through the wood. “Grandfather?”"
+              },
+              "fail": {
+                "text": "My foot went. My left leg dropped into the water and the cold came up my trousers like a hand. The letter was still at my chest. I crawled the rest of the way. 017 was dark. The lamp had gone out. I left the letter at the door and came back. In the morning it was gone.",
+                "stat_change": {
+                  "health": -12,
+                  "wealth": 0,
+                  "luck": -4,
+                  "reputation": 3
+                }
+              }
+            },
+            "flag": "night-delivery"
+          },
+          {
+            "id": "7B",
+            "label": "Wait for morning",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": 2,
-              "wealth": 2,
+              "wealth": -2,
               "luck": 0,
-              "reputation": -1
+              "reputation": -3
             },
-            "outcome_text": "The wheels shone. The three letters went into a drawer."
+            "outcome_text": "In the morning the house was empty. Another name on the gate plate, snow deep in the mailbox. The registered letter stayed in my bag three more days. Its corner went black with handling. On the third day a child was standing outside the storeroom door. He said nothing. He looked at me. I took the letter out."
+          }
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Step before the balance goes.",
+          "hint": "Press when the marker enters the safe band.",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2200
+          },
+          "win": {
+            "stat_change": {
+              "health": 3,
+              "luck": 3
+            },
+            "text": "One step. Another. At the end of the bridge I stood and dragged air into my chest. My gloves had frozen and my fingers wouldn't open."
+          },
+          "lose": {
+            "stat_change": {
+              "health": -6
+            },
+            "text": "My foot slid. I kept the bag and lost the knee. The water sounded very loud behind me."
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Before dawn · Number 017",
+        "situation": "017 stood at the end of the village where the stream bent. The wall had fallen in. A lamp burned in the window, and the smell of woodsmoke reached the road. A woman answered. Past forty, with eyes like eighty.\n\n“Who is it.”\n\n“Registered letter. To my father.”\n\nShe didn't look at the sender's line. She held the envelope a long moment, hands shaking, the corner bending. Then she smiled. It was the way people smile at a funeral. “My Dori sent this. To his grandfather.”\n\nOn the wall inside was a drawing. One light on a ridge, done in crayon. Beside the light, in a child's crooked hand: Grandfather. She followed my eyes to it. “He draws it every day. He's never seen the man.”",
+        "visual_prompt": "broken earthen wall house by a stream at dawn, small warm window, child crayon drawing of a ridge light, snow, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "house",
+          "drawing"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Deliver the rest and go down",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "I put the other two letters in their boxes. One house opened the door and took theirs by hand. The other box had a lock on it. The woman spoke behind me. “That house has been empty ten years.” I touched the lock once and turned away. Rust came off on my fingers. That night a lamp went on in that window, and then out."
           },
           {
-            "id": "10C",
-            "label": "Call the villagers out and share the last round",
+            "id": "8B",
+            "label": "Sit by her fire and hear it out",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 2,
-              "luck": 4,
-              "reputation": 8
+              "health": 1,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 6
             },
-            "outcome_text": "Ten houses each took one. The last letter arrived first.",
-            "requires": {
-              "min_stats": {
-                "reputation": 52
-              }
-            },
-            "flag": "shared-last"
+            "outcome_text": "When she touched the corner of the oilcloth her hand went still. “This is… my father's way of folding.” She opened the door wide. “Come in. You're the first visitor in twenty years.” The room was hot. The stove was full of fire. The drawing looked clumsier up close. Beside the light, small footprints had been drawn in. “He says that's the road his grandfather walks.”",
+            "flag": "showed-parcel"
           }
         ],
-        "visual_group": "rest",
         "interactive": {
           "type": "drop_slot",
-          "prompt": "Put the three letters in the right boxes.",
-          "hint": "Match each name to a house. A wrong slot sends you back.",
+          "prompt": "Drop each letter into the right box.",
+          "hint": "Match the name to the house. A wrong drop comes back.",
           "data": {
             "variant": "slot",
             "bins": [
               {
                 "id": "kim",
-                "label": "Mr. Kim's house",
+                "label": "Mr. Kim",
                 "icon": "🏠"
               },
               {
                 "id": "soon",
-                "label": "Grandmother Jeomsun's",
+                "label": "Grandmother Jeomsun",
                 "icon": "🏠"
               },
               {
                 "id": "yoon",
-                "label": "Yun Deoksu's",
+                "label": "Yun Deoksu",
                 "icon": "🏚"
               }
             ],
@@ -963,7 +767,7 @@
               {
                 "id": "t3",
                 "label": "Yun Deoksu",
-                "note": "number 017",
+                "note": "Number 017",
                 "bin": "yoon"
               }
             ]
@@ -973,25 +777,586 @@
               "reputation": 3,
               "luck": 2
             },
-            "text": "All three delivered before dark. The names came out before the number plates."
+            "text": "Three letters, three boxes. The last lid was rusted and stuck. The name came to me before the gate plate did."
           },
           "lose": {
             "stat_change": {
               "reputation": -1
             },
-            "text": "One letter went into the wrong box. I will come back tomorrow."
+            "text": "One letter went into the wrong box. The next day it came back wet."
           }
-        },
+        }
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Morning · By the stream",
+        "situation": "The tea she made was hot enough to bring my hands back. Smoke kept leaking from the stove and stinging my eyes. Then she said it.\n\n“My father isn't dead. Every winter a light comes on up on the ridge. Since I was a girl. My mother said it was him.”\n\n“Why didn't you tell the police.”\n\n“I did. That spring. They said he died on the mountain, and after that no one believed me.” She stopped. “The village says he ran off with the land papers. Every time my mother heard it, she drank a dipper of water. So she wouldn't say anything back.”\n\nThe tea went cold. Neither of us poured more. She pushed an old delivery ledger across the table. Mud and ink had swallowed half of it. “This was his. I don't know what it means.”\n\nI rubbed the dirt with my thumb.",
+        "visual_prompt": "small kitchen with a warm stove, old cloth ledger covered in mud and ink on the table, woman in her forties, winter morning light, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "ledger",
+          "kitchen"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Carry the name from house to house",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "On the third day a woman washing at the well said it. “Yun Deoksu? There's talk he's been seen up by the charcoal kilns.” I wrote it in my notebook. My hand shook and the letters came out crooked. That night a light burned on the ridge, lower than the night before. I marked the place with my finger and planned to walk to it at dawn."
+          },
+          {
+            "id": "9B",
+            "label": "Climb the ridge alone",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "check": {
+              "base": 46,
+              "stat": "health"
+            },
+            "outcome_text": "By the time I reached the top the sun was down. The prints were half filled in. Far off, one line of smoke stood up from the kilns. I walked toward it.",
+            "outcomes": {
+              "great": {
+                "text": "The sun was just going when I reached the top. The prints were sharp and new. One line of smoke stood up from the kilns. I walked toward it. Behind me someone said my name. This time I didn't turn. I walked faster. The fire came closer."
+              },
+              "success": {
+                "text": "By the time I reached the top the sun was down. The prints were half filled in. One line of smoke stood up from the kilns. I walked toward it. Behind me someone said my name. I turned. Nothing. Wind. Wind can't say a name, and I nearly answered it."
+              },
+              "fail": {
+                "text": "The snow came to my knees. My breath caught in my throat. No ridge, only trees. I turned back. Following my own prints down, I found another set beside them. Bigger than mine. At home my feet had frozen and my socks had stuck to my boots.",
+                "stat_change": {
+                  "health": -10,
+                  "wealth": 0,
+                  "luck": 1,
+                  "reputation": 1
+                }
+              }
+            }
+          },
+          {
+            "id": "9C",
+            "label": "Take the ledger to the postmaster",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "He put down the bottle the moment he saw the ledger. “I knew you'd find it.” He said: “I didn't hide it. He hid. I only pretended to burn the letters, every winter, for twenty years.” He closed it without opening it. “He's alive. That's why the letters keep coming.” Then he put his hand over his mouth. Too late.",
+            "flag": "chief-confessed"
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the mud away and read what the old ledger kept.",
+          "hint": "Wipe the covered area with your finger. (Keyboard: arrow keys + Enter)",
+          "data": {
+            "text": "Yun Deoksu — District 017",
+            "cover": "mud"
+          },
+          "win": {
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-017",
+            "text": "The mud lifted and the number came out. District 017. Not a house number. The postal district he used to walk."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "The ledger tore. Half the number stayed. The woman knelt and picked up the pieces with an apologetic face."
+          }
+        }
+      },
+      {
+        "turn": 10,
+        "is_issue_event": true,
+        "scene": "Midday · Trading company office",
+        "situation": "The trading company's office was the largest tiled house in the village, two rooms deep, coal in the stove. Choi poured tea into cups thin enough to worry the hand. It wouldn't go down my throat.\n\n“All this fuss over one parcel.” He smiled. “Give it to me. Double wages, and a ticket to Seoul. Tonight's train.”\n\n“Why that parcel.”\n\n“Old papers, I'm told. Nothing that matters.” He set down his cup and pulled a single sheet from the stack. My name was already on it. The department, too. “This post office closes next year. I can arrange it. Or, if you'd rather stay, we can do the arithmetic.”\n\nSnow thickened outside. I looked at my name on his paper for a long time. It didn't feel like mine yet.",
+        "visual_prompt": "large tiled-roof merchant office interior, thin tea cups on a low table, city man in a suit, snowy window, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "office",
+          "tea"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Hand over the parcel and take the ticket",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 10,
+              "luck": -4,
+              "reputation": -7
+            },
+            "outcome_text": "I took the ticket. Seoul, night train, second class. In my pocket the paper felt warm. At the door Choi said, “A sensible choice.” Those words followed me all day. That night, walking back after I gave him the parcel, a light was burning on the ridge. Lower than before. I held the ticket up toward it. The paper shone white.",
+            "flag": "sold-parcel"
+          },
+          {
+            "id": "10B",
+            "label": "Refuse",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "I set the cup down. It made a sound. “No.” Choi's smile went out slowly. “…Do you know what those papers are?” “No. But they belong to this village.” At the door he said, “You'll regret it.” I walked into the snow. At the mouth of the lane I looked back. His light was still on, and someone stood at the window."
+          },
+          {
+            "id": "10C",
+            "label": "Bring up the list of houses he bought",
+            "tags": [
+              "계산",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 7
+            },
+            "outcome_text": "I opened Park's ledger. Choi reached for it too late. “Your signature's here. You paid for the list of houses that took a leaflet.” The smile left his face entirely. “…You do your arithmetic, young man.” He folded the ledger and pushed it back to me. Then he added: “Finish the sum. You'll learn what's most expensive in this village.”",
+            "requires": {
+              "min_stats": {
+                "reputation": 52
+              }
+            },
+            "flag": "refused-deal"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "leaflet-deal",
+            "label": "The print shop ledger",
+            "line": "The houses I walked are in Park's ledger. So is the fact that Choi bought that list.",
+            "choice": {
+              "id": "10E",
+              "label": "Put the ledger on Choi's desk",
+              "tags": [
+                "계산",
+                "의리"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 2,
+                "luck": 4,
+                "reputation": 6
+              },
+              "outcome_text": "His signature was on the last page. He looked at it a long time, folded it, and put it in his pocket. “…That's nothing.” His voice caught on the last word."
+            }
+          },
+          {
+            "flag": "knows-017",
+            "label": "District 017",
+            "line": "017 isn't a house number. It's the postal district he used to walk.",
+            "choice": {
+              "id": "10D",
+              "label": "Tell him 017 is a postal district",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "Choi's eyes moved. “Where did you…” He didn't finish the question. Asking it would show what he already knew."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Afternoon · The market",
+        "situation": "The market filled. Water stood in every patch where boots had cleared the snow. Someone pulled at my bag. My shoulder turned. Park stood in the crowd and pointed at me. His hand shook — not with anger. With fear.\n\n“He's hiding the registered mail! I saw it. Carrying it around in that bag and never delivering it!”\n\nThe crowd muttered. A man picked up a stone and put it down. Grandmother Jeomsun stood with her soup bowl and looked at me. Her eyes asked. Did you.\n\nThe bag was heavy on my shoulder. The registered letter and the parcel were both inside. Open it and this ends. Open it and my bag never earns this village's trust again. I tightened the strap. My palm was wet.",
+        "visual_prompt": "snowy village market, crowd of villagers, printer shop owner pointing an accusing hand, woman holding a soup bowl, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "market",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Say nothing and walk on",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I went through the crowd. Someone said something to my back. I didn't hear it. That evening two letters were still in their boxes. That was how they avoided me. Late that night Grandmother Jeomsun closed the soup house early. I passed the front and kept my head down."
+          },
+          {
+            "id": "11B",
+            "label": "Turn the bag out for everyone to see",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "I turned the bag over. Letters, the registered receipt, the parcel — all of it on the snow. “That letter went to 017 last night. Here's the receipt.” The market went quiet. Park stepped back first. Someone said, “Park. Then what exactly did you see.” Park didn't answer. He went out through the crowd."
+          },
+          {
+            "id": "11C",
+            "label": "Ask Park what he was paid",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I took one step toward him. “Five jeon a sheet. Twenty houses. Would you buy this village's names with that?” Park's mouth stayed open. He took off his cap and pressed it to his chest. “…I'm sorry.” His voice was small. “Choi said he'd clear my shop debt. I just…” He couldn't finish. He turned away. His back was wet through.",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Night · Post office storeroom",
+        "situation": "Night. Alone in the storeroom. I put the parcel on the table and unwrapped the oilcloth. A brass lock, three digits. Each number clicked small in the quiet. The inside of the cloth was stitched and restitched, thread new in places, old in others. Someone had wrapped this parcel over and over for twenty years.\n\n017. Where had I seen it. The ledger, the envelopes, the cabinet. A number he had chosen himself. A man who cut his old postal district into a lock.\n\nWhen the lock opened, twenty years would open with it. My hands shook. The wind pushed once at the door. The door held. I held my hands to the stove until the fingers straightened.",
+        "visual_prompt": "post office storeroom at night, parcel wrapped in oilcloth on a wooden table, brass three digit lock, single lamp, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "parcel",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Open the lock and read what's inside",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "The lock opened. A lantern, and one envelope. On the envelope, in the same crooked hand: To my son Deoksu. I turned the lantern upside down and something shifted inside. Not the oil tank. Paper, rolled tight. Twenty-year-old paper. I spread it out, and the names of the village came out one after another — every house, every field. At the bottom, one red seal. The Seorigol township office.",
+            "flag": "parcel-open"
+          },
+          {
+            "id": "12B",
+            "label": "Call the postmaster",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "He came without his coat. One look at the lock and his legs went. “017… that was his district number.” He took the lantern in both hands. “I bought this. Twenty years ago. I gave it to him.” His eyes were wet. “I sent him up there. Burn the office, bring the papers out, I told him. I thought it was the only way.”",
+            "flag": "parcel-open"
+          },
+          {
+            "id": "12C",
+            "label": "Break the lock",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "I heated a bar on the stove and laid it against the brass. The lock went red, then cracked. The parcel burst. One lantern, one envelope. The envelope tore in half. To my son Deoksu came apart in two pieces. I spent the night with paste and paper. In the morning the postmaster came in, looked at the table, and handed me the pot of glue without a word."
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the three-digit lock.",
+          "hint": "The number you rubbed out of the ledger is the clue. (Keyboard ↑↓)",
+          "data": {
+            "answer": "017",
+            "clue": "The number the ledger kept. 017."
+          },
+          "win": {
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            },
+            "item": "mk-lantern",
+            "flag": "parcel-open",
+            "text": "The lock opened. Oil rose from the parcel. One lantern, and one envelope: To my son Deoksu."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "The lock caught. I turned the digits three more times. The parcel went back into its cloth."
+          }
+        }
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Before dawn · The charcoal kiln",
+        "situation": "The charcoal kiln above the ridge. Smoke came down mixed with snow. Inside was black as a grave, and in the middle one small fire stayed alive. The smell of charcoal got into my coat.\n\nAn old man sat there. His eyes had gone white — snow blindness, or the years. He heard my boots and lifted his head.\n\n“Who is it.”\n\n“I came from the post office.”\n\nHe didn't hold out a hand. I didn't step closer. One fire between us.\n\nHe laughed for a long time. The laugh turned into coughing. “The post office… still there?” His voice split. “Is the postmaster still got that eye on him?”\n\nI held out the lantern. His hand found it, and his fingers curled around it the way a hand curls around a fire it already knows. “This is mine.” He didn't need to touch the wick to know where the flame should sit.",
+        "visual_prompt": "charcoal kiln on a snowy ridge before dawn, small fire inside, old blind man sitting, oil lantern, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "kiln",
+          "fire"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Tell him the village still remembers",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "“Grandmother Jeomsun still sends a letter every year. No address.” His face came apart. He covered it with his hand. For a long time he stayed like that. The fire spat once. “…I couldn't go. I got to the gate. I stood at her gate and I couldn't go in.” “That spring the company men came to the village. They let it be known that if I were alive, the fire would be laid at my door. After I heard that, my feet wouldn't move.” Water came out between his fingers. Whether it was his eyes or something else, I didn't ask.",
+            "flag": "met-yoon"
+          },
+          {
+            "id": "13B",
+            "label": "Show him the land papers and ask him to come down",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "He wouldn't touch the papers. “I didn't keep those. The people of that house kept them.” He held his hands to the fire. “If I go down, what will they say.” “Whatever they say, they'll say your name.” He smiled. “Names are easy to say. It's what comes after.” All the same, he set the lantern beside himself. He didn't push it back to me.",
+            "flag": "met-yoon"
+          },
+          {
+            "id": "13C",
+            "label": "Leave the lantern and go without a word",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 5,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "I set the lantern by the fire and left. Nothing behind me made a sound. On the way down, a light followed. Always a little behind, a little to the side. When I stopped, it stopped. It followed me to my gate. I shut the door, and then it was gone."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": true,
+        "scene": "Morning · Village hall",
+        "situation": "The village hall. The stove roared. Choi stood with his papers, the villagers seated along the walls. When I opened the door every head turned — some to me, some to him.\n\nChoi spoke first. “Leave that document here. I'll name the price. I'll clear the village's debts as well.”\n\n“How much is our debt.” Someone asked. Choi didn't answer.\n\nGrandmother Jeomsun stood. “We pay our own debts. We've been paying them for twenty years.” She never looked at Choi. She looked at me.\n\nThe postmaster leaned against the wall and said nothing. He only looked at my bag. His eyes frightened me. Not with anger — with how long they had been holding something in.",
+        "visual_prompt": "village hall with a roaring stove, villagers along the walls, merchant holding papers, old postmaster leaning on the wall, winter morning, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "meeting",
+          "confrontation"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Spread the papers in front of the village",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 8
+            },
+            "outcome_text": "The paper opened across the table. Twenty-year-old field names came out one after another. People came up one by one to find their own house. Someone cried. Someone laughed. Choi looked at nobody. He folded his papers into his pocket, opened the door, and went out. When the door shut, Grandmother Jeomsun said, “Now we keep it ourselves.” Nobody answered. There was no need.",
+            "flag": "village-deed"
+          },
+          {
+            "id": "14B",
+            "label": "Sell it to Choi",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 12,
+              "luck": -5,
+              "reputation": -10
+            },
+            "outcome_text": "The money went into my bag. It was heavy. Grandmother Jeomsun was standing at the door when I came out. She didn't look at me. The door shut behind me. That sound stayed. At night I opened the bag to count it, and stopped. A leaflet was folded between the notes. A Guide to Seorigol Development. The one I had walked.",
+            "flag": "sold-deed"
+          },
+          {
+            "id": "14C",
+            "label": "Hand the papers to the postmaster",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "He took them. His hands shook. “This… me?” “You kept them twenty years.” He held the papers against his chest, then walked toward the villagers. I had never seen him walk like that. He spread the sheet on the table and stood at the front. “I have something to say.” The room went quiet.",
+            "flag": "chief-deed"
+          }
+        ],
         "echoes": [
           {
             "flag": "heard-deal",
-            "label": "The list beyond the exchange",
-            "line": "The houses on the company's list are standing at the market gate. Today they raise their hands first."
+            "label": "The voice on the line",
+            "line": "That voice through the receiver. Put every house that took a leaflet on the list.",
+            "choice": {
+              "id": "14E",
+              "label": "Repeat the telephone call in front of everyone",
+              "tags": [
+                "의리",
+                "정직"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              },
+              "outcome_text": "“Put every house that took a leaflet on the list.” Choi's face set. “You said it. Last night, on the switchboard.” Every head in the hall turned to him. He took one step back. His back found the wall. There was nowhere left to go."
+            }
           },
           {
             "flag": "parcel-open",
-            "label": "The returned letter",
-            "line": "The postmaster has left the storeroom door open, waiting to receive a letter addressed to his own name after twenty years."
+            "label": "The lantern",
+            "line": "The land papers came out from under the lantern. What happens to them now is the question.",
+            "choice": {
+              "id": "14D",
+              "label": "Set the lantern on the stove",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "I set the lantern on the stove. The flame doubled. “This light has been burning on the ridge for twenty years. The whole time we looked away.” The room went quiet. Someone stood to look at it. The old man. “That fire… my father used to light that fire.”"
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Afternoon · The last round",
+        "situation": "The last day. The snow stopped. The sky was a blue that didn't belong. Every roof held its snow, so that from a distance the village looked asleep under a white quilt.\n\nThree letters in the bag. Yun Deoksu walked beside me. No uniform. A padded coat gone thin at the elbows. But the walk was still a postman's. At every rise he turned to see if I was still behind him. He took a letter from my bag and turned it over in his hands, and smelled the paper. A thing he hadn't done in twenty years.\n\n“You know the names?”\n\n“Yes.”\n\n“Then that's enough.” He smiled. His eyes were white, but the smile showed. “Forget the addresses. Keep the names.”\n\nWater ran under our boots where the snow was going. Spring was coming. The first one this village had seen, it felt like.",
+        "visual_prompt": "clear winter afternoon on a mountain ridge, old postman and young postman walking with a bicycle, village below, long shadows, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "ridge",
+          "afternoon"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Walk every letter and leave the names in the village",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "We finished before sunset. At the last gate Yun Deoksu stopped the bicycle. “Here. This is the last house I delivered to, twenty years ago.” He opened the mailbox. One letter lay inside. The only letter he had ever sent that was never returned. I didn't read it. I looked at the address. No postal code. A person's name."
+          },
+          {
+            "id": "15B",
+            "label": "Give him the bicycle",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "“You take it now.” He looked at the bicycle for a long time. Then he wiped the saddle with his palm. “…It's heavy.” “It's meant to be. Letters don't crease.” He laughed. This time with his mouth, not his eyes. He wheeled it up the rise, a walk that looked like falling and never fell. I followed.",
+            "flag": "passed-bike"
+          },
+          {
+            "id": "15C",
+            "label": "Light the lantern on the ridge",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "The sun went down and a light came on along the ridge. One. Two. Three. In the village, window after window answered. No one knows who started it. For twenty years this village waited every winter for one light. Now they light it together. Far off, Yun Deoksu stopped his bicycle. He stood in the light and looked at the village for a long time.",
+            "flag": "lit-lantern"
           }
         ]
       }
@@ -999,7 +1364,7 @@
     "secret_achievement": {
       "id": "post-last-mile",
       "title": "The Last House",
-      "hint": "Learn the names and an address is not needed. Show loyalty twice.",
+      "hint": "A name finds a door with no address. Show loyalty twice.",
       "condition": {
         "min_stats": {
           "reputation": 62
@@ -1011,8 +1376,8 @@
       }
     },
     "hidden_ending": {
-      "title": "The Man Whose Name Became an Address",
-      "description": "In a village with neither numbers nor a map, people addressed their letters to a name instead of a house. Only one man learned them all. Years later, in the first page of the post office ledger, his hand is still there: “This village does not need addresses.”",
+      "title": "The Man Whose Name Became the Address",
+      "description": "In a village with no house numbers and no map, people wrote a name on an envelope instead of a street. Only one man knew every name by heart. Years later, on the first page of the post office ledger, his hand is still there: “This village has no need of addresses.”",
       "condition": {
         "min_stats": {
           "reputation": 65,
@@ -1029,8 +1394,8 @@
     },
     "endings": {
       "legendary": {
-        "title": "A Name That Crosses the Ridge",
-        "description": "Snow came and the post never stopped. People called him part of the road rather than part of the post office.",
+        "title": "A Name Over the Mountain",
+        "description": "Snow came and the letters did not stop. People stopped calling him the post office and began calling him part of the road. In spring the postmaster retired and gave him the desk. Seorigol post office still crosses the ridge twice a day.",
         "condition": {
           "min_stats": {
             "reputation": 61,
@@ -1039,8 +1404,8 @@
         }
       },
       "normal": {
-        "title": "Twice a Day on a Bicycle",
-        "description": "Nothing grand happened. For ten days, not one letter was lost.",
+        "title": "Twice a Day, the Bicycle",
+        "description": "Nothing grand happened. In that whole winter he did not lose a single letter. For the first time in twenty years the returned-mail drawer stood empty.",
         "condition": {
           "min_stats": {
             "reputation": 42
@@ -1049,7 +1414,7 @@
       },
       "bad": {
         "title": "The Wheels Stopped",
-        "description": "The bag stayed in the storeroom. The next round went to someone else's bicycle.",
+        "description": "The bag stayed in the storeroom. Someone else's bicycle took the next round. The light on the ridge burned again that winter. No one asked whose it was.",
         "condition": {}
       }
     }

@@ -3,44 +3,44 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-07",
     "date": "2026-12-07",
-    "generated_at": "2026-12-07T00:00:00+09:00",
+    "generated_at": "2026-12-07T21:58:00+09:00",
     "generator": "factory-v1",
     "source": "archive-backfill",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "1966년 우편집배원, 열 번의 산길",
-    "meta_description": "1966년 산골 우체국의 우편집배원이 되어 보세요. 주소 없는 소포와 눈보라 앞에서 열 번의 선택이 마을을 잇습니다.",
+    "page_title": "1966년, 눈보라 속 우편집배원",
+    "meta_description": "1966년 산골 우체국의 새 집배원이 되어 보세요. 이십 년 전 사라진 이름과 주소 없는 소포. 열다섯 장면의 선택이 마을을 살립니다.",
     "keywords": [
       "1966년 우편집배원",
       "산골 우체국",
       "주소 없는 소포",
       "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "스토리 게임"
     ],
-    "og_title": "1966년, 산골 우체국의 우편집배원",
-    "og_description": "자전거 바퀴 하나로 산을 넘으며 열 번의 선택. 오늘은 주소 없는 소포가 하나 있다.",
+    "og_title": "1966년, 눈보라 속 우편집배원",
+    "og_description": "주소 없는 소포 하나, 이십 년 전에 사라진 이름. 눈 내리는 산길에서 열다섯 번의 선택.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-07"
   },
   "sns_promo_post": {
-    "text": "1966년 산골 우체국의 우편집배원. 주소 없는 소포와 눈보라 사이에서 열 번의 선택. 오늘은 누구의 이름을 기억할까요. #살아본적없는오늘 #우편집배원 #10턴인생",
+    "text": "1966년, 눈보라 속 우편집배원. 주소 없는 소포 하나가 이십 년 전 이름을 깨웁니다. #살아본적없는오늘 #우편집배원 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
       "#우편집배원",
-      "#10턴인생"
+      "#스토리게임"
     ]
   },
   "game_data": {
-    "era_title": "1966년, 산골 우체국의 우편집배원",
-    "era_hook": "자전거 바퀴 하나로 산을 넘는다. 오늘은 주소 없는 소포가 하나 있다.",
-    "era_intro": "1966년, 산 아래 작은 우체국. 하루에 두 번 자전거가 산을 넘고, 편지보다 사람 이름을 먼저 외운다. 번지수가 새로 붙기 시작한 마을에는 아직 숫자를 믿지 않는 집이 많다. 오늘 아침, 창고에 편지가 쌓였고 가방에는 주소 없는 소포가 하나 들어 있다. 당신은 이 마을의 우편집배원이다. 걸음이 곧 배달이고, 이름이 곧 주소다. 열 번의 손끝으로, 열 번의 이름을 외운다.",
+    "era_title": "1966년, 눈보라 속 우편집배원",
+    "era_hook": "주소 없는 소포 하나. 이십 년 전에 사라진 이름.",
+    "era_intro": "1966년 12월, 강원도 산골. 버스가 하루 한 번 들어오고, 눈이 오면 그마저 끊긴다.\n\n나는 이 마을 우체국에 새로 온 집배원이다. 전임자는 없었다. 삼 년째 자리가 비어 있었고, 아무도 지원하지 않았다.\n\n첫날, 배 국장이 나에게 말했다. “여기선 주소보다 이름이 빨라. 이름 하나 틀리면 산에서 얼어 죽는 건 너야.”\n\n창고에는 반송 편지가 쌓여 있다. 스무 해 동안 같은 이름으로 돌아온 편지들. 받는 사람은 윤덕수. 이 마을에서 사라진 집배원이다.\n\n그리고 오늘, 주소도 우표도 없는 소포가 하나 도착했다. 겉면에는 이름 하나만 적혀 있다. 윤덕수.\n\n눈이 내린다. 나는 이 이름을 어디로 가져가야 하는지 아직 모른다.",
     "era_visual_style": "muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
     "visual_era": "modern_korea",
     "trending_keywords_used": [
-      "배달 지연",
-      "주소 없는 집",
-      "분실 신고"
+      "주소 없는 소포",
+      "눈보라",
+      "이십 년 전 실종"
     ],
     "starting_stats": {
       "health": 44,
@@ -53,48 +53,50 @@
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "“산 위까지 두 번은 무리야.” 국장이 자전거 바퀴를 발로 굴렸다. 창고엔 오늘 편지가 수북하다. “분류부터 해. 틀리면 내가 다시 걷는 거야.”",
-        "visual_prompt": "small rural post office in winter morning, canvas mail bag, one bicycle leaning on the wall, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "새벽 · 우체국 창고",
+        "situation": "새벽 다섯 시. 우체국 창고의 백열등이 벌레처럼 떨렸다. 기름과 먼지, 젖은 종이 냄새가 뒤섞여 목을 긁었다. 배 국장은 장갑을 벗지도 않고 반송 편지 더미를 발끝으로 밀었다.\n\n“이거 다 태워. 이십 년 묵은 거야. 주인 없는 놈한테 자꾸 온다고.”\n\n봉투는 전부 같은 이름이었다. 윤덕수. 필체도 전부 같았다. 삐뚤빼뚤한 여자 손글씨. 손때가 올라 봉투 색이 누렇게 바랬다. 맨 밑장을 집어 드는 순간 손이 멈췄다. 소인 날짜가 지난주였다. 스무 해 동안 같은 사람에게, 아직도 편지가 왔다.\n\n“국장님. 이거, 지난주에 온 건데요.”\n\n“그러니까 태우라고.” 국장은 나를 보지 않았다. “주소도 없는 걸 어디다 갖다 줘. 산에 묻어?”\n\n그때 문이 두드려졌다. 세 번, 짧게. 열어 보니 아무도 없었다. 눈 위에 기름 먹인 보자기가 놓여 있었다. 손바닥만 한데 묵직했다. 그 위에 이름 하나가 적혀 있었다. 윤덕수. 이 마을에 온 지 사흘. 나는 아직 그 이름을 소리 내어 부르지 않았다.",
+        "visual_prompt": "small rural post office in winter before dawn, canvas mail bag, one bicycle leaning on the wall, stacked returned letters, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "era",
         "visual_tags": [
           "modern_korea",
           "post_office",
-          "morning"
+          "dawn"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "먼 산길부터 돈다",
+            "label": "반송 더미를 그대로 태운다",
             "tags": [
-              "책임"
+              "순응"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": 3,
-              "luck": 2,
-              "reputation": 1
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -1
             },
-            "outcome_text": "능선을 두 번 넘었다. 봉투는 한 장도 구겨지지 않았다."
+            "outcome_text": "불은 잘 붙었다. 종이가 타는 냄새가 고깃집 냄새 같아서 잠깐 숨을 참았다. 국장은 아무 말 없이 재를 밟아 껐다. “잘했다.” 그 말이 이상하게 오래 남았다. 그날 밤, 나는 편지가 타는 꿈을 꿨다. 꿈속에서도 소인 날짜는 지난주였다."
           },
           {
             "id": "1B",
-            "label": "마을 안부터 빨리 돈다",
+            "label": "편지는 살리고 소포는 가방에 넣는다",
             "tags": [
-              "계산"
+              "의리"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 5,
-              "luck": -1,
-              "reputation": -2
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 3
             },
-            "outcome_text": "동네를 다 돌고 나니 해가 기울었다. 산 위는 내일이다."
+            "outcome_text": "봉투를 코트 안주머니에 밀어 넣었다. 종이가 심장 위에서 바스락거렸다. 소포는 가방 맨 아래, 무거운 쪽에 넣었다. 국장은 신문만 넘겼다. 넘기는 손이 조금 빨랐다. “내일 아침에 보자.” 그가 그렇게 말하고 먼저 나갔다. 문을 닫는 소리가 생각보다 조용했다.",
+            "flag": "kept-letters"
           }
         ],
         "interactive": {
           "type": "mail_sort",
-          "prompt": "편지 세 통을 알맞은 칸에 넣어라.",
-          "hint": "봉투에 적힌 이름과 동네를 보라. 주소가 없으면 보류다.",
+          "prompt": "반송 뭉치에서 세 통을 갈라 제자리에 꽂아라.",
+          "hint": "봉투의 이름과 동네를 읽고, 주소가 비어 있으면 보류 칸에 넣으세요.",
           "data": {
             "variant": "bin",
             "bins": [
@@ -140,22 +142,23 @@
               "luck": 3,
               "reputation": 2
             },
-            "text": "세 통이 제 칸에 꽂혔다. 국장이 고개를 끄덕였다."
+            "text": "세 통이 제 칸에 꽂혔다. 국장이 내 손을 한 번 쳐다보고는 신문을 폈다. “손은 빠르네.”"
           },
           "lose": {
             "stat_change": {
               "luck": -2,
               "reputation": -1
             },
-            "text": "한 통이 엉뚱한 칸에 들어갔다. 국장이 혀를 찼다."
+            "text": "한 통이 엉뚱한 칸에 들어갔다. 국장이 혀를 찼다. “그래서 아무도 안 오지.”"
           }
         }
       },
       {
         "turn": 2,
         "is_issue_event": false,
-        "situation": "인쇄소 박 사장이 전단 꾸러미를 내밀었다. “편지함에 같이 넣어 줘. 장당 오 전.” 국장은 못 들은 척 신문을 넘겼다. 등기 통보서엔 아직 관인이 없다.",
-        "visual_prompt": "printing shop counter, stacks of leaflets, oil lamp, winter afternoon, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "아침 · 인쇄소 앞",
+        "situation": "인쇄소 유리문에 김이 서렸다. 안에서는 활자 냄새와 기름 냄새가 같이 났다. 박 사장이 전단 꾸러미를 내밀며 웃었다. 손톱 밑이 온통 검었다.\n\n“편지랑 같이 넣어 줘. 장당 오 전. 스무 집만 돌면 내 하루 벌이야.”\n\n전단 맨 위에 ‘서리골 개발 안내’라고 적혀 있었다. 그 아래, 작은 글씨로 상회 이름. 종이가 너무 고왔다. 이 동네에서 쓰는 종이가 아니었다.\n\n“상회에서 시킨 겁니까?”\n\n“손님이 시키면 찍는 거지.” 박 사장이 어깨를 으쓱했다. “총각, 돈은 죄가 아니야.” 전단을 내 손에 쥐여 주었다. 종이가 생각보다 두꺼웠다. 값이 나가는 종이였다.\n\n국장은 못 들은 척 신문을 넘겼다. 한 장 넘어가는 데 유난히 오래 걸렸다. 대신 등기 통보서를 내 앞에 밀어 놓았다. 관인이 아직 없었다. “오늘 안에 찍어. 안 찍으면 나한테 물어.” 박 사장의 눈이 통보서와 내 손 사이를 오갔다. 웃는 얼굴이었다. 눈은 웃지 않았다.",
+        "visual_prompt": "printing shop counter in a snowy mountain village, stacks of leaflets, oil lamp, winter morning, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
@@ -165,37 +168,37 @@
         "choices": [
           {
             "id": "2A",
-            "label": "전단을 같이 넣고 값을 받는다",
+            "label": "전단을 받고 값을 챙긴다",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -2,
+              "health": -3,
               "wealth": 7,
               "luck": -2,
               "reputation": -3
             },
-            "outcome_text": "가방이 무거워졌다. 편지보다 전단이 먼저 눈에 띄었다.",
+            "outcome_text": "지폐 세 장이 손바닥에 붙었다. 가방이 무거워졌다. 그날부터 박 사장은 나를 ‘우리 총각’이라고 불렀다. 이상하게, 그 호칭이 자꾸 등에 붙어서 떨어지지 않았다. 저녁에 전단이 한 장 남아서 폈다. 뒷면에 집집의 이름이 연필로 적혀 있었다. 내가 돌린 집들이었다.",
             "flag": "leaflet-deal"
           },
           {
             "id": "2B",
-            "label": "편지만 넣는다",
+            "label": "전단은 안 받고 관인만 찍는다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": -5,
+              "health": 0,
+              "wealth": -2,
               "luck": 2,
               "reputation": 3
             },
-            "outcome_text": "가방은 가벼웠다. 대신 다음 달 인쇄 값은 내 몫이었다.",
+            "outcome_text": "박 사장의 웃음이 반 박자 늦게 떨어졌다. “머리 굳었네.” 유리문이 닫혔다. 대신 통보서에 도장이 또렷하게 찍혔다. 국장이 처음으로 고개를 끄덕였다. “그게 다야.” 그가 말했다. 그게 다였다. 그런데 그날 저녁, 인쇄소 불이 늦게까지 켜져 있었다. 창으로 봤다. 최 사장의 구두였다.",
             "flag": "clean-bag"
           },
           {
             "id": "2C",
-            "label": "계약서의 허점을 읽고 ‘전단 무단 투입 금지’를 불러 준다",
+            "label": "계약서 허점을 읽어 주고 전단을 돌려보낸다",
             "tags": [
               "계산",
               "의리"
@@ -206,7 +209,7 @@
               "luck": 3,
               "reputation": 6
             },
-            "outcome_text": "박 사장이 웃다가 말았다. 조항 한 줄에 장당 오 전이 사라졌다.",
+            "outcome_text": "“우편물에 광고를 섞으면 과태료 오 원.” 내가 그 줄을 읽자 박 사장 얼굴이 굳었다. “그 조항, 누가 아직 지킵니까.” “저는 지킵니다.” 장당 오 전이 사라졌다. 박 사장은 전단 꾸러미를 서랍에 밀어 넣었다. 그날 오후, 국장이 내 책상에 담배 한 개비를 놓고 갔다.",
             "requires": {
               "traits_any": [
                 "merchant-nose",
@@ -216,11 +219,10 @@
             "flag": "clean-bag"
           }
         ],
-        "visual_group": "deal",
         "interactive": {
           "type": "stamp_press",
           "prompt": "관인을 정확한 자리에, 알맞은 힘으로 찍어라.",
-          "hint": "도장을 끌어 자리로 옮기고, 꾹 눌러 힘을 맞춘다.",
+          "hint": "도장을 자리로 끌고 간 뒤, 꾹 눌러 힘을 맞추세요.",
           "data": {
             "x": 0.62,
             "y": 0.48,
@@ -231,82 +233,83 @@
               "reputation": 2,
               "wealth": 1
             },
-            "text": "도장이 또렷하게 찍혔다. 박 사장이 어깨를 으쓱했다."
+            "text": "도장이 또렷하게 찍혔다. 붉은 테두리가 종이를 물고 있다. 박 사장이 어깨를 으쓱했다."
           },
           "lose": {
             "stat_change": {
               "reputation": -2
             },
-            "text": "도장이 번졌다. 통보서가 붉은 얼룩이 되었다."
+            "text": "도장이 번졌다. 통보서가 붉은 얼룩이 되었다. 국장이 한숨을 쉬고 새 용지를 꺼냈다."
           }
         }
       },
       {
         "turn": 3,
         "is_issue_event": false,
-        "situation": "가방 왼쪽엔 편지, 오른쪽엔 소포. 자전거가 비틀거린다. “무게부터 맞춰.” 국장이 저울을 걷어찼다. 그때 산길에서 흙냄새가 달라졌다.",
-        "visual_prompt": "mountain path with cracked soil, wet slope, lone postman with mail bag, grey sky, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "오전 · 능선 길",
+        "situation": "능선에 오르자 바람이 달라졌다. 등 뒤에서 밀던 바람이 앞에서 때렸다. 가방 왼쪽엔 편지, 오른쪽엔 그 소포. 자전거가 자꾸 오른쪽으로 쏠렸다. 핸들을 두 손으로 붙잡아도 바퀴가 눈을 파고들었다.\n\n“무게부터 맞춰.” 국장이 산 아래서 소리쳤다. 목소리가 바람에 찢겨 반쯤만 들렸다. “넘어지면 네가 깔리는 게 아니야. 편지가 깔려.”\n\n눈 위에 발자국이 있었다. 사람 발자국인데, 맨발이었다. 발가락 다섯 개가 또렷했다. 그 추위에. 발자국은 능선 너머로 이어졌다.\n\n가방끈이 어깨를 파고들었다. 나는 자전거에서 내렸다. 눈이 발목까지 들어왔다. 한쪽 어깨가 내려앉았다. 숨을 고르는데, 저 아래 마을에서 개가 미친 듯이 짖기 시작했다. 한 마리가 짖자 다섯 마리가 따라 짖었다. 누가 지나가고 있었다.",
+        "visual_prompt": "snow covered mountain ridge path, single postman with canvas mail bag, bare footprints in snow, grey winter sky, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
           "mountain",
-          "rain"
+          "snow"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "비를 맞고 끝까지 간다",
+            "label": "무게를 맞추고 끝까지 간다",
             "tags": [
               "책임"
             ],
             "stat_change": {
-              "health": -12,
-              "wealth": 0,
-              "luck": -2,
+              "health": -10,
+              "wealth": 3,
+              "luck": 1,
               "reputation": 3
             },
-            "outcome_text": "무너진 길을 기어서 넘었다. 편지는 다 젖었고, 소문은 좋았다."
+            "outcome_text": "저울이 수평이 되자 자전거가 곧게 나갔다. 능선을 넘는 동안 발자국은 한 번도 끊기지 않았다. 내 뒤를 따라오는 것처럼. 정상에서 돌아봤다. 발자국은 거기서 사라졌다. 바람이 눈을 덮었다. 다시 보니 아무것도 없었다. 나는 자전거를 세우고 숨을 골랐다. 가슴이 터질 것 같았다."
           },
           {
             "id": "3B",
-            "label": "마을로 돌아가 내일 다시 온다",
+            "label": "가방을 절반만 메고 내려온다",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": -9,
-              "luck": 3,
-              "reputation": -4
+              "health": 2,
+              "wealth": -4,
+              "luck": -2,
+              "reputation": -2
             },
-            "outcome_text": "안전했다. 대신 기다리던 집에는 하루 늦은 안부가 갔다."
+            "outcome_text": "가방을 절반만 메자 걸음이 빨라졌다. 대신 산 아래 두 집에 편지가 하루 늦었다. 한 집은 문을 닫아걸었다. 다른 집 노인은 문간에 서서 나를 오래 봤다. 아무 말도 없이. 다음 날 그 집 우편함에 내가 넣은 편지가 도로 꽂혀 있었다. 봉투에 손때가 묻어 있었다."
           },
           {
             "id": "3C",
-            "label": "흙냄새로 무너질 자리를 피해 돌아간다",
+            "label": "발자국을 따라가 본다",
             "tags": [
-              "계산"
+              "과감"
             ],
             "stat_change": {
-              "health": 2,
-              "wealth": 4,
+              "health": -3,
+              "wealth": 2,
               "luck": 6,
               "reputation": 4
             },
-            "outcome_text": "한 굽이 일찍 꺾었다. 무너진 길은 내 뒤에서 무너졌다.",
+            "outcome_text": "발자국은 바위 밑에서 끊겼다. 바위에는 기름때가 묻어 있었다. 누군가 여기서 호롱불을 켠다. 나는 그 사실을 수첩 첫장에 적었다. 연필이 눈에 젖어 글씨가 번졌다. 바위 뒤쪽에 숯 부스러기가 떨어져 있었다. 아주 최근에 떨어진 것처럼 검었다.",
             "requires": {
               "traits_any": [
-                "street-smart",
-                "sharp-eye"
+                "sharp-eye",
+                "street-smart"
               ]
-            }
+            },
+            "flag": "saw-tracks"
           }
         ],
-        "visual_group": "crisis",
         "interactive": {
           "type": "scale_balance",
-          "prompt": "추를 올려 좌우 무게를 맞춰라.",
-          "hint": "추를 눌러 오른쪽에 올리고, 수평이 되면 확인한다.",
+          "prompt": "추를 올려 가방의 무게를 맞춰라.",
+          "hint": "추를 눌러 오른쪽 접시에 올리고, 수평이 되면 확인하세요.",
           "data": {
             "left": 7,
             "weights": [
@@ -323,373 +326,72 @@
               "health": 3,
               "luck": 2
             },
-            "text": "가방이 반듯해졌다. 자전거가 처음으로 곧게 나갔다."
+            "text": "가방이 반듯해졌다. 자전거가 처음으로 곧게 나갔다. 바퀴 밑에서 눈이 가볍게 밀려났다."
           },
           "lose": {
             "stat_change": {
               "health": -3
             },
-            "text": "한쪽으로 쏠린 가방이 바퀴를 잡아당겼다."
+            "text": "한쪽으로 쏠린 가방이 바퀴를 잡아당겼다. 자전거가 비틀거리다 넘어졌다. 무릎이 눈에 박혔다."
           }
         }
       },
       {
         "turn": 4,
         "is_issue_event": true,
-        "situation": "마을에 새 번지수가 붙었다. 대장은 흙먼지와 잉크에 덮여 절반이 안 보인다. “숫자를 믿어?” 국장이 물었다. “아니, 이름을 믿지.”",
-        "visual_prompt": "village lane with fresh number plates on gates, postman checking a notebook, winter light, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "village",
-          "gate"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "번지수만 보고 돈다",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 2,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "숫자는 정확했다. 문패를 바꾸지 않은 집 두 곳은 그냥 지나쳤다."
-          },
-          {
-            "id": "4B",
-            "label": "이름을 외워 번지수와 함께 적는다",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -1,
-              "luck": 3,
-              "reputation": 4
-            },
-            "outcome_text": "수첩이 두꺼워졌다. 대신 한 집도 빠지지 않았다."
-          },
-          {
-            "id": "4C",
-            "label": "장부 같은 기억으로 대장 전체를 외운다",
-            "tags": [
-              "정직",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 1,
-              "luck": 5,
-              "reputation": 5
-            },
-            "outcome_text": "쉰세 집 이름이 머릿속에 줄을 섰다. 대장은 창고에 두고 나왔다.",
-            "requires": {
-              "traits_any": [
-                "ledger-memory"
-              ]
-            }
-          }
-        ],
-        "visual_group": "crowd",
-        "interactive": {
-          "type": "wipe_reveal",
-          "prompt": "대장을 문질러 번지수를 읽어라.",
-          "hint": "손가락으로 덮인 곳을 문지른다. (키보드: 방향키 + Enter)",
-          "data": {
-            "text": "윤덕수 — 새 번지 017",
-            "cover": "mud"
-          },
-          "win": {
-            "stat_change": {
-              "luck": 3,
-              "reputation": 2
-            },
-            "flag": "knows-017",
-            "text": "흙이 걷히자 숫자가 나왔다. 017. 그 집은 아직 문패를 안 바꿨다."
-          },
-          "lose": {
-            "stat_change": {
-              "luck": -2
-            },
-            "text": "대장이 찢어졌다. 숫자는 반쯤만 남았다."
-          }
-        }
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "국밥집 아랫목이 꺼져 있다. 주인 아주머니가 젖은 성냥을 내밀었다. “바람이 불어서. 한 번만 붙여 줘.” 부은 발목으로 문턱을 넘었다.",
-        "visual_prompt": "small soup restaurant, steam, bandaged ankle, winter morning window, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "restaurant",
-          "steam"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "하루 쉰다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 4,
-              "wealth": -8,
-              "luck": 0,
-              "reputation": -3
-            },
-            "outcome_text": "푹 잤다. 다음 날 가방은 두 배로 무거웠다."
-          },
-          {
-            "id": "5B",
-            "label": "국밥만 먹고 다시 나선다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 0,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "국물을 다 비우지도 않고 나섰다. 발목은 아팠지만 약속은 지켰다."
-          }
-        ],
-        "visual_group": "rest",
-        "interactive": {
-          "type": "ignite_hold",
-          "prompt": "바람을 견디며 불을 붙여라.",
-          "hint": "성냥을 꾹 누르고 있어라. 돌풍이 불면 열이 깎인다.",
-          "data": {
-            "seconds": 12,
-            "gusts": 3
-          },
-          "win": {
-            "stat_change": {
-              "health": 4
-            },
-            "text": "불이 붙었다. 국물이 끓고 발목의 통증이 조금 물러났다."
-          },
-          "lose": {
-            "stat_change": {
-              "health": -2
-            },
-            "text": "성냥이 다 젖었다. 아주머니가 웃으며 찬 국밥을 내왔다."
-          }
-        }
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "눈 덮인 외나무다리. 아래는 얼지 않은 물이다. “버스가 싣고 가겠대. 월급 절반이면.” 국장 목소리가 뒤에서 들린다. 발은 이미 다리 위다.",
-        "visual_prompt": "bus stop on a mountain road, mail bundle handed through a window, cold morning, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "bus",
-          "road"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "돈을 주고 버스에 맡긴다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": -12,
-              "luck": 2,
-              "reputation": 1
-            },
-            "outcome_text": "편지는 빨리 닿았다. 대신 내 가방은 오래 비어 있었다."
-          },
-          {
-            "id": "6B",
-            "label": "직접 다 든다",
-            "tags": [
-              "책임"
-            ],
-            "stat_change": {
-              "health": -10,
-              "wealth": -1,
-              "luck": -1,
-              "reputation": 4
-            },
-            "outcome_text": "무릎이 떨렸다. 그래도 봉투마다 손때가 묻었다."
-          },
-          {
-            "id": "6C",
-            "label": "수첩의 단골집에 하나씩 맡기고 간다",
-            "tags": [
-              "계산",
-              "의리"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": 6,
-              "luck": 3,
-              "reputation": 7
-            },
-            "outcome_text": "열 집이 편지를 대신 받아 주었다. 값은 다음 장에서 갚기로 했다.",
-            "requires": {
-              "items_all": [
-                "mk-notebook"
-              ]
-            },
-            "flag": "shared-mail"
-          }
-        ],
-        "visual_group": "deal",
-        "interactive": {
-          "type": "balance_timing",
-          "prompt": "균형이 무너지기 전에 디뎌라.",
-          "hint": "움직이는 표시가 안전 구역에 올 때 눌러 멈춘다.",
-          "data": {
-            "target": 0.55,
-            "span": 0.13,
-            "period": 2200
-          },
-          "win": {
-            "stat_change": {
-              "health": 3,
-              "luck": 3
-            },
-            "text": "한 걸음, 또 한 걸음. 다리 끝에서 숨을 몰아쉬었다."
-          },
-          "lose": {
-            "stat_change": {
-              "health": -6
-            },
-            "text": "발이 미끄러졌다. 가방은 붙잡았고 무릎은 붙잡지 못했다."
-          }
-        }
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "눈보라가 창을 두드린다. 등기 한 통이 창고 안 자물쇠 걸린 함에 있다. 열쇠는 국장 책상 위, 다른 열쇠 열두 개와 함께.",
-        "visual_prompt": "snowstorm on a village road, single lamp, postman silhouette, deep blue evening, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "snow",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "밤에라도 간다",
-            "tags": [
-              "책임"
-            ],
-            "stat_change": {
-              "health": -11,
-              "wealth": 0,
-              "luck": -2,
-              "reputation": 4
-            },
-            "outcome_text": "문 앞에서 손이 얼었다. 봉투는 따뜻했다.",
-            "flag": "night-delivery"
-          },
-          {
-            "id": "7B",
-            "label": "내일 아침에 간다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 1,
-              "wealth": -3,
-              "luck": 1,
-              "reputation": -4
-            },
-            "outcome_text": "아침에 갔더니 집이 비어 있었다. 등기는 사흘을 더 가방에 있었다."
-          }
-        ],
-        "visual_group": "crisis",
-        "interactive": {
-          "type": "key_turn",
-          "prompt": "맞는 열쇠를 골라 자물쇠를 열어라.",
-          "hint": "열쇠를 구멍에 끼우고, 손잡이를 빙 돌린다.",
-          "data": {
-            "cue": "열쇠는 국장 책상 위, 열두 개 중 하나."
-          },
-          "win": {
-            "stat_change": {
-              "luck": 2,
-              "reputation": 2
-            },
-            "text": "자물쇠가 작게 울었다. 등기 봉투엔 ‘아버지께’라고만 적혀 있었다."
-          },
-          "lose": {
-            "stat_change": {
-              "luck": -1
-            },
-            "text": "열쇠가 헛돌았다. 함은 그대로, 눈은 더 쌓였다."
-          }
-        }
-      },
-      {
-        "turn": 8,
-        "is_issue_event": true,
-        "situation": "상회 최 사장이 서류를 펼쳤다. “서명하면 월급이 두 배야.” 교환기 불이 깜빡인다. 누가 이 마을 명단을 사는지, 선을 따라가면 알 것 같다.",
-        "visual_prompt": "village meeting room, paper contract on a table, cautious villagers, winter light, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "한낮 · 마을회관",
+        "situation": "마을회관에 스무 명쯤 모였다. 장작 난로가 지글거리고, 담배 연기가 천장에 엉겨 있었다. 문을 열 때마다 찬 바람이 들어와 사람들이 고개를 돌렸다.\n\n낯선 사내가 서류를 펼쳤다. 신사복에 구두. 이 마을에 어울리지 않는 옷이었다. “최두식입니다. 상회에서 왔습니다. 여기 땅, 전부 사겠습니다. 값은 후하게 쳐 드리죠.”\n\n“후하게가 얼만데.” 누가 물었다.\n\n“지금 시세의 두 배. 문서만 있으면 바로 현금입니다.”\n\n점순 할매가 국그릇을 내려놓았다. “땅을 팔면 우리는 뭘 먹고 살까.” 최 사장이 웃었다. “그건 저희가 알아서 하죠.” 그러고는 나를 봤다. “사장님, 명단만 주시면 월급 두 배로 올려 드립니다.”\n\n스무 쌍의 눈이 나를 봤다. 국장은 창밖만 봤다. 창밖에는 눈이 내렸다.",
+        "visual_prompt": "village meeting hall with a wood stove, villagers seated along the wall, a city man in a suit holding papers, winter light, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
           "meeting",
-          "contract"
+          "crowd"
         ],
         "choices": [
           {
-            "id": "8A",
-            "label": "서명한다",
+            "id": "4A",
+            "label": "명단을 넘기고 월급을 올린다",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": -2,
+              "health": -5,
               "wealth": 9,
-              "luck": -2,
+              "luck": -3,
               "reputation": -6
             },
-            "outcome_text": "월급이 올랐다. 마을 사람들은 다른 사람에게 편지를 맡겼다.",
+            "outcome_text": "서명은 생각보다 빨랐다. 최 사장이 내 어깨를 두 번 두드렸다. 그날 저녁부터 마을 사람들이 나를 피했다. 편지도, 눈인사도. 우편함에 넣어 둔 편지가 다음 날에도 그대로 꽂혀 있었다. 국장은 아무 말도 하지 않았다. 다만 책상 위에 있던 등기 통보서를 자기 서랍에 넣었다.",
             "flag": "signed-deal"
           },
           {
-            "id": "8B",
-            "label": "서명하지 않고 마을 배달을 지킨다",
+            "id": "4B",
+            "label": "명단은 없다고 말한다",
             "tags": [
               "자립"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -9,
+              "wealth": -3,
               "luck": 3,
               "reputation": 5
             },
-            "outcome_text": "상회는 다른 마을로 갔다. 우리 마을 편지는 여전히 내 가방에 있었다."
+            "outcome_text": "최 사장의 웃음이 반 박자 늦게 떨어졌다. “생각해 보시죠.” 서류가 접혔다. 회관 문이 열리고 바람이 들어왔다. 점순 할매가 내 앞에 국그릇을 하나 더 놓았다. 말없이. 그게 다였다. 그런데 그날 밤, 우리 집 문 앞에 누가 감자 자루를 두고 갔다. 자루에 눈이 수북했다."
           },
           {
-            "id": "8C",
-            "label": "명단을 들고 마을 회의에 간다",
+            "id": "4C",
+            "label": "명단 대신 전단 배포 장부를 읽어 준다",
             "tags": [
-              "의리",
-              "정직"
+              "계산",
+              "의리"
             ],
             "stat_change": {
-              "health": -3,
+              "health": -1,
               "wealth": 1,
               "luck": 4,
               "reputation": 7
             },
-            "outcome_text": "회의실이 조용해졌다. 최 사장은 서류를 접어 주머니에 넣고 나갔다.",
+            "outcome_text": "박 사장의 장부를 펼치자 회관이 조용해졌다. 어느 집에 전단이 들어갔는지, 누가 값을 받았는지가 줄줄이 적혀 있었다. 최 사장은 서류를 접어 주머니에 넣고 나갔다. 문이 닫히고, 누가 웃었다. 그 웃음이 오래 남았다. 밤에 박 사장이 우리 집에 왔다. 문을 두드리지 않고, 문 앞에 서서 담배만 피우다 갔다.",
             "requires": {
               "min_stats": {
                 "reputation": 48
@@ -698,11 +400,10 @@
             "flag": "exposed-deal"
           }
         ],
-        "visual_group": "crowd",
         "interactive": {
           "type": "sequence_tap",
-          "prompt": "교환기의 불이 켜진 순서대로 눌러라.",
-          "hint": "불이 켜진 순서를 기억해 같은 순서로 누른다. (1~4)",
+          "prompt": "교환기 불이 켜진 순서대로 눌러라.",
+          "hint": "불이 켜진 차례를 기억해 같은 순서로 누르세요. (1~4)",
           "data": {
             "rounds": [
               [
@@ -722,212 +423,315 @@
               "reputation": 2
             },
             "flag": "heard-deal",
-            "text": "수화기 너머로 목소리가 들렸다. ‘전단 돌린 집, 전부 명단에 올려.’"
+            "text": "수화기 너머로 목소리가 흘러나왔다. “전단 돌린 집, 전부 명단에 올려. 안 돌린 집은 나중에 따로.” 나는 수화기를 내려놓고, 손이 떨리는 걸 참았다."
           },
           "lose": {
             "stat_change": {
               "luck": -2
             },
-            "text": "선이 엉켰다. 교환수가 ‘누구세요?’라고 물었다."
+            "text": "선이 엉켰다. 교환수가 “누구세요?”라고 물었다. 나는 대답하지 않고 내려놓았다. 대신 그 목소리의 억양을 기억했다."
           }
         }
       },
       {
-        "turn": 9,
+        "turn": 5,
         "is_issue_event": false,
-        "situation": "주소 없는 소포. 받는 사람은 ‘윤덕수’. 낡은 자물쇠가 세 자리다. 국장이 어깨 너머로 봤다. “그 이름, 나도 잊었어.”",
-        "visual_prompt": "parcel wrapped in cloth on a post office counter, faded ink name, winter window, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "오후 · 국밥집",
+        "situation": "국밥집 아랫목이 꺼져 있었다. 솥은 식었고, 방바닥은 신문지처럼 차가웠다. 점순 할매가 젖은 성냥을 내밀었다. 손가락이 부들부들 떨렸다.\n\n“바람이 불어서. 한 번만 붙여 줘.”\n\n성냥곽이 손때로 반들반들했다. 벽에 사진이 한 장 걸려 있었다. 스무 살쯤 된 사내가 제복을 입고 자전거에 기대 서 있었다. 가슴에 우체국 휘장. 사진 모서리가 못 자국에 닿아 해졌다.\n\n“아들입니까?”\n\n할매가 잠깐 멈췄다. “…손이 참 야무졌어. 편지 하나 안 구겨 왔어.” 그 말을 하는 동안 할매는 등을 돌리고 솥을 닦았다. 닦을 것이 없는데도. 그 말을 하고는 성냥곽을 내 손에 쥐여 주었다. 장작이 젖어 있었다. 성냥을 켜도 자꾸 꺼졌다. 방 안이 금방이라도 얼 것 같았다.",
+        "visual_prompt": "small soup restaurant interior, cold hearth, wet matches on a wooden table, old photo of a young postman on the wall, winter afternoon, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
-          "parcel",
-          "counter"
+          "restaurant",
+          "warmth"
         ],
         "choices": [
           {
-            "id": "9A",
-            "label": "이름을 들고 집집마다 묻는다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -1,
-              "luck": 4,
-              "reputation": 4
-            },
-            "outcome_text": "사흘 만에 찾았다. 그 집은 소포를 열지 않고 나를 먼저 봤다."
-          },
-          {
-            "id": "9B",
-            "label": "창고에 보관하고 공고를 붙인다",
+            "id": "5A",
+            "label": "불을 붙이고 국밥을 먹고 간다",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 1,
-              "luck": -2,
-              "reputation": -2
+              "health": 4,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 2
             },
-            "outcome_text": "소포는 창고에서 겨울을 났다. 아무도 찾아오지 않았다."
+            "outcome_text": "국물이 목을 타고 내려갔다. 할매는 내 그릇에 고기만 골라 넣었다. 나가려는데 등 뒤에서 말했다. “우리 덕수도 그렇게 먹었어.” 나는 대답하지 못하고 문을 열었다. 바람이 뺨을 때렸다. 눈 위에 내 그림자가 길게 누웠다. 그 그림자가 꼭 누군가를 닮았다."
           },
           {
-            "id": "9C",
-            "label": "이름 대신 오늘 읽은 번지로 찾아간다",
+            "id": "5B",
+            "label": "불만 붙이고 바로 나선다",
             "tags": [
-              "계산",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "성냥이 붙자 할매가 웃었다. 나는 국밥을 반쯤 남기고 나왔다. 문 밖에서 돌아보니, 할매가 아직 불을 들여다보고 있었다. 등이 많이 굽었다. 그날 저녁, 할매가 우체국까지 왔다. 아무 일도 아닌 것처럼 성냥곽을 두고 갔다. 안에 성냥이 세 개 남아 있었다."
+          },
+          {
+            "id": "5C",
+            "label": "사진을 가리키며 소포를 보여 준다",
+            "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": 2,
-              "luck": 5,
-              "reputation": 5
+              "health": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 6
             },
-            "outcome_text": "017번 집 문패엔 다른 이름이 있었다. 그래도 문을 두드리자 늙은 여자가 울었다.",
+            "outcome_text": "할매가 봉투를 만지작거렸다. 손끝이 떨렸다. “이건 내 글씨야. 근데 왜 아직…” 말이 끝나지 않았다. 그날 내 가방에 삶은 감자가 네 개 들어왔다. 문 밖까지 따라 나와서, 눈을 털어 주고는 들어갔다. “우리 덕수 보면.” 그녀가 말했다. “밥은 먹고 다니라고 해.”",
             "requires": {
               "min_stats": {
-                "luck": 46
+                "reputation": 46
               }
-            }
+            },
+            "flag": "met-jeomsun"
           }
         ],
-        "visual_group": "windfall",
         "interactive": {
-          "type": "cipher_dial",
-          "prompt": "세 자리 자물쇠를 맞춰라.",
-          "hint": "오늘 대장에서 읽은 번지가 단서다.",
+          "type": "ignite_hold",
+          "prompt": "바람을 견디며 불을 붙여라.",
+          "hint": "성냥을 꾹 누르고 버티세요. 돌풍이 불면 열이 깎입니다.",
           "data": {
-            "answer": "017",
-            "clue": "오늘 대장에서 읽은 번지"
+            "seconds": 12,
+            "gusts": 3
           },
           "win": {
             "stat_change": {
-              "luck": 4,
-              "reputation": 2
+              "health": 4
             },
-            "item": "mk-lantern",
-            "flag": "parcel-open",
-            "text": "자물쇠가 열렸다. 안엔 이십 년 전 반송된 편지와, 아직 마르지 않은 호롱불이 있었다."
+            "text": "불이 붙었다. 젖은 장작이 연기를 토하다가 마침내 붉어졌다. 방이 조금씩 따뜻해졌다. 할매가 손을 불 위에 펼쳤다."
           },
           "lose": {
             "stat_change": {
-              "luck": -2
+              "health": -2
             },
-            "text": "자물쇠가 걸렸다. 소포는 다시 창고로 돌아갔다."
+            "text": "성냥이 다 젖었다. 할매가 웃으며 찬 국밥을 내왔다. “괜찮아. 오늘은 이렇게 먹지 뭐.”"
           }
-        },
-        "echoes": [
-          {
-            "flag": "leaflet-deal",
-            "label": "인쇄소 장부",
-            "line": "전단을 받아 간 집은 인쇄소 장부에 집집마다 적혀 있다. 이 이름도 그 안에 있을지 모른다.",
-            "choice": {
-              "id": "9E",
-              "label": "인쇄소에 가서 장부를 펼쳐 본다",
-              "tags": [
-                "계산",
-                "의리"
-              ],
-              "stat_change": {
-                "health": -2,
-                "wealth": 3,
-                "luck": 5,
-                "reputation": 5
-              },
-              "outcome_text": "장부 맨 끝, 주인의 필체로 ‘윤덕수’가 적혀 있었다. 주소 대신 이름만."
-            }
-          },
-          {
-            "flag": "knows-017",
-            "label": "대장의 번지",
-            "line": "아침에 문질러 읽은 숫자가 아직 손끝에 남아 있다. 017.",
-            "choice": {
-              "id": "9D",
-              "label": "017번 집으로 곧장 간다",
-              "tags": [
-                "계산",
-                "의리"
-              ],
-              "stat_change": {
-                "health": -2,
-                "wealth": 4,
-                "luck": 6,
-                "reputation": 6
-              },
-              "outcome_text": "문패는 바뀌었고 사람은 그대로였다. 소포를 받은 여자는 봉투만 보고도 이름을 알았다."
-            }
-          }
-        ]
+        }
       },
       {
-        "turn": 10,
+        "turn": 6,
         "is_issue_event": false,
-        "situation": "마지막 날. 산 위에서 마을이 다 보인다. 가방엔 편지 세 통. 국장이 산 아래에서 손을 흔든다. “이름은 외웠어?”",
-        "visual_prompt": "hilltop overlooking a small village at sunset, bicycle and empty mail bag, long shadow, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
+        "scene": "저녁 · 우체국 창고",
+        "situation": "해가 지고 창고가 어두워졌다. 국장이 코트를 걸치고 문 앞에서 돌아봤다. 목도리를 두 번 감았다 풀었다.\n\n“함부로 열지 마. 저 안엔 반송만 있는 게 아니야.”\n\n“뭐가 들었습니까.”\n\n“묻지 마.” 그가 문을 닫았다. 발소리가 마당을 가로질러 멀어졌다.\n\n그가 간 뒤, 함을 봤다. 자물쇠가 세 개였다. 열쇠는 책상 위에 열두 개. 전부 비슷하게 생겼고, 하나만 손때가 검게 번들거렸다. 함 모서리에도 손때가 배어 있었다. 누군가 오래 만진 자리였다. 함 뒤쪽에 봉투 하나가 비죽 나와 있었다. ‘윤덕수’라고 적혀 있고, 그 옆에 연필로 흐릿하게 내 이름이 적혀 있었다.\n\n누가 나를 여기로 부른 것 같았다. 창고가 조용했다. 난로가 식어 가는 소리만 났다.",
+        "visual_prompt": "post office storeroom at dusk, locked cabinet with three padlocks, twelve keys on a desk, single hanging bulb, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
           "modern_korea",
-          "hill",
-          "sunset"
+          "post_office",
+          "keys"
         ],
         "choices": [
           {
-            "id": "10A",
-            "label": "세 통을 다 돌리고 자전거를 세운다",
+            "id": "6A",
+            "label": "열쇠를 하나씩 시험해 함을 연다",
             "tags": [
-              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "자물쇠가 작게 울었다. 함 안에는 반송 봉투가 스무 뭉치. 기름 냄새가 올라왔다. 맨 위 봉투에 연필로 숫자가 적혀 있었다. 017. 내 이름 옆에, 같은 필체로. 나는 봉투를 뒤집었다. 소인이 전부 겨울이었다. 스무 해 동안, 한 번도 여름이 없었다.",
+            "flag": "knows-017"
+          },
+          {
+            "id": "6B",
+            "label": "국장에게 곧장 묻는다",
+            "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": -2,
+              "health": -1,
+              "wealth": -1,
               "luck": 2,
-              "reputation": 5
+              "reputation": 4
             },
-            "outcome_text": "해가 지기 전에 다 닿았다. 마을이 나를 이름으로 불렀다."
+            "outcome_text": "국장은 코트를 벗고 돌아와 의자에 앉았다. 한참 말이 없더니 다만 말했다. “그 함은 나도 안 열어. 열면 내가 무너져.” 그는 손을 난로 쪽으로 뻗었다. 손등에 화상 자국이 있었다. “네가 나보다 오래 여기 있을 것 같으면, 그때 다시 물어.” 그가 술을 한 모금 마셨다. 잔이 비어 있었다.",
+            "flag": "asked-chief"
           },
           {
-            "id": "10B",
-            "label": "내일로 미루고 자전거를 닦는다",
+            "id": "6C",
+            "label": "함은 두고 대장만 살핀다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "자물쇠는 그대로였다. 대장을 뒤적이다 017번지 옆에서 작은 연필 자국을 찾았다. ‘윤’ 자만 남아 있었다. 지우개로 지운 흔적이 있었다. 아주 오래전에. 그 옆에 다른 글씨가 하나 있었다. 아주 작게. ‘미안.’ 나는 대장을 덮었다. 손이 떨려서 덮는 소리가 났다."
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "맞는 열쇠를 골라 자물쇠를 열어라.",
+          "hint": "열쇠를 구멍에 끼우고, 손잡이를 천천히 돌리세요.",
+          "data": {
+            "cue": "열두 개 중 하나. 손때가 묻은 놈이다."
+          },
+          "win": {
+            "stat_change": {
+              "luck": 2,
+              "reputation": 2
+            },
+            "text": "자물쇠가 열렸다. 봉투 스무 뭉치가 차곡차곡 쌓여 있었다. 맨 위 봉투에 연필로 적힌 숫자. 017."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -1
+            },
+            "text": "열쇠가 헛돌았다. 국장이 돌아올 발소리가 났다. 나는 함을 등지고 서서 아무 일도 없던 얼굴을 만들었다."
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "밤 · 눈보라",
+        "situation": "밤 아홉 시. 눈보라가 유리창을 때렸다. 창고 문이 열리고, 젖은 사내가 들어왔다. 면사무소 심부름꾼이었다. 어깨에 눈이 수북했다.\n\n“등기 한 통. 오늘 안에 배달해야 한다고 우겼습니다.”\n\n봉투에 ‘아버지께’라고만 적혀 있었다. 주소는 017번지. 우표를 두 장 붙였다. 보통 편지의 두 배 값이었다. 아이가 얼마를 모아야 우표 두 장을 붙일 수 있는지, 괜히 계산해 봤다. 심부름꾼이 손을 비볐다. “보낸 사람은 안 말해 줬습니다. 근데 애가 울면서 맡겼어요. 오늘 안에 꼭, 그랬어요.”\n\n“지금 가면 되는 거요.”\n\n“다리 녹았습니다. 낮에 봤는데, 물이 무릎까지 차요.”\n\n창밖은 하얗고, 그 아래로 물소리가 났다. 외나무다리였다. 가방 안에서 소포가 무겁게 흔들렸다.",
+        "visual_prompt": "snowstorm at night outside a small post office, wet messenger at the door, single lamp, deep blue darkness, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "snow",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "지금 외나무다리를 건넌다",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 5
+            },
+            "check": {
+              "base": 50,
+              "stat": "luck"
+            },
+            "outcome_text": "다리 위에서 세 번 미끄러졌다. 마지막엔 무릎을 꿇었지만 봉투는 가슴에 넣고 있었다. 017번지 창에 불이 켜져 있었다. 나를 기다린 것처럼. 문을 두드리려는데, 안에서 발소리가 먼저 났다. 문이 열리기 전에, 안쪽에서 아이 목소리가 들렸다. “할아버지?”",
+            "outcomes": {
+              "great": {
+                "text": "다리를 반쯤 건넜을 때 바람이 잦아들었다. 별이 하나 보였다. 나머지 반을 거의 뛰듯이 건넜다. 017번지 창에 불이 켜져 있었다. 문을 두드리려는데, 안에서 발소리가 먼저 났다. 문이 열리고, 여자가 내 젖은 옷과 가슴의 봉투를 번갈아 봤다. “이 시간에… 이걸 갖고?”"
+              },
+              "success": {
+                "text": "다리 위에서 세 번 미끄러졌다. 마지막엔 무릎을 꿇었지만 봉투는 가슴에 넣고 있었다. 017번지 창에 불이 켜져 있었다. 나를 기다린 것처럼. 문을 두드리려는데, 안에서 발소리가 먼저 났다. 문이 열리기 전에, 안쪽에서 아이 목소리가 들렸다. “할아버지?”"
+              },
+              "fail": {
+                "text": "발이 미끄러졌다. 왼쪽 다리가 물에 빠졌다. 얼음장 같은 물이 바지 속으로 들어왔다. 그래도 봉투는 가슴에 있었다. 기어서 건너갔다. 017번지 창은 어두웠다. 불은 이미 꺼져 있었다. 나는 문 앞에 등기를 놓고 왔다. 다음 날 아침, 봉투는 사라져 있었다.",
+                "stat_change": {
+                  "health": -12,
+                  "wealth": 0,
+                  "luck": -4,
+                  "reputation": 3
+                }
+              }
+            },
+            "flag": "night-delivery"
+          },
+          {
+            "id": "7B",
+            "label": "내일 아침에 간다",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": 2,
-              "wealth": 2,
+              "wealth": -2,
               "luck": 0,
-              "reputation": -1
+              "reputation": -3
             },
-            "outcome_text": "바퀴가 반들반들해졌다. 세 통은 서랍에 들어갔다."
+            "outcome_text": "아침에 갔더니 집이 비어 있었다. 문패에는 다른 이름이 적혀 있었고, 우편함에는 눈이 수북했다. 등기는 사흘을 더 내 가방에 있었다. 봉투 모서리가 손때로 까맣게 변했다. 사흘째 되던 날, 우체국 창고 문 앞에 아이가 서 있었다. 아무 말 없이 나를 봤다. 나는 등기를 꺼내 들었다."
+          }
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "균형이 무너지기 전에 디뎌라.",
+          "hint": "표시가 안전한 구간에 들어올 때 눌러 멈추세요.",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2200
+          },
+          "win": {
+            "stat_change": {
+              "health": 3,
+              "luck": 3
+            },
+            "text": "한 걸음, 또 한 걸음. 다리 끝에서 숨을 몰아쉬었다. 장갑이 얼어 손가락이 펴지지 않았다."
+          },
+          "lose": {
+            "stat_change": {
+              "health": -6
+            },
+            "text": "발이 미끄러졌다. 가방은 붙잡았고 무릎은 붙잡지 못했다. 물소리가 등 뒤에서 크게 났다."
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "새벽 · 017번지",
+        "situation": "017번지는 마을 끝, 개울가에 붙어 있었다. 담장이 무너지고 창에 불이 켜져 있었다. 연기 냄새가 담장 밖까지 배어 있었다. 문을 두드리자 여자가 나왔다. 마흔은 넘어 보이는데, 눈은 여든 같았다.\n\n“누구요.”\n\n“등기입니다. 아버지께.”\n\n여자는 발신인 칸을 보지도 않았다. 봉투를 받아 들고 한참 서 있었다. 손이 떨려 봉투 가장자리가 접혔다. 그러고는 웃었다. 우는 것처럼 웃었다. “우리 돌이가 보냈네. 할아버지한테.”\n\n집 안 벽에 그림이 붙어 있었다. 능선 위에 불 하나. 아이가 크레파스로 그린 그림이었다. 불 옆에 삐뚤빼뚤한 글씨. ‘할아버지.’ 여자가 내 시선을 따라 그림을 봤다. “아이가 매일 저걸 그려요. 자기는 할아버지를 본 적이 없는데.”",
+        "visual_prompt": "broken earthen wall house by a stream at dawn, small warm window, child crayon drawing of a ridge light, snow, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "house",
+          "drawing"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "남은 편지를 다 돌리고 내려온다",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "남은 두 통을 이웃집 우편함에 넣었다. 한 집은 문을 열고 받았다. 다른 집 우편함에는 자물쇠가 걸려 있었다. 여자가 뒤에서 말했다. “그 집은 십 년째 비었어요.” 나는 자물쇠를 한 번 만져 보고 돌아섰다. 손에 녹이 묻었다. 그날 밤, 그 집 창에 불이 켜졌다가 꺼졌다."
           },
           {
-            "id": "10C",
-            "label": "마을 사람들을 불러 함께 나눠 든다",
+            "id": "8B",
+            "label": "따뜻한 방에서 차를 마시며 이야기를 듣는다",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 2,
-              "luck": 4,
-              "reputation": 8
+              "health": 1,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 6
             },
-            "outcome_text": "열 집이 각자 한 통씩 들었다. 마지막 편지가 가장 먼저 닿았다.",
-            "requires": {
-              "min_stats": {
-                "reputation": 52
-              }
-            },
-            "flag": "shared-last"
+            "outcome_text": "여자가 보자기 모서리를 만지자 손이 굳었다. “이건… 우리 아버지 손버릇이에요.” 그녀는 문을 활짝 열었다. “들어와요. 이십 년 만에 처음으로 손님이에요.” 방이 뜨거웠다. 아궁이에 불이 한가득이었다. 벽에 붙은 그림이 가까이서 보니 더 서툴렀다. 불 옆에 작은 발자국이 그려져 있었다. “아이가 할아버지가 걸어오는 길이라고 했어요.”",
+            "flag": "showed-parcel"
           }
         ],
-        "visual_group": "rest",
         "interactive": {
           "type": "drop_slot",
           "prompt": "세 통을 알맞은 우편함에 넣어라.",
-          "hint": "이름과 집을 맞춰 넣는다. 틀리면 다시 집어 온다.",
+          "hint": "이름과 집을 맞춰 넣으세요. 틀리면 다시 집어 옵니다.",
           "data": {
             "variant": "slot",
             "bins": [
@@ -973,25 +777,586 @@
               "reputation": 3,
               "luck": 2
             },
-            "text": "해가 지기 전에 다 닿았다. 문패보다 이름이 먼저 나왔다."
+            "text": "세 통이 제자리에 들어갔다. 마지막 우편함은 녹이 슬어 뻑뻑했다. 문패보다 이름이 먼저 떠올랐다."
           },
           "lose": {
             "stat_change": {
               "reputation": -1
             },
-            "text": "한 통이 다른 집 우편함에 들어갔다. 내일 다시 와야 한다."
+            "text": "한 통이 다른 집 우편함에 들어갔다. 다음 날 그 집에서 편지가 돌아왔다. 봉투가 젖어 있었다."
           }
-        },
+        }
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "아침 · 개울가",
+        "situation": "여자가 끓인 차를 마셨다. 손이 풀렸다. 아궁이에서 자꾸 연기가 새어 들어와 눈이 매웠다. 그녀가 말했다.\n\n“아버지는 죽지 않았어요. 매년 겨울, 능선에 불이 켜져요. 내가 어릴 때부터. 엄마는 그게 아버지라고 했어요.”\n\n“경찰엔 왜.”\n\n“신고했어요. 그해 봄에. 경찰은 산에서 죽었다고 했고, 그다음부터 아무도 안 믿었어요.” 그녀가 잠깐 말을 멈췄다. “마을 사람들은 아버지가 문서를 들고 도망쳤다고 해요. 엄마는 그 말을 들을 때마다 물을 한 바가지씩 마셨어요. 듣고도 아무 말을 안 하려고.”\n\n차가 식어 갔는데 아무도 다시 따르지 않았다. 그녀가 낡은 배달 대장을 내밀었다. 흙과 잉크에 덮여 절반이 안 보였다. “아버지가 쓰던 거예요. 무슨 뜻인지 모르겠어요.”\n\n나는 손가락으로 흙을 문질렀다.",
+        "visual_prompt": "small kitchen with a warm stove, old cloth ledger covered in mud and ink on the table, woman in her forties, winter morning light, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "ledger",
+          "kitchen"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "이름을 들고 집집마다 묻는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "사흘째 되는 날, 우물가에서 빨래하던 여자가 말했다. “윤덕수? 그 사람, 숯가마 쪽에서 봤다는 얘기 있어.” 나는 그 말을 수첩에 적었다. 손이 떨려서 글씨가 삐뚤어졌다. 그날 밤, 능선에 불이 켜졌다. 어제보다 조금 낮은 자리에. 나는 그 자리를 손가락으로 짚어 두었다. 다음 날 그 자리로 갈 생각이었다."
+          },
+          {
+            "id": "9B",
+            "label": "혼자 능선으로 올라간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "check": {
+              "base": 46,
+              "stat": "health"
+            },
+            "outcome_text": "능선에 올랐을 때 해가 졌다. 발자국은 눈에 반쯤 묻혀 있었다. 멀리 숯가마에서 연기가 한 줄기 올라왔다. 나는 그쪽으로 걸었다. 뒤에서 누가 내 이름을 불렀다. 돌아봤지만 아무도 없었다. 바람이었다. 바람이 내 이름을 부를 리 없는데, 나는 대답할 뻔했다.",
+            "outcomes": {
+              "great": {
+                "text": "능선에 올랐을 때 해가 막 졌다. 발자국이 눈 위에 또렷했다. 새것이었다. 멀리 숯가마에서 연기가 한 줄기 올라왔다. 나는 그쪽으로 걸었다. 뒤에서 누가 내 이름을 불렀다. 이번엔 돌아보지 않았다. 대신 걸음을 조금 빠르게 했다. 불이 가까워졌다."
+              },
+              "success": {
+                "text": "능선에 올랐을 때 해가 졌다. 발자국은 눈에 반쯤 묻혀 있었다. 멀리 숯가마에서 연기가 한 줄기 올라왔다. 나는 그쪽으로 걸었다. 뒤에서 누가 내 이름을 불렀다. 돌아봤지만 아무도 없었다. 바람이었다. 바람이 내 이름을 부를 리 없는데, 나는 대답할 뻔했다."
+              },
+              "fail": {
+                "text": "눈이 무릎까지 들어왔다. 숨이 목에서 걸렸다. 능선은 보이지 않고 나무만 보였다. 나는 돌아섰다. 내 발자국을 따라 내려오는데, 발자국이 하나 더 있었다. 내 것보다 큰. 집에 돌아와 신발을 벗는데, 발이 얼어 양말이 신발에 붙어 있었다.",
+                "stat_change": {
+                  "health": -10,
+                  "wealth": 0,
+                  "luck": 1,
+                  "reputation": 1
+                }
+              }
+            }
+          },
+          {
+            "id": "9C",
+            "label": "대장을 들고 국장에게 간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "국장은 대장을 보자마자 술병을 내려놓았다. “네가 찾을 줄 알았어.” 그가 말했다. “내가 숨긴 게 아니야. 그이가 숨은 거야. 나는… 매년 겨울에 편지 태우는 시늉만 했어.” 그는 대장을 펴지도 않고 덮었다. “그이가 살아 있어. 그러니까 편지가 계속 오는 거야.” 그 말을 하고는 손으로 입을 막았다. 이미 늦었다.",
+            "flag": "chief-confessed"
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "흙을 문질러 대장에 남은 이름과 숫자를 읽어라.",
+          "hint": "손가락으로 덮인 곳을 문지르세요. (키보드: 방향키 + Enter)",
+          "data": {
+            "text": "윤덕수 — 구역 017",
+            "cover": "mud"
+          },
+          "win": {
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-017",
+            "text": "흙이 걷히자 숫자가 나왔다. 구역 017. 집 번지가 아니라, 그이가 다니던 배달 구역 번호였다."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "대장이 찢어졌다. 숫자는 반쯤만 남았다. 여자가 미안하다는 얼굴로 조각을 주워 모았다."
+          }
+        }
+      },
+      {
+        "turn": 10,
+        "is_issue_event": true,
+        "scene": "한낮 · 상회 사무소",
+        "situation": "상회 사무소는 마을에서 제일 큰 기와집이었다. 방이 두 개나 붙어 있었고, 난로에는 석탄이 들었다. 최 사장이 차를 따랐다. 찻잔이 얇아서 손에 부담스러웠다. 차가 목을 넘어가지 않았다.\n\n“소포 하나 때문에 이 난리죠.” 그가 웃었다. “그거 저한테 주세요. 월급 두 배, 그리고 서울 가는 표. 오늘 밤 기차로.”\n\n“왜 그 소포입니까.”\n\n“옛날 서류가 들었대요. 뭐, 별거 아니겠죠.” 그는 찻잔을 내려놓았다. 그리고 서류 뭉치에서 종이 한 장을 뽑아 밀어 놓았다. 내 이름이 미리 적혀 있었다. 부서명까지. “이 마을 우체국, 내년에 없어집니다. 제가 그렇게 만들 수 있어요. 아니면, 사장님이 여기 계속 있고 싶다면, 계산을 하시죠.”\n\n창밖에서 눈이 더 굵어졌다. 나는 종이에 적힌 내 이름을 오래 봤다. 아직 내 것이 아닌 이름 같았다.",
+        "visual_prompt": "large tiled-roof merchant office interior, thin tea cups on a low table, city man in a suit, snowy window, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "office",
+          "tea"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "소포를 넘기고 서울행 표를 받는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 10,
+              "luck": -4,
+              "reputation": -7
+            },
+            "outcome_text": "표를 받았다. 서울행 야간열차, 이등석. 주머니에 넣자 종이가 따뜻했다. 사무실을 나서는데 최 사장이 뒤에서 말했다. “현명한 선택이에요.” 그 말이 하루 종일 따라다녔다. 밤에 소포를 넘기고 돌아오는 길, 능선에 불이 켜져 있었다. 어제보다 낮은 자리. 나는 표를 꺼내 불빛 쪽으로 들었다. 종이가 하얗게 빛났다.",
+            "flag": "sold-parcel"
+          },
+          {
+            "id": "10B",
+            "label": "소포를 넘기지 않는다",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "찻잔을 내려놓았다. 소리가 났다. “안 팝니다.” 최 사장의 웃음이 천천히 식었다. “…그 서류가 뭔지 아세요?” “모릅니다. 그래도 이 마을 사람들 겁니다.” 문을 나서는데 등 뒤에서 말했다. “후회하게 될 거예요.” 눈을 맞으며 걸었다. 마을 입구에서 뒤를 돌아봤다. 사무소 불이 아직 켜져 있었다. 누가 창가에 서 있었다."
+          },
+          {
+            "id": "10C",
+            "label": "상회가 산 전단 명단 이야기를 꺼낸다",
+            "tags": [
+              "계산",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 7
+            },
+            "outcome_text": "나는 박 사장의 장부를 펼쳤다. 최 사장이 손을 뻗었지만 늦었다. “사장님 서명이 여기 있네요. 전단 돌린 집 명단을 사셨죠.” 그의 얼굴에서 웃음이 완전히 사라졌다. “…젊은이, 계산이 빠르네.” 그는 장부를 접어 내게 돌려주었다. 그리고 덧붙였다. “그 계산, 끝까지 해 보시죠. 이 동네에서 제일 비싼 게 뭔지 알게 될 겁니다.”",
+            "requires": {
+              "min_stats": {
+                "reputation": 52
+              }
+            },
+            "flag": "refused-deal"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "leaflet-deal",
+            "label": "인쇄소 장부",
+            "line": "내가 돌린 전단 명단이 박 사장 장부에 있다. 최 사장이 그 명단을 샀다는 것도.",
+            "choice": {
+              "id": "10E",
+              "label": "장부를 최 사장 책상에 던진다",
+              "tags": [
+                "계산",
+                "의리"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 2,
+                "luck": 4,
+                "reputation": 6
+              },
+              "outcome_text": "장부 맨 끝장에 최 사장의 서명이 있었다. 그는 서명을 오래 들여다보다가, 접어서 주머니에 넣었다. “…이건 아무것도 아니에요.” 목소리가 조금 갈라졌다."
+            }
+          },
+          {
+            "flag": "knows-017",
+            "label": "구역 017",
+            "line": "017은 집 번지가 아니다. 그이가 다니던 배달 구역 번호다.",
+            "choice": {
+              "id": "10D",
+              "label": "017이 배달 구역 번호라고 말한다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "최 사장의 눈이 흔들렸다. “그걸… 어디서.” 그는 더 묻지 않았다. 묻는 순간 자기가 아는 게 드러나니까."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "오후 · 장터",
+        "situation": "장터에 사람이 늘어섰다. 눈을 털어 낸 자리마다 물이 고였다. 누가 내 가방을 잡아당겼다. 어깨가 돌아갔다. 박 사장이 사람들 사이에 서서 나를 가리켰다. 손가락이 떨렸다. 화가 나서가 아니라, 무서워서 떨리는 손이었다.\n\n“저 사람이 등기를 감췄어! 내 눈으로 봤어. 가방에 넣고 다니면서 안 줬다고!”\n\n사람들이 웅성거렸다. 누군가 돌을 들었다 놓았다. 점순 할매가 국그릇을 든 채로 나를 봤다. 눈이 물었다. 네가 그랬니.\n\n가방이 어깨에서 무거웠다. 그 안에 등기와 소포가 다 들어 있었다. 열어 보이면 끝나는 일이었다. 대신 이 마을에서 내 가방은 다시는 믿음을 얻지 못할 거다. 나는 가방끈을 고쳐 잡았다. 손바닥에 땀이 났다.",
+        "visual_prompt": "snowy village market, crowd of villagers, printer shop owner pointing an accusing hand, woman holding a soup bowl, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "market",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "아무 말 없이 지나간다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "사람들 사이를 지나갔다. 누가 뒤통수에 대고 뭐라고 했지만 듣지 않았다. 그날 저녁, 우편함 두 개에 편지가 그대로 꽂혀 있었다. 나를 피하는 방식이었다. 밤에 점순 할매가 국밥집 문을 닫았다. 일찍 닫았다. 나는 그 앞을 지나면서 고개를 숙였다."
+          },
+          {
+            "id": "11B",
+            "label": "가방을 열어 전부 보여 준다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "가방을 뒤집었다. 편지, 등기 영수증, 소포. 전부 눈앞에 쏟았다. “이 등기는 어제 017번지에 전했습니다. 영수증 여기 있습니다.” 장터가 조용해졌다. 박 사장이 먼저 뒤로 물러섰다. 누가 말했다. “박 사장, 그럼 당신은 뭘 본 거야.” 박 사장은 대답하지 않고 사람들 틈으로 사라졌다."
+          },
+          {
+            "id": "11C",
+            "label": "박 사장에게 값을 물는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 박 사장 앞으로 한 걸음 갔다. “장당 오 전, 스무 집. 그 돈으로 사겠습니까, 이 마을 사람들 이름을.” 박 사장의 입이 떨어지지 않았다. 그는 모자를 벗어 가슴에 눌렀다. “…미안하오.” 목소리가 작았다. “최 사장이, 내 가게 빚을 없애 준다고 했소. 나는…” 그는 말을 잇지 못하고 돌아섰다. 등이 젖어 있었다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "밤 · 우체국 창고",
+        "situation": "밤. 창고에 혼자 남았다. 소포를 탁자 위에 올렸다. 보자기를 풀자 놋쇠 자물쇠가 나왔다. 세 자리. 숫자를 돌리면 쇠가 작게 울렸다. 보자기 안쪽에 실밥이 남아 있었다. 여러 번 꿰맨 자국. 스무 해 동안 누가 이걸 싸고 또 싸며 보낸 흔적이었다. 0, 1, 7. 숫자를 하나 올릴 때마다 심장이 한 번씩 뛰었다.\n\n017. 어디서 봤지. 대장에도, 봉투에도, 함 안에도 있었다. 그이가 스스로 정한 숫자였다. 자기가 다니던 구역 번호를 자물쇠에 새긴 사람. 그 마음을 생각하면 손이 떨렸다.\n\n자물쇠가 열리면, 이십 년 동안 아무도 열지 못한 것이 열린다. 창밖에서 바람이 문을 한 번 밀었다. 문은 열리지 않았다. 나는 손을 불에 쬐었다. 손가락이 펴졌다.",
+        "visual_prompt": "post office storeroom at night, parcel wrapped in oilcloth on a wooden table, brass three digit lock, single lamp, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "parcel",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "자물쇠를 맞추고 안을 읽는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "자물쇠가 열렸다. 안에는 호롱불 하나와 봉투 하나. 봉투에는 ‘아들 덕수’라고 적혀 있었다. 호롱불 밑을 돌리자 소리가 났다. 기름통이 아니라, 종이가 말려 들어 있었다. 스무 해 묵은 종이. 펴자 마을 이름과 땅 이름이 줄줄이 나왔다. 맨 아래에 붉은 관인 하나. 서리골 면사무소의 인이었다.",
+            "flag": "parcel-open"
+          },
+          {
+            "id": "12B",
+            "label": "국장을 부른다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "국장이 코트도 안 입고 뛰어왔다. 자물쇠를 보자마자 주저앉았다. “017… 그이가 다니던 구역 번호야.” 그는 호롱불을 두 손으로 들었다. “이거, 내가 산 거야. 이십 년 전에. 내가 그이한테 준 거야.” 눈이 젖어 있었다. “내가 그이를 거기로 보냈어. 산에 불을 지르고, 문서를 갖고 올라가라고. 그땐 그게 최선인 줄 알았어.”",
+            "flag": "parcel-open"
+          },
+          {
+            "id": "12C",
+            "label": "자물쇠를 부순다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "쇠를 난로에 달군 뒤 자물쇠에 댔다. 놋쇠가 벌겋게 달아올랐다. 뚝. 소포가 터졌다. 호롱불 하나, 봉투 하나. 봉투가 반으로 찢어졌다. ‘아들 덕수’라는 글씨가 두 동강 났다. 나는 그걸 붙이는 데 밤을 새웠다. 아침에 국장이 들어와 그 광경을 보고 아무 말 없이 풀을 가져다주었다."
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "세 자리 자물쇠를 맞춰라.",
+          "hint": "오늘 대장에서 문질러 읽은 숫자가 단서입니다. (키보드 ↑↓)",
+          "data": {
+            "answer": "017",
+            "clue": "대장에 남은 숫자. 017."
+          },
+          "win": {
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            },
+            "item": "mk-lantern",
+            "flag": "parcel-open",
+            "text": "자물쇠가 열렸다. 안에서 기름 냄새가 올라왔다. 호롱불 하나, 그리고 ‘아들 덕수’라고 적힌 봉투 하나."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "자물쇠가 걸렸다. 숫자를 세 번이나 다시 돌렸다. 소포는 다시 보자기 속으로 들어갔다."
+          }
+        }
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "새벽 · 숯가마",
+        "situation": "능선 위 숯가마. 연기가 눈에 섞여 내렸다. 안은 무덤처럼 까맣고, 가운데에 불이 작게 살아 있었다. 숯 냄새가 옷에 스며들었다.\n\n노인이 앉아 있었다. 눈이 하얗게 질렸다. 눈병이었다. 그래도 내 발소리를 듣고 고개를 들었다.\n\n“누구요.”\n\n“우체국에서 왔습니다.”\n\n그가 손을 내밀지 않았다. 나도 다가가지 않았다. 우리 사이에 불 하나가 있었다.\n\n노인이 오래 웃었다. 웃다가 기침했다. “우체국이… 아직 있나.” 목소리가 갈라졌다. “국장은, 아직 그 눈깔이냐.”\n\n나는 호롱불을 내밀었다. 노인의 손이 그것을 만지자, 손가락이 불을 알아보는 것처럼 굽었다. “이거, 내 거요.” 그는 심지에 손을 대지 않고도 불의 자리를 알았다.",
+        "visual_prompt": "charcoal kiln on a snowy ridge before dawn, small fire inside, old blind man sitting, oil lantern, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "kiln",
+          "fire"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "마을이 아직 당신을 기억한다고 전한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "“점순 할매가 아직 매년 편지를 보냅니다. 주소 없이.” 노인의 얼굴이 무너졌다. 그는 손으로 얼굴을 가렸다. 오래 그랬다. 불이 한 번 튀었다. “…내가 못 갔어. 그 집 문 앞까지 가 놓고, 못 갔어.” “그해 봄에 상회 사람들이 마을에 왔어. 내가 살아 있으면, 불을 지른 게 나로 몰릴 거라고. 그 말을 듣고 발이 안 떨어졌어.” 손가락 사이로 물이 흘렀다. 눈이 나빠서인지, 아니면 다른 이유인지, 나는 묻지 않았다.",
+            "flag": "met-yoon"
+          },
+          {
+            "id": "13B",
+            "label": "땅문서를 보여 주고 함께 내려가자고 한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "노인은 문서를 만지지도 않았다. “그거, 내가 지킨 게 아니야. 그 집 사람들이 지킨 거야.” 그는 손을 불에 쬐었다. “내가 내려가면, 사람들이 뭐라고 할까.” “뭐라고 하든, 당신 이름을 부를 겁니다.” 노인이 웃었다. “이름은 부르기 쉽지. 그 뒤가 문제야.” 그래도 그는 호롱불을 제 옆에 두었다. 내 쪽으로 밀지 않았다.",
+            "flag": "met-yoon"
+          },
+          {
+            "id": "13C",
+            "label": "아무 말 없이 호롱불만 두고 내려온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 5,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "호롱불을 불 옆에 두고 나왔다. 뒤에서 아무 소리도 없었다. 능선을 내려오는데, 뒤에서 불빛이 하나 따라왔다. 조금씩, 멀찍이. 내가 멈추면 멈췄다. 집에 닿을 때까지 그 불은 따라왔다. 문을 닫고 나서야 사라졌다."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": true,
+        "scene": "아침 · 마을회관",
+        "situation": "마을회관. 난로가 활활 탔다. 최 사장이 서류를 들고 서 있고, 마을 사람들이 벽을 따라 앉아 있었다. 내가 문을 열자 모두 고개를 돌렸다. 어떤 눈은 나를 보고, 어떤 눈은 최 사장을 봤다.\n\n최 사장이 먼저 말했다. “그 서류, 여기 두고 가시죠. 값은 제가 부르겠습니다. 마을 사람들 빚도 제가 다 갚아 드리죠.”\n\n“우리 빚은 얼만데.” 누가 물었다. 최 사장이 대답하지 않았다.\n\n점순 할매가 일어났다. “빚은 우리가 갚아. 이십 년 동안 우리끼리 갚아 왔어.” 그녀는 최 사장을 한 번도 보지 않았다. 나만 봤다.\n\n국장이 벽에 기대어 있었다. 그는 아무 말도 하지 않았다. 다만 내 가방을 봤다. 그의 눈이 무서웠다. 무서운 게 아니라, 무서울 만큼 오래 참은 눈이었다.",
+        "visual_prompt": "village hall with a roaring stove, villagers along the walls, merchant holding papers, old postmaster leaning on the wall, winter morning, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "meeting",
+          "confrontation"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "문서를 마을 사람들 앞에 펼친다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 8
+            },
+            "outcome_text": "종이가 탁자 위에서 펴졌다. 스무 해 묵은 땅 이름들이 줄줄이 나왔다. 사람들이 하나씩 다가와 자기 집 이름을 찾았다. 누가 울었다. 누가 웃었다. 최 사장은 아무도 보지 않았다. 그는 서류를 접어 주머니에 넣고, 문을 열고 나갔다. 문이 닫히자 점순 할매가 말했다. “이제 우리가 지켜야지.” 아무도 대답하지 않았다. 대답할 필요가 없었다.",
+            "flag": "village-deed"
+          },
+          {
+            "id": "14B",
+            "label": "최 사장에게 판다",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 12,
+              "luck": -5,
+              "reputation": -10
+            },
+            "outcome_text": "돈다발이 가방에 들어갔다. 무거웠다. 회관을 나서는데 점순 할매가 문 앞에 서 있었다. 그녀는 나를 보지 않았다. 내 뒤로 문이 닫혔다. 그 소리가 오래 남았다. 밤에 가방을 열어 돈을 세었다. 세다가 손을 멈췄다. 지폐 사이에 전단 한 장이 끼어 있었다. ‘서리골 개발 안내.’ 내가 돌린 그 전단이었다.",
+            "flag": "sold-deed"
+          },
+          {
+            "id": "14C",
+            "label": "문서를 국장에게 넘긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "국장이 문서를 받아 들었다. 손이 떨렸다. “이걸… 내가?” “당신이 이십 년 동안 지킨 겁니다.” 국장은 문서를 가슴에 안았다. 그러고는 마을 사람들 쪽으로 걸어갔다. 처음 보는 걸음이었다. 그는 종이를 탁자에 펴고, 제일 앞에 섰다. “내가 말할 게 있습니다.” 방이 조용해졌다.",
+            "flag": "chief-deed"
+          }
+        ],
         "echoes": [
           {
             "flag": "heard-deal",
-            "label": "교환기 너머의 명단",
-            "line": "상회 명단에 오른 집들이 장터 문 앞에 서 있다. 오늘은 그 집들이 먼저 손을 든다."
+            "label": "교환기 너머의 목소리",
+            "line": "수화기 너머 그 목소리. 전단 돌린 집을 명단에 올리라고 했다.",
+            "choice": {
+              "id": "14E",
+              "label": "최 사장 앞에서 그 통화를 그대로 읊는다",
+              "tags": [
+                "의리",
+                "정직"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              },
+              "outcome_text": "“전단 돌린 집, 전부 명단에 올려.” 내가 그 말을 하자 최 사장 얼굴이 굳었다. “당신이 그랬죠. 어제 저녁, 교환기로.” 마을 사람들이 일제히 그를 봤다. 그는 한 걸음 물러섰다. 등이 벽에 닿았다. 더 물러설 곳이 없었다."
+            }
           },
           {
             "flag": "parcel-open",
-            "label": "반송된 편지",
-            "line": "국장이 창고 문을 열어 두고 기다린다. 이십 년 만에 자기 이름으로 온 편지를 받으러."
+            "label": "호롱불",
+            "line": "호롱불 아래에서 땅문서가 나왔다. 이제 이걸 어떻게 할지가 남았다.",
+            "choice": {
+              "id": "14D",
+              "label": "호롱불을 난로 위에 올린다",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "나는 호롱불을 난로 위에 올렸다. 불이 두 배로 커졌다. “이 불은 이십 년 동안 능선에서 켜져 있었습니다. 우리가 외면한 동안.” 방이 조용해졌다. 누가 일어나 불을 들여다봤다. 노인이었다. “저 불… 우리 집 아버지가 켜던 불이야.”"
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "낮 · 마지막 배달",
+        "situation": "마지막 날. 눈이 그쳤다. 하늘이 이상하게 파랬다. 마을 지붕마다 눈이 얹혀 있어서, 멀리서 보면 마을이 하얀 이불을 덮고 자는 것 같았다.\n\n가방에는 편지 세 통. 윤덕수 옆에 서 있었다. 제복은 없었다. 낡은 누비옷. 그래도 걸음은 아직 집배원이었다. 그가 능선을 넘을 때마다 뒤를 돌아 나를 봤다. 내가 따라오는지.\n\n윤덕수가 내 가방에서 편지 한 통을 꺼내 손으로 만지작거렸다. 종이 냄새를 맡았다. 그가 오래 하지 못한 동작이었다.\n\n“이름은 외웠어?”\n\n“네.”\n\n“그럼 됐어.” 그가 웃었다. 눈이 하얗지만, 웃는 건 보였다. “주소는 잊어도 돼. 이름만 기억해.”\n\n눈이 녹아 발밑에서 물소리가 났다. 봄이 오고 있었다. 이 마을에서 처음 맞는 봄 같았다.",
+        "visual_prompt": "clear winter afternoon on a mountain ridge, old postman and young postman walking with a bicycle, village below, long shadows, muted ink and paper palette, flat vector illustration, limited palette, subtle grain",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "ridge",
+          "afternoon"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "세 통을 다 돌리고 마을에 이름을 남긴다",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "해가 지기 전에 다 돌았다. 마지막 집 문 앞에서 윤덕수가 자전거를 세웠다. “여기, 내가 스무 해 전에 마지막으로 편지 넣던 집이야.” 그는 우편함을 열었다. 안에 편지가 한 통 있었다. 그가 보냈던, 반송되지 않은 유일한 편지. 나는 그것을 읽지 않았다. 대신 주소를 보았다. 우편번호 대신 사람 이름이 적혀 있었다."
+          },
+          {
+            "id": "15B",
+            "label": "자전거를 윤덕수에게 넘긴다",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "“이제 당신이 타세요.” 그는 오래 자전거를 보았다. 그리고 안장을 손바닥으로 닦았다. “…무거워.” “무거워야 편지가 안 구겨집니다.” 그가 웃었다. 이번엔 눈이 아니라 입으로. 그는 자전거를 끌고 언덕을 올랐다. 넘어질 듯 넘어지지 않는 걸음이었다. 내가 그 뒤를 따랐다.",
+            "flag": "passed-bike"
+          },
+          {
+            "id": "15C",
+            "label": "능선에서 호롱불을 켠다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "해가 지자 능선에 불이 켜졌다. 하나, 둘, 셋. 마을의 창문마다 불이 따라 켜졌다. 누가 시작했는지 모른다. 스무 해 동안 매년 겨울, 이 마을은 불 하나를 기다렸다. 이제는 다 같이 켠다. 멀리서 윤덕수가 자전거를 세웠다. 불빛 속에 서서, 오래 마을을 봤다.",
+            "flag": "lit-lantern"
           }
         ]
       }
@@ -1030,7 +1395,7 @@
     "endings": {
       "legendary": {
         "title": "산을 넘는 이름",
-        "description": "눈이 와도 편지는 끊기지 않았다. 사람들은 그를 우체국이 아니라 산길의 일부라고 불렀다.",
+        "description": "눈이 와도 편지는 끊기지 않았다. 사람들은 그를 우체국이 아니라 산길의 일부라고 불렀다. 이듬해 봄, 국장은 은퇴하고 그 자리를 그에게 넘겼다. 서리골 우체국은 지금도 하루 두 번 산을 넘는다.",
         "condition": {
           "min_stats": {
             "reputation": 61,
@@ -1040,7 +1405,7 @@
       },
       "normal": {
         "title": "하루 두 번의 자전거",
-        "description": "대단한 일은 없었다. 다만 열흘 동안 한 통의 편지도 잃지 않았다.",
+        "description": "대단한 일은 없었다. 다만 그 겨울 동안 한 통의 편지도 잃지 않았다. 이십 년 만에 처음으로, 반송함이 비었다.",
         "condition": {
           "min_stats": {
             "reputation": 42
@@ -1049,7 +1414,7 @@
       },
       "bad": {
         "title": "멈춘 바퀴",
-        "description": "가방은 창고에 남았다. 다음 배달은 다른 사람의 자전거가 맡았다.",
+        "description": "가방은 창고에 남았다. 다음 배달은 다른 사람의 자전거가 맡았다. 능선의 불은 그해 겨울에도 켜졌다. 아무도 그 불이 누구의 것인지 묻지 않았다.",
         "condition": {}
       }
     }

@@ -2,34 +2,34 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-07T12:39:08.824Z",
+  "updated_at": "2026-12-07T13:51:11.203Z",
   "count": 11,
   "latest": "2026-12-07",
   "games": [
     {
       "date": "2026-12-07",
       "game_id": "2026-12-07",
-      "era_title": "1966, Postman of a Mountain Post Office",
-      "era_hook": "One bicycle, one ridge, and a parcel with no address on it.",
-      "era_intro": "In 1966 a small post office sits at the foot of the mountain. Twice a day a bicycle crosses the ridge, and you learn people's names before you learn their house numbers. In the village where number plates have only just gone up, plenty of doors still trust a name more than a digit. This morning the storeroom is stacked with letters, and one parcel in your bag has no address at all. You are the postman here. A step is a delivery, and a name is a direction. Ten turns, ten things to do with your hands, ten names to remember.",
+      "era_title": "1966: The Postman in the Snow",
+      "era_hook": "One parcel with no address. One name twenty years gone.",
+      "era_intro": "December 1966, deep in the mountains of Gangwon. The bus comes once a day, and not at all when it snows.\n\nI am the new postman at this village post office. There was no one before me. The job had stood empty three years, and no one had applied.\n\nOn my first day, Postmaster Bae said: “Here a name travels faster than an address. Get one name wrong and it's you who freezes on the mountain.”\n\nThe storeroom is stacked with returned letters. Twenty years of them, all to the same man. Yun Deoksu — the postman who disappeared from this village.\n\nAnd this morning a parcel arrived with no address and no stamp. One name on the cloth. Yun Deoksu.\n\nIt is snowing. I still don't know where to take that name.",
       "visual_era": "modern_korea",
       "keywords": [
         "1966 postman",
         "mountain post office",
-        "parcel without address",
+        "parcel with no address",
         "era possession",
-        "10-turn life sim"
+        "story game"
       ],
-      "page_title": "1966 Postman, Ten Roads Over the Ridge",
-      "meta_description": "Play the postman of a mountain post office in 1966. Ten choices, one parcel with no address, and a village that still trusts a name over a number.",
+      "page_title": "1966: The Postman in the Snow",
+      "meta_description": "A mountain post office, 1966. A new postman, a parcel with no address, and a name that vanished twenty years ago. Fifteen scenes, one village.",
       "trending_keywords_used": [
-        "배달 지연",
-        "주소 없는 집",
-        "분실 신고"
+        "주소 없는 소포",
+        "눈보라",
+        "이십 년 전 실종"
       ],
       "ending_titles": {
-        "legendary": "A Name That Crosses the Ridge",
-        "normal": "Twice a Day on a Bicycle",
+        "legendary": "A Name Over the Mountain",
+        "normal": "Twice a Day, the Bicycle",
         "bad": "The Wheels Stopped"
       },
       "secret_title": "The Last House",
