@@ -166,6 +166,7 @@ export const ITEM_PACKS = {
     { id: 'mk-pen', name: '만년필', kind: '소지품', tags: ['과감'], roll: 3, desc: '서명 한 번으로 판이 바뀌기도 한다.' },
     { id: 'mk-vest', name: '형광 조끼', kind: '소지품', tags: ['안전'], guard: { health: 1 }, desc: '밤길에 나를 먼저 보이게 하는 색.' },
     { id: 'mk-card', name: '사장님 명함', kind: '인연', tags: ['순응'], roll: 1, final: { wealth: 3 }, desc: '한 번 전화해 보라는 말이 붙어 있다.' },
+    { id: 'mk-lantern', name: '호롱불', kind: '소지품', tags: ['의리'], roll: 2, guard: { health: 1 }, desc: '이십 년 묵은 등잔. 아직 기름이 남아 있다.' },
   ],
   contemporary: [
     { id: 'ct-receipt', name: '영수증 철', kind: '소지품', tags: ['정직'], roll: 2, final: { reputation: 3 }, desc: '쓴 돈과 받은 돈이 순서대로 꽂혀 있다.' },
@@ -315,20 +316,22 @@ export function successChance(choice, { stats = {}, traits = [], items = [] } = 
   if (!check) return null;
 
   const parts = [];
+  // label 은 화면·도구가 그대로 쓰는 한국어 원문이다. kind/id 를 함께 실어
+  // 영어 화면이 특성·소지품 이름을 i18n 으로 바꿔 쓸 수 있게 한다(v10).
   const luckBonus = Math.round(((stats.luck ?? 50) - 50) * 0.4);
-  if (luckBonus) parts.push({ label: '운', value: luckBonus });
+  if (luckBonus) parts.push({ label: '운', value: luckBonus, kind: 'stat', id: 'luck' });
   if (check.stat !== 'luck') {
     const statBonus = Math.round(((stats[check.stat] ?? 50) - 50) * 0.3);
-    if (statBonus) parts.push({ label: STAT_LABEL[check.stat], value: statBonus });
+    if (statBonus) parts.push({ label: STAT_LABEL[check.stat], value: statBonus, kind: 'stat', id: check.stat });
   }
   for (const t of traits) {
-    if (t.roll) parts.push({ label: t.name, value: t.roll });
+    if (t.roll) parts.push({ label: t.name, value: t.roll, kind: 'trait', id: t.id });
   }
   for (const it of items) {
     const match = (it.tags || []).some((tag) => (choice.tags || []).includes(tag));
     if (!match) continue;
     const value = (it.roll || 0) + 3;
-    if (value) parts.push({ label: it.name, value, match: true });
+    if (value) parts.push({ label: it.name, value, kind: 'item', id: it.id, match: true });
   }
 
   const bonus = parts.reduce((n, x) => n + x.value, 0);

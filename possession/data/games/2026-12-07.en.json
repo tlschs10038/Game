@@ -3,38 +3,38 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-07",
     "date": "2026-12-07",
-    "generated_at": "2026-12-07T00:00:00+09:00",
-    "generator": "factory-v1",
+    "generated_at": "2026-12-07T17:31:15+09:00",
+    "generator": "manual-translation-v10",
     "source": "archive-backfill",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "1966 postman, ten turns over the mountain",
-    "meta_description": "Become a postman in a 1966 mountain village. Ten choices between a nameless parcel and a snowstorm.",
+    "page_title": "1966 Postman, Ten Roads Over the Ridge",
+    "meta_description": "Play the postman of a mountain post office in 1966. Ten choices, one parcel with no address, and a village that still trusts a name over a number.",
     "keywords": [
       "1966 postman",
       "mountain post office",
       "parcel without address",
-      "life simulation",
-      "interactive story"
+      "era possession",
+      "10-turn life sim"
     ],
-    "og_title": "1966, the post office of a mountain village",
-    "og_description": "One bicycle wheel over the mountain, ten choices. Today there is a parcel with no address.",
+    "og_title": "1966, the Postman of a Mountain Village",
+    "og_description": "One bicycle wheel over the ridge, ten choices. Today there is a parcel with no address.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-07"
   },
   "sns_promo_post": {
-    "text": "One bicycle wheel over the mountain, ten choices. Today there is a parcel with no address. #AnUnlivedToday #postman #10turnlife",
+    "text": "The postman of a mountain post office, 1966. A parcel with no address and a blizzard, ten choices. Whose name will you remember today? #AnUnlivedToday #Postman #10TurnLife",
     "hashtags": [
       "#AnUnlivedToday",
-      "#postman",
-      "#10turnlife"
+      "#Postman",
+      "#10TurnLife"
     ]
   },
   "game_data": {
-    "era_title": "1966, the postman of a mountain village",
-    "era_hook": "One bicycle wheel over the ridge. Today there is a parcel with no address.",
-    "era_intro": "1966, a small post office below the mountain. Twice a day a bicycle crosses the ridge, and you learn people's names before their street numbers. In a village that has only just begun to use house numbers, many doors still trust names over digits. This morning the storeroom is full of letters, and one parcel in your bag has no address at all. You are the postman of this village. A step is a delivery, and a name is an address.",
+    "era_title": "1966, Postman of a Mountain Post Office",
+    "era_hook": "One bicycle, one ridge, and a parcel with no address on it.",
+    "era_intro": "In 1966 a small post office sits at the foot of the mountain. Twice a day a bicycle crosses the ridge, and you learn people's names before you learn their house numbers. In the village where number plates have only just gone up, plenty of doors still trust a name more than a digit. This morning the storeroom is stacked with letters, and one parcel in your bag has no address at all. You are the postman here. A step is a delivery, and a name is a direction. Ten turns, ten things to do with your hands, ten names to remember.",
     "era_visual_style": "muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
     "visual_era": "modern_korea",
     "trending_keywords_used": [
@@ -48,12 +48,12 @@
       "luck": 50,
       "reputation": 44
     },
-    "game_over_reason": "The wheel stopped. The leftover letters spent the winter in the storeroom.",
+    "game_over_reason": "The wheels stopped. The letters left behind wintered in the storeroom.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "Letters for the day are stacked in the post office storeroom. The village above the ridge is a two-hour round trip, and there is only one bicycle that still works.",
+        "situation": "“Twice up the ridge is too much,” the postmaster says, rolling the bicycle wheel with his foot. The storeroom is stacked with today's letters. “Sort them first. Get it wrong and I'm the one walking.”",
         "visual_prompt": "small rural post office in winter morning, canvas mail bag, one bicycle leaning on the wall, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "era",
         "visual_tags": [
@@ -64,7 +64,7 @@
         "choices": [
           {
             "id": "1A",
-            "label": "Take the far mountain road first",
+            "label": "Take the far ridge road first",
             "tags": [
               "책임"
             ],
@@ -74,11 +74,11 @@
               "luck": 2,
               "reputation": 1
             },
-            "outcome_text": "You crossed two ridges. Not one envelope was creased."
+            "outcome_text": "You crossed the ridge twice. Not one envelope was creased."
           },
           {
             "id": "1B",
-            "label": "Finish the village lanes first",
+            "label": "Clear the village lanes first",
             "tags": [
               "계산"
             ],
@@ -88,14 +88,73 @@
               "luck": -1,
               "reputation": -2
             },
-            "outcome_text": "The sun was already leaning when you finished the village. The ridge can wait for tomorrow."
+            "outcome_text": "By the time the village was done the sun had tilted. The ridge can wait for tomorrow."
           }
-        ]
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Put the three letters in the right slots.",
+          "hint": "Read the name and the village on each envelope. No address goes to hold.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "ridge",
+                "label": "Up the ridge",
+                "icon": "⛰"
+              },
+              {
+                "id": "village",
+                "label": "In the village",
+                "icon": "🏘"
+              },
+              {
+                "id": "hold",
+                "label": "Hold",
+                "icon": "📦"
+              }
+            ],
+            "cards": [
+              {
+                "id": "m1",
+                "label": "Mr. Kim's house",
+                "note": "Ridge Row 3",
+                "bin": "ridge"
+              },
+              {
+                "id": "m2",
+                "label": "Grandmother Jeomsun",
+                "note": "Well Lane",
+                "bin": "village"
+              },
+              {
+                "id": "m3",
+                "label": "Yun Deoksu",
+                "note": "no address",
+                "bin": "hold"
+              }
+            ]
+          },
+          "win": {
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "text": "Three letters, three right slots. The postmaster nodded once."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2,
+              "reputation": -1
+            },
+            "text": "One letter went into the wrong slot. The postmaster clicked his tongue."
+          }
+        }
       },
       {
         "turn": 2,
         "is_issue_event": false,
-        "situation": "The printing-shop owner offers money if you slip his new leaflets into the letterboxes along with the mail.",
+        "situation": "Park at the print shop holds out a bundle of leaflets. “Slip them in with the post. Five jeon a sheet.” The postmaster turns a page as if he heard nothing. The registered-mail notice still has no seal on it.",
         "visual_prompt": "printing shop counter, stacks of leaflets, oil lamp, winter afternoon, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -106,7 +165,7 @@
         "choices": [
           {
             "id": "2A",
-            "label": "Carry the leaflets and take the money",
+            "label": "Slip the leaflets in and take the money",
             "tags": [
               "계산"
             ],
@@ -116,12 +175,12 @@
               "luck": -2,
               "reputation": -3
             },
-            "outcome_text": "Your bag grew heavier. The leaflets caught the eye before the letters did.",
+            "outcome_text": "The bag got heavier. The leaflets caught the eye before the letters did.",
             "flag": "leaflet-deal"
           },
           {
             "id": "2B",
-            "label": "Carry letters only",
+            "label": "Letters only",
             "tags": [
               "정직"
             ],
@@ -131,16 +190,61 @@
               "luck": 2,
               "reputation": 3
             },
-            "outcome_text": "The bag was light. The printing bill next month came out of your own pocket.",
+            "outcome_text": "The bag stayed light. The print bill next month was mine to pay.",
+            "flag": "clean-bag"
+          },
+          {
+            "id": "2C",
+            "label": "Read the contract's flaw and name it out loud: no unsolicited leaflets",
+            "tags": [
+              "계산",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": 3,
+              "reputation": 6
+            },
+            "outcome_text": "Park laughed, then stopped. One line and the five jeon a sheet were gone.",
+            "requires": {
+              "traits_any": [
+                "merchant-nose",
+                "cold-reader"
+              ]
+            },
             "flag": "clean-bag"
           }
         ],
-        "visual_group": "deal"
+        "visual_group": "deal",
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Press the seal in the right spot with the right weight.",
+          "hint": "Drag the seal into place, then hold to press.",
+          "data": {
+            "x": 0.62,
+            "y": 0.48,
+            "pressLabel": "Hold to press"
+          },
+          "win": {
+            "stat_change": {
+              "reputation": 2,
+              "wealth": 1
+            },
+            "text": "The seal came out clean. Park shrugged as if he had expected it."
+          },
+          "lose": {
+            "stat_change": {
+              "reputation": -2
+            },
+            "text": "The seal smeared. The notice turned into a red blot."
+          }
+        }
       },
       {
         "turn": 3,
         "is_issue_event": false,
-        "situation": "Halfway up the mountain path the smell of the soil changes. Last night's rain may have loosened the slope.",
+        "situation": "Letters on the left of the bag, the parcel on the right. The bicycle leans and corrects itself. “Balance it first,” the postmaster says, kicking the scale. That is when the smell of the soil on the ridge changed.",
         "visual_prompt": "mountain path with cracked soil, wet slope, lone postman with mail bag, grey sky, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -151,7 +255,7 @@
         "choices": [
           {
             "id": "3A",
-            "label": "Walk on through the rain",
+            "label": "Push on through the rain",
             "tags": [
               "책임"
             ],
@@ -161,7 +265,7 @@
               "luck": -2,
               "reputation": 3
             },
-            "outcome_text": "You crawled over the broken path. The letters were soaked; the talk about you was good."
+            "outcome_text": "I crawled over the broken road. The letters were soaked; the talk about me was good."
           },
           {
             "id": "3B",
@@ -175,7 +279,7 @@
               "luck": 3,
               "reputation": -4
             },
-            "outcome_text": "It was safe. But one waiting house received its news a day late."
+            "outcome_text": "Safe. A day late, the word that was being waited for arrived."
           },
           {
             "id": "3C",
@@ -184,25 +288,55 @@
               "계산"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 1,
+              "health": 2,
+              "wealth": 4,
               "luck": 6,
-              "reputation": 2
+              "reputation": 4
             },
-            "outcome_text": "You turned off one bend early. The slope gave way behind you.",
+            "outcome_text": "I turned one bend early. The road gave way behind me.",
             "requires": {
               "traits_any": [
+                "street-smart",
                 "sharp-eye"
               ]
             }
           }
         ],
-        "visual_group": "crisis"
+        "visual_group": "crisis",
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Set the weights to balance the load.",
+          "hint": "Tap weights onto the right pan. Level the beam, then check it.",
+          "data": {
+            "left": 7,
+            "weights": [
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6
+          },
+          "win": {
+            "stat_change": {
+              "health": 3,
+              "luck": 2
+            },
+            "text": "The bag sat square. For the first time the bicycle went straight."
+          },
+          "lose": {
+            "stat_change": {
+              "health": -3
+            },
+            "text": "The load pulled the wheel out from under me."
+          }
+        }
       },
       {
         "turn": 4,
         "is_issue_event": true,
-        "situation": "New house numbers have gone up in the village. From now on you are supposed to find homes by digits, not names.",
+        "situation": "New house numbers have gone up in the village. The register is half buried under dust and ink. “You trust the numbers?” the postmaster asks. “No. I trust the names.”",
         "visual_prompt": "village lane with fresh number plates on gates, postman checking a notebook, winter light, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -213,7 +347,7 @@
         "choices": [
           {
             "id": "4A",
-            "label": "Follow the numbers only",
+            "label": "Go by the numbers alone",
             "tags": [
               "순응"
             ],
@@ -223,11 +357,11 @@
               "luck": -2,
               "reputation": 1
             },
-            "outcome_text": "The numbers were exact. Two houses that had not changed their nameplates were simply passed by."
+            "outcome_text": "The numbers were exact. Two houses that had not changed their plates went past me."
           },
           {
             "id": "4B",
-            "label": "Write names beside the numbers",
+            "label": "Memorise the names and write them beside the numbers",
             "tags": [
               "정직"
             ],
@@ -237,15 +371,58 @@
               "luck": 3,
               "reputation": 4
             },
-            "outcome_text": "The notebook grew thicker. Not one house was missed."
+            "outcome_text": "The notebook got thicker. Not one house was missed."
+          },
+          {
+            "id": "4C",
+            "label": "Learn the whole register by memory",
+            "tags": [
+              "정직",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "Fifty-three names lined up in my head. I left the register in the storeroom.",
+            "requires": {
+              "traits_any": [
+                "ledger-memory"
+              ]
+            }
           }
         ],
-        "visual_group": "crowd"
+        "visual_group": "crowd",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the register until the number shows.",
+          "hint": "Rub the covered part with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "Yun Deoksu — new number 017",
+            "cover": "mud"
+          },
+          "win": {
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-017",
+            "text": "The dust came away and there it was. 017. That house still has not changed its nameplate."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "The register tore. Only half the number was left."
+          }
+        }
       },
       {
         "turn": 5,
         "is_issue_event": false,
-        "situation": "Your ankle is swollen. One day resting at the soup house means one more day of letters piling up.",
+        "situation": "The floor heat at the soup house has gone out. The woman who runs it holds out a wet match. “The wind keeps taking it. Just once, please.” I crossed the threshold on a swollen ankle.",
         "visual_prompt": "small soup restaurant, steam, bandaged ankle, winter morning window, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -256,7 +433,7 @@
         "choices": [
           {
             "id": "5A",
-            "label": "Rest for a day",
+            "label": "Take the day off",
             "tags": [
               "안전"
             ],
@@ -266,11 +443,11 @@
               "luck": 0,
               "reputation": -3
             },
-            "outcome_text": "You slept deeply. The next day the bag was twice as heavy."
+            "outcome_text": "I slept. The next day the bag was twice as heavy."
           },
           {
             "id": "5B",
-            "label": "Eat the soup and go out again",
+            "label": "Eat and go back out",
             "tags": [
               "과감"
             ],
@@ -280,15 +457,36 @@
               "luck": 1,
               "reputation": 2
             },
-            "outcome_text": "You left before finishing the broth. Your ankle hurt, but the promise held."
+            "outcome_text": "I left before finishing the broth. The ankle hurt; the promise held."
           }
         ],
-        "visual_group": "rest"
+        "visual_group": "rest",
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Hold the flame against the wind.",
+          "hint": "Keep the match pressed. Gusts will drag the heat down.",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "stat_change": {
+              "health": 4
+            },
+            "text": "The fire caught. The broth began to move and the ankle let go a little."
+          },
+          "lose": {
+            "stat_change": {
+              "health": -2
+            },
+            "text": "Every match was soaked. She laughed and set down cold soup."
+          }
+        }
       },
       {
         "turn": 6,
         "is_issue_event": true,
-        "situation": "A bus bound for the city offers to carry the mail bundle for you. The fare is half a month's wages.",
+        "situation": "A single-log bridge under snow, and water that has not frozen below it. “The bus will carry it. Half a month's pay.” The postmaster's voice comes from behind me. My foot is already on the bridge.",
         "visual_prompt": "bus stop on a mountain road, mail bundle handed through a window, cold morning, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -299,7 +497,7 @@
         "choices": [
           {
             "id": "6A",
-            "label": "Pay and hand it over",
+            "label": "Pay the bus to take it",
             "tags": [
               "계산"
             ],
@@ -309,11 +507,11 @@
               "luck": 2,
               "reputation": 1
             },
-            "outcome_text": "The letters arrived quickly. Your own bag stayed empty for a long time."
+            "outcome_text": "The letters arrived early. My bag stayed empty for a long time."
           },
           {
             "id": "6B",
-            "label": "Carry all of it yourself",
+            "label": "Carry every letter myself",
             "tags": [
               "책임"
             ],
@@ -323,22 +521,22 @@
               "luck": -1,
               "reputation": 4
             },
-            "outcome_text": "Your knees shook. Still, every envelope carried the mark of your hands."
+            "outcome_text": "My knees shook. Every envelope carried the print of my hands."
           },
           {
             "id": "6C",
-            "label": "Leave them one by one with regulars in your notebook",
+            "label": "Leave them with the regulars in my notebook",
             "tags": [
               "계산",
               "의리"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": 3,
+              "health": 0,
+              "wealth": 6,
               "luck": 3,
-              "reputation": 4
+              "reputation": 7
             },
-            "outcome_text": "Ten households took letters for you. You promised to repay the favour on the next route.",
+            "outcome_text": "Ten houses took the post in for me. I would owe them on the next page.",
             "requires": {
               "items_all": [
                 "mk-notebook"
@@ -347,12 +545,35 @@
             "flag": "shared-mail"
           }
         ],
-        "visual_group": "deal"
+        "visual_group": "deal",
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Step before the balance goes.",
+          "hint": "Tap when the marker crosses the safe band.",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2200
+          },
+          "win": {
+            "stat_change": {
+              "health": 3,
+              "luck": 3
+            },
+            "text": "One step, another. At the end of the bridge I let out the breath I had been holding."
+          },
+          "lose": {
+            "stat_change": {
+              "health": -6
+            },
+            "text": "My foot slipped. I kept the bag. I did not keep my knee."
+          }
+        }
       },
       {
         "turn": 7,
         "is_issue_event": false,
-        "situation": "A snowstorm comes in the evening. One registered letter is still in your bag.",
+        "situation": "Snow hits the window. One registered letter sits in the locked chest in the storeroom. The key is on the postmaster's desk, with twelve others.",
         "visual_prompt": "snowstorm on a village road, single lamp, postman silhouette, deep blue evening, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -363,7 +584,7 @@
         "choices": [
           {
             "id": "7A",
-            "label": "Go tonight, storm or not",
+            "label": "Go tonight anyway",
             "tags": [
               "책임"
             ],
@@ -373,11 +594,12 @@
               "luck": -2,
               "reputation": 4
             },
-            "outcome_text": "Your hands froze at the door. The envelope was warm."
+            "outcome_text": "My hands froze at the door. The envelope was warm.",
+            "flag": "night-delivery"
           },
           {
             "id": "7B",
-            "label": "Go tomorrow morning",
+            "label": "Go in the morning",
             "tags": [
               "안전"
             ],
@@ -387,22 +609,36 @@
               "luck": 1,
               "reputation": -4
             },
-            "outcome_text": "In the morning the house was empty. The registered letter stayed in your bag three more days."
+            "outcome_text": "In the morning the house was empty. The letter stayed in my bag three more days."
           }
         ],
         "visual_group": "crisis",
-        "echoes": [
-          {
-            "flag": "clean-bag",
-            "label": "The bag you kept light",
-            "line": "The road is longer than usual. A woman at the gate says she remembers the postman who never brought advertisements, only letters, and points you toward the upper lane."
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Find the right key and open the lock.",
+          "hint": "Drag the key into the keyhole, then turn the handle.",
+          "data": {
+            "cue": "The key is on his desk, one of twelve."
+          },
+          "win": {
+            "stat_change": {
+              "luck": 2,
+              "reputation": 2
+            },
+            "text": "The lock rang softly. The registered envelope said only: To Father."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -1
+            },
+            "text": "The key turned on nothing. The chest stayed shut; the snow kept rising."
           }
-        ]
+        }
       },
       {
         "turn": 8,
         "is_issue_event": true,
-        "situation": "A merchants' association sends a proposal to take over all deliveries. Sign it and your wages go up.",
+        "situation": "Choi from the trading company lays out the papers. “Sign, and your pay doubles.” The exchange lights blink. If I follow the line, I might learn who is buying this village's list of names.",
         "visual_prompt": "village meeting room, paper contract on a table, cautious villagers, winter light, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -423,11 +659,12 @@
               "luck": -2,
               "reputation": -6
             },
-            "outcome_text": "Your wages rose. The villagers began giving their letters to someone else."
+            "outcome_text": "My pay went up. The villagers gave their letters to someone else.",
+            "flag": "signed-deal"
           },
           {
             "id": "8B",
-            "label": "Refuse and keep the village route",
+            "label": "Refuse and keep carrying the village post",
             "tags": [
               "자립"
             ],
@@ -437,15 +674,68 @@
               "luck": 3,
               "reputation": 5
             },
-            "outcome_text": "The association moved to another village. Our letters were still in my bag."
+            "outcome_text": "The company moved to the next village. Ours still came through my bag."
+          },
+          {
+            "id": "8C",
+            "label": "Take the list to the village meeting",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 7
+            },
+            "outcome_text": "The meeting room went quiet. Choi folded the papers into his pocket and left.",
+            "requires": {
+              "min_stats": {
+                "reputation": 48
+              }
+            },
+            "flag": "exposed-deal"
           }
         ],
-        "visual_group": "crowd"
+        "visual_group": "crowd",
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Press the lights in the order they come on.",
+          "hint": "Watch the order, then repeat it. (1–4)",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                2
+              ]
+            ]
+          },
+          "win": {
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "heard-deal",
+            "text": "A voice came through the receiver. ‘Every house that took a leaflet, put it on the list.’"
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "The line snagged. The operator asked, ‘Who is this?’"
+          }
+        }
       },
       {
         "turn": 9,
         "is_issue_event": false,
-        "situation": "A parcel arrives with no sender's address. Only the recipient's name is written clearly.",
+        "situation": "A parcel with no address. The name on it is Yun Deoksu. The old lock has three digits. The postmaster looks over my shoulder. “That name. I forgot it myself.”",
         "visual_prompt": "parcel wrapped in cloth on a post office counter, faded ink name, winter window, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -456,7 +746,7 @@
         "choices": [
           {
             "id": "9A",
-            "label": "Carry the name from door to door",
+            "label": "Ask at every door with the name",
             "tags": [
               "의리"
             ],
@@ -466,7 +756,7 @@
               "luck": 4,
               "reputation": 4
             },
-            "outcome_text": "You found the house after three days. They looked at you before opening the parcel."
+            "outcome_text": "Three days later I found it. The house looked at me before it looked at the parcel."
           },
           {
             "id": "9B",
@@ -480,61 +770,101 @@
               "luck": -2,
               "reputation": -2
             },
-            "outcome_text": "The parcel spent the winter in the storeroom. Nobody came looking."
+            "outcome_text": "The parcel wintered in the storeroom. Nobody came."
           },
           {
             "id": "9C",
-            "label": "Ask the village together",
+            "label": "Go by the number I read today instead of the name",
             "tags": [
+              "계산",
               "의리"
             ],
             "stat_change": {
               "health": -2,
               "wealth": 2,
               "luck": 5,
-              "reputation": 4
+              "reputation": 5
             },
-            "outcome_text": "Ten people each took one house. A name became an address in a single day.",
+            "outcome_text": "The nameplate on 017 belonged to someone else. When I knocked, an old woman cried.",
             "requires": {
               "min_stats": {
-                "reputation": 55
+                "luck": 46
               }
             }
           }
         ],
         "visual_group": "windfall",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the three-digit lock.",
+          "hint": "The house number you read in the register today is the clue.",
+          "data": {
+            "answer": "017",
+            "clue": "the house number you read in the register today"
+          },
+          "win": {
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            },
+            "item": "mk-lantern",
+            "flag": "parcel-open",
+            "text": "The lock opened. Inside were a letter returned twenty years ago, and an oil lamp that had not yet gone dry."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "The lock caught. The parcel went back into the storeroom."
+          }
+        },
         "echoes": [
           {
             "flag": "leaflet-deal",
-            "label": "The printing shop ledger",
-            "line": "The printing-shop owner still keeps a ledger of every house that took a leaflet. If this name is anywhere, it is in that book.",
+            "label": "The print shop ledger",
+            "line": "Every house that took a leaflet is written in the print shop ledger. This name might be in it too.",
             "choice": {
-              "id": "9D",
-              "label": "Ask the printing shop to open its ledger",
+              "id": "9E",
+              "label": "Open the ledger at the print shop",
               "tags": [
                 "계산",
                 "의리"
               ],
               "stat_change": {
                 "health": -2,
-                "wealth": 1,
-                "luck": 6,
-                "reputation": 4
+                "wealth": 3,
+                "luck": 5,
+                "reputation": 5
               },
-              "outcome_text": "The ledger listed every house that took a leaflet. The name was there, in the owner's own hand."
+              "outcome_text": "At the back of the ledger, in the owner's hand: Yun Deoksu. A name instead of an address."
             }
           },
           {
-            "flag": "clean-bag",
-            "label": "The habit of carrying letters only",
-            "line": "Because you never mixed advertisements into the mail, the older villagers still open the door for you before asking who sent the letter."
+            "flag": "knows-017",
+            "label": "The number from the register",
+            "line": "The number I rubbed clear this morning is still on my fingers. 017.",
+            "choice": {
+              "id": "9D",
+              "label": "Go straight to number 017",
+              "tags": [
+                "계산",
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 4,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "The plate had changed; the person had not. The woman who took the parcel knew the name before she opened it."
+            }
           }
         ]
       },
       {
         "turn": 10,
         "is_issue_event": false,
-        "situation": "The last day. From the hilltop you can see the whole village. Three letters are left in your bag.",
+        "situation": "The last day. From the top of the ridge the whole village is visible. Three letters left in the bag. The postmaster waves from below. “Did you learn the names?”",
         "visual_prompt": "hilltop overlooking a small village at sunset, bicycle and empty mail bag, long shadow, muted ink and paper palette, low winter sun, wide mountain ridges, bicycle and canvas mail bag, flat vector illustration, limited palette, subtle grain",
         "visual_category": "event",
         "visual_tags": [
@@ -545,22 +875,22 @@
         "choices": [
           {
             "id": "10A",
-            "label": "Deliver all three and park the bicycle",
+            "label": "Deliver all three, then put the bicycle away",
             "tags": [
               "의리",
               "정직"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -3,
+              "wealth": -2,
               "luck": 2,
               "reputation": 5
             },
-            "outcome_text": "All three arrived before sunset. The village called you by name."
+            "outcome_text": "All delivered before dark. The village called me by name."
           },
           {
             "id": "10B",
-            "label": "Leave them for tomorrow and clean the bicycle",
+            "label": "Leave it for tomorrow and clean the bicycle",
             "tags": [
               "안전"
             ],
@@ -571,14 +901,97 @@
               "reputation": -1
             },
             "outcome_text": "The wheels shone. The three letters went into a drawer."
+          },
+          {
+            "id": "10C",
+            "label": "Call the villagers out and share the last round",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 8
+            },
+            "outcome_text": "Ten houses each took one. The last letter arrived first.",
+            "requires": {
+              "min_stats": {
+                "reputation": 52
+              }
+            },
+            "flag": "shared-last"
           }
         ],
         "visual_group": "rest",
+        "interactive": {
+          "type": "drop_slot",
+          "prompt": "Put the three letters in the right boxes.",
+          "hint": "Match each name to a house. A wrong slot sends you back.",
+          "data": {
+            "variant": "slot",
+            "bins": [
+              {
+                "id": "kim",
+                "label": "Mr. Kim's house",
+                "icon": "🏠"
+              },
+              {
+                "id": "soon",
+                "label": "Grandmother Jeomsun's",
+                "icon": "🏠"
+              },
+              {
+                "id": "yoon",
+                "label": "Yun Deoksu's",
+                "icon": "🏚"
+              }
+            ],
+            "cards": [
+              {
+                "id": "t1",
+                "label": "Mr. Kim",
+                "note": "Ridge Row 3",
+                "bin": "kim"
+              },
+              {
+                "id": "t2",
+                "label": "Grandmother Jeomsun",
+                "note": "Well Lane",
+                "bin": "soon"
+              },
+              {
+                "id": "t3",
+                "label": "Yun Deoksu",
+                "note": "number 017",
+                "bin": "yoon"
+              }
+            ]
+          },
+          "win": {
+            "stat_change": {
+              "reputation": 3,
+              "luck": 2
+            },
+            "text": "All three delivered before dark. The names came out before the number plates."
+          },
+          "lose": {
+            "stat_change": {
+              "reputation": -1
+            },
+            "text": "One letter went into the wrong box. I will come back tomorrow."
+          }
+        },
         "echoes": [
           {
-            "flag": "shared-mail",
-            "label": "The households that took your mail",
-            "line": "The ten households that once held letters for you are standing at the market gate, each holding the last letter they promised to hand over."
+            "flag": "heard-deal",
+            "label": "The list beyond the exchange",
+            "line": "The houses on the company's list are standing at the market gate. Today they raise their hands first."
+          },
+          {
+            "flag": "parcel-open",
+            "label": "The returned letter",
+            "line": "The postmaster has left the storeroom door open, waiting to receive a letter addressed to his own name after twenty years."
           }
         ]
       }
@@ -586,10 +999,10 @@
     "secret_achievement": {
       "id": "post-last-mile",
       "title": "The Last House",
-      "hint": "Remember names and you will reach a house without an address. Show loyalty twice.",
+      "hint": "Learn the names and an address is not needed. Show loyalty twice.",
       "condition": {
         "min_stats": {
-          "reputation": 53
+          "reputation": 62
         },
         "tags_all": [
           "의리"
@@ -598,12 +1011,12 @@
       }
     },
     "hidden_ending": {
-      "title": "The Man Who Became an Address",
-      "description": "In a village with no numbers and no map, people wrote names instead of houses when they sent letters. Only one man remembered every name. Years later, the first page of the post office ledger carries his handwriting: \"This village has no need of addresses.\"",
+      "title": "The Man Whose Name Became an Address",
+      "description": "In a village with neither numbers nor a map, people addressed their letters to a name instead of a house. Only one man learned them all. Years later, in the first page of the post office ledger, his hand is still there: “This village does not need addresses.”",
       "condition": {
         "min_stats": {
-          "reputation": 55,
-          "luck": 61
+          "reputation": 65,
+          "luck": 63
         },
         "items_all": [
           "mk-notebook"
@@ -616,27 +1029,27 @@
     },
     "endings": {
       "legendary": {
-        "title": "A Name That Crosses Mountains",
-        "description": "Snow came and the letters never stopped. People called him not the post office but a part of the mountain road.",
+        "title": "A Name That Crosses the Ridge",
+        "description": "Snow came and the post never stopped. People called him part of the road rather than part of the post office.",
         "condition": {
           "min_stats": {
-            "reputation": 53,
+            "reputation": 61,
             "wealth": 23
           }
         }
       },
       "normal": {
-        "title": "Twice a Day on One Bicycle",
-        "description": "Nothing grand happened. In ten days not a single letter was lost.",
+        "title": "Twice a Day on a Bicycle",
+        "description": "Nothing grand happened. For ten days, not one letter was lost.",
         "condition": {
           "min_stats": {
-            "reputation": 38
+            "reputation": 42
           }
         }
       },
       "bad": {
-        "title": "The Wheel That Stopped",
-        "description": "The bag stayed in the storeroom. Someone else's bicycle took the next delivery.",
+        "title": "The Wheels Stopped",
+        "description": "The bag stayed in the storeroom. The next round went to someone else's bicycle.",
         "condition": {}
       }
     }

@@ -9,7 +9,7 @@ import {
   rollTraitPair, startingStats, startingItem, traitBundle,
   successChance, resolveOutcome, acquireItemFor, choiceOpen,
   finalBonuses, pickEndingKey, scoreTable, endingGrade,
-  totalItemCount, makeRng,
+  totalItemCount, makeRng, MAX_ITEMS,
 } from './destiny.js';
 import {
   codexCounts, MILESTONES, milestoneFor, nextMilestone, titleOf,
@@ -41,6 +41,7 @@ import { bgm } from './bgm.js';
 import { flagOf, echoesFor, echoChoices, echoLines } from './foreshadow.js';
 import { challengeFor, challengePassed, readCleared, markCleared } from './challenge.js';
 import { crossroadsFor, collectionTargets, conditionBits } from './crossroads.js';
+import { mountActivity, activityOf } from './interact.js';
 
 const $ = (sel) => document.querySelector(sel);
 const STAT_LABEL = {
@@ -102,6 +103,7 @@ const state = {
   fast: false,
   challenge: null,
   challengeCleared: false,
+  acts: [],
 };
 
 /* --------------------------------- PWA ---------------------------------- */
@@ -140,6 +142,8 @@ async function boot() {
   state.seed = params.get('seed');
   if (state.seed) state.rng = makeRng(state.seed);
   // ?traits=값을-아는-코,... — 테스트·재현용으로 초기 운명을 고정한다.
+  // QA: 애니메이션·참여형 인터랙션을 끄고 빠르게 도는 모드(테스트용).
+  if (params.get('qa') === 'quiet') document.body.classList.add('is-quiet');
   const forced = params.get('traits');
   if (forced) {
     const picked = forced.split(',').map((id) => traitById(id.trim())).filter(Boolean).slice(0, 2);
@@ -433,6 +437,9 @@ function startGame() {
   state.newMilestone = null;
   state.lastSynergy = null;
   state.turns = [];
+  state.acts = [];
+  state.flags = {};
+  state.echoes = [];
   state.riskArmed = { wealth: true, reputation: true };
   state.riskCount = 0;
 
@@ -634,7 +641,7 @@ function renderTurn(turn) {
     sfx.unlockChime();
     toast(t('play.echoToast'), { type: 'trophy', icon: '🦋', title: t('play.echoToastTitle') });
   }
-  state.dialog.play(beats, { auto: false, onDone: () => openChoices(ev) });
+  state.dialog.play(beats, { auto: false, onDone: () => beginTurnAction(ev) });
 
   narration.speak(ev.situation);
   sfx.page();
@@ -694,7 +701,7 @@ function openChoices(ev) {
     if (chance) {
       sawRisk = true;
       const parts = chance.parts.slice(0, 3)
-        .map((p) => `${escapeHtml(p.label)} ${signed(p.value)}%`)
+        .map((p) => `${escapeHtml(oddsLabel(p))} ${signed(p.value)}%`)
         .join(' · ');
       const odds = document.createElement('span');
       odds.className = 'choice__odds';
@@ -715,6 +722,113 @@ function openChoices(ev) {
   const first = box.querySelector('.choice:not([disabled])');
   // 데스크톱에서만 첫 선택지에 키보드 포커스(모바일은 선택 상태처럼 보이지 않게).
   if (first && window.matchMedia?.('(min-width: 768px)').matches) first.focus({ preventScroll: true });
+}
+
+/** 성공 확률 줄의 한 조각 — 영어 화면에서 특성·소지품 이름이 한국어로 남지 않게. */
+function oddsLabel(part) {
+  if (!part) return '';
+  if (part.kind === 'trait') return traitName({ id: part.id, name: part.label });
+  if (part.kind === 'item') return itemName({ id: part.id, name: part.label });
+  return translateLabel(part.label);
+}
+
+/* ------------------------- 참여형 인터랙션 (v10) ------------------------- */
+const ACT_UI = {
+  kicker: t('act.kicker'),
+  skip: t('act.skip'),
+  attempts: t('act.attempts'),
+  unsupported: t('act.unsupported'),
+  tiers: {
+    great: t('act.tier.great'), success: t('act.tier.success'), fail: t('act.tier.fail'), skip: t('act.tier.skip'),
+  },
+  kinds: {
+    mail_sort: t('act.kind.mail_sort'), drop_slot: t('act.kind.drop_slot'), key_turn: t('act.kind.key_turn'),
+    wipe_reveal: t('act.kind.wipe_reveal'), balance_timing: t('act.kind.balance_timing'),
+    cipher_dial: t('act.kind.cipher_dial'), stamp_press: t('act.kind.stamp_press'),
+    scale_balance: t('act.kind.scale_balance'), sequence_tap: t('act.kind.sequence_tap'),
+    ignite_hold: t('act.kind.ignite_hold'), unknown: t('act.kind.unknown'),
+  },
+  prompts: {}, hints: {},
+  actSelected: t('act.selected'), actRight: t('act.right'), actWrong: t('act.wrong'), actSortHint: t('act.sortHint'),
+  clueLabel: t('act.clueLabel'), tryOpen: t('act.tryOpen'), cipherWrong: t('act.cipherWrong'),
+  cipherJammed: t('act.cipherJammed'), cipherHint: t('act.cipherHint'), digitUp: t('act.digitUp'), digitDown: t('act.digitDown'),
+  tapStop: t('act.tapStop'), tapAgain: t('act.tapAgain'),
+  stampHint: t('act.stampHint'), pressHold: t('act.pressHold'), stampLabel: t('act.stampLabel'),
+  scaleHint: t('act.scaleHint'), scaleWrong: t('act.scaleWrong'), scaleOut: t('act.scaleOut'),
+  confirm: t('act.confirm'), leftLabel: t('act.leftLabel'), rightLabel: t('act.rightLabel'),
+  seqWatch: t('act.seqWatch'), seqNow: t('act.seqNow'), seqWrong: t('act.seqWrong'), seqLonger: t('act.seqLonger'),
+  fireHint: t('act.fireHint'), fireOut: t('act.fireOut'), matchLabel: t('act.matchLabel'),
+  keyHint: t('act.keyHint'), keyIn: t('act.keyIn'), keyTurn: t('act.keyTurn'), keySlow: t('act.keySlow'), keyLabel: t('act.keyLabel'),
+  wipeHint: t('act.wipeHint'), wipeLabel: t('act.wipeLabel'),
+};
+
+/** 이번 턴의 참여형 인터랙션을 띄운다. 없으면 곧바로 선택지로. */
+function beginTurnAction(ev) {
+  const act = activityOf(ev);
+  if (!act) { openChoices(ev); return; }
+  if (document.body.classList.contains('is-quiet')) { openChoices(ev); return; }
+  if (state.fast) {
+    toast(t('act.fastSkip'), { icon: '⚡' });
+    applyActivity(act, { tier: 'skip', type: act.type });
+    openChoices(ev);
+    return;
+  }
+  const host = $('#activity');
+  if (!host) { openChoices(ev); return; }
+  state.busy = true;
+  mountActivity({
+    host,
+    act,
+    ui: ACT_UI,
+    onResolve: (res) => {
+      state.busy = false;
+      applyActivity(act, res);
+      const text = res.tier === 'skip' ? '' : activityText(act, res.tier);
+      if (!text) { openChoices(ev); return; }
+      const beats = [{ tag: t('play.actTag'), kind: 'result', text }];
+      state.dialog.play(beats, { auto: true, onDone: () => openChoices(ev) });
+    },
+  });
+}
+
+function activityEffect(act, tier) {
+  if (tier === 'great') return act.great || act.win || null;
+  if (tier === 'success') return act.win || null;
+  if (tier === 'fail') return act.lose || null;
+  return act.skip || null;
+}
+function activityText(act, tier) {
+  const eff = activityEffect(act, tier);
+  return eff && typeof eff.text === 'string' ? eff.text : '';
+}
+
+/** 인터랙션 결과를 실제 수치·소지품·flag 로 반영한다. */
+function applyActivity(act, res) {
+  const eff = activityEffect(act, res.tier) || {};
+  const prev = { ...state.stats };
+  if (eff.stat_change) state.stats = applyChange(state.stats, eff.stat_change);
+  const good = res.tier === 'great' || res.tier === 'success';
+  if (good && act.win?.flag) state.flags[act.win.flag] = true;
+  if (res.tier === 'fail' && act.lose?.flag) state.flags[act.lose.flag] = true;
+  if (good && act.win?.item && state.destiny.items.length < MAX_ITEMS) {
+    const it = itemById(act.win.item);
+    if (it && !state.destiny.items.some((x) => x.id === it.id)) {
+      state.destiny.items.push({ ...it });
+      toast(t('play.itemToast', { kind: kindLabel(it.kind), name: itemName(it) }), {
+        type: 'trophy', icon: '🎒', title: t('play.itemToastTitle'),
+      });
+      sfx.gain();
+    }
+  }
+  if (res.tier !== 'skip') state.acts.push({ turn: state.turn, type: res.type || act.type, tier: res.tier });
+  state.dead = isDead(state.stats);
+  renderStats(prev);
+  renderDestinyBar();
+  paintRiskBadge();
+  const up = STAT_KEYS.some((k) => state.stats[k] > prev[k]);
+  const down = STAT_KEYS.some((k) => state.stats[k] < prev[k]);
+  if (up || down) playDeltaSound(prev, state.stats);
+  if (state.stage) state.stage.react(down && !up ? 'loss' : up && !down ? 'gain' : 'hit');
 }
 
 function renderDestinyBar() {
@@ -1544,6 +1658,9 @@ function replay({ rerollTraits }) {
   state.npc = { data: rollNpcFor(g), turn: 4 + Math.floor(state.rng() * 4), action: null, shown: false };
   state.newMilestone = null;
   state.turns = [];
+  state.acts = [];
+  state.flags = {};
+  state.echoes = [];
   state.riskArmed = { wealth: true, reputation: true };
   state.riskCount = 0;
   state.flags = {};

@@ -2,35 +2,35 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-07T03:06:21.262Z",
+  "updated_at": "2026-12-07T12:06:19.337Z",
   "count": 11,
   "latest": "2026-12-07",
   "games": [
     {
       "date": "2026-12-07",
       "game_id": "2026-12-07",
-      "era_title": "1966, the postman of a mountain village",
-      "era_hook": "One bicycle wheel over the ridge. Today there is a parcel with no address.",
-      "era_intro": "1966, a small post office below the mountain. Twice a day a bicycle crosses the ridge, and you learn people's names before their street numbers. In a village that has only just begun to use house numbers, many doors still trust names over digits. This morning the storeroom is full of letters, and one parcel in your bag has no address at all. You are the postman of this village. A step is a delivery, and a name is an address.",
+      "era_title": "1966, Postman of a Mountain Post Office",
+      "era_hook": "One bicycle, one ridge, and a parcel with no address on it.",
+      "era_intro": "In 1966 a small post office sits at the foot of the mountain. Twice a day a bicycle crosses the ridge, and you learn people's names before you learn their house numbers. In the village where number plates have only just gone up, plenty of doors still trust a name more than a digit. This morning the storeroom is stacked with letters, and one parcel in your bag has no address at all. You are the postman here. A step is a delivery, and a name is a direction. Ten turns, ten things to do with your hands, ten names to remember.",
       "visual_era": "modern_korea",
       "keywords": [
         "1966 postman",
         "mountain post office",
         "parcel without address",
-        "life simulation",
-        "interactive story"
+        "era possession",
+        "10-turn life sim"
       ],
-      "page_title": "1966 postman, ten turns over the mountain",
-      "meta_description": "Become a postman in a 1966 mountain village. Ten choices between a nameless parcel and a snowstorm.",
+      "page_title": "1966 Postman, Ten Roads Over the Ridge",
+      "meta_description": "Play the postman of a mountain post office in 1966. Ten choices, one parcel with no address, and a village that still trusts a name over a number.",
       "trending_keywords_used": [
         "배달 지연",
         "주소 없는 집",
         "분실 신고"
       ],
       "ending_titles": {
-        "legendary": "A Name That Crosses Mountains",
-        "normal": "Twice a Day on One Bicycle",
-        "bad": "The Wheel That Stopped"
+        "legendary": "A Name That Crosses the Ridge",
+        "normal": "Twice a Day on a Bicycle",
+        "bad": "The Wheels Stopped"
       },
       "secret_title": "The Last House",
       "source": "archive-backfill",

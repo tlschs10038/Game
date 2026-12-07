@@ -142,9 +142,10 @@ export class Stage {
     this._bind();
     this.resize();
     this.running = true;
+    this.quiet = document.body.classList.contains('is-quiet');
     this.last = performance.now();
     this.loop = this.loop.bind(this);
-    this.raf = requestAnimationFrame(this.loop);
+    if (!this.quiet) this.raf = requestAnimationFrame(this.loop);
   }
 
   /**
@@ -260,6 +261,7 @@ export class Stage {
 
   startLoop() {
     if (this.raf) return;
+    if (document.body.classList.contains('is-quiet')) return;
     this.last = performance.now();
     this.raf = requestAnimationFrame(this.loop);
   }
