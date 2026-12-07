@@ -55,10 +55,11 @@
 
 <meta name="google-adsense-account" content="ca-pub-3579535751257390">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="assets/css/style.css?v=8">
-<link rel="stylesheet" href="assets/css/stage.css?v=8">
+<link rel="stylesheet" href="assets/css/style.css?v=9">
+<link rel="stylesheet" href="assets/css/stage.css?v=9">
+<link rel="stylesheet" href="assets/css/v9.css?v=9">
 </head>
-<body>
+<body class="is-title">
 <a class="skip" href="#main">본문으로</a>
 
 <header class="site-head">
@@ -69,111 +70,148 @@
       <a href="guide.html">공략</a>
       <a href="about.html">소개</a>
       <a class="lang" href="en/" hreflang="en" lang="en" title="English edition">EN</a>
-      <div class="nav__audio">
-      <button class="sound" id="btn-bgm" type="button" aria-pressed="true" aria-label="배경 음악 켜기/끄기">음악 켜짐</button>
-      <button class="sound" id="btn-narr" type="button" aria-pressed="false" aria-label="한국어 나레이션 켜기/끄기">나레이션 꺼짐</button>
-      <button class="sound" id="btn-sound" type="button" aria-pressed="true" aria-label="효과음 켜기/끄기">소리 켜짐</button></div>
     </nav>
   </div>
 </header>
 
-<div class="wrap">
-  <div class="ad ad-slot--top" data-ad-slot="top" aria-hidden="true"></div>
-</div>
-
 <main id="main" class="wrap">
 
-  <!-- 시작 화면 -->
-  <section id="screen-start" class="screen" aria-labelledby="era-title" hidden>
-    <figure class="hero">
-      <img id="hero-img" alt="" width="1200" height="675" decoding="async">
-      <span class="hero__date"><span id="date-label">오늘</span></span>
-    </figure>
-
-    <p class="eyebrow" id="start-kicker">오늘의 시대</p>
-    <h1 class="era__title" id="era-title">불러오는 중</h1>
-    <p class="hook hook--lead" id="era-hook"></p>
-
-    <div class="start-stats" id="start-stats"></div>
-
-    <details class="intro-more" id="intro-more">
-      <summary>이 시대 배경 읽기 <span class="intro-more__hint">30초</span></summary>
-      <p class="intro" id="era-intro"></p>
-    </details>
-
-    <p class="charm" id="arcade-note" hidden></p>
-    <p class="heirloom-note" id="heirloom-note" hidden></p>
-    <p class="streak-note" id="streak-note" hidden></p>
-
-    <!-- 오늘의 챌린지 -->
-    <div class="challenge-chip" id="challenge-chip" hidden></div>
-
-    <!-- 한 번 엔딩을 본 뒤 열리는 쾌속 재생 -->
-    <div class="fast-row" id="fast-row" hidden>
-      <button class="fast-btn" id="btn-fast" type="button" aria-pressed="false">⚡ 쾌속 재생</button>
-      <span class="tiny" id="fast-hint"></span>
+<!-- 시작 화면 = 게임 타이틀 스크린 -->
+  <section id="screen-start" class="screen title" aria-labelledby="era-title" hidden>
+    <div class="title__poster" aria-hidden="true">
+      <picture>
+        <source media="(min-width: 768px)" id="hero-wide" srcset="">
+        <img id="hero-img" alt="" width="900" height="1125" decoding="async">
+      </picture>
     </div>
-    <p class="en-note" id="en-note" hidden></p>
+    <div class="title__wash" aria-hidden="true"></div>
+    <div class="title__grain" aria-hidden="true"></div>
 
-    <!-- 배경 음악 볼륨 -->
-    <div class="bgmbar">
-      <span class="bgmbar__label" id="bgm-vol-label">배경 음악 볼륨 55</span>
-      <input type="range" id="bgm-vol" min="0" max="100" step="5" value="55" aria-label="배경 음악 볼륨">
+    <div class="title__frame">
+      <header class="title__bar">
+        <a class="brand" href="./" aria-label="살아본 적 없는 오늘">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span class="brand__name">살아본 적 없는 오늘</span>
+        </a>
+        <nav class="title__nav" aria-label="주요 메뉴">
+          <a href="archive.html">지난 인생</a>
+          <a href="guide.html">공략</a>
+          <a href="about.html">소개</a>
+        </nav>
+        <div class="title__tools">
+          <button class="tool" id="btn-codex" type="button">도감 <b id="codex-badge">0%</b></button>
+          <button class="tool tool--icon" type="button" data-open-settings aria-label="설정" aria-haspopup="dialog" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3.1"/><path d="M12 3.2v2.1M12 18.7v2.1M4.8 7.9l1.8 1.05M17.4 15.05l1.8 1.05M4.8 16.1l1.8-1.05M17.4 8.95l1.8-1.05"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="title__main">
+        <p class="title__kicker"><span id="start-kicker">오늘의 시대</span><i aria-hidden="true"></i><span id="date-label">오늘</span></p>
+        <p class="title__logo">살아본 적 없는 오늘</p>
+        <p class="title__latin" aria-hidden="true">AN UNLIVED TODAY</p>
+        <h1 class="title__era" id="era-title">불러오는 중</h1>
+        <p class="title__hook" id="era-hook"></p>
+        <div class="title__stats start-stats" id="start-stats"></div>
+      </div>
+
+      <div class="title__dock">
+        <p class="bonus-line" id="heirloom-note" hidden></p>
+        <p class="bonus-line" id="streak-note" hidden></p>
+        <p class="bonus-line" id="arcade-note" hidden></p>
+        <p class="challenge-chip" id="challenge-chip" hidden></p>
+
+        <div class="fate">
+          <div class="fate__head">
+            <span class="fate__label" id="destiny-title">초기 운명</span>
+            <span class="fate__note" id="reroll-note"></span>
+            <button class="fate__reroll" id="btn-reroll" type="button" aria-label="운명 다시 뽑기">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 11a8 8 0 1 0-2.3 6"/><path d="M20 5v6h-6"/></svg>
+              <span>다시 뽑기</span>
+            </button>
+          </div>
+          <div class="traits" id="start-traits"></div>
+        </div>
+
+        <button class="cta" id="btn-start" type="button">
+          <span class="cta__label">오늘의 삶 시작하기</span>
+          <svg class="cta__arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg>
+        </button>
+
+        <div class="title__foot">
+          <div class="modes" role="group" aria-label="모드 선택">
+            <button class="modes__btn is-on" id="btn-mode-normal" type="button" aria-pressed="true">일반</button>
+            <button class="modes__btn" id="btn-mode-wild" type="button" aria-pressed="false">야생</button>
+          </div>
+          <p class="title__fine">10턴 · 2분 · 로그인 없음</p>
+          <button class="title__more" type="button" data-open-sheet>이 시대 이야기</button>
+        </div>
+      </div>
     </div>
 
-    <p class="trait-line" id="trait-line"></p>
+    <!-- 이 시대 이야기 시트 -->
+    <div class="sheet" id="era-sheet" hidden>
+      <div class="sheet__scrim" data-close-sheet></div>
+      <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="era-sheet-title">
+        <div class="sheet__head">
+          <p class="sheet__kicker">이 시대 이야기</p>
+          <button class="sheet__close" type="button" data-close-sheet aria-label="닫기">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <h2 class="sheet__title" id="era-sheet-title">오늘의 시대</h2>
 
-    <!-- 일반 / 야생 모드 -->
-    <div class="modes" role="group" aria-label="모드 선택">
-      <button class="modes__btn is-on" id="btn-mode-normal" type="button" aria-pressed="true">일반</button>
-      <button class="modes__btn" id="btn-mode-wild" type="button" aria-pressed="false">야생 <i>리스크↑ · 희귀↑</i></button>
+        <details class="intro-more" id="intro-more">
+          <summary>이 시대 배경 읽기 <span class="intro-more__hint">30초</span></summary>
+          <p class="intro" id="era-intro"></p>
+        </details>
+
+        <div class="codexprog" id="codex-progress" aria-label="운명 도감 수집률">
+          <div class="codexprog__head">
+            <span class="codexprog__title" id="codex-title-badge" hidden></span>
+            <span class="codexprog__label">운명 도감</span>
+            <span class="codexprog__pct" id="codex-pct">0%</span>
+          </div>
+          <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="codex-bar-wrap">
+            <i id="codex-bar" style="width:0%"></i>
+          </div>
+          <p class="tiny" id="codex-progress-note"></p>
+          <p class="tiny" id="codex-note"></p>
+        </div>
+
+        <p class="tiny" id="ach-note" hidden></p>
+        <p class="tiny" id="en-note" hidden></p>
+
+        <nav class="sheet__links" aria-label="더 보기">
+          <a href="archive.html">지난 인생 아카이브</a>
+          <a href="guide.html">시대별 엔딩 공략</a>
+          <a href="about.html">게임 소개</a>
+          <a class="lang" href="en/" hreflang="en" lang="en">English edition</a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <!-- 게임 소개 · 검색 유입용 (타이틀 아래) -->
+  <section class="below" id="start-below" aria-label="게임 소개">
+    <div class="ad ad-slot--top" data-ad-slot="top" aria-hidden="true"></div>
+    <div class="below__lead">
+      <p class="eyebrow">매일 자정, 다른 인생</p>
+      <h2 class="below__title">오늘은 누구로 살아볼까</h2>
+      <p class="below__text">시대와 신분은 매일 바뀝니다. 운명 두 개를 뽑고, 열 번의 선택으로 그 사람의 하루를 끝까지 살아보세요.</p>
+      <ul class="below__cards">
+        <li><b>10</b><span>턴의 인생</span></li>
+        <li><b>2</b><span>분이면 끝</span></li>
+        <li><b>69</b><span>칸의 도감</span></li>
+      </ul>
     </div>
 
-    <div class="actions actions--start">
-      <button class="btn btn--primary" id="btn-start" type="button">이 시대에 살아보기</button>
-    </div>
-
-    <!-- 초기 운명(특성 2개) -->
-    <section class="destiny" aria-labelledby="destiny-title">
-      <div class="destiny__head">
-        <p class="eyebrow" id="destiny-title">초기 운명</p>
-        <button class="linkbtn" id="btn-codex" type="button">도감 보기</button>
-      </div>
-      <div class="traits" id="start-traits"></div>
-      <div class="destiny__actions">
-        <button class="btn btn--sm" id="btn-reroll" type="button">운명 다시 뽑기</button>
-        <span class="tiny" id="reroll-note"></span>
-      </div>
-      <p class="tiny" id="codex-note"></p>
-    </section>
-
-
-
-
-    <!-- 도감 수집률 · 칭호 -->
-    <section class="codexprog" id="codex-progress" aria-label="운명 도감 수집률">
-      <div class="codexprog__head">
-        <span class="codexprog__title" id="codex-title-badge" hidden></span>
-        <span class="codexprog__label">운명 도감</span>
-        <span class="codexprog__pct" id="codex-pct">0%</span>
-      </div>
-      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="codex-bar-wrap">
-        <i id="codex-bar" style="width:0%"></i>
-      </div>
-      <p class="tiny" id="codex-progress-note"></p>
-    </section>
-    <p class="tiny">10턴 · 2분 · 로그인 없음 · <a href="archive.html">지난 인생</a> <span id="ach-note" hidden></span></p>
-    <p class="dub-note">🎧 효과음 지원 · 추후 성우 풀 더빙 업데이트 예정</p>
-    <p class="save-note" id="save-note">도감·유물·기록은 현재 브라우저에 자동 저장되며, 기기 변경이나 시크릿 모드에서는 초기화됩니다.</p>
-
-    <!-- 검색엔진·심사용 본문 -->
-    <section class="prose" id="about-game" style="margin-top:34px">
+    <section class="prose" id="about-game">
       <h2>살아본 적 없는 오늘은 어떤 게임인가</h2>
       <p>매일 자정, 새로운 시대와 신분이 하나씩 열립니다. 조선 후기의 보부상, 1999년 PC통신 동호회 운영자, 2086년 데이터 배달원처럼, 오늘의 사회 이슈를 그 시대의 언어로 비튼 시나리오가 준비됩니다. 플레이어는 체력·재산·운·평판 네 가지 수치를 들고 열 번의 선택을 지납니다.</p>
       <p>시작할 때 두 가지 <b>초기 운명</b>을 뽑습니다. 일반부터 신화까지 희귀도가 있고, 시작 수치와 판정 성공률을 바꿉니다. 마음에 들지 않으면 몇 번이든 다시 뽑을 수 있습니다. 위험한 선택에는 <b>성공 확률</b>이 표시되고, 고르면 주사위가 굴러가 대성공·성공·실패로 결과와 수치가 갈립니다. 선택에 따라 <b>소지품과 인연</b>을 최대 세 가지까지 얻고, 이는 판정과 엔딩 조건에 영향을 줍니다.</p>
       <p>선택마다 결과 문장과 수치 변화가 바로 나오고, 체력이나 재산이 0이 되면 그 자리에서 인생이 끝납니다. 열 번을 버티면 전설·현실·몰락, 그리고 특별한 조건에서만 열리는 히든 엔딩 중 하나에 닿습니다. 엔딩에는 <b>희귀도 등급</b>과 오늘의 가능한 인생들 사이에서의 위치가 붙고, 모은 특성·소지품·엔딩은 브라우저에 <b>도감</b>으로 쌓입니다. 결과는 카드 이미지로 저장하거나 공유할 수 있습니다.</p>
       <p>때때로 <b>자물쇠 선택지</b>가 나옵니다. 특정 운명(특성)이나 소지품, 혹은 충분히 올린 수치가 있어야만 금빛으로 열리는 세 번째 선택지입니다. 열리지 않으면 다음 판을 노려 보세요. 한 판을 마치면 이번 생에 쥔 것 중 <b>하나를 다음 생의 유물</b>로 넘길 수 있고, 재산이나 평판이 92를 넘으면 표적이 되어 돌발 패널티를 받습니다. 엔딩에는 실패 원인인 <b>사인</b> 한 줄과 열 번의 선택을 요약한 <b>이모지 궤적</b>이 붙습니다.</p>
-
       <p>엔딩에 닿으면 이번 생에서 결정적이었던 <b>갈림길</b> 두세 개를 골라, 고르지 않은 길이 어디로 향했을지 결과는 빼고 짧게 보여 줍니다. 두 번째 생부터는 아직 못 본 엔딩과 자물쇠의 조건이 도감과 엔딩 화면에 더 구체적으로 붙습니다. 모든 시대의 영어판도 같은 규칙으로 열립니다.</p>
 
       <h2>규칙</h2>
@@ -209,7 +247,7 @@
       </details>
       <details class="faq">
         <summary>영어로도 할 수 있나요?</summary>
-        <p>네. 오른쪽 위 EN 버튼으로 영어판에 들어가면 지난 인생 전체가 영어로 열립니다. 문장만 영어이고 수치·자물쇠·엔딩 조건은 한국어판과 같습니다.</p>
+        <p>네. 설정의 언어에서 English를 고르면 지난 인생 전체가 영어로 열립니다. 문장만 영어이고 수치·자물쇠·엔딩 조건은 한국어판과 같습니다.</p>
       </details>
       <details class="faq">
         <summary>야생 모드는 무엇이 다른가요?</summary>
@@ -217,7 +255,7 @@
       </details>
       <details class="faq">
         <summary>나레이션은 어떻게 켜나요?</summary>
-        <p>상단의 '나레이션' 버튼을 누르면 브라우저에 내장된 한국어 음성이 상황문·선택 결과·엔딩을 읽어 줍니다. 음성을 지원하지 않는 브라우저에서는 버튼이 '나레이션 불가'로 표시되고 게임은 그대로 진행됩니다.</p>
+        <p>설정에서 나레이션을 켜면 브라우저에 내장된 한국어 음성이 상황문·선택 결과·엔딩을 읽어 줍니다. 음성을 지원하지 않는 브라우저에서는 버튼이 '나레이션 불가'로 표시되고 게임은 그대로 진행됩니다.</p>
       </details>
       <details class="faq">
         <summary>도감 수집률과 칭호는 무엇인가요?</summary>
@@ -257,17 +295,29 @@
         <div class="stage__flash" id="stage-flash" aria-hidden="true"></div>
         <div class="stage__wipe" id="stage-wipe" aria-hidden="true"></div>
         <figcaption id="scene-cap"></figcaption>
-        <button class="stage__exit" id="btn-exit" type="button" aria-label="오늘의 시대 화면으로 돌아가기">‹ 나가기</button>
-        <p class="stage__era" id="era-mini"></p>
-        <p class="stage__keys" id="stage-keys" aria-hidden="true"><kbd>Space</kbd> 대사 · <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 선택지</p>
       </div>
 
       <!-- 상단 HUD -->
       <div class="stage__hud">
-        <div class="hud__top">
-          <span class="hud__turn"><b id="turn-label">1 / 10</b> 턴</span>
-          <span class="hud__mode" id="hud-mode" hidden></span>
+        <div class="hud__row">
+          <button class="hud__back" id="btn-exit" type="button" aria-label="오늘의 시대 화면으로 돌아가기">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 6l-6 6 6 6"/></svg>
+            <span>나가기</span>
+          </button>
+
+          <div class="hud__turn">
+            <p class="hud__era" id="era-mini"></p>
+            <p class="hud__count"><b id="turn-label">1 / 10</b><i>턴</i></p>
+          </div>
+
+          <div class="hud__tools">
+            <span class="hud__mode" id="hud-mode" hidden></span>
+            <button class="hud__gear" type="button" data-open-settings aria-label="설정" aria-haspopup="dialog">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3.1"/><path d="M12 3.2v2.1M12 18.7v2.1M4.8 7.9l1.8 1.05M17.4 15.05l1.8 1.05M4.8 16.1l1.8-1.05M17.4 8.95l1.8-1.05"/></svg>
+            </button>
+          </div>
         </div>
+
         <div class="ticks" id="ticks" aria-hidden="true"></div>
         <div class="stats" id="stats"></div>
         <p class="hud-challenge" id="hud-challenge" hidden></p>
@@ -335,70 +385,95 @@
   </section>
 
   <!-- 엔딩 -->
-  <section id="screen-end" class="screen" aria-label="엔딩" hidden>
-    <p class="eyebrow" id="end-kind"></p>
-    <p class="streak-note streak-note--end" id="end-streak" hidden></p>
-    <p class="grade" id="end-grade" hidden></p>
-    <h2 class="ending__title" id="end-title"></h2>
-    <p class="ending__desc" id="end-desc"></p>
-    <p class="cause" id="end-cause" hidden></p>
-    <p class="epitaph" id="end-epitaph"></p>
-    <p class="lifetype" id="end-type" hidden></p>
-    <p class="wildtag" id="end-wild" hidden>야생 모드</p>
-    <div class="challenge-end" id="end-challenge" hidden></div>
-    <div class="echo-list" id="end-echo" hidden></div>
-    <div class="milestone-pop" id="end-milestone" hidden></div>
-
-    <figure class="scene">
-      <img id="end-img" alt="" width="1200" height="675" decoding="async">
-    </figure>
-
-    <div class="end-stats" id="end-stats"></div>
-    <div class="end-destiny" id="end-destiny"></div>
-    <div class="journey" id="end-journey">
-      <p class="journey__label">이번 생의 궤적</p>
-      <p class="journey__emoji" id="end-emoji"></p>
-      <p class="journey__legend tiny" id="end-emoji-legend"></p>
-    </div>
-    <div class="crossroads" id="end-cross" hidden></div>
-    <div class="codexprog codexprog--end" id="end-codex">
-      <div class="codexprog__head">
-        <span class="codexprog__title" id="end-codex-title" hidden></span>
-        <span class="codexprog__label">운명 도감</span>
-        <span class="codexprog__pct" id="end-codex-pct">0%</span>
+  <section id="screen-end" class="screen ending" aria-label="엔딩" hidden>
+    <div class="end__hero">
+      <img id="end-img" alt="" width="1600" height="900" decoding="async">
+      <div class="end__veil" aria-hidden="true"></div>
+      <div class="end__hero-in">
+        <p class="end__kind eyebrow" id="end-kind"></p>
+        <p class="wildtag" id="end-wild" hidden>야생 모드</p>
+        <h2 class="end__title" id="end-title"></h2>
+        <p class="end__desc" id="end-desc"></p>
+        <div class="grade" id="end-grade" hidden></div>
       </div>
-      <div class="bar"><i id="end-codex-bar" style="width:0%"></i></div>
-      <p class="tiny" id="end-codex-note"></p>
-    </div>
-    <div class="collect" id="end-collect" hidden></div>
-    <p class="npc-epilogue" id="end-npc" hidden></p>
-    <div class="ach" id="end-ach"></div>
-    <div class="heirloom" id="end-heirloom"></div>
-    <div class="particles" id="particles" aria-hidden="true"></div>
-
-    <div class="card-wrap">
-      <canvas id="card" width="1080" height="1350" aria-label="결과 카드 미리보기"></canvas>
     </div>
 
-    <div class="end-actions end-actions--row">
-      <button class="btn btn--sm" id="btn-download" type="button">카드 저장</button>
-      <button class="btn btn--sm btn--primary" id="btn-share" type="button">공유하기</button>
-      <button class="btn btn--sm" id="btn-copy" type="button">문구 복사</button>
-      <button class="btn btn--sm" id="btn-emoji" type="button">궤적 복사</button>
-    </div>
-    <div class="actions actions--challenge">
-      <button class="btn btn--sm btn--challenge" id="btn-challenge" type="button">친구 도발 링크 복사</button>
-      <button class="btn btn--sm fast-btn" id="btn-fast-end" type="button" aria-pressed="false" hidden>⚡ 쾌속 재생</button>
-    </div>
-    <div class="actions">
-      <button class="btn btn--ghost" id="btn-retry" type="button">다시 하기</button>
-      <button class="btn btn--ghost" id="btn-reroll-end" type="button">운명 새로 뽑기</button>
-      <button class="btn btn--ghost" id="btn-codex-end" type="button">운명 도감</button>
-      <a class="btn btn--ghost" href="archive.html">지난 인생</a>
-      <a class="btn btn--ghost" href="#feedback">의견 보내기</a>
-    </div>
+    <div class="end__body">
+      <p class="cause" id="end-cause" hidden></p>
+      <p class="epitaph" id="end-epitaph"></p>
+      <p class="lifetype" id="end-type" hidden></p>
+      <p class="streak-note streak-note--end" id="end-streak" hidden></p>
 
-    <div class="ad ad-slot--end" data-ad-slot="end" aria-hidden="true"></div>
+      <div class="end__summary">
+        <div class="end-stats" id="end-stats"></div>
+        <div class="journey" id="end-journey">
+          <p class="journey__label">이번 생의 궤적</p>
+          <p class="journey__emoji" id="end-emoji"></p>
+          <p class="journey__legend tiny" id="end-emoji-legend"></p>
+        </div>
+        <div class="end-destiny" id="end-destiny"></div>
+      </div>
+
+      <div class="milestone-pop" id="end-milestone" hidden></div>
+      <div class="challenge-end" id="end-challenge" hidden></div>
+
+      <div class="end__tabs" role="tablist" aria-label="엔딩 더 보기">
+        <button class="end__tab is-on" type="button" role="tab" data-tab="story" aria-selected="true">여운</button>
+        <button class="end__tab" type="button" role="tab" data-tab="paths" aria-selected="false">갈림길</button>
+        <button class="end__tab" type="button" role="tab" data-tab="codex" aria-selected="false">도감</button>
+        <button class="end__tab" type="button" role="tab" data-tab="card" aria-selected="false">결과 카드</button>
+      </div>
+
+      <div class="end__panels">
+        <div class="end__panel is-on" data-panel="story" role="tabpanel">
+          <div class="ach" id="end-ach"></div>
+          <div class="echo-list" id="end-echo" hidden></div>
+          <p class="npc-epilogue" id="end-npc" hidden></p>
+        </div>
+        <div class="end__panel" data-panel="paths" role="tabpanel" hidden>
+          <div class="crossroads" id="end-cross" hidden></div>
+          <div class="collect" id="end-collect" hidden></div>
+        </div>
+        <div class="end__panel" data-panel="codex" role="tabpanel" hidden>
+          <div class="codexprog codexprog--end" id="end-codex">
+            <div class="codexprog__head">
+              <span class="codexprog__title" id="end-codex-title" hidden></span>
+              <span class="codexprog__label">운명 도감</span>
+              <span class="codexprog__pct" id="end-codex-pct">0%</span>
+            </div>
+            <div class="bar"><i id="end-codex-bar" style="width:0%"></i></div>
+            <p class="tiny" id="end-codex-note"></p>
+          </div>
+        </div>
+        <div class="end__panel" data-panel="card" role="tabpanel" hidden>
+          <div class="card-wrap">
+            <canvas id="card" width="1080" height="1350" aria-label="결과 카드 미리보기"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="end-share">
+        <button class="btn btn--sm btn--primary" id="btn-share" type="button">공유하기</button>
+        <button class="btn btn--sm" id="btn-download" type="button">카드 저장</button>
+        <button class="btn btn--sm" id="btn-copy" type="button">문구 복사</button>
+        <button class="btn btn--sm" id="btn-emoji" type="button">궤적 복사</button>
+      </div>
+
+      <div class="heirloom" id="end-heirloom"></div>
+
+      <div class="end__actions">
+        <button class="btn btn--primary" id="btn-retry" type="button">다시 하기</button>
+        <button class="btn" id="btn-reroll-end" type="button">운명 새로 뽑기</button>
+        <button class="btn" id="btn-codex-end" type="button">운명 도감</button>
+        <button class="btn btn--sm" id="btn-challenge" type="button">친구 도발 링크 복사</button>
+        <button class="btn btn--sm fast-btn" id="btn-fast-end" type="button" aria-pressed="false" hidden>⚡ 쾌속 재생</button>
+        <a class="btn btn--ghost" href="archive.html">지난 인생</a>
+        <a class="btn btn--ghost" href="#feedback">의견 보내기</a>
+      </div>
+
+      <div class="ad ad-slot--end" data-ad-slot="end" aria-hidden="true"></div>
+      <div class="particles" id="particles" aria-hidden="true"></div>
+    </div>
   </section>
 
   <noscript>
@@ -407,6 +482,49 @@
       <p>살아본 적 없는 오늘은 브라우저에서 바로 도는 텍스트 게임입니다. 스크립트를 켜면 오늘의 시대가 열립니다.</p>
     </div>
   </noscript>
+
+  <!-- 설정 (타이틀·플레이 공용) -->
+  <div class="sheet sheet--settings" id="settings" hidden>
+    <div class="sheet__scrim" data-close-settings></div>
+    <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="sheet__head">
+        <p class="sheet__kicker" id="settings-title">설정</p>
+        <button class="sheet__close" type="button" data-close-settings aria-label="닫기">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="set">
+        <div class="set__row">
+          <span class="set__label">배경 음악</span>
+          <button class="switch" id="btn-bgm" type="button" aria-pressed="true" aria-label="배경 음악 켜기/끄기"><span>음악 켜짐</span><i></i></button>
+        </div>
+        <div class="set__row set__row--slider">
+          <span class="set__label" id="bgm-vol-label">배경 음악 볼륨 55</span>
+          <input type="range" id="bgm-vol" min="0" max="100" step="5" value="55" aria-label="배경 음악 볼륨">
+        </div>
+        <div class="set__row">
+          <span class="set__label">효과음</span>
+          <button class="switch" id="btn-sound" type="button" aria-pressed="true" aria-label="효과음 켜기/끄기"><span>소리 켜짐</span><i></i></button>
+        </div>
+        <div class="set__row">
+          <span class="set__label">나레이션</span>
+          <button class="switch" id="btn-narr" type="button" aria-pressed="false" aria-label="한국어 나레이션 켜기/끄기"><span>나레이션 꺼짐</span><i></i></button>
+        </div>
+        <div class="set__row" id="fast-row" hidden>
+          <span class="set__label">쾌속 재생<em id="fast-hint"></em></span>
+          <button class="switch switch--accent" id="btn-fast" type="button" aria-pressed="false"><span>⚡ 쾌속 재생</span><i></i></button>
+        </div>
+        <div class="set__row">
+          <span class="set__label">언어</span>
+          <a class="set__link lang" href="en/" hreflang="en" lang="en">English <b>EN</b></a>
+        </div>
+      </div>
+
+      <p class="save-note" id="save-note">도감·유물·기록은 현재 브라우저에 자동 저장되며, 기기 변경이나 시크릿 모드에서는 초기화됩니다.</p>
+      <p class="set__fine">효과음은 Web Audio 합성으로 만들어 오디오 파일을 받지 않습니다. 화면을 처음 누를 때 소리가 켜집니다.</p>
+    </div>
+  </div>
 
   <div id="feedback"></div>
 </main>
@@ -443,6 +561,6 @@
   </section>
 
 
-<script type="module" src="assets/js/app.js?v=8"></script>
+<script type="module" src="assets/js/app.js?v=9"></script>
 </body>
 </html>

@@ -145,70 +145,59 @@ export class Stage {
     this.raf = requestAnimationFrame(this.loop);
   }
 
-  /** 실루엣 캐릭터를 한 번만 붙인다. 뒤에서 빛을 받는 여행자. */
+  /**
+   * 무대 실루엣 — 뒷모습으로 서 있는 사람. 얼굴을 그리지 않고 윤곽 빛으로만 표정을 만든다.
+   * (v9: 만화 같은 얼굴을 없애고, 그림에 녹아드는 어두운 실루엣으로 바꿨다)
+   */
   mountCharacter(el) {
     if (!el || el.dataset.mounted === '1') return;
     el.dataset.mounted = '1';
     el.dataset.mood = 'calm';
     el.innerHTML = `
-      <svg viewBox="0 0 300 260" fill="none" role="presentation" preserveAspectRatio="xMidYMax meet">
+      <svg viewBox="0 0 200 400" fill="none" role="presentation" preserveAspectRatio="xMidYMax meet">
         <defs>
-          <linearGradient id="ch-cloak" x1="80" y1="90" x2="230" y2="260">
-            <stop offset="0" stop-color="#2c2a28"/>
-            <stop offset=".45" stop-color="#17171a"/>
-            <stop offset="1" stop-color="#080a0e"/>
+          <linearGradient id="ch-coat" x1="60" y1="100" x2="150" y2="400" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#15161a"/>
+            <stop offset=".42" stop-color="#0c0d10"/>
+            <stop offset="1" stop-color="#050608"/>
           </linearGradient>
-          <linearGradient id="ch-rim" x1="0" y1="0" x2="1" y2="1">
+          <linearGradient id="ch-rim" x1="40" y1="60" x2="86" y2="400" gradientUnits="userSpaceOnUse">
             <stop stop-color="var(--st-glow, #f0b466)" stop-opacity=".95"/>
-            <stop offset=".5" stop-color="var(--st-glow, #f0b466)" stop-opacity=".22"/>
+            <stop offset=".45" stop-color="var(--st-glow, #f0b466)" stop-opacity=".35"/>
             <stop offset="1" stop-color="var(--st-glow, #f0b466)" stop-opacity="0"/>
           </linearGradient>
           <radialGradient id="ch-halo" cx=".5" cy=".5" r=".5">
-            <stop stop-color="var(--st-glow, #f0b466)" stop-opacity=".26"/>
+            <stop stop-color="var(--st-glow, #f0b466)" stop-opacity=".2"/>
             <stop offset="1" stop-color="var(--st-glow, #f0b466)" stop-opacity="0"/>
           </radialGradient>
+          <radialGradient id="ch-ground" cx=".5" cy=".5" r=".5">
+            <stop stop-color="#000" stop-opacity=".75"/>
+            <stop offset="1" stop-color="#000" stop-opacity="0"/>
+          </radialGradient>
         </defs>
-        <ellipse class="ch-rim" cx="150" cy="150" rx="120" ry="110" fill="url(#ch-halo)"/>
+        <ellipse cx="104" cy="392" rx="96" ry="20" fill="url(#ch-ground)"/>
+        <ellipse class="ch-halo" cx="104" cy="180" rx="120" ry="180" fill="url(#ch-halo)"/>
         <g class="ch-breathe">
-          <path d="M150 106 C118 106 100 114 86 132 C68 154 54 202 46 268 L254 268 C246 202 232 154 214 132 C200 114 182 106 150 106 Z" fill="url(#ch-cloak)"/>
-          <path d="M86 132 C72 156 60 206 54 268 L110 268 C112 206 118 162 128 140 Z" fill="#1e1c1c"/>
-          <path d="M214 132 C228 156 240 206 246 268 L190 268 C188 206 182 162 172 140 Z" fill="#0c0f13"/>
-          <path d="M108 156 C102 188 99 224 98 268" stroke="#05070a" stroke-width="2.2" opacity=".55"/>
-          <path d="M192 156 C198 188 201 224 202 268" stroke="#05070a" stroke-width="2.2" opacity=".55"/>
-          <path d="M150 20 C131 20 116 30 110 47 C104 64 106 88 118 103 C129 116 171 116 182 103 C194 88 196 64 190 47 C184 30 169 20 150 20 Z" fill="#090a0c"/>
-          <path d="M104 76 C97 94 99 116 110 132 L122 120 C112 106 109 92 113 78 Z" fill="#07090c"/>
-          <path d="M129 100 C137 114 163 114 171 100 C162 94 138 94 129 100 Z" fill="#04050a"/>
-          <path d="M118 98 C131 110 169 110 182 98" stroke="#1b222b" stroke-width="2" fill="none" opacity=".9"/>
-
-          <!-- 표정 3단: 평온 · 위기 · 환희 (같은 실루엣 위에 빛으로만 그린다) -->
-          <g class="ch-face ch-face--calm">
-            <path d="M130 72 q7 -4 13 0" stroke="var(--ch-eye, #f0c07a)" stroke-width="2.6" stroke-linecap="round" opacity=".95"/>
-            <path d="M157 72 q7 -4 13 0" stroke="var(--ch-eye, #f0c07a)" stroke-width="2.6" stroke-linecap="round" opacity=".95"/>
-            <path d="M142 89 q8 2.5 16 0" stroke="var(--ch-eye, #f0c07a)" stroke-width="1.8" stroke-linecap="round" opacity=".55"/>
-          </g>
-          <g class="ch-face ch-face--tense">
-            <path d="M129 76 l15 -5" stroke="#ff9a6a" stroke-width="3" stroke-linecap="round"/>
-            <path d="M171 76 l-15 -5" stroke="#ff9a6a" stroke-width="3" stroke-linecap="round"/>
-            <path d="M142 91 q8 -3 16 0" stroke="#ff9a6a" stroke-width="2" stroke-linecap="round" opacity=".8"/>
-            <path d="M112 58 q-6 12 -2 24" stroke="#ff7a52" stroke-width="2" opacity=".5"/>
-            <path d="M188 58 q6 12 2 24" stroke="#ff7a52" stroke-width="2" opacity=".5"/>
-          </g>
-          <g class="ch-face ch-face--joy">
-            <path d="M130 75 q6.5 -9 13 0" stroke="#ffe2a6" stroke-width="3" stroke-linecap="round"/>
-            <path d="M157 75 q6.5 -9 13 0" stroke="#ffe2a6" stroke-width="3" stroke-linecap="round"/>
-            <path d="M140 87 q10 9 20 0" stroke="#ffe2a6" stroke-width="2.4" stroke-linecap="round"/>
-            <path d="M150 30 q14 -14 28 -2" stroke="#ffe2a6" stroke-width="1.6" opacity=".45"/>
-            <path d="M150 30 q-14 -14 -28 -2" stroke="#ffe2a6" stroke-width="1.6" opacity=".45"/>
-          </g>
-          <path d="M121 110 L150 154 L179 110" stroke="#2a2724" stroke-width="8" fill="none" stroke-linecap="round"/>
-          <path d="M94 138 L208 254" stroke="#2c2519" stroke-width="9"/>
-          <path d="M94 138 L208 254" stroke="var(--st-glow)" stroke-width="1.3" opacity=".45"/>
-          <path d="M198 230 h52 a6 6 0 0 1 6 6 v30 h-64 v-30 a6 6 0 0 1 6 -6 z" fill="#241e14" opacity=".92"/>
-          <path d="M107 68 C107 42 124 22 150 22" stroke="var(--st-glow, #f0b466)" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".75"/>
-          <path d="M107 68 C107 42 124 22 150 22" stroke="url(#ch-rim)" stroke-width="6" fill="none" stroke-linecap="round" opacity=".5"/>
-          <path d="M104 76 C97 94 99 116 110 132" stroke="url(#ch-rim)" stroke-width="2.2" fill="none" opacity=".7"/>
-          <path d="M86 132 C68 154 54 202 46 268" stroke="url(#ch-rim)" stroke-width="3" fill="none" opacity=".9"/>
-          <path d="M214 132 C232 154 246 202 254 268" stroke="url(#ch-rim)" stroke-width="1.2" fill="none" opacity=".22"/>
+          <!-- 코트 -->
+          <path d="M100 96 C83 96 71 105 63 119 C55 133 49 171 46 215 C43 259 41 322 41 400 L159 400 C159 322 157 259 154 215 C151 171 145 133 137 119 C129 105 117 96 100 96 Z" fill="url(#ch-coat)"/>
+          <!-- 어깨 안쪽 -->
+          <path d="M100 96 C90 96 82 100 76 106 C84 112 92 114 100 114 C108 114 116 112 124 106 C118 100 110 96 100 96 Z" fill="#191a1e" opacity=".75"/>
+          <!-- 머리 -->
+          <path d="M100 38 C86 38 76 49 76 64 C76 76 80 85 86 91 C90 95 96 97 100 97 C104 97 110 95 114 91 C120 85 124 76 124 64 C124 49 114 38 100 38 Z" fill="#080a0c"/>
+          <path d="M78 60 C82 49 90 43 100 43 C110 43 118 49 122 60 C116 53 108 50 100 50 C92 50 84 53 78 60 Z" fill="#101215"/>
+          <!-- 팔 -->
+          <path d="M64 122 C58 152 54 192 54 234" stroke="#0a0b0e" stroke-width="15" stroke-linecap="round"/>
+          <path d="M136 122 C142 152 146 192 146 234" stroke="#0e0f13" stroke-width="15" stroke-linecap="round"/>
+          <!-- 가방 끈 + 가방 -->
+          <path d="M80 112 L124 246" stroke="#1b1a1a" stroke-width="6"/>
+          <path d="M80 112 L124 246" stroke="var(--st-glow)" stroke-width=".9" opacity=".22"/>
+          <path d="M112 238 h40 a6 6 0 0 1 6 6 v30 a4 4 0 0 1 -4 4 h-44 a4 4 0 0 1 -4 -4 v-30 a6 6 0 0 1 6 -6 z" fill="#131110"/>
+          <path d="M112 238 h40" stroke="#241f19" stroke-width="3"/>
+          <!-- 윤곽 빛 -->
+          <path d="M100 38 C86 38 76 49 76 64 C76 76 80 85 86 91" stroke="url(#ch-rim)" stroke-width="1.8" fill="none"/>
+          <path d="M63 119 C55 133 49 171 46 215 C43 259 41 322 41 400" stroke="url(#ch-rim)" stroke-width="2.4" fill="none"/>
+          <path d="M64 122 C58 152 54 192 54 234" stroke="url(#ch-rim)" stroke-width="1" fill="none" opacity=".5"/>
+          <path d="M137 119 C145 133 151 171 154 215" stroke="var(--st-glow)" stroke-width=".8" fill="none" opacity=".18"/>
         </g>
       </svg>`;
   }
@@ -363,7 +352,7 @@ export class Stage {
     }
     const cap = this.root.querySelector('#scene-cap');
     if (cap) {
-      cap.textContent = issue ? `이슈 · ${turn}턴` : `${turn}턴`;
+      cap.textContent = issue ? `ISSUE · ${turn}` : `TURN ${String(turn).padStart(2, '0')}`;
       cap.classList.toggle('is-issue', !!issue);
     }
   }

@@ -124,6 +124,8 @@ async function boot() {
   wireStageChrome();
   wireNarration();
   wireCodex();
+  wireSheets();
+  wireEndTabs();
   state.wild = readMode();
   state.arcade = arcadeClearedToday();
   state.streak = readStreak(localStorage, kstDate());
@@ -255,18 +257,35 @@ function setMeta(attr, key, value) {
 }
 
 /* -------------------------------- 시작 화면 ------------------------------- */
+/** 타이틀 포스터 — 시대별 키 아트(직접 제작). 모바일은 4:5, 데스크톱은 16:9. */
+function posterFor(g) {
+  const key = stageBgFor(g);
+  return { key, wide: `images/poster/${key}.webp`, tall: `images/poster/${key}-m.webp` };
+}
+
 function renderStart() {
   const g = state.game.game_data;
   const start = $('#screen-start');
   start.hidden = false;
+  document.body.classList.add('is-title');
+  document.body.classList.remove('is-ended');
 
   const hero = $('#hero-img');
-  if (state.images?.era) {
-    hero.src = state.images.era.path;
-    hero.alt = state.images.era.alt || g.era_title;
+  const poster = posterFor(g);
+  if (hero) {
+    hero.removeAttribute('srcset');
+    hero.src = poster.tall;
+    hero.alt = g.era_title;
+    const wide = $('#hero-wide');
+    if (wide) wide.srcset = poster.wide;
+    document.documentElement.style.setProperty('--era-poster', `url("${poster.wide}")`);
   }
 
   $('#era-title').textContent = g.era_title;
+  const sheetTitle = $('#era-sheet-title');
+  if (sheetTitle) sheetTitle.textContent = g.era_title;
+  const dateLabel = $('#date-label');
+  if (dateLabel) dateLabel.textContent = String(state.date || '').replace(/-/g, '.');
   $('#era-hook').textContent = g.era_hook;
   $('#era-intro').textContent = g.era_intro;
   $('#start-kicker').textContent = state.mode === 'past' ? t('mode.past') : t('mode.today');
@@ -423,8 +442,9 @@ function startGame() {
   $('#screen-npc').hidden = true;
   $('#screen-play').hidden = false;
   $('#era-mini').textContent = g.era_title;
-  document.body.classList.remove('is-ended');
-  document.body.classList.add('is-playing');
+  document.body.classList.remove('is-ended', 'is-title');
+  document.body.classList.add('is-playing', 'is-entering');
+  setTimeout(() => document.body.classList.remove('is-entering'), 900);
 
   ensureStage();
   state.dialog?.setSpeed(state.fast ? 4 : 1);
@@ -443,9 +463,18 @@ function equipHeirloom() {
 }
 
 /** --------------------------------- 게임 화면 ------------------------------ */
+/** HUD 수치 아이콘 — 얇은 선 아이콘. 외부 아이콘 파일 없음. */
+const STAT_ICON = {
+  health: '<path d="M12 20s-7-4.3-7-9.2A4 4 0 0 1 12 8a4 4 0 0 1 7 2.8C19 15.7 12 20 12 20z"/>',
+  wealth: '<circle cx="12" cy="12" r="7.4"/><path d="M9.2 10.2h5.6M9.2 13h5.6M12 8.6v6.8"/>',
+  luck: '<path d="M12 3.4l1.7 5 5 1.6-5 1.7-1.7 5-1.7-5-5-1.7 5-1.6z"/>',
+  reputation: '<path d="M12 4l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 9.3l5-.7z"/>',
+};
+
 function buildStatRows() {
   $('#stats').innerHTML = STAT_KEYS.map((k) => `
     <div class="stat" role="img" data-stat="${k}" aria-label="${STAT_LABEL[k]} 0">
+      <svg class="stat__ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">${STAT_ICON[k]}</svg>
       <span class="stat__label">${STAT_LABEL[k]}</span>
       <span class="stat__num" aria-hidden="true">0</span>
       <span class="stat__gauge" aria-hidden="true"><i class="stat__trail"></i><i class="stat__fill"></i></span>
@@ -1217,8 +1246,11 @@ function finish(kind) {
 
   $('#screen-play').hidden = true;
   $('#screen-mid').hidden = true;
-  document.body.classList.remove('is-playing', 'is-critical', 'is-beat');
+  document.body.classList.remove('is-playing', 'is-critical', 'is-beat', 'is-title', 'is-entering');
   document.body.classList.add('is-ended');
+  document.documentElement.classList.remove('is-sheet');
+  document.querySelectorAll('.sheet').forEach((s) => { s.hidden = true; });
+  window.__endTab?.('story');
   state.stage?.clearCritical();
   state.stage?.stopLoop();
   state.dialog?.reset();
@@ -1274,12 +1306,15 @@ function finish(kind) {
     gradeEl.innerHTML = `<span class="grade__label">${t('end.here')}</span><span class="grade__pct">${t('end.turnCount', { n: state.turn })}</span><span class="grade__hint">${t('end.notFinished')}</span>`;
   }
 
-  const imgKey = survived ? (endingKey === 'hidden' ? 'legendary' : endingKey) : 'bad';
-  const img = state.images?.endings[imgKey];
-  if (img) {
-    $('#end-img').src = img.path;
-    $('#end-img').alt = img.alt || '';
+  // 엔딩 아트 — 그 시대의 무대 아트를 쓴다(모바일 세로 / 데스크톱 와이드).
+  const endKey = stageBgFor(g);
+  const endImg = $('#end-img');
+  if (endImg) {
+    const wide = window.matchMedia?.('(min-width: 900px)').matches;
+    endImg.src = wide ? `images/stage/wide/stage-${endKey}.webp` : STAGE_BG[endKey];
+    endImg.alt = g.era_title;
   }
+  end.dataset.tone = tone;
 
   $('#end-stats').innerHTML = STAT_KEYS.map((k) => {
     const v = state.stats[k];
@@ -1879,6 +1914,8 @@ function paintCodexProgress(codex = readCodex()) {
   }
   const pct = $('#codex-pct');
   if (pct) pct.textContent = `${s.pct}%`;
+  const topBadge = $('#codex-badge');
+  if (topBadge) topBadge.textContent = `${s.pct}%`;
   const bar = $('#codex-bar');
   if (bar) bar.style.width = `${s.pct}%`;
   const wrap = $('#codex-bar-wrap');
@@ -2229,6 +2266,67 @@ function returnToStart() {
   document.body.classList.remove('is-playing', 'is-critical', 'is-beat', 'is-ended');
   $('#screen-play').hidden = true;
   $('#screen-start').hidden = false;
+  document.body.classList.add('is-title');
+  document.body.classList.remove('is-ended');
+}
+
+/* ------------------------- v9: 설정·이야기 시트 · 엔딩 탭 ------------------------- */
+function openSheet(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  document.querySelectorAll('.sheet:not([hidden])').forEach((s) => { if (s !== el) closeSheet(s.id); });
+  el.hidden = false;
+  document.documentElement.classList.add('is-sheet');
+  document.querySelectorAll('[data-open-settings]').forEach((b) => b.setAttribute('aria-expanded', String(id === 'settings')));
+  el.querySelector('.sheet__panel')?.scrollTo?.({ top: 0 });
+  const first = el.querySelector('.sheet__close');
+  setTimeout(() => first?.focus({ preventScroll: true }), 60);
+}
+
+function closeSheet(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.hidden = true;
+  if (!document.querySelector('.sheet:not([hidden])')) document.documentElement.classList.remove('is-sheet');
+  document.querySelectorAll('[data-open-settings]').forEach((b) => b.setAttribute('aria-expanded', 'false'));
+}
+
+function wireSheets() {
+  document.querySelectorAll('[data-open-settings]').forEach((b) => b.addEventListener('click', () => {
+    sfx.tap?.();
+    openSheet('settings');
+  }));
+  document.querySelectorAll('[data-open-sheet]').forEach((b) => b.addEventListener('click', () => {
+    sfx.pick?.();
+    openSheet('era-sheet');
+  }));
+  document.querySelectorAll('[data-close-settings]').forEach((b) => b.addEventListener('click', () => closeSheet('settings')));
+  document.querySelectorAll('[data-close-sheet]').forEach((b) => b.addEventListener('click', () => closeSheet('era-sheet')));
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const open = document.querySelector('.sheet:not([hidden])');
+    if (open) { e.preventDefault(); closeSheet(open.id); }
+  });
+}
+
+/** 엔딩 화면 탭 — 여운·갈림길·도감·결과 카드 */
+function wireEndTabs() {
+  const tabs = [...document.querySelectorAll('.end__tab')];
+  if (!tabs.length) return;
+  const select = (name) => {
+    tabs.forEach((t) => {
+      const on = t.dataset.tab === name;
+      t.classList.toggle('is-on', on);
+      t.setAttribute('aria-selected', String(on));
+    });
+    document.querySelectorAll('.end__panel').forEach((p) => {
+      const on = p.dataset.panel === name;
+      p.classList.toggle('is-on', on);
+      p.hidden = !on;
+    });
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => { sfx.tap?.(); select(t.dataset.tab); }));
+  window.__endTab = select;
 }
 
 /* ---------------------- v7: 쾌속 재생 · 오늘의 챌린지 · 언어 ---------------------- */
