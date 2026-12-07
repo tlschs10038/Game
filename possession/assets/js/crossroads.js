@@ -21,7 +21,7 @@ const TAG_EN = {
 
 const PHRASES = {
   ko: {
-    locked: (turn, need) => `${turn}턴에 다른 문이 있었다. ${need}${need ? '이(가) ' : ''}있었다면 그 문이 열렸을 것이다.`,
+    locked: (turn) => `${turn}턴에 닫혀 있던 문이다. 이번 생에는 열리지 않았지만, 다른 생에는 그 길로 걸었을 것이다.`,
     opened: (turn) => `${turn}턴에 당신은 열린 문을 골랐다. 그 문이 닫혀 있었다면 이 생은 다른 문장이 되었을 것이다.`,
     door: (turn) => `${turn}턴에는 다른 문도 있었다. 고르지 않은 쪽에도 나름의 하루가 있었다.`,
     dice: (turn) => `${turn}턴의 주사위가 반대로 나왔다면, 같은 선택도 다른 문장이 되었을 것이다.`,
@@ -32,7 +32,7 @@ const PHRASES = {
     quiet: '그 길도 조용했다. 다만 손에 남는 것이 조금 달랐을 것이다.',
   },
   en: {
-    locked: (turn, need) => `There was another door at turn ${turn}. With ${need}, it would have opened.`,
+    locked: (turn) => `A door that stayed shut at turn ${turn}. Not in this life — but in another, that was the road you walked.`,
     opened: (turn) => `At turn ${turn} you took the door that was open. Had it stayed shut, this life would read differently.`,
     door: (turn) => `Turn ${turn} had another door. The road you did not take had a day of its own.`,
     dice: (turn) => `If the dice at turn ${turn} had fallen the other way, the same choice would be another sentence.`,
