@@ -2028,3 +2028,27 @@ body.is-wild .modes__btn.is-on { background: var(--accent); border-color: var(--
   .nav__audio { flex: 1 1 100%; justify-content: flex-end; margin-left: 0; gap: 8px; }
   .nav__audio .sound { padding: 3px 9px; font-size: 11px; }
 }
+
+/* 좁은 화면: 소리 버튼은 아이콘만 (텍스트는 스크린리더에 남는다) */
+@media (max-width: 620px) {
+  .nav__audio { flex: 0 0 auto; gap: 6px; }
+  .nav__audio .sound {
+    position: relative; width: 31px; height: 30px; padding: 0;
+    font-size: 0 !important; line-height: 0; color: transparent;
+    border-radius: 10px; overflow: hidden;
+  }
+  .nav__audio .sound::before {
+    content: ""; position: absolute; inset: 7px;
+    background-repeat: no-repeat; background-position: center; background-size: contain;
+  }
+  .nav__audio .sound[aria-pressed="false"] { opacity: .42; }
+  #btn-bgm::before {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c5548' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M9 18V6l10-2v12'/><circle cx='6.5' cy='18' r='2.5'/><circle cx='16.5' cy='16' r='2.5'/></svg>");
+  }
+  #btn-narr::before {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c5548' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M4 5h16v11H9l-5 4z'/><path d='M8 9h8M8 12h5'/></svg>");
+  }
+  #btn-sound::before {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c5548' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'><path d='M4 9.5h3.2L12 5.6v12.8L7.2 14.5H4z'/><path d='M15.5 9.2a4 4 0 0 1 0 5.6'/><path d='M18 6.8a7.4 7.4 0 0 1 0 10.4'/></svg>");
+  }
+}
