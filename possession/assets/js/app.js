@@ -1306,12 +1306,12 @@ function finish(kind) {
     gradeEl.innerHTML = `<span class="grade__label">${t('end.here')}</span><span class="grade__pct">${t('end.turnCount', { n: state.turn })}</span><span class="grade__hint">${t('end.notFinished')}</span>`;
   }
 
-  // 엔딩 아트 — 그 시대의 무대 아트를 쓴다(모바일 세로 / 데스크톱 와이드).
-  const endKey = stageBgFor(g);
+  // 엔딩 아트 — 타이틀과 같은 시대 키 아트로 시작과 끝을 맞춘다(모바일 4:5 / 데스크톱 16:9).
+  const endPoster = posterFor(g);
   const endImg = $('#end-img');
   if (endImg) {
     const wide = window.matchMedia?.('(min-width: 900px)').matches;
-    endImg.src = wide ? `images/stage/wide/stage-${endKey}.webp` : STAGE_BG[endKey];
+    endImg.src = wide ? endPoster.wide : endPoster.tall;
     endImg.alt = g.era_title;
   }
   end.dataset.tone = tone;

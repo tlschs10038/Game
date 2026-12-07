@@ -1732,11 +1732,11 @@ html.is-sheet body { overflow: hidden; }
 .below .ad { margin: 6px auto 0; }
 
 /* 엔딩 톤 그레이딩 */
-#screen-end[data-tone="legendary"] .end__hero img { filter: saturate(1.05) contrast(1.06) brightness(.82) sepia(.12); }
-#screen-end[data-tone="hidden"] .end__hero img { filter: saturate(.85) contrast(1.1) brightness(.72) hue-rotate(-12deg); }
+#screen-end[data-tone="legendary"] .end__hero img { filter: saturate(1.08) contrast(1.02) brightness(.98) sepia(.14); }
+#screen-end[data-tone="hidden"] .end__hero img { filter: saturate(.92) contrast(1.06) brightness(.86) hue-rotate(-10deg); }
 #screen-end[data-tone="bad"] .end__hero img,
 #screen-end[data-tone="gameover"] .end__hero img { filter: saturate(.42) contrast(1.1) brightness(.66); }
-#screen-end[data-tone="normal"] .end__hero img { filter: saturate(.86) contrast(1.04) brightness(.8); }
+#screen-end[data-tone="normal"] .end__hero img { filter: saturate(.9) contrast(1.03) brightness(.9); }
 
 @media (min-width: 900px) {
   .stage__char { right: 6%; bottom: 22%; width: 208px; }
