@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>지난 인생 아카이브 | 살아본 적 없는 오늘</title>
 <meta name="description" content="지난 날짜의 시대 빙의 시나리오를 날짜별로 다시 플레이하세요. 조선 후기 보부상부터 근미래 데이터 배달원까지, 열 번의 선택이 남은 기록.">
-<meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#08090b">
 <link rel="canonical" href="https://tlschs10038.github.io/Game/possession/archive.html">
 <link rel="alternate" hreflang="ko" href="https://tlschs10038.github.io/Game/possession/archive.html">
 <link rel="alternate" hreflang="en" href="https://tlschs10038.github.io/Game/possession/en/archive.html">
@@ -20,8 +19,9 @@
 <meta name="google-adsense-account" content="ca-pub-3579535751257390">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="assets/css/style.css?v=7">
+<link rel="stylesheet" href="assets/css/subpage.css?v=1">
 </head>
-<body>
+<body class="sub">
 <a class="skip" href="#main">본문으로</a>
 
 <header class="site-head">
@@ -29,22 +29,32 @@
     <a class="logo" href="./">살아본 적 없는 오늘</a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="./">오늘의 게임</a>
+      <a href="archive.html" aria-current="page">지난 인생</a>
       <a href="guide.html">공략</a>
       <a href="about.html">소개</a>
+      <a class="lang" href="en/archive.html" hreflang="en" lang="en" title="English edition">EN</a>
     </nav>
   </div>
 </header>
 
-<div class="wrap">
-  <div class="ad ad-slot--top" data-ad-slot="top" aria-hidden="true"></div>
-</div>
+<header class="sub-hero sub-hero--plain">
+  <div class="sub-hero__art" aria-hidden="true"></div>
+  <span class="sub-hero__beam" aria-hidden="true"></span>
+  <div class="wrap sub-hero__in">
+    <p class="eyebrow">지난 인생 · Archive</p>
+    <h1>지난 인생</h1>
+    <p class="lede">지나간 날의 시대를 다시 살아 보세요. 열한 번의 하루가 날짜별로 쌓여 있고, 오늘의 이야기는 맨 위에 있습니다.</p>
+    <p class="meta-line"><span id="archive-hero-count">매일 자정 갱신</span><span>다시 플레이 무료</span><span>로그인 없음</span></p>
+  </div>
+</header>
 
 <main id="main" class="wrap">
-  <h1 class="page-title">지난 인생</h1>
-  <p class="page-sub">날짜를 골라 다시 살아 보세요. 오늘의 게임은 첫 번째 줄에 있습니다.</p>
+  <div class="ad ad-slot--top" data-ad-slot="top" aria-hidden="true"></div>
 
-  <label class="skip" for="archive-search">검색</label>
-  <input class="search" id="archive-search" type="search" placeholder="시대, 키워드로 찾기 (예: 보부상, PC통신)" autocomplete="off">
+  <div class="archive__tools">
+    <label class="skip" for="archive-search">검색</label>
+    <input class="search" id="archive-search" type="search" placeholder="시대, 키워드로 찾기 (예: 보부상, PC통신)" autocomplete="off">
+  </div>
   <p class="archive__count" id="archive-count">불러오는 중</p>
 
   <div id="archive-list" aria-live="polite"></div>

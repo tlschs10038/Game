@@ -6,6 +6,7 @@ import { SITE } from './config.js';
 import { mountAds } from './ads.js';
 import { mountFeedback } from './feedback.js';
 import { isEN, t } from './i18n.js';
+import { posterFor } from './era-art.js';
 
 const listEl = document.querySelector('#archive-list');
 const countEl = document.querySelector('#archive-count');
@@ -26,6 +27,8 @@ async function boot() {
     });
     games = index.games || [];
     document.title = isEN ? `Past lives archive | ${t('site.name')}` : `지난 인생 아카이브 | ${t('site.name')}`;
+    const heroCount = document.querySelector('#archive-hero-count');
+    if (heroCount) heroCount.textContent = isEN ? `${games.length} stories` : `${games.length}편의 시대`;
     render(games);
     if (searchEl) {
       searchEl.addEventListener('input', () => {
@@ -71,12 +74,17 @@ function card(g) {
   return `
     <article class="entry">
       <a class="entry__link" href="${isEN ? 'en/' : './'}?date=${encodeURIComponent(g.date)}">
-        <span class="entry__date">${d}</span>
-        <h3 class="entry__title">${esc(g.era_title)}</h3>
-        <p class="entry__hook">${esc(g.era_hook)}</p>
-        <p class="entry__desc">${esc(excerpt(g.meta_description, 90))}</p>
-        <span class="entry__tags">${keywords}</span>
-        <span class="entry__go">${isEN ? 'Play →' : '플레이 →'}</span>
+        <div class="entry__thumb" aria-hidden="true">
+          <img src="${posterFor(g)}" alt="" width="320" height="180" loading="lazy" decoding="async">
+        </div>
+        <div class="entry__body">
+          <span class="entry__date">${d}</span>
+          <h3 class="entry__title">${esc(g.era_title)}</h3>
+          <p class="entry__hook">${esc(g.era_hook)}</p>
+          <p class="entry__desc">${esc(excerpt(g.meta_description, 90))}</p>
+          <span class="entry__tags">${keywords}</span>
+          <span class="entry__go">${isEN ? 'Play →' : '플레이 →'}</span>
+        </div>
       </a>
     </article>
   `;

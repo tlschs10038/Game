@@ -46,6 +46,10 @@ const $ = (sel) => document.querySelector(sel);
 const STAT_LABEL = {
   health: t('stat.health'), wealth: t('stat.wealth'), luck: t('stat.luck'), reputation: t('stat.reputation'),
 };
+/** HUD 이름표 — 좁은 화면에서도 한눈에 읽히는 짧은 이름. */
+const STAT_SHORT = {
+  health: t('stat.short.health'), wealth: t('stat.short.wealth'), luck: t('stat.short.luck'), reputation: t('stat.short.reputation'),
+};
 const STAT_KEYS = ['health', 'wealth', 'luck', 'reputation'];
 const ACH_KEY = 'sb.achievements';
 const CODEX_KEY = 'sb.codex.v1';
@@ -475,6 +479,7 @@ function buildStatRows() {
   $('#stats').innerHTML = STAT_KEYS.map((k) => `
     <div class="stat" role="img" data-stat="${k}" aria-label="${STAT_LABEL[k]} 0">
       <svg class="stat__ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">${STAT_ICON[k]}</svg>
+      <span class="stat__name" aria-hidden="true">${STAT_SHORT[k]}</span>
       <span class="stat__label">${STAT_LABEL[k]}</span>
       <span class="stat__num" aria-hidden="true">0</span>
       <span class="stat__gauge" aria-hidden="true"><i class="stat__trail"></i><i class="stat__fill"></i></span>
@@ -520,6 +525,16 @@ function renderStats(prev) {
     }
   }
   state.stage?.setCritical((state.stats?.health ?? 100) <= 25);
+  paintClimate();
+}
+
+/** 무대 분위기 — 체력·재산 위기면 붉게, 네 수치가 모두 높으면 금빛으로. */
+function paintClimate() {
+  if (!state.stage) return;
+  const s = state.stats || {};
+  const crisis = (s.health ?? 100) <= 25 || (s.wealth ?? 100) <= 20;
+  const golden = !crisis && STAT_KEYS.every((k) => (s[k] ?? 0) >= 70);
+  state.stage.setClimate(crisis ? 'crisis' : golden ? 'golden' : '');
 }
 
 function checkContext() {
@@ -573,6 +588,7 @@ function renderTurn(turn) {
   const bgKey = stageBgFor(g);
   state.stage.setBackdrop(STAGE_BG[bgKey], g.era_title);
   state.stage.setScene({ src: img?.path, turn, issue: ev.is_issue_event, alt: img?.alt || '' });
+  state.stage.setPhase(turn);
   state.stage.setMood('calm');
   const weather = weatherFor(g.visual_era, ev.situation, monthOf(state.date));
   state.stage.setWeather(weather);

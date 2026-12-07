@@ -2052,3 +2052,231 @@ body.is-title #feedback .fb__note { background: #16171c !important; border-color
   .dialog__text { min-height: 2.2em; }
   .stage__panel .dialog { padding: 15px 24px 16px; }
 }
+
+/* ============ v9.1 · 4스탯 이름표 + 턴별 무대 조명·색온도 ============ */
+
+/* --- 스탯: 아이콘 옆에 아주 작은 이름표를 붙인다 --- */
+.stage .stat {
+  grid-template-columns: 11px minmax(0, 1fr) auto;
+  grid-template-areas: "ico name num" "bar bar bar";
+  gap: 3px 4px;
+  align-items: center;
+}
+.stage .stat__ico { width: 11px; height: 11px; }
+.stage .stat__name {
+  grid-area: name;
+  min-width: 0;
+  font-family: var(--v9-sans);
+  font-size: 8.5px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0;
+  color: rgba(244, 236, 220, .52);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.stage .stat__num {
+  grid-area: num;
+  font-size: 12px;
+}
+
+@media (min-width: 768px) {
+  .stage .stat { grid-template-columns: 13px minmax(0, 1fr) auto; gap: 3px 6px; }
+  .stage .stat__name { font-size: 9.5px; }
+  .stage .stat__num { font-size: 13.5px; }
+}
+
+@media (max-width: 359px) {
+  .stage .stat {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "name num" "bar bar";
+    gap: 3px 4px;
+  }
+  .stage .stat__ico { display: none; }
+  .stage .stat__name { font-size: 8.5px; }
+  .stage .stat__num { font-size: 11.5px; }
+}
+
+/* --- 턴별 무대 조명: 광원 색·위치·비네팅 색온도를 바꾼다 --- */
+#screen-play {
+  --ph-key: 255, 228, 190;
+  --ph-key-a: .2;
+  --ph-fill: 160, 190, 235;
+  --ph-fill-a: .1;
+  --ph-vig: 10, 12, 16;
+  --ph-vig-a: .62;
+  --ph-bright: .84;
+  --ph-sat: .92;
+  --ph-drift: 38s;
+  --ph-x: 28%;
+  --ph-ya: 64%;
+  --ph-x2: 78%;
+  --ph-y2: 28%;
+}
+/* 1~2턴 · 새벽 — 동쪽에서 푸른 빛, 바닥은 아직 어둡다 */
+#screen-play[data-phase="dawn"] {
+  --ph-key: 176, 206, 255;
+  --ph-key-a: .19;
+  --ph-fill: 244, 198, 160;
+  --ph-fill-a: .07;
+  --ph-vig: 12, 18, 34;
+  --ph-vig-a: .66;
+  --ph-bright: .8;
+  --ph-sat: .86;
+  --ph-x: 76%;
+  --ph-ya: 16%;
+  --ph-x2: 20%;
+  --ph-y2: 68%;
+  --ph-drift: 44s;
+}
+/* 3~4턴 · 아침 — 따뜻하고 맑은 빛 */
+#screen-play[data-phase="morning"] {
+  --ph-key: 255, 222, 176;
+  --ph-key-a: .22;
+  --ph-fill: 186, 208, 236;
+  --ph-fill-a: .1;
+  --ph-vig: 14, 14, 18;
+  --ph-vig-a: .56;
+  --ph-bright: .86;
+  --ph-sat: .94;
+  --ph-x: 58%;
+  --ph-ya: 12%;
+  --ph-x2: 18%;
+  --ph-y2: 72%;
+  --ph-drift: 38s;
+}
+/* 5~6턴 · 한낮 — 가장 밝고 납작한 빛 */
+#screen-play[data-phase="noon"] {
+  --ph-key: 255, 244, 218;
+  --ph-key-a: .2;
+  --ph-fill: 214, 226, 242;
+  --ph-fill-a: .12;
+  --ph-vig: 18, 16, 14;
+  --ph-vig-a: .48;
+  --ph-bright: .92;
+  --ph-sat: .98;
+  --ph-x: 50%;
+  --ph-ya: 6%;
+  --ph-x2: 50%;
+  --ph-y2: 86%;
+  --ph-drift: 34s;
+}
+/* 7~8턴 · 노을 — 서쪽의 주황, 길게 드리운 그림자 */
+#screen-play[data-phase="dusk"] {
+  --ph-key: 255, 158, 84;
+  --ph-key-a: .3;
+  --ph-fill: 120, 92, 168;
+  --ph-fill-a: .12;
+  --ph-vig: 30, 12, 6;
+  --ph-vig-a: .6;
+  --ph-bright: .82;
+  --ph-sat: 1.04;
+  --ph-x: 16%;
+  --ph-ya: 24%;
+  --ph-x2: 84%;
+  --ph-y2: 18%;
+  --ph-drift: 30s;
+}
+/* 9~10턴 · 긴장된 밤 — 차가운 달빛과 낮은 붉은 기운 */
+#screen-play[data-phase="night"] {
+  --ph-key: 118, 150, 224;
+  --ph-key-a: .2;
+  --ph-fill: 255, 88, 58;
+  --ph-fill-a: .1;
+  --ph-vig: 4, 6, 14;
+  --ph-vig-a: .76;
+  --ph-bright: .74;
+  --ph-sat: .9;
+  --ph-x: 68%;
+  --ph-ya: 10%;
+  --ph-x2: 24%;
+  --ph-y2: 78%;
+  --ph-drift: 26s;
+}
+
+#screen-play .stage__vignette {
+  background:
+    radial-gradient(58% 44% at var(--ph-x) var(--ph-ya), rgba(var(--ph-key), var(--ph-key-a)), transparent 70%),
+    radial-gradient(48% 36% at var(--ph-x2) var(--ph-y2), rgba(var(--ph-fill), var(--ph-fill-a)), transparent 72%),
+    radial-gradient(120% 86% at 50% 42%, transparent 40%, rgba(var(--ph-vig), var(--ph-vig-a)) 100%),
+    linear-gradient(to bottom, rgba(var(--ph-vig), .5), transparent 22%, transparent 54%, rgba(var(--ph-vig), .84));
+  transition: background 1.2s ease;
+}
+
+/* 무대 조명 — 위에서 내려오는 두 줄기 */
+.stage__glow {
+  display: block;
+  position: absolute;
+  inset: -14% -8% auto;
+  height: 78%;
+  z-index: 2;
+  pointer-events: none;
+  opacity: .9;
+  mix-blend-mode: screen;
+  background:
+    radial-gradient(44% 62% at 26% 0%, rgba(var(--ph-key), calc(var(--ph-key-a) * 1.7)), transparent 68%),
+    radial-gradient(36% 54% at 78% 0%, rgba(var(--ph-fill), calc(var(--ph-fill-a) * 1.7)), transparent 70%);
+  filter: blur(12px);
+  animation: v9StageGlow 11s ease-in-out infinite;
+  transition: background 1.2s ease, opacity 1s ease;
+}
+@keyframes v9StageGlow {
+  0%, 100% { opacity: .66; }
+  50% { opacity: .96; }
+}
+
+/* 배경 — 턴마다 아주 천천히 밀고 당기는 카메라 */
+.stage__drift {
+  width: 100%;
+  height: 100%;
+  transform-origin: 50% 56%;
+  will-change: transform;
+  animation: v9DriftA var(--ph-drift, 38s) ease-in-out infinite alternate;
+}
+#screen-play[data-phase="dawn"] .stage__drift { animation-name: v9DriftB; }
+#screen-play[data-phase="morning"] .stage__drift { animation-name: v9DriftC; }
+#screen-play[data-phase="noon"] .stage__drift { animation-name: v9DriftD; }
+#screen-play[data-phase="dusk"] .stage__drift { animation-name: v9DriftE; }
+#screen-play[data-phase="night"] .stage__drift { animation-name: v9DriftF; }
+@keyframes v9DriftA { from { transform: scale(1.015) translate3d(0, 0, 0); } to { transform: scale(1.07) translate3d(-1.2%, -1%, 0); } }
+@keyframes v9DriftB { from { transform: scale(1.02) translate3d(1.1%, .3%, 0); } to { transform: scale(1.085) translate3d(-.7%, -1.4%, 0); } }
+@keyframes v9DriftC { from { transform: scale(1.015) translate3d(-.8%, .7%, 0); } to { transform: scale(1.065) translate3d(1.1%, -1.5%, 0); } }
+@keyframes v9DriftD { from { transform: scale(1.02) translate3d(.5%, -1.2%, 0); } to { transform: scale(1.075) translate3d(-1.4%, .5%, 0); } }
+@keyframes v9DriftE { from { transform: scale(1.03) translate3d(-1%, .8%, 0); } to { transform: scale(1.09) translate3d(1%, -1.3%, 0); } }
+@keyframes v9DriftF { from { transform: scale(1.05) translate3d(-.9%, 1%, 0); } to { transform: scale(1.12) translate3d(1%, -1.4%, 0); } }
+
+#screen-play .stage__layer--bg img {
+  filter: saturate(var(--ph-sat)) contrast(1.06) brightness(var(--ph-bright));
+  transition: transform 2.4s cubic-bezier(.2, .7, .2, 1), filter 1.4s ease;
+}
+
+/* 스탯 분위기 — 위기(체력·재산)와 순조(네 수치 모두 높음) */
+#screen-play[data-climate="crisis"] .stage__vignette::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 110px 26px rgba(168, 42, 18, .34), inset 0 0 34px 4px rgba(120, 20, 6, .28);
+  animation: v9Crisis 4.6s ease-in-out infinite;
+}
+#screen-play[data-climate="crisis"] .stage__layer--bg img {
+  filter: saturate(.72) contrast(1.08) brightness(.76);
+}
+@keyframes v9Crisis {
+  0%, 100% { opacity: .5; }
+  50% { opacity: .88; }
+}
+#screen-play[data-climate="golden"] .stage__vignette::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 90px 12px rgba(217, 176, 106, .16);
+}
+#screen-play[data-climate="golden"] .stage__glow { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .stage__drift,
+  .stage__glow,
+  #screen-play[data-climate="crisis"] .stage__vignette::before { animation: none !important; }
+  .stage__drift { transform: none !important; }
+}

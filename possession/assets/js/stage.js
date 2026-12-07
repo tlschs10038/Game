@@ -8,6 +8,8 @@
  *  · 오디오 파일 없음. 파티클 스프라이트는 오프스크린 캔버스에 한 번만 그린다.
  */
 
+import { artKeyFor } from './era-art.js';
+
 const PRESET = {
   ancient: { tint: '#1a1410', glow: '#e8b26a', accents: ['dust', 'ember', 'firefly'], weather: 'wind' },
   goryeo: { tint: '#141118', glow: '#c9a06a', accents: ['dust', 'firefly', 'mist'], weather: 'wind' },
@@ -61,22 +63,20 @@ export const STAGE_BG = {
 
 /** 시나리오 제목의 낱말로 가장 맞는 배경을 고른다. 없으면 시대 기본값. */
 export function stageBgFor(game) {
-  const t = `${game?.era_title || ''} ${game?.era_visual_style || ''}`;
-  if (/우체국|편지|집배원/.test(t)) return 'modern-post';
-  if (/인쇄|활판|활자/.test(t)) return 'modern-print';
-  if (/공장|야간 반장|수출/.test(t)) return 'modern-factory';
-  if (/PC통신|모뎀|동호회/.test(t)) return 'contemp-pc';
-  if (/자취|인턴|원룸/.test(t)) return 'contemp-studio';
-  if (/궤도|데이터|2086/.test(t)) return 'sci';
-  if (/폐허|왕국|기사/.test(t)) return 'fantasy';
-  if (/개경|고려|시전/.test(t)) return 'goryeo';
-  if (/삼국|낙랑|철 장수/.test(t)) return 'ancient';
-  if (/장시|보부상|필방|조선/.test(t)) return 'joseon';
-  const era = game?.visual_era;
-  if (era === 'sci_future') return 'sci';
-  if (era === 'modern_korea') return 'modern-post';
-  if (era === 'contemporary') return 'contemp-studio';
-  return era && STAGE_BG[era] ? era : 'joseon';
+  return artKeyFor(game);
+}
+
+/**
+ * 10턴을 다섯 구간의 빛으로 나눈다 — 새벽 · 아침 · 한낮 · 저녁 · 밤.
+ * 1~2턴은 푸른 새벽, 3~4턴은 아침, 5~6턴은 한낮, 7~8턴은 노을, 9~10턴은 긴장된 밤.
+ */
+export function phaseFor(turn = 1) {
+  const n = Math.max(1, Math.min(10, Number(turn) || 1));
+  if (n <= 2) return 'dawn';
+  if (n <= 4) return 'morning';
+  if (n <= 6) return 'noon';
+  if (n <= 8) return 'dusk';
+  return 'night';
 }
 
 /** 장면마다 조금씩 다른 카메라(줌·이동) — 같은 배경도 매 턴 새로 보인다. */
@@ -132,6 +132,8 @@ export class Stage {
     this.reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches || false;
     this.pointer = { x: 0, y: 0, tx: 0, ty: 0 };
     this.critical = false;
+    this.phase = '';
+    this.climate = '';
     this._hb = 0;
     this._listeners = [];
     this._sceneToken = 0;
@@ -362,6 +364,23 @@ export class Stage {
     if (next === this.weather) return;
     this.weather = next;
     this.build(next);
+  }
+
+  /** 턴에 따른 무대 조명 — 색온도·광원 위치·미세 줌을 바꾼다. */
+  setPhase(turn = 1) {
+    const next = phaseFor(turn);
+    if (next === this.phase) return;
+    this.phase = next;
+    this.root.dataset.phase = next;
+  }
+
+  /** 스탯 분위기 — crisis(위기) · golden(순조) · ''(보통). */
+  setClimate(kind = '') {
+    const next = kind === 'crisis' || kind === 'golden' ? kind : '';
+    if (next === this.climate) return;
+    this.climate = next;
+    if (next) this.root.dataset.climate = next;
+    else delete this.root.dataset.climate;
   }
 
   /* ------------------------------- 파티클 -------------------------------- */
