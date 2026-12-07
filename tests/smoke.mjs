@@ -65,7 +65,10 @@ try {
   check('홈 렌더', (await page.locator('.hero__title').count()) === 1);
   check('홈 가로 스크롤 없음', (await overflow()) <= 1, `${await overflow()}px`);
   const cardCount = await page.locator('[data-card]').count();
-  check('게임 카드 5개(시대빙의 포함)', cardCount >= 5, `${cardCount}개`);
+  check('게임 카드 5개(살아본 적 없는 오늘 포함)', cardCount >= 5, `${cardCount}개`);
+  const posTitle = (await page.textContent('[data-card="possession"] h3')) || '';
+  check('아케이드 카드 제목', posTitle.includes('살아본 적 없는 오늘'), posTitle.trim());
+  check('효과음 토글 버튼', (await page.locator('#da-sound').count()) === 1);
   if (wantShots) await page.screenshot({ path: path.join(SHOTS, 'arcade-home.png') });
 
   // 연속 3일을 심으면 홈에 배지가 보인다.
@@ -106,6 +109,16 @@ try {
   check('한 판 종료 후 모달', modal === 1, `${modal}`);
   check('오늘 날짜 기록', !!saved?.days?.includes(today), JSON.stringify(saved?.days || null));
   check('모달 연속 줄', modalStreak.includes('1일 연속'), modalStreak.trim());
+  const rankInfo = await page.evaluate(() => ({
+    rank: document.querySelector('#da-modal-rank')?.getAttribute('data-rank') || '',
+    stamp: document.querySelector('#da-modal-rank-letter')?.textContent || '',
+    card: !!document.querySelector('#da-modal-card') && !document.querySelector('#da-modal-card').hidden,
+    stats: document.querySelectorAll('#da-modal-stats li').length,
+    save: !!document.querySelector('#da-modal-save-btn') && !document.querySelector('#da-modal-save-btn').hidden,
+  }));
+  check('결과 랭크 S/A/B/C', ['S', 'A', 'B', 'C'].includes(rankInfo.rank) && rankInfo.stamp === rankInfo.rank, `${rankInfo.rank} · ${rankInfo.stamp}`);
+  check('결과 카드 캔버스·저장', rankInfo.card && rankInfo.save);
+  check('결과 세부 지표', rankInfo.stats >= 3, `${rankInfo.stats}개`);
   if (wantShots) await page.screenshot({ path: path.join(SHOTS, 'arcade-result.png') });
 
   check('콘솔 오류 0', errors.length === 0, errors.slice(0, 3).join(' | '));

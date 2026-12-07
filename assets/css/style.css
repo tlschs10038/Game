@@ -1538,3 +1538,154 @@ td { color: var(--text); }
   .site-header, .site-footer, .ad-slot, .toast { display: none !important; }
   body { background: #fff; color: #000; }
 }
+
+/* ==========================================================================
+   오락실 연출 (arcade.js)
+   ========================================================================== */
+.da-sound.is-off { opacity: .45; }
+.da-sound svg { width: 19px; height: 19px; }
+
+/* 콤보 */
+#da-combo {
+  position: fixed; left: 50%; top: 22%; transform: translate(-50%, -50%) scale(.6);
+  z-index: 60; pointer-events: none; opacity: 0;
+  display: flex; flex-direction: column; align-items: center;
+  font-family: var(--font-mono, ui-monospace, Menlo, monospace);
+  filter: drop-shadow(0 0 18px rgba(255, 209, 102, .55));
+}
+#da-combo.is-on { animation: comboPop .82s cubic-bezier(.2, 1.4, .3, 1) forwards; }
+#da-combo b {
+  font-size: 13px; letter-spacing: .32em; color: #ffd166;
+}
+#da-combo span {
+  font-size: 64px; font-weight: 900; line-height: 1;
+  color: #fff3c4; -webkit-text-stroke: 2px #d98f00;
+}
+#da-combo.is-hot span { color: #ffe680; text-shadow: 0 0 26px #ffb703, 0 0 60px #ff7b00; }
+@keyframes comboPop {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.4) rotate(-8deg); }
+  22% { opacity: 1; transform: translate(-50%, -50%) scale(1.16) rotate(2deg); }
+  55% { opacity: 1; transform: translate(-50%, -50%) scale(1) rotate(0); }
+  100% { opacity: 0; transform: translate(-50%, -58%) scale(.94); }
+}
+
+/* 플로팅 점수 */
+#da-floats { position: fixed; inset: 0; pointer-events: none; z-index: 58; overflow: hidden; }
+.da-float {
+  position: absolute; transform: translate(-50%, -50%);
+  font-family: var(--font-mono, ui-monospace, Menlo, monospace);
+  font-weight: 800; font-size: 24px; color: #e9edf5;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .8);
+  animation: floatUp 1.05s cubic-bezier(.2, .8, .3, 1) forwards;
+}
+.da-float.is-great { color: #ffd166; font-size: 32px; text-shadow: 0 0 18px rgba(255, 179, 0, .8); }
+@keyframes floatUp {
+  0% { opacity: 0; transform: translate(-50%, -20%) scale(.7); }
+  20% { opacity: 1; transform: translate(-50%, -60%) scale(1.05); }
+  100% { opacity: 0; transform: translate(-50%, -170%) scale(.9); }
+}
+
+/* 섬광·셰이크·색종이 */
+.da-flash {
+  position: fixed; inset: 0; pointer-events: none; z-index: 55; opacity: 0;
+  background: radial-gradient(circle at 50% 45%, rgba(255, 209, 102, .5), transparent 70%);
+}
+.da-flash.is-gold { background: radial-gradient(circle at 50% 45%, rgba(255, 209, 102, .55), transparent 70%); }
+.da-flash.is-blue { background: radial-gradient(circle at 50% 45%, rgba(76, 201, 240, .4), transparent 70%); }
+.da-flash.is-on { animation: daFlash .26s ease-out; }
+@keyframes daFlash { 0% { opacity: 1; } 100% { opacity: 0; } }
+
+.da-shake { animation: daShakeDo .42s cubic-bezier(.36, .07, .19, .97); }
+@keyframes daShakeDo {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(calc(-4px * var(--da-shake, 1)), 1px) rotate(-.4deg); }
+  45% { transform: translate(calc(4px * var(--da-shake, 1)), -1px) rotate(.35deg); }
+  70% { transform: translate(calc(-2px * var(--da-shake, 1)), 0); }
+}
+
+#da-confetti { position: fixed; inset: 0; pointer-events: none; z-index: 59; overflow: hidden; }
+#da-confetti i {
+  position: absolute; top: -4vh; width: 9px; height: 16px; border-radius: 2px;
+  animation: confettiFall 2.2s linear forwards;
+}
+@keyframes confettiFall {
+  0% { transform: translateY(0) rotate(0); opacity: 1; }
+  100% { transform: translateY(112vh) rotate(520deg); opacity: .9; }
+}
+
+/* 결과 모달 — 랭크 스탬프 */
+.modal__rank {
+  display: flex; align-items: center; gap: 16px; justify-content: center;
+  margin: 4px 0 10px;
+}
+.modal__rank[hidden] { display: none; }
+.modal__rank-letter {
+  width: 92px; height: 92px; flex: none;
+  display: grid; place-items: center;
+  border-radius: 50%;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 56px; font-weight: 900;
+  color: var(--rank-color, #ffd166);
+  border: 4px solid var(--rank-color, #ffd166);
+  background: color-mix(in srgb, var(--rank-color, #ffd166) 14%, transparent);
+  box-shadow: 0 0 26px color-mix(in srgb, var(--rank-color, #ffd166) 40%, transparent);
+  transform: rotate(-8deg);
+}
+.modal__rank[data-rank="S"] .modal__rank-letter { animation: rankStamp .6s cubic-bezier(.2, 1.6, .3, 1); }
+.modal__rank[data-rank="A"] .modal__rank-letter { animation: rankStamp .5s cubic-bezier(.2, 1.4, .3, 1); }
+@keyframes rankStamp {
+  0% { transform: scale(2.4) rotate(-26deg); opacity: 0; }
+  60% { transform: scale(.92) rotate(-6deg); opacity: 1; }
+  100% { transform: scale(1) rotate(-8deg); opacity: 1; }
+}
+.modal__rank-meta { display: flex; flex-direction: column; gap: 3px; text-align: left; }
+.modal__rank-meta b { font-size: 17px; letter-spacing: .02em; color: var(--rank-color, #ffd166); }
+.modal__rank-meta i { font-style: normal; font-size: 13px; opacity: .7; }
+
+.modal__stats {
+  list-style: none; margin: 6px 0 10px; padding: 0;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px;
+}
+.modal__stats[hidden] { display: none; }
+.modal__stats li {
+  display: flex; justify-content: space-between; gap: 8px;
+  padding: 7px 10px; border-radius: 8px;
+  background: var(--surface-2, rgba(255, 255, 255, .05));
+  font-size: 12.5px;
+}
+.modal__stats li span { opacity: .6; }
+.modal__stats li b { font-family: var(--font-mono, ui-monospace, monospace); font-weight: 700; }
+
+.modal__poster {
+  width: 100%; max-width: 260px; height: auto; margin: 4px auto 10px;
+  border-radius: 12px; border: 1px solid rgba(255, 255, 255, .12);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .45);
+  display: block;
+}
+.modal__poster[hidden] { display: none; }
+.modal__cta {
+  display: block; margin-top: 12px; padding: 9px 10px;
+  border-radius: 9px; text-align: center; text-decoration: none;
+  font-size: 12.5px; color: var(--text, #e9edf5);
+  background: linear-gradient(100deg, rgba(255, 209, 102, .16), rgba(76, 201, 240, .12));
+  border: 1px solid rgba(255, 209, 102, .28);
+}
+.modal__cta:hover { border-color: rgba(255, 209, 102, .6); }
+
+/* 오락실 감성 — 무대 스캔라인 */
+.board2048, .bb-stage, .memory-grid, .reaction-stage { position: relative; }
+.board2048::after, .reaction-stage::after, .bb-stage::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; opacity: .45;
+  background: repeating-linear-gradient(to bottom, rgba(255, 255, 255, .035) 0 1px, transparent 1px 3px);
+  mix-blend-mode: overlay; opacity: .5;
+}
+@media (prefers-reduced-motion: reduce) {
+  #da-combo, .da-float, .da-flash, .da-shake, #da-confetti i,
+  .modal__rank[data-rank] .modal__rank-letter { animation: none !important; }
+}
+
+.modal__share-wrap { margin: 6px 0 10px; border-radius: 10px; background: var(--surface-2, rgba(255,255,255,.05)); padding: 2px 12px; }
+.modal__share-wrap summary { cursor: pointer; padding: 9px 0; font-size: 12.5px; opacity: .7; }
+.modal__share-wrap[open] summary { border-bottom: 1px solid rgba(255,255,255,.08); }
+.modal__share-wrap .modal__share { max-height: 180px; overflow: auto; margin: 8px 0 10px; }
+.modal .modal__card { max-height: 78vh; overflow-y: auto; overscroll-behavior: contain; }

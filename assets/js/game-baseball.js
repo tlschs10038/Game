@@ -175,6 +175,7 @@
     renderSlots();
     renderHistory();
     updateStats();
+    if (DA.arcade) { DA.arcade.combo.reset(); DA.arcade.sfx.select(); }
     DA.qsa('[data-mode-btn]').forEach(function (btn) {
       btn.setAttribute('aria-pressed', btn.getAttribute('data-mode-btn') === mode ? 'true' : 'false');
     });
@@ -213,19 +214,38 @@
     lines = lines.concat(emoji);
     lines.push(DA.pageUrl());
 
-    DA.showResult({
-      kicker: mode === 'daily' ? '오늘의 숫자야구' : '자유 모드 결과',
-      title: won ? (isRecord ? '최고 기록!' : '정답!') : '아쉬워요',
-      score: won ? tries + '회' : '정답 ' + secret.join(' '),
-      sub: won ? MAX_TRIES + '회 중 ' + tries + '회 만에 맞혔어요.' : '정답은 ' + secret.join(', ') + ' 이었어요. 내일 새 문제가 열립니다.',
-      shareText: lines.join('\n'),
-      onRetry: function () { newGame(mode); },
-      retryLabel: mode === 'daily' ? '오늘 다시 도전' : '새 판 시작'
-    });
+    if (won && DA.arcade) { DA.arcade.confetti(48); DA.arcade.sfx.coin(); }
+    if (DA.arcade) {
+      DA.arcade.finish({
+        game: 'baseball',
+        gameTitle: '데일리 숫자야구',
+        kicker: mode === 'daily' ? '오늘의 숫자야구' : '자유 모드 결과',
+        title: won ? (isRecord ? '최고 기록!' : '정답!') : '아쉬워요',
+        score: won ? tries + '회' : 'X',
+        scoreLabel: won ? 'TRIES' : '정답 ' + secret.join(''),
+        metrics: { won: won, tries: tries },
+        stats: [['시도', tries + ' / ' + MAX_TRIES], ['결과', won ? '정답' : '실패'], ['최고 콤보', '×' + DA.arcade.combo.best], ['정답', won ? secret.join('') : secret.join('')]],
+        sub: won ? MAX_TRIES + '회 중 ' + tries + '회 만에 맞혔어요.' : '정답은 ' + secret.join(', ') + ' 이었어요. 내일 새 문제가 열립니다.',
+        shareText: lines.join('\n'),
+        onRetry: function () { newGame(mode); },
+        retryLabel: mode === 'daily' ? '오늘 다시 도전' : '새 판 시작'
+      });
+    } else {
+      DA.showResult({
+        kicker: mode === 'daily' ? '오늘의 숫자야구' : '자유 모드 결과',
+        title: won ? (isRecord ? '최고 기록!' : '정답!') : '아쉬워요',
+        score: won ? tries + '회' : '정답 ' + secret.join(' '),
+        sub: won ? MAX_TRIES + '회 중 ' + tries + '회 만에 맞혔어요.' : '정답은 ' + secret.join(', ') + ' 이었어요. 내일 새 문제가 열립니다.',
+        shareText: lines.join('\n'),
+        onRetry: function () { newGame(mode); },
+        retryLabel: mode === 'daily' ? '오늘 다시 도전' : '새 판 시작'
+      });
+    }
   }
 
   function submit() {
     if (finished) return;
+    if (history.length >= MAX_TRIES) return;
     if (guess.length !== 4) {
       DA.toast('숫자 4개를 모두 입력해 주세요.');
       return;
@@ -244,6 +264,17 @@
     renderSlots();
     renderHistory();
     updateStats();
+    if (DA.arcade) {
+      if (res.s > 0) {
+        DA.arcade.sfx.good(res.s);
+        DA.arcade.combo.hit();
+        DA.arcade.float(res.s + 'S ' + res.b + 'B', { kind: res.s >= 2 ? 'great' : 'plain' });
+        if (res.s >= 2) DA.arcade.flash('gold');
+      } else {
+        DA.arcade.sfx.bad();
+        DA.arcade.combo.miss();
+      }
+    }
 
     if (res.s === 4) {
       setTimeout(function () { finish(true); }, 320);

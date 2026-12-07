@@ -107,6 +107,7 @@
     if (state === 'wait') {
       clearTimeout(timer);
       earlyCount += 1;
+      if (DA.arcade) { DA.arcade.sfx.bad(); DA.arcade.combo.miss(); DA.arcade.shake(stage, 0.6); }
       setStage('early', '너무 빨라요!', '초록색이 된 뒤에 눌러야 기록됩니다. 이번 판은 다시 합니다.', '!');
       timer = setTimeout(function () { beginRound(); }, 950);
       return;
@@ -114,6 +115,12 @@
     if (state === 'go') {
       var ms = now() - goTime;
       rounds.push(ms);
+      if (DA.arcade) {
+        DA.arcade.sfx.good(rounds.length);
+        DA.arcade.float(Math.round(ms) + 'ms', { kind: ms <= 250 ? 'great' : 'plain' });
+        if (ms <= 280) DA.arcade.combo.hit(); else DA.arcade.combo.miss();
+        if (ms <= 200) { DA.arcade.flash('gold'); DA.arcade.confetti(14); }
+      }
       setStage('result', Math.round(ms) + 'ms', '잘했어요! 다음 판을 준비합니다…', '✓');
       renderRounds();
       updateStats();
@@ -154,15 +161,35 @@
       DA.pageUrl()
     ];
 
-    DA.showResult({
-      kicker: mode === 'daily' ? '오늘의 반응속도' : '자유 모드 결과',
-      title: isRecord ? '개인 최고 기록!' : rank.label,
-      score: avg + 'ms',
-      sub: rank.label + ' · ' + rank.pct + ' — ' + rank.hint + (earlyCount ? ' (성급한 클릭 ' + earlyCount + '회)' : ''),
-      shareText: lines.join('\n'),
-      onRetry: function () { start(); },
-      retryLabel: '5회 다시 재기'
-    });
+    if (DA.arcade) {
+      var letter = rank.index <= 1 ? 'S' : rank.index === 2 ? 'A' : rank.index <= 4 ? 'B' : 'C';
+      var colors = { S: '#ffd166', A: '#06d6a0', B: '#4cc9f0', C: '#adb5bd' };
+      DA.arcade.finish({
+        game: 'reaction',
+        rank: { letter: letter, label: letter + ' 랭크', title: rank.label, pct: rank.pct, color: colors[letter], hint: rank.hint },
+        gameTitle: '순간 반응속도',
+        kicker: mode === 'daily' ? '오늘의 반응속도' : '자유 모드 결과',
+        title: isRecord ? '개인 최고 기록!' : rank.label,
+        score: avg + 'ms',
+        scoreLabel: 'AVERAGE',
+        metrics: { avg: avg },
+        stats: [['평균', avg + 'ms'], ['최고', Math.round(Math.min.apply(null, rounds)) + 'ms'], ['최고 콤보', '×' + DA.arcade.combo.best], ['성급한 클릭', earlyCount + '회']],
+        sub: rank.hint + (earlyCount ? ' (성급한 클릭 ' + earlyCount + '회)' : ''),
+        shareText: lines.join('\n'),
+        onRetry: function () { start(); },
+        retryLabel: '5회 다시 재기'
+      });
+    } else {
+      DA.showResult({
+        kicker: mode === 'daily' ? '오늘의 반응속도' : '자유 모드 결과',
+        title: isRecord ? '개인 최고 기록!' : rank.label,
+        score: avg + 'ms',
+        sub: rank.hint + (earlyCount ? ' (성급한 클릭 ' + earlyCount + '회)' : ''),
+        shareText: lines.join('\n'),
+        onRetry: function () { start(); },
+        retryLabel: '5회 다시 재기'
+      });
+    }
     updateStats();
   }
 
@@ -170,6 +197,7 @@
     clearTimeout(timer);
     rounds = [];
     earlyCount = 0;
+    if (DA.arcade) { DA.arcade.combo.reset(); DA.arcade.sfx.select(); }
     rng = mode === 'daily' ? DA.dailyRng('reaction') : Math.random;
     if (listEl) listEl.innerHTML = '';
     updateStats();
