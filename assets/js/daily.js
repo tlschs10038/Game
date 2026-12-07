@@ -155,7 +155,7 @@
         if (Object.prototype.hasOwnProperty.call(record, k)) clean[k] = record[k];
       }
       store.set(daily.key(game), clean);
-      // 같은 origin 의 타인의 오늘(/possession/)에 "오늘 한 판 끝냈다"를 알린다.
+      // 같은 origin 의 시대빙의(/possession/)에 "오늘 한 판 끝냈다"를 알린다.
       store.set('daily.cleared', { date: kstDateKey(), game: game, at: Date.now() });
       return clean;
     }
@@ -178,7 +178,7 @@
         v.done[game] = Date.now();
         store.set('stamp', v);
       }
-      // 한 판을 끝냈으니 오늘을 연속 기록에 남긴다( 타인의 오늘과 공유 ).
+      // 한 판을 끝냈으니 오늘을 연속 기록에 남긴다( 시대빙의와 공유 ).
       streak.markToday();
       return stamp.count();
     },
@@ -193,7 +193,7 @@
     has: function (game) { return !!stamp.load().done[game]; }
   };
 
-  /* 연속 플레이 — 타인의 오늘(/Game/possession/)와 같은 키를 쓴다 */
+  /* 연속 플레이 — 시대빙의(/Game/possession/)와 같은 키를 쓴다 */
   var STREAK_KEY = 'streak.v1';
   var STREAK_TIERS = [
     { days: 30, title: '한 달의 손' },
@@ -317,15 +317,23 @@
     wrap.innerHTML =
       '<div class="modal__card" role="document">' +
         '<p class="eyebrow" id="da-modal-kicker">오늘의 결과</p>' +
-        '<h2 id="da-modal-title">결과</h2>' +
+        '<h2 id="da-modal-title" tabindex="-1" style="outline:none">결과</h2>' +
+        '<div class="modal__rank" id="da-modal-rank" hidden>' +
+          '<span class="modal__rank-letter" id="da-modal-rank-letter">S</span>' +
+          '<span class="modal__rank-meta"><b id="da-modal-rank-label">S 랭크</b><i id="da-modal-rank-title"></i></span>' +
+        '</div>' +
         '<p class="modal__score" id="da-modal-score">0</p>' +
         '<p class="modal__sub" id="da-modal-sub"></p>' +
+        '<ul class="modal__stats" id="da-modal-stats" hidden></ul>' +
         '<p class="modal__streak" id="da-modal-streak" hidden></p>' +
-        '<div class="modal__share" id="da-modal-share"></div>' +
+        '<canvas class="modal__poster" id="da-modal-card" width="1080" height="1350" hidden></canvas>' +
+        '<details class="modal__share-wrap"><summary>공유 문구 보기</summary><div class="modal__share" id="da-modal-share"></div></details>' +
         '<div class="modal__actions">' +
           '<button type="button" class="btn btn--primary" id="da-modal-share-btn">결과 공유하기</button>' +
+          '<button type="button" class="btn btn--ghost" id="da-modal-save-btn" hidden>결과 카드 저장</button>' +
           '<button type="button" class="btn btn--ghost" id="da-modal-close-btn">닫기</button>' +
         '</div>' +
+        '<a class="modal__cta" href="possession/">오늘의 시대 살아보기 — 아케이드 1판이면 시작 운 +5 →</a>' +
         '<button type="button" class="btn btn--ghost btn--block btn--sm" id="da-modal-retry-btn" style="margin-top:8px">다시 하기</button>' +
       '</div>';
     document.body.appendChild(wrap);
@@ -368,6 +376,63 @@
     box.textContent = opts.shareText || '';
     box.style.display = opts.shareText ? '' : 'none';
 
+    // 랭크 스탬프 (S/A/B/C) — arcade.js 가 넘긴다.
+    var rankEl = document.getElementById('da-modal-rank');
+    if (rankEl) {
+      var r = opts.rank;
+      rankEl.hidden = !r;
+      if (r) {
+        rankEl.setAttribute('data-rank', r.letter);
+        rankEl.style.setProperty('--rank-color', r.color || '#ffd166');
+        document.getElementById('da-modal-rank-letter').textContent = r.letter;
+        document.getElementById('da-modal-rank-label').textContent = r.label + ' · ' + r.pct;
+        document.getElementById('da-modal-rank-title').textContent = r.title;
+        rankEl.classList.remove('is-stamp');
+        void rankEl.offsetWidth;
+        rankEl.classList.add('is-stamp');
+      }
+    }
+
+    // 세부 지표
+    var statsEl = document.getElementById('da-modal-stats');
+    if (statsEl) {
+      var stats = opts.stats || [];
+      statsEl.hidden = !stats.length;
+      statsEl.innerHTML = stats.map(function (row) {
+        return '<li><span>' + row[0] + '</span><b>' + row[1] + '</b></li>';
+      }).join('');
+    }
+
+    // 공유 카드 미리보기
+    var card = document.getElementById('da-modal-card');
+    var saveBtn = document.getElementById('da-modal-save-btn');
+    if (card && opts.cardData && DA.arcade) {
+      DA.arcade.drawCard(card, opts.cardData);
+      card.hidden = false;
+      if (saveBtn) {
+        saveBtn.hidden = false;
+        saveBtn.onclick = function () {
+          try {
+            card.toBlob(function (blob) {
+              if (!blob) { toast('카드를 저장하지 못했어요.'); return; }
+              var url = URL.createObjectURL(blob);
+              var a = document.createElement('a');
+              a.href = url;
+              a.download = '데일리-아케이드-' + DA.kstDateKey() + '-' + (opts.cardData.rank ? opts.cardData.rank.letter : 'C') + '.png';
+              document.body.appendChild(a);
+              a.click();
+              a.remove();
+              setTimeout(function () { URL.revokeObjectURL(url); }, 3000);
+              toast('결과 카드를 저장했어요.');
+            }, 'image/png');
+          } catch (e) { toast('카드를 저장하지 못했어요.'); }
+        };
+      }
+    } else if (card) {
+      card.hidden = true;
+      if (saveBtn) saveBtn.hidden = true;
+    }
+
     shareBtn.onclick = function () {
       share(opts.shareText || '', opts.shareTitle || '데일리 아케이드');
     };
@@ -385,7 +450,10 @@
     }
 
     wrap.classList.add('is-open');
-    document.getElementById('da-modal-close-btn').focus();
+    // 모달은 위에서부터 읽는다 — 닫기 버튼으로 포커스를 옮기면 아래로 스크롤된다.
+    try { wrap.querySelector('.modal__card').scrollTop = 0; } catch (e) { /* noop */ }
+    var titleEl = document.getElementById('da-modal-title');
+    if (titleEl) titleEl.focus({ preventScroll: true });
   }
 
   /* ---------- 반응속도 등급 ---------- */

@@ -179,15 +179,32 @@
       DA.pageUrl()
     ];
 
-    DA.showResult({
-      kicker: state.mode === 'daily' ? '오늘의 숫자 퍼즐' : '자유 모드 결과',
-      title: isRecord ? '새 최고 기록!' : '게임 종료',
-      score: DA.fmtInt(state.score) + '점',
-      sub: '최고 타일 ' + tile + ' · ' + state.moves + '수 · ' + DA.kstShort() + ' 기준',
-      shareText: lines.join('\n'),
-      onRetry: function () { newGame(state.mode); },
-      retryLabel: '한 판 더 하기'
-    });
+    if (DA.arcade) {
+      DA.arcade.finish({
+        game: '2048',
+        gameTitle: '숫자 퍼즐 · 2048',
+        kicker: state.mode === 'daily' ? '오늘의 숫자 퍼즐' : '자유 모드 결과',
+        title: isRecord ? '새 최고 기록!' : '게임 종료',
+        score: DA.fmtInt(state.score),
+        scoreLabel: 'SCORE',
+        metrics: { score: state.score, tile: tile },
+        stats: [['최고 타일', tile], ['이동', state.moves + '수'], ['최고 콤보', '×' + DA.arcade.combo.best], ['날짜', DA.kstShort()]],
+        sub: '최고 타일 ' + tile + ' · ' + state.moves + '수 · ' + DA.kstShort() + ' 기준',
+        shareText: lines.join('\n'),
+        onRetry: function () { newGame(state.mode); },
+        retryLabel: '한 판 더 하기'
+      });
+    } else {
+      DA.showResult({
+        kicker: state.mode === 'daily' ? '오늘의 숫자 퍼즐' : '자유 모드 결과',
+        title: isRecord ? '새 최고 기록!' : '게임 종료',
+        score: DA.fmtInt(state.score) + '점',
+        sub: '최고 타일 ' + tile + ' · ' + state.moves + '수 · ' + DA.kstShort() + ' 기준',
+        shareText: lines.join('\n'),
+        onRetry: function () { newGame(state.mode); },
+        retryLabel: '한 판 더 하기'
+      });
+    }
   }
 
   function move(dir) {
@@ -211,9 +228,7 @@
     }
 
     if (!moved) {
-      boardEl.classList.remove('is-shaking');
-      void boardEl.offsetWidth;
-      boardEl.classList.add('is-shaking');
+      if (DA.arcade) { DA.arcade.shake(boardEl, 0.5); DA.arcade.sfx.bad(); }
       return;
     }
 
@@ -228,6 +243,16 @@
     }
 
     render(newIndex, merged);
+    if (DA.arcade) {
+      if (gained > 0) {
+        DA.arcade.sfx.merge(maxTile());
+        DA.arcade.float('+' + DA.fmtInt(gained));
+        DA.arcade.combo.hit();
+        if (merged.length >= 2) DA.arcade.confetti(8, ['#ffd166', '#4cc9f0']);
+      } else {
+        DA.arcade.combo.miss();
+      }
+    }
     saveDaily();
 
     if (isGameOver()) {
@@ -248,6 +273,7 @@
     spawn();
     var second = spawn();
     render(second, null);
+    if (DA.arcade) { DA.arcade.combo.reset(); DA.arcade.sfx.select(); }
 
     DA.qsa('[data-mode-btn]').forEach(function (btn) {
       btn.setAttribute('aria-pressed', btn.getAttribute('data-mode-btn') === state.mode ? 'true' : 'false');

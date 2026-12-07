@@ -125,6 +125,12 @@
     var bonus = level * 100 + pattern.length * 50;
     score += bonus;
     level += 1;
+    if (DA.arcade) {
+      DA.arcade.sfx.level(level);
+      DA.arcade.combo.hit();
+      DA.arcade.float('+' + DA.fmtInt(bonus), { kind: 'great' });
+      if (level === 5 || level === 10) DA.arcade.confetti(level === 10 ? 60 : 24);
+    }
     updateStats();
     setStatus('정답! +' + DA.fmtInt(bonus) + '점 · 다음 레벨 준비 중…');
     timer = setTimeout(showLevel, 750);
@@ -156,15 +162,32 @@
       DA.pageUrl()
     ];
 
-    DA.showResult({
-      kicker: mode === 'daily' ? '오늘의 기억력' : '자유 모드 결과',
-      title: isRecord ? '새 최고 레벨!' : '기록',
-      score: 'Lv.' + cleared,
-      sub: (reason === 'wrong' ? '패턴이 조금 달랐어요. ' : '') + DA.fmtInt(score) + '점 · ' + DA.kstShort() + ' 기준',
-      shareText: lines.join('\n'),
-      onRetry: function () { startRun(); },
-      retryLabel: '다시 도전'
-    });
+    if (DA.arcade) {
+      DA.arcade.finish({
+        game: 'memory',
+        gameTitle: '패턴 기억력',
+        kicker: mode === 'daily' ? '오늘의 기억력' : '자유 모드 결과',
+        title: isRecord ? '새 최고 레벨!' : '기록',
+        score: 'Lv.' + cleared,
+        scoreLabel: 'LEVEL',
+        metrics: { level: cleared },
+        stats: [['점수', DA.fmtInt(score) + '점'], ['최고 레벨', 'Lv.' + cleared], ['최고 콤보', '×' + DA.arcade.combo.best], ['날짜', DA.kstShort()]],
+        sub: (reason === 'wrong' ? '패턴이 조금 달랐어요. ' : '') + DA.fmtInt(score) + '점 · ' + DA.kstShort() + ' 기준',
+        shareText: lines.join('\n'),
+        onRetry: function () { startRun(); },
+        retryLabel: '다시 도전'
+      });
+    } else {
+      DA.showResult({
+        kicker: mode === 'daily' ? '오늘의 기억력' : '자유 모드 결과',
+        title: isRecord ? '새 최고 레벨!' : '기록',
+        score: 'Lv.' + cleared,
+        sub: (reason === 'wrong' ? '패턴이 조금 달랐어요. ' : '') + DA.fmtInt(score) + '점 · ' + DA.kstShort() + ' 기준',
+        shareText: lines.join('\n'),
+        onRetry: function () { startRun(); },
+        retryLabel: '다시 도전'
+      });
+    }
   }
 
   function pick(index) {
@@ -172,6 +195,7 @@
     if (picked.indexOf(index) !== -1) return;
     if (pattern.indexOf(index) === -1) {
       cells[index].classList.add('is-wrong');
+      if (DA.arcade) { DA.arcade.sfx.bad(); DA.arcade.combo.miss(); DA.arcade.shake(gridEl, 1); }
       phase = 'show';
       for (var i = 0; i < cells.length; i++) cells[i].setAttribute('disabled', 'disabled');
       /* 정답을 잠깐 보여 준다 */
@@ -204,6 +228,7 @@
     score = 0;
     picked = [];
     phase = 'idle';
+    if (DA.arcade) { DA.arcade.combo.reset(); DA.arcade.sfx.select(); }
     rng = mode === 'daily' ? DA.dailyRng('memory') : Math.random;
     touchStreak();
     updateStats();
