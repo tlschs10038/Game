@@ -247,8 +247,12 @@ body.sub .eyebrow::before {
   letter-spacing: .05em;
   color: var(--sp-dim);
 }
-body.sub .crumbs a { color: var(--sp-ink-2); text-decoration: none; border-bottom: 1px solid var(--sp-line-2); }
+.crumbs a { color: var(--sp-ink-2); text-decoration: none; border-bottom: 1px solid var(--sp-line-2); }
 body.sub .crumbs a:hover { color: var(--sp-gold-2); border-bottom-color: var(--sp-gold); }
+@media (max-width: 480px) {
+  body.sub .crumbs > a:first-child,
+  body.sub .crumbs > span[aria-hidden="true"]:first-of-type { display: none; }
+}
 
 /* -------------------------------- 본문 ---------------------------------- */
 body.sub .prose { color: var(--sp-ink-2); max-width: none; }
