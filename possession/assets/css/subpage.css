@@ -153,8 +153,8 @@ body.sub .nav .lang:hover { border-color: var(--sp-line-2); }
 }
 .sub-hero--plain .sub-hero__art::after {
   background:
-    linear-gradient(to bottom, transparent 40%, rgba(8, 9, 11, .75) 100%),
-    repeating-linear-gradient(90deg, rgba(246, 240, 226, .022) 0 1px, transparent 1px 120px);
+    radial-gradient(70% 70% at 50% 0%, transparent 30%, rgba(8, 9, 11, .55) 100%),
+    linear-gradient(to bottom, transparent 38%, rgba(8, 9, 11, .8) 100%);
 }
 .sub-hero__beam {
   position: absolute;
