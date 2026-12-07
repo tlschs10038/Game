@@ -1477,9 +1477,9 @@ function finish(kind) {
   if (fastEnd) {
     fastEnd.hidden = false;
     fastEnd.setAttribute('aria-pressed', String(state.fast));
-    fastEnd.textContent = state.fast ? t('start.fastOn') : t('start.fast');
+    setToggleLabel(fastEnd, state.fast ? t('start.fastOn') : t('start.fast'));
     fastEnd.classList.toggle('is-on', state.fast);
-    fastEnd.onclick = () => { toggleFast(); fastEnd.classList.toggle('is-on', state.fast); fastEnd.textContent = state.fast ? t('start.fastOn') : t('start.fast'); };
+    fastEnd.onclick = () => { toggleFast(); fastEnd.classList.toggle('is-on', state.fast); setToggleLabel(fastEnd, state.fast ? t('start.fastOn') : t('start.fast')); };
   }
 
   const emojiBtn = $('#btn-emoji');
@@ -1705,7 +1705,7 @@ function wireNarration() {
   const paint = () => {
     const on = narration.enabled;
     btn.setAttribute('aria-pressed', String(on));
-    btn.textContent = on ? t('narr.on') : (narration.supported ? t('narr.off') : t('narr.no'));
+    setToggleLabel(btn, on ? t('narr.on') : (narration.supported ? t('narr.off') : t('narr.no')));
     btn.classList.toggle('is-off', !on);
   };
   paint();
@@ -2165,13 +2165,20 @@ function itemsByEra() {
   return ITEM_PACKS;
 }
 
+/** 스위치 라벨만 바꾼다 — textContent 로 갈아끼우면 트랙 요소가 사라진다. */
+function setToggleLabel(btn, text) {
+  const label = btn.querySelector('span:not(.switch__track):not(.switch__knob)');
+  if (label) label.textContent = text;
+  else btn.textContent = text;
+}
+
 /* --------------------------------- 소리 --------------------------------- */
 function wireSound() {
   const btn = $('#btn-sound');
   if (!btn) return;
   const paint = () => {
     btn.setAttribute('aria-pressed', String(sfx.enabled));
-    btn.textContent = sfx.enabled ? t('sound.on') : t('sound.off');
+    setToggleLabel(btn, sfx.enabled ? t('sound.on') : t('sound.off'));
   };
   paint();
   btn.addEventListener('click', () => {
@@ -2216,7 +2223,7 @@ function paintBgm() {
   if (btn) {
     const on = bgm.volume > 0;
     btn.setAttribute('aria-pressed', String(on));
-    btn.textContent = on ? t('bgm.on') : t('bgm.off');
+    setToggleLabel(btn, on ? t('bgm.on') : t('bgm.off'));
   }
   const label = $('#bgm-vol-label');
   if (label) label.textContent = `${t('bgm.volume')} ${Math.round(bgm.volume * 100)}`;
@@ -2363,7 +2370,7 @@ function paintFast() {
   wrap.hidden = !unlocked;
   if (!unlocked) return;
   btn.setAttribute('aria-pressed', String(state.fast));
-  btn.textContent = state.fast ? t('start.fastOn') : t('start.fast');
+  setToggleLabel(btn, state.fast ? t('start.fastOn') : t('start.fast'));
   btn.classList.toggle('is-on', state.fast);
   const hint = $('#fast-hint');
   if (hint) hint.textContent = state.fast ? t('start.fastHint') : '';

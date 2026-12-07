@@ -2017,3 +2017,38 @@ body.is-ended #feedback .fb__summary,
 body.is-title #feedback .fb__summary { color: #f0e8d8 !important; }
 body.is-ended #feedback .fb__note,
 body.is-title #feedback .fb__note { background: #16171c !important; border-color: rgba(246, 240, 226, .2) !important; }
+
+/* 스위치 — i 대신 전용 요소(전역 i 규칙 회피) */
+.switch__track {
+  width: 38px;
+  height: 22px;
+  border-radius: 999px;
+  border: 1px solid var(--v9-line-2);
+  background: rgba(255, 255, 255, .06);
+  position: relative;
+  display: inline-block;
+  flex: none;
+  transition: background .2s, border-color .2s;
+}
+.switch__knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: rgba(244, 236, 220, .55);
+  transition: transform .22s var(--v9-ease), background .2s;
+}
+.switch[aria-pressed="true"] .switch__track {
+  background: rgba(217, 176, 106, .28);
+  border-color: rgba(217, 176, 106, .7);
+}
+.switch[aria-pressed="true"] .switch__knob {
+  transform: translateX(16px);
+  background: var(--v9-gold-2);
+}
+@media (min-width: 900px) {
+  .dialog__text { min-height: 2.2em; }
+  .stage__panel .dialog { padding: 15px 24px 16px; }
+}
