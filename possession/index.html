@@ -55,8 +55,8 @@
 
 <meta name="google-adsense-account" content="ca-pub-3579535751257390">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="assets/css/style.css?v=7">
-<link rel="stylesheet" href="assets/css/stage.css?v=7">
+<link rel="stylesheet" href="assets/css/style.css?v=8">
+<link rel="stylesheet" href="assets/css/stage.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">본문으로</a>
@@ -174,6 +174,8 @@
       <p>선택마다 결과 문장과 수치 변화가 바로 나오고, 체력이나 재산이 0이 되면 그 자리에서 인생이 끝납니다. 열 번을 버티면 전설·현실·몰락, 그리고 특별한 조건에서만 열리는 히든 엔딩 중 하나에 닿습니다. 엔딩에는 <b>희귀도 등급</b>과 오늘의 가능한 인생들 사이에서의 위치가 붙고, 모은 특성·소지품·엔딩은 브라우저에 <b>도감</b>으로 쌓입니다. 결과는 카드 이미지로 저장하거나 공유할 수 있습니다.</p>
       <p>때때로 <b>자물쇠 선택지</b>가 나옵니다. 특정 운명(특성)이나 소지품, 혹은 충분히 올린 수치가 있어야만 금빛으로 열리는 세 번째 선택지입니다. 열리지 않으면 다음 판을 노려 보세요. 한 판을 마치면 이번 생에 쥔 것 중 <b>하나를 다음 생의 유물</b>로 넘길 수 있고, 재산이나 평판이 92를 넘으면 표적이 되어 돌발 패널티를 받습니다. 엔딩에는 실패 원인인 <b>사인</b> 한 줄과 열 번의 선택을 요약한 <b>이모지 궤적</b>이 붙습니다.</p>
 
+      <p>엔딩에 닿으면 이번 생에서 결정적이었던 <b>갈림길</b> 두세 개를 골라, 고르지 않은 길이 어디로 향했을지 결과는 빼고 짧게 보여 줍니다. 두 번째 생부터는 아직 못 본 엔딩과 자물쇠의 조건이 도감과 엔딩 화면에 더 구체적으로 붙습니다. 모든 시대의 영어판도 같은 규칙으로 열립니다.</p>
+
       <h2>규칙</h2>
       <ul>
         <li>모든 게임은 10턴으로 끝납니다. 선택지는 보통 두 개입니다.</li>
@@ -204,6 +206,10 @@
       <details class="faq">
         <summary>같은 날의 게임을 다시 하면 운명도 바뀌나요?</summary>
         <p>시작 화면에서 운명을 다시 뽑거나, 엔딩 화면에서 '운명 새로 뽑기'를 누르면 됩니다. 같은 운명으로 다시 하려면 '다시 하기'를 누릅니다.</p>
+      </details>
+      <details class="faq">
+        <summary>영어로도 할 수 있나요?</summary>
+        <p>네. 오른쪽 위 EN 버튼으로 영어판에 들어가면 지난 인생 전체가 영어로 열립니다. 문장만 영어이고 수치·자물쇠·엔딩 조건은 한국어판과 같습니다.</p>
       </details>
       <details class="faq">
         <summary>야생 모드는 무엇이 다른가요?</summary>
@@ -354,6 +360,7 @@
       <p class="journey__emoji" id="end-emoji"></p>
       <p class="journey__legend tiny" id="end-emoji-legend"></p>
     </div>
+    <div class="crossroads" id="end-cross" hidden></div>
     <div class="codexprog codexprog--end" id="end-codex">
       <div class="codexprog__head">
         <span class="codexprog__title" id="end-codex-title" hidden></span>
@@ -363,6 +370,7 @@
       <div class="bar"><i id="end-codex-bar" style="width:0%"></i></div>
       <p class="tiny" id="end-codex-note"></p>
     </div>
+    <div class="collect" id="end-collect" hidden></div>
     <p class="npc-epilogue" id="end-npc" hidden></p>
     <div class="ach" id="end-ach"></div>
     <div class="heirloom" id="end-heirloom"></div>
@@ -435,6 +443,6 @@
   </section>
 
 
-<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/app.js?v=8"></script>
 </body>
 </html>

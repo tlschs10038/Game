@@ -1,0 +1,600 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-11-30",
+    "date": "2026-11-30",
+    "generated_at": "2026-12-07T11:02:45+09:00",
+    "generator": "manual-translation",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1920s Gyeongseong, ten lines of type",
+    "meta_description": "Become a typesetter in a Gyeongseong letterpress shop. Ten choices before censorship, unpaid wages and a night run.",
+    "keywords": [
+      "1920s Gyeongseong",
+      "letterpress",
+      "typesetter",
+      "historical story",
+      "life simulation"
+    ],
+    "og_title": "1920s Gyeongseong, the typesetter of the letterpress shop",
+    "og_description": "One piece of type could change a page. Ten nights at the press.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-11-30"
+  },
+  "sns_promo_post": {
+    "text": "In Gyeongseong, one piece of type could change a page. Ten days of a printer. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "1920s Gyeongseong, a letterpress shop",
+    "era_hook": "One piece of type changed a page, and a page changed people.",
+    "era_intro": "Behind Jongno in Gyeongseong, a small letterpress shop. Newspapers, magazines and books are printed in this narrow room. Type is heavy and ink does not come out easily. Tonight the press must turn again, and the form still does not say what will be printed.",
+    "era_visual_style": "1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "검열 강화",
+      "임금 체불",
+      "독립 출판"
+    ],
+    "starting_stats": {
+      "health": 50,
+      "wealth": 38,
+      "luck": 48,
+      "reputation": 42
+    },
+    "game_over_reason": "The press stopped, and the next page was never printed.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "Setting type before dawn. You must decide which type size carries today's first article.",
+        "visual_prompt": "letterpress workshop at dawn, metal type cases, ink rollers, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "modern_korea",
+          "press",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Set it in the largest type",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "The page caught the eye. The owner smiled, and someone wrote down your name."
+          },
+          {
+            "id": "1B",
+            "label": "Set it small and exact",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "It printed without a single wrong letter. The people who read it noticed."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "The publisher says he has no money and asks you to print the book first.",
+        "visual_prompt": "publisher in a worn coat holding manuscript, dim office, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "office",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Print on credit",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 4,
+              "luck": -6,
+              "reputation": 1
+            },
+            "outcome_text": "The book came out. Payment slipped to next month, and next month did not come."
+          },
+          {
+            "id": "2B",
+            "label": "Take the money first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "He sighed and opened his wallet. The press turned."
+          },
+          {
+            "id": "2C",
+            "label": "Hear him out, half on credit and half in cash",
+            "tags": [
+              "계산",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 5,
+              "luck": -1,
+              "reputation": 2
+            },
+            "outcome_text": "Half the bill, deferred, came back doubled the next month. The book and the man.",
+            "requires": {
+              "traits_any": [
+                "cold-reader",
+                "soft-tongue"
+              ]
+            }
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "A colonial censor orders a paragraph struck from the form. It is the heart of today's page.",
+        "visual_prompt": "censorship officer in a dark coat reading a proof sheet, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "censor",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Cut it",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": -5
+            },
+            "outcome_text": "The page went out safely. Readers noticed at once that there was less to read."
+          },
+          {
+            "id": "3B",
+            "label": "Replace it with another paragraph that keeps the meaning",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -3,
+              "luck": -4,
+              "reputation": 4
+            },
+            "outcome_text": "The censor tilted his head. The readers read it and laughed."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "Midnight, one bowl of noodles with the others. The press rests a moment.",
+        "visual_prompt": "late night workshop, bowls of noodles, tired workers, single bulb, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "night",
+          "meal"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Split the cost and eat",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -8,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The noodles were hot. Split three ways, the burden was small."
+          },
+          {
+            "id": "4B",
+            "label": "Buy a colleague a bowl",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "He nodded without a word. Next day he carried the type for you."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "In a pile of waste paper you find a box of old type worth money.",
+        "visual_prompt": "stack of old newspaper bundles, dusty type tray, light through window, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "paper",
+          "find"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Sell it for cash",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 6,
+              "luck": -1,
+              "reputation": 0
+            },
+            "outcome_text": "The type sold well. But you could never print with it again."
+          },
+          {
+            "id": "5B",
+            "label": "Leave it with the shop",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -3,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "You put the box on the shelf. Later that type saved an entire page."
+          },
+          {
+            "id": "5C",
+            "label": "Enter the type box in the ledger and leave it with the shop",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "Thanks to one line in the notebook, the box found its owner.",
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            }
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "Someone asks you to secretly print a literary magazine. If you are caught, the shop closes.",
+        "visual_prompt": "manuscript on a wooden table, closed shutters, candle, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "manuscript",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Print it",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 5,
+              "luck": -8,
+              "reputation": 4
+            },
+            "outcome_text": "You printed it overnight. The magazine circulated, and strangers began to visit the shop."
+          },
+          {
+            "id": "6B",
+            "label": "Refuse",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -7,
+              "luck": 2,
+              "reputation": -2
+            },
+            "outcome_text": "You closed the door. The magazine was printed elsewhere, and its name became someone else's."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "The workers call a meeting to demand higher wages. Go, and you may be fired.",
+        "visual_prompt": "workers gathering in a narrow courtyard, raised hands, dusk, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "workers",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Go to the meeting",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -8,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "You raised your voice. The owner made a list, and the workers learned your name."
+          },
+          {
+            "id": "7B",
+            "label": "Keep working",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": -4
+            },
+            "outcome_text": "The press turned. Outside, there was singing."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "Oil leaks under the press and a spark jumps.",
+        "visual_prompt": "printing press with sparks, smoke, hand reaching for a switch, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "press",
+          "fire"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Stop the machine",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -11,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "Orders were delayed. But the shop survived."
+          },
+          {
+            "id": "8B",
+            "label": "Put out the fire and keep printing",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -1,
+              "luck": -4,
+              "reputation": 1
+            },
+            "outcome_text": "You burned the back of your hand. The page went out on time."
+          },
+          {
+            "id": "8C",
+            "label": "Get your colleague out first and let the machine burn",
+            "tags": [
+              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 6
+            },
+            "outcome_text": "The machine burned, but everyone got out. Next day nobody was absent.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "The owner disappears, and the workers he did not pay gather at the door.",
+        "visual_prompt": "closed shop door, workers waiting, unpaid wage notices, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "shop",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Sell the remaining paper and type and share it out",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -12,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "You shared what could be shared. They remembered that day's share for a long time."
+          },
+          {
+            "id": "9B",
+            "label": "Take only your own share",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -7
+            },
+            "outcome_text": "You took your share. You did not meet the eyes of those left at the door."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "Before dawn the first page goes out. In the street people open the paper.",
+        "visual_prompt": "dawn street, people reading a newspaper, tram wires, quiet city, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "street",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Watch the reaction in the street",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "People read that paragraph aloud. Someone laughed behind you."
+          },
+          {
+            "id": "10B",
+            "label": "Go back to the shop and prepare the next page",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "The press turned again. The world was changing, little by little."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "mk-press-name",
+      "title": "The Type Left on the Page",
+      "hint": "When they ask you to strike a line, do not strike it without seeing what remains.",
+      "condition": {
+        "min_stats": {
+          "reputation": 44
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "The Typesetter With No Name",
+      "description": "Your name never appeared in that newspaper. But the type you left stayed in people's mouths. Sometimes the one who hides his name is remembered longest.",
+      "condition": {
+        "min_stats": {
+          "reputation": 49,
+          "luck": 38
+        },
+        "items_all": [
+          "mk-notebook"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Most Exact Type in Gyeongseong",
+        "description": "The pages you set had no wrong letters. People read that paper and trusted it.",
+        "condition": {
+          "min_stats": {
+            "reputation": 51,
+            "wealth": 12
+          }
+        }
+      },
+      "normal": {
+        "title": "The Typesetter of the Night Shift",
+        "description": "For ten days the press did not stop. Your fingertips were black and the pages were clean.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "A Torn Page",
+        "description": "Confiscated pages lay scattered on the floor. The type had to be gathered up again.",
+        "condition": {}
+      }
+    }
+  }
+}

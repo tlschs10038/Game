@@ -1,0 +1,601 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-02",
+    "date": "2026-12-02",
+    "generated_at": "2026-12-07T11:03:16+09:00",
+    "generator": "manual-translation",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1999 PC bulletin board, ten logins",
+    "meta_description": "Become the operator of a 1999 PC communication club that opened with a modem's noise. Ten choices before phone bills and real names.",
+    "keywords": [
+      "1999 PC communication",
+      "online club",
+      "modem era",
+      "nostalgic story",
+      "life simulation"
+    ],
+    "og_title": "1999, the operator of a PC communication club",
+    "og_description": "One line, twenty waiting readers, and a board that might burst tonight.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-02"
+  },
+  "sns_promo_post": {
+    "text": "When the modem rang, the world opened one line at a time. Ten nights of a 1999 board operator. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "1999, the operator of a PC communication club",
+    "era_hook": "When the modem rang, the world opened one line at a time. Tonight my board opens.",
+    "era_intro": "1999, when every household put a modem on the phone line. You run a small club bulletin board that comes alive at night. There is only one line, and posts go up slowly. Still, twenty-odd people are waiting for them. Tonight, for the first time, you feel the board might burst.",
+    "era_visual_style": "Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+    "visual_era": "contemporary",
+    "trending_keywords_used": [
+      "회선 독점",
+      "유료화 바람",
+      "온라인 명예훼손"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 40,
+      "luck": 50,
+      "reputation": 42
+    },
+    "game_over_reason": "The line went dead. Nobody logged in again.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "Eleven at night, the first connect tone rings out. You have to put up today's notice.",
+        "visual_prompt": "1990s room with a CRT monitor, modem lights, telephone cable, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "contemporary",
+          "computer",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Chase views with a provocative title",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "The view count jumped at once. Half the replies were curses."
+          },
+          {
+            "id": "1B",
+            "label": "Post it short but exact",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "Few saw it. But the next day someone asked the right question."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "The network company offers money to put ads on your board.",
+        "visual_prompt": "two men at a table with a contract, CRT glow, evening, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "contract",
+          "office"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Take the ads",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -4
+            },
+            "outcome_text": "Ads went up on the board. People laughed at first."
+          },
+          {
+            "id": "2B",
+            "label": "Refuse",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -8,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "The board stayed clean. The phone bill stayed the same."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "One member posted another's real name. A request to delete it comes in.",
+        "visual_prompt": "screen full of text, two hands on a keyboard, dark room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "screen",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Delete it and let it pass",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": -3
+            },
+            "outcome_text": "The post vanished. The man who wrote it carried on elsewhere."
+          },
+          {
+            "id": "3B",
+            "label": "Tell the whole board",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -6,
+              "luck": 0,
+              "reputation": 4
+            },
+            "outcome_text": "The board got loud. But a rule came out of it."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "Two in the morning, the line slows. Should you step away for a moment?",
+        "visual_prompt": "dim room, monitor glowing, empty cup, telephone, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "room",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Stay up all night",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "You answered every post. By morning your eyes were swollen and the board was clean."
+          },
+          {
+            "id": "4B",
+            "label": "Lie down for a moment",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -6,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "You closed your eyes. Two hours later two complaints were up."
+          },
+          {
+            "id": "4C",
+            "label": "Cut the line for a while and answer everything in the morning",
+            "tags": [
+              "계산",
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "The answers you left in the morning read longer than the silence did.",
+            "requires": {
+              "traits_any": [
+                "street-smart",
+                "sharp-eye"
+              ]
+            }
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "Old club files turn up in a compressed archive. People ask for them.",
+        "visual_prompt": "old floppy disks and CD cases, CRT glow, desk, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "disk",
+          "find"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Share them for a fee",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "Payments came in. The people who had expected them free quietly left."
+          },
+          {
+            "id": "5B",
+            "label": "Release them free",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "The files spread. That night the logins doubled."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "A man offers money to use your modem line at night.",
+        "visual_prompt": "two people at a doorway, telephone cable, night street, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "doorway",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Let him",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 3,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "The line got faster. Your own hours shrank."
+          },
+          {
+            "id": "6B",
+            "label": "Refuse and keep your hours",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -9,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "The line was slow, but the promise held."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "A proposal for an offline meet-up goes up. Half say yes, half are afraid.",
+        "visual_prompt": "crowded chat screen, names scrolling, then a cafe table, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "cafe",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Hold the meet-up",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "Eight came. It was awkward, and they met again the next week."
+          },
+          {
+            "id": "7B",
+            "label": "Keep it online only",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -4,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "The board carried on quietly. But offline, nobody knew you."
+          },
+          {
+            "id": "7C",
+            "label": "Publish the meet-up accounts with the receipts",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "The day you posted the accounts, someone wrote \"I trust this\" for the first time.",
+            "requires": {
+              "items_all": [
+                "ct-receipt"
+              ]
+            }
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "Smoke comes from the computer. The hard drive is burning.",
+        "visual_prompt": "CRT monitor with smoke, hand reaching for the power plug, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "fire",
+          "room"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Pull the plug and save the data",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -11,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "The drive survived. The board was still there."
+          },
+          {
+            "id": "8B",
+            "label": "Back up the posts first",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -11,
+              "wealth": -9,
+              "luck": -2,
+              "reputation": 3
+            },
+            "outcome_text": "You burned your hand. You did not lose a single post."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "The phone bill arrives. This month it has doubled.",
+        "visual_prompt": "phone bill on a table, calculator, dim lamp, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "bill",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Ask the board for donations",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "People sent a little each. Some left their names, some did not."
+          },
+          {
+            "id": "9B",
+            "label": "Switch to a paid membership",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -5
+            },
+            "outcome_text": "Membership halved. The bill got lighter."
+          },
+          {
+            "id": "9C",
+            "label": "Instead of donations, open the ad slots honestly",
+            "tags": [
+              "계산",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "Two lines of advertising paid the phone bill. The posts stayed.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "The new millennium is coming. Someone proposes a last post on the board.",
+        "visual_prompt": "screen with a countdown, many names in a list, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "countdown",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Leave a long one",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "Twenty replies came. Dawn broke."
+          },
+          {
+            "id": "10B",
+            "label": "Promise the next login and hang up",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -3,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The line dropped and the modem sound stopped. The promise stayed."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "ct-board-name",
+      "title": "The Last Post on the Board",
+      "hint": "Leave something that outlasts the view count. What you do not delete remains.",
+      "condition": {
+        "min_stats": {
+          "reputation": 42
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "The Person Behind the Nickname",
+      "description": "The board is gone. But the people who met there still remember each other's names ten years later. Your nickname never became a real name, and everyone knew who you were.",
+      "condition": {
+        "min_stats": {
+          "reputation": 46,
+          "luck": 48
+        },
+        "items_all": [
+          "ct-receipt"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Busiest Board",
+        "description": "Posts went up even at dawn. People treated that board as a neighbourhood.",
+        "condition": {
+          "min_stats": {
+            "reputation": 48,
+            "wealth": 8
+          }
+        }
+      },
+      "normal": {
+        "title": "The Connect Tone at Dawn",
+        "description": "The line was slow and the posts were short. Still, for ten days the board was alive.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "The Line Went Dead",
+        "description": "Phone bills piled up and the line was cut. The last post stayed on the board.",
+        "condition": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-11-27",
+    "date": "2026-11-27",
+    "generated_at": "2026-12-07T11:01:50+09:00",
+    "generator": "manual-translation",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "Three Kingdoms, ten bargains on the Nangnang road",
+    "meta_description": "Become an iron peddler walking the Nangnang road. Ten choices before iron prices, tolls and a fever decide what is left on your back.",
+    "keywords": [
+      "Three Kingdoms",
+      "iron peddler",
+      "Nangnang road",
+      "historical story",
+      "life simulation"
+    ],
+    "og_title": "Three Kingdoms, the iron peddler of the Nangnang road",
+    "og_description": "A lump of iron could buy a life. Ten days on the road, and one share to keep.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-11-27"
+  },
+  "sns_promo_post": {
+    "text": "In a time when a lump of iron could cost a life, one peddler walks ten days of markets. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "Three Kingdoms, the iron peddler on the Nangnang road",
+    "era_hook": "A lump of iron could buy a life. Today you keep your own share.",
+    "era_intro": "Three kingdoms faced each other across their borders, each eyeing the other's grain and iron. Men who collected tolls appeared at every pass that led to Nangnang. You are a peddler who carries iron on his back from market to market. Iron is dear, and dear things change people. At dawn today, in the first market, someone is already naming a price for your load.",
+    "era_visual_style": "ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+    "visual_era": "ancient",
+    "trending_keywords_used": [
+      "철값 폭등",
+      "길목 세금",
+      "마을 이주"
+    ],
+    "starting_stats": {
+      "health": 52,
+      "wealth": 40,
+      "luck": 48,
+      "reputation": 42
+    },
+    "game_over_reason": "The iron was left, but there was no shoulder left to carry it.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "Dawn at the market. The iron on your back is still cold. The first customer asks your price while another trader watches from behind.",
+        "visual_prompt": "sunrise over a thatched village market, iron ingots on a wooden frame, few silhouettes, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "ancient",
+          "market",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Undercut the price and sell fast",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 4,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "Half of it went by midday. Your hands felt lighter, and so did your name."
+          },
+          {
+            "id": "1B",
+            "label": "Hold the price and wait",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "Nobody bought. Still, people remembered a man who would not shout a price he could not keep."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "The village blacksmith wants to take the iron first and pay in grain later. His forge has already gone cold.",
+        "visual_prompt": "blacksmith kneeling by a cold forge, iron ingot in hand, wooden fence, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "forge",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Let it go on credit",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 6,
+              "luck": -6,
+              "reputation": 1
+            },
+            "outcome_text": "The blacksmith ran off with the iron in his arms. His promise stayed in the wind."
+          },
+          {
+            "id": "2B",
+            "label": "Trade it straight for grain",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "Sacks of grain went onto your frame. The blacksmith did not smile, but you lost nothing."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "Fever has broken out in the next village. The road is closed, and only those carrying herbs may pass.",
+        "visual_prompt": "blocked dirt road between villages, cloth banners, smoke in the distance, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "road",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Sell the herbs at a high price",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 8,
+              "luck": -4,
+              "reputation": -10
+            },
+            "outcome_text": "Only those who paid crossed. Fingers pointed at your back all the way over."
+          },
+          {
+            "id": "3B",
+            "label": "Share the herbs and cross together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -7,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "You cooled children's foreheads all night. The next morning the road opened."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "A mountain pass on the border, and the sun going down. The inn charges double; the rock overhang costs nothing.",
+        "visual_prompt": "mountain pass at dusk, stone shelter, cold wind lines, distant lamp, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "pass",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Pay and sleep at the inn",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -8,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "You slept in a warm room. The next day your steps were light."
+          },
+          {
+            "id": "4B",
+            "label": "Sleep in the shelter of the rock",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "No blanket, but the load was untouched. The stars were unusually many."
+          },
+          {
+            "id": "4C",
+            "label": "Light a fire and share the night with the travellers",
+            "tags": [
+              "안전",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "The traders around the fire took turns watching your pack.",
+            "requires": {
+              "traits_any": [
+                "iron-body",
+                "light-step"
+              ]
+            }
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "In an abandoned mine you find a lump of bronze. No one saw you.",
+        "visual_prompt": "abandoned mine entrance, scattered bronze pieces, dust beam of light, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "mine",
+          "bronze"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Take it quietly and sell it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": -4
+            },
+            "outcome_text": "The bronze fetched a price. Only later did the owner's name come to mind."
+          },
+          {
+            "id": "5B",
+            "label": "Tell the village and share it",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "The villagers dug together. Your share was small; your name grew."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "The village chief offers to waive your tax if you erase one name from the ledger. The name belongs to a neighbour.",
+        "visual_prompt": "village chief holding a wooden ledger, night interior, oil lamp, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "ledger",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Erase the name",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": -6
+            },
+            "outcome_text": "Your name vanished from the tax notice. The neighbour never learned why."
+          },
+          {
+            "id": "6B",
+            "label": "Leave the ledger as it is",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -7,
+              "luck": 0,
+              "reputation": 4
+            },
+            "outcome_text": "The chief clicked his tongue. Next day at the market, people greeted you first."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "An envoy's party enters the border. The price of iron rises in a single day.",
+        "visual_prompt": "crowded market street, banners, cart frames, distant palanquin, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "market",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Sell everything now",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 5,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "You let go at the highest price. There was no greed left in it."
+          },
+          {
+            "id": "7B",
+            "label": "Wait for tomorrow's price",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": -4,
+              "reputation": 1
+            },
+            "outcome_text": "The price rose again next day, but the envoy's men closed the road."
+          },
+          {
+            "id": "7C",
+            "label": "Tie the rest with a knot and settle next month's share in advance",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 9,
+              "luck": -1,
+              "reputation": 2
+            },
+            "outcome_text": "One knot bound next month's share too. You did not have to wait for a price.",
+            "requires": {
+              "items_all": [
+                "an-count-rope"
+              ]
+            }
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "Three thieves follow your load on the road. The sun is going down.",
+        "visual_prompt": "narrow mountain trail, three silhouettes behind, long shadows, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "trail",
+          "threat"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Stand and fight",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": 3
+            },
+            "outcome_text": "You lost one ingot and cut your forehead. You did not show your back."
+          },
+          {
+            "id": "8B",
+            "label": "Give up half and walk on",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -11,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "The thieves were satisfied. With the half that remained you opened the next market."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "A bad harvest. The village storehouse stands empty and grain prices look at the sky.",
+        "visual_prompt": "dry field, empty grain sacks, thin livestock, grey sky, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "field",
+          "famine"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Buy up the grain",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 6,
+              "luck": -2,
+              "reputation": -8
+            },
+            "outcome_text": "You filled your storehouse. Villagers passed it without greeting you."
+          },
+          {
+            "id": "9B",
+            "label": "Share it with the neighbours",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -9,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "You shared one meal. That winter nobody starved."
+          },
+          {
+            "id": "9C",
+            "label": "Share the grain and take payment after the harvest",
+            "tags": [
+              "의리",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -5,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "The households you wrote down brought their grain first the next year.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "A new village chief says he will put the iron peddler on the payroll to collect taxes.",
+        "visual_prompt": "village gate, crowd of villagers, official banner, morning light, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "ancient",
+          "gate",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Take the post",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "You became the man who collected. The road grew easy; the looks grew different."
+          },
+          {
+            "id": "10B",
+            "label": "Keep trading",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "You took up the pack again. The road was still a road."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "an-bronze-mirror",
+      "title": "The Face Left in the Mirror",
+      "hint": "Choose people before price, and never erase a name from the ledger.",
+      "condition": {
+        "min_stats": {
+          "reputation": 32
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "A Name That Outlasted Iron",
+      "description": "People came without a discount, and the road opened without a waiver. The village remembers your name not in a ledger but in a song. Iron rusts; the song does not.",
+      "condition": {
+        "min_stats": {
+          "reputation": 39,
+          "luck": 43
+        },
+        "items_all": [
+          "an-bronze"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Name That Shared Iron",
+        "description": "The forge and the market both wait for your iron. You are remembered not as a man who named a price, but as one who kept it.",
+        "condition": {
+          "min_stats": {
+            "reputation": 41,
+            "wealth": 30
+          }
+        }
+      },
+      "normal": {
+        "title": "One Pack, One Share of a Day",
+        "description": "You neither made much nor lost much. The iron was heavy and the meal was good. Ten days were enough.",
+        "condition": {
+          "min_stats": {
+            "reputation": 27
+          }
+        }
+      },
+      "bad": {
+        "title": "Rusted Iron",
+        "description": "Chasing a price, you lost the road. What iron remained rusted, and no one was left to ask after you.",
+        "condition": {}
+      }
+    }
+  }
+}

@@ -13,6 +13,9 @@
 <link rel="alternate" hreflang="ko" href="https://tlschs10038.github.io/Game/possession/">
 <link rel="alternate" hreflang="en" href="https://tlschs10038.github.io/Game/possession/en/">
 <link rel="alternate" hreflang="x-default" href="https://tlschs10038.github.io/Game/possession/">
+<link rel="alternate" hreflang="ko" href="https://tlschs10038.github.io/Game/possession/">
+<link rel="alternate" hreflang="en" href="https://tlschs10038.github.io/Game/possession/en/">
+<link rel="alternate" hreflang="x-default" href="https://tlschs10038.github.io/Game/possession/">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.en.json">
 <link rel="apple-touch-icon" href="images/icons/icon-192.png">
@@ -57,8 +60,8 @@
 
 <meta name="google-adsense-account" content="ca-pub-3579535751257390">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3579535751257390" crossorigin="anonymous"></script>
-<link rel="stylesheet" href="assets/css/style.css?v=7">
-<link rel="stylesheet" href="assets/css/stage.css?v=7">
+<link rel="stylesheet" href="assets/css/style.css?v=8">
+<link rel="stylesheet" href="assets/css/stage.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -175,6 +178,7 @@
       <p>Every choice returns an outcome line and a stat change. If Health or Wealth reaches zero, the life ends there. Survive ten turns and you reach a legendary, realistic or downfall ending — or, under special conditions, a hidden one. Each ending receives a <b>rarity grade</b> against every other possible life of that day, and your fates, items and endings accumulate in a browser-local <b>codex</b>. The result can be saved or shared as a card image.</p>
       <p>Some choices are <b>locked</b>. A third option opens in gold only when you have the right fate, item or stat. Some choices from earlier turns return later as a <b>butterfly echo</b>: a line of dialogue, an extra option, a different ending aftertaste. Finish one run and you may carry a single item into your next life as an <b>heirloom</b>. Cross 92 in Wealth or Standing and you become a target for a sudden penalty. Each ending also carries a one-line cause and an emoji trace of your ten turns.</p>
       <p>Since v7 there is also <b>Today's Challenge</b>: one seeded mission per day, shown on the start screen and the HUD, stamped onto your result card when you clear it. Once you have finished a run, <b>⚡ Fast replay</b> can skip the typing and resolve rolls instantly for codex hunting.</p>
+      <p>At the end, the game names two or three <b>crossroads</b> where the day turned and hints at the road you did not take, without telling you how it ends. From your second life the codex and the ending screen point more precisely at the endings and locked doors you have not seen yet. Every era in the archive plays in English as well, under the same rules.</p>
 
       <h2>Rules</h2>
       <ul>
@@ -208,8 +212,8 @@
         <p>A hard mode. Crisis losses are a little larger, and rare, heroic and mythic fates appear twice as often. The card and ending carry a [Wild] mark, and rarity is compared among wild runs.</p>
       </details>
       <details class="faq">
-        <summary>Why is there Korean in some places?</summary>
-        <p>Today's story and several classics are fully translated. If a date has no English edition yet, the original Korean story plays with this English interface, and a note says so.</p>
+        <summary>Is every story available in English?</summary>
+        <p>Yes. Every story in the archive is fully translated, and new dates get an English edition with the Korean one. If a date ever has no English edition yet, the Korean original plays with this English interface, and a note says so.</p>
       </details>
       <details class="faq">
         <summary>Where is my codex stored?</summary>
@@ -341,6 +345,7 @@
       <p class="journey__emoji" id="end-emoji"></p>
       <p class="journey__legend tiny" id="end-emoji-legend"></p>
     </div>
+    <div class="crossroads" id="end-cross" hidden></div>
     <div class="codexprog codexprog--end" id="end-codex">
       <div class="codexprog__head">
         <span class="codexprog__title" id="end-codex-title" hidden></span>
@@ -350,6 +355,7 @@
       <div class="bar"><i id="end-codex-bar" style="width:0%"></i></div>
       <p class="tiny" id="end-codex-note"></p>
     </div>
+    <div class="collect" id="end-collect" hidden></div>
     <p class="npc-epilogue" id="end-npc" hidden></p>
     <div class="ach" id="end-ach"></div>
     <div class="heirloom" id="end-heirloom"></div>
@@ -367,7 +373,7 @@
     </div>
     <div class="actions actions--challenge">
       <button class="btn btn--sm btn--challenge" id="btn-challenge" type="button">Copy a dare for a friend</button>
-      <button class="btn btn--sm fast-btn" id="btn-fast-end" type="button" aria-pressed="false" hidden>⚡ Fast replay</button>
+      <button class="btn btn--sm fast-btn" id="btn-fast-end" type="button" aria-pressed="false" hidden>⚡ 쾌속 재생</button>
     </div>
     <div class="actions">
       <button class="btn btn--ghost" id="btn-retry" type="button">Play again</button>
@@ -422,6 +428,6 @@
   </section>
 
 
-<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/app.js?v=8"></script>
 </body>
 </html>

@@ -134,6 +134,16 @@ const KO = {
   'end.challengeClear': '오늘의 챌린지 클리어',
   'end.challengeMissed': '오늘의 챌린지',
   'end.echoLine': '그때의 선택이 여기까지 왔습니다 — {label}',
+  'end.crossLabel': '만약 다른 선택을 했다면',
+  'end.crossChosen': '고른 것 — {label}',
+  'end.crossOther': '다른 길 — {label}',
+  'end.crossOtherLocked': '다른 길 — {label} (자물쇠: {need})',
+  'end.crossNote': '결과는 적지 않습니다. 그 길은 다음 생에 직접 걸어 보세요.',
+  'end.collectLabel': '다음 생의 수집 힌트',
+  'end.collectEnding': '{kind} 《{title}》',
+  'end.collectCond': '조건 — {bits}',
+  'end.collectDoor': '{n}턴의 자물쇠 — {need}',
+  'end.collectFoot': '2회차부터 도감이 한 칸씩 채워집니다. 조건은 이 시대 기준입니다.',
 
   // 카드 · 공유
   'card.save': '카드 저장',
@@ -193,6 +203,8 @@ const KO = {
   'codex.tags': '태그 {tags} · 판정 +{roll}%p',
   'codex.locked': '???',
   'codex.saveNote': '도감·유물·기록은 현재 브라우저에 자동 저장되며, 기기 변경이나 시크릿 모드에서는 초기화됩니다.',
+  'codex.targets': '다음 생 표적',
+  'codex.targetsFoot': '이 시대에서 아직 못 본 것들입니다.',
 
   // 소리 · 기타
   'sound.on': '소리 켜짐',
@@ -350,6 +362,16 @@ const EN = {
   'end.challengeClear': "Today's challenge cleared",
   'end.challengeMissed': "Today's challenge",
   'end.echoLine': 'That earlier choice carried all the way here — {label}',
+  'end.crossLabel': 'Had you chosen otherwise',
+  'end.crossChosen': 'You chose — {label}',
+  'end.crossOther': 'The other road — {label}',
+  'end.crossOtherLocked': 'The other road — {label} (locked: {need})',
+  'end.crossNote': 'No outcomes here. Walk that road yourself next life.',
+  'end.collectLabel': 'What to hunt next life',
+  'end.collectEnding': '{kind} — {title}',
+  'end.collectCond': 'Needs — {bits}',
+  'end.collectDoor': 'Locked door at turn {n} — {need}',
+  'end.collectFoot': 'The codex fills one cell at a time from the second run. Conditions are for this era.',
 
   'card.save': 'Save card',
   'card.saveOk': 'Card saved',
@@ -406,6 +428,8 @@ const EN = {
   'codex.tags': 'tags {tags} · rolls +{roll}%p',
   'codex.locked': '???',
   'codex.saveNote': 'Codex, heirlooms and records are saved in this browser. Changing devices or using private mode resets them.',
+  'codex.targets': 'Next targets',
+  'codex.targetsFoot': 'Still unseen in this era.',
 
   'sound.on': 'Sfx on',
   'sound.off': 'Sfx off',

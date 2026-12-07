@@ -1,0 +1,599 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-11-28",
+    "date": "2026-11-28",
+    "generated_at": "2026-12-07T11:02:09+09:00",
+    "generator": "manual-translation",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "Goryeo Kaesong, ten prices in the market row",
+    "meta_description": "Become a merchant haggling in the Kaesong market of Goryeo. Ten choices before a Song ship, a doubled tax and a price ring.",
+    "keywords": [
+      "Goryeo Kaesong",
+      "market merchant",
+      "Song trade",
+      "historical story",
+      "life simulation"
+    ],
+    "og_title": "Goryeo Kaesong, the merchant of the market row",
+    "og_description": "Song ships, doubled taxes, fixed prices. Ten days in one stall.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-11-28"
+  },
+  "sns_promo_post": {
+    "text": "In Kaesong the price changes three times a day. Ten days of a Goryeo merchant. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "Goryeo Kaesong, the price in the market row",
+    "era_hook": "When the Song ship comes in, the man who knows the price first wins.",
+    "era_intro": "In Kaesong the price of a thing changes three times a day. When a ship arrives from Song, silver and silk spill onto the quay, and whoever moves first, reading the sails, takes the price. You are a merchant who has earned one stall in the market row. This morning a horn sounded at the harbour. The ship is in, and everyone is looking at your face.",
+    "era_visual_style": "Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+    "visual_era": "goryeo",
+    "trending_keywords_used": [
+      "값 폭등",
+      "세금 인상",
+      "상단 담합"
+    ],
+    "starting_stats": {
+      "health": 50,
+      "wealth": 42,
+      "luck": 50,
+      "reputation": 40
+    },
+    "game_over_reason": "The ledger was left behind, but there was no one left to ask the price.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "A horn sounds at the harbour. A Song ship has come in, and the market traders run for it all at once.",
+        "visual_prompt": "harbor with wooden pier, merchant ships, crates, morning fog, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "goryeo",
+          "harbor",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Run first and name your price",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": 0
+            },
+            "outcome_text": "You caught the first crate at half price. The eyes of the traders behind you were sharp."
+          },
+          {
+            "id": "1B",
+            "label": "Settle the price with the other traders",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": 3
+            },
+            "outcome_text": "The price was a little lower, but nobody was stabbed in the back."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "A silk wholesaler offers a discount if you take the whole lot before tonight.",
+        "visual_prompt": "warehouse interior, stacked silk bolts, lantern light, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "silk",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Buy the whole lot",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 6,
+              "luck": -6,
+              "reputation": 1
+            },
+            "outcome_text": "The warehouse filled. If the price rose you would do well; if it fell you would lose badly."
+          },
+          {
+            "id": "2B",
+            "label": "Buy half and pass the rest on",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "You split the risk in two. The other trader was grateful."
+          },
+          {
+            "id": "2C",
+            "label": "Work out the day the price will rise, buy half, and leave a written pledge",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "One sheet of pledge kept the price for you. The silk sold slowly and dear.",
+            "requires": {
+              "traits_any": [
+                "merchant-nose",
+                "thrifty"
+              ]
+            }
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "The office has doubled this month's tax. No reason is written anywhere.",
+        "visual_prompt": "government office gate, official notices, crowd of merchants, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "office",
+          "notice"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Pay it as it stands",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -12,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "Your purse grew thin. But your name was not struck off the list."
+          },
+          {
+            "id": "3B",
+            "label": "Protest with the other traders",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -9,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "The clerk shut the door. But the market people put you at the front."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "At night, under the lamp, you balance the ledger. One line does not add up.",
+        "visual_prompt": "night interior, ledger and abacus, oil lamp, wooden shelves, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "ledger",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Sit up all night making the ledger balance",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "The numbers came right only at dawn. You found the line that had cost you."
+          },
+          {
+            "id": "4B",
+            "label": "Close the ledger and sleep",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "The numbers were still there tomorrow. Your body recovered."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "Under a Song crate, one more silver ingot. It is not written in the ledger.",
+        "visual_prompt": "open wooden crate, silver ingot, spilled fabric, dim warehouse, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "silver",
+          "windfall"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Take it quietly",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 7,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "The ingot went into your purse. The ledger knows nothing."
+          },
+          {
+            "id": "5B",
+            "label": "Return it to the Song merchant",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "He thanked you in mixed words. On the next ship your share came off first."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "An office clerk holds out a sheet and offers to cut your tax. In exchange, one name comes off.",
+        "visual_prompt": "clerk in a corridor, folded ledger paper, shadowed stone wall, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "clerk",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Erase the name",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": -7
+            },
+            "outcome_text": "The tax fell. The man whose name was erased never knew."
+          },
+          {
+            "id": "6B",
+            "label": "Hand the sheet back",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -8,
+              "luck": 0,
+              "reputation": 4
+            },
+            "outcome_text": "The clerk shut his mouth. The market talked about it for a long time."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "The market traders gather to fix prices. Stay out, and they will attack you with prices.",
+        "visual_prompt": "gathering of merchants in a wooden hall, raised hands, lanterns, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "meeting",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Join the price fixing",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 4,
+              "luck": 0,
+              "reputation": -3
+            },
+            "outcome_text": "The price was fixed. Customers sighed every time they asked it."
+          },
+          {
+            "id": "7B",
+            "label": "Undercut them alone",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": -4,
+              "reputation": 2
+            },
+            "outcome_text": "Customers flooded in. The traders quietly wrote down your name."
+          },
+          {
+            "id": "7C",
+            "label": "Open the ledger and quote a public price instead",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "The numbers in the ledger were faster than words. A few traders quietly took back their hands.",
+            "requires": {
+              "items_all": [
+                "gr-ledger"
+              ]
+            }
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "A band of robbers appears outside the wall. The market people guard the gate all night.",
+        "visual_prompt": "city gate at night, torches, armed silhouettes, stone wall, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "gate",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Take a place at the gate",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "You held a spear all night. The robbers withdrew, and next day everyone called your name."
+          },
+          {
+            "id": "8B",
+            "label": "Go guard your own warehouse",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "Your goods were safe. The story at the gate became someone else's."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "A poor harvest sent grain prices soaring. A line forms at the market to buy.",
+        "visual_prompt": "empty grain stalls, long line of people, thin sacks, grey sky, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "grain",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Raise the price again",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 6,
+              "luck": -2,
+              "reputation": -9
+            },
+            "outcome_text": "The line grew longer. Someone borrowed money to buy."
+          },
+          {
+            "id": "9B",
+            "label": "Lower the price and share it out",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "The warehouse emptied. But you became the warmest name in the market."
+          },
+          {
+            "id": "9C",
+            "label": "Pass the grain to neighbours at cost and leave your name",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "Word of grain sold without a markup reached beyond the market.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "The king's envoy summons the market traders to accept a new coinage. The rate is fixed.",
+        "visual_prompt": "palace courtyard, official envoy, bronze coins on a tray, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "goryeo",
+          "palace",
+          "envoy"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Accept it",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "The new coins entered the ledger. It would only take time to get used to them."
+          },
+          {
+            "id": "10B",
+            "label": "Bargain over the rate again",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 1
+            },
+            "outcome_text": "The envoy smiled and raised it a little. He also remembered your name."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "gr-ledger-name",
+      "title": "The Last Line of the Ledger",
+      "hint": "Never doctor a tax ledger, and count people before profit.",
+      "condition": {
+        "min_stats": {
+          "reputation": 36
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "The Merchant Who Did Not Know the Price",
+      "description": "In Kaesong a merchant who does not know the price is called a fool. Yet people handed their goods to that fool first. Credit never written in a ledger became the dearest thing in the city.",
+      "condition": {
+        "min_stats": {
+          "reputation": 42,
+          "luck": 44
+        },
+        "items_all": [
+          "gr-ledger"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Name That Moved the Market",
+        "description": "When you named a price, the market moved with it. Song merchants and office clerks checked your name first.",
+        "condition": {
+          "min_stats": {
+            "reputation": 45,
+            "wealth": 27
+          }
+        }
+      },
+      "normal": {
+        "title": "One Stall, One Merchant",
+        "description": "One stall, one ledger. You did not make much, but you never lied about a price.",
+        "condition": {
+          "min_stats": {
+            "reputation": 31
+          }
+        }
+      },
+      "bad": {
+        "title": "The Empty Stall",
+        "description": "Chasing a price, you lost the people. The stall stood empty and a lock went on the door.",
+        "condition": {}
+      }
+    }
+  }
+}

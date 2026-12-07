@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-07T09:00:00.000Z",
-  "count": 3,
+  "updated_at": "2026-12-07T02:07:46.623Z",
+  "count": 11,
   "latest": "2026-12-07",
   "games": [
     {
@@ -32,6 +32,9 @@
         "normal": "Twice a Day on One Bicycle",
         "bad": "The Wheel That Stopped"
       },
+      "secret_title": "The Last House",
+      "source": "archive-backfill",
+      "is_fallback": false,
       "path": "data/games/2026-12-07.en.json"
     },
     {
@@ -60,7 +63,41 @@
         "normal": "One Pack, One Honest Life",
         "bad": "An Empty Pack"
       },
+      "secret_title": "The Name Left in the Ledger",
+      "source": "fallback-1",
+      "is_fallback": false,
       "path": "data/games/2026-12-06.en.json"
+    },
+    {
+      "date": "2026-12-05",
+      "game_id": "2026-12-05",
+      "era_title": "A ruined kingdom, the knight who lost his name",
+      "era_hook": "The king is gone and only the oath remains. Today you choose who keeps it.",
+      "era_intro": "The kingdom has fallen, but the knight's oath is still written on the parchment. The wall is half down, and the people left call each other by their places, not their names. You are the last knight. This morning three people stand before the ruined gate. Each asks for something different.",
+      "visual_era": "fantasy",
+      "keywords": [
+        "ruined kingdom",
+        "last knight",
+        "oath",
+        "fantasy story",
+        "life simulation"
+      ],
+      "page_title": "Ruined kingdom, ten oaths of the last knight",
+      "meta_description": "Become the last knight of a fallen kingdom. Ten choices between an empty throne, raiders and the oath still written on parchment.",
+      "trending_keywords_used": [
+        "왕위 공백",
+        "곡식 부족",
+        "약탈단 출몰"
+      ],
+      "ending_titles": {
+        "legendary": "The Oath Left in the Ruins",
+        "normal": "A Day of the Last Knight",
+        "bad": "The Broken Oath"
+      },
+      "secret_title": "The Signature on the Oath",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-05.en.json"
     },
     {
       "date": "2026-12-04",
@@ -88,7 +125,227 @@
         "normal": "One Clean Run",
         "bad": "The Recovered Chip"
       },
+      "secret_title": "A Record That Was Not Erased",
+      "source": "archive-backfill",
+      "is_fallback": false,
       "path": "data/games/2026-12-04.en.json"
+    },
+    {
+      "date": "2026-12-03",
+      "game_id": "2026-12-03",
+      "era_title": "2026, an intern living alone for the first time",
+      "era_hook": "Payday is ten days off, the deposit was yesterday. Today I need a fridge.",
+      "era_intro": "Twenty-four, a six-pyeong room, first time living alone. After the deposit, 430,000 won is left in the account. Your first week at the company; at home the bedding is still on the floor. People call this period growing up, but for the person in it every day is a budget meeting.",
+      "visual_era": "contemporary",
+      "keywords": [
+        "2026 Seoul",
+        "first flat",
+        "intern life",
+        "modern story",
+        "life simulation"
+      ],
+      "page_title": "2026, an intern's first flat and ten paydays",
+      "meta_description": "Become an intern waiting for a first paycheck in a six-pyeong room. Ten choices before unpaid overtime, a deposit scam and delivery fees.",
+      "trending_keywords_used": [
+        "전세 사기",
+        "배달값 인상",
+        "무급 야근"
+      ],
+      "ending_titles": {
+        "legendary": "The Name That Started in Six Pyeong",
+        "normal": "Ten Days of a First Flat",
+        "bad": "The Key Returned"
+      },
+      "secret_title": "The Name on the First Payday",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-03.en.json"
+    },
+    {
+      "date": "2026-12-02",
+      "game_id": "2026-12-02",
+      "era_title": "1999, the operator of a PC communication club",
+      "era_hook": "When the modem rang, the world opened one line at a time. Tonight my board opens.",
+      "era_intro": "1999, when every household put a modem on the phone line. You run a small club bulletin board that comes alive at night. There is only one line, and posts go up slowly. Still, twenty-odd people are waiting for them. Tonight, for the first time, you feel the board might burst.",
+      "visual_era": "contemporary",
+      "keywords": [
+        "1999 PC communication",
+        "online club",
+        "modem era",
+        "nostalgic story",
+        "life simulation"
+      ],
+      "page_title": "1999 PC bulletin board, ten logins",
+      "meta_description": "Become the operator of a 1999 PC communication club that opened with a modem's noise. Ten choices before phone bills and real names.",
+      "trending_keywords_used": [
+        "회선 독점",
+        "유료화 바람",
+        "온라인 명예훼손"
+      ],
+      "ending_titles": {
+        "legendary": "The Busiest Board",
+        "normal": "The Connect Tone at Dawn",
+        "bad": "The Line Went Dead"
+      },
+      "secret_title": "The Last Post on the Board",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-02.en.json"
+    },
+    {
+      "date": "2026-12-01",
+      "game_id": "2026-12-01",
+      "era_title": "1970s Korea, the night shift leader of an export factory",
+      "era_hook": "The line does not stop. Only people do.",
+      "era_intro": "An industrial estate south of Seoul, and a factory whose lights never go out. The export shipping date is pinned to the wall, and the line turns toward it. You are the night shift leader. Twenty-nine pairs of hands, four machines, and a delivery reminder that comes three times a day are your share of the work.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1970s Korea",
+        "factory night shift",
+        "export line",
+        "historical story",
+        "life simulation"
+      ],
+      "page_title": "1970s factory, ten nights on the line",
+      "meta_description": "Become the night shift leader of an export factory in 1970s Korea. Ten choices between delivery dates, safety gear and the layoff list.",
+      "trending_keywords_used": [
+        "수출 단가 인하",
+        "안전 설비 미비",
+        "해고 소문"
+      ],
+      "ending_titles": {
+        "legendary": "The Name of a Line That Never Stopped",
+        "normal": "A Night Shift Leader's Day",
+        "bad": "The Fluorescent Light Went Out"
+      },
+      "secret_title": "The Name Left on the List",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-12-01.en.json"
+    },
+    {
+      "date": "2026-11-30",
+      "game_id": "2026-11-30",
+      "era_title": "1920s Gyeongseong, a letterpress shop",
+      "era_hook": "One piece of type changed a page, and a page changed people.",
+      "era_intro": "Behind Jongno in Gyeongseong, a small letterpress shop. Newspapers, magazines and books are printed in this narrow room. Type is heavy and ink does not come out easily. Tonight the press must turn again, and the form still does not say what will be printed.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1920s Gyeongseong",
+        "letterpress",
+        "typesetter",
+        "historical story",
+        "life simulation"
+      ],
+      "page_title": "1920s Gyeongseong, ten lines of type",
+      "meta_description": "Become a typesetter in a Gyeongseong letterpress shop. Ten choices before censorship, unpaid wages and a night run.",
+      "trending_keywords_used": [
+        "검열 강화",
+        "임금 체불",
+        "독립 출판"
+      ],
+      "ending_titles": {
+        "legendary": "The Most Exact Type in Gyeongseong",
+        "normal": "The Typesetter of the Night Shift",
+        "bad": "A Torn Page"
+      },
+      "secret_title": "The Type Left on the Page",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-11-30.en.json"
+    },
+    {
+      "date": "2026-11-29",
+      "game_id": "2026-11-29",
+      "era_title": "Late Joseon, a brush shop in Seochon",
+      "era_hook": "One brush carried a man's whole future. Today you keep your own.",
+      "era_intro": "A narrow alley in Seochon, Hanseong, and a small shop that sells brushes and ink. Scholars with examinations ahead knock at the door, and behind them come clerks, merchants and the office. A brush costs little, but the name of the man who holds it costs a great deal. This morning the first customer knocks from outside.",
+      "visual_era": "joseon",
+      "keywords": [
+        "late Joseon",
+        "brush shop",
+        "Hanseong",
+        "historical story",
+        "life simulation"
+      ],
+      "page_title": "Joseon Hanseong, ten brushes in a Seochon shop",
+      "meta_description": "Become the keeper of a brush shop in Seochon, Hanseong. Ten choices before scholars, clerks and a palace levy.",
+      "trending_keywords_used": [
+        "장인 수난",
+        "사대부 농간",
+        "과거 열풍"
+      ],
+      "ending_titles": {
+        "legendary": "The Dearest Brush in Hanseong",
+        "normal": "The Shop at the End of the Alley",
+        "bad": "Dry Ink"
+      },
+      "secret_title": "The Name Carved into the Handle",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-11-29.en.json"
+    },
+    {
+      "date": "2026-11-28",
+      "game_id": "2026-11-28",
+      "era_title": "Goryeo Kaesong, the price in the market row",
+      "era_hook": "When the Song ship comes in, the man who knows the price first wins.",
+      "era_intro": "In Kaesong the price of a thing changes three times a day. When a ship arrives from Song, silver and silk spill onto the quay, and whoever moves first, reading the sails, takes the price. You are a merchant who has earned one stall in the market row. This morning a horn sounded at the harbour. The ship is in, and everyone is looking at your face.",
+      "visual_era": "goryeo",
+      "keywords": [
+        "Goryeo Kaesong",
+        "market merchant",
+        "Song trade",
+        "historical story",
+        "life simulation"
+      ],
+      "page_title": "Goryeo Kaesong, ten prices in the market row",
+      "meta_description": "Become a merchant haggling in the Kaesong market of Goryeo. Ten choices before a Song ship, a doubled tax and a price ring.",
+      "trending_keywords_used": [
+        "값 폭등",
+        "세금 인상",
+        "상단 담합"
+      ],
+      "ending_titles": {
+        "legendary": "The Name That Moved the Market",
+        "normal": "One Stall, One Merchant",
+        "bad": "The Empty Stall"
+      },
+      "secret_title": "The Last Line of the Ledger",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-11-28.en.json"
+    },
+    {
+      "date": "2026-11-27",
+      "game_id": "2026-11-27",
+      "era_title": "Three Kingdoms, the iron peddler on the Nangnang road",
+      "era_hook": "A lump of iron could buy a life. Today you keep your own share.",
+      "era_intro": "Three kingdoms faced each other across their borders, each eyeing the other's grain and iron. Men who collected tolls appeared at every pass that led to Nangnang. You are a peddler who carries iron on his back from market to market. Iron is dear, and dear things change people. At dawn today, in the first market, someone is already naming a price for your load.",
+      "visual_era": "ancient",
+      "keywords": [
+        "Three Kingdoms",
+        "iron peddler",
+        "Nangnang road",
+        "historical story",
+        "life simulation"
+      ],
+      "page_title": "Three Kingdoms, ten bargains on the Nangnang road",
+      "meta_description": "Become an iron peddler walking the Nangnang road. Ten choices before iron prices, tolls and a fever decide what is left on your back.",
+      "trending_keywords_used": [
+        "철값 폭등",
+        "길목 세금",
+        "마을 이주"
+      ],
+      "ending_titles": {
+        "legendary": "The Name That Shared Iron",
+        "normal": "One Pack, One Share of a Day",
+        "bad": "Rusted Iron"
+      },
+      "secret_title": "The Face Left in the Mirror",
+      "source": "archive-backfill",
+      "is_fallback": false,
+      "path": "data/games/2026-11-27.en.json"
     }
   ]
 }

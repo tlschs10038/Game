@@ -1,0 +1,601 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-11-29",
+    "date": "2026-11-29",
+    "generated_at": "2026-12-07T11:02:28+09:00",
+    "generator": "manual-translation",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "Joseon Hanseong, ten brushes in a Seochon shop",
+    "meta_description": "Become the keeper of a brush shop in Seochon, Hanseong. Ten choices before scholars, clerks and a palace levy.",
+    "keywords": [
+      "late Joseon",
+      "brush shop",
+      "Hanseong",
+      "historical story",
+      "life simulation"
+    ],
+    "og_title": "Joseon Hanseong, the brush shop of Seochon",
+    "og_description": "One brush could carry a man's whole future. Ten days behind the counter.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-11-29"
+  },
+  "sns_promo_post": {
+    "text": "In a Seochon alley, one brush carried a scholar's whole future. Ten days of a shopkeeper. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "Late Joseon, a brush shop in Seochon",
+    "era_hook": "One brush carried a man's whole future. Today you keep your own.",
+    "era_intro": "A narrow alley in Seochon, Hanseong, and a small shop that sells brushes and ink. Scholars with examinations ahead knock at the door, and behind them come clerks, merchants and the office. A brush costs little, but the name of the man who holds it costs a great deal. This morning the first customer knocks from outside.",
+    "era_visual_style": "late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "장인 수난",
+      "사대부 농간",
+      "과거 열풍"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 44,
+      "luck": 50,
+      "reputation": 44
+    },
+    "game_over_reason": "The ink was left, but there was no hand left to write.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "Outside the door the first customer weighs a brush. He studies the weight of the handle longer than the price.",
+        "visual_prompt": "small stationery shop interior, brushes hanging, ink stones, morning light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "joseon",
+          "shop",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Cut the price and sell quickly",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "One brush sold. He came back, but he wanted a discount again."
+          },
+          {
+            "id": "1B",
+            "label": "Carve his name into the handle",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "He looked at the name several times. It lasted longer than the price would have."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "A scholar before the examination asks to take a brush on credit. If he fails, he says, he cannot pay.",
+        "visual_prompt": "young scholar at a wooden counter, brush and paper, afternoon shadow, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "scholar",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Let him take it on credit",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -5,
+              "reputation": 1
+            },
+            "outcome_text": "He put the brush inside his coat and ran. The promise could vanish with the list of results."
+          },
+          {
+            "id": "2B",
+            "label": "Ask for the price",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -4,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "He emptied his purse and paid. The brush was sold and the ledger balanced."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "A servant from a noble house takes brushes in bulk and says the price will come later.",
+        "visual_prompt": "large gate of a noble house, servant with a wooden box, rain, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "gate",
+          "rain"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Hand them over without payment",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The house sent the money later. A little late, and a little short."
+          },
+          {
+            "id": "3B",
+            "label": "Ask for the price first",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": -4,
+              "reputation": 3
+            },
+            "outcome_text": "The servant raised his eyebrows. But the alley liked the story."
+          },
+          {
+            "id": "3C",
+            "label": "Quietly show the servant last time's credit ledger",
+            "tags": [
+              "계산",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 4,
+              "luck": 1,
+              "reputation": 3
+            },
+            "outcome_text": "The servant read the ledger and recalculated. No words were needed.",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "In the afternoon the customers stop. A writer who has left the capital grinds ink and asks you to write for him.",
+        "visual_prompt": "quiet shop, an old writer grinding ink, paper spread on the floor, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "writer",
+          "calm"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Write it and take the fee",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The writing came out well. The fee was small, but the afternoon was not long."
+          },
+          {
+            "id": "4B",
+            "label": "Pour tea and listen to him",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "He talked about news from the capital for a long time. One piece of it later turned into money."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "In the attic you find old ink sticks. Their colour is not ordinary.",
+        "visual_prompt": "attic of an old shop, dusty ink sticks, single beam of light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "attic",
+          "ink"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Find out their worth and sell them dear",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "The ink sold at a good price. The buyer took it away without a word."
+          },
+          {
+            "id": "5B",
+            "label": "Share them with your apprentice",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -6,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "The apprentice bowed for a long while. Years later he came to sell brushes in your place."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "A book merchant proposes printing a woodblock edition together. In exchange, your name comes off.",
+        "visual_prompt": "book merchant with printed sheets, wooden press, dim back room, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "books",
+          "press"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Join without your name",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": -4
+            },
+            "outcome_text": "The book sold well. Only other names were left on the back page."
+          },
+          {
+            "id": "6B",
+            "label": "Ask for your name to be included",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": -3,
+              "reputation": 4
+            },
+            "outcome_text": "He hesitated a long while. Your name went in small, but it went in."
+          },
+          {
+            "id": "6C",
+            "label": "Put my name in and bind a ledger sheet behind the edition",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "The book with the ledger bound in outlasted its price. The name too.",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "The examination day comes near. Brushes sell like sparks and the alley is crowded.",
+        "visual_prompt": "crowded alley near a shop, scholars with paper bundles, spring light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "alley",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Raise the price",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -4
+            },
+            "outcome_text": "Every brush sold. The people who had asked the price shook their heads."
+          },
+          {
+            "id": "7B",
+            "label": "Keep the price and the queue",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "The line was long, but nobody cut in."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "Fire breaks out next door. The wind blows this way.",
+        "visual_prompt": "night fire in a narrow alley, sparks, water buckets, smoke, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "fire",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Move the brushes and ink out first",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "You saved your goods. The neighbour said nothing."
+          },
+          {
+            "id": "8B",
+            "label": "Carry water and stop the fire",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -11,
+              "wealth": -12,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "The fire died before dawn. Two houses survived, and the alley remembered you."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "A poor harvest sent the price of paper and ink soaring. The office says it will take the stock.",
+        "visual_prompt": "official cart in front of shops, empty shelves, grey sky, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "office",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Hide the goods",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 2,
+              "reputation": -5
+            },
+            "outcome_text": "The office saw empty shelves and left. The alley noticed where you had hidden them."
+          },
+          {
+            "id": "9B",
+            "label": "Hand them over",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -12,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "The shelves were empty. But your name stayed off the office's list."
+          },
+          {
+            "id": "9C",
+            "label": "Give the paper and ink to the office but write the value in the ledger",
+            "tags": [
+              "순응",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -6,
+              "luck": 1,
+              "reputation": 4
+            },
+            "outcome_text": "You wrote down what you gave, and what was owed. No one talked behind your back.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "A clerk of the painting bureau orders brushes as tribute. The office sets the price.",
+        "visual_prompt": "palace workshop gate, official in green robes, wooden box of brushes, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "joseon",
+          "palace",
+          "official"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Pay the tribute",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -4,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "The brushes went into the palace. In the alley it became something to boast about."
+          },
+          {
+            "id": "10B",
+            "label": "Ask for the price again",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "The clerk raised it a little. But the next tribute grew larger."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "jo-brush-name",
+      "title": "The Name Carved into the Handle",
+      "hint": "Do not welcome credit, and keep every promise written in the ledger.",
+      "condition": {
+        "min_stats": {
+          "reputation": 46
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "The Brush With No Price",
+      "description": "The dearest brush in Hanseong was not the one with a price. It was the one with someone's name carved into it. Those names later appeared on the examination list, and yours stayed at the very end in small letters.",
+      "condition": {
+        "min_stats": {
+          "reputation": 50,
+          "luck": 46
+        },
+        "items_all": [
+          "jo-ledger"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Dearest Brush in Hanseong",
+        "description": "Scholars who sat the examination came to your shop first. The brushes sold by name, not by price.",
+        "condition": {
+          "min_stats": {
+            "reputation": 51,
+            "wealth": 7
+          }
+        }
+      },
+      "normal": {
+        "title": "The Shop at the End of the Alley",
+        "description": "You kept the door open for ten days. A few brushes sold, and not one promise was lost.",
+        "condition": {
+          "min_stats": {
+            "reputation": 43
+          }
+        }
+      },
+      "bad": {
+        "title": "Dry Ink",
+        "description": "The ink dried and the brushes stiffened. Fewer and fewer people knocked at the door.",
+        "condition": {}
+      }
+    }
+  }
+}

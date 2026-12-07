@@ -1,0 +1,600 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-03",
+    "date": "2026-12-03",
+    "generated_at": "2026-12-07T11:03:33+09:00",
+    "generator": "manual-translation",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "2026, an intern's first flat and ten paydays",
+    "meta_description": "Become an intern waiting for a first paycheck in a six-pyeong room. Ten choices before unpaid overtime, a deposit scam and delivery fees.",
+    "keywords": [
+      "2026 Seoul",
+      "first flat",
+      "intern life",
+      "modern story",
+      "life simulation"
+    ],
+    "og_title": "2026, the intern living alone for the first time",
+    "og_description": "Payday is ten days off and the deposit was yesterday. Ten days of a first flat.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-03"
+  },
+  "sns_promo_post": {
+    "text": "Payday is ten days away, the deposit was yesterday. Ten days of a 2026 intern. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "2026, an intern living alone for the first time",
+    "era_hook": "Payday is ten days off, the deposit was yesterday. Today I need a fridge.",
+    "era_intro": "Twenty-four, a six-pyeong room, first time living alone. After the deposit, 430,000 won is left in the account. Your first week at the company; at home the bedding is still on the floor. People call this period growing up, but for the person in it every day is a budget meeting.",
+    "era_visual_style": "Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+    "visual_era": "contemporary",
+    "trending_keywords_used": [
+      "전세 사기",
+      "배달값 인상",
+      "무급 야근"
+    ],
+    "starting_stats": {
+      "health": 50,
+      "wealth": 36,
+      "luck": 48,
+      "reputation": 42
+    },
+    "game_over_reason": "The account hit zero. The key to the room went back with it.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "Moving day. Three boxes, bedding still on the floor. What do you buy at the shop nearby?",
+        "visual_prompt": "small studio apartment with moving boxes, bare floor, evening window, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "contemporary",
+          "room",
+          "move"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Buy only the cheapest",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "Your body ached a little. The account grew a little thicker."
+          },
+          {
+            "id": "1B",
+            "label": "Buy a good duvet",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -9,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "The first night was warm. You ate instant noodles three times instead."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "You agree to buy a secondhand fridge at half price. The seller asks for the delivery fee on top.",
+        "visual_prompt": "secondhand fridge on a handcart, phone in hand, street, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "deal",
+          "street"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Pay the delivery fee and take it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The fridge came in. The door did not quite close."
+          },
+          {
+            "id": "2B",
+            "label": "Carry it yourself",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -2,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "You pulled your back. The fridge was perfect."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "First week as an intern, and the team leader treats unpaid overtime as normal.",
+        "visual_prompt": "office desk at night, empty chairs, laptop glow, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Stay as told",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "You left at two in the morning. The team leader said nothing the next day."
+          },
+          {
+            "id": "3B",
+            "label": "Ask politely the next day",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -5,
+              "luck": 1,
+              "reputation": 3
+            },
+            "outcome_text": "The team leader paused. From that day the overtime was halved."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "Weekend, no plans. Wash the bedding, or lie down for the day?",
+        "visual_prompt": "studio room with sunlight, laundry basket, quiet afternoon, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "home",
+          "rest"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Finish all the housework",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The room was clean. You laughed alone in the evening."
+          },
+          {
+            "id": "4B",
+            "label": "Lie down for the whole day",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -5,
+              "luck": 1,
+              "reputation": 0
+            },
+            "outcome_text": "You only looked at your phone. Monday felt a little less frightening."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "At the team dinner the boss says loudly, \"You're the best of the interns.\"",
+        "visual_prompt": "team dinner table, raised glasses, warm light, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "dinner",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Play to it on the spot",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "You stood out. The next day your work doubled."
+          },
+          {
+            "id": "5B",
+            "label": "Say thank you quietly",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "It was not too much. Teammates spoke to you easily."
+          },
+          {
+            "id": "5C",
+            "label": "Take the compliment briefly and give the credit to the team",
+            "tags": [
+              "정직",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "Those words stayed longer with your teammates than with the leader.",
+            "requires": {
+              "traits_any": [
+                "thrifty",
+                "ledger-memory"
+              ]
+            }
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "A friend says they are about to be caught in a deposit scam and asks for help checking.",
+        "visual_prompt": "two people with documents at a cafe table, phone lit, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "cafe",
+          "papers"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Go through the contract together",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -7,
+              "luck": 1,
+              "reputation": 4
+            },
+            "outcome_text": "There was a problem in the registry. Your friend stopped the deal."
+          },
+          {
+            "id": "6B",
+            "label": "Say you don't know much",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": -3
+            },
+            "outcome_text": "Your friend signed alone. Three months later the calls stopped."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "Colleagues want to order delivery. The cost each is not small.",
+        "visual_prompt": "office desks with food app on screen, lunchtime, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "lunch"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Order together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -9,
+              "luck": 0,
+              "reputation": 2
+            },
+            "outcome_text": "The table was loud. The afternoon was bearable."
+          },
+          {
+            "id": "7B",
+            "label": "Take out your lunchbox",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "You kept the account. But you were left out of the conversation."
+          },
+          {
+            "id": "7C",
+            "label": "Skip the group order, pay for your own, and use the time on the deck",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "Having costed your lunchbox, you had money left for transport this month.",
+            "requires": {
+              "items_all": [
+                "ct-calc"
+              ]
+            }
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "The card bill and the maintenance fee land together at month's end. Forty thousand won left.",
+        "visual_prompt": "phone banking screen, calculator, dim room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "bill",
+          "money"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Tell your parents",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": -1
+            },
+            "outcome_text": "You heard a sigh over the phone. The transfer came the next morning."
+          },
+          {
+            "id": "8B",
+            "label": "Borrow from a friend",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": 0
+            },
+            "outcome_text": "The friend sent it at once. Until you paid it back, your mind was heavy."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "Intern review week. A colleague offers to present your deck for you.",
+        "visual_prompt": "presentation screen, two laptops, meeting room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Let them",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": -2
+            },
+            "outcome_text": "The presentation was smooth. The colleague took the questions."
+          },
+          {
+            "id": "9B",
+            "label": "Present it myself",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -3,
+              "luck": -3,
+              "reputation": 4
+            },
+            "outcome_text": "Your voice shook. But you answered in your own words."
+          },
+          {
+            "id": "9C",
+            "label": "Present it myself and name the colleague first",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 5
+            },
+            "outcome_text": "The colleague took the questions after. Your name stayed too.",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "Payday. The first salary lands, and the landlord says the maintenance fee is going up.",
+        "visual_prompt": "bank app on phone, small room, morning light, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "contemporary",
+          "room",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Look for somewhere to move",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The new room was a little bigger. Moving day came ten days later."
+          },
+          {
+            "id": "10B",
+            "label": "Negotiate and stay",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "The landlord raised it by fifty thousand. Six pyeong stayed six pyeong."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "ct-intern-name",
+      "title": "The Name on the First Payday",
+      "hint": "Ask for help, and keep the dates you promise.",
+      "condition": {
+        "min_stats": {
+          "reputation": 46
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "An Adult in Six Pyeong",
+      "description": "The account was not thick and the room was small. Yet when people came in, they let out their breath. In those six pyeong you learned how to let people rest.",
+      "condition": {
+        "min_stats": {
+          "reputation": 50,
+          "luck": 49
+        },
+        "items_all": [
+          "ct-receipt"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Name That Started in Six Pyeong",
+        "description": "A permanent offer came, and the room stayed as it was. People thought of you in that room first.",
+        "condition": {
+          "min_stats": {
+            "reputation": 51,
+            "wealth": 6
+          }
+        }
+      },
+      "normal": {
+        "title": "Ten Days of a First Flat",
+        "description": "The fridge was secondhand and you cooked for yourself. The salary came in, and the room is still six pyeong.",
+        "condition": {
+          "min_stats": {
+            "reputation": 44
+          }
+        }
+      },
+      "bad": {
+        "title": "The Key Returned",
+        "description": "You packed and left. What you missed most was not the fridge but the quiet of that room.",
+        "condition": {}
+      }
+    }
+  }
+}

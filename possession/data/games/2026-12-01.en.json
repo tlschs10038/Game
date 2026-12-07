@@ -1,0 +1,601 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-01",
+    "date": "2026-12-01",
+    "generated_at": "2026-12-07T11:02:59+09:00",
+    "generator": "manual-translation",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1970s factory, ten nights on the line",
+    "meta_description": "Become the night shift leader of an export factory in 1970s Korea. Ten choices between delivery dates, safety gear and the layoff list.",
+    "keywords": [
+      "1970s Korea",
+      "factory night shift",
+      "export line",
+      "historical story",
+      "life simulation"
+    ],
+    "og_title": "1970s Korean factory, the night shift leader",
+    "og_description": "The line does not stop. Only people do.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-01"
+  },
+  "sns_promo_post": {
+    "text": "The line does not stop; only people do. Ten nights as a shift leader in a 1970s export factory. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "1970s Korea, the night shift leader of an export factory",
+    "era_hook": "The line does not stop. Only people do.",
+    "era_intro": "An industrial estate south of Seoul, and a factory whose lights never go out. The export shipping date is pinned to the wall, and the line turns toward it. You are the night shift leader. Twenty-nine pairs of hands, four machines, and a delivery reminder that comes three times a day are your share of the work.",
+    "era_visual_style": "1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "수출 단가 인하",
+      "안전 설비 미비",
+      "해고 소문"
+    ],
+    "starting_stats": {
+      "health": 52,
+      "wealth": 38,
+      "luck": 46,
+      "reputation": 40
+    },
+    "game_over_reason": "The line passed to the next man, and your name came off the roster.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "The night shift begins. Four machines run at once, and the first defect comes off the line.",
+        "visual_prompt": "factory floor at night, fluorescent lamps, conveyor line, steam, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "modern_korea",
+          "factory",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Hide the defect and keep the line running",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "The count came out right. At the next inspection a whole carton came back."
+          },
+          {
+            "id": "1B",
+            "label": "Stop the line and find the cause",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 3
+            },
+            "outcome_text": "You lost an hour. But from that day the defects stopped."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "The buyer wants the unit price cut by ten percent. Refuse, and next month's order goes elsewhere.",
+        "visual_prompt": "meeting room with a fan, order sheets, two men in short sleeves, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "office",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Take the cut and keep the order",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": 0
+            },
+            "outcome_text": "The volume held. But the overtime doubled."
+          },
+          {
+            "id": "2B",
+            "label": "Refuse and look elsewhere",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": -5,
+              "reputation": 2
+            },
+            "outcome_text": "An empty line ran for three days. In that time one new buyer came."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "An order comes down to run the night without a safety check. Two machines have no guards.",
+        "visual_prompt": "unguarded machine rollers, warning lamp off, dark factory aisle, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "factory",
+          "danger"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Run it as ordered",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 2,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "The line ran on time. That nobody was hurt was luck."
+          },
+          {
+            "id": "3B",
+            "label": "Put the guards back on first",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -10,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "You were two hours late. But no one lost a hand."
+          },
+          {
+            "id": "3C",
+            "label": "Stop the line while the guards go on and fit them alone all night",
+            "tags": [
+              "안전",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "The guards were fitted by dawn. Not one defect came off the line that day.",
+            "requires": {
+              "traits_any": [
+                "iron-will",
+                "iron-body"
+              ]
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "Two in the morning, a glass of soju with the others in the dormitory canteen.",
+        "visual_prompt": "dormitory canteen at night, bottles, tired faces, bare bulb, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "canteen",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Have a glass and go to bed",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -9,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "The laughter broke out. The next morning was a little heavy."
+          },
+          {
+            "id": "4B",
+            "label": "Turn in early",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -6,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "Your body was light. But you were left out of the story."
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "You halved the defect rate. The owner calls you in to give you a bonus.",
+        "visual_prompt": "factory office, envelope on desk, manager smiling, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "office",
+          "reward"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Take the bonus",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 5,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The envelope was thick. The line workers clapped."
+          },
+          {
+            "id": "5B",
+            "label": "Share the bonus with the crew",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "The envelope grew thin. But next day everyone came out early and started the line."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "A union petition is going around. The company demands the list of names.",
+        "visual_prompt": "notice board with a petition, workers looking away, corridor, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "workers",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Hand over the list",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": -7
+            },
+            "outcome_text": "The list went to the company. The next week three people packed their things."
+          },
+          {
+            "id": "6B",
+            "label": "Hide the list",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -8,
+              "luck": -3,
+              "reputation": 5
+            },
+            "outcome_text": "You burned the papers. The company found nothing, and the crew bowed their heads quietly."
+          },
+          {
+            "id": "6C",
+            "label": "Give the company a safety inspection sheet instead of the list",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 1,
+              "reputation": 4
+            },
+            "outcome_text": "The talk of the list faded, and the inspection sheet went up on the board.",
+            "requires": {
+              "items_all": [
+                "mk-vest"
+              ]
+            }
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "Payday. A colleague asks to borrow money for his child's hospital bill.",
+        "visual_prompt": "payday queue, worker holding a pay envelope, evening light, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "payday",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Lend it",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -12,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "Your envelope grew light. He paid it back the next month, and always greeted you first after that."
+          },
+          {
+            "id": "7B",
+            "label": "Explain your own situation and refuse",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "He nodded. The next week his place on the line was empty."
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "A hand is caught in a machine. The line stops and people gather.",
+        "visual_prompt": "machine stopped, crowd around, red light, smoke, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "accident",
+          "factory"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Report the accident as it happened",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -11,
+              "luck": 0,
+              "reputation": 4
+            },
+            "outcome_text": "The factory paid a fine. But the guards went back on."
+          },
+          {
+            "id": "8B",
+            "label": "Hide the accident and keep the line running",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -6
+            },
+            "outcome_text": "The line ran. The injured man quietly packed his things."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "A layoff list goes around. Your name is on it, along with three from your crew.",
+        "visual_prompt": "notice with names on a board, workers reading, cold morning, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "notice",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Get only your own name off and leave",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": -2,
+              "reputation": -8
+            },
+            "outcome_text": "Three names came off the list. But the crew went quiet."
+          },
+          {
+            "id": "9B",
+            "label": "Protest together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -10,
+              "luck": -2,
+              "reputation": 5
+            },
+            "outcome_text": "The owner shut the door. Next day only half the line ran."
+          },
+          {
+            "id": "9C",
+            "label": "Show the layoff list to the crew and object together",
+            "tags": [
+              "의리",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -6,
+              "luck": -1,
+              "reputation": 6
+            },
+            "outcome_text": "The list was cut in half, and nobody said whose names were left.",
+            "requires": {
+              "min_stats": {
+                "reputation": 55
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "The day the first export shipment leaves. People gather before dawn at the factory gate.",
+        "visual_prompt": "dawn factory gate, trucks loaded, crowd of workers, banner, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "modern_korea",
+          "factory",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Negotiate with the owner, using the output figures",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": 2
+            },
+            "outcome_text": "The owner smiled and promised a bonus. The line turned again."
+          },
+          {
+            "id": "10B",
+            "label": "Have a photograph taken with the crew",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "There are no names on the photo. Still, everyone stood in the same place."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "mk-line-name",
+      "title": "The Name Left on the List",
+      "hint": "Even when the numbers must add up, count the people first.",
+      "condition": {
+        "min_stats": {
+          "reputation": 33
+        },
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "The Man Who Held the Line",
+      "description": "Your name is not on the export record. But the people who worked that line told their children about you. The machines were replaced; the story stayed.",
+      "condition": {
+        "min_stats": {
+          "reputation": 38,
+          "luck": 35
+        },
+        "items_all": [
+          "mk-badge"
+        ],
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Name of a Line That Never Stopped",
+        "description": "You never once missed a shipping date. The owner and the crew both looked for your name first.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40,
+            "wealth": 8
+          }
+        }
+      },
+      "normal": {
+        "title": "A Night Shift Leader's Day",
+        "description": "The line turned and the wage came in. Your body took some damage, and your name stayed on the roster.",
+        "condition": {
+          "min_stats": {
+            "reputation": 29
+          }
+        }
+      },
+      "bad": {
+        "title": "The Fluorescent Light Went Out",
+        "description": "The line stopped and the lights went out. Next day your name was not on the shift list.",
+        "condition": {}
+      }
+    }
+  }
+}

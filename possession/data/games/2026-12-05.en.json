@@ -1,0 +1,600 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-05",
+    "date": "2026-12-05",
+    "generated_at": "2026-12-07T11:03:50+09:00",
+    "generator": "manual-translation",
+    "source": "archive-backfill",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "Ruined kingdom, ten oaths of the last knight",
+    "meta_description": "Become the last knight of a fallen kingdom. Ten choices between an empty throne, raiders and the oath still written on parchment.",
+    "keywords": [
+      "ruined kingdom",
+      "last knight",
+      "oath",
+      "fantasy story",
+      "life simulation"
+    ],
+    "og_title": "Ruined kingdom, the last knight with no name",
+    "og_description": "The king is gone and only the oath remains. Ten days at a broken gate.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-05"
+  },
+  "sns_promo_post": {
+    "text": "The king is gone and only the oath remains. Ten days of the last knight in a ruined kingdom. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "A ruined kingdom, the knight who lost his name",
+    "era_hook": "The king is gone and only the oath remains. Today you choose who keeps it.",
+    "era_intro": "The kingdom has fallen, but the knight's oath is still written on the parchment. The wall is half down, and the people left call each other by their places, not their names. You are the last knight. This morning three people stand before the ruined gate. Each asks for something different.",
+    "era_visual_style": "ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+    "visual_era": "fantasy",
+    "trending_keywords_used": [
+      "왕위 공백",
+      "곡식 부족",
+      "약탈단 출몰"
+    ],
+    "starting_stats": {
+      "health": 52,
+      "wealth": 38,
+      "luck": 50,
+      "reputation": 44
+    },
+    "game_over_reason": "The gate came down, and there was no one left to hear the oath.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "situation": "Before the ruined gate, three people ask for different things. Who do you see first?",
+        "visual_prompt": "ruined castle gate, three figures waiting, grey morning, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "era",
+        "visual_tags": [
+          "fantasy",
+          "gate",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "See the farmer who asks for grain first",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -7,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "You gave up one sack of grain. Inside the gate there was applause."
+          },
+          {
+            "id": "1B",
+            "label": "See the merchant who names a price first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": -1
+            },
+            "outcome_text": "The bargain was settled first. The farmer waited behind."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "situation": "A travelling caravan offers grain in exchange for a pass through the gate.",
+        "visual_prompt": "merchant caravan at a broken wall, covered carts, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "caravan",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Give them the pass",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": 0
+            },
+            "outcome_text": "The grain came in. A strange banner went up on the gate."
+          },
+          {
+            "id": "2B",
+            "label": "Name a price and take only the grain",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "The caravan took its money and unloaded the grain. The gate stayed as it was."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "situation": "Raiders light fires below the wall. You must hold it through the night.",
+        "visual_prompt": "raiders camped below a broken wall, fires, night, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "wall",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Close the gate and hold",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -5,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "The gate held. The people inside did not sleep."
+          },
+          {
+            "id": "3B",
+            "label": "Go out and meet them head on",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -3,
+              "luck": -3,
+              "reputation": 4
+            },
+            "outcome_text": "Your sword broke. The raiders withdrew."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "situation": "An old chapel inside the wall. One candle and half a loaf left.",
+        "visual_prompt": "chapel interior with candle, broken pews, cold light, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "chapel",
+          "rest"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Share the bread",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -7,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "The children ate first. The candle burned a long time."
+          },
+          {
+            "id": "4B",
+            "label": "Eat alone and sleep",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "Your stomach was full. The chapel was quiet."
+          },
+          {
+            "id": "4C",
+            "label": "Give the rest of the bread to the children outside the gate",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "Half a loaf became six pieces. Nobody said they were hungry.",
+            "requires": {
+              "traits_any": [
+                "iron-will",
+                "child-of-fate"
+              ]
+            }
+          }
+        ],
+        "visual_group": "rest"
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "situation": "In the fallen tower you find a piece of a crown. It would fetch a price.",
+        "visual_prompt": "collapsed tower, glinting crown fragment, dust, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "tower",
+          "crown"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Sell it and repair the wall",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 6,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "One section of the wall stood again. The crown was gone."
+          },
+          {
+            "id": "5B",
+            "label": "Show it to the people",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "They gathered around. Their faces believed the kingdom still existed."
+          }
+        ],
+        "visual_group": "windfall"
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "situation": "A surviving noble offers to make you king and asks you to sign an oath.",
+        "visual_prompt": "noble with a scroll and seal, candlelit hall, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "hall",
+          "scroll"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Sign it",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": 1
+            },
+            "outcome_text": "The crown was heavy. The nobles bowed first."
+          },
+          {
+            "id": "6B",
+            "label": "Hand the oath back",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -9,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "The noble's face hardened. But the people inside raised their heads."
+          }
+        ],
+        "visual_group": "deal"
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "situation": "Refugees crowd the gate. There is no room and no grain.",
+        "visual_prompt": "crowd at the gate, bundles, children, dusk, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "gate",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Take them in",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -11,
+              "luck": 2,
+              "reputation": 5
+            },
+            "outcome_text": "You shared the space. There was not enough grain that evening."
+          },
+          {
+            "id": "7B",
+            "label": "Close the gate halfway",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -5
+            },
+            "outcome_text": "The gate stood half shut. Outside, there was crying all night."
+          },
+          {
+            "id": "7C",
+            "label": "Read the oath aloud and take the refugees in on your name",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -8,
+              "luck": 2,
+              "reputation": 6
+            },
+            "outcome_text": "The old letters of the oath held firmer than the gate. The people stayed.",
+            "requires": {
+              "items_all": [
+                "fa-oath"
+              ]
+            }
+          }
+        ],
+        "visual_group": "crowd"
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "situation": "The wall collapses. There are children below it.",
+        "visual_prompt": "collapsing stone wall, dust, children running, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "wall",
+          "danger"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Run in and pull them out",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -12,
+              "wealth": -5,
+              "luck": 0,
+              "reputation": 5
+            },
+            "outcome_text": "You pulled out three children. Your back was torn."
+          },
+          {
+            "id": "8B",
+            "label": "Fall back to safety",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -4,
+              "luck": -2,
+              "reputation": -6
+            },
+            "outcome_text": "The wall came down. The dust did not settle all day."
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "situation": "The granary is empty. Only the seed is left.",
+        "visual_prompt": "empty granary, seed sacks, cold light, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "granary",
+          "famine"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Eat the seed",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": -3,
+              "luck": -2,
+              "reputation": -4
+            },
+            "outcome_text": "Today you were full. Next spring was gone."
+          },
+          {
+            "id": "9B",
+            "label": "Keep the seed and go hungry for a day",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -11,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "You went hungry. But spring stayed in the granary."
+          },
+          {
+            "id": "9C",
+            "label": "Share out the seed, till the fields and promise the next spring",
+            "tags": [
+              "의리",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "Everyone remembered the promise made on the day you went hungry.",
+            "requires": {
+              "min_stats": {
+                "reputation": 60
+              }
+            }
+          }
+        ],
+        "visual_group": "crisis"
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "situation": "At dawn people gather before the gate. No crown, no king, but the gate still stands.",
+        "visual_prompt": "gate at dawn, people gathered, repaired stone wall, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "visual_category": "event",
+        "visual_tags": [
+          "fantasy",
+          "gate",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Open the gate wide",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "The people came in. For the first time the courtyard was crowded."
+          },
+          {
+            "id": "10B",
+            "label": "Guard the gate and check every name",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "The gate was safe. The people waited in line."
+          }
+        ],
+        "visual_group": "crowd"
+      }
+    ],
+    "secret_achievement": {
+      "id": "fa-oath-name",
+      "title": "The Signature on the Oath",
+      "hint": "Do not change an oath lightly, and look at the people at the gate first.",
+      "condition": {
+        "min_stats": {
+          "reputation": 47
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "The Knight of a King With No Name",
+      "description": "The crown went to no one. But people came back to the ruins. They did not call you king, yet they bowed only before the gate you raised.",
+      "condition": {
+        "min_stats": {
+          "reputation": 50,
+          "luck": 44
+        },
+        "items_all": [
+          "fa-oath"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Oath Left in the Ruins",
+        "description": "The kingdom did not return, but the gate stood again. The people wrote your name back into the knight's roll.",
+        "condition": {
+          "min_stats": {
+            "reputation": 51,
+            "wealth": 11
+          }
+        }
+      },
+      "normal": {
+        "title": "A Day of the Last Knight",
+        "description": "The gate stood half up and a little grain was left. The oath was kept and the name is still there.",
+        "condition": {
+          "min_stats": {
+            "reputation": 43
+          }
+        }
+      },
+      "bad": {
+        "title": "The Broken Oath",
+        "description": "The oath was torn and the gate fell. Only crows remained over the ruins.",
+        "condition": {}
+      }
+    }
+  }
+}

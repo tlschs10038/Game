@@ -5,7 +5,7 @@
 import { SITE } from './config.js';
 import { assignImages, evaluateCondition, applyChange, isDead } from './match-core.js';
 import {
-  TRAITS, ITEM_PACKS, traitOdds, traitRarity, traitById,
+  TRAITS, ITEM_PACKS, traitOdds, traitRarity, traitById, itemById,
   rollTraitPair, startingStats, startingItem, traitBundle,
   successChance, resolveOutcome, acquireItemFor, choiceOpen,
   finalBonuses, pickEndingKey, scoreTable, endingGrade,
@@ -13,7 +13,7 @@ import {
 } from './destiny.js';
 import {
   codexCounts, MILESTONES, milestoneFor, nextMilestone, titleOf,
-  traitHint, itemHint, endingHint, endingKinds, endingKindOf,
+  traitHint, itemHint, endingKinds, endingKindOf,
   ENDING_KINDS, ENDING_KIND_LABEL, ERA_LABEL,
   readCodex as readCodexStore, writeCodex as writeCodexStore, normalizeCodex,
 } from './codex.js';
@@ -26,7 +26,7 @@ import { drawResultCard, downloadCard, shareResult, copyText } from './share.js'
 import {
   OVERFLOW_AT, OVERFLOW_REARM, EMOJI_LEGEND,
   readHeirloom, writeHeirloom, clearHeirloom, heirloomBadge,
-  choiceRequirement, overflowRisks, overflowPenalty,
+  choiceRequirement, requirementLabel, overflowRisks, overflowPenalty,
   funnyCause, journeyEmojis,
 } from './v4.js';
 import { markToday, readStreak, streakLine, nextTier } from './streak.js';
@@ -40,6 +40,7 @@ import {
 import { bgm } from './bgm.js';
 import { flagOf, echoesFor, echoChoices, echoLines } from './foreshadow.js';
 import { challengeFor, challengePassed, readCleared, markCleared } from './challenge.js';
+import { crossroadsFor, collectionTargets, conditionBits } from './crossroads.js';
 
 const $ = (sel) => document.querySelector(sel);
 const STAT_LABEL = {
@@ -52,6 +53,7 @@ const MODE_KEY = 'sb.mode';
 const FAST_KEY = 'sb.fast';
 const ARCADE_KEY = 'da.daily.cleared';
 const ARCADE_CHARM = 5;
+const RUNS_KEY = 'sb.runs.v1';
 const WILD_LABEL = t('mode.wild');
 const ENDING_LABEL = {
   legendary: t('ending.legendary'), normal: t('ending.normal'), bad: t('ending.bad'), hidden: t('ending.hidden'),
@@ -803,6 +805,9 @@ async function choose(index) {
 
   state.turns.push({
     turn: state.turn,
+    id: ch.id || `${state.turn}${String.fromCharCode(65 + index)}`,
+    label: ch.label || '',
+    tags: [...(ch.tags || [])],
     tier: resolved.tier || 'plain',
     change: Object.fromEntries(STAT_KEYS.map((k) => [k, state.stats[k] - prev[k]])),
     item: got?.id || null,
@@ -1318,6 +1323,8 @@ function finish(kind) {
   }
 
   paintEndCodex(afterCodex);
+  paintCrossroads();
+  paintCollectTargets(afterCodex);
 
 
   const achBox = $('#end-ach');
@@ -1887,6 +1894,84 @@ function paintCodexProgress(codex = readCodex()) {
   return s;
 }
 
+/* ----------------------- v8: 갈림길 · 수집 힌트 ----------------------- */
+function displayNames() {
+  return {
+    item: (id) => { const it = itemById(id); return it ? itemName(it) : id; },
+    trait: (id) => { const tr = traitById(id); return tr ? traitName(tr) : id; },
+  };
+}
+
+/** 잠금 선택지의 짧은 조건 이름 — 화면과 같은 번역을 거친다. */
+function needLabelOf(choice) {
+  if (!choice?.requires) return '';
+  return translateLabel(requirementLabel(choice.requires));
+}
+
+/** 잠금 엔딩의 조건을 이 시대 데이터에서 사람말로. */
+function endingConditionText(kind, gd) {
+  if (!gd) return pick('한 판을 끝까지 넘겨 보세요', 'Finish a run to see this');
+  if (kind === 'hidden' && !gd.hidden_ending) return pick('이 시대에는 히든 엔딩이 없습니다', 'No hidden ending in this era');
+  const e = kind === 'hidden' ? gd.hidden_ending : gd.endings?.[kind];
+  if (!e) return pick('이 시대에는 없는 엔딩', 'Not in this era');
+  const bits = conditionBits(e.condition, { lang: isEN ? 'en' : 'ko', names: displayNames() });
+  if (!bits.length) return pick('어떤 결말이든 가능합니다', 'Anything can happen here');
+  return pick(`특별 조건 — ${bits.join(' · ')}`, `Needs ${bits.join(' · ')}`);
+}
+
+function collectListHtml(targets) {
+  if (!targets) return '';
+  const rows = targets.endings.map((e) => `<li class="collect__row">
+      <span class="collect__kind">${endingKindEn(e.kind)}</span>
+      <b>${escapeHtml(e.title)}</b>
+      ${e.bits.length ? `<i>${escapeHtml(t('end.collectCond', { bits: e.bits.join(' · ') }))}</i>` : ''}
+    </li>`);
+  for (const d of targets.doors) {
+    rows.push(`<li class="collect__row collect__row--door">
+      <span class="collect__kind">🔒</span>
+      <b>${escapeHtml(t('end.collectDoor', { n: d.turn, need: d.need }))}</b>
+    </li>`);
+  }
+  return rows.length ? `<ul class="collect__list">${rows.join('')}</ul>` : '';
+}
+
+/** 엔딩 아래 — 이번 생의 갈림길 2~3개. 결과는 쓰지 않는다. */
+function paintCrossroads() {
+  const box = $('#end-cross');
+  if (!box) return;
+  const gd = state.game?.game_data;
+  const rows = gd
+    ? crossroadsFor(gd, { turns: state.turns }, { lang: isEN ? 'en' : 'ko', needOf: needLabelOf })
+    : [];
+  if (!rows.length) { box.hidden = true; box.innerHTML = ''; return; }
+  box.hidden = false;
+  box.innerHTML = `<p class="crossroads__label">${t('end.crossLabel')}</p>`
+    + rows.map((r) => `<div class="crossroads__card">
+        <span class="crossroads__turn">${t('end.turnCount', { n: r.turn })}</span>
+        <p class="crossroads__chosen">${escapeHtml(t('end.crossChosen', { label: r.chosen.label }))}</p>
+        <p class="crossroads__other">${escapeHtml(r.other.locked
+          ? t('end.crossOtherLocked', { label: r.other.label, need: r.other.need })
+          : t('end.crossOther', { label: r.other.label }))}</p>
+        <p class="crossroads__hint">${escapeHtml(r.hint)}</p>
+      </div>`).join('')
+    + `<p class="crossroads__note">${t('end.crossNote')}</p>`;
+}
+
+/** 두 번째 생부터 — 아직 못 본 엔딩과 이 시대의 자물쇠를 짧게 짚어 준다. */
+function paintCollectTargets(codex) {
+  const box = $('#end-collect');
+  if (!box) return;
+  const gd = state.game?.game_data;
+  if (!gd || readRuns() < 2) { box.hidden = true; box.innerHTML = ''; return; }
+  const targets = collectionTargets(gd, endingKinds(codex), {
+    lang: isEN ? 'en' : 'ko', needOf: needLabelOf, names: displayNames(),
+  });
+  const list = collectListHtml(targets);
+  box.hidden = !list;
+  box.innerHTML = list ? `<p class="collect__label">${t('end.collectLabel')}</p>${list}
+    <p class="collect__note">${t('end.collectFoot')}</p>` : '';
+}
+
 /* --------------------------------- 도감 UI -------------------------------- */
 function wireCodex() {
   const modal = $('#codex');
@@ -1986,7 +2071,7 @@ function renderCodex() {
     return `<li class="codex__endingRow ${unlocked ? 'is-got' : 'is-locked'}">
       <span class="codex__badge">${isEN ? endingKindEn(kind) : ENDING_KIND_LABEL[kind]}</span>
       <b>${unlocked ? titles : t('codex.locked')}</b>
-      <span class="codex__sub">${escapeHtml(isEN ? hintFor('ending') : endingHint(kind, gd))}</span>
+      <span class="codex__sub">${escapeHtml(endingConditionText(kind, gd))}</span>
       ${found.length > 2 ? `<span class="codex__sub">${t('codex.other', { n: found.length - 2 })}</span>` : ''}
     </li>`;
   }).join('');
@@ -2008,6 +2093,14 @@ function renderCodex() {
       <p class="tiny">${s.next ? t('codex.next', { title: milestoneTitle(s.next), left: s.next.pct - s.pct, got: s.got, total: s.total }) : t('codex.all', { got: s.got, total: s.total })}</p>
       <div class="ladder">${ladder}</div>
     </div>
+    ${(() => {
+      const targets = gd ? collectionTargets(gd, kinds, { lang: isEN ? 'en' : 'ko', needOf: needLabelOf, names: displayNames() }) : null;
+      const list = collectListHtml(targets);
+      return list ? `<div class="collect collect--codex">
+        <p class="collect__label">${t('codex.targets')}</p>${list}
+        <p class="collect__note">${t('codex.targetsFoot')}</p>
+      </div>` : '';
+    })()}
     <div class="codex__totals">
       <span><b>${s.traits}</b><i>/${s.traitsTotal}</i> ${t('codex.traits')}</span>
       <span><b>${s.items}</b><i>/${s.itemsTotal}</i> ${t('codex.items')}</span>
@@ -2145,7 +2238,15 @@ function playedBefore() {
 }
 
 function markPlayed() {
-  try { localStorage.setItem('sb.played.v1', '1'); } catch { /* noop */ }
+  try {
+    localStorage.setItem('sb.played.v1', '1');
+    localStorage.setItem(RUNS_KEY, String(readRuns() + 1));
+  } catch { /* noop */ }
+}
+
+/** 끝까지 간 판 수. 2회차부터 수집 힌트를 엔다 화면에 띄운다. */
+function readRuns() {
+  try { return Number(localStorage.getItem(RUNS_KEY)) || 0; } catch { return 0; }
 }
 
 function paintFast() {
