@@ -445,7 +445,7 @@ body.sub .card__thumb::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to right, transparent 52%, rgba(10, 11, 14, .94));
+  background: linear-gradient(to right, rgba(10, 11, 14, 0) 34%, rgba(13, 14, 17, .55) 68%, rgba(14, 15, 18, .97) 92%, #0e0f12 100%);
 }
 body.sub .card__body {
   display: flex;
@@ -566,7 +566,7 @@ body.sub .entry__thumb::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to right, transparent 55%, rgba(10, 11, 14, .94));
+  background: linear-gradient(to right, rgba(10, 11, 14, 0) 34%, rgba(13, 14, 17, .55) 68%, rgba(14, 15, 18, .97) 92%, #0e0f12 100%);
 }
 body.sub .entry__body {
   display: flex;
