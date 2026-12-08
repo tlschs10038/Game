@@ -310,7 +310,7 @@ const KO = {
   'challenge.fail': '오늘의 챌린지는 다음 판에',
 
   // 무대 둘러보기 · 숨은 연출 (v12)
-  'look.hint': '드래그해서 둘러보기 · WASD 로 걷기',
+  'look.hint': '드래그해서 둘러보기 · 단서를 눌러 조사',
   'look.hintEn': 'Drag to look around',
   'look.recentre': '정면으로',
   'secret.skyTitle': '숨은 등불',
@@ -813,7 +813,7 @@ const EN = {
   'challenge.fail': "Today's challenge waits for the next run",
 
   // 무대 둘러보기 · 숨은 연출 (v12)
-  'look.hint': 'Drag to look around — walk with WASD',
+  'look.hint': 'Drag to look around · tap a clue to examine',
   'look.hintEn': 'Drag to look around',
   'look.recentre': 'Back to front',
   'secret.skyTitle': 'A hidden lantern',

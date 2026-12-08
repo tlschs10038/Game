@@ -9,7 +9,7 @@
  */
 
 import { artKeyFor } from './era-art.js';
-import { createStage3D } from './stage3d.js';
+import { createStage3D } from './stage25d.js';
 
 const PRESET = {
   ancient: { tint: '#1a1410', glow: '#e8b26a', accents: ['dust', 'ember', 'firefly'], weather: 'wind' },
@@ -167,8 +167,10 @@ export class Stage {
   /** 3D 무대를 붙인다. 실패하면 null 이 오고 2D 그대로 — 빈 화면이 되지 않는다. */
   async init3d() {
     if (this.stage3d || !this.canvas3dEl || this.reduce) return;
+    // QA 스위치 — ?stage=off 면 2.5D 무대 없이 정지 그림으로(비교·측정용).
+    if (window.__P25_OFF || /[?&]stage=off\b/.test(location.search)) return;
     const dio = await createStage3D({
-      canvas: this.canvas3dEl,
+      host: this.canvas3dEl,
       surface: this.sceneEl,
       mode: 'play',
       reduce: this.reduce,
@@ -193,8 +195,8 @@ export class Stage {
   drop3d() {
     this.stage3d = null;
     this.root.classList.remove('is-3d');
-    const move = this.root.querySelector('#stage-move');
-    if (move) move.hidden = true;
+    const back = this.root.querySelector('#stage-recenter');
+    if (back) back.hidden = true;
     if (this.canvas3dEl) this.canvas3dEl.style.opacity = '0';
     this.hideLookHint();
     window.__stage3d = null;
@@ -224,44 +226,20 @@ export class Stage {
     this._lookTimer = setTimeout(() => this.hideLookHint(), 13000);
   }
 
-  /* ------------------------- v14: 이동 · 줌 버튼 ------------------------- */
+  /* --------------------------- v17: 정면 복귀 --------------------------- */
 
-  /** 무대 위 이동·줌 컨트롤을 3D 에 연결한다(폴백이면 숨김). */
+  /**
+   * 무대 위 버튼은 '정면 복귀' 하나만 남긴다.
+   *  · 돌아간 뒤(좌우로 밀었거나 확대했을 때)에만 조용히 나타난다 — p25 가 is-off 를 건다.
+   */
   bindMoveUI() {
-    const host = this.root.querySelector('#stage-move');
-    if (!host) return;
-    host.hidden = false;
-    if (host.dataset.bound === '1') return;
-    host.dataset.bound = '1';
-    const stopHold = () => {
-      clearTimeout(this._holdTimer);
-      if (this._holding) {
-        this.stage3d?.holdBy(this._holding, false);
-        this._holding = null;
-      }
-    };
-    host.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-move]');
-      if (!btn) return;
-      this.stage3d?.steer(btn.dataset.move);
+    const btn = this.root.querySelector('#stage-recenter');
+    if (!btn || btn.dataset.bound === '1') return;
+    btn.dataset.bound = '1';
+    btn.addEventListener('click', () => {
+      this.stage3d?.recenter();
       window.__sfx?.tap?.();
     });
-    // 누르고 있으면 계속 걷는다 — 한 번 톡은 한 걸음.
-    host.addEventListener('pointerdown', (e) => {
-      const btn = e.target.closest('[data-move]');
-      if (!btn) return;
-      const dir = btn.dataset.move;
-      if (dir === 'in' || dir === 'out' || dir === 'home') return;
-      clearTimeout(this._holdTimer);
-      this._holdTimer = setTimeout(() => {
-        this._holding = dir;
-        this.stage3d?.holdBy(dir, true);
-      }, 240);
-    });
-    for (const ev of ['pointerup', 'pointerleave', 'pointercancel']) {
-      host.addEventListener(ev, stopHold);
-    }
-    this._moveStop = stopHold;
   }
 
   hideLookHint() {
@@ -500,6 +478,9 @@ export class Stage {
     if (this.ctx) this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
     this.build(this.weather);
     this.stage3d?.resize();
+    // 폭이 바뀌면 세로·가로 그림이 갈린다 — 무대 판도 같은 그림으로 다시 맞춘다.
+    const art = this.root.querySelector('#scene-img')?.getAttribute('src') || '';
+    if (art) this.stage3d?.setArt(art);
   }
 
   startLoop() {

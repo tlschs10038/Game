@@ -42,7 +42,8 @@ import { flagOf, echoesFor, echoChoices, echoLines } from './foreshadow.js';
 import { challengeFor, challengePassed, readCleared, markCleared } from './challenge.js';
 import { crossroadsFor, collectionTargets, conditionBits } from './crossroads.js';
 import { mountActivity, activityOf } from './interact.js';
-import { createStage3D } from './stage3d.js';
+import { createStage3D } from './stage25d.js';
+import { plateFor } from './plates.js';
 import { secretStampFor, noteSecret, readSecrets, SKY_SECRET_LUCK } from './secrets.js';
 import { cluesFor, scanFor, evidenceFor, setBonus, setProgress } from './clues.js';
 import { createExtras } from './v13.js';
@@ -547,7 +548,8 @@ function startGame() {
   document.body.classList.add('is-playing', 'is-entering');
   setTimeout(() => document.body.classList.remove('is-entering'), 900);
 
-  state.title3d?.setPaused(true);
+  // 로비의 무대는 접는다 — 플레이 무대와 그림 두 벌을 동시에 들고 있지 않게(폰 메모리).
+  dropTitle3D();
   ensureStage();
   state.dialog?.setSpeed(state.fast ? 4 : 1);
   buildStatRows();
@@ -789,9 +791,11 @@ function renderTurn(turn) {
   ensureStage();
   state.stage.setEra(g.visual_era);
   const bgKey = stageBgFor(g);
-  state.stage.setBackdrop(STAGE_BG[bgKey], g.era_title, bgKey);
+  // v17 — 장면마다 시대 키 아트 두 장(A 실내 / B 바깥) 중 하나를 골라 쓴다.
+  const plate = plateFor(bgKey, ev.scene || '', ev.situation || '', turn, false);
+  state.stage.setBackdrop(plate?.src || STAGE_BG[bgKey], g.era_title, bgKey);
   state.stage.setScene({
-    src: img?.path,
+    src: plate?.src,
     turn,
     issue: ev.is_issue_event,
     alt: img?.alt || '',
@@ -2738,12 +2742,12 @@ function phaseOfHour(h = new Date().getHours()) {
 /** 타이틀 화면의 3D 배경 — 오늘 시대의 키 아트를 디오라마로 세운다. */
 async function ensureTitle3D(g, poster) {
   const surface = $('#screen-start');
-  const canvas = document.getElementById('title-3d');
-  if (!surface || !canvas || state.title3d || state.title3dOff) return;
+  const host = document.getElementById('title-3d');
+  if (!surface || !host || state.title3d || state.title3dOff) return;
   // QA·빠른 재생 모드(is-quiet)에서는 3D 를 세우지 않는다 — 정지 그림 그대로.
   if (document.body.classList.contains('is-quiet')) { state.title3dOff = true; return; }
   const dio = await createStage3D({
-    canvas,
+    host,
     surface,
     mode: 'title',
     reduce: reducedMotion(),
@@ -2760,6 +2764,15 @@ async function ensureTitle3D(g, poster) {
   dio.setPhase(phaseOfHour());
   dio.setWeather(weatherFor(g.visual_era, `${g.era_title} ${g.era_hook || ''}`, monthOf(state.date)));
   showTitleHint();
+}
+
+/** 로비의 2.5D 무대를 정리한다. 다시 로비로 오면 ensureTitle3D 가 새로 세운다. */
+function dropTitle3D() {
+  if (!state.title3d) return;
+  try { state.title3d.dispose?.(); } catch { /* noop */ }
+  state.title3d = null;
+  window.__title3d = null;
+  $('#screen-start')?.classList.remove('is-3d');
 }
 
 function showTitleHint() {
