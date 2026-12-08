@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-09",
     "date": "2026-12-09",
-    "generated_at": "2026-12-08T23:32:10+09:00",
+    "generated_at": "2026-12-08T23:41:07+09:00",
     "generator": "manual-translation",
     "source": "manual",
     "is_fallback": false,
@@ -234,7 +234,7 @@
           "desk"
         ],
         "visual_prompt": "hot photocopier room, stacked filings, a receipt with thick correction fluid over a company name, hand scraping it, harsh fluorescent light, muted palette, flat vector illustration, subtle grain",
-        "situation": "The records room was hot from the copier. One window, half blocked by cartons of files. At the bottom of the inbox sat a printout from head office. Daeyang Trading. Note due December 8. Not paid. Final default.\n\nOn top of it, a separate sheet with a receipt stamp. Received yesterday at 9:47 a.m. Except the company name had been painted over with correction fluid, thick enough to crack.\n\nI scraped it with a fingernail. White flakes packed under the nail. Some of the fluid was still soft. It came off on my fingertip. A sheet received yesterday would have dried by now. Which meant somebody had painted it on this morning, in a hurry.\n\nFootsteps went past in the corridor. The records room door opened and closed. Nobody came in. It was the draft.\n\nI put my nail to the fluid again.",
+        "situation": "The records room was hot from the copier. There was one window, and even that was half blocked by cartons of files. At the bottom of the inbox sat a printout from head office. Daeyang Trading. Note due December 8. Not paid. Final default.\n\nOn top of it, a separate sheet with a receipt stamp. Received yesterday at 9:47 a.m. Except the company name had been painted over with correction fluid, thick enough to crack.\n\nI scraped it with a fingernail. White flakes packed under the nail. Some of the fluid was still soft. It came off on my fingertip. A sheet received yesterday would have dried by now. Which meant somebody had painted it on this morning, in a hurry.\n\nFootsteps went past in the corridor. The records room door opened and closed. Nobody came in. It was the draft.\n\nI put my nail to the fluid again.",
         "visual_category": "event",
         "interactive": {
           "type": "wipe_reveal",
@@ -372,7 +372,7 @@
           "crowd"
         ],
         "visual_prompt": "old woman in a navy padded jacket at a bank counter, plastic bag with a bankbook, pre-filled form on the counter, warm and worn details, muted amber, flat vector illustration, limited palette, subtle grain",
-        "situation": "Mrs. Han Bok-sun stood at the counter. Navy padded jacket, rubber shoes, a market plastic bag in her hand. Inside the bag, a passbook and a seal.\n\n“Kid. How much interest does this get?”\n\nKim pushed a form across from behind me. In the amount box, thirty-seven million won was already written. Putting a pre-filled form in front of a customer was an old habit at this branch.\n\n“Ma'am, this is not a deposit. The principal can shrink.”\n\n“Shrink? The chief said it cannot.” She smiled. She was missing teeth. “My son died on a building site and this is what came back. In a bank I keep spending it. Somewhere with interest, I cannot touch it. That is good for me.”\n\nKim was watching my back. His eyes were saying it: if you fall apart here, twelve of us fall apart together.",
+        "situation": "Mrs. Han Bok-sun stood at the counter. Navy padded jacket, rubber shoes, a market plastic bag in her hand. She had brought in the forms she signed yesterday. In the bag: a passbook, a seal, and one cashier's check. Thirty-seven million won. Yesterday only the slip went out; the money comes in today.\n\n“Kid. How much interest does this get?”\n\nKim pushed a form across from behind me. In the deposit box, thirty-seven million won was already written. Putting a pre-filled form in front of a customer was an old habit at this branch.\n\n“Ma'am, this is not a deposit. The principal can shrink.”\n\n“Shrink? The chief said it cannot.” She smiled. She was missing teeth. “My son died on a building site and this is what came back. In a bank I keep spending it. Somewhere with interest, I cannot touch it. That is good for me.”\n\nKim was watching my back. His eyes were saying it: if you fall apart here, twelve of us fall apart together.",
         "visual_category": "event",
         "choices": [
           {
@@ -455,7 +455,7 @@
               "reputation": 1
             },
             "flag": "got-sheet",
-            "text": "The drawer opened. On top, a single A4 sheet. My signature, twenty-four times. Every date line empty. The edges have gone yellow where hands have held it. Somebody has handled this paper many times."
+            "text": "The drawer opened. On top, a single A4 sheet. My signature, twenty-four times. Every date line empty. The edges have gone yellow where hands have held it. But all twenty-four are identical. A hand cannot write the same signature identical twenty-four times. One signature was copied."
           },
           "lose": {
             "stat_change": {
@@ -807,7 +807,7 @@
           "street"
         ],
         "visual_prompt": "branch courtyard on a cold December morning, twelve employees standing in a loose line, a man from head office reading from a folder, bare trees, muted grey, flat vector illustration, limited palette, subtle grain",
-        "situation": "A man came down from head office. Twelve of us gathered in the branch yard. Every time the wind came, people pushed their hands deeper into their pockets. He read out the branch consolidation list. The Yeouido branch was on the last line.\n\n“One condition. Four billion won of Fund Two by December 15. Meet it and we open the survival review.”\n\n“And if we do not.” Somebody said it.\n\n“Then we all go.” The man closed his folder. “The company is struggling too. I know you are.”\n\nMr. Oh from the next desk looked at me. “Kid, they say three went out under your name. That is half of it already, isn't it.” He said it like a joke. His voice was wet. Kim was by the copier sorting slips. His hands were slower than yesterday. He did not lift his head.",
+        "situation": "A man came down from head office. Twelve of us gathered in the branch yard. Every time the wind came, people pushed their hands deeper into their pockets. He read out the branch consolidation list. The Yeouido branch was on the last line.\n\n“One condition. Four billion won of Fund Two by December 15. Meet it and we open the survival review.”\n\n“And if we do not.” Somebody said it.\n\n“Then we all go.” The man closed his folder. “The company is struggling too. I know you are.”\n\nMr. Oh from the next desk looked at me. “Kid, they say three went out under your name. That is a start, isn't it.” He said it like a joke. His voice was wet. Kim was by the copier sorting slips. His hands were slower than yesterday. He did not lift his head.",
         "visual_category": "event",
         "choices": [
           {
