@@ -728,3 +728,30 @@ button.inv__row:hover { border-color: rgba(217, 176, 106, .45); background: rgba
 .evidence-btn:active, .scan__skip:active, .inv__row:active, .lobby__ep:active, .endmap__resume:active {
   transform: translateY(1px) scale(.995);
 }
+
+/* ==========================================================================
+   손가락 기기 — 3D 무대 위 '유리(blur)' 걷어내기
+   캔버스 위에 backdrop-filter 가 걸려 있으면, 캔버스가 바뀔 때마다(드래그 중엔 매 프레임)
+   그 뒤를 다시 흐리게 그려야 해서 GPU 합성이 크게 느려진다. 폰에서는 흐림을 걷고
+   배경을 조금 더 눌러 두어, 눈에 보이는 결은 그대로 두고 비용만 던다.
+   (창 폭이 좁거나 손가락이 주 입력인 기기)
+   ========================================================================== */
+@media (max-width: 767px), (hover: none) and (pointer: coarse) {
+  /* 대사창 — 배경이 이미 거의 불투명(.86~.9)이라 흐림을 빼도 달라 보이지 않는다. */
+  .dialog,
+  .stage__panel .dialog {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: linear-gradient(170deg, rgba(16, 17, 21, .9), rgba(9, 10, 13, .94));
+  }
+  /* 능력치 칩·상단 버튼·이동 조종기 — 작아서 흐림이 보이지도 않는다. */
+  .stage .stat { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(8, 9, 12, .56); }
+  .hud__back,
+  .hud__inv { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(8, 9, 12, .55); }
+  .stagemove__btn { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(8, 9, 11, .6); }
+  .look-hint { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(8, 9, 11, .5); }
+  .stage__scene figcaption { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .stage__scene figcaption {
+    background: linear-gradient(90deg, transparent, rgba(6, 7, 10, .64) 22%, rgba(6, 7, 10, .64) 78%, transparent);
+  }
+}

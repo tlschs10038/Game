@@ -331,14 +331,24 @@ export class Stage {
   }
 
   updateScan(cx, cy) {
+    // 포인터 이벤트마다 투영·DOM 위치 쓰기를 하면 손전등을 끌 때 프레임이 끊긴다 —
+    //  받은 자리만 적어 두고 화면에는 프레임당 한 번만 반영한다.
+    this._scanPt = { x: cx, y: cy };
+    if (this._scanRaf) return;
+    this._scanRaf = requestAnimationFrame(() => { this._scanRaf = 0; this.flushScan(); });
+  }
+
+  /** 적어 둔 포인터 자리로 손전등과 흔적 표시를 한 번에 옮긴다. */
+  flushScan() {
     const s3 = this.stage3d;
-    const r = this.sceneEl?.getBoundingClientRect();
-    if (!s3 || !this._scanOn || !r) return;
-    const nx = ((cx - r.left) / r.width) * 2 - 1;
-    const ny = -(((cy - r.top) / r.height) * 2 - 1);
+    const p = this._scanPt;
+    const r = this._rect || this.measureScene();
+    if (!s3 || !this._scanOn || !p || !r) return;
+    const nx = ((p.x - r.left) / r.width) * 2 - 1;
+    const ny = -(((p.y - r.top) / r.height) * 2 - 1);
     s3.aimTorch(nx, ny);
-    this.scanPointer = { x: cx - r.left, y: cy - r.top };
-    this.onScanMove?.(this.scanPointer, s3.scanPositions());
+    this.scanPointer = { x: p.x - r.left, y: p.y - r.top };
+    this.onScanMove?.(this.scanPointer, s3.scanPositions?.() || []);
   }
 
   scanPositions() {
@@ -460,10 +470,20 @@ export class Stage {
   }
 
   point(x, y) {
-    const r = this.sceneEl?.getBoundingClientRect();
+    // 포인터가 움직일 때마다 화면을 다시 재면(layout 강제) 그 자리에서 프레임이 끊긴다 —
+    // 크기가 바뀔 때만 재 두고 그 값을 쓴다.
+    const r = this._rect || this.measureScene();
     if (!r || !r.width) return;
     this.pointer.tx = clamp(((x - r.left) / r.width - 0.5) * 2, -1, 1);
     this.pointer.ty = clamp(((y - r.top) / r.height - 0.5) * 2, -1, 1);
+  }
+
+  /** 무대 영역 재기 — 크기·회전이 바뀔 때만. (숨은 화면은 0 이므로 재지 않는다) */
+  measureScene() {
+    const r = this.sceneEl?.getBoundingClientRect();
+    if (!r || r.width < 2) { this._rect = null; return null; }
+    this._rect = { left: r.left, top: r.top, width: r.width, height: r.height };
+    return this._rect;
   }
 
   resize() {
@@ -471,6 +491,7 @@ export class Stage {
     const wide = window.matchMedia?.('(min-width: 768px)').matches || false;
     if (wide !== this.wide) { this.wide = wide; this.applyImg(); }
     const r = this.sceneEl.getBoundingClientRect();
+    this._rect = r.width >= 2 ? { left: r.left, top: r.top, width: r.width, height: r.height } : null;
     this.w = Math.max(1, Math.round(r.width));
     this.h = Math.max(1, Math.round(r.height));
     this.dpr = Math.min(this.w > 1000 ? 1 : 1.5, window.devicePixelRatio || 1);
@@ -788,6 +809,12 @@ export class Stage {
     if (!ctx) return;
     const w = this.w;
     const h = this.h;
+    // 3D 가 배경을 맡으면 2D 근경 입자는 한 프레임 걸러 그린다(같은 화면, 절반의 부하).
+    //  거를 때는 지우지도 않는다 — 지우고 넘기면 입자가 30Hz 로 깜박인다(이전 그림을 그대로 둔다).
+    if (this.stage3d) {
+      this._fxPhase = ((this._fxPhase || 0) + 1) % 2;
+      if (this._fxPhase === 0) return;
+    }
     ctx.clearRect(0, 0, w, h);
 
     // 패럴랙스 — 목표값으로 부드럽게 따라간다.
@@ -795,18 +822,17 @@ export class Stage {
     this.pointer.y += (this.pointer.ty - this.pointer.y) * 0.08;
     const px = this.pointer.x;
     const py = this.pointer.y;
-    this.root.style.setProperty('--px', px.toFixed(3));
-    this.root.style.setProperty('--py', py.toFixed(3));
-    this.root.style.setProperty('--tiltx', (py * -2.2).toFixed(2) + 'px');
-    this.root.style.setProperty('--tilty', (px * 2.2).toFixed(2) + 'px');
+    // 값이 실제로 움직였을 때만 스타일을 건드린다(가만히 있을 때 매 프레임 스타일 무효화를 막는다).
+    if (Math.abs(px - (this._pxSet ?? 9)) > 0.004 || Math.abs(py - (this._pySet ?? 9)) > 0.004) {
+      this._pxSet = px;
+      this._pySet = py;
+      this.root.style.setProperty('--px', px.toFixed(3));
+      this.root.style.setProperty('--py', py.toFixed(3));
+      this.root.style.setProperty('--tiltx', (py * -2.2).toFixed(2) + 'px');
+      this.root.style.setProperty('--tilty', (px * 2.2).toFixed(2) + 'px');
+    }
 
     if (this.reduce) return;
-
-    // 3D 가 배경을 맡으면 2D 근경 입자는 한 프레임 걸러 그린다(같은 화면, 절반의 부하).
-    if (this.stage3d) {
-      this._fxPhase = ((this._fxPhase || 0) + 1) % 2;
-      if (this._fxPhase === 0) return;
-    }
 
     const wind = Math.sin(now / 4200) * 0.6 + 0.4;
     for (let i = 0; i < this.particles.length; i++) {

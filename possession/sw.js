@@ -7,7 +7,7 @@
  *  · 오프라인이어도 마지막으로 연 화면과 자산은 열린다.
  *  · TWA(구글 플레이) 요구사항: fetch 핸들러 + 오프스크린 시작 화면 + 아이콘은 manifest.json.
  */
-const CACHE = 'unlived-today-v13';
+const CACHE = 'unlived-today-v14';
 const SHELL = [
   './',
   './index.html',

@@ -117,6 +117,23 @@ const STAR_MUL = { night: 1, dusk: 0.72, dawn: 0.5, morning: 0.2, noon: 0.08 };
 const Q_STEPS = [1, 0.85, 0.7, 0.58, 0.48, 0.4];
 const Q_FPS = [30, 26, 24, 20, 16, 10];
 
+/**
+ * 기기 성격 — 손가락으로 끄는 화면(폰·태블릿)인가.
+ *  · 폰은 화면이 작아 devicePixelRatio 가 3~4 라, 배율을 그대로 쓰면 캔버스 픽셀이 화면의 9~16배가 된다.
+ *    같은 장면을 그려도 픽셀 수가 그만큼 늘어 프레임이 무너지므로 배율에 상한을 둔다.
+ *  · 저전력(메모리 적은) 폰은 한 단계 더 낮춘다.
+ */
+const TOUCH = (() => {
+  try {
+    return window.matchMedia?.('(pointer: coarse)').matches || (navigator.maxTouchPoints || 0) > 0;
+  } catch { return false; }
+})();
+const LOW_POWER = TOUCH && (navigator.deviceMemory || 8) <= 3;
+/** 캔버스 배율 상한 — 손가락 기기 1.5(저전력 1.25), 마우스 기기 2. */
+const PIXEL_CAP = LOW_POWER ? 1.25 : TOUCH ? 1.5 : 2;
+/** 둘러보는 동안 노리는 갱신률 — 화면이 손을 따라오는 속도가 곧 '렉'으로 느껴진다. */
+const LOOK_FPS = 60;
+
 const DEG = Math.PI / 180;
 const TAU = Math.PI * 2;
 /** 좌우는 끝이 없다 — 값을 접지 않고 계속 쌓아 360° 너머로도 돈다(sin·cos 이라 그대로 통한다). */
@@ -195,6 +212,23 @@ function seeded(seed) {
 
 const SIL_W = 2048;
 const SIL_H = 512;
+
+/**
+ * 손가락 기기의 무대 예산 — 한 픽셀을 여러 번 덧그리는 겹(overdraw)과 입자 수를 줄인다.
+ *  · 겹친 반투명 판은 픽셀마다 블렌딩 비용이 들어, 폰 GPU 에서는 개수가 곧 프레임이다.
+ *  · 눈에 띄는 차이 없이 줄일 수 있는 것만 줄인다(별·빛알·입자·원통 분할·텍스처 크기).
+ */
+const FX = {
+  silW: TOUCH ? 1024 : SIL_W,
+  floorSize: TOUCH ? 512 : 1024,
+  lat: TOUCH ? 48 : 72,
+  silSeg: TOUCH ? 36 : 56,
+  mistSeg: TOUCH ? 40 : 64,
+  sky: TOUCH ? [28, 18] : [40, 24],
+  stars: TOUCH ? 300 : 560,
+  particleMax: TOUCH ? 300 : 460,
+  motes: TOUCH ? 9 : 16,
+};
 
 /**
  * 실루엣 판 — 원통 한 바퀴(360°)를 통째로 담은 한 장.
@@ -808,6 +842,18 @@ class LookControls {
     return performance.now() - this.draggedAt < 420;
   }
 
+  /**
+   * 지금 시점을 옮기는 중인가 — 끌기·관성·걷기(키·버튼).
+   *  · 이동 중에는 프레임을 촘촘히 그려야 손이 화면에 붙어 보인다(아이들 땐 느리게 돌려 발열을 줄인다).
+   *  · 관성은 눈에 보이게 도는 동안만 — 잦아든 뒤에도 오래 '이동 중'으로 두면
+   *    중경 판이 돌아오지 않는다.
+   */
+  looking() {
+    return this.dragging
+      || Math.abs(this.vy) > 0.08 || Math.abs(this.vp) > 0.08
+      || this.hold.fwd || this.hold.back || this.hold.left || this.hold.right;
+  }
+
   update(dt) {
     if (!this.dragging) {
       // 관성 — 좌우는 감지 않고 계속 돌고(360°), 상하는 ±75°에서 멈춘다.
@@ -922,6 +968,16 @@ export class Diorama {
   /* --- 화면 크기 · 방향 전환 --- */
 
   /**
+   * 캔버스 배율 — 화면 배율에 기기 상한(PIXEL_CAP)을 씌우고 품질 단계를 곱한다.
+   * 폰에서 배율을 그대로 쓰면(3~4배) 캔버스 픽셀이 화면의 9~16배가 되어,
+   * 같은 장면을 그려도 프레임이 무너지고 손가락을 따라오지 못한다.
+   */
+  pixelRatio() {
+    const dpr = Math.min(window.devicePixelRatio || 1, PIXEL_CAP);
+    return Math.max(0.5, dpr * Q_STEPS[this.qIndex]);
+  }
+
+  /**
    * 창 크기·회전·주소창 접힘까지 한 곳에서 받는다.
    *  · 회전 직후엔 레이아웃이 늦게 앉는 기기가 있어 한 번 더 잰다.
    *  · 캔버스 크기·카메라 종횡비를 함께 고쳐 화면이 납작해지거나 늘어나지 않는다.
@@ -986,7 +1042,7 @@ export class Diorama {
     this.renderer = new THREE.WebGLRenderer({
       canvas, antialias: false, alpha: false, powerPreference: 'low-power', stencil: false, depth: true,
     });
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    this.renderer.setPixelRatio(this.pixelRatio());
     this.renderer.setClearColor(0x07080a, 1);
     this.renderer.autoClear = true;
     // 소프트웨어 렌더(헤드리스·저사양)면 처음부터 낮은 품질로 시작한다.
@@ -1024,12 +1080,12 @@ export class Diorama {
     this.scene.add(this.root);
 
     // 소프트웨어 렌더에서는 원통 분할과 겹치는 중경 판을 줄여 프레임을 지킨다.
-    const lat = this.software ? 36 : 72;
+    const lat = this.software ? 36 : FX.lat;
     // 하늘 — 닫힌 구(돔). 위로 73°·아래로 73°까지 기울여도 천정·천저가 비지 않는다.
     //  색은 paintSky() 가 천정→지평선 그라데이션으로 칠한다(재질 색은 흰색 — 곱해도 그대로).
     this.skyMat = new THREE.MeshBasicMaterial({ color: 0xffffff, fog: false, depthWrite: false, side: THREE.BackSide });
     this.sky = new THREE.Mesh(
-      new THREE.SphereGeometry(SKY_R, this.software ? 24 : 40, this.software ? 16 : 24),
+      new THREE.SphereGeometry(SKY_R, this.software ? 24 : FX.sky[0], this.software ? 16 : FX.sky[1]),
       this.skyMat,
     );
     this.sky.renderOrder = 0;
@@ -1047,13 +1103,14 @@ export class Diorama {
     this.far.renderOrder = 1;
     this.root.add(this.far);
 
-    // 전경 실루엣 두 겹 (MeshStandardMaterial — 광원을 실제로 받는다)
-    const silMat = (color, opacity) => new THREE.MeshStandardMaterial({
-      color, roughness: 1, metalness: 0, transparent: true, opacity,
-      emissive: 0x000000, depthWrite: false, side: THREE.BackSide,
+    // 전경 실루엣 두 겹 — 화면을 꽉 덮는 판이라 픽셀마다 광원 계산을 하는 재질은 폰 GPU 에서 비싸다.
+    //  실루엣은 거의 검정이라 조명을 받아도 눈에 띄는 차이가 없으므로, 조명 없는 재질로 바꿔
+    //  같은 그림을 훨씬 싼 값에 그린다(분위기 색은 applyMood 가 옅게 섞어 준다).
+    const silMat = (color, opacity) => new THREE.MeshBasicMaterial({
+      color, transparent: true, opacity, depthWrite: false, side: THREE.BackSide, fog: true,
     });
     this.silFarMat = silMat(0x05060a, 0.95);
-    this.silFar = new THREE.Mesh(wrapGeometry(LAYERS.silFar.r, LAYERS.silFar.h, this.software ? 28 : 56), this.silFarMat);
+    this.silFar = new THREE.Mesh(wrapGeometry(LAYERS.silFar.r, LAYERS.silFar.h, this.software ? 28 : FX.silSeg), this.silFarMat);
     this.silFar.position.y = LAYERS.silFar.y;
     this.silFar.renderOrder = 2;
     if (this.software) this.silFar.visible = false;
@@ -1073,7 +1130,7 @@ export class Diorama {
     this.root.add(this.mid);
 
     this.silNearMat = silMat(0x030407, 0.86);
-    this.silNear = new THREE.Mesh(wrapGeometry(LAYERS.silNear.r, LAYERS.silNear.h, this.software ? 28 : 56), this.silNearMat);
+    this.silNear = new THREE.Mesh(wrapGeometry(LAYERS.silNear.r, LAYERS.silNear.h, this.software ? 28 : FX.silSeg), this.silNearMat);
     this.silNear.position.y = LAYERS.silNear.y;
     this.silNear.renderOrder = 4;
     this.root.add(this.silNear);
@@ -1088,7 +1145,7 @@ export class Diorama {
       depthWrite: false, side: THREE.BackSide, fog: false,
     });
     // 바닥에 깔리는 띠 — 지평선 아래(−24°~−6°)만 덮어 가운데 그림을 흐리지 않는다.
-    this.mist = new THREE.Mesh(new THREE.CylinderGeometry(320, 320, 130, this.software ? 24 : 64, 1, true), this.mistMat);
+    this.mist = new THREE.Mesh(new THREE.CylinderGeometry(320, 320, 130, this.software ? 24 : FX.mistSeg, 1, true), this.mistMat);
     this.mist.position.y = -98;
     this.mist.renderOrder = 1.5;
     // 소프트웨어 렌더에서는 화면의 아래 3분의 1을 덮는 반투명 띠가 비싸다 — 접는다.
@@ -1096,7 +1153,7 @@ export class Diorama {
     this.root.add(this.mist);
 
     // 바닥 — 발밑에서 원경까지 깔리는 받침. (조명 계산을 아끼려 기본 재질)
-    const floorTex = new THREE.CanvasTexture(floorCanvas(this.software ? 512 : 1024));
+    const floorTex = new THREE.CanvasTexture(floorCanvas(this.software ? 512 : FX.floorSize));
     floorTex.colorSpace = THREE.SRGBColorSpace;
     this.floorMat = new THREE.MeshBasicMaterial({ map: floorTex, fog: true });
     this.floor = new THREE.Mesh(new THREE.CircleGeometry(LAYERS.floor.r, 64), this.floorMat);
@@ -1156,7 +1213,7 @@ export class Diorama {
       this.motes = null;
     }
     if (!this.glowTex) return;
-    const n = this.software ? 6 : 16;
+    const n = this.software ? 6 : FX.motes;
     const rnd = seeded(9182 + (this.artKey?.length || 3));
     const grp = new THREE.Group();
     for (let i = 0; i < n; i++) {
@@ -1183,7 +1240,7 @@ export class Diorama {
 
   /* --- 별 — 위로 크게 올려다볼 때 하늘 돔이 빈 판이 되지 않게 --- */
   buildStars() {
-    const n = this.software ? 200 : 560;
+    const n = this.software ? 200 : FX.stars;
     const geo = new THREE.BufferGeometry();
     const pos = new Float32Array(n * 3);
     const size = new Float32Array(n);
@@ -1243,7 +1300,7 @@ export class Diorama {
     const style = PARTICLE_STYLE[kind] || PARTICLE_STYLE.dust;
     const soft = this.software ? 0.62 : 1;
     // 360° 를 도는 카메라 어느 쪽을 봐도 눈·먼지가 날린다 — 상자도 360° 공간 전체를 덮는다.
-    const count = Math.round(clamp(style.count * (this.software ? 1 : 1.35) * (this.mood?.particleMul || 1) * soft, 26, 460));
+    const count = Math.round(clamp(style.count * (this.software ? 1 : 1.35) * (this.mood?.particleMul || 1) * soft, 26, FX.particleMax));
     const geo = new THREE.BufferGeometry();
     const pos = new Float32Array(count * 3);
    	const vel = new Float32Array(count * 3);
@@ -1364,7 +1421,8 @@ export class Diorama {
     if (w < 2 || h < 2) return;
     this.width = w; this.height = h;
     this.aspect = w / h;
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2) * Q_STEPS[this.qIndex]);
+    this._surfRect = { left: rect.left, top: rect.top, width: w, height: h };
+    this.renderer.setPixelRatio(this.pixelRatio());
     this.renderer.setSize(w, h, false);
     this.camera.aspect = this.aspect;
     this.camera.updateProjectionMatrix();
@@ -1532,9 +1590,9 @@ export class Diorama {
     const seed = this.artKey.length + (this.mood?.place?.key?.length || 3);
     if (!force && this._silKind === `${kind}${seed}`) return;
     this._silKind = `${kind}${seed}`;
-    const far = new THREE.CanvasTexture(silCanvas(kind, `#${(pal.tint || '#07080a').replace('#', '')}`, seed, 6, this.software ? 1024 : SIL_W));
+    const far = new THREE.CanvasTexture(silCanvas(kind, `#${(pal.tint || '#07080a').replace('#', '')}`, seed, 6, this.software ? 1024 : FX.silW));
     far.colorSpace = THREE.SRGBColorSpace;
-    const near = new THREE.CanvasTexture(silCanvas(kind, '#04050a', seed + 5, 4, this.software ? 1024 : SIL_W));
+    const near = new THREE.CanvasTexture(silCanvas(kind, '#04050a', seed + 5, 4, this.software ? 1024 : FX.silW));
     near.colorSpace = THREE.SRGBColorSpace;
     for (const t of [far, near]) {
       t.minFilter = THREE.LinearFilter;
@@ -1552,8 +1610,10 @@ export class Diorama {
     this.silFarMat.needsUpdate = true;
     this.silNearMat.map = near;
     this.silNearMat.needsUpdate = true;
-    this.silFarMat.color = new THREE.Color(pal.tint || '#07080a').multiplyScalar(0.85);
-    this.silNearMat.color = new THREE.Color(0x03040a);
+    this.silFarBase = new THREE.Color(pal.tint || '#07080a').multiplyScalar(0.85);
+    this.silNearBase = new THREE.Color(0x03040a);
+    this.silFarMat.color.copy(this.silFarBase);
+    this.silNearMat.color.copy(this.silNearBase);
   }
 
   rebuildParticles() {
@@ -1580,8 +1640,9 @@ export class Diorama {
     this.glowMat.color.copy(m.glow);
     this.glow.position.copy(m.keyPos);
     this.glow.scale.setScalar(clamp(m.keyDistance * 0.7, 24, 70));
-    this.silFarMat.emissive = m.rim.clone().multiplyScalar(0.05);
-    this.silNearMat.emissive = m.rim.clone().multiplyScalar(0.03);
+    // 실루엣은 조명을 받지 않는 판이라, 광원 반사 대신 분위기 색을 아주 옅게 섞어 준다.
+    if (this.silFarBase) this.silFarMat.color.copy(this.silFarBase).lerp(m.rim, 0.05);
+    if (this.silNearBase) this.silNearMat.color.copy(this.silNearBase).lerp(m.rim, 0.03);
     this.floorGlowMat?.color.copy(m.glow);
     // 바닥 안개·떠 있는 빛알도 장면 색을 따라간다.
     if (this.mistMat) this.mistMat.color.setHex(m.fogColor).lerp(m.rim, 0.22);
@@ -1662,9 +1723,12 @@ export class Diorama {
     if (dir in this.hold) this.hold[dir] = !!on;
   }
 
+  /**
+   * 줌 배율만 바꾼다(그리기는 루프가 다음 프레임에 맡는다).
+   *  · 핑치·휠은 이벤트마다 불리므로, 여기서 바로 그리면 한 프레임에 두 번 그리게 된다.
+   */
   zoomBy(f) {
     this.zoomT = clamp(this.zoomT * (Number(f) || 1), ZOOM_MIN, ZOOM_MAX);
-    this.renderOnce();
     return this.zoomT;
   }
 
@@ -1743,9 +1807,11 @@ export class Diorama {
     // 디오라마 가운데를 중심으로 카메라가 돈다 — 원경은 거의 제자리, 근경은 크게 흔들린다.
     const zoom = m.zoom + this.focusAmt * -10 + Math.max(0, this.pulseAmt) * -1.6;
     // 단서 조사 중에는 그 좌표를 중심으로 — 부드럽게 이동하고, 닫으면 제자리로.
-    const wantPivot = this.probe
-      ? this.probe.pos
-      : new THREE.Vector3(this.basePivot.x + this.walk.x, this.basePivot.y + this.walk.y, this.basePivot.z + this.walk.z);
+    //  (매 프레임 새 벡터를 만들면 끄는 동안 GC 가 끼어든다 — 하나를 돌려 쓴다)
+    if (!this._pivotWant) this._pivotWant = new THREE.Vector3();
+    const wantPivot = this._pivotWant;
+    if (this.probe) wantPivot.copy(this.probe.pos);
+    else wantPivot.set(this.basePivot.x + this.walk.x, this.basePivot.y + this.walk.y, this.basePivot.z + this.walk.z);
     const cp0 = Math.cos(pitch);
     let wantR = this.probe ? 62 : ORBIT_R * this.zoom - zoom;
     // 걸어 들어간 자리에서 뒤를 돌아도 가장 안쪽 벽면(245)을 뚫지 않게 반경을 조여 준다.
@@ -1755,7 +1821,7 @@ export class Diorama {
     if (this.floor) this.floor.visible = !probing;
     if (this.floorGlow) this.floorGlow.visible = !probing;
     if (this.silNear) this.silNear.visible = !probing;
-    if (this.mid) this.mid.visible = !probing;
+    if (this.mid) this.mid.visible = !probing && !this.software && (this.midDim ?? 0.5) > 0.04;
     const k = 1 - Math.exp(-(dt || 0.016) * 4.2);
     this.pivot.lerp(wantPivot, k);    this.radius = lerp(this.radius, wantR, k);
     const r = this.radius;
@@ -1791,6 +1857,13 @@ export class Diorama {
     this.ambient.intensity = m.ambIntensity;
     this.keyLight.color.copy(m.keyColor);
     this.look.update(dt);
+    // 둘러보는 동안에는 화면을 통째로 덮는 반투명 중경 판을 걷어 한 픽셀을 덧그리는 겹을 줄인다.
+    //  손을 떼면 다시 어려온다 — 초점이 잠깐 풀렸다 돌아오는 정도로만 보인다.
+    if (this.mid && !this.software) {
+      const want = this.probe || !this.look?.looking?.() ? 0.5 : 0;
+      this.midDim = lerp(this.midDim ?? 0.5, want, 1 - Math.exp(-10 * dt));
+      this.midMat.opacity = this.midDim;
+    }
     this.focusAmt = lerp(this.focusAmt, this.focusOn ? 1 : 0, 1 - Math.exp(-3.2 * dt));
     this.pulseAmt = this.pulseAmt * Math.pow(0.02, dt);
 
@@ -1845,6 +1918,19 @@ export class Diorama {
     this.updateCamera(dt);
   }
 
+  /**
+   * 지금 목표 갱신률(fps) — 프레임 페이싱.
+   *  · 평소에는 maxFps(기본 30)로 천천히 돌려 발열·배터리를 아낀다.
+   *  · 손으로 시점을 옮기는 동안은 화면이 손을 따라오는 속도가 곧 '렉'이라 60fps 를 노린다.
+   *    목표를 올려도 기기가 못 그리면 그만큼만 그린다(그리는 데 걸리는 시간이 먼저다) —
+   *    실제로 늘어나는 것은 '쓸 수 있는 프레임을 버리지 않는 것'뿐이다.
+   *    품질이 바닥까지 내려간 기기(20fps 이하로 판단된 곳)에서만 올리지 않는다.
+   */
+  fpsTarget() {
+    if (this.maxFps >= 24 && this.look?.looking?.()) return Math.max(this.maxFps, LOOK_FPS);
+    return this.maxFps;
+  }
+
   loop(now) {
     if (this.disabled) return;
     this._raf = requestAnimationFrame(this.loopBound);
@@ -1852,8 +1938,9 @@ export class Diorama {
     const dt = Math.min(0.05, (now - this._last) / 1000);
     this._last = now;
     this._acc = Math.min(this._acc + dt, 1);
-    const stepMs = 1000 / this.maxFps;
-    if (this._acc * 1000 < stepMs) return;
+    const stepMs = 1000 / this.fpsTarget();
+    // 1ms 여유 — 60fps 목표에서 16.67 대 16.6 의 부동소수 오차로 한 프레임을 거르지 않게.
+    if (this._acc * 1000 < stepMs - 1) return;
     const step = this._acc;
     this._acc = 0;
     const t0 = performance.now();
@@ -1913,7 +2000,7 @@ export class Diorama {
     this.qIndex += 1;
     this.maxFps = Q_FPS[this.qIndex];
     try {
-      this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2) * Q_STEPS[this.qIndex]);
+      this.renderer.setPixelRatio(this.pixelRatio());
       this.renderer.setSize(this.width, this.height, false);
     } catch { /* noop */ }
   }
@@ -1924,7 +2011,7 @@ export class Diorama {
     this.qIndex = i;
     this.maxFps = Q_FPS[i];
     try {
-      this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2) * Q_STEPS[i]);
+      this.renderer.setPixelRatio(this.pixelRatio());
       this.renderer.setSize(this.width, this.height, false);
     } catch { /* noop */ }
     this.renderOnce();
@@ -1983,8 +2070,18 @@ export class Diorama {
     if (!this.camera || !this.surface) return null;
     const p = v3.clone().project(this.camera);
     if (p.z > 1) return null;
-    const rect = this.surface.getBoundingClientRect();
+    const rect = this.surfaceRect();
+    if (!rect) return null;
     return { x: (p.x * 0.5 + 0.5) * rect.width, y: (-p.y * 0.5 + 0.5) * rect.height, w: rect.width, h: rect.height };
+  }
+
+  /** 무대 영역 — 화면 크기가 바뀔 때만 잰다(포인터 이벤트마다 재면 layout 강제). */
+  surfaceRect() {
+    if (this._surfRect) return this._surfRect;
+    const r = this.surface?.getBoundingClientRect?.();
+    if (!r || r.width < 2) return null;
+    this._surfRect = { left: r.left, top: r.top, width: r.width, height: r.height };
+    return this._surfRect;
   }
 
   clueScreen(id) {
@@ -2000,7 +2097,8 @@ export class Diorama {
   /** 탭 지점 근처의 단서 — 화면 44px 이내. */
   hitClue(clientX, clientY) {
     if (!this.surface || !this.clues.length) return null;
-    const rect = this.surface.getBoundingClientRect();
+    const rect = this.surfaceRect();
+    if (!rect) return null;
     let best = null;
     let bestD = 46;
     for (const c of this.clues) {
@@ -2028,15 +2126,19 @@ export class Diorama {
     this.renderOnce();
   }
 
+  /**
+   * 손전등을 포인터 쪽으로 기울인다 — 빛의 자리만 옮긴다(그리기는 루프가 맡는다).
+   *  · 포인터 이벤트마다 여기서 바로 그리면 한 프레임에 두 번 그려, 손전등을 끌 때 끊긴다.
+   */
   aimTorch(ndcX, ndcY) {
     if (!this.torch || !this.camera) return;
-    const v = new THREE.Vector3(clamp(ndcX, -1, 1), clamp(ndcY, -1, 1), 0.5).unproject(this.camera);
+    if (!this._aimV) this._aimV = new THREE.Vector3();
+    const v = this._aimV.set(clamp(ndcX, -1, 1), clamp(ndcY, -1, 1), 0.5).unproject(this.camera);
     const dir = v.sub(this.camera.position).normalize();
     const dz = Math.min(-0.08, dir.z);
     const dist = clamp((-26 - this.camera.position.z) / dz, 18, 140);
     this.torch.position.copy(this.camera.position).add(dir.multiplyScalar(dist));
     if (this.torchGlow) this.torchGlow.position.copy(this.torch.position);
-    this.renderOnce();
   }
 
   scanPositions() {
@@ -2112,7 +2214,8 @@ export class Diorama {
     this.contextLost = false;
     try {
       const rect = this.surface?.getBoundingClientRect?.();
-      this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2) * Q_STEPS[this.qIndex]);
+      this._surfRect = null;
+      this.renderer.setPixelRatio(this.pixelRatio());
       if (rect?.width > 1 && rect?.height > 1) {
         this.width = Math.round(rect.width);
         this.height = Math.round(rect.height);
