@@ -125,8 +125,11 @@ const Q_FPS = [30, 26, 24, 20, 16, 10];
  */
 const TOUCH = (() => {
   try {
-    return window.matchMedia?.('(pointer: coarse)').matches || (navigator.maxTouchPoints || 0) > 0;
-  } catch { return false; }
+    // 주 입력이 손가락인 기기(폰·태블릿). 터치스크린이 딸린 노트북은 마우스가 주 입력이라 여기 안 들어간다.
+    const mq = window.matchMedia?.('(pointer: coarse)');
+    if (mq) return mq.matches;
+    return (navigator.maxTouchPoints || 0) > 0;
+  } catch { return (navigator.maxTouchPoints || 0) > 0; }
 })();
 const LOW_POWER = TOUCH && (navigator.deviceMemory || 8) <= 3;
 /** 캔버스 배율 상한 — 손가락 기기 1.5(저전력 1.25), 마우스 기기 2. */
