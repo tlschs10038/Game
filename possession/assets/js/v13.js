@@ -333,14 +333,24 @@ export function createExtras(api) {
       if (open) {
         open.setAttribute('aria-label', t('eps.openLabel', { n: games.length }));
         const label = open.querySelector('.ep-open__label');
-        if (label) label.innerHTML = `${escapeHtml(pick('전체 이야기', 'All stories'))} <span id="ep-count">${games.length}</span>${escapeHtml(pick('편 고르기', ' to pick'))}`;
+        if (label) {
+          label.innerHTML = pick(
+            `전체 이야기 <span id="ep-count">${games.length}</span>편 고르기`,
+            `All stories <span id="ep-count">${games.length}</span>`,
+          );
+        }
         const sub = open.querySelector('.ep-open__sub');
         if (sub) sub.textContent = t('eps.openSub');
       }
       const kicker = $('#eps-modal .eps__kicker');
       if (kicker) kicker.textContent = t('eps.kicker');
       const title = $('#eps-title');
-      if (title) title.innerHTML = `${escapeHtml(pick('전체 이야기', 'All stories'))} <b id="eps-total">${games.length}</b>${escapeHtml(pick('편', ' stories'))}`;
+      if (title) {
+        title.innerHTML = pick(
+          `전체 이야기 <b id="eps-total">${games.length}</b>편`,
+          `All <b id="eps-total">${games.length}</b> stories`,
+        );
+      }
       const note = $('#eps-modal .eps__note');
       if (note) note.textContent = t('eps.note');
       if (!list) return;
