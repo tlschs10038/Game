@@ -487,3 +487,10 @@
   background-image: radial-gradient(120% 40% at 50% -8%, rgba(var(--haze-rgb, 34 26 18) / .34), transparent 72%);
   background-color: rgba(8, 14, 32, .1);
 }
+
+/* 2.5D 무대가 서 있거나 조용한 모드에서는 뒤의 켄번즈를 멈춘다 — 보이지 않는 그림이 계속 움직이면
+   합성 비용만 쓰고, 느린 기기에서 렌더러가 버티지 못한다. */
+.stage.is-3d .stage__drift,
+body.is-quiet .stage__drift {
+  animation: none !important;
+}
