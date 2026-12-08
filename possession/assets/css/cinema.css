@@ -494,3 +494,8 @@
 body.is-quiet .stage__drift {
   animation: none !important;
 }
+
+/* 좁은 화면의 로비는 글이 빽빽하다 — 둘러보기 힌트는 플레이 무대에서만 띄운다. */
+@media (max-width: 640px) {
+  .look-hint--title { display: none; }
+}
