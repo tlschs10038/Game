@@ -25,6 +25,15 @@
 .stage.is-3d .stage__scene { background: #07080a; }
 
 /* 무대를 쥐고 돌리는 동안 — 확대·선택을 막지 않는다. */
+/* 타이틀은 한 화면이라 시점 끌기가 스크롤·확대에 뼈앗기지 않게 막는다.
+   플레이 화면(.stage__scene)은 body.is-playing 의 스크롤 잠금으로 충분하고,
+   여기에 touch-action: none 을 걸면 선택지·대화창 스크롤까지 막힌다. */
+#screen-start {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  overscroll-behavior: contain;
+}
 .stage__scene.is-looking,
 #screen-start.is-looking { cursor: grabbing; }
 @media (hover: hover) {

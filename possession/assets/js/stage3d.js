@@ -7,8 +7,9 @@
  *    - 전경: 시대별 실루엣(능선·지붕·굴뚝·빌딩·탑·폐허) + 바닥면
  *  · PerspectiveCamera + FogExp2 + AmbientLight + 장면별 PointLight(호롱불·모닥불·달빛·네온·백열등).
  *  · 3D 공간 파티클(Points): 눈·비·불티·먼지·반딧불·네온이 실제 Z 깊이를 가지고 흩날린다.
- *  · 드래그로 둘러보기(요 ±75°, 피치 ±50°), 휠·핀치 줌, WASD·방향키로 전후좌우 이동,
- *    두 번 탭 = 정면 복귀. 배경은 원통형 큐로라마 + 닫힌 하늘 돔이라 위아래로 크게 기울여도 찢어지지 않는다.
+ *  · 드래그로 360° 둘러보기(좌우 무한 회전 · 피치 ±75°), 휠·핀치 줌, WASD·방향키로 전후좌우 이동,
+ *    두 번 탭 = 정면 복귀. 배경은 360° 닫힌 원통 큐로라마 + 닫힌 하늘 돔이라
+ *    한 바퀴를 끝까지 돌려도 이음매·빈 구멍이 없고, 위아래로 크게 기울여도 찢어지지 않는다.
  *  · 어떤 이유로든 3D 를 못 만들면(WebGL 없음·파일 없음·컨텍스트 상실·너무 느림) null 을 돌려주고
  *    부르는 쪽(stage.js)이 기존 2D Canvas 무대로 그대로 돌아간다. 콘솔에 오류를 남기지 않는다.
  *
@@ -117,8 +118,20 @@ const Q_STEPS = [1, 0.85, 0.7, 0.58, 0.48, 0.4];
 const Q_FPS = [30, 26, 24, 20, 16, 10];
 
 const DEG = Math.PI / 180;
-const MAX_YAW = 75 * DEG;
-const MAX_PITCH = 50 * DEG;
+const TAU = Math.PI * 2;
+/** 좌우는 끝이 없다 — 값을 접지 않고 계속 쌓아 360° 너머로도 돈다(sin·cos 이라 그대로 통한다). */
+const MAX_PITCH = 75 * DEG;
+/** tan() 계산에 쓰는 시선 한계 — 75°(1.309rad)보다 살짝 넉넉하게. */
+const PITCH_TAN_MAX = 1.33;
+/** 드래그 감도(rad/px) — 화면 폭 300px 한 번에 110°쯤 돈다(기존 0.0034의 1.88배). */
+const DRAG_K = 0.0064;
+const DRAG_K_PITCH = 0.72;
+/** 관성 최고 속도(rad/s)와 감쇠 — 손을 떼면 시원하게 더 돌다가 0.5초 안에 잦아든다. */
+const INERTIA_MAX = 7.4;
+const INERTIA_MAX_P = 3.4;
+const INERTIA_DAMP = 0.05;
+/** 한 이벤트에서 이만큼(px) 넘게 튀면 멀티터치 잡음으로 보고 기준점을 다시 잡는다. */
+const JUMP_PX = 220;
 const CAM_Z = 96;
 /** 둘러볼 때 카메라가 도는 중심 — 디오라마 상자 안쪽. */
 const PIVOT_Z = -60;
@@ -138,19 +151,34 @@ const WALK_SPEED = 74; // 월드 단위/초 (키를 누르고 있을 때)
  * 배경 큐로라마 — 카메라가 도는 중심 둘레에 세우는 원통 조각.
  * 반지름이 카메라 궤도보다 커서, ±75° 어느 쪽을 봐도 판이 끊기지 않는다.
  */
-const WRAP_DEG = 250;
 /** 하늘 돔(닫힌 구) 반지름 — 카메라가 어디로 돌고 들어가도 그 안쪽에 있고, far 평면(900)보다 가깝다. */
 const SKY_R = 520;
+/**
+ * 배경 층 — 모두 카메라 궤도 바깥을 360° 로 감싼다.
+ * 가장 안쪽 실루엣(245)보다 카메라가 바깥으로 나가면 판이 뒤집혀 보이므로
+ * updateCamera 가 SAFE_R 안으로 반경을 조여 준다(걸어 들어간 자리에서 뒤를 볼 때만 걸린다).
+ */
 const LAYERS = {
-  far: { r: 330, h: 780, y: -30 },
-  silFar: { r: 290, h: 300, y: -60 },
-  mid: { r: 255, h: 620, y: -30 },
-  silNear: { r: 215, h: 220, y: -55 },
+  far: { r: 350, h: 780, y: -30 },
+  silFar: { r: 300, h: 300, y: -60 },
+  mid: { r: 270, h: 620, y: -30 },
+  silNear: { r: 245, h: 220, y: -55 },
   floor: { r: 1400, y: -70 },
 };
+/** 카메라가 벽면을 뚫지 않는 최대 반경(가장 안쪽 판 245에서 여유 5). */
+const SAFE_R = 240;
+/** 3D 입자가 흩날리는 상자 — 360° 어느 방위를 봐도 찼다. */
+const PART_BOX = 380;
+const PART_Z0 = -250;
+const PART_DZ = 380;
 
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const lerp = (a, b, t) => a + (b - a) * t;
+/** 각도를 -π..π 로 접는다 — 시험·표시용(계산은 감기지 않은 값을 쓴다). */
+const wrapAngle = (a) => {
+  const t = (a + Math.PI) % TAU;
+  return (t < 0 ? t + TAU : t) - Math.PI;
+};
 
 /** 시드 난수 — 실루엣 모양이 매번 달라지지 않게. */
 function seeded(seed) {
@@ -165,140 +193,247 @@ function seeded(seed) {
 
 /* ------------------------- 실루엣(전경) 그리기 -------------------------- */
 
-const SIL_W = 1024;
+const SIL_W = 2048;
 const SIL_H = 512;
 
-function silCanvas(kind, color, tintSeed = 7) {
+/**
+ * 실루엣 판 — 원통 한 바퀴(360°)를 통째로 담은 한 장.
+ *  · 능선은 정수 주기 사인의 합이라 왼쪽 끝과 오른쪽 끝이 같은 높이로 만난다.
+ *  · 폭이 있는 도형은 반대편에까지 그려(좌·제자리·우) 경계에서 잘리지 않는다.
+ *  · 뒤쪽(90°~180°)에도 볼 것이 남도록 큰 표적(큰 소나무·탑·문)을 방위를 고루 나눠 세운다.
+ */
+function silCanvas(kind, color, tintSeed = 7, hero = 5) {
+  const W = SIL_W;
   const c = document.createElement('canvas');
-  c.width = SIL_W; c.height = SIL_H;
+  c.width = W; c.height = SIL_H;
   const g = c.getContext('2d');
   const rnd = seeded(31 + tintSeed * 17 + kind.length * 5);
-  g.fillStyle = color;
   const base = SIL_H;
+  g.fillStyle = color;
+  g.strokeStyle = color;
 
-  const ridge = (amp, yBase, step) => {
+  /** x 기준으로 그리는 도형 — 원통이 만나는 자리에서도 이어지게 반대편에 한 번 더. */
+  const around = (x, fn) => { for (const dx of [-W, 0, W]) fn(x + dx); };
+
+  /** 정수 주기 물결 — 캔버스 양 끝이 저절로 이어진다. */
+  const wave = (yBase, amp, k1, k2, phase) => (x) => yBase
+    + Math.sin((TAU * k1 * x) / W + phase) * amp * 0.55
+    + Math.sin((TAU * k2 * x) / W + phase * 1.7) * amp * 0.3
+    + Math.sin((TAU * (k2 * 2 + 1) * x) / W + phase * 2.3) * amp * 0.15;
+
+  const ridge = (yBase, amp, step = 18, alpha = 1) => {
+    const f = wave(yBase, amp, 2 + Math.floor(rnd() * 3), 6 + Math.floor(rnd() * 4), rnd() * TAU);
+    g.save();
+    g.globalAlpha = alpha;
     g.beginPath();
     g.moveTo(0, base);
-    g.lineTo(0, yBase);
-    let y = yBase;
-    for (let x = 0; x <= SIL_W; x += step) {
-      y = clamp(yBase + (rnd() - 0.5) * amp, yBase - amp, yBase + amp * 0.6);
-      g.lineTo(x, y);
-      if (rnd() > 0.55) g.lineTo(x + step * 0.5, y - rnd() * amp * 0.4);
-    }
-    g.lineTo(SIL_W, base);
+    for (let x = 0; x <= W; x += step) g.lineTo(x, f(x));
+    g.lineTo(W, base);
     g.closePath();
     g.fill();
+    g.restore();
   };
 
-  if (kind === 'ridge') {
-    ridge(90, 250, 90);
-    g.globalAlpha = 0.75;
-    ridge(60, 330, 70);
-  } else if (kind === 'pines') {
-    ridge(40, 330, 110);
-    for (let i = 0; i < 26; i++) {
-      const x = rnd() * SIL_W;
-      const h = 60 + rnd() * 150;
-      const w = 14 + rnd() * 16;
+  const pine = (x, h, w, alpha = 1) => around(x, (px) => {
+    g.save();
+    g.globalAlpha = alpha;
+    g.fillRect(px - Math.max(1.5, w * 0.07), base - h * 0.34, Math.max(3, w * 0.14), h * 0.34);
+    for (let i = 0; i < 3; i++) {
+      const yy = base - h * (0.3 + i * 0.21);
+      const ww = w * (1 - i * 0.24);
       g.beginPath();
-      g.moveTo(x, base - h);
-      g.lineTo(x + w, base);
-      g.lineTo(x - w, base);
+      g.moveTo(px, yy - h * 0.44);
+      g.lineTo(px + ww, yy);
+      g.lineTo(px - ww, yy);
       g.closePath();
       g.fill();
     }
-  } else if (kind === 'town' || kind === 'factory') {
-    let x = -40;
-    while (x < SIL_W + 40) {
-      const w = 60 + rnd() * 120;
-      const h = 70 + rnd() * 130;
-      g.fillRect(x, base - h, w, h);
-      // 지붕
-      g.beginPath();
-      g.moveTo(x - 8, base - h);
-      g.lineTo(x + w / 2, base - h - 26 - rnd() * 18);
-      g.lineTo(x + w + 8, base - h);
-      g.closePath();
-      g.fill();
-      if (kind === 'factory' && rnd() > 0.55) {
-        const cx = x + w * (0.3 + rnd() * 0.4);
-        g.fillRect(cx, base - h - 70 - rnd() * 60, 12 + rnd() * 10, 80 + rnd() * 60);
-      }
-      x += w + 10 + rnd() * 26;
-    }
-    // 전선 · 기둥
-    g.strokeStyle = color;
-    g.lineWidth = 3;
-    for (let i = 0; i < 6; i++) {
-      const px = 40 + i * 180 + rnd() * 30;
-      g.beginPath(); g.moveTo(px, base - 210 - rnd() * 40); g.lineTo(px, base); g.stroke();
-    }
-    g.lineWidth = 1.6;
+    g.restore();
+  });
+
+  const house = (x, w, h, alpha = 1, roof = 22) => around(x, (px) => {
+    g.save();
+    g.globalAlpha = alpha;
+    g.fillRect(px, base - h, w, h);
     g.beginPath();
-    g.moveTo(0, 260);
-    g.quadraticCurveTo(SIL_W * 0.3, 300, SIL_W * 0.6, 255);
-    g.quadraticCurveTo(SIL_W * 0.85, 225, SIL_W, 268);
-    g.stroke();
-  } else if (kind === 'city') {
-    let x = -20;
-    while (x < SIL_W + 20) {
-      const w = 50 + rnd() * 90;
-      const h = 110 + rnd() * 220;
-      g.fillRect(x, base - h, w, h);
-      g.save();
-      g.globalAlpha = 0.5;
-      for (let wy = base - h + 16; wy < base - 16; wy += 22) {
-        for (let wx = x + 10; wx < x + w - 12; wx += 18) {
-          if (rnd() > 0.62) g.fillRect(wx, wy, 6, 9);
-        }
+    g.moveTo(px - 8, base - h);
+    g.lineTo(px + w / 2, base - h - roof);
+    g.lineTo(px + w + 8, base - h);
+    g.closePath();
+    g.fill();
+    g.restore();
+  });
+
+  const tower = (x, w, h, alpha = 1, tiers = 2) => around(x, (px) => {
+    g.save();
+    g.globalAlpha = alpha;
+    g.fillRect(px, base - h, w, h);
+    for (let i = 0; i < tiers; i++) {
+      const yy = base - h * (0.52 + i * 0.24);
+      g.fillRect(px - w * 0.5, yy, w * 2, Math.max(4, h * 0.035));
+    }
+    g.beginPath();
+    g.moveTo(px - 10, base - h);
+    g.lineTo(px + w / 2, base - h - 26);
+    g.lineTo(px + w + 10, base - h);
+    g.closePath();
+    g.fill();
+    g.restore();
+  });
+
+  const gate = (x, w, h, alpha = 1) => around(x, (px) => {
+    g.save();
+    g.globalAlpha = alpha;
+    g.fillRect(px, base - h, Math.max(6, w * 0.16), h);
+    g.fillRect(px + w - Math.max(6, w * 0.16), base - h, Math.max(6, w * 0.16), h);
+    g.fillRect(px - w * 0.12, base - h * 0.95, w * 1.24, Math.max(6, h * 0.09));
+    g.fillRect(px - w * 0.2, base - h * 1.02, w * 1.4, Math.max(5, h * 0.05));
+    g.restore();
+  });
+
+  const ruin = (x, w, h, alpha = 1) => around(x, (px) => {
+    g.save();
+    g.globalAlpha = alpha;
+    g.beginPath();
+    g.moveTo(px, base);
+    g.lineTo(px, base - h);
+    g.lineTo(px + w * 0.4, base - h * (0.52 + rnd() * 0.3));
+    g.lineTo(px + w, base - h * (0.32 + rnd() * 0.4));
+    g.lineTo(px + w, base);
+    g.closePath();
+    g.fill();
+    g.restore();
+  });
+
+  // 멀리 옅은 능선 한 겹 — 어느 방위를 봐도 지평선이 살아 있다.
+  if (kind !== 'town' && kind !== 'factory' && kind !== 'city') ridge(base - 150, 54, 20, 0.55);
+  ridge(base - 96, kind === 'ridge' ? 70 : 40, 16, 0.95);
+
+  if (kind === 'pines' || kind === 'ridge') {
+    for (let i = 0; i < 42; i++) pine(rnd() * W, 50 + rnd() * 120, 12 + rnd() * 16, 0.7 + rnd() * 0.3);
+  } else if (kind === 'town' || kind === 'factory') {
+    let x = 0;
+    while (x < W) {
+      house(x, 54 + rnd() * 90, 62 + rnd() * 110, 0.76 + rnd() * 0.2, 20 + rnd() * 18);
+      if (kind === 'factory' && rnd() > 0.6) {
+        const cx = x + 20 + rnd() * 40;
+        const ch = 70 + rnd() * 70;
+        around(cx, (px) => g.fillRect(px, base - 150 - ch, 12 + rnd() * 8, ch + 40));
       }
-      g.restore();
-      x += w + 6 + rnd() * 18;
+      x += 66 + rnd() * 92;
+    }
+    // 전깃줄 — 캔버스를 한 바퀴 도는 정수 주기 곡선이라 끝에서 끊기지 않는다.
+    g.lineWidth = 2;
+    g.save();
+    g.globalAlpha = 0.7;
+    for (const [yBase, amp, k] of [[base - 210, 26, 3], [base - 244, 18, 5]]) {
+      const f = wave(yBase, amp, k, k * 2, rnd() * TAU);
+      g.beginPath();
+      for (let px = 0; px <= W; px += 12) (px ? g.lineTo : g.moveTo).call(g, px, f(px));
+      g.stroke();
+    }
+    g.restore();
+    g.lineWidth = 3;
+    for (let i = 0; i < 9; i++) {
+      const px = (i / 9) * W + rnd() * 40;
+      around(px, (qx) => g.fillRect(qx - 2, base - 240 - rnd() * 20, 4, 150));
+    }
+  } else if (kind === 'city') {
+    let x = 0;
+    while (x < W) {
+      const w = 42 + rnd() * 76;
+      const h = 110 + rnd() * 210;
+      around(x + w / 2, (px) => {
+        g.fillRect(px - w / 2, base - h, w, h);
+        g.save();
+        g.globalAlpha = 0.45;
+        for (let wy = base - h + 16; wy < base - 14; wy += 20) {
+          for (let wx = px - w / 2 + 9; wx < px + w / 2 - 12; wx += 16) {
+            if (rnd() > 0.55) g.fillRect(wx, wy, 5, 8);
+          }
+        }
+        g.restore();
+      });
+      x += w + 8 + rnd() * 16;
     }
   } else if (kind === 'towers') {
-    for (let i = 0; i < 9; i++) {
-      const x = 60 + i * 110 + rnd() * 30;
-      const w = 26 + rnd() * 40;
-      const h = 180 + rnd() * 250;
-      g.fillRect(x, base - h, w, h);
-      g.fillRect(x - 14, base - h - 18, w + 28, 14);
+    for (let i = 0; i < 14; i++) {
+      const w = 22 + rnd() * 34;
+      const h = 160 + rnd() * 240;
+      tower((i / 14) * W + rnd() * 50, w, h, 0.82 + rnd() * 0.18, 1 + Math.floor(rnd() * 2));
     }
-    g.strokeStyle = color;
-    g.lineWidth = 4;
+    g.lineWidth = 3;
+    g.save();
+    g.globalAlpha = 0.55;
     g.beginPath();
-    g.ellipse(SIL_W / 2, base - 330, 380, 90, 0, Math.PI, Math.PI * 2);
+    g.ellipse(W / 2, base - 330, W / 2, 80, 0, Math.PI, Math.PI * 2);
     g.stroke();
+    g.restore();
   } else if (kind === 'ruins') {
-    for (let i = 0; i < 12; i++) {
-      const x = rnd() * SIL_W;
-      const w = 40 + rnd() * 70;
-      const h = 90 + rnd() * 240;
-      g.beginPath();
-      g.moveTo(x, base);
-      g.lineTo(x, base - h);
-      g.lineTo(x + w * 0.4, base - h * (0.5 + rnd() * 0.4));
-      g.lineTo(x + w, base - h * (0.3 + rnd() * 0.5));
-      g.lineTo(x + w, base);
-      g.closePath();
-      g.fill();
-    }
-  } else {
-    ridge(50, 320, 120);
+    for (let i = 0; i < 18; i++) ruin(rnd() * W, 34 + rnd() * 60, 80 + rnd() * 210, 0.8 + rnd() * 0.2);
+  }
+
+  // 큰 표적 — 방위를 고르게 나눠 세운다(뒤쪽도 단조롭지 않게).
+  for (let i = 0; i < hero; i++) {
+    const x = (i / hero + 0.07 + rnd() * 0.05) * W;
+    const pick = kind === 'city' || kind === 'towers' ? 'tower'
+      : kind === 'town' || kind === 'factory' ? 'gate'
+        : kind === 'ruins' ? 'ruin' : 'pine';
+    if (pick === 'tower') tower(x, 34 + rnd() * 22, 240 + rnd() * 120, 1, 3);
+    else if (pick === 'gate') gate(x, 90 + rnd() * 40, 120 + rnd() * 40, 0.95);
+    else if (pick === 'ruin') ruin(x, 70 + rnd() * 40, 220 + rnd() * 90, 1);
+    else pine(x, 190 + rnd() * 80, 34 + rnd() * 18, 1);
   }
 
   return c;
 }
 
-function gradientCanvas(top, bottom, w = 8, h = 256) {
+function gradientCanvas(top, bottom, w = 8, h = 256, mid = null) {
   const c = document.createElement('canvas');
   c.width = w; c.height = h;
   const g = c.getContext('2d');
   const grd = g.createLinearGradient(0, 0, 0, h);
   grd.addColorStop(0, top);
+  if (mid) grd.addColorStop(mid.at, mid.color);
   grd.addColorStop(1, bottom);
   g.fillStyle = grd;
   g.fillRect(0, 0, w, h);
+  return c;
+}
+
+/**
+ * 바닥 안개 띠 — 벽면 아래쪽과 바닥이 만나는 자리를 덮는 세로 알파.
+ * 위 가장자리를 물결지는 얼룩으로 지워 곧은 선으로 보이지 않게 한다(360° 이음새도 부드럽다).
+ */
+function mistCanvas() {
+  const w = 512;
+  const h = 256;
+  const c = document.createElement('canvas');
+  c.width = w; c.height = h;
+  const g = c.getContext('2d');
+  const grd = g.createLinearGradient(0, 0, 0, h);
+  grd.addColorStop(0, 'rgba(255,255,255,0)');
+  grd.addColorStop(0.42, 'rgba(255,255,255,0.26)');
+  grd.addColorStop(0.74, 'rgba(255,255,255,0.66)');
+  grd.addColorStop(1, 'rgba(255,255,255,0.94)');
+  g.fillStyle = grd;
+  g.fillRect(0, 0, w, h);
+  const rnd = seeded(6060);
+  g.globalCompositeOperation = 'destination-out';
+  for (let i = 0; i < 150; i++) {
+    const x = rnd() * w;
+    const y = h * (0.04 + rnd() * 0.46);
+    const r = 18 + rnd() * 64;
+    const a = 0.1 + rnd() * 0.22;
+    for (const dx of [-w, 0, w]) {
+      const rg = g.createRadialGradient(x + dx, y, 0, x + dx, y, r);
+      rg.addColorStop(0, `rgba(0,0,0,${a})`);
+      rg.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = rg;
+      g.fillRect(x + dx - r, y - r, r * 2, r * 2);
+    }
+  }
+  g.globalCompositeOperation = 'source-over';
   return c;
 }
 
@@ -318,16 +453,11 @@ function alphaRampCanvas() {
 }
 
 /**
- * 원통 조각 메시 — 둘러보기 범위(±75°)+화면 시야(±23°)보다 넓은 250°를 덮는다.
- * 가운데(θ=π)가 카메라 정면(-z)이라, 좌우 어느 쪽으로 돌아도 이음매가 화면에 들어오지 않는다.
+ * 360° 닫힌 원통 메시 — 한 바퀴 어디로 돌아도 벽면이 끝나지 않는다.
+ * 텍스처는 거울 반복(짝수 반복)이라 원통이 스스로 만나는 자리도 같은 화소로 이어진다.
  */
-function wrapGeometry(radius, height, segments = 72) {
-  const thetaLength = WRAP_DEG * DEG;
-  const geo = new THREE.CylinderGeometry(
-    radius, radius, height, segments, 1, true,
-    Math.PI - thetaLength / 2, thetaLength,
-  );
-  return geo;
+function wrapGeometry(radius, height, segments = 84) {
+  return new THREE.CylinderGeometry(radius, radius, height, segments, 1, true, 0, TAU);
 }
 
 /** 위·아래 가장자리를 하늘·안개에 녹이는 세로 알파(그레이스케일 — three.js alphaMap 은 초록 채널을 읽는다). */
@@ -346,11 +476,11 @@ function edgeFadeCanvas(topFade = 0.16, bottomFade = 0.08) {
 }
 
 /**
- * 바닥 원판 색 — 발밑은 어둡고 먼 쪽은 안개빛으로 번진다.
- * 단색 판때기로 보이거나 원판 끝이 선으로 드러나지 않게 하는 라디얼 그라데이션.
+ * 바닥 원반 색 — 발밑은 어둡고 먼 쪽은 안개빛으로 번진다.
+ * 단색 판으로 보이거나 원판 끝이 선으로 드러나지 않게 하는 라디얼 그라데이션 + 큰 얼룩.
  */
 function floorCanvas() {
-  const s = 512;
+  const s = 1024;
   const c = document.createElement('canvas');
   c.width = s; c.height = s;
   const g = c.getContext('2d');
@@ -361,9 +491,21 @@ function floorCanvas() {
   grd.addColorStop(1, '#1b202b');
   g.fillStyle = grd;
   g.fillRect(0, 0, s, s);
-  // 고운 티끌 — 넓은 면의 계단 현상(banding)을 풀고 바닥을 '면'으로 읽히게.
   const rnd = seeded(20261208);
-  for (let i = 0; i < 5200; i++) {
+  // 큰 얼룩 — 내려다볼 때 바닥이 넓은 판으로만 읽히지 않게(안개가 앉은 자리·달린 빛).
+  for (let i = 0; i < 34; i++) {
+    const x = rnd() * s;
+    const y = rnd() * s;
+    const r = 40 + rnd() * 190;
+    const light = rnd() > 0.42;
+    const rg = g.createRadialGradient(x, y, 0, x, y, r);
+    rg.addColorStop(0, light ? 'rgba(150,176,214,0.10)' : 'rgba(0,0,0,0.16)');
+    rg.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = rg;
+    g.fillRect(x - r, y - r, r * 2, r * 2);
+  }
+  // 고운 티끌 — 넓은 면의 계단 현상(banding)을 풀고 바닥을 '면'으로 읽히게.
+  for (let i = 0; i < 14000; i++) {
     const light = rnd() > 0.52;
     g.fillStyle = light ? 'rgba(255,255,255,0.028)' : 'rgba(0,0,0,0.05)';
     g.fillRect(rnd() * s, rnd() * s, 1 + rnd() * 1.6, 1 + rnd() * 1.6);
@@ -448,7 +590,11 @@ class LookControls {
     this._keyup = this._keyup.bind(this);
     this._blur = () => this.releaseKeys();
     surface.addEventListener('pointerdown', this._down, { passive: true });
-    surface.addEventListener('pointercancel', this._cancel, { passive: true });
+    // 이동·해제는 한 번만 걸어 두고 상태로 가른다 — 손가락이 오갈 때 리스너가 겹치거나
+    // 남아서 기준점이 어긋나는 일이 없다(핀치 ↔ 드래그 전환 튐 방지).
+    window.addEventListener('pointermove', this._move, { passive: true });
+    window.addEventListener('pointerup', this._up, { passive: true });
+    window.addEventListener('pointercancel', this._cancel, { passive: true });
     // 휠·핀치 = 줌, W A S D · 방향키 = 이동. 무대 위에서만 듣는다.
     surface.addEventListener('wheel', this._wheel, { passive: false });
     window.addEventListener('keydown', this._keydown);
@@ -524,14 +670,12 @@ class LookControls {
 
   _down(e) {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
+    if (this._isInteractive(e.target) && this._pointers.size === 0) return;
     this._pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    if (this._pointers.size === 2) {
-      // 두 손가락 = 핀치 줌. 끌던 시점은 접는다.
+    if (this._pointers.size >= 2) {
+      // 두 손가락 = 핀치 줌. 끌던 시점과 관성은 접는다(손가락이 바뀔 때 시점이 홱 도는 걸 막는다).
       this._pinch = this._pinchDist();
-      this.start = null;
-      this.moved = false;
-      this.dragging = false;
-      this.surface.classList.remove('is-looking');
+      this._endDrag();
       return;
     }
     if (this._isInteractive(e.target)) return;
@@ -542,13 +686,45 @@ class LookControls {
     this.moved = false;
     this.dragging = false;
     this.vy = 0; this.vp = 0;
-    window.addEventListener('pointermove', this._move, { passive: true });
-    window.addEventListener('pointerup', this._up, { passive: true });
-    window.addEventListener('pointercancel', this._cancel, { passive: true });
+  }
+
+  /** 끌기를 접는다 — 관성·표시 클래스도 함께 지운다. */
+  _endDrag() {
+    this.start = null;
+    this.moved = false;
+    this.dragging = false;
+    this.vy = 0;
+    this.vp = 0;
+    this.surface.classList.remove('is-looking');
+  }
+
+  /** 핀치가 끝나 손가락 하나가 남았을 때 — 그 자리에서 바로 다시 끌 수 있게 기준만 새로 잡는다. */
+  _rearmDrag() {
+    if (this.start || this._pointers.size !== 1) return;
+    const [id, p] = [...this._pointers.entries()][0];
+    this.start = { x: p.x, y: p.y, t: performance.now(), id };
+    this.startYaw = this.ty;
+    this.startPitch = this.tp;
+    this.moved = false;
+    this.dragging = false;
+    this.vy = 0;
+    this.vp = 0;
   }
 
   _move(e) {
-    if (this._pointers.has(e.pointerId)) this._pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const p = this._pointers.get(e.pointerId);
+    if (!p) return;
+    // 한 이벤트에서 좌표가 크게 튀면(멀티터치 합성·브라우저 보정) 시점이 홱 돌지 않게 기준을 다시 잡는다.
+    if (this.start && e.pointerId === this.start.id
+      && Math.hypot(e.clientX - p.x, e.clientY - p.y) > JUMP_PX) {
+      this.start.x = e.clientX;
+      this.start.y = e.clientY;
+      this.startYaw = this.ty;
+      this.startPitch = this.tp;
+      this.vy = 0; this.vp = 0;
+    }
+    p.x = e.clientX;
+    p.y = e.clientY;
     if (this._pointers.size >= 2) {
       const d = this._pinchDist();
       if (this._pinch > 8 && d > 8) this.onZoom?.(clamp(this._pinch / d, 0.94, 1.06));
@@ -566,23 +742,26 @@ class LookControls {
       this.startPitch = this.tp;
       this.surface.classList.add('is-looking');
     }
-    const k = 0.0034;
     const prev = this.ty;
-    this.ty = clamp(this.startYaw + dx * k, -MAX_YAW, MAX_YAW);
-    this.tp = clamp(this.startPitch - dy * k * 0.72, -MAX_PITCH, MAX_PITCH);
+    const prevP = this.tp;
+    // 좌우는 끝을 두지 않는다 — 360° 를 넘겨 계속 돈다.
+    this.ty = this.startYaw + dx * DRAG_K;
+    this.tp = clamp(this.startPitch - dy * DRAG_K * DRAG_K_PITCH, -MAX_PITCH, MAX_PITCH);
     const now = performance.now();
     const dt = Math.max(8, now - (this.lastMove || now - 16));
-    this.vy = ((this.ty - prev) / dt) * 1000 * 0.55;
+    this.vy = clamp(((this.ty - prev) / dt) * 1000 * 0.55, -INERTIA_MAX, INERTIA_MAX);
+    this.vp = clamp(((this.tp - prevP) / dt) * 1000 * 0.55, -INERTIA_MAX_P, INERTIA_MAX_P);
     this.lastMove = now;
   }
 
   _up(e) {
     if (e && e.pointerId != null) this._pointers.delete(e.pointerId);
     if (this._pointers.size < 2) this._pinch = 0;
-    if (!this.start || (e && e.pointerId !== this.start.id)) return;
-    window.removeEventListener('pointermove', this._move);
-    window.removeEventListener('pointerup', this._up);
-    window.removeEventListener('pointercancel', this._cancel);
+    if (!this.start || (e && e.pointerId !== this.start.id)) {
+      // 핀치가 끝나 손가락 하나가 남았으면 그 자리에서 다시 끌 수 있게 한다(기준을 새로 잡으므로 튐 없음).
+      this._rearmDrag();
+      return;
+    }
     const held = performance.now() - this.start.t;
     const wasDrag = this.moved;
     this.start = null;
@@ -621,13 +800,7 @@ class LookControls {
   _cancel(e) {
     if (e && e.pointerId != null) this._pointers.delete(e.pointerId);
     this._pinch = 0;
-    window.removeEventListener('pointermove', this._move);
-    window.removeEventListener('pointerup', this._up);
-    window.removeEventListener('pointercancel', this._cancel);
-    this.start = null;
-    this.moved = false;
-    this.dragging = false;
-    this.surface.classList.remove('is-looking');
+    this._endDrag();
   }
 
   /** 방금 드래그였는가 — 드래그 끝의 click 이 대사 넘김으로 새지 않게. */
@@ -637,16 +810,16 @@ class LookControls {
 
   update(dt) {
     if (!this.dragging) {
-      // 관성
-      this.ty = clamp(this.ty + this.vy * dt, -MAX_YAW, MAX_YAW);
+      // 관성 — 좌우는 감지 않고 계속 돌고(360°), 상하는 ±75°에서 멈춘다.
+      this.ty += this.vy * dt;
       this.tp = clamp(this.tp + this.vp * dt, -MAX_PITCH, MAX_PITCH);
-      const damp = Math.pow(0.12, dt);
+      const damp = Math.pow(INERTIA_DAMP, dt);
       this.vy *= damp;
       this.vp *= damp;
-      if (Math.abs(this.vy) < 0.0008) this.vy = 0;
-      if (Math.abs(this.vp) < 0.0008) this.vp = 0;
+      if (Math.abs(this.vy) < 0.0012) this.vy = 0;
+      if (Math.abs(this.vp) < 0.0012) this.vp = 0;
     }
-    const ease = 1 - Math.exp(-9 * dt);
+    const ease = 1 - Math.exp(-11 * dt);
     this.yaw = lerp(this.yaw, this.ty, ease);
     this.pitch = lerp(this.pitch, this.tp, ease);
   }
@@ -655,8 +828,10 @@ class LookControls {
     clearTimeout(this._resetTimer);
     this.releaseKeys();
     this.surface.removeEventListener('pointerdown', this._down);
-    this.surface.removeEventListener('pointercancel', this._cancel);
     this.surface.removeEventListener('wheel', this._wheel);
+    window.removeEventListener('pointermove', this._move);
+    window.removeEventListener('pointerup', this._up);
+    window.removeEventListener('pointercancel', this._cancel);
     window.removeEventListener('keydown', this._keydown);
     window.removeEventListener('keyup', this._keyup);
     window.removeEventListener('blur', this._blur);
@@ -738,8 +913,40 @@ export class Diorama {
       onHold: (dir, on) => this.holdBy(dir, on),
     });
     this.onLookChange = onLook;
+    this.contextLost = false;
+    this._bindResize();
     this.resize();
     this.start();
+  }
+
+  /* --- 화면 크기 · 방향 전환 --- */
+
+  /**
+   * 창 크기·회전·주소창 접힘까지 한 곳에서 받는다.
+   *  · 회전 직후엔 레이아웃이 늦게 앉는 기기가 있어 한 번 더 잰다.
+   *  · 캔버스 크기·카메라 종횡비를 함께 고쳐 화면이 납작해지거나 늘어나지 않는다.
+   */
+  _bindResize() {
+    if (this._onResize) return;
+    this._onResize = () => {
+      clearTimeout(this._resizeTimer);
+      clearTimeout(this._resizeTimer2);
+      this._resizeTimer = setTimeout(() => this.resize(), 60);
+      this._resizeTimer2 = setTimeout(() => this.resize(), 320);
+    };
+    window.addEventListener('resize', this._onResize);
+    window.addEventListener('orientationchange', this._onResize);
+    try { window.visualViewport?.addEventListener('resize', this._onResize); } catch { /* noop */ }
+  }
+
+  _unbindResize() {
+    if (!this._onResize) return;
+    clearTimeout(this._resizeTimer);
+    clearTimeout(this._resizeTimer2);
+    window.removeEventListener('resize', this._onResize);
+    window.removeEventListener('orientationchange', this._onResize);
+    try { window.visualViewport?.removeEventListener('resize', this._onResize); } catch { /* noop */ }
+    this._onResize = null;
   }
 
   /* --- 장면 → 분위기 --- */
@@ -871,6 +1078,21 @@ export class Diorama {
     this.silNear.renderOrder = 4;
     this.root.add(this.silNear);
 
+    // 바닥 안개 — 원경 벽면의 아랫단과 바닥이 만나는 자리를 안개로 덮는다(360° 모두).
+    const mistTex = new THREE.CanvasTexture(mistCanvas());
+    mistTex.colorSpace = THREE.SRGBColorSpace;
+    mistTex.minFilter = THREE.LinearFilter;
+    mistTex.generateMipmaps = false;
+    this.mistMat = new THREE.MeshBasicMaterial({
+      map: mistTex, color: 0x9aa8c0, transparent: true, opacity: 0.55,
+      depthWrite: false, side: THREE.BackSide, fog: false,
+    });
+    // 바닥에 깔리는 띠 — 지평선 아래(−24°~−6°)만 덮어 가운데 그림을 흐리지 않는다.
+    this.mist = new THREE.Mesh(new THREE.CylinderGeometry(320, 320, 130, this.software ? 32 : 64, 1, true), this.mistMat);
+    this.mist.position.y = -98;
+    this.mist.renderOrder = 1.5;
+    this.root.add(this.mist);
+
     // 바닥 — 발밑에서 원경까지 깔리는 받침. (조명 계산을 아끼려 기본 재질)
     const floorTex = new THREE.CanvasTexture(floorCanvas());
     floorTex.colorSpace = THREE.SRGBColorSpace;
@@ -915,13 +1137,51 @@ export class Diorama {
 
     this.particles = null;
     this.buildStars();
+    this.buildMotes();
     this.buildParticles();
     this.layout();
   }
 
+  /**
+   * 360° 전 방위에 떠 있는 빛알 · 먼 광원 포인트.
+   *  · 카메라 궤도(반경 ≈ 240) 바깥에 두어 시선을 어디로 돌려도 앞을 지나지 않는다.
+   *  · 아주 천천히 떠오르며 숨 쉰다 — 뒤를 돌아봐도 공간이 빈 판처럼 보이지 않는다.
+   */
+  buildMotes() {
+    if (this.motes) {
+      this.root.remove(this.motes);
+      this.motes.traverse?.((o) => { o.material?.dispose?.(); });
+      this.motes = null;
+    }
+    if (!this.glowTex) return;
+    const n = this.software ? 10 : 16;
+    const rnd = seeded(9182 + (this.artKey?.length || 3));
+    const grp = new THREE.Group();
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * TAU + (rnd() - 0.5) * 0.55;
+      const r = 254 + rnd() * 62;
+      const y = -44 + rnd() * 118;
+      const mat = new THREE.SpriteMaterial({
+        map: this.glowTex, transparent: true, depthWrite: false,
+        blending: THREE.AdditiveBlending, opacity: 0.14 + rnd() * 0.16, fog: false,
+      });
+      const sp = new THREE.Sprite(mat);
+      sp.position.set(Math.sin(a) * r, y, Math.cos(a) * r);
+      sp.scale.setScalar(24 + rnd() * 46);
+      sp.renderOrder = 5;
+      sp.userData = {
+        y0: y, phase: rnd() * TAU, amp: 1.4 + rnd() * 3.6, spd: 0.2 + rnd() * 0.26,
+        base: mat.opacity, warm: i % 3 !== 2,
+      };
+      grp.add(sp);
+    }
+    this.motes = grp;
+    this.root.add(grp);
+  }
+
   /* --- 별 — 위로 크게 올려다볼 때 하늘 돔이 빈 판이 되지 않게 --- */
   buildStars() {
-    const n = this.software ? 150 : 300;
+    const n = this.software ? 200 : 560;
     const geo = new THREE.BufferGeometry();
     const pos = new Float32Array(n * 3);
     const size = new Float32Array(n);
@@ -980,7 +1240,8 @@ export class Diorama {
     const kind = this.mood?.particle || 'dust';
     const style = PARTICLE_STYLE[kind] || PARTICLE_STYLE.dust;
     const soft = this.software ? 0.62 : 1;
-    const count = Math.round(clamp(style.count * (this.mood?.particleMul || 1) * soft, 26, 420));
+    // 360° 를 도는 카메라 어느 쪽을 봐도 눈·먼지가 날린다 — 상자도 360° 공간 전체를 덮는다.
+    const count = Math.round(clamp(style.count * 1.35 * (this.mood?.particleMul || 1) * soft, 26, 460));
     const geo = new THREE.BufferGeometry();
     const pos = new Float32Array(count * 3);
    	const vel = new Float32Array(count * 3);
@@ -989,9 +1250,9 @@ export class Diorama {
     const sway = new Float32Array(count);
     const blink = new Float32Array(count);
     for (let i = 0; i < count; i++) {
-      pos[i * 3] = (Math.random() - 0.5) * 260;
-      pos[i * 3 + 1] = (Math.random() - 0.5) * 140;
-      pos[i * 3 + 2] = -70 + Math.random() * 82;
+      pos[i * 3] = (Math.random() - 0.5) * PART_BOX;
+      pos[i * 3 + 1] = (Math.random() - 0.5) * 150;
+      pos[i * 3 + 2] = PART_Z0 + Math.random() * PART_DZ;
       const jitter = 0.55 + Math.random() * 0.9;
       vel[i * 3] = style.vel[0] * jitter;
       vel[i * 3 + 1] = style.vel[1] * jitter;
@@ -1031,9 +1292,9 @@ export class Diorama {
           p += aVel * t;
           p.x += sin(t * 0.7 + aPhase) * aSway * 6.0;
           p.z += cos(t * 0.45 + aPhase) * aSway * 2.0;
-          p.y = mod(p.y + 70.0, 150.0) - 70.0;
-          p.x = mod(p.x + 130.0, 260.0) - 130.0;
-          p.z = mod(p.z + 70.0, 86.0) - 70.0;
+          p.y = mod(p.y + 72.0, 150.0) - 72.0;
+          p.x = mod(p.x + ${(PART_BOX / 2).toFixed(1)}, ${PART_BOX.toFixed(1)}) - ${(PART_BOX / 2).toFixed(1)};
+          p.z = mod(p.z - (${PART_Z0.toFixed(1)}), ${PART_DZ.toFixed(1)}) + (${PART_Z0.toFixed(1)});
           vec4 mv = modelViewMatrix * vec4(p, 1.0);
           gl_Position = projectionMatrix * mv;
           gl_PointSize = aSize * (300.0 / max(1.0, -mv.z));
@@ -1093,10 +1354,12 @@ export class Diorama {
   }
 
   resize() {
-    if (!this.renderer) return;
+    if (!this.renderer || this.disabled) return;
     const rect = this.surface.getBoundingClientRect();
     const w = Math.max(1, Math.round(rect.width || window.innerWidth));
     const h = Math.max(1, Math.round(rect.height || window.innerHeight));
+    // 화면이 접혀 크기가 0 이 된 순간은 건너뛰다 — 0 으로 잡았다가 풀리면 비율이 깨진다.
+    if (w < 2 || h < 2) return;
     this.width = w; this.height = h;
     this.aspect = w / h;
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2) * Q_STEPS[this.qIndex]);
@@ -1104,7 +1367,7 @@ export class Diorama {
     this.camera.aspect = this.aspect;
     this.camera.updateProjectionMatrix();
     this.layout();
-    this.renderOnce();
+    if (!this.contextLost) this.renderOnce();
   }
 
   /* --- 상태 반영 --- */
@@ -1200,15 +1463,22 @@ export class Diorama {
     const h = src.image?.height || 9;
     const aspect = clamp(w / h, 0.2, 4);
     const dist = layer.r + CAM_Z;
-    const H = 2 * Math.tan((FOV * Math.PI) / 360) * dist * 1.04 * boost;
+    const H0 = 2 * Math.tan((FOV * Math.PI) / 360) * dist * 1.04 * boost;
+    const arc = layer.r * TAU;
+    // 360° 를 도는 동안 그림이 몇 번 반복되는지 — 거울 반복은 짝수여야
+    // 원통이 스스로 만나는 자리(좌우 끝)가 같은 화소로 이어져 이음매가 보이지 않는다.
+    const ideal = arc / Math.max(0.05, H0 * aspect);
+    const rep = Math.max(2, Math.round(ideal / 2) * 2);
+    // 반복을 정수로 맞추면 그림의 가로세로비가 조금 어긋나므로 높이로 되돌린다(왜곡 0).
+    const H = clamp(arc / (rep * aspect), H0 * 0.7, H0 * 1.3);
     mesh.scale.set(1, H / layer.h, 1);
     mesh.position.y = layer.y;
-    const arc = layer.r * (WRAP_DEG * DEG);
-    const rep = clamp(arc / Math.max(0.05, H * aspect), 1, 12);
+    mesh.userData.rep = rep;
+    mesh.userData.height = H;
     tex.wrapS = THREE.MirroredRepeatWrapping;
     tex.wrapT = THREE.ClampToEdgeWrapping;
     tex.repeat.set(rep, 1);
-    tex.offset.set(0.5 - (rep % 1) / 2, 0);
+    tex.offset.set(0, 0);
     tex.needsUpdate = true;
     mat.needsUpdate = true;
   }
@@ -1237,10 +1507,15 @@ export class Diorama {
 
   paintSky() {
     const m = this.mood || this.moodFor();
-    const key = `${m.sky[0].getHexString()}-${m.sky[1].getHexString()}`;
+    const key = `${m.sky[0].getHexString()}-${m.sky[1].getHexString()}-${m.glow.getHexString()}`;
     if (this._skyKey === key) return;
     this._skyKey = key;
-    const canvas = gradientCanvas(`#${m.sky[0].getHexString()}`, `#${m.sky[1].getHexString()}`);
+    // 지평선에 엄은 빛 한 줄 — 하늘과 안개、바닥이 만나는 경계가 평면으로 보이지 않게.
+    const horizon = new THREE.Color().copy(m.sky[1]).lerp(m.glow, 0.3).getStyle();
+    const canvas = gradientCanvas(
+      `#${m.sky[0].getHexString()}`, `#${m.sky[1].getHexString()}`, 8, 256,
+      { at: 0.485, color: horizon },
+    );
     const tex = new THREE.CanvasTexture(canvas);
     tex.colorSpace = THREE.SRGBColorSpace;
     this._skyTex?.dispose?.();
@@ -1255,18 +1530,19 @@ export class Diorama {
     const seed = this.artKey.length + (this.mood?.place?.key?.length || 3);
     if (!force && this._silKind === `${kind}${seed}`) return;
     this._silKind = `${kind}${seed}`;
-    const far = new THREE.CanvasTexture(silCanvas(kind, `#${(pal.tint || '#07080a').replace('#', '')}`, seed));
+    const far = new THREE.CanvasTexture(silCanvas(kind, `#${(pal.tint || '#07080a').replace('#', '')}`, seed, 6));
     far.colorSpace = THREE.SRGBColorSpace;
-    const near = new THREE.CanvasTexture(silCanvas(kind, '#04050a', seed + 5));
+    const near = new THREE.CanvasTexture(silCanvas(kind, '#04050a', seed + 5, 4));
     near.colorSpace = THREE.SRGBColorSpace;
     for (const t of [far, near]) {
       t.minFilter = THREE.LinearFilter;
       t.generateMipmaps = false;
-      t.wrapS = THREE.MirroredRepeatWrapping;
+      // 한 장이 원통 360° 를 그대로 감는다(반복 없음 = 이음매 없음).
+      t.wrapS = THREE.ClampToEdgeWrapping;
       t.wrapT = THREE.ClampToEdgeWrapping;
+      t.repeat.set(1, 1);
+      t.offset.set(0, 0);
     }
-    far.repeat.set(2, 1);
-    near.repeat.set(3, 1);
     for (const mesh of [this.silFar, this.silNear]) {
       if (mesh.material.map) mesh.material.map.dispose();
     }
@@ -1305,6 +1581,13 @@ export class Diorama {
     this.silFarMat.emissive = m.rim.clone().multiplyScalar(0.05);
     this.silNearMat.emissive = m.rim.clone().multiplyScalar(0.03);
     this.floorGlowMat?.color.copy(m.glow);
+    // 바닥 안개·떠 있는 빛알도 장면 색을 따라간다.
+    if (this.mistMat) this.mistMat.color.setHex(m.fogColor).lerp(m.rim, 0.22);
+    if (this.motes) {
+      for (const sp of this.motes.children) {
+        sp.material.color.copy(sp.userData.warm ? m.glow : m.rim).multiplyScalar(sp.userData.warm ? 1 : 0.8);
+      }
+    }
     if (this.starMat) this.starMat.uniforms.uOpacity.value = 0.95 * (STAR_MUL[this.phase] ?? 0.6);
     if (this.pMat) this.pMat.uniforms.uTime.value = Math.min(600, this.time);
     this.renderOnce();
@@ -1395,9 +1678,25 @@ export class Diorama {
     return {
       walk: { x: +this.walkT.x.toFixed(1), z: +this.walkT.z.toFixed(1) },
       zoom: +this.zoomT.toFixed(3),
-      yaw: +(this.look?.yaw || 0).toFixed(3),
+      yaw: +wrapAngle(this.look?.yaw || 0).toFixed(3),
+      yawRaw: +(this.look?.yaw || 0).toFixed(3),
       pitch: +(this.look?.pitch || 0).toFixed(3),
     };
+  }
+
+  /**
+   * 지금 중심·시선에서 카메라가 갈 수 있는 최대 반경 — 벽면(SAFE_R)을 뚫지 않는 선.
+   * 중심이 이미 안쪽에 있으므로 |o + d·r| = SAFE_R 의 양의 근이 답이다.
+   */
+  radiusRoom(o, yaw, cp) {
+    const dx = Math.sin(yaw) * cp;
+    const dz = Math.cos(yaw) * cp;
+    const a = Math.max(1e-4, dx * dx + dz * dz);
+    const b = o.x * dx + o.z * dz;
+    const c = o.x * o.x + o.z * o.z - SAFE_R * SAFE_R;
+    const disc = b * b - a * c;
+    if (disc <= 0) return c > 0 ? 30 : ORBIT_R * 4;
+    return (-b + Math.sqrt(disc)) / a;
   }
 
   /* --- 루프 --- */
@@ -1434,7 +1733,8 @@ export class Diorama {
     const idleYaw = this.reduce ? 0 : Math.sin(t * 0.11) * 0.012 + Math.sin(t * 0.043) * 0.007;
     const idlePitch = this.reduce ? 0 : Math.cos(t * 0.09) * 0.006;
     const turnPan = ((this.turn % 5) - 2) * 0.006;
-    const yaw = clamp(this.look.yaw + m.panYaw + idleYaw + turnPan, -MAX_YAW, MAX_YAW);
+    // 좌우는 360° — 끝에서 멈추지 않는다. 상하는 ±75°.
+    const yaw = this.look.yaw + m.panYaw + idleYaw + turnPan;
     const pitchBase = m.pitch + this.focusAmt * -0.02;
     const pitch = clamp(this.look.pitch + pitchBase + idlePitch, -MAX_PITCH, MAX_PITCH);
     // 디오라마 가운데를 중심으로 카메라가 돈다 — 원경은 거의 제자리, 근경은 크게 흔들린다.
@@ -1443,7 +1743,10 @@ export class Diorama {
     const wantPivot = this.probe
       ? this.probe.pos
       : new THREE.Vector3(this.basePivot.x + this.walk.x, this.basePivot.y + this.walk.y, this.basePivot.z + this.walk.z);
-    const wantR = this.probe ? 62 : ORBIT_R * this.zoom - zoom;
+    const cp0 = Math.cos(pitch);
+    let wantR = this.probe ? 62 : ORBIT_R * this.zoom - zoom;
+    // 걸어 들어간 자리에서 뒤를 돌아도 가장 안쪽 벽면(245)을 뚫지 않게 반경을 조여 준다.
+    if (!this.probe) wantR = Math.min(wantR, Math.max(30, this.radiusRoom(wantPivot, yaw, cp0)));
     // 조사 중에는 카메라 앞을 가로막는 바닥·근경 판을 걷어 낸다.
     const probing = !!this.probe;
     if (this.floor) this.floor.visible = !probing;
@@ -1462,7 +1765,7 @@ export class Diorama {
       this.pivot.z + Math.cos(yaw) * r * cp,
     );
     if (!this._lookAt) this._lookAt = new THREE.Vector3();
-    this._lookAt.set(this.pivot.x, this.pivot.y + Math.tan(clamp(pitch, -1.2, 1.2)) * r * cp, this.pivot.z);
+    this._lookAt.set(this.pivot.x, this.pivot.y + Math.tan(clamp(pitch, -PITCH_TAN_MAX, PITCH_TAN_MAX)) * r * cp, this.pivot.z);
     this.camera.lookAt(this._lookAt);
     this.camera.rotation.z = this.reduce ? 0 : Math.sin(t * 0.07) * 0.004;
     // 시점이 실제로 움직였을 때만 알린다(매 프레임 호출하면 힌트가 계속 지워진다).
@@ -1505,6 +1808,15 @@ export class Diorama {
     }
     this.pMat.uniforms.uAura.value = this.aura;
     if (this.pMat) this.pMat.uniforms.uTime.value = Math.min(600, this.time);
+
+    // 떠 있는 빛알 — 천천히 오르내리고 숨 쉰다.
+    if (this.motes && !this.reduce) {
+      for (const sp of this.motes.children) {
+        const u = sp.userData;
+        sp.position.y = u.y0 + Math.sin(this.time * u.spd + u.phase) * u.amp;
+        sp.material.opacity = u.base * (0.7 + 0.3 * Math.sin(this.time * u.spd * 2.3 + u.phase));
+      }
+    }
 
     // 손전등 — 켜져 있으면 주변광과 안개를 눌러 어둡게 만들고, 불빛 자리만 밝힌다.
     this.scanDim = lerp(this.scanDim, this.scan ? 1 : 0, 1 - Math.exp(-3.4 * dt));
@@ -1750,6 +2062,8 @@ export class Diorama {
     if (this.disabled) return;
     this.disabled = true;
     this.ready = false;
+    clearTimeout(this._ctxTimer);
+    this._unbindResize();
     cancelAnimationFrame(this._raf);
     this._raf = 0;
     try { this.look?.dispose(); } catch { /* noop */ }
@@ -1763,6 +2077,54 @@ export class Diorama {
       this.renderer?.dispose?.();
     } catch { /* noop */ }
     this.onFallback?.();
+  }
+
+  /**
+   * WebGL 컨텍스트를 잃었을 때 — 흐름만 멈추고 기다린다(회복되면 그 자리에서 이어 간다).
+   *  · 모바일에서 앱을 오래 내려놓거나 GPU 가 리셋되면 흔히 일어난다.
+   *  · 10초 안에 돌아오지 않으면 2D 무대로 내려간다(그림이 멈춘 3D 보다 낫다).
+   */
+  handleContextLost() {
+    if (this.disabled) return;
+    this.contextLost = true;
+    this.ready = false;
+    this.stop();
+    clearTimeout(this._ctxTimer);
+    this._ctxTimer = setTimeout(() => { if (this.contextLost) this.fail(); }, 10000);
+  }
+
+  /** 컨텍스트가 돌아왔을 때 — 크기를 다시 재고 같은 장면을 이어 그린다. */
+  handleContextRestored() {
+    if (this.disabled || !this.contextLost) return;
+    clearTimeout(this._ctxTimer);
+    this.contextLost = false;
+    try {
+      const rect = this.surface?.getBoundingClientRect?.();
+      this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2) * Q_STEPS[this.qIndex]);
+      if (rect?.width > 1 && rect?.height > 1) {
+        this.width = Math.round(rect.width);
+        this.height = Math.round(rect.height);
+      }
+      this.renderer.setSize(this.width, this.height, false);
+      this.camera.aspect = this.width / Math.max(1, this.height);
+      this.camera.updateProjectionMatrix();
+      // 텍스처·기하가 새로 올라가도록 한 번 표시해 준다.
+      this.scene?.traverse?.((o) => {
+        if (o.material) {
+          const mats = Array.isArray(o.material) ? o.material : [o.material];
+          for (const m of mats) {
+            if (m.map) m.map.needsUpdate = true;
+            m.needsUpdate = true;
+          }
+        }
+      });
+      this.ready = true;
+      this.start();
+      this.renderOnce();
+      this.onRestore?.();
+    } catch {
+      this.fail();
+    }
   }
 
   start() {
@@ -1789,6 +2151,8 @@ export class Diorama {
   }
 
   dispose() {
+    this._unbindResize();
+    clearTimeout(this._ctxTimer);
     this.fail();
   }
 }
@@ -1804,12 +2168,15 @@ export async function createStage3D(opts) {
     const th = await loadThree();
     if (!th) return null;
     if (!opts?.canvas || !opts?.surface) return null;
-    // 컨텍스트 상실(모바일 백그라운드·GPU 리셋) — 조용히 2D 로 넘긴다.
+    // 컨텍스트 상실(모바일 백그라운드·GPU 리셋) — 멈췄다가 돌아오면 이어 간다. 끝내 안 오면 2D 로.
     const dio = new Diorama(opts);
     opts.canvas.addEventListener('webglcontextlost', (e) => {
       e.preventDefault();
-      dio.fail();
-    }, { once: true });
+      dio.handleContextLost();
+    }, false);
+    opts.canvas.addEventListener('webglcontextrestored', () => {
+      dio.handleContextRestored();
+    }, false);
     return dio;
   } catch {
     return null;
