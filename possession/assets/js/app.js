@@ -176,6 +176,7 @@ async function boot() {
   wireCodex();
   wireSheets();
   wireEndTabs();
+  mountGameLinks();
   state.wild = readMode();
   state.arcade = arcadeClearedToday();
   state.streak = readStreak(localStorage, kstDate());
@@ -1660,7 +1661,7 @@ function finish(kind) {
     gradeEl.hidden = false;
     gradeEl.className = `grade grade--${grade.key}`;
     gradeEl.innerHTML = `<span class="grade__label">${gradeLabel(grade)}</span><span class="grade__pct">${t('end.gradeUpper', { pct: grade.pct })}</span>`
-      + (state.table ? `<span class="grade__hint">${t('end.gradeHint', { n: state.table.length })}</span>` : '');
+      + (state.table ? `<span class="grade__hint">${t('end.gradeHint', { n: state.table.length.toLocaleString('ko-KR') })}</span>` : '');
   } else {
     gradeEl.hidden = false;
     gradeEl.className = 'grade grade--gameover';
@@ -1902,6 +1903,7 @@ function finish(kind) {
   };
 
   renderHeirloomPanel();
+  renderCrossGames();
 
   const rerollEnd = $('#btn-reroll-end');
   if (rerollEnd) rerollEnd.onclick = () => {
@@ -1992,6 +1994,54 @@ function renderHeirloomPanel() {
   box.querySelectorAll('.heirloom__pick').forEach((btn) => {
     btn.addEventListener('click', () => chooseHeirloom(btn.dataset.item));
   });
+}
+
+/* ------------------------------ 다른 게임 안내 ----------------------------- */
+/* 한 판을 끝낸 자리에서 다른 게임으로 넘어가는 동선.
+   /en/ 처럼 <base href="../"> 를 쓰는 페이지가 있어 링크는 루트 사이트 기준
+   절대 경로로 적는다. */
+const OTHER_GAMES = [
+  { href: '/play/spend-100b/', key: 'spend', glyph: '₩', tint: 'warm' },
+  { href: '/play/timeguess/', key: 'time', glyph: '◷', tint: 'cool' },
+  { href: '/play/signup/', key: 'signup', glyph: '⌨', tint: 'cool' },
+  { href: '/Game/', key: 'arcade', glyph: '✦', tint: 'warm' },
+];
+
+function renderCrossGames() {
+  const box = $('#end-games');
+  if (!box) return;
+  box.hidden = false;
+  box.setAttribute('aria-label', t('cross.aria'));
+  box.innerHTML = `
+    <p class="cross__kicker">${t('cross.kicker')}</p>
+    <h3 class="cross__title">${t('cross.title')}</h3>
+    <div class="cross__grid">${OTHER_GAMES.map((g) => `
+      <a class="cross__card cross__card--${g.tint}" href="${g.href}">
+        <span class="cross__glyph" aria-hidden="true">${g.glyph}</span>
+        <b>${escapeHtml(t(`cross.${g.key}.name`))}</b>
+        <span>${escapeHtml(t(`cross.${g.key}.desc`))}</span>
+      </a>`).join('')}</div>
+    <a class="cross__more" href="/">${t('cross.more')}<span aria-hidden="true">→</span></a>`;
+}
+
+/** 타이틀· 시대 시트에 '다른 게임' 링크를 붙인다(마크업은 번역 대상이 아니게 JS로). */
+function mountGameLinks() {
+  const nav = document.querySelector('.title__nav');
+  if (nav && !nav.querySelector('[data-games-link]')) {
+    const a = document.createElement('a');
+    a.href = '/';
+    a.dataset.gamesLink = '1';
+    a.textContent = t('nav.games');
+    nav.insertBefore(a, nav.querySelector('.lang') || null);
+  }
+  const sheet = document.querySelector('.sheet__links');
+  if (sheet && !sheet.querySelector('[data-games-link]')) {
+    const a = document.createElement('a');
+    a.href = '/';
+    a.dataset.gamesLink = '1';
+    a.textContent = t('nav.games');
+    sheet.appendChild(a);
+  }
 }
 
 function chooseHeirloom(id) {

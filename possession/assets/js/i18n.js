@@ -180,7 +180,7 @@ const KO = {
   'end.wildSuffix': ' · 야생',
   'end.cause': '사인 — {cause}',
   'end.gradeUpper': '상위 {pct}%',
-  'end.gradeHint': '오늘 끝까지 간 {n}가지 중',
+  'end.gradeHint': '오늘 끝까지 간 {n}편의 인생 중',
   'end.here': '여기서 끝',
   'end.turnCount': '{n}장면',
   'end.notFinished': '끝까지 가지 못했습니다',
@@ -523,6 +523,21 @@ const KO = {
   'scan.sc-caps.line': '빈 캡슐 여섯. 뚜껑마다 번호가 041부터 046까지 적혀 있다.',
   'scan.sc-name.line': '캡슐 유리에 손톱으로 새긴 이름 하나. 회사 기록에는 없는 이름이다.',
   'scan.sc-frost.line': '성에가 녹은 자국이 사람 손 모양이다. 누군가 이 유리를 오래 만졌다.',
+
+  // 다른 게임 안내 (엔딩·타이틀)
+  'cross.kicker': '다른 한 판',
+  'cross.title': '이 시대를 살았으니, 다음은 여기',
+  'cross.aria': '다른 게임',
+  'cross.more': '게임 전체 보기',
+  'cross.spend.name': '100억을 5분 안에 써라',
+  'cross.spend.desc': '3분 안에 100억 탕진하기',
+  'cross.time.name': '지금 여긴 몇 년도?',
+  'cross.time.desc': '옛 장면 다섯으로 연도 맞히기',
+  'cross.signup.name': '절대 가입 못 하는 회원가입',
+  'cross.signup.desc': '12단계를 다 통과해야 가입됩니다',
+  'cross.arcade.name': '데일리 아케이드',
+  'cross.arcade.desc': '숫자 퍼즐·기억력·반응속도',
+  'nav.games': '다른 게임',
 };
 
 const EN = {
@@ -1026,6 +1041,21 @@ const EN = {
   'scan.sc-caps.line': 'Six empty capsules. Lids numbered 041 through 046.',
   'scan.sc-name.line': 'A name scratched into the capsule glass, missing from every company record.',
   'scan.sc-frost.line': 'Frost melted in the shape of a hand. Someone held this glass a long time.',
+
+  // Other games
+  'cross.kicker': 'Another round',
+  'cross.title': 'You lived this era — try another one',
+  'cross.aria': 'Other games',
+  'cross.more': 'See all games',
+  'cross.spend.name': 'Spend 10 Billion in 5 Minutes',
+  'cross.spend.desc': 'Blow ₩10,000,000,000 in three minutes',
+  'cross.time.name': 'What Year Is This?',
+  'cross.time.desc': 'Guess the year from five old street scenes',
+  'cross.signup.name': 'The Signup You Cannot Finish',
+  'cross.signup.desc': 'A twelve-step signup puzzle',
+  'cross.arcade.name': 'Daily Arcade',
+  'cross.arcade.desc': 'Number puzzle, memory, reaction time',
+  'nav.games': 'More games',
 };
 
 /** 특성 이름·설명 (id 기준) */
