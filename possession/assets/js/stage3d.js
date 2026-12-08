@@ -7,8 +7,8 @@
  *    - 전경: 시대별 실루엣(능선·지붕·굴뚝·빌딩·탑·폐허) + 바닥면
  *  · PerspectiveCamera + FogExp2 + AmbientLight + 장면별 PointLight(호롱불·모닥불·달빛·네온·백열등).
  *  · 3D 공간 파티클(Points): 눈·비·불티·먼지·반딧불·네온이 실제 Z 깊이를 가지고 흩날린다.
- *  · 드래그로 둘러보기(요 ±75°, 피치 ±28°), 휠·핀치 줌, WASD·방향키로 전후좌우 이동,
- *    두 번 탭 = 정면 복귀. 배경은 원통형 큐로라마라 넓은 각도에서도 찢어지지 않는다.
+ *  · 드래그로 둘러보기(요 ±75°, 피치 ±50°), 휠·핀치 줌, WASD·방향키로 전후좌우 이동,
+ *    두 번 탭 = 정면 복귀. 배경은 원통형 큐로라마 + 닫힌 하늘 돔이라 위아래로 크게 기울여도 찢어지지 않는다.
  *  · 어떤 이유로든 3D 를 못 만들면(WebGL 없음·파일 없음·컨텍스트 상실·너무 느림) null 을 돌려주고
  *    부르는 쪽(stage.js)이 기존 2D Canvas 무대로 그대로 돌아간다. 콘솔에 오류를 남기지 않는다.
  *
@@ -109,13 +109,16 @@ const PARTICLE_STYLE = {
   petal: { color: '#ffbacc', size: 5.0, count: 90, soft: 1.5, speed: 1.0, vel: [1.0, -2.2, 0], sway: 2.6, blink: 0, streak: 0, opacity: 0.75 },
 };
 
+/** 단계별 별 밝기 — 한낮에는 거의 지우고 밤에만 또렷하다. */
+const STAR_MUL = { night: 1, dusk: 0.72, dawn: 0.5, morning: 0.2, noon: 0.08 };
+
 /** 적응 품질 — 느린 기기에서는 해상도와 갱신률을 함께 낮춘다. */
 const Q_STEPS = [1, 0.85, 0.7, 0.58, 0.48, 0.4];
 const Q_FPS = [30, 26, 24, 20, 16, 10];
 
 const DEG = Math.PI / 180;
 const MAX_YAW = 75 * DEG;
-const MAX_PITCH = 28 * DEG;
+const MAX_PITCH = 50 * DEG;
 const CAM_Z = 96;
 /** 둘러볼 때 카메라가 도는 중심 — 디오라마 상자 안쪽. */
 const PIVOT_Z = -60;
@@ -136,8 +139,9 @@ const WALK_SPEED = 74; // 월드 단위/초 (키를 누르고 있을 때)
  * 반지름이 카메라 궤도보다 커서, ±75° 어느 쪽을 봐도 판이 끊기지 않는다.
  */
 const WRAP_DEG = 250;
+/** 하늘 돔(닫힌 구) 반지름 — 카메라가 어디로 돌고 들어가도 그 안쪽에 있고, far 평면(900)보다 가깝다. */
+const SKY_R = 520;
 const LAYERS = {
-  sky: { r: 400, h: 1600, y: 0 },
   far: { r: 330, h: 780, y: -30 },
   silFar: { r: 290, h: 300, y: -60 },
   mid: { r: 255, h: 620, y: -30 },
@@ -314,7 +318,7 @@ function alphaRampCanvas() {
 }
 
 /**
- * 원통 조각 메시 — 둘러보기 범위(±75°)보다 넓은 250°를 덮는다.
+ * 원통 조각 메시 — 둘러보기 범위(±75°)+화면 시야(±23°)보다 넓은 250°를 덮는다.
  * 가운데(θ=π)가 카메라 정면(-z)이라, 좌우 어느 쪽으로 돌아도 이음매가 화면에 들어오지 않는다.
  */
 function wrapGeometry(radius, height, segments = 72) {
@@ -338,6 +342,48 @@ function edgeFadeCanvas(topFade = 0.16, bottomFade = 0.08) {
   grd.addColorStop(1, '#000');
   g.fillStyle = grd;
   g.fillRect(0, 0, 4, 256);
+  return c;
+}
+
+/**
+ * 바닥 원판 색 — 발밑은 어둡고 먼 쪽은 안개빛으로 번진다.
+ * 단색 판때기로 보이거나 원판 끝이 선으로 드러나지 않게 하는 라디얼 그라데이션.
+ */
+function floorCanvas() {
+  const s = 512;
+  const c = document.createElement('canvas');
+  c.width = s; c.height = s;
+  const g = c.getContext('2d');
+  const grd = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+  grd.addColorStop(0, '#080a0e');
+  grd.addColorStop(0.42, '#0a0c11');
+  grd.addColorStop(0.78, '#141821');
+  grd.addColorStop(1, '#1b202b');
+  g.fillStyle = grd;
+  g.fillRect(0, 0, s, s);
+  // 고운 티끌 — 넓은 면의 계단 현상(banding)을 풀고 바닥을 '면'으로 읽히게.
+  const rnd = seeded(20261208);
+  for (let i = 0; i < 5200; i++) {
+    const light = rnd() > 0.52;
+    g.fillStyle = light ? 'rgba(255,255,255,0.028)' : 'rgba(0,0,0,0.05)';
+    g.fillRect(rnd() * s, rnd() * s, 1 + rnd() * 1.6, 1 + rnd() * 1.6);
+  }
+  return c;
+}
+
+/** 별 하나 — 작은 코어와 옅은 헤일로. 별 Points 의 스프라이트로 쓴다. */
+function starCanvas() {
+  const s = 64;
+  const c = document.createElement('canvas');
+  c.width = s; c.height = s;
+  const g = c.getContext('2d');
+  const grd = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+  grd.addColorStop(0, 'rgba(255,255,255,1)');
+  grd.addColorStop(0.16, 'rgba(255,255,255,0.92)');
+  grd.addColorStop(0.44, 'rgba(255,255,255,0.16)');
+  grd.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = grd;
+  g.fillRect(0, 0, s, s);
   return c;
 }
 
@@ -772,10 +818,13 @@ export class Diorama {
 
     // 소프트웨어 렌더에서는 원통 분할과 겹치는 중경 판을 줄여 프레임을 지킨다.
     const lat = this.software ? 36 : 72;
-    // 하늘 — 가장 바깥 원통. 어떤 각도로 돌아도 뚫린 구멍이 없다.
-    this.skyMat = new THREE.MeshBasicMaterial({ color: 0x0a0b12, fog: false, depthWrite: false, side: THREE.BackSide });
-    this.sky = new THREE.Mesh(wrapGeometry(LAYERS.sky.r, LAYERS.sky.h, 32), this.skyMat);
-    this.sky.position.y = LAYERS.sky.y;
+    // 하늘 — 닫힌 구(돔). 위로 73°·아래로 73°까지 기울여도 천정·천저가 비지 않는다.
+    //  색은 paintSky() 가 천정→지평선 그라데이션으로 칠한다(재질 색은 흰색 — 곱해도 그대로).
+    this.skyMat = new THREE.MeshBasicMaterial({ color: 0xffffff, fog: false, depthWrite: false, side: THREE.BackSide });
+    this.sky = new THREE.Mesh(
+      new THREE.SphereGeometry(SKY_R, this.software ? 24 : 40, this.software ? 16 : 24),
+      this.skyMat,
+    );
     this.sky.renderOrder = 0;
     this.root.add(this.sky);
 
@@ -823,8 +872,10 @@ export class Diorama {
     this.root.add(this.silNear);
 
     // 바닥 — 발밑에서 원경까지 깔리는 받침. (조명 계산을 아끼려 기본 재질)
-    this.floorMat = new THREE.MeshBasicMaterial({ color: 0x090a0d, fog: true });
-    this.floor = new THREE.Mesh(new THREE.CircleGeometry(LAYERS.floor.r, 48), this.floorMat);
+    const floorTex = new THREE.CanvasTexture(floorCanvas());
+    floorTex.colorSpace = THREE.SRGBColorSpace;
+    this.floorMat = new THREE.MeshBasicMaterial({ map: floorTex, fog: true });
+    this.floor = new THREE.Mesh(new THREE.CircleGeometry(LAYERS.floor.r, 64), this.floorMat);
     this.floor.rotation.x = -Math.PI / 2;
     this.floor.position.set(0, LAYERS.floor.y, 0);
     this.root.add(this.floor);
@@ -850,9 +901,78 @@ export class Diorama {
     this.torchGlow.scale.setScalar(34);
     this.root.add(this.torchGlow);
 
+    // 바닥에 번지는 등불 빛 — 크게 내려다볼 때 바닥이 '빈 판'으로 보이지 않게.
+    this.floorGlowMat = new THREE.MeshBasicMaterial({
+      map: this.glowTex, color: 0xffb066, transparent: true, depthWrite: false,
+      blending: THREE.AdditiveBlending, opacity: 0.14, fog: true,
+    });
+    this.floorGlow = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), this.floorGlowMat);
+    this.floorGlow.rotation.x = -Math.PI / 2;
+    this.floorGlow.position.set(0, LAYERS.floor.y + 0.6, -46);
+    this.floorGlow.scale.set(380, 380, 1);
+    this.floorGlow.renderOrder = 5;
+    this.root.add(this.floorGlow);
+
     this.particles = null;
+    this.buildStars();
     this.buildParticles();
     this.layout();
+  }
+
+  /* --- 별 — 위로 크게 올려다볼 때 하늘 돔이 빈 판이 되지 않게 --- */
+  buildStars() {
+    const n = this.software ? 150 : 300;
+    const geo = new THREE.BufferGeometry();
+    const pos = new Float32Array(n * 3);
+    const size = new Float32Array(n);
+    const rnd = seeded(20261208);
+    for (let i = 0; i < n; i++) {
+      // 천정(θ=0)에서 지평선 바로 위(θ≈80°)까지, 방위는 고르게.
+      const th = Math.acos(1 - rnd() * 0.82);
+      const ph = rnd() * Math.PI * 2;
+      const r = SKY_R - 44;
+      pos[i * 3] = r * Math.sin(th) * Math.cos(ph);
+      pos[i * 3 + 1] = r * Math.cos(th);
+      pos[i * 3 + 2] = r * Math.sin(th) * Math.sin(ph);
+      // 드물게 큰 별, 대부분은 티끌만 한 별.
+      size[i] = 2.2 + Math.pow(rnd(), 3) * 6.2;
+    }
+    geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    geo.setAttribute('aSize', new THREE.BufferAttribute(size, 1));
+    // 기존 파티클과 같은 방식(gl_PointSize 를 거리로 나누기) — 470 거리에서도 화면에 몇 px 로 맺힌다.
+    this.starMat = new THREE.ShaderMaterial({
+      uniforms: {
+        uOpacity: { value: 0.95 * (STAR_MUL[this.phase] ?? 0.6) },
+        uColor: { value: new THREE.Color(0xdfe8ff) },
+        uMap: { value: new THREE.CanvasTexture(starCanvas()) },
+      },
+      vertexShader: `
+        attribute float aSize;
+        varying float vTw;
+        void main() {
+          vec4 mv = modelViewMatrix * vec4(position, 1.0);
+          gl_Position = projectionMatrix * mv;
+          gl_PointSize = aSize * (620.0 / max(1.0, -mv.z));
+          vTw = 1.0;
+        }`,
+      fragmentShader: `
+        uniform vec3 uColor;
+        uniform float uOpacity;
+        uniform sampler2D uMap;
+        varying float vTw;
+        void main() {
+          float a = texture2D(uMap, gl_PointCoord).a;
+          gl_FragColor = vec4(uColor, a * uOpacity * vTw);
+        }`,
+      transparent: true,
+      depthWrite: false,
+      depthTest: true,
+      blending: THREE.AdditiveBlending,
+    });
+    this.stars = new THREE.Points(geo, this.starMat);
+    this.stars.frustumCulled = false;
+    this.stars.renderOrder = 0;
+    this.root.add(this.stars);
   }
 
   /* --- 파티클 --- */
@@ -1184,6 +1304,8 @@ export class Diorama {
     this.glow.scale.setScalar(clamp(m.keyDistance * 0.7, 24, 70));
     this.silFarMat.emissive = m.rim.clone().multiplyScalar(0.05);
     this.silNearMat.emissive = m.rim.clone().multiplyScalar(0.03);
+    this.floorGlowMat?.color.copy(m.glow);
+    if (this.starMat) this.starMat.uniforms.uOpacity.value = 0.95 * (STAR_MUL[this.phase] ?? 0.6);
     if (this.pMat) this.pMat.uniforms.uTime.value = Math.min(600, this.time);
     this.renderOnce();
   }
@@ -1325,6 +1447,7 @@ export class Diorama {
     // 조사 중에는 카메라 앞을 가로막는 바닥·근경 판을 걷어 낸다.
     const probing = !!this.probe;
     if (this.floor) this.floor.visible = !probing;
+    if (this.floorGlow) this.floorGlow.visible = !probing;
     if (this.silNear) this.silNear.visible = !probing;
     if (this.mid) this.mid.visible = !probing;
     const k = 1 - Math.exp(-(dt || 0.016) * 4.2);
