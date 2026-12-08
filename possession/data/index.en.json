@@ -2,10 +2,41 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-07T23:57:07.811Z",
-  "count": 12,
-  "latest": "2026-12-08",
+  "updated_at": "2026-12-08T14:33:25.108Z",
+  "count": 13,
+  "latest": "2026-12-09",
   "games": [
+    {
+      "date": "2026-12-09",
+      "game_id": "2026-12-09",
+      "era_title": "1997: The Youngest Clerk at a Yeouido Brokerage",
+      "era_hook": "Three funds were sold under my name. I never signed them.",
+      "era_intro": "December 9, 1997, Yeouido. The exchange rate got a new number every morning. Yesterday it was 1,340 won; today, 1,410. For three days the same four syllables have sat on the front page. Bailout.\n\nI am the contract-hire errand boy at the Yeouido branch of Hanseong Securities. My work is photocopies, coffee, filing slips, and smiling at customers. Six days left before the review that decides whether I become regular staff.\n\nYesterday, after the close, three fund subscriptions went out under my name. In the solicitor box there is my signature. One of the three belongs to Mrs. Han Bok-sun, seventy-nine, and to thirty-seven million won she got when her son died. Last month she came to my counter and smiled.\n\nI have no memory of signing. No memory at all — and the handwriting is mine.\n\nBy the end of today, this name will have to belong to somebody.",
+      "visual_era": "contemporary",
+      "keywords": [
+        "1997 Yeouido",
+        "brokerage clerk",
+        "IMF winter",
+        "era possession",
+        "story game"
+      ],
+      "page_title": "1997: The Youngest Clerk at a Yeouido Brokerage",
+      "meta_description": "December 1997, the won falling every morning. You are the youngest clerk at a Yeouido brokerage, and three funds were sold under your name. Fifteen scenes, forty people's money.",
+      "trending_keywords_used": [
+        "환율 폭등",
+        "부도",
+        "구조조정"
+      ],
+      "ending_titles": {
+        "legendary": "Forty Cancelled Slips",
+        "normal": "The One Who Stayed",
+        "bad": "The Price of a Signature"
+      },
+      "secret_title": "Blank Signature",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-09.en.json"
+    },
     {
       "date": "2026-12-08",
       "game_id": "2026-12-08",

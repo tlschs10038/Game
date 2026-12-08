@@ -310,9 +310,9 @@
       <!-- 무대: 배경 → 빛 → 파티클 → 실루엣 → 전경 -->
       <div class="stage__scene" id="stage-scene">
         <div class="stage__layer stage__layer--bg"><div class="stage__drift"><img id="scene-img" alt="" width="1200" height="675" decoding="async"></div></div>
-        <!-- 2.5D cinematic stage — plate / haze / silhouettes / light (built by stage25d.js) -->
+        <!-- 2.5D 시네마틱 무대 — 판·안개·실루엣·빛 레이어 (stage25d.js 가 채운다) -->
         <div id="stage-3d" class="stage__3d" aria-hidden="true"></div>
-        <button class="recenter" id="stage-recenter" type="button" aria-label="Back to front view">
+        <button class="recenter" id="stage-recenter" type="button" aria-label="정면으로 복귀">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12a8 8 0 1 1 2.4 5.7"/><path d="M4 7v5h5"/></svg>
           <span>Front</span>
         </button>
@@ -326,7 +326,6 @@
         <figcaption id="scene-cap"></figcaption>
         <p class="look-hint look-hint--stage" id="stage-look" hidden><span aria-hidden="true">↔</span> <span data-look-text>Drag to look around</span></p>
 
-        <!-- 3D 이동 · 줌 (3D 무대일 때만 보인다) -->
         <!-- 손전등 탐색 (어두운 장면) -->
         <div class="scan" id="scan" hidden>
           <div class="scan__dark" id="scan-dark" aria-hidden="true"></div>

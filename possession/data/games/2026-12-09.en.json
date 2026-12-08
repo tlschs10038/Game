@@ -1,0 +1,1104 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-09",
+    "date": "2026-12-09",
+    "generated_at": "2026-12-08T23:32:10+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1997: The Youngest Clerk at a Yeouido Brokerage",
+    "meta_description": "December 1997, the won falling every morning. You are the youngest clerk at a Yeouido brokerage, and three funds were sold under your name. Fifteen scenes, forty people's money.",
+    "keywords": [
+      "1997 Yeouido",
+      "brokerage clerk",
+      "IMF winter",
+      "era possession",
+      "story game"
+    ],
+    "og_title": "1997: The Youngest Clerk at a Yeouido Brokerage",
+    "og_description": "Three funds sold under my name. The signature is mine. I have no memory of signing.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-09"
+  },
+  "sns_promo_post": {
+    "text": "Three funds sold under my name. The signature is mine. I never signed. Yeouido, 1997. #AnUnlivedToday #Yeouido #1997",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Yeouido",
+      "#1997"
+    ]
+  },
+  "game_data": {
+    "era_title": "1997: The Youngest Clerk at a Yeouido Brokerage",
+    "era_hook": "Three funds were sold under my name. I never signed them.",
+    "era_intro": "December 9, 1997, Yeouido. The exchange rate got a new number every morning. Yesterday it was 1,340 won; today, 1,410. For three days the same four syllables have sat on the front page. Bailout.\n\nI am the contract-hire errand boy at the Yeouido branch of Hanseong Securities. My work is photocopies, coffee, filing slips, and smiling at customers. Six days left before the review that decides whether I become regular staff.\n\nYesterday, after the close, three fund subscriptions went out under my name. In the solicitor box there is my signature. One of the three belongs to Mrs. Han Bok-sun, seventy-nine, and to thirty-seven million won she got when her son died. Last month she came to my counter and smiled.\n\nI have no memory of signing. No memory at all — and the handwriting is mine.\n\nBy the end of today, this name will have to belong to somebody.",
+    "era_visual_style": "late-1990s Seoul securities office at night, fluorescent strips and rain-dark windows, paper slips and cigarette smoke, muted teal and amber, film grain, cinematic diorama",
+    "visual_era": "contemporary",
+    "trending_keywords_used": [
+      "환율 폭등",
+      "부도",
+      "구조조정"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 35,
+      "luck": 48,
+      "reputation": 42
+    },
+    "game_over_reason": "December in Yeouido erased me and gave my chair to the next man.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": false,
+        "scene": "Dawn · A studio room in Yeouido",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "room",
+          "night",
+          "paper"
+        ],
+        "visual_prompt": "tiny Seoul studio room before dawn, three paper slips spread on a blanket, cold blue window light, city towers far away, muted palette, flat vector illustration, limited palette, subtle grain",
+        "situation": "Five forty in the morning. Out the one window, five or six lights still burned in the Yeouido towers. I spread three slip copies on the blanket. Thirty-seven million won. Two million. Five million.\n\nEvery one of them carries my name in the solicitor box, and my signature beneath it. The way the ballpoint bit the paper, the small rightward lean at the end of each stroke — it is how I sign. I left the branch at 6:10 last night. Kim the section chief said no one stayed after that.\n\nI turned a slip over. In the corner of the back, in pencil, very small: 407. My employee number. Whoever made this paper made it point at me.\n\nAnd then something I had forgotten for months came back. My first day, Kim had me practice on blank forms. “Signature big, date clear.” I wrote my name on an empty form about twenty-four times. Where that sheet went after the practice, I cannot remember.\n\nOne of the three belongs to Mrs. Han Bok-sun, seventy-nine. Last month she stood at my counter and smiled and said she would put her dead son's money where the interest would grow. Outside it is still dark. The first train went by.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Go to the branch right now",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 1
+            },
+            "flag": "went-early",
+            "outcome_text": "Six twenty. I ran up the subway stairs. The branch glass was still locked, but one fluorescent tube was on inside. Something moved behind the counter.\n\nI did not knock. I put my hand on the glass and looked in. A stack of paper sat on the copier. It had not been there when I left last night. No dust on it yet."
+          },
+          {
+            "id": "1B",
+            "label": "Call the section chief first",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 2
+            },
+            "flag": "called-chief",
+            "outcome_text": "I fed coins into the booth phone. Four rings, and he picked up. His voice was already awake and already tired.\n\n“Chief. Slips went out under my name.”\n\nA long silence. “I know. Come in this morning.”\n\n“I never signed them.”\n\nHe took one breath in. “All right. This morning.” Something else almost came out before he hung up. I stood with the receiver in my hand until the glass of the booth fogged."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "8 a.m. · Branch counter",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "desk",
+          "paper"
+        ],
+        "visual_prompt": "empty securities branch counter before opening, one desk lamp on, stacks of paper slips in pigeonholes, dark wood and steel, muted amber, flat vector illustration, limited palette, subtle grain",
+        "situation": "Kim the section chief was already there. Only his desk lamp was on. He took my three slip copies and looked at them for a long time. Then, without asking anything, he said:\n\n“You sold them.”\n\n“Did I.”\n\n“You sat the close last night. It went up under your employee number. Forty thousand won of commission went into your account too.”\n\n“I am not a registered solicitor.”\n\nHe smiled. He smiled and sorted the slips. “Contract staff get a number on the paperwork. A name is all it takes to sell. That is what a brokerage is.”\n\n“Even knowing it is going under?”\n\nHis hands stopped. Very briefly. Then moved again. “Get through this week. Next week head office sends the rescue package for Daeyang Trading. Then we all smile together.”\n\nHe put the three slips at the bottom of the stack. Where I could see them.\n\nHe picked up his coffee cup. It was empty. He still raised it to his mouth and made the motion of a sip. When he set it down, his hand was a moment slow.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort yesterday's slips into the right pigeonhole.",
+          "hint": "Read the name and the amount. If the solicitor box is empty, it goes to hold.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "me",
+                "label": "My name",
+                "icon": "🗂"
+              },
+              {
+                "id": "kim",
+                "label": "Section chief",
+                "icon": "🗂"
+              },
+              {
+                "id": "hold",
+                "label": "Hold",
+                "icon": "📎"
+              }
+            ],
+            "cards": [
+              {
+                "id": "s1",
+                "label": "Han Bok-sun",
+                "note": "37,000,000 · signed",
+                "bin": "me"
+              },
+              {
+                "id": "s2",
+                "label": "Lee Young-su",
+                "note": "2,000,000 · signed",
+                "bin": "me"
+              },
+              {
+                "id": "s3",
+                "label": "Yeouido arcade",
+                "note": "5,000,000 · signed",
+                "bin": "me"
+              },
+              {
+                "id": "s4",
+                "label": "Mr. Park",
+                "note": "15,000,000 · signed",
+                "bin": "kim"
+              },
+              {
+                "id": "s5",
+                "label": "Kim (chief)",
+                "note": "8,000,000 · faint",
+                "bin": "kim"
+              },
+              {
+                "id": "s6",
+                "label": "No name",
+                "note": "solicitor box blank",
+                "bin": "hold"
+              }
+            ]
+          },
+          "win": {
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-slips",
+            "text": "Six slips went into their slots. Three under my name, two under his, one to hold. The one in hold has an empty solicitor box and yesterday's date."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2,
+              "reputation": -1
+            },
+            "text": "One slip went into the wrong slot. Kim reached over and fixed it. “That one is mine.” His voice was sharper than it had been all morning."
+          }
+        },
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Take the forty thousand and let it go",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 5,
+              "luck": -3,
+              "reputation": -3
+            },
+            "flag": "took-fee",
+            "outcome_text": "The passbook showed forty thousand won, deposited last evening. With it I bought two rolls of kimbap and a pack of cigarettes. The rest I put in an envelope in my desk drawer.\n\nOn the envelope I wrote, in pencil: Later. I did not write what later meant."
+          },
+          {
+            "id": "2B",
+            "label": "Copy the three slips and keep them",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "flag": "copied-slips",
+            "outcome_text": "The copier glass was cold. Three sheets, front and back. It grabbed the third and chewed it. I pulled the torn sheet out by hand and fed it again.\n\nThe copies went into my inside pocket. On the way back past the counter, Kim was watching me. I do not know from when. He put a cigarette in his mouth and walked the other way."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "10 a.m. · Records room",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "paper",
+          "desk"
+        ],
+        "visual_prompt": "hot photocopier room, stacked filings, a receipt with thick correction fluid over a company name, hand scraping it, harsh fluorescent light, muted palette, flat vector illustration, subtle grain",
+        "situation": "The records room was hot from the copier. One window, half blocked by cartons of files. At the bottom of the inbox sat a printout from head office. Daeyang Trading. Note due December 8. Not paid. Final default.\n\nOn top of it, a separate sheet with a receipt stamp. Received yesterday at 9:47 a.m. Except the company name had been painted over with correction fluid, thick enough to crack.\n\nI scraped it with a fingernail. White flakes packed under the nail. Some of the fluid was still soft. It came off on my fingertip. A sheet received yesterday would have dried by now. Which meant somebody had painted it on this morning, in a hurry.\n\nFootsteps went past in the corridor. The records room door opened and closed. Nobody came in. It was the draft.\n\nI put my nail to the fluid again.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the correction fluid away and read what is under it.",
+          "hint": "Rub the covered part with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "Dec 8 · Daeyang Trading final default · 41% of fund",
+            "cover": "ink"
+          },
+          "win": {
+            "stat_change": {
+              "luck": 2,
+              "reputation": 2
+            },
+            "flag": "saw-default",
+            "text": "The fluid slid away and numbers came up. Forty-one percent. Nearly half of this fund was already dead paper. December 8. Yesterday."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "The sheet dampened and the letters smeared. I caught the readable fragments in my palm and left the room. December 8. That much I had."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Call head office research",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "called-research",
+            "outcome_text": "I dialed the extension. Eight rings, then a woman. “Research support.”\n\n“This is the Yeouido branch. About the Daeyang Trading paper…”\n\nThe line went quiet. “I am not able to answer that. I will pass it to the team leader.”\n\nShe hung up. Three minutes later the fax spat out one page. It was blank. A blank page taking three minutes to arrive was the answer."
+          },
+          {
+            "id": "3B",
+            "label": "Say nothing, keep a copy",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": -1
+            },
+            "flag": "kept-note",
+            "outcome_text": "The copier tray jammed. I pulled the crumpled sheet out and slid it into my folder. The folder went into the outer pocket of my bag, where a hand could reach it without looking.\n\nAll day I touched that pocket. The paper was thin enough that every time, I felt I was carrying something."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": true,
+        "scene": "Midday · Branch meeting",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "crowd",
+          "day"
+        ],
+        "visual_prompt": "twelve employees standing around a narrow meeting table, exchange rate printout in the middle, morning light, stiff shoulders, muted grey and amber, flat vector illustration, limited palette, subtle grain",
+        "situation": "The pre-lunch briefing. Twelve of us stood around the meeting table. Manager Bae laid the exchange-rate printout in the middle. 1,410. Forty won up from yesterday.\n\n“Head office directive. Four billion won of Fund Two by year end. No deposits. Funds only.”\n\n“Four billion? Now?” somebody said.\n\n“Now is when it is cheap. The won falls, exporters rise. This is not a crisis, it is a chance.” He looked at me. “Kid. Three went out under your name. Good work. I will put a line in your review.”\n\nUnder the table, someone touched my knee. Kim. He was not looking at me. He was looking at the toe of his shoe. The toe was worn through.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Raise your hand for the four billion",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -2
+            },
+            "flag": "pledged",
+            "outcome_text": "I raised my hand and the manager nodded. The meeting broke and people filed out. Someone tapped my shoulder. “Kid, good. Who raises a hand these days.”\n\nI never worked out whether it was praise. In the afternoon three customer calls came to my desk. All three numbers had been passed on by the manager."
+          },
+          {
+            "id": "4B",
+            "label": "Ask, in the meeting, what is inside the fund",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "asked-aloud",
+            "outcome_text": "“What is Fund Two holding?”\n\nThe room went quiet. The manager looked at me. “Bonds.”\n\n“Whose bonds.”\n\n“…Several companies.”\n\n“Daeyang Trading?”\n\nHe folded the printout. The paper made a very loud sound. “Kid. That is enough for today.” People left without looking at me. Only Kim stayed, looking out the window for a long time."
+          },
+          {
+            "id": "4C",
+            "label": "Slip the default notice into the meeting packet",
+            "tags": [
+              "과감",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "showed-notice",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            },
+            "outcome_text": "Handing out the packets, my hand put one extra sheet in the last bundle. The manager opened it. The correction fluid was still white on it.\n\nHe looked at it a long time. Then folded it in half without a word and put it in his pocket. “Meeting closed.”\n\nEveryone left. He never looked at me. The sweat on my back went cold."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "2 p.m. · At the counter",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "desk",
+          "crowd"
+        ],
+        "visual_prompt": "old woman in a navy padded jacket at a bank counter, plastic bag with a bankbook, pre-filled form on the counter, warm and worn details, muted amber, flat vector illustration, limited palette, subtle grain",
+        "situation": "Mrs. Han Bok-sun stood at the counter. Navy padded jacket, rubber shoes, a market plastic bag in her hand. Inside the bag, a passbook and a seal.\n\n“Kid. How much interest does this get?”\n\nKim pushed a form across from behind me. In the amount box, thirty-seven million won was already written. Putting a pre-filled form in front of a customer was an old habit at this branch.\n\n“Ma'am, this is not a deposit. The principal can shrink.”\n\n“Shrink? The chief said it cannot.” She smiled. She was missing teeth. “My son died on a building site and this is what came back. In a bank I keep spending it. Somewhere with interest, I cannot touch it. That is good for me.”\n\nKim was watching my back. His eyes were saying it: if you fall apart here, twelve of us fall apart together.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Warn her and fold the form away",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "warned-grandma",
+            "outcome_text": "I folded the form in half and put it back in her bag. “This is not right for you. Just take a deposit. Less interest, but it is safer.”\n\nShe looked at me for a while. “You are new here.”\n\n“Yes.”\n\n“That is why you say it. Sorry.” She shuffled out in her rubber shoes.\n\nThe door shut and Kim said nothing. He tidied his papers into the drawer. The drawer made a very loud sound going in."
+          },
+          {
+            "id": "5B",
+            "label": "Take the form and process it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 6,
+              "luck": -3,
+              "reputation": -4
+            },
+            "flag": "sold-grandma",
+            "outcome_text": "Her hand shook as she pressed the seal. I held the paper steady for her. “Here, ma'am.”\n\nShe smiled. “Now my son's money is working.”\n\nI entered the slip and then went and washed my hands. Twice, with soap. A blue ballpoint mark stayed on the back of my hand. I did not rub it off. It felt like rubbing would make it disappear."
+          },
+          {
+            "id": "5C",
+            "label": "Show her the default notice",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -5,
+              "luck": 4,
+              "reputation": 6
+            },
+            "flag": "showed-grandma",
+            "requires": {
+              "min_stats": {
+                "reputation": 48
+              }
+            },
+            "outcome_text": "I took the sheet out of my bag and opened it on the counter. The correction fluid. Under it: December 8, final default, forty-one percent.\n\nShe bent over it. She probably could not read all of it. She read the number. “Forty-one?”\n\n“This fund has already lost forty-one percent, ma'am.”\n\nBehind me Kim pushed his chair. It made a noise. She folded the sheet and pressed it back into my hand. “You should not show an old woman a thing like that.” Then, very quietly: “Thank you.”"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "8 p.m. · The section chief's desk",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "night",
+          "desk"
+        ],
+        "visual_prompt": "empty branch office at night, one desk drawer locked, ring of keys by an ashtray, copy machine glow down the hall, long shadows, muted teal and amber, flat vector illustration, limited palette, subtle grain",
+        "situation": "Overtime. Kim went out to smoke. The only lights left were mine and the corridor's. Every so often the copier turned by itself. Somebody had been standing at it and walked away.\n\nHis desk has two drawers. The top one is not locked. Only the bottom is. The keys are by the ashtray — twelve of them, all alike except one that is black and glossy with handling.\n\nThere were four cigarette butts in the ashtray. Four. Kim smokes two an hour. He had two hours left before he came back.\n\nI lifted the ring. The steel rang faintly. Open the drawer and I do not sleep tonight. Leave it and I do not sleep either. Same as last night.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Find the right key and open the drawer.",
+          "hint": "Fit the key, then turn the handle slowly.",
+          "data": {
+            "cue": "One of twelve. The one with the dark thumb-worn shine."
+          },
+          "win": {
+            "stat_change": {
+              "luck": 3,
+              "reputation": 1
+            },
+            "flag": "got-sheet",
+            "text": "The drawer opened. On top, a single A4 sheet. My signature, twenty-four times. Every date line empty. The edges have gone yellow where hands have held it. Somebody has handled this paper many times."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "The key turned without catching. Footsteps at the end of the corridor. I shut the drawer and set the keys by the ashtray. My hand shook enough to drop them once."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take the signature sheet and walk out",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "flag": "took-sheet",
+            "outcome_text": "I folded the sheet in half and put it in my inside pocket. The fold pressed over my heart.\n\nOn my way out the night guard looked up. “Overtime?” “Yes.” “Everyone is doing overtime these days.” He went back to the television.\n\nI pushed through the glass door and only breathed again a block away."
+          },
+          {
+            "id": "6B",
+            "label": "Close the drawer and leave it unseen",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I closed the drawer and put the keys back. I even lined the ashtray up the way it had been.\n\nAt home the sheet stayed in front of my eyes. My signature, twenty-four times. A name pressed on paper with no date on it.\n\nThe next morning there was a folded A4 sheet inside my desk drawer. I did not open it. The smell of the paper told me. It was that sheet."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "9 p.m. · The roof",
+        "visual_group": "rest",
+        "visual_tags": [
+          "contemporary",
+          "night",
+          "city",
+          "quiet"
+        ],
+        "visual_prompt": "rooftop at night above Yeouido, two figures and cigarette smoke, city lights below, cold wind, muted teal, flat vector illustration, limited palette, subtle grain",
+        "situation": "Kim was on the roof with a cigarette. The wind moved the lights of Yeouido around. He spoke without looking at me.\n\n“You opened the drawer.”\n\n“…”\n\n“Then you saw it. Twenty-four times.” He put the cigarette out under his shoe. “Your first day, you practiced your signature on a sheet and threw it away. I picked it out of the bin. Back then it was just paper.”\n\n“And now?”\n\n“Now.” He chose his words. The wind took a hard run at us while he did. “Now it is not paper.”\n\nHe said he retires in March. Twenty-two years at this branch. He did not mention his wife. He took out a second cigarette and his hand was not quite steady. He did not light it. He just held it in his mouth.\n\nThe roof door opened and closed a little in the wind. He did not look at it. Neither did I.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Let him tell you the whole of it",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "heard-chief",
+            "outcome_text": "He said he retires in March and his pension is tied to this year's numbers. Twenty-two years holding this branch together, and if the last year falls short, the pension is halved.\n\n“My wife is in the hospital.” That came out once, very small.\n\nHe put the cigarette out. “I should not be telling you this.”\n\nI said nothing. I put my hand on the railing instead. The railing was cold."
+          },
+          {
+            "id": "7B",
+            "label": "Hand back the sheet and name your terms",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 1,
+              "reputation": 0
+            },
+            "flag": "bargained",
+            "outcome_text": "I took the sheet out and held it up in front of him. “This is my signature. It means I was here.”\n\n“So.”\n\n“Let me cancel the three sold under my name. Then this paper never existed.”\n\nHe took the sheet, folded it, then opened it again and handed it back. “Cancellation is not mine to give.” He walked toward the stairs. “Go and see the manager.”"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "saw-default",
+            "label": "Under the correction fluid",
+            "line": "The notice received yesterday. Under the fluid: December 8, final default, forty-one percent.",
+            "choice": {
+              "id": "7E",
+              "label": "Put the default notice in front of him",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 0,
+                "luck": 3,
+                "reputation": 4
+              },
+              "outcome_text": "He looked at it. For a long time. The cigarette dropped out of his mouth and bounced once on the roof concrete.\n\n“Head office got this yesterday.” His voice cracked. “Yesterday. And this morning they told me four billion. To me.”\n\nHe covered his face with his hand. Only breathing came out between his fingers."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "11 p.m. · Redevelopment alley",
+        "visual_group": "rest",
+        "visual_tags": [
+          "contemporary",
+          "room",
+          "night",
+          "quiet"
+        ],
+        "visual_prompt": "single-room home in a redevelopment alley, old woman and young clerk knee to knee at a low table, photograph of a young man in a hard hat on the wall, warm bulb, muted amber, flat vector illustration, limited palette, subtle grain",
+        "situation": "Her place is twenty minutes on foot from Yeouido. A redevelopment alley, four flights of stairs. Two pairs of rubber shoes lined up outside the door. One room. One photograph on the wall: a man of about twenty-six, holding a hard hat, grinning.\n\n“My son. Nine years ago, on a site.” She put her passbook on the low table. “This money should not be with me. It is what my son's life came to, and I spend it on rice and medicine.”\n\n“Still, if you leave it with us…”\n\n“If I leave it, I cannot touch it. That is good.” She smiled. “If interest grows, it is as if my son left more.”\n\nThe boiler kicked on. The room was so small my knee touched the table. On the table, a matchbox and a nail clipper sat side by side.\n\nA demolition notice was taped to the wall on the stair landing. The date had been scratched off. Not one other window in the alley had a light on.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Leave the forms and go",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": 0
+            },
+            "outcome_text": "I left the subscription forms on the table. “I will come back in the morning.”\n\nShe followed me to the door. “Kid. Do you eat properly?” “I do.” “Liar.” She laughed.\n\nGoing down, the door behind me stayed open. The light reached the landing. I did not lift my head until two floors down."
+          },
+          {
+            "id": "8B",
+            "label": "Stay and hear her son's story to the end",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "heard-son",
+            "outcome_text": "She said her son tied rebar. It was a rainy day and the scaffold board was slick. A man came from the company with an envelope and left. The name written on the envelope was not her son's name.\n\n“But money is money. That is why I am still here.” She pressed the passbook with both hands. The backs of her hands were mottled.\n\nI sat in that room for an hour. When I left she put four tangerines in a plastic bag for me. They were probably not bought for me."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Next morning · Head office",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "paper",
+          "day"
+        ],
+        "visual_prompt": "fax machine spitting out a research report, two young clerks beside it, open-plan research floor, cold daylight, muted grey, flat vector illustration, limited palette, subtle grain",
+        "situation": "The research report came down the fax. Six pages. The title: “Daeyang Trading — Not a Liquidity Crisis.” Recommendation: buy. Issued by research support.\n\nJung was standing by the fax. Her contract ends this month. “Head office sold its whole Daeyang stake in November. The report stayed a buy.”\n\n“How do you know that.”\n\n“It is in a table I built. Numbers do not lie.” She glanced down the corridor. “Kid, if this report goes up on our branch wall, four billion leaves by next week. Then neither of us is needed. That is how a company cleans house.”\n\nThe meeting room door opened and Manager Bae came out. He had the regular-staff recommendation list in his hand. My name was on the second line. The signature box was still empty.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Sign the recommendation list",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -3,
+              "reputation": -2
+            },
+            "flag": "on-list",
+            "outcome_text": "The signature took three characters. He folded the list into his file. “Notice goes out next week.”\n\nWhen he left, Jung was still by the fax. She said nothing. When I pulled the sheet from the machine she walked the other way. Her steps were a little quick.\n\nThat evening there was a floppy disk in my desk drawer. Nobody had written who put it there."
+          },
+          {
+            "id": "9B",
+            "label": "Refuse the list and say why",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -4,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "refused-list",
+            "outcome_text": "“Do not put my name on that list.”\n\nHe stopped. “Why.”\n\n“Three sales went out under my name and I did not make them. If I get made regular by burying that, I will bury the next one too.”\n\nHe looked at me for a long time. “You will not last here.”\n\n“I know.”\n\nHe folded the list in half. The paper made a sound. He did not put it in the file. He put it in his inside jacket pocket and went into the meeting room."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Afternoon · Basement computer room",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "computer",
+          "night"
+        ],
+        "visual_prompt": "basement computer room in 1997, one beige terminal glowing, green text on a dark screen, cables and paper, flickering fluorescent tube, muted teal, flat vector illustration, limited palette, subtle grain",
+        "situation": "The computer room is in the branch basement. One of two fluorescent tubes was on, and one of three terminals. The head office system opens only on my employee number. 407. The number I saw on the back of a slip dated December 8.\n\nThe screen came up. Green letters rose out of the dark, a few seconds behind the keystrokes. Fund Two subscriptions. December 8, three records. Approval times along the side. 18:42. 18:43. 18:44.\n\nI left the branch at 18:10 on December 8. The subway gate logged me at 18:26. The approvals came after that. These sales were made while I was not here.\n\nThe tube flickered once. The cursor blinked. Records are not deleted. People delete them.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Enter your employee number and open the slip record.",
+          "hint": "Three digits, penciled on the back of the December 8 slip. (Keyboard: ↑↓)",
+          "data": {
+            "answer": "407",
+            "clue": "The corner of the slip's back, in pencil."
+          },
+          "win": {
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "saw-log",
+            "text": "The screen opened. Approval 18:42. My gate log 18:26. Three lines saying I did not sell them. I copied the numbers into my notebook."
+          },
+          "lose": {
+            "stat_change": {
+              "luck": -2
+            },
+            "text": "Three wrong tries and the terminal locked. ‘Identity verification failed.’ I switched it off. The record stayed, but I was no longer a person who had seen it."
+          }
+        },
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Photograph the screen",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "shot-log",
+            "outcome_text": "I brought the office camera down. Flash off, held right up against the glass, two shots. Twenty-four exposures on the film. The counter window said 7 left.\n\nFootsteps in the corridor. I put the camera in my bag and turned the chair. It was the night guard. “What are you doing down here?” “Checking slips.” “Turn the light off when you go.”"
+          },
+          {
+            "id": "10B",
+            "label": "Delete the system record",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": -3
+            },
+            "flag": "erased-log",
+            "outcome_text": "I pressed delete. A confirmation box came up. I pressed again. The screen emptied.\n\nOnly afterward did I understand. What I had deleted was the record that helped me.\n\nMy hand shook and I lost the mouse. It fell off the desk and rolled across the floor. I got down to pick it up and stayed down a long time."
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Night · Records room",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "night",
+          "paper"
+        ],
+        "visual_prompt": "records room at night, photocopier still warm, two young clerks and a floppy disk, filing cabinets, green standby lamp, muted teal, flat vector illustration, limited palette, subtle grain",
+        "situation": "The records room. The copier was still warm. Jung held out a floppy disk. On the label, in ballpoint: November.\n\n“Head office's sell orders. And copies of your original slips.”\n\n“Why me.”\n\n“I am out next month. You find out next week. Only the order is different.” She rested her hand on the copier. “Kid, if you take this, you are finished too. A registered solicitor gets investigated. Being contract does not save you.”\n\n“I know.”\n\n“Then why are you still standing here.”\n\nThe copier blinked its warm-up light. I took the disk. The plastic was lukewarm. Somebody had been holding it a moment ago.\n\nJung's fingertips were black with toner. She put that hand in her bag.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Gather the evidence and get ready to report it",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "prepared-report",
+            "outcome_text": "The default notice, the signature sheet, the slip copies, the photographs, the floppy. Five things into one envelope. I wrote the date on the outside and copied the envelope, and gave one copy to Jung.\n\n“If I disappear first, open this.”\n\nShe put it in her bag. “You are a strange one.” “I know.” “That was a compliment.”\n\nThe copier stopped its light and went green."
+          },
+          {
+            "id": "11B",
+            "label": "Put the floppy back in the drawer",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "I put the floppy in the drawer beside the copier. Closed it. Wiped the handle once. Jung watched and said nothing. She picked up her bag and went out.\n\nAt the door she turned. “Yes. That is better.” There was no anger in her voice. That was worse."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "took-sheet",
+            "label": "Twenty-four signatures",
+            "line": "Twenty-four of my signatures on a sheet with no dates. Three of them were copied onto yesterday's slips.",
+            "choice": {
+              "id": "11E",
+              "label": "Put the signature sheet in the evidence envelope",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 3
+              },
+              "outcome_text": "I took the sheet out and put it in the envelope. Then I weighed the envelope in my hand. One sheet of paper, and heavy.\n\nUntil today that name on the paper had been protecting me. From tomorrow it would be the thing that closed around me."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "December 12, morning · Branch yard",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "contemporary",
+          "crowd",
+          "day",
+          "street"
+        ],
+        "visual_prompt": "branch courtyard on a cold December morning, twelve employees standing in a loose line, a man from head office reading from a folder, bare trees, muted grey, flat vector illustration, limited palette, subtle grain",
+        "situation": "A man came down from head office. Twelve of us gathered in the branch yard. Every time the wind came, people pushed their hands deeper into their pockets. He read out the branch consolidation list. The Yeouido branch was on the last line.\n\n“One condition. Four billion won of Fund Two by December 15. Meet it and we open the survival review.”\n\n“And if we do not.” Somebody said it.\n\n“Then we all go.” The man closed his folder. “The company is struggling too. I know you are.”\n\nMr. Oh from the next desk looked at me. “Kid, they say three went out under your name. That is half of it already, isn't it.” He said it like a joke. His voice was wet. Kim was by the copier sorting slips. His hands were slower than yesterday. He did not lift his head.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Work the weekend for the target",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": 5,
+              "luck": -2,
+              "reputation": -3
+            },
+            "flag": "helped-sales",
+            "outcome_text": "We opened on Saturday. I made calls, built lists, sat customers down. In two days I wrote seven subscriptions. Six hundred million between them.\n\nThe manager called me by name and smiled for the first time. On Sunday night I did the arithmetic at home. Six hundred million is fifteen percent of four billion. Twenty-five more customers in three days.\n\nI erased the number and slept."
+          },
+          {
+            "id": "12B",
+            "label": "Write the exit forms for anyone who wants out",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -6,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "helped-exit",
+            "outcome_text": "From Monday morning I wrote redemptions. Ten minutes to write a form, an hour to talk somebody through it. Some people were angry. Some thanked me.\n\nOne man asked, “Then why are you still here?”\n\nI could not answer. Nine people redeemed in three days. The manager did not count them. He did not look at me."
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Night · Manager's office",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "night",
+          "desk"
+        ],
+        "visual_prompt": "branch manager office at night, a dollar passbook open on the desk, a hiring confirmation form, city lights going out beyond the window, harsh single lamp, muted teal and amber, flat vector illustration, limited palette, subtle grain",
+        "situation": "Manager Bae had a dollar passbook open on his desk. He did not close it when I came in. He put a finger on it. The stamp marks were packed tight — more than ten in a month.\n\n“Changed it in November. When the dollar was a thousand. Today it is 1,410.”\n\n“What is it for.”\n\n“It is not my money that bought it.” He smiled. “Redeem Fund Two, turn it into dollars, meet the four billion this week, and my share stays. The interest, the company pays.”\n\n“With customers' money.”\n\n“Customers do not know. Tell them to hold a year and it all comes back.” He pushed a sheet across. A confirmation of regular employment. My name printed on it. “One signature and it is done. And that paper from your first day — I will get it from Kim and make it disappear.”\n\nOutside, the Yeouido towers were going dark one by one. The passbook took the fluorescent light and shone white.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Record what he is saying",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "recorded",
+            "outcome_text": "Inside my bag, my hand found the recorder and pressed the button. It clicked. He did not hear it.\n\n“Manager. Say that again.”\n\n“Say what.”\n\n“That you bought dollars with customers' money.”\n\nHe looked at me. A long look. “Do not record this.”\n\nI did not take my hand out of the bag. The tape was running. In that room, one person knew it."
+          },
+          {
+            "id": "13B",
+            "label": "Say nothing and leave",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I pushed the sheet back and walked out. At the door I looked back. He still had the passbook open.\n\nHalf the corridor lights were off. I sat at my desk and looked at my hands for a while. They were holding nothing. That was, strangely, a comfort."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "December 15, evening · Branch meeting room",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "contemporary",
+          "crowd",
+          "office",
+          "night"
+        ],
+        "visual_prompt": "year-end client meeting in a securities branch, forty seated customers, an old woman in the front row, a manager at a microphone, young clerk standing with a folder, warm lamps and cold shadows, flat vector illustration, limited palette, subtle grain",
+        "situation": "The year-end client briefing. Forty chairs set out, forty people in them. Mrs. Han in the front row. Kim at the microphone, Manager Bae beside him.\n\nIn my bag there is an envelope. The default notice, the signature sheet, the slip copies, the photographs, the floppy. Five sheets of paper.\n\nIf I take them out, the forty people in this room can get their money back today. The branch closes tomorrow. Twelve salaries stop. I am investigated as the solicitor of record.\n\nKim turned a page. “What I want to tell you today…” His voice broke very slightly. He looked at me across forty heads. And nodded, very slightly. Not fear. A face that had held something in too long.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Stay seated",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 6,
+              "luck": -4,
+              "reputation": -5
+            },
+            "flag": "stayed-silent",
+            "outcome_text": "I sat with the bag strap across my knees. Kim spoke to the end. There was applause. Forty people clapped. I clapped twice myself.\n\nPeople filed out. Mrs. Han touched my shoulder on the way past. “Kid. You worked hard.”\n\nI could not answer. The bag was heavy. Five sheets of paper should not weigh that much. That was the day I learned they can."
+          },
+          {
+            "id": "14B",
+            "label": "Stand up and tell them the truth",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -6,
+              "luck": 4,
+              "reputation": 8
+            },
+            "flag": "spoke-up",
+            "outcome_text": "I stood. The chair made a noise on the floor. “Excuse me.” Forty faces turned.\n\n“Forty-one percent of Fund Two's assets defaulted yesterday. If you redeem now it is processed today. The forms are at the counter.”\n\nThe room went quiet. Quiet enough to hear the fluorescent hum. Nobody moved.\n\nThen the front row moved. Mrs. Han got up. Rubber soles on the floor. Two people followed her. Then three."
+          },
+          {
+            "id": "14C",
+            "label": "Hand out all five sheets and cancel the three sales under your name first",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -8,
+              "luck": 6,
+              "reputation": 9
+            },
+            "flag": "exposed-all",
+            "requires": {
+              "min_stats": {
+                "reputation": 54
+              },
+              "items_all": [
+                "ct-receipt"
+              ]
+            },
+            "outcome_text": "I opened the envelope, ran forty copies, and handed them out. Then I went to the counter and reversed the three records under my employee number. The system beeped three times.\n\n“Mrs. Han Bok-sun. Thirty-seven million won. Cancelled.”\n\nShe looked at me. It was not an angry face.\n\nManager Bae came down from the front. He walked into his office without a word. The door closing carried all the way to the meeting room."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "recorded",
+            "label": "The dollar passbook",
+            "line": "He does not know his own voice was recorded. The tape is still running.",
+            "choice": {
+              "id": "14E",
+              "label": "Hold the recorder up to the microphone",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I took the recorder out of my bag and set it beside the microphone. Pressed play. His voice came through the meeting-room speakers. “It is not my money that bought it. It is the customers'…”\n\nForty people turned to the front. Manager Bae stepped back once. His back met the wall behind the stage."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "December 31 · Yeouido",
+        "visual_group": "rest",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "night",
+          "window"
+        ],
+        "visual_prompt": "year-end Yeouido at dusk, shuttered securities branch with a notice taped to the glass, one man carrying a cardboard box, city towers going dark, muted teal and amber, flat vector illustration, limited palette, subtle grain",
+        "situation": "The end of the year. The Yeouido towers began switching off. A sheet of paper was taped to the branch glass. “Notice of transfer. From January 2, service at the nearby branch.”\n\nKim was emptying his locker. Twenty-two years went into one cardboard box. He set his nameplate on top, then took it off again.\n\n“Kid.” He stood holding the box. “You stay. Somebody has to finish the transfer files.”\n\n“And the regular position?”\n\n“The regular position.” He smiled. “The next man can have it.”\n\nHe went out. The copier spat one last sheet. The January 2 handover record. My name printed in the officer box. Under the name, one empty line. The signature line. A ballpoint lay on the desk beside it.\n\nI picked up the ballpoint and weighed it against my fingertips. Light. That is all a signature is: a name laid on paper this light.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Stop by Mrs. Han's before the last train",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "flag": "visited-grandma",
+            "outcome_text": "Four flights up. Two pairs of rubber shoes at the door. She opened it and smiled when she saw me.\n\n“I got the money back. You wrote the forms.”\n\n“I am glad.”\n\n“And your work?”\n\n“Still tidying up.”\n\nShe looked at me for a moment. “Eat before you go.” I ate. The soup was salty and I finished it. Going down, the light on the landing stayed with me."
+          },
+          {
+            "id": "15B",
+            "label": "Stay and finish the files",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "finished-ledger",
+            "outcome_text": "I wrote my name on the signature line and copied the handover record five times. Stood the files up, labelled them, locked the records room. Put the key in the envelope for head office.\n\nThen I turned the lights off. Four switches. Each one made the branch a little darker. Before the last one I looked toward the counter. Nobody there."
+          },
+          {
+            "id": "15C",
+            "label": "Write a resignation letter",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "resigned",
+            "outcome_text": "Instead of the handover record I wrote a resignation. In the reason box I put “personal circumstances.” The four words were funny to me.\n\nI left it outside the manager's door. Manager Bae had already been posted to another branch.\n\nI rode the elevator down and went through the gate at Yeouido Station. I had no card, so I bought a paper ticket. Paper tickets crumple the moment you hold them."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "blank-signature",
+      "title": "Blank Signature",
+      "hint": "Follow the paper with your name on it to the end. Show integrity twice and raise your reputation.",
+      "condition": {
+        "min_stats": {
+          "reputation": 70
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "Forty Cancelled Slips",
+        "description": "The branch closed in January. But thirty-seven of the forty people in that room filed redemptions. The company paid. I was investigated as the solicitor of record. “If you did not sell them, why did you sign?” “I practiced my signature on my first day.” That went into the file. The next spring, brokerages began requiring an identity signature on every solicitation. My name is nowhere in it.",
+        "condition": {
+          "min_stats": {
+            "reputation": 72,
+            "luck": 60
+          }
+        }
+      },
+      "normal": {
+        "title": "The One Who Stayed",
+        "description": "I stopped one woman's money. The other thirty-nine were gone by January. The branch shut in March and I moved to a nearby branch, still on contract. I did the same work. Filed slips, smiled at customers, sat the close. One day I saw a hand write an employee number on the back of a slip and stood in that spot for a long time.",
+        "condition": {
+          "min_stats": {
+            "reputation": 54
+          }
+        }
+      },
+      "bad": {
+        "title": "The Price of a Signature",
+        "description": "The fund stopped in January. A name was in the papers. It was not mine. It was Han Bok-sun. I became regular staff, and resigned in February. Since then, when a form asks for my signature, my hand stops first. It did this morning.",
+        "condition": {}
+      }
+    },
+    "hidden_ending": {
+      "title": "The Man Who Signed a Blank Sheet",
+      "description": "I handed the envelope to the regulator. I handed over the signature sheet too. My name, twenty-four times, no dates. The inspector held it up to the fluorescent light. “This is not a signature. It is a stamp. Anyone could press it.” The next year, solicitor signatures had to be written by the person, with the date. The clause stayed. My name was removed.",
+      "condition": {
+        "min_stats": {
+          "reputation": 76,
+          "luck": 64
+        },
+        "items_all": [
+          "ct-receipt"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    }
+  }
+}
