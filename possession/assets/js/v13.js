@@ -124,18 +124,20 @@ export function createExtras(api) {
       noteClue?.(found);
       const card = $('#clue-card');
       if (!card) return;
-      $('#clue-kicker').textContent = t('clue.kicker');
+      $('#clue-kicker').textContent = t(found.kind === 'look' ? 'clue.kickerLook' : 'clue.kicker');
       $('#clue-title').textContent = t(`clue.${id}.title`);
       $('#clue-line').textContent = t(`clue.${id}.line`);
       $('#clue-bonus').textContent = bits.length ? t('clue.bonus', { stats: bits.join(' · ') }) : '';
       $('#clue-close').textContent = t('clue.close');
       card.hidden = false;
       state.clueOpen = id;
+      document.querySelector('#screen-play')?.classList.add('is-inspecting');
       api.paintDestiny?.();
     },
     close() {
       const card = $('#clue-card');
       if (card) card.hidden = true;
+      document.querySelector('#screen-play')?.classList.remove('is-inspecting');
       state.clueOpen = null;
       state.stage?.releaseProbe();
     },

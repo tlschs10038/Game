@@ -3,39 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-06",
     "date": "2026-12-06",
-    "generated_at": "2026-12-06T11:25:37.834Z",
-    "generator": "manual",
-    "source": "fallback-1",
+    "generated_at": "2026-12-08T07:30:00+09:00",
+    "generator": "manual-rewrite-v11",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "조선 후기 보부상, 장시에서 열 번의 선택",
-    "meta_description": "등짐 하나로 장시를 떠도는 보부상이 되어 보세요. 통행세, 쌀값, 상권 독점 앞에서 열 번의 선택이 당신의 마지막 등짐을 결정합니다.",
+    "page_title": "조선 후기, 장시를 떠도는 보부상",
+    "meta_description": "장시에 도착해 등짐을 풀자 남의 문서가 나왔다. 피 묻은 인장 하나. 열두 장면, 무거운 등짐.",
     "keywords": [
-      "조선 후기",
-      "보부상",
+      "조선 보부상",
       "장시",
-      "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "통행세",
+      "바뀐 등짐",
+      "시대 빙의"
     ],
     "og_title": "조선 후기, 장시를 떠도는 보부상",
-    "og_description": "등짐 하나에 전 재산을 싣고 열 번의 장을 넘습니다. 당신의 선택은 이름으로 남을까요.",
+    "og_description": "등짐 하나에 전 재산을 싣고 장시에서 장시로. 오늘 그 등짐은 내 것이 아니었다.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-06"
   },
   "sns_promo_post": {
-    "text": "오늘의 시대는 조선 후기, 장시를 떠도는 보부상. 열 번의 선택이 등짐을 남길지 지울지 갈립니다. 해보고 결과 카드 남겨 보세요. #살아본적없는오늘 #보부상 #10턴인생",
+    "text": "장시에 도착해 등짐을 풀었더니 남의 문서가 나왔다. 피 묻은 인장 하나. 십 년 함께 다닌 동료가 웃었다. #살아본적없는오늘 #보부상 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
       "#보부상",
-      "#10턴인생"
+      "#스토리게임"
     ]
   },
   "game_data": {
     "era_title": "조선 후기, 장시를 떠도는 보부상",
-    "era_hook": "등짐 하나에 전 재산을 싣고, 장시에서 장시로.",
-    "era_intro": "조선 후기, 장은 닷새마다 열린다. 소금과 무명을 등에 지고 장과 장 사이를 걷는 사람들이 있었다. 값은 흥정으로 정해지고, 신용은 장부에 남는다. 오늘 당신은 스물여덟 살 보부상이다. 등짐 하나와 장부 한 권, 그리고 아직 이름이 없는 장시가 기다린다.",
-    "era_visual_style": "muted celadon and ochre palette, wide establishing shots, layered mountain silhouettes, paper lantern warm accents, flat vector illustration, limited palette, subtle grain",
+    "era_hook": "장시에 도착해 등짐을 풀자 내 물건이 아니라 남의 문서가 나왔다.",
+    "era_intro": "보부상은 등짐 하나로 산다. 값이 싼 장에서 사서 값이 비싼 장에서 판다. 그 사이를 걷는 시간이 전부다.\n\n십 년 동안 장시를 돌았다. 함께 다니는 동료가 하나 있다. 이름은 막쇠. 그와 나눈 약속은 하나뿐이다. 서로의 등짐은 대신 지지 않는다.\n\n오늘 새벽 장시에 도착해 등짐을 풀었다. 안에 내 물건이 없었다. 관아 봉인 문서와, 피가 묻은 인장이 있었다.\n\n어제 밤 통행세 징수관이 죽었다. 그리고 그 인장이 내 등짐에서 나왔다.",
+    "era_visual_style": "joseon market street at dawn, peddler with a wooden back rack, straw mats, sealed official documents spilled on the ground, flat vector illustration, limited palette, muted straw yellow and ink, subtle grain",
     "visual_era": "joseon",
     "trending_keywords_used": [
       "통행세 인상",
@@ -48,13 +48,14 @@
       "luck": 50,
       "reputation": 38
     },
-    "game_over_reason": "등짐을 지고도 걸을 수 없게 되었다. 장은 아직 열려 있지만, 당신의 몫은 끝났다.",
+    "game_over_reason": "등짐이 압수되었다. 장을 떠나지도, 돌지도 못했다.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "장시가 선 들판. 등짐에는 소금과 무명이 반반이다. 해가 뜨자 사람들이 몰려들고, 첫 손님이 값을 묻는다.",
-        "visual_prompt": "Korean market field at dawn, wooden carrying frames stacked with salt sacks and fabric bolts, crowd gathering, misty mountain ridge, warm lantern light, wide establishing shot, flat vector illustration, muted palette",
+        "scene": "새벽 · 장터",
+        "situation": "등짐을 내려놓자 허리가 한 번 울렸다. 어제보다 무거웠다. 무거운 게 이상하지 않았다. 값이 오른 장에서 물건을 더 실었으니까.\n\n보자기를 풀었다. 안에 내 물건이 없었다.\n\n봉인된 문서가 겹겹이 들어 있었다. 관아 인장이 찍힌 봉투. 그 아래에 인장 하나가 굴러떨어졌다. 손에 피가 묻어 있었다. 마른 피였다.\n\n“이게 뭐요.” 옆자리 장수가 물었다.\n\n나는 대답하기 전에 사람들을 봤다. 장터 어귀에 관아 사람들이 서 있었다. 그중 하나가 나를 가리켰다. “저 사람이다.”\n\n어제 밤, 통행세 징수관이 죽었다고 했다. 그리고 그의 인장이 내 등짐에서 나왔다.",
+        "visual_prompt": "dawn market street, peddler opening a back rack, official documents with blood on a seal",
         "visual_category": "era",
         "visual_tags": [
           "joseon",
@@ -64,301 +65,491 @@
         "choices": [
           {
             "id": "1A",
-            "label": "값을 낮게 잡고 빨리 돌린다",
-            "tags": [
-              "검소"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 9,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "반나절 만에 절반이 나갔다. 손은 아프고, 통은 가벼워졌다."
-          },
-          {
-            "id": "1B",
-            "label": "장부에 적힌 값 그대로 받는다",
+            "label": "등짐을 그대로 두고 관아 사람들을 기다린다",
             "tags": [
               "정직"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": 3,
-              "luck": 1,
-              "reputation": 7
+              "wealth": -4,
+              "luck": 3,
+              "reputation": 4
             },
-            "outcome_text": "사람들은 값을 깎았고, 몇몇은 뒤도 안 돌아봤다. 그래도 원칙은 남았다."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "밤이 되자 객주집 주인이 외상을 권한다. 지금 받으면 내일 장에서 크게 벌 수 있다지만, 빚은 빚이다.",
-        "visual_prompt": "Night interior of a Korean inn, ledger and ink stone on a low wooden table, warm oil lamp, two silhouettes negotiating, deep shadow, close composition, flat vector illustration",
-        "visual_category": "event",
-        "visual_group": "deal",
-        "visual_tags": [
-          "joseon",
-          "ledger",
-          "night"
-        ],
-        "choices": [
+            "outcome_text": "관아 사람들이 달려와 나를 둘러쌌다. 그들은 등짐을 뒤졌다. 문서를 하나씩 펴서 확인했다. 읽는 사람의 얼굴이 굳었다. “이건… 관아 문서가 아니야.”",
+            "flag": "waited"
+          },
           {
-            "id": "2A",
-            "label": "외상으로 받아 판을 키운다",
+            "id": "1B",
+            "label": "등짐을 싸서 도망친다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 13,
-              "luck": -8,
-              "reputation": 0
+              "health": -7,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": -4
             },
-            "outcome_text": "판은 커졌다. 대신 잠이 얕아졌고, 장부 맨 밑에 이름이 하나 늘었다.",
-            "flag": "big-stake"
+            "outcome_text": "등짐을 들고 달렸다. 장터가 좁았다. 사람들이 나를 붙잡으려 했다. 골목을 돌아 담을 넘었다. 등짐은 버리지 못했다. 버리면 증거가 없어지고, 증거가 없으면 내가 범인이 된다.",
+            "flag": "fled"
+          },
+          {
+            "id": "1C",
+            "label": "문서를 펴서 내용을 확인한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "봉투 하나를 뜯었다. 종이가 두 장. 첫 장은 상인 이름 목록이었다. 스물두 명. 둘째 장은 숫자만 있었다. 스물두 줄의 숫자. 전부 같은 수에서 시작했다.",
+            "flag": "opened-packet",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "sharp-eye"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "등짐의 봉투를 종류별로 갈라라.",
+          "hint": "관아 봉인·상인 장부·인장이 섞여 있습니다. 봉인이 뜯긴 것은 따로 두세요.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "sealed",
+                "label": "관아 봉인",
+                "icon": "封"
+              },
+              {
+                "id": "ledger",
+                "label": "상인 장부",
+                "icon": "帳"
+              },
+              {
+                "id": "opened",
+                "label": "뜯긴 봉투",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "p1",
+                "label": "봉인 봉투",
+                "note": "관아 인",
+                "bin": "sealed"
+              },
+              {
+                "id": "p2",
+                "label": "이름 목록",
+                "note": "상인 스물둘",
+                "bin": "ledger"
+              },
+              {
+                "id": "p3",
+                "label": "찢긴 봉투",
+                "note": "이미 뜯김",
+                "bin": "opened"
+              }
+            ]
+          },
+          "win": {
+            "text": "봉투가 갈렸다. 뜯긴 봉투가 하나 있었다. 안이 비어 있었다. 누가 먼저 열어 보고 다시 넣은 봉투였다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-packet"
+          },
+          "lose": {
+            "text": "봉투가 바닥에 흩어졌다. 바람에 종이가 날렸다. 나는 무릎을 꿇고 주웠다. 장터 사람들이 구경했다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "아침 · 장터 뒤",
+        "situation": "장터 뒤 창고에 동료가 있었다. 십 년 함께 장시를 돌았던 사람. 이름은 막쇠. 그도 어젯밤 이 장에 도착했다.\n\n“등짐이 바뀌었어.” 내가 말했다.\n\n“바뀌다니.”\n\n“내 등짐이 아니야. 어젯밤 주막에서 누가 바꿔 놨소.”\n\n그가 웃었다. “네 등짐은 늘 가벼웠어. 그런 등짐이 어딜 가겠나.” 그가 담뱃대를 폈다. 손이 조금 떨렸다. “그리고 어젯밤에 자네 어디 있었나. 나는 주막에 있었는데.”\n\n주막에 있었다. 그 말을 그가 먼저 꺼냈다. 나는 아무도 묻지 않았는데.",
+        "visual_prompt": "market back warehouse, two peddlers, tobacco pipe, morning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "warehouse",
+          "colleague"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "주막 주인에게 어젯밤 일을 확인한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "주막 주인은 기억하고 있었다. “어젯밤에 손님 둘이 왔지요. 한 분은 새벽에 나갔고.” “어느 쪽이.” “등짐 놓은 분은 안 나갔어요.” 나는 그 말을 듣고 창고를 나왔다.",
+            "flag": "checked-inn"
           },
           {
             "id": "2B",
-            "label": "가진 만큼만 산다",
+            "label": "그의 등짐을 확인해 달라고 한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "“자네 등짐 보여 주게.” 그의 얼굴이 굳었다. “왜.” “내 등짐이 바뀌었으면, 내 물건이 어딘가 있어야 하지 않나.” 그는 등짐을 내주지 않았다. 대신 몸으로 가렸다.",
+            "flag": "asked-rack"
+          },
+          {
+            "id": "2C",
+            "label": "아무것도 묻지 않고 장을 떠난다",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": 2,
-              "wealth": -3,
-              "luck": 5,
-              "reputation": 2
+              "wealth": -2,
+              "luck": -2,
+              "reputation": -2
             },
-            "outcome_text": "작지만 내 것이었다. 돌아서는 발걸음이 가벼웠다.",
-            "flag": "no-debt"
+            "outcome_text": "“그런가. 내가 잘못 봤나 보지.” 나는 나왔다. 장을 떠나면서 돌아봤다. 그가 창고 문을 닫고 있었다. 닫는 손이 서둘렀다."
           }
         ]
       },
       {
         "turn": 3,
-        "is_issue_event": false,
-        "situation": "장을 옮기는 길에 비가 쏟아진다. 짐을 덮을 천은 하나뿐. 몸을 세우면 짐이 젖는다.",
-        "visual_prompt": "Heavy rain on a mountain path, a lone figure carrying a pack, wet ground reflections, dark storm clouds, bent grass, flat vector illustration, high contrast silhouettes",
+        "is_issue_event": true,
+        "scene": "낮 · 장시 입구",
+        "situation": "낮에 장시 입구에 관아 패가 붙었다. 오늘부터 통행세를 두 배로 매긴다. 이유는 징수관이 죽었기 때문이라고 적혀 있었다.\n\n“사람이 죽으면 세금이 오릅니까.”\n\n“죽은 사람 몫을 우리가 내라는 거지.”\n\n장수들이 술렁였다. 한 사람이 나를 봤다. “보부상은 통행세를 안 내지.”\n\n보부상은 등짐으로 다닌다. 짐이 가벼우면 세를 적게 매기고, 무거우면 많이 매긴다. 등짐 하나에 사람 하나의 하루가 달려 있었다. 그리고 오늘 내 등짐은 무거웠다.",
+        "visual_prompt": "market gate with a new toll notice, vendors arguing, noon",
         "visual_category": "event",
-        "visual_group": "crisis",
+        "visual_group": "crowd",
         "visual_tags": [
           "joseon",
-          "rain",
-          "mountain"
+          "market",
+          "toll"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "짐을 덮고 빗속을 걷는다",
+            "label": "통행세를 내고 장에 남는다",
             "tags": [
-              "책임"
+              "순응"
             ],
             "stat_change": {
-              "health": -12,
-              "wealth": 4,
+              "health": -2,
+              "wealth": -6,
               "luck": -2,
-              "reputation": 4
+              "reputation": -1
             },
-            "outcome_text": "다음 날 몸이 으슬으슬했다. 짐은 멀쩡했고, 동료들이 먼저 손을 내밀었다."
+            "outcome_text": "세를 냈다. 주머니가 가벼워졌다. 장수 하나가 나를 봤다. “보부상이 세를 다 내고.” 나는 대답하지 않았다. 오늘은 세를 내야 장에 있을 수 있었다."
           },
           {
             "id": "3B",
-            "label": "나무 아래서 비를 피한다",
+            "label": "통행세가 오른 이유를 관아에 물으러 간다",
             "tags": [
-              "안전"
+              "정직"
             ],
             "stat_change": {
-              "health": 2,
-              "wealth": -8,
-              "luck": 3,
-              "reputation": -3
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
             },
-            "outcome_text": "비는 그쳤지만 장이 반쯤 끝나 있었다. 남은 무명은 눅눅했다."
+            "outcome_text": "관아 앞에 섰다. 서기가 나왔다. “이유는 공문에 있습니다.” “공문에는 사람이 죽었다고만 적혀 있습니다.” 서기가 나를 봤다. “그 사람 몫은 누가 냅니까.” “그건… 관아가 정합니다.”",
+            "flag": "asked-office"
           },
           {
             "id": "3C",
-            "label": "장부에 적힌 단골에게 미리 연락해 짐을 맡긴다",
+            "label": "장수들을 모아 세를 함께 내지 않기로 한다",
             "tags": [
-              "계산",
               "의리"
             ],
             "stat_change": {
-              "health": 2,
-              "wealth": 6,
-              "luck": 4,
-              "reputation": 5
+              "health": -5,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 7
             },
-            "outcome_text": "단골이 짐을 맡아 주었다. 비는 짐 대신 나를 적셨다.",
+            "outcome_text": "장시 안쪽에서 장수 스무 명이 모였다. “오늘 다 세를 안 내면 어찌 되나.” “관아가 장을 닫겠지.” “닫으면 관아도 못 받아.” 사람들이 서로를 봤다. 한 사람이 손을 들었다.",
+            "flag": "organized",
             "requires": {
-              "items_all": [
-                "jo-ledger"
-              ]
+              "min_stats": {
+                "reputation": 46
+              }
             }
           }
         ]
       },
       {
         "turn": 4,
-        "is_issue_event": true,
-        "situation": "관아가 장에 드는 길목마다 새 통행세를 매겼다. 지난달의 두 배다. 길목에 선 장꾼들이 술렁인다.",
-        "visual_prompt": "Crowd of merchants waiting at a toll gate, low wooden fence, dust in cold morning light, resentful silhouettes, wide shot, flat vector illustration, muted earth tones",
+        "is_issue_event": false,
+        "scene": "저녁 · 관아 마당",
+        "situation": "관아 마당에 징수관의 시신이 놓여 있었다. 관이 아직 오지 않았다. 사람들이 둘러서서 봤다.\n\n“인장이 없어졌소.” 서기가 말했다. “그 인장이 없으면 세를 거둘 수 없습니다. 세를 못 거두면 관아가 문을 닫습니다.”\n\n“인장은 저에게서 나왔습니다.” 내가 말했다. “하지만 제 것이 아닙니다.”\n\n“그러면 누구 것이오.”\n\n마당이 조용해졌다. 나는 품에서 인장을 꺼냈다. 손에 피가 묻은 인장. 피는 징수관의 것이었다. 인장을 쥔 사람의 손이 피를 묻히지 않을 수는 없다. 내 손은 깨끗했다.",
+        "visual_prompt": "government courtyard at evening, seal on the ground, officials watching",
         "visual_category": "event",
-        "visual_group": "crowd",
+        "visual_group": "crisis",
         "visual_tags": [
           "joseon",
-          "crowd",
-          "gate"
+          "courtyard",
+          "seal"
         ],
         "choices": [
           {
             "id": "4A",
-            "label": "세를 내고 장에 들어간다",
+            "label": "내 손을 보여 주며 피가 없다고 말한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "손바닥을 폈다. 깨끗했다. “인장을 쥔 사람이라면 손에 피가 묻었을 겁니다.” 서기가 내 손을 오래 봤다. “그러면 인장을 누가 자네 등짐에 넣었나.” “그걸 찾겠습니다.”",
+            "flag": "showed-hands"
+          },
+          {
+            "id": "4B",
+            "label": "인장을 관아에 넘기고 물러난다",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": -11,
-              "luck": -2,
-              "reputation": 3
-            },
-            "outcome_text": "돈을 내고 들어갔다. 하루 장사는 했지만 통에서 나간 몫이 컸다."
-          },
-          {
-            "id": "4B",
-            "label": "길을 돌아 샛길로 간다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": 6,
-              "luck": -6,
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
               "reputation": -2
             },
-            "outcome_text": "샛길은 멀고 험했다. 세는 아꼈지만, 누군가 관아에 일렀다는 소문이 돌았다."
+            "outcome_text": "인장을 넘겼다. 서기가 받아 봉투에 넣었다. “자네가 이걸 가져온 것도 기록에 남겠네.” 그가 말했다. 봉투에 인장과 함께 내 이름이 적혔다."
+          },
+          {
+            "id": "4C",
+            "label": "징수관의 손을 살핀다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "징수관의 손에 먹물이 묻어 있었다. 인장을 찍을 때 묻는 종류의 먹이었다. 그런데 손가락 마디에 굳은살이 있었다. 서기가 아니라, 장부를 오래 다룬 사람의 굳은살이었다.",
+            "flag": "saw-hands",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "cold-reader"
+              ]
+            }
           }
-        ]
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "관아 인장을 문서에 바로 찍어라.",
+          "hint": "인장을 표시된 자리로 옮기고 꾹 누르세요. 이 인장이 세를 거두는 표입니다.",
+          "data": {
+            "x": 0.6,
+            "y": 0.47,
+            "pressLabel": "인장 찍기"
+          },
+          "win": {
+            "text": "인장이 또렷하게 찍혔다. 종이 아래에서 다른 인장 자국이 겹쳐 보였다. 이 문서에는 원래 다른 인장이 찍혀 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "stamped"
+          },
+          "lose": {
+            "text": "인장이 번졌다. 서기가 문서를 새로 써야 한다고 했다. 그 사이 마당의 사람들이 흩어졌다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -2
+            }
+          }
+        }
       },
       {
         "turn": 5,
         "is_issue_event": false,
-        "situation": "같이 다니던 보부상이 발목을 다쳤다. 그의 짐까지 지면 나도 느려진다.",
-        "visual_prompt": "Two travelers resting on a roadside, one seated with a wrapped ankle, packs on the ground, long evening shadows, quiet composition, flat vector illustration",
+        "scene": "밤 · 주막",
+        "situation": "주막은 장터 어귀에 있었다. 밤에는 보부상들이 모인다. 오늘은 다섯이었다. 막쇠도 있었다.\n\n나는 구석에 앉아 장부를 폈다. 봉투에서 나온 상인 이름 목록. 스물두 명. 옆에 숫자. 스물두 줄. 전부 같은 수에서 시작했다.\n\n같은 수에서 시작하는 숫자. 그것은 빚이었다. 스물두 명 전부 같은 사람에게 같은 액수를 빚지고 있었다.\n\n막쇠가 다가와 앉았다. “뭘 보나.” “장부요.” “누구 장부.” “모르겠소. 이름은 있는데 채권자 이름이 없소.”\n\n그가 잠깐 말이 없었다. “그럼 맨 뒤를 봐.” 나는 맨 뒤를 봤다. 채권자 이름이 있었다. 징수관이었다.",
+        "visual_prompt": "tavern at night, peddlers around a lamp, ledger with numbers",
         "visual_category": "event",
-        "visual_group": "rest",
+        "visual_group": "deal",
         "visual_tags": [
           "joseon",
-          "rest",
-          "road"
+          "tavern",
+          "ledger"
         ],
         "choices": [
           {
             "id": "5A",
-            "label": "그의 짐을 함께 진다",
+            "label": "막쇠에게 장부를 보여 주고 함께 읽는다",
             "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -10,
-              "wealth": -4,
-              "luck": 1,
-              "reputation": 11
-            },
-            "outcome_text": "하루가 반나절처럼 길었다. 대신 그의 집 식구들이 내 이름을 기억하게 됐다.",
-            "flag": "shared-load"
-          },
-          {
-            "id": "5B",
-            "label": "먼저 장에 가서 자리를 잡는다",
-            "tags": [
-              "이기"
-            ],
-            "stat_change": {
-              "health": 3,
-              "wealth": 7,
-              "luck": -3,
-              "reputation": -9
-            },
-            "outcome_text": "좋은 자리를 잡았다. 뒤따라온 그는 빈터에 앉아 있었다."
-          }
-        ]
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "흉년이라 쌀값이 사흘 만에 두 배가 됐다. 사람들은 쌀 대신 잡곡을 산다. 통에 쌓아 둔 쌀이 눈에 밟힌다.",
-        "visual_prompt": "Empty grain sacks and a nearly empty market stall, worried buyers, cold gray light, sparse composition, flat vector illustration, muted palette",
-        "visual_category": "event",
-        "visual_group": "crowd",
-        "visual_tags": [
-          "joseon",
-          "market",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "쌀을 쌓아 두고 더 오를 때 판다",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": 15,
-              "luck": -5,
-              "reputation": -10
-            },
-            "outcome_text": "값은 더 올랐다. 통은 두둑해졌지만, 아는 얼굴들이 눈을 피했다.",
-            "check": {
-              "base": 46,
-              "stat": "wealth"
-            },
-            "outcomes": {
-              "great": {
-                "text": "값이 세 배까지 뛰었다. 통이 무거워졌지만, 아는 얼굴들이 하나둘 눈을 피했다."
-              },
-              "fail": {
-                "text": "값은 오르다 꺾였고, 쌓아 둔 쌀은 눅눅해졌다. 욕심이 먼저 상했다."
-              }
-            }
-          },
-          {
-            "id": "6B",
-            "label": "가진 쌀을 제값에 그대로 푼다",
-            "tags": [
-              "정직",
               "의리"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": 9,
-              "luck": 1,
-              "reputation": 10
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "값은 오르는데 우리만 제값에 팔았다. 누군가는 고맙다 했고, 누군가는 바보라 했다."
+            "outcome_text": "장부를 넘겨줬다. 그가 한 줄씩 읽었다. 읽는 동안 손이 멈추지 않았다. “이 이름들, 다 아는 이름이야.” 그가 말했다. “그런데 이 중에 죽은 사람이 셋이야.”",
+            "flag": "read-together"
+          },
+          {
+            "id": "5B",
+            "label": "장부를 품에 넣고 주막을 나온다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 0
+            },
+            "outcome_text": "장부를 품에 넣었다. 나가려는데 막쇠가 말했다. “그거 가지고 다니면 위험해.” “알고 있소.” “알면 두고 가.” 나는 나갔다. 뒤에서 의자가 끄는 소리가 났다."
+          },
+          {
+            "id": "5C",
+            "label": "주막 사람들 앞에서 장부를 소리 내어 읽는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "읽었다. 스물두 이름. 마지막에 징수관 이름. 주막이 조용해졌다. 한 사람이 일어나 나갔다. 그리고 둘. 셋. 남은 것은 나와 막쇠뿐이었다.",
+            "flag": "read-aloud"
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "장부의 빚 숫자를 맞춰라.",
+          "hint": "스물두 줄이 모두 같은 수에서 시작합니다. 그 수를 세 자리로 맞추세요.",
+          "data": {
+            "answer": "300",
+            "clue": "모든 빚이 같은 액수에서 시작했다. 삼백 냥."
+          },
+          "win": {
+            "text": "삼백 냥. 스물두 명이 각각 삼백 냥. 합하면 육천육백 냥. 그 돈이면 장터 땅 절반을 살 수 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-debt"
+          },
+          "lose": {
+            "text": "숫자가 맞지 않았다. 장부의 마지막 장이 찢겨 있었다. 찢긴 자리가 새것이었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "scene": "새벽 · 장터",
+        "situation": "새벽에 장이 열리지 않았다. 곡식을 파는 장수들이 오지 않았다. 어제 통행세를 두 배로 매긴 뒤로 처음 있는 일이었다.\n\n쌀값이 하루 만에 두 배가 되었다. 누가 값을 올렸는지 아무도 몰랐다. 다만 쌀을 가진 사람은 정해져 있었다.\n\n“관아 창고에 쌀이 있대.”\n\n“그걸 왜 안 풀어.”\n\n“징수관이 죽어서 못 푼다더라.”\n\n징수관이 죽었는데 창고 열쇠도 죽었나. 나는 그 문장을 곱씹으며 창고 쪽을 봤다. 창고 앞에 사람 셋이 서 있었다. 그중 하나는 어제 관아 마당에서 본 서기였다.",
+        "visual_prompt": "market street with closed stalls, doubled rice price, dawn",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "shortage"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "창고 앞에 가서 쌀을 풀어 달라고 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "“쌀을 푸시오. 사람이 굶습니다.” 서기가 고개를 저었다. “열쇠가 없습니다.” “열쇠는 누가 가집니까.” “징수관이.” “징수관은 죽었습니다.” “그러면 열쇠도 없습니다.”",
+            "flag": "demanded-rice"
+          },
+          {
+            "id": "6B",
+            "label": "쌀을 가진 상인을 찾아 값을 묻는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "쌀을 가진 상인은 장시 뒤 창고 주인이었다. “값이 두 배요.” “왜 오늘부터요.” “어제부터 쌀이 안 들어와서요.” 그가 말했다. “들어오던 길이 막혔대요. 누가 막았는지는 몰라요.”",
+            "flag": "asked-price"
           },
           {
             "id": "6C",
-            "label": "값이 오를 자리를 읽고 조합에 먼저 제안한다",
+            "label": "사람들을 모아 관아 창고를 열게 한다",
             "tags": [
-              "계산",
-              "정직"
+              "과감"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 10,
-              "luck": -2,
-              "reputation": 5
+              "health": -6,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 7
             },
-            "outcome_text": "값이 오를 자리를 미리 말했고, 사람들은 반쯤 믿고 반쯤 따라왔다.",
+            "outcome_text": "장수 스무 명이 창고 앞에 섰다. 나는 앞에 섰다. “열쇠가 없으면 부수면 됩니다.” 서기가 얼굴이 하얘졌다. “그러면 도적입니다.” “굶는 사람을 도적으로 만들면, 관아가 뭐가 됩니까.”",
+            "flag": "rallied",
             "requires": {
-              "traits_any": [
-                "merchant-nose"
-              ]
+              "min_stats": {
+                "reputation": 48
+              }
             }
           }
         ]
@@ -366,179 +557,218 @@
       {
         "turn": 7,
         "is_issue_event": false,
-        "situation": "객주집 마당에서 잠든 사이, 짐을 뒤지는 소리가 났다. 마당은 어둡고 개는 짖지 않는다.",
-        "visual_prompt": "Dark courtyard at night, silhouetted figure crouching beside a travel pack, faint lamp from a window, long shadows, tense low light, flat vector illustration",
+        "scene": "낮 · 징수관의 집",
+        "situation": "징수관의 집은 관아 뒤에 있었다. 문이 잠겨 있었고, 자물쇠에 관아 봉인이 붙어 있었다. 봉인은 이미 뜯겨 있었다.\n\n안은 어질러져 있었다. 서랍이 전부 열려 있었고, 종이가 바닥에 흩어져 있었다. 누가 먼저 왔다.\n\n바닥에 장부 한 장이 떨어져 있었다. 징수관의 필체였다. 스물두 이름 옆에 작은 표시. 받은 것, 못 받은 것. 못 받은 이름 옆에 땅 이름이 적혀 있었다.\n\n못 받은 사람들의 땅이 관아로 넘어간다는 뜻이었다. 스물두 명 중 열일곱 명이 못 냈다.",
+        "visual_prompt": "ransacked tax collector house, papers on the floor, seal broken",
         "visual_category": "event",
         "visual_group": "crisis",
         "visual_tags": [
           "joseon",
-          "night",
-          "crisis"
+          "house",
+          "papers"
         ],
         "choices": [
           {
             "id": "7A",
-            "label": "소리쳐 사람들을 깨운다",
+            "label": "장부를 챙겨 상인들에게 보여 준다",
             "tags": [
-              "책임"
+              "의리"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 6
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "도둑은 담을 넘었다. 멍든 어깨와 함께, 이웃들이 내 이름을 불렀다."
+            "outcome_text": "장부를 장시로 가져갔다. 상인들이 둘러쌌다. 자기 이름을 찾는 사람, 없는 사람. 한 사람이 장부를 찢으려 했다. 내가 붙잡았다. “찢으면 땅이 그냥 넘어갑니다.”",
+            "flag": "showed-list"
           },
           {
             "id": "7B",
-            "label": "숨을 죽이고 지켜본다",
+            "label": "집 안에서 먼저 온 사람의 흔적을 찾는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "바닥에 재가 떨어져 있었다. 담뱃재였다. 징수관은 담배를 피우지 않았다. 관아 사람들도 이 집에 담배를 피울 이유가 없다. 나는 재 옆에 있는 발자국을 봤다. 짚신이었다.",
+            "flag": "saw-ash",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
+              ]
+            }
+          },
+          {
+            "id": "7C",
+            "label": "아무것도 가져가지 않고 문을 닫는다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "문을 닫고 나왔다. 봉인은 뜯긴 채로 두었다. 다음 날 아침 그 집에 불이 났다. 다 탔다. 장부도 탔다."
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "지워진 이름을 드러내라.",
+          "hint": "장부의 눌린 자리에 다른 이름이 있습니다. 손끝으로 문질러 보세요.",
+          "data": {
+            "text": "막쇠",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "이름이 올라왔다. 막쇠. 못 낸 사람 명단 맨 아래. 그리고 그 옆에 땅 이름이 있었다. 그 땅은 장시 입구였다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-name"
+          },
+          "lose": {
+            "text": "종이가 젖어 찢어졌다. 이름은 다시 사라졌다. 나는 찢어진 조각을 쥐고 서 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "저녁 · 장터",
+        "situation": "저녁에 장터 사람들이 나를 피했다. 이유는 들을 필요도 없었다. 관아에서 공문이 돌았다. 징수관 살해 혐의자로 보부상 한 명을 지목했다.\n\n“보부상은 장을 떠나지 말 것.”\n\n나는 장터 끝에 앉아 있었다. 등짐은 이미 압수되었다. 손에 남은 것은 장부 한 장이었다.\n\n막쇠가 왔다. 술을 들고 왔다. “한 잔 하게.”\n\n“내가 사람을 죽였다고 하던가.”\n\n“그런 말은 아무도 안 해.” 그가 잔을 놓았다. “다만 자네가 어젯밤에 어디 있었는지 아무도 못 봤어. 나는 봤지만.”\n\n그가 나를 봤다. 아주 천천히.",
+        "visual_prompt": "evening market corner, colleague offering a drink, empty rack",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "threat"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "그 잔을 받아 마신다",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": -9,
-              "luck": 4,
-              "reputation": -6
+              "wealth": -1,
+              "luck": 2,
+              "reputation": -1
             },
-            "outcome_text": "가장 값나가는 무명 한 필이 사라졌다. 다음 날 아무에게도 말하지 않았다."
-          }
-        ]
-      },
-      {
-        "turn": 8,
-        "is_issue_event": true,
-        "situation": "큰 객주 하나가 장시의 절반을 사들였다. 이제 그 집을 거치지 않으면 물건을 팔 수 없다.",
-        "visual_prompt": "Large wooden warehouse dominating a small market street, tiny merchants in its shadow, cold overcast light, wide low angle, flat vector illustration",
-        "visual_category": "event",
-        "visual_group": "crowd",
-        "visual_tags": [
-          "joseon",
-          "market",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "조합에 들어가 자리를 얻는다",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 9,
-              "luck": 1,
-              "reputation": -5
-            },
-            "outcome_text": "자리는 얻었다. 대신 값을 부르는 목소리가 점점 작아졌다."
+            "outcome_text": "마셨다. 술이 목을 태웠다. 그가 웃었다. “그래, 이게 사람 사는 거지.” 그는 일어나 갔다. 잔 바닥에 가루가 남아 있었다. 나는 그것을 손가락으로 만지고 냄새를 맡았다. 쓴 냄새였다."
           },
           {
             "id": "8B",
-            "label": "작은 장터로 판을 옮긴다",
+            "label": "잔을 엎어 버린다",
             "tags": [
-              "자립"
+              "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": -8,
+              "health": -5,
+              "wealth": 0,
               "luck": 5,
-              "reputation": 8
+              "reputation": 2
             },
-            "outcome_text": "사람은 적었고 길은 멀었다. 그래도 값을 부르는 건 내 목소리였다."
-          }
-        ],
-        "echoes": [
+            "outcome_text": "잔을 엎었다. 술이 땅에 흘렀다. “자네가 어젯밤에 봤다고? 뭘 봤나.” 그가 일어섰다. “자네가 주막에서 나가는 걸 봤어.” “나는 주막에 있었소.” “그래. 자네가 나가는 걸 봤다고.”",
+            "flag": "refused-drink"
+          },
           {
-            "flag": "no-debt",
-            "label": "빚 없는 장부",
-            "line": "조합의 장부에는 내 이름 밑에 빚이 한 줄도 없다. 그가 내게 값을 부르던 목소리가 조금 낮아진다.",
-            "choice": {
-              "id": "8C",
-              "label": "빚 없는 장부를 내밀고 조합을 거절한다",
-              "tags": [
-                "정직"
-              ],
-              "stat_change": {
-                "health": -1,
-                "wealth": -4,
-                "luck": 4,
-                "reputation": 7
-              },
-              "outcome_text": "그는 장부를 덮었다. 빚이 없으니 내게 팔 것도, 빼앗을 것도 없었다."
-            }
+            "id": "8C",
+            "label": "그에게 함께 관아에 가서 증언해 달라고 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "“자네가 나를 봤다면, 관아에 가서 그렇게 말해 주게.” 그의 얼굴이 굳었다. “내가 왜.” “자네가 봤다며.” 그가 잔을 비우고 일어섰다. “생각해 보지.” 그는 돌아보지 않고 갔다.",
+            "flag": "asked-witness"
           }
         ]
       },
       {
         "turn": 9,
-        "is_issue_event": false,
-        "situation": "눈이 왔다. 새벽 길은 얼었고, 등짐은 여름보다 무겁다. 다음 장까지 하루가 남았다.",
-        "visual_prompt": "Snowy mountain path before sunrise, single figure with a heavy pack, blue shadows, faint warm light ahead, minimal composition, flat vector illustration",
+        "is_issue_event": true,
+        "scene": "새벽 · 장시",
+        "situation": "새벽에 장시가 다시 열렸다. 쌀이 들어왔다. 값은 내려가지 않았다. 대신 쌀을 파는 사람이 하나로 정해져 있었다.\n\n“오늘부터 장시 곡식은 저희가 도맡습니다.”\n\n“누가 정했소.”\n\n“관아와 계약했습니다.”\n\n장수들이 술렁였다. 한 사람이 소리쳤다. “그럼 우리는 뭘 팝니까.”\n\n“다른 걸 파시죠.”\n\n나는 그 목소리를 알아봤다. 어제 창고 앞에서 본 서기였다. 그의 옆에 막쇠가 서 있었다. 막쇠는 아무 말도 하지 않았다. 다만 장부를 들고 있었다. 내가 가진 장부와 같은 장부.",
+        "visual_prompt": "market reopening, one grain merchant, scribe and colleague standing together",
         "visual_category": "event",
-        "visual_group": "crisis",
+        "visual_group": "crowd",
         "visual_tags": [
           "joseon",
-          "snow",
-          "crisis"
+          "market",
+          "monopoly"
         ],
         "choices": [
           {
             "id": "9A",
-            "label": "길을 재촉해 하루 만에 넘는다",
+            "label": "막쇠의 손에 든 장부를 사람들 앞에서 확인한다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -10,
-              "wealth": 8,
-              "luck": -4,
-              "reputation": 0
+              "health": -6,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 6
             },
-            "outcome_text": "해 질 무렵 장에 닿았다. 손끝이 얼어 무명 주머니를 풀지 못했다.",
-            "check": {
-              "base": 52,
-              "stat": "health"
-            },
-            "outcomes": {
-              "great": {
-                "text": "해가 지기 전에 장에 닿았다. 손끝이 얼었지만 등짐은 온전했다."
-              },
-              "fail": {
-                "text": "길을 잃고 밤을 넘겼다. 장은 끝나 있었고, 몸은 얼어붙었다."
-              }
-            }
+            "outcome_text": "“그 장부, 어디서 났습니까.” 막쇠가 장부를 가슴에 안았다. “내 장부요.” “징수관 집에서 나온 장부와 같은 장부입니다. 채권자 이름이 없고, 빚이 전부 삼백 냥입니다.” 장시가 조용해졌다.",
+            "flag": "exposed-ledger"
           },
           {
             "id": "9B",
-            "label": "객주집에서 하루 묵는다",
+            "label": "계약이 어떤 조건인지 서기에게 묻는다",
             "tags": [
-              "안전"
+              "계산"
             ],
             "stat_change": {
-              "health": 6,
-              "wealth": -7,
-              "luck": 0,
-              "reputation": 2
+              "health": -2,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
             },
-            "outcome_text": "하루를 잃었다. 대신 몸을 녹였고, 길에서 무리하지 않았다."
+            "outcome_text": "“계약 조건이 무엇입니까.” 서기가 종이를 보여 줬다. “장시 곡식 전부를 저희가 사고, 값을 우리가 정합니다. 대신 못 낸 세금을 대신 내 드립니다.” 못 낸 세금. 스물두 명의 빚이었다.",
+            "flag": "asked-terms"
           },
           {
             "id": "9C",
-            "label": "이름이 알려진 장꾼들에게 길을 부탁한다",
+            "label": "장수들을 모아 새 장을 열자고 한다",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 6,
-              "luck": 3,
-              "reputation": 3
+              "health": -5,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 7
             },
-            "outcome_text": "장꾼들이 길을 알려 주고, 짐 하나를 대신 져 주었다.",
+            "outcome_text": "“장시 밖에 장을 엽시다. 오늘부터.” 사람들이 서로를 봤다. 열 명이 따라 나왔다. 우리는 관아 땅 밖 강가에 천을 깔았다. 첫날 판 것은 소금 세 자루였다.",
+            "flag": "new-market",
             "requires": {
               "min_stats": {
-                "reputation": 55
+                "reputation": 50
               }
             }
           }
@@ -547,50 +777,260 @@
       {
         "turn": 10,
         "is_issue_event": false,
-        "situation": "마지막 장. 사람들은 내 등짐을 알아본다. 장부에는 아직 갚지 못한 이름이 하나 남아 있다.",
-        "visual_prompt": "End of a market day, empty stalls, low sun through dust, one merchant closing a ledger, long shadows, warm and muted, flat vector illustration",
-        "visual_category": "era",
+        "scene": "밤 · 강가 창고",
+        "situation": "강가 창고는 비어 있었다. 원래 보부상들이 짐을 두던 곳이다. 문은 잠겨 있었는데, 자물쇠가 새것이었다.\n\n문을 열자 등짐이 있었다. 내 등짐이었다. 보자기 매듭이 내 방식이었다. 두 번 매고 한 번 돌려 묶는 방식. 이 매듭은 나만 쓴다.\n\n보자기를 풀었다. 내 물건이 그대로 들어 있었다. 그리고 맨 아래에 봉투가 하나 더 있었다. 내가 넣지 않은 봉투.\n\n봉투 안에 종이가 있었다. 징수관의 마지막 기록이었다. “오늘 막쇠가 왔다. 땅을 넘기라고 했다. 나는 거절했다. 그가 인장을 가져갔다. 내일 관아에 알리겠다.”",
+        "visual_prompt": "riverside warehouse at night, returned back rack, sealed note",
+        "visual_category": "event",
+        "visual_group": "windfall",
         "visual_tags": [
           "joseon",
-          "market",
-          "dusk"
+          "warehouse",
+          "note"
         ],
         "choices": [
           {
             "id": "10A",
-            "label": "장부를 정리하고 빚을 모두 갚는다",
+            "label": "봉투를 들고 장시로 돌아간다",
             "tags": [
-              "의리",
-              "정직"
+              "의리"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 12
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 4
             },
-            "outcome_text": "장부에 빚이 하나도 남지 않았다. 등짐은 가벼웠고, 이름은 무거웠다."
+            "outcome_text": "장시로 돌아갔다. 밤이라 사람은 없었다. 나는 장터 한가운데에 서서 봉투를 들었다. 내일 아침이면 이 종이가 전부를 바꿀 것이다. 그런데 그 전에 누가 먼저 움직일지 몰랐다.",
+            "flag": "went-back"
           },
           {
             "id": "10B",
-            "label": "다음 철을 위해 씨앗 돈을 쥔다",
+            "label": "내 등짐을 다시 메고 강을 건넌다",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "등짐을 메었다. 무거웠다. 강을 건너면 다른 장이 있었다. 세 시간 걸음. 나는 걷기 시작했다. 강가에 배 한 척이 있었다. 배 위에 사람이 서 있었다. 막쇠였다.",
+            "flag": "crossed"
+          },
+          {
+            "id": "10C",
+            "label": "창고에 숨어 누가 오는지 기다린다",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": 11,
-              "luck": 0,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "짐 뒤에 숨았다. 새벽 세 시에 문이 열렸다. 사람이 들어와 등짐을 찾았다. 등짐이 없자 그는 낮게 욕을 했다. 그 목소리를 나는 십 년 동안 들었다.",
+            "flag": "hid",
+            "requires": {
+              "traits_any": [
+                "street-smart",
+                "cold-reader"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "창고의 자물쇠를 열어라.",
+          "hint": "열쇠는 등짐 매듭 안에 있습니다. 두 번 매고 한 번 돌려 묶은 매듭을 풀어 보세요.",
+          "data": {
+            "cue": "내 매듭. 두 번 매고 한 번 돌려 묶는다. 이 매듭을 아는 사람은 나뿐이다."
+          },
+          "win": {
+            "text": "자물쇠가 열렸다. 안에 내 등짐. 매듭은 내 방식 그대로였다. 누가 내 매듭을 흉내 낸 것이 아니라, 내 등짐을 그대로 가져다 놓은 것이다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-store",
+            "item": "jo-ledger"
+          },
+          "lose": {
+            "text": "자물쇠가 걸렸다. 나는 문틈으로 안을 봤다. 등짐이 보였다. 내 등짐이.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "새벽 · 강가",
+        "situation": "새벽에 강가에서 막쇠를 만났다. 배 위에 서 있었다. 등짐이 배에 실려 있었다. 내 등짐이 아니라 그의 등짐.\n\n“어디 가나.”\n\n“다른 장으로.”\n\n“징수관이 죽은 밤에 어디 있었나.”\n\n그가 배에서 내려왔다. 물이 발목까지 찼다. “자네가 나를 의심하는군.” “아니. 이제 의심하지 않아. 알아.” 내가 봉투를 들었다. “징수관이 마지막으로 쓴 기록이야. 자네 이름이 있어.”\n\n그가 오래 나를 봤다. “그래. 내가 인장을 가져왔어. 죽이지는 않았어. 그 사람이 나를 보고 웃었어. ‘너 하나 죽으면 땅이 내 것이 된다’고 했어. 그 말을 듣고 내가 칼을 들었지.”",
+        "visual_prompt": "riverside before dawn, boat, two peddlers facing each other in shallow water",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "river",
+          "confrontation"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "그를 관아에 넘긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "“관아에 가세.” 그가 웃었다. “관아에 가면 누가 이득을 보지? 관아지.” “그래도 사람이 죽었네.” 그가 배에서 내렸다. “자네는 십 년 동안 변한 게 없어.”",
+            "flag": "handed-over"
+          },
+          {
+            "id": "11B",
+            "label": "그에게 땅 문서를 돌려주고 떠나게 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“땅 문서를 내놓게. 그리고 떠나.” 그가 종이를 꺼냈다. 스물두 장. 나는 그것을 받아 물에 던졌다. 종이가 물에 떠서 흘러갔다. “이제 아무도 땅을 잃지 않아.” 그가 나를 봤다.",
+            "flag": "freed"
+          },
+          {
+            "id": "11C",
+            "label": "아무 말 없이 등짐을 메고 걸어간다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -2,
+              "luck": 1,
               "reputation": -3
             },
-            "outcome_text": "다음 철을 기약했다. 아직 갚지 못한 이름 하나가 장부 구석에 남았다."
+            "outcome_text": "등짐을 메고 걸었다. 그가 뒤에서 말했다. “자네 등짐, 내가 가벼워 보였나.” 나는 돌아보지 않았다. 걸으면서 처음으로 울었다. 십 년이 가벼웠던 게 아니었다."
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "아침 · 장시",
+        "situation": "아침에 장시가 열렸다. 나는 장터 한가운데에 섰다. 손에 봉투와 장부와 인장이 들려 있었다.\n\n사람들이 모였다. 관아 서기도 왔다. 막쇠는 없었다.\n\n서기가 먼저 말했다. “보부상. 세금을 내지 않으면 장에 들 수 없습니다.”\n\n“세금은 내겠습니다.” 내가 말했다. “대신 이 장부를 먼저 읽겠습니다.”\n\n나는 종이를 폈다. 스물두 이름. 스물두 빚. 열일곱 개의 땅 이름. 마지막에 징수관의 기록.\n\n읽기 시작하자 장터가 조용해졌다. 조용한 게 처음으로 좋았다.",
+        "visual_prompt": "morning market, peddler in the center holding papers, crowd listening",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "장부를 다 읽고 상인들의 빚을 없앤다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 7,
+              "reputation": 9
+            },
+            "outcome_text": "다 읽었다. 서기가 봉투를 받아 들었다. “이건… 관아가 처리하겠습니다.” “아니요. 여기서 태우겠습니다.” 나는 장부를 횃불에 넣었다. 상인들이 숨을 죽였다. 종이가 타는 냄새가 장터에 퍼졌다.",
+            "flag": "burned-debt"
+          },
+          {
+            "id": "12B",
+            "label": "장부를 관아에 넘기고 세금을 내고 장에 선다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "장부를 넘겼다. 세를 냈다. 장에 섰다. 오후에 관아에서 공문이 왔다. 빚은 절반으로 줄고, 땅은 관아가 맡는다고 했다. 사람들은 절반이 기뻐하고 절반이 울었다."
+          },
+          {
+            "id": "12C",
+            "label": "장부를 장수들에게 나눠 주고 각자 지키게 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "장부를 스물두 장으로 찢어 각자에게 나눠 줬다. “이건 여러분 빚입니다. 태울지 지킬지는 여러분이 정하십시오.” 아무도 태우지 않았다. 그날 장시에서 아무도 세를 내지 않았다. 관아 사람들이 왔지만 아무것도 하지 못했다.",
+            "flag": "shared-ledger",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
           }
         ],
         "echoes": [
           {
-            "flag": "shared-load",
-            "label": "짐을 나눠 진 사람의 식구들",
-            "line": "짐을 대신 져 주었던 보부상의 식구들이 장터 문에 서서, 내 등짐 자리를 미리 비워 두고 기다리고 있다."
+            "flag": "knows-debt",
+            "label": "모두 같은 액수",
+            "line": "스물두 명의 빚이 전부 삼백 냥에서 시작했다. 같은 사람이 만든 빚이었다.",
+            "choice": {
+              "id": "12D",
+              "label": "그 숫자를 장터에서 말한다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "“스물두 명의 빚이 전부 삼백 냥입니다. 우연이 아닙니다. 한 사람이 만든 빚입니다. 그 사람이 죽었고, 그 빚을 다른 사람이 받으려 했습니다.” 장수들이 서로를 봤다."
+            }
+          },
+          {
+            "flag": "met-in-granary",
+            "label": "무거운 모래",
+            "line": "누가 말했지. 모래는 곡식보다 무겁다고. 사람은 무게를 믿는다고.",
+            "choice": {
+              "id": "12E",
+              "label": "그 말을 장터에서 인용한다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "“내 등짐이 무거웠던 건 곡식이 아니라 봉투 때문이었습니다. 봉투는 가벼운데, 그 안의 빚은 무거웠습니다.” 나는 장부를 들어 보였다. “이 무게를 혼자 지지 마십시오.”"
+            }
           }
         ]
       }
@@ -598,12 +1038,28 @@
     "secret_achievement": {
       "id": "ledger-name",
       "title": "장부에 남은 이름",
-      "hint": "값보다 사람을 먼저 고르고, 끝까지 장을 넘겨 보세요.",
+      "hint": "값보다 사람을 먼저 고르고, 끝까지 장을 넘겨 보세요. 등짐의 무게를 확인하세요.",
       "condition": {
         "min_stats": {
-          "reputation": 70,
-          "luck": 55
+          "reputation": 54
         },
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "장부보다 사람을 남긴 사람",
+      "description": "빚 장부는 타 버렸고, 땅 문서는 물에 흘러갔다. 장시는 다시 열렸다. 보부상 하나가 새 규칙을 만들었다. 남의 등짐은 지지 않는다. 대신 무게를 같이 본다. 십 년이 지나도 그 규칙은 장시에 남았다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 56,
+          "luck": 52
+        },
+        "items_all": [
+          "jo-ledger"
+        ],
         "tags_all": [
           "의리"
         ],
@@ -613,44 +1069,27 @@
     "endings": {
       "legendary": {
         "title": "장시를 잇는 이름",
-        "description": "사람들은 당신의 이름을 값보다 먼저 기억한다. 등짐 하나로 시작한 사람이 이제 장시의 기준이 되었다. 다음 철에도, 그다음 철에도.",
+        "description": "그해 겨울 장시에는 새 규칙이 생겼다. 세는 장시 사람들이 정하고, 빚은 관아가 아니라 장부에 남긴다. 보부상 하나가 그 규칙을 지키는 사람이 되었다.",
         "condition": {
           "min_stats": {
-            "reputation": 62,
-            "wealth": 42
+            "reputation": 54,
+            "wealth": 24
           }
         }
       },
       "normal": {
         "title": "등짐 하나, 제 몫의 삶",
-        "description": "크게 벌지도, 잃지도 않았다. 밥값과 신용을 맞바꾼 열 번의 하루. 장부의 숫자는 작지만, 지우고 싶은 이름은 없다.",
+        "description": "봄에 다른 장으로 갔다. 등짐은 가벼웠다. 동료 없이 걷는 길은 길었지만, 길가에 앉아 짐을 확인할 사람이 하나 생겼다. 나 자신.",
         "condition": {
           "min_stats": {
-            "reputation": 30
+            "reputation": 38
           }
         }
       },
       "bad": {
         "title": "빈 등짐",
-        "description": "돌아가는 길에 등짐은 가볍다. 남은 것은 젖은 장부와 몇 개의 이름뿐. 다음 장에서 누가 당신을 기억할까.",
+        "description": "등짐은 돌아오지 않았다. 장시 사람들은 그 이름을 잊었다. 이듬해 그 장에는 곡식을 파는 집이 하나로 줄어 있었다.",
         "condition": {}
-      }
-    },
-    "hidden_ending": {
-      "title": "장부보다 사람을 남긴 사람",
-      "description": "값을 깎지 않아도 다시 찾아오는 사람들, 세를 내지 않고도 통하게 된 이름. 등짐은 가벼운데 장부에는 갚아야 할 것이 하나도 없다. 다음 철에도 장시는 당신을 먼저 기억할 것이다.",
-      "condition": {
-        "min_stats": {
-          "reputation": 70,
-          "luck": 55
-        },
-        "items_all": [
-          "jo-ledger"
-        ],
-        "tags_all": [
-          "의리"
-        ],
-        "tags_min": 2
       }
     }
   }

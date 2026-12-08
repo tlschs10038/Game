@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-03",
     "date": "2026-12-03",
-    "generated_at": "2026-12-07T11:03:33+09:00",
+    "generated_at": "2026-12-08T07:39:13+09:00",
     "generator": "manual-translation",
-    "source": "archive-backfill",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "2026, an intern's first flat and ten paydays",
-    "meta_description": "Become an intern waiting for a first paycheck in a six-pyeong room. Ten choices before unpaid overtime, a deposit scam and delivery fees.",
+    "page_title": "2026: The Door Lock of My First Flat",
+    "meta_description": "The first night in my first flat, the door code had been changed. A stranger's ID in the closet. Twelve scenes, five tenants in one flat.",
     "keywords": [
-      "2026 Seoul",
       "first flat",
-      "intern life",
-      "modern story",
-      "life simulation"
+      "deposit fraud",
+      "door lock",
+      "closet ID card",
+      "era possession"
     ],
-    "og_title": "2026, the intern living alone for the first time",
-    "og_description": "Payday is ten days off and the deposit was yesterday. Ten days of a first flat.",
+    "og_title": "2026: The Door Lock of My First Flat",
+    "og_description": "On the night I paid the deposit the door opened by itself. Someone was already living there.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-03"
   },
   "sns_promo_post": {
-    "text": "Payday is ten days away, the deposit was yesterday. Ten days of a 2026 intern. #AnUnlivedToday #10turnlife",
+    "text": "The first night in my new flat the door code had been changed. A stranger's ID in the closet. Five people had rented the same room. #AnUnlivedToday #FirstFlat #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#10turnlife"
+      "#FirstFlat",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "2026, an intern living alone for the first time",
-    "era_hook": "Payday is ten days off, the deposit was yesterday. Today I need a fridge.",
-    "era_intro": "Twenty-four, a six-pyeong room, first time living alone. After the deposit, 430,000 won is left in the account. Your first week at the company; at home the bedding is still on the floor. People call this period growing up, but for the person in it every day is a budget meeting.",
-    "era_visual_style": "Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+    "era_title": "2026: The Door Lock of My First Flat",
+    "era_hook": "On the night the deposit cleared, the door code had changed.",
+    "era_intro": "It took two years of interning to save the deposit. I signed the contract, and instead of a key I got a door code.\n\nThe first night, the code did not work. The building office said there was only one code, the one the landlord set.\n\nIn the closet I found a stranger's ID and a note. Do not live here.\n\nOn the inside wall of the closet there was writing scratched with a fingernail. The wall is thin.",
+    "era_visual_style": "small Seoul studio apartment at night, cardboard boxes, door lock panel, narrow closet, flat vector illustration, limited palette, muted concrete grey and phone light, subtle grain",
     "visual_era": "contemporary",
     "trending_keywords_used": [
       "전세 사기",
@@ -47,99 +48,236 @@
       "luck": 48,
       "reputation": 42
     },
-    "game_over_reason": "The account hit zero. The key to the room went back with it.",
+    "game_over_reason": "I packed and left. The deposit went to court.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "Moving day. Three boxes, bedding still on the floor. What do you buy at the shop nearby?",
-        "visual_prompt": "small studio apartment with moving boxes, bare floor, evening window, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "Night · The new flat",
+        "situation": "I carried the last box in and stood at the door lock. I pressed the code. Beep. The door did not open. I pressed again. Beep, beep. Red light.\n\nI called the building office. “Did you change the code?”\n\n“No. That flat has one code. The landlord set it.”\n\n“It does not open.”\n\nA pause. “Then someone changed it.” The line went dead.\n\nI sat on the stairs with my boxes. The deposit had cleared yesterday. My balance was four thousand won. At eleven at night the door opened by itself. As if someone inside had opened it for me.",
+        "visual_prompt": "studio apartment door at night, blinking red lock, boxes in the hallway",
         "visual_category": "era",
         "visual_tags": [
           "contemporary",
-          "room",
-          "move"
+          "apartment",
+          "night"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "Buy only the cheapest",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": 2,
-              "luck": 0,
-              "reputation": 0
-            },
-            "outcome_text": "Your body ached a little. The account grew a little thicker."
-          },
-          {
-            "id": "1B",
-            "label": "Buy a good duvet",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -9,
-              "luck": 1,
-              "reputation": 1
-            },
-            "outcome_text": "The first night was warm. You ate instant noodles three times instead."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "You agree to buy a secondhand fridge at half price. The seller asks for the delivery fee on top.",
-        "visual_prompt": "secondhand fridge on a handcart, phone in hand, street, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "deal",
-          "street"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "Pay the delivery fee and take it",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 1,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "The fridge came in. The door did not quite close."
-          },
-          {
-            "id": "2B",
-            "label": "Carry it yourself",
+            "label": "Go in and check the flat",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -12,
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I turned the light on. One shoe was on the shoe rack. A woman's. Not mine. The flat was empty. But the air smelled wrong. Not like someone had moved out. Like someone had been hiding.",
+            "flag": "entered"
+          },
+          {
+            "id": "1B",
+            "label": "Call the police first",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
               "wealth": -2,
-              "luck": -2,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "A patrol car came twenty minutes later. The officer opened the door and walked the flat once. “Nobody here. Is the owner around?” “I cannot reach the landlord.” He wrote in his notebook. “Try the estate agent tomorrow.”"
+          },
+          {
+            "id": "1C",
+            "label": "Listen carefully to how the door opened",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
               "reputation": 1
             },
-            "outcome_text": "You pulled your back. The fridge was perfect."
+            "outcome_text": "The lock hummed twice. That is the sound of a hand opening it from inside. Through the gap I looked in. The hall light reached the closet door. The closet door was very slightly open.",
+            "flag": "heard-open",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
+              ]
+            }
           }
         ],
-        "visual_group": "deal"
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Work out the new door code.",
+          "hint": "The landlord's number is on the contract. The same number as the contract date.",
+          "data": {
+            "answer": "1201",
+            "clue": "The contract date. Twelve, one, one."
+          },
+          "win": {
+            "text": "The door opened. The lock beeped and the motor turned twice. Inside the hall, a footstep sounded once.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "opened-door"
+          },
+          "lose": {
+            "text": "Wrong code. After three tries the lock shut itself for twenty seconds. The stair light went out.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Night · Inside the flat",
+        "situation": "The flat was clean. Too clean. No dust on the window frame, no water in the sink trap. Someone had cleaned this flat today.\n\nI opened the closet. Inside were a flashlight and an ID card. The photo was a man in his thirties. The name was Kim Dohyun. The address was this flat.\n\nBeside it was a note. The writing was hurried. “Do not live here. Get out of here.”\n\nOn the inside wall of the closet there were scratch marks. Several lines, like fingernails. One looked like a letter. I touched it and took my hand away. The wall was warm.",
+        "visual_prompt": "narrow closet interior, flashlight and ID card, scratch marks on the wall",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "closet",
+          "id"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Take the ID card and the note",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I put them inside my coat. I looked closely at the photo. In some light he could pass for late twenties. The picture was blurred. I put it in the inner pocket of my wallet."
+          },
+          {
+            "id": "2B",
+            "label": "Show the ID to the building office",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "The building manager looked at it a long time. “This man lived here. Some years ago.” “And now?” “He left.” He handed it back. “But parcels kept coming. In that name.”",
+            "flag": "asked-manager"
+          },
+          {
+            "id": "2C",
+            "label": "Shine the flashlight on the closet wall",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "The beam found the wall. The scratch marks were letters. Five of them. The wall is thin. Beside them an arrow pointed up. There was nothing above. Only the ceiling.",
+            "flag": "saw-arrow",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "ledger-memory"
+              ]
+            }
+          }
+        ]
       },
       {
         "turn": 3,
         "is_issue_event": true,
-        "situation": "First week as an intern, and the team leader treats unpaid overtime as normal.",
-        "visual_prompt": "office desk at night, empty chairs, laptop glow, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "Morning · The estate agent",
+        "situation": "The estate agent's office was shut. The agent next door came out. “They closed last week.”\n\n“I signed my contract there.”\n\n“That flat has gone four times this year.” He took out a cigarette. “Different names each time. Five landlords, in effect.”\n\n“You mean the same flat was rented to five people.”\n\n“Whether it was rented or not, I do not know.” He lit it. “There are just several contracts.”\n\nA thought went past me. Last night water ran next door. Someone took a shower at two in the morning. In this building you can tell one flat's shower from another's by the sound.",
+        "visual_prompt": "real estate office closed, neighboring agent smoking, morning street",
         "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "contemporary",
+          "street",
+          "realestate"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Take my contract to the registry office",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I pulled the register. One owner. The name matched my contract. Only the birth date was different. The landlord on my contract was born in 1972; the owner in the register in 1994.",
+            "flag": "saw-registry"
+          },
+          {
+            "id": "3B",
+            "label": "Ask the neighbouring agent for copies of the contracts",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“Do you have copies of the contracts for that flat?” He opened a drawer and took out a file. Four sheets. Four names. Four signatures. Two of the handwritings were the same. Even the ink was the same.",
+            "flag": "got-copies"
+          },
+          {
+            "id": "3C",
+            "label": "Check the resident list at the building office",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "One name per flat. My flat had Kim Dohyun on it, not me. The manager said, “The name was never changed. Tenants change so often.”",
+            "flag": "saw-list"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Noon · The office",
+        "situation": "I was late for work. An intern loses a day's wage for being late. A day's wage is more than four thousand won.\n\n“There was a problem at home.”\n\n“What problem with a home.” The team leader pushed a stack of papers over. “Overtime tonight. Finish all of this.” I looked at the clock. Eight.\n\nI sat down and the letters would not come in. All I could hear was last night. The shower at two. And the lock humming twice.\n\nI finished overtime and got home at eleven. The code I had set worked. But the balcony door was open. I had closed it that morning.",
+        "visual_prompt": "office at night, overtime, intern at a desk, phone screen showing time",
+        "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "contemporary",
           "office",
@@ -147,239 +285,503 @@
         ],
         "choices": [
           {
-            "id": "3A",
-            "label": "Stay as told",
+            "id": "4A",
+            "label": "Finish overtime and go straight home",
             "tags": [
-              "순응"
+              "계산"
             ],
             "stat_change": {
-              "health": -12,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": 2
+              "health": -4,
+              "wealth": 6,
+              "luck": 3,
+              "reputation": -1
             },
-            "outcome_text": "You left at two in the morning. The team leader said nothing the next day."
+            "outcome_text": "I got home at eleven. The balcony door was shut. I could not be sure it was shut because of me. I locked it and slept with a chair in front of the closet.",
+            "flag": "went-home"
           },
           {
-            "id": "3B",
-            "label": "Ask politely the next day",
+            "id": "4B",
+            "label": "Tell the team leader and leave a little early",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": -5,
-              "luck": 1,
+              "health": -2,
+              "wealth": -3,
+              "luck": 4,
               "reputation": 3
             },
-            "outcome_text": "The team leader paused. From that day the overtime was halved."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "Weekend, no plans. Wash the bedding, or lie down for the day?",
-        "visual_prompt": "studio room with sunlight, laundry basket, quiet afternoon, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "home",
-          "rest"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "Finish all the housework",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "The room was clean. You laughed alone in the evening."
+            "outcome_text": "“I think someone has been in my flat.” His face hardened. “Did you call the police?” “Not yet.” “Go.” He said. “That is more urgent than work.” I did not expect that.",
+            "flag": "told-desk"
           },
           {
-            "id": "4B",
-            "label": "Lie down for the whole day",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 3,
-              "wealth": -5,
-              "luck": 1,
-              "reputation": 0
-            },
-            "outcome_text": "You only looked at your phone. Monday felt a little less frightening."
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "At the team dinner the boss says loudly, \"You're the best of the interns.\"",
-        "visual_prompt": "team dinner table, raised glasses, warm light, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "dinner",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "Play to it on the spot",
+            "id": "4C",
+            "label": "Finish overtime and go to the agent's house",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": 0,
-              "luck": -1,
-              "reputation": 1
-            },
-            "outcome_text": "You stood out. The next day your work doubled."
-          },
-          {
-            "id": "5B",
-            "label": "Say thank you quietly",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": -3,
-              "luck": 1,
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
               "reputation": 2
             },
-            "outcome_text": "It was not too much. Teammates spoke to you easily."
-          },
-          {
-            "id": "5C",
-            "label": "Take the compliment briefly and give the credit to the team",
-            "tags": [
-              "정직",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -1,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "Those words stayed longer with your teammates than with the leader.",
-            "requires": {
-              "traits_any": [
-                "thrifty",
-                "ledger-memory"
-              ]
-            }
+            "outcome_text": "I went to the agent's house at night. He would not open the door. He spoke through it. “The landlord's number is on the contract. Call that.” “That number does not exist.” A pause. “Then I do not know either.”",
+            "flag": "called-number"
           }
         ],
-        "visual_group": "windfall"
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the moving-in paperwork into the right slots.",
+          "hint": "Contract, receipts, landlord papers. Mark anything with a different birth date.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "contract",
+                "label": "Contract",
+                "icon": "契"
+              },
+              {
+                "id": "receipt",
+                "label": "Receipts",
+                "icon": "₩"
+              },
+              {
+                "id": "other",
+                "label": "Name differs",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "d1",
+                "label": "Lease",
+                "note": "my name",
+                "bin": "contract"
+              },
+              {
+                "id": "d2",
+                "label": "Maintenance bill",
+                "note": "this month",
+                "bin": "receipt"
+              },
+              {
+                "id": "d3",
+                "label": "Resident record",
+                "note": "Kim Dohyun",
+                "bin": "other"
+              }
+            ]
+          },
+          "win": {
+            "text": "The papers sorted. At the bottom of the record was a change of householder history. Five changes. Five names. All the same flat.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-docs"
+          },
+          "lose": {
+            "text": "The papers mixed. A receipt slid under a box. Later I could not find the deposit receipt.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
       },
       {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "A friend says they are about to be caught in a deposit scam and asks for help checking.",
-        "visual_prompt": "two people with documents at a cafe table, phone lit, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Night · The rooftop stairs",
+        "situation": "I went out at night to take the rubbish down. One shoe lay on the landing. The shoe I had seen on the rack the first night.\n\nI went up the stairs. There was a door to the roof. It was locked, but the padlock was new.\n\nComing down, the flat below opened. A man came out. Thirties, long unshaven. He froze when he saw me.\n\n“Hello. I just moved in. Do you live upstairs?”\n\nHe did not answer. He looked at the rubbish bag in my hand. Then he said, “Do not open that closet.”\n\n“Why.”\n\n“If you open it…” He stopped. “If you open it, that man comes out.”",
+        "visual_prompt": "stairwell at night, a barefoot man in the doorway, new padlock on the rooftop door",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "contemporary",
-          "cafe",
-          "papers"
+          "stairwell",
+          "stranger"
         ],
         "choices": [
           {
-            "id": "6A",
-            "label": "Go through the contract together",
+            "id": "5A",
+            "label": "Take hold of him and ask his name",
             "tags": [
-              "정직"
+              "과감"
             ],
             "stat_change": {
-              "health": -7,
-              "wealth": -7,
-              "luck": 1,
-              "reputation": 4
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "There was a problem in the registry. Your friend stopped the deal."
+            "outcome_text": "I took his arm. He did not pull away. Oddly, there was no strength in him. “What is your name.” “Kim Dohyun.” I thought of the ID in my pocket. Thinner in the face than the photo. “You lived in this flat.” “I live in it.”",
+            "flag": "met-dohyun"
           },
           {
-            "id": "6B",
-            "label": "Say you don't know much",
+            "id": "5B",
+            "label": "Go straight up and check the closet",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I ran up and opened the closet. The flashlight and ID were still there. But the scratches on the inside wall had grown. Beside The wall is thin there was a new word. Up.",
+            "flag": "checked-closet"
+          },
+          {
+            "id": "5C",
+            "label": "Say nothing and shut the door",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": -3
+              "health": 2,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -2
             },
-            "outcome_text": "Your friend signed alone. Three months later the calls stopped."
+            "outcome_text": "I went in and locked the door. All night there were footsteps. Above, and beside. I pulled the blanket over my head and waited for morning.",
+            "flag": "stayed-in"
           }
-        ],
-        "visual_group": "deal"
+        ]
       },
       {
-        "turn": 7,
+        "turn": 6,
         "is_issue_event": false,
-        "situation": "Colleagues want to order delivery. The cost each is not small.",
-        "visual_prompt": "office desks with food app on screen, lunchtime, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "3 a.m. · The rooftop",
+        "situation": "At three in the morning there was a sound above. A chair being dragged, then water. Someone was living on the roof.\n\nI went up. The padlock was on, but the hasp was loose. It came off in my hand. The door opened.\n\nThe room was small but lived in. One mat, one electric pad, two water jugs. A calendar on the wall, and today's date circled.\n\nA notebook lay on the desk. Dates and names. Five names, with amounts beside them. All of them deposits.\n\nOn the last line were my name and my deposit.",
+        "visual_prompt": "rooftop room at 3am, mattress, water jugs, notebook with five names and deposits",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "contemporary",
-          "office",
-          "lunch"
+          "rooftop",
+          "notebook"
         ],
         "choices": [
           {
-            "id": "7A",
-            "label": "Order together",
+            "id": "6A",
+            "label": "Take the notebook down with me",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "I put it inside my coat and shut the door. I hung the hasp back. On the stairs the flat below opened. I did not stop walking and went into my flat."
+          },
+          {
+            "id": "6B",
+            "label": "Wait in the rooftop room for Kim Dohyun",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -9,
-              "luck": 0,
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
               "reputation": 2
             },
-            "outcome_text": "The table was loud. The afternoon was bearable."
+            "outcome_text": "I sat on the mat and waited. At four the door opened. Kim Dohyun came in. He did not look surprised to see me. “So you got this far.” He sat down. “Then I will tell you.”",
+            "flag": "waited-dohyun"
           },
           {
-            "id": "7B",
-            "label": "Take out your lunchbox",
+            "id": "6C",
+            "label": "Take nothing and go down to call the police",
             "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": -1,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "You kept the account. But you were left out of the conversation."
-          },
-          {
-            "id": "7C",
-            "label": "Skip the group order, pay for your own, and use the time on the deck",
-            "tags": [
-              "계산"
+              "정직"
             ],
             "stat_change": {
               "health": -1,
               "wealth": -2,
-              "luck": 1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "“Someone is living on the roof. Without the owner.” An officer came. When he opened the roof door the room was empty. No mat, no jugs. Only the notebook was left.",
+            "flag": "called-police"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "Morning · The office",
+        "situation": "I went to work in the morning. The team leader called me into the meeting room. Two other interns were there.\n\n“We are cutting staff this month.” He passed a paper around. “One intern's contract ends.”\n\n“On what basis.”\n\n“Performance.”\n\nI looked at last month's performance sheet. My numbers were the highest. But the dates were strange. My overtime days had been moved under other names.\n\n“This sheet looks altered.”\n\nHe looked at me. “Not altered. It is not yours.” He closed the file. “A man with problems at home cannot work.”",
+        "visual_prompt": "office meeting room, performance sheet, three interns, morning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "meeting"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Prove my overtime from the system",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "“My overtime is all in the company system. Access records and work logs.” He looked at the sheet again. “Then who made this sheet.” The room went quiet. The intern beside me bowed his head.",
+            "flag": "proved-work"
+          },
+          {
+            "id": "7B",
+            "label": "Write my resignation first",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 3,
               "reputation": 2
             },
-            "outcome_text": "Having costed your lunchbox, you had money left for transport this month.",
+            "outcome_text": "I wrote it out and handed it in. He held it a long time. “Fix your flat first and come back.” “Then there will be no seat.” “There will not.” He was an honest man."
+          },
+          {
+            "id": "7C",
+            "label": "Say nothing and leave the room",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "I went back to my desk and sorted papers. The intern next to me said quietly, “The team leader did not make that sheet.” “Who did.” “He told someone to.”"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Evening · The flat",
+        "situation": "I came home in the evening and looked at the closet wall again. The scratches had grown. The wall is thin. Up.\n\nUp. I put the flashlight on the closet ceiling. One board was a different colour. I pushed it and it lifted. A loft.\n\nIn the loft were blankets, instant noodle boxes, and a bundle of contracts. Five sheets. Five names. Five people, all the same flat. Every contract carried a landlord's signature and a stamp below it. The stamp was the same on all five.\n\nAnd on the top contract a photo was pasted. The landlord's ID photo. It was Kim Dohyun. A Kim Dohyun without the beard.",
+        "visual_prompt": "secret loft above the closet, blankets, instant noodle boxes, five contracts",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "contemporary",
+          "loft",
+          "contracts"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Bring the five contracts down",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "I took all five. But there was a sixth. A contract with no signature yet. Only the landlord's name filled in. And that name was not Kim Dohyun. It was another name.",
+            "flag": "five-contracts"
+          },
+          {
+            "id": "8B",
+            "label": "Call Kim Dohyun up to look at the loft with me",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I knocked on the flat below. He came out. When he saw the loft his face hardened. “So that is where it was.” He climbed up and opened the contracts one by one. His hands shook. “This is my father's stamp.”",
+            "flag": "showed-dohyun"
+          },
+          {
+            "id": "8C",
+            "label": "Leave the loft and send photos to the police",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I photographed it with my phone and filed it with the police. No reply came. That night someone emptied the loft. All that was left were empty noodle boxes.",
+            "flag": "sent-photos"
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Read what was scratched into the closet wall.",
+          "hint": "Hold the flashlight at a low angle. Ink is left in the grooves.",
+          "data": {
+            "text": "벽은 얇다 위",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "The wall is thin. Up. Two sentences. Where the wall led, and where the next place was.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-words"
+          },
+          "lose": {
+            "text": "The light shook and the letters vanished. There was nothing on the wall again.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Night · The flat",
+        "situation": "The doorbell rang at night. Three people outside. The building manager, and two I did not know.\n\n“I am the son of the owner.” One said. “My father has disappeared. His things should be in this flat.”\n\n“Who is your father.”\n\n“The owner of this flat.”\n\nI opened the door half way and looked at him. Late twenties. He looked exactly like the landlord's photo on the contract. The owner in the register, born 1994.\n\n“I rented this flat.” I said. “The landlord is someone else.”\n\n“My mother?” He said. “My mother is gone too. Since last month.”",
+        "visual_prompt": "three people at the apartment door at night, a young man resembling the owner",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "apartment",
+          "door"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Let him in and show him the loft",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I opened the door. The three came in and looked around. I showed them the loft. He picked up one contract. “This is my mother's hand. But this name is my father's.” He sat down against the wall.",
+            "flag": "let-in"
+          },
+          {
+            "id": "9B",
+            "label": "Call the police",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "I called the police. While we waited the three stood in the corridor. When the officer came they spoke. “We are the owner's family. We filed a missing person report.” The officer looked at me. “Are you not acquainted?”"
+          },
+          {
+            "id": "9C",
+            "label": "Shut the door and take the contracts to the agent",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I shut the door. The bell rang three more times. I went out the back and to the agent's house. He looked at the five contracts and said nothing. Then, “I saw those. That is why I closed the office.”",
+            "flag": "went-agent"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Before dawn · The rooftop",
+        "situation": "I went up to the roof before dawn. The door was open. Kim Dohyun sat inside. Contracts were on his knees.\n\n“My father did it.” He spoke first. “He bought this building and rented the same flat over and over. When a tenant left he did not return the deposit. The ones who could not get their money back could not leave. So the flat was never empty, and he rented it again.”\n\n“And you.”\n\n“I was the first tenant.” He laughed. “I could not get out, so I live here. My father never gave me the deposit back.”\n\n“Where is your father.”\n\nHe lifted a contract. The last one. No signature. “My father is inside the wall of this flat.”",
+        "visual_prompt": "rooftop room before dawn, man sitting with contracts, the last unsigned contract",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "contemporary",
+          "rooftop",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Go down and check the wall",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "I knocked on the closet wall. The sound was hollow. I tore the paper and found plywood, and behind the plywood a space. Inside were a suitcase and papers. No person.",
+            "flag": "opened-wall"
+          },
+          {
+            "id": "10B",
+            "label": "Make him come with me to the police",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "“Come with me. To the station.” He shook his head. “I cannot. If I go out I get arrested.” “Why.” “Squatting.” I sat down in front of him. “Then I will take you. If I report it, it is not squatting.”",
+            "flag": "with-dohyun"
+          },
+          {
+            "id": "10C",
+            "label": "Take the contracts down and report it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I took six contracts down. Kim Dohyun did not come. “That one is not mine,” he said. “That man is still alive. Not in the wall. In another flat.”",
+            "flag": "took-six",
             "requires": {
               "items_all": [
                 "ct-calc"
@@ -387,165 +789,191 @@
             }
           }
         ],
-        "visual_group": "crowd"
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the rooftop padlock.",
+          "hint": "The padlock is new but the hasp is loose. Try pulling it.",
+          "data": {
+            "cue": "A new padlock, a loose hasp. This door was not made to stay shut."
+          },
+          "win": {
+            "text": "The hasp came off. The door opened. One mat, two water jugs, and five contracts.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-rooftop",
+            "item": "ct-calc"
+          },
+          "lose": {
+            "text": "The hasp held. Inside, a footstep stopped.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
       },
       {
-        "turn": 8,
+        "turn": 11,
         "is_issue_event": false,
-        "situation": "The card bill and the maintenance fee land together at month's end. Forty thousand won left.",
-        "visual_prompt": "phone banking screen, calculator, dim room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "Morning · The flat",
+        "situation": "The police came to the flat. Two of them. They opened the closet wall. A space appeared. One suitcase, one file, one phone.\n\nThe phone was plugged into a charger. The screen came on. No lock. Twenty-three messages, all from the same number. “I can leave. Give me the deposit.”\n\nNo replies. The last message was four months old.\n\nThe officer asked me, “What is the landlord's name on this contract.”\n\n“Kim Jeongsook.”\n\n“A death report was filed for her three months ago.”",
+        "visual_prompt": "police in the apartment, opened wall cavity, phone and documents",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "contemporary",
-          "bill",
-          "money"
+          "apartment",
+          "police"
         ],
         "choices": [
           {
-            "id": "8A",
-            "label": "Tell your parents",
+            "id": "11A",
+            "label": "Hand the five contracts to the police",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": 1,
-              "luck": 1,
-              "reputation": -1
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 7
             },
-            "outcome_text": "You heard a sigh over the phone. The transfer came the next morning."
+            "outcome_text": "The officer turned them one by one. “These signatures. Are they the same person?” “I do not know. But the stamps are the same.” He nodded. “This is a fraud case.”",
+            "flag": "gave-police"
           },
           {
-            "id": "8B",
-            "label": "Borrow from a friend",
+            "id": "11B",
+            "label": "Tell the police about Kim Dohyun",
             "tags": [
               "의리"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -1,
-              "luck": -2,
-              "reputation": 0
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "The friend sent it at once. Until you paid it back, your mind was heavy."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "Intern review week. A colleague offers to present your deck for you.",
-        "visual_prompt": "presentation screen, two laptops, meeting room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "office",
-          "tension"
-        ],
-        "choices": [
+            "outcome_text": "“There is a man on the roof. The first tenant. He was defrauded and could not leave.” The officers looked at each other. “Can you bring him?” When I went up the roof was empty. Only the mat was left.",
+            "flag": "told-about-dohyun"
+          },
           {
-            "id": "9A",
-            "label": "Let them",
+            "id": "11C",
+            "label": "Check my deposit first",
             "tags": [
-              "안전"
+              "계산"
             ],
             "stat_change": {
               "health": -1,
-              "wealth": -4,
-              "luck": 2,
-              "reputation": -2
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 0
             },
-            "outcome_text": "The presentation was smooth. The colleague took the questions."
-          },
-          {
-            "id": "9B",
-            "label": "Present it myself",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -9,
-              "wealth": -3,
-              "luck": -3,
-              "reputation": 4
-            },
-            "outcome_text": "Your voice shook. But you answered in your own words."
-          },
-          {
-            "id": "9C",
-            "label": "Present it myself and name the colleague first",
-            "tags": [
-              "과감",
-              "의리"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -2,
-              "luck": 1,
-              "reputation": 5
-            },
-            "outcome_text": "The colleague took the questions after. Your name stayed too.",
-            "requires": {
-              "min_stats": {
-                "reputation": 50
-              }
-            }
+            "outcome_text": "I opened my account. Yesterday's deposit was still there. I checked the transfer record. The receiving account was not the landlord's. It was an estate company. The representative of that company was Kim Jeongsook.",
+            "flag": "checked-deposit"
           }
-        ],
-        "visual_group": "crisis"
+        ]
       },
       {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "Payday. The first salary lands, and the landlord says the maintenance fee is going up.",
-        "visual_prompt": "bank app on phone, small room, morning light, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Evening · The flat",
+        "situation": "I packed in the evening. The police said to leave within two days. The flat would be seized. The deposit would have to be recovered in court. Court would take a year.\n\nWith the last box packed, I opened the closet one more time. The scratches were still there. The wall is thin.\n\nAbove them a new line had appeared. Made today. Thank you.\n\nI touched it with my finger. The wall was cold. There were no more footsteps. Instead someone outside the window called my name. I turned. Nobody.",
+        "visual_prompt": "packed boxes in the studio, closet wall with new scratch marks, evening",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "contemporary",
-          "room",
-          "morning"
+          "apartment",
+          "evening"
         ],
         "choices": [
           {
-            "id": "10A",
-            "label": "Look for somewhere to move",
+            "id": "12A",
+            "label": "Prepare the deposit case and go back to work",
             "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "The new room was a little bigger. Moving day came ten days later."
-          },
-          {
-            "id": "10B",
-            "label": "Negotiate and stay",
-            "tags": [
-              "정직"
+              "자립"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -2,
-              "luck": 1,
-              "reputation": 2
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 7
             },
-            "outcome_text": "The landlord raised it by fifty thousand. Six pyeong stayed six pyeong."
+            "outcome_text": "I went to work the next day and told the team leader everything. He closed his papers. “If you need court documents, ask the company legal team.” That sentence carried me through the winter.",
+            "flag": "fought"
+          },
+          {
+            "id": "12B",
+            "label": "Find another flat together with Kim Dohyun",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -6,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "We found a room with no deposit. Two people, one room. Small, but we set the door code together. He smiled for the first time. “This door does not change.”",
+            "flag": "together",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          },
+          {
+            "id": "12C",
+            "label": "Leave my name in the loft before I go",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I wrote my name and the date in pencil on the loft wall. Under it I wrote one more line. The people who lived in this flat. Five names, then mine as the sixth. And a question mark at the end.",
+            "flag": "left-name"
           }
         ],
-        "visual_group": "crowd"
+        "echoes": [
+          {
+            "flag": "saw-registry",
+            "label": "The birth date in the register",
+            "line": "The landlord on the contract was born in 1972; the owner in the register in 1994.",
+            "choice": {
+              "id": "12D",
+              "label": "Set the register and the contract side by side",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 5
+              },
+              "outcome_text": "“The landlord on the contract was born in 1972. The owner in the register was born in 1994. Mother and son use the same name.” The officer looked from one to the other. “This was planned from the start.”"
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
       "id": "ct-intern-name",
       "title": "The Name on the First Payday",
-      "hint": "Ask for help, and keep the dates you promise.",
+      "hint": "Ask for help, and keep the dates you promise. Check the inside of the closet.",
       "condition": {
         "min_stats": {
-          "reputation": 46
+          "reputation": 52
         },
         "tags_all": [
           "정직"
@@ -554,15 +982,15 @@
       }
     },
     "hidden_ending": {
-      "title": "An Adult in Six Pyeong",
-      "description": "The account was not thick and the room was small. Yet when people came in, they let out their breath. In those six pyeong you learned how to let people rest.",
+      "title": "The Grown-up of a Six-Pyeong Room",
+      "description": "The case took a year and half the deposit came back. A new tenant moved into that flat. The door code is set by the tenant now. At the bottom of the contract one small line has been added. The tenant sets the code.",
       "condition": {
         "min_stats": {
-          "reputation": 50,
-          "luck": 49
+          "reputation": 54,
+          "luck": 52
         },
         "items_all": [
-          "ct-receipt"
+          "ct-calc"
         ],
         "tags_all": [
           "정직"
@@ -572,27 +1000,27 @@
     },
     "endings": {
       "legendary": {
-        "title": "The Name That Started in Six Pyeong",
-        "description": "A permanent offer came, and the room stayed as it was. People thought of you in that room first.",
+        "title": "A Name That Started in Six Pyeong",
+        "description": "That winter the building owner was charged with fraud. Five tenants sued together. In spring the door of that flat opened with a code the tenant had chosen.",
         "condition": {
           "min_stats": {
-            "reputation": 51,
-            "wealth": 6
+            "reputation": 52,
+            "wealth": 26
           }
         }
       },
       "normal": {
-        "title": "Ten Days of a First Flat",
-        "description": "The fridge was secondhand and you cooked for yourself. The salary came in, and the room is still six pyeong.",
+        "title": "Ten Days of My First Flat",
+        "description": "I moved out in ten days. My things were fewer than when I came. Half the deposit came back, and that half paid the next deposit. This time I read the contract three times.",
         "condition": {
           "min_stats": {
-            "reputation": 44
+            "reputation": 38
           }
         }
       },
       "bad": {
-        "title": "The Key Returned",
-        "description": "You packed and left. What you missed most was not the fridge but the quiet of that room.",
+        "title": "The Key I Handed Back",
+        "description": "The deposit never came back. I quit the job too. I spent that winter on a friend's sofa. In spring I walked past the building. The door lock had been replaced.",
         "condition": {}
       }
     }

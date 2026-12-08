@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-11-29",
     "date": "2026-11-29",
-    "generated_at": "2026-11-29T21:00:00+09:00",
-    "generator": "factory-v1",
-    "source": "archive-backfill",
+    "generated_at": "2026-12-08T07:30:00+09:00",
+    "generator": "manual-rewrite-v11",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "조선 한양 필방 주인, 열 번의 붓",
-    "meta_description": "한양 서촌 필방 주인이 되어 보세요. 과거생과 서리, 관청의 요구 앞에서 열 번의 선택이 마지막 붓을 정합니다.",
+    "page_title": "조선 후기, 서촌 필방의 붓",
+    "meta_description": "문 앞에 죽은 사내가 내 붓을 쥐고 있었다. 붓대에 피로 쓴 글씨, 네 붓이 사람을 죽였다. 열세 장면의 고발.",
     "keywords": [
-      "조선 후기",
-      "한양 필방",
-      "붓 장인",
-      "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "조선 서촌 필방",
+      "붓장이",
+      "과거 부정",
+      "붓대 속 답안",
+      "시대 빙의"
     ],
-    "og_title": "조선 한양 필방 주인, 열 번의 붓",
-    "og_description": "한양 서촌 필방 주인이 되어 보세요. 과거생과 서리, 관청의 요구 앞에서 열 번의 선택이 마지막 붓을 정합니다.",
+    "og_title": "조선 후기, 서촌 필방의 붓",
+    "og_description": "내 붓이 사람을 죽였다고 적혀 있었다. 십 년 동안 그 붓으로 답안이 씌어졌다.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-11-29"
   },
   "sns_promo_post": {
-    "text": "붓 한 자루에 과거의 운명이 걸린 한양 서촌, 필방 주인의 열흘 #살아본적없는오늘 #10턴인생",
+    "text": "문 앞에 죽은 사내, 손에 내 붓. 붓대엔 피로 쓴 글씨. 십 년 동안 내 붓이 누군가의 답안을 썼다. #살아본적없는오늘 #필방 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
-      "#10턴인생"
+      "#필방",
+      "#스토리게임"
     ]
   },
   "game_data": {
-    "era_title": "조선 후기, 한양 서촌의 필방",
-    "era_hook": "붓 한 자루에 과거의 운명이 걸렸다. 오늘은 내 붓을 지키는 날.",
-    "era_intro": "한양 서촌 골목, 붓과 먹을 파는 작은 필방. 과거를 앞둔 선비들이 문을 두드리고, 그들 뒤로 서리와 상인과 관청이 줄을 잇는다. 붓은 값이 싸지만 붓을 쥔 사람의 이름은 비싸다. 오늘 아침, 문 밖에서 첫 손님이 문을 두드린다.",
-    "era_visual_style": "late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+    "era_title": "조선 후기, 서촌 필방의 붓",
+    "era_hook": "죽은 사내가 내 붓을 쥐고 있었다. 붓대에 붉은 글씨가 있었다.",
+    "era_intro": "한양 서촌에서 붓을 만든다. 낙관을 붓대 아래 찍고, 붓끝을 손으로 다듬는다. 이십 년 동안 그 일만 했다.\n\n새벽에 문을 열자 사내가 앉아 죽어 있었다. 손에 내 붓이 쥐어져 있었고, 붓대에 붉은 글씨가 있었다. 네 붓이 사람을 죽였다.\n\n삼 년 전 스승의 관을 메고 장지까지 간 것은 나다. 관이 무거웠다. 무거운 게 당연하다고 생각했다.\n\n그런데 어제, 죽은 사내가 사러 온 것은 붓이 아니었다. 붓을 돌려주러 왔다고 했다. 그 붓대 속에는 답안이 들어 있었다.",
+    "era_visual_style": "joseon hanok brush shop at dawn, hanging brushes on a wall rack, paper window light, stone alley, flat vector illustration, limited palette, muted ink black and paper white, subtle grain",
     "visual_era": "joseon",
     "trending_keywords_used": [
       "장인 수난",
@@ -47,147 +48,226 @@
       "luck": 50,
       "reputation": 44
     },
-    "game_over_reason": "먹은 아직 남았지만 글을 쓸 손이 없었다.",
+    "game_over_reason": "붓집 문이 닫혔다. 그해 과거는 예정대로 치러졌다.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "문 밖에서 첫 손님이 붓을 고른다. 값보다 붓대의 무게를 오래 살핀다.",
-        "visual_prompt": "small stationery shop interior, brushes hanging, ink stones, morning light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "scene": "새벽 · 필방 앞",
+        "situation": "문을 열자 사람이 앉아 있었다. 벽에 기대어 앉은 채였다. 손이 무릎 위에 있었고, 그 손에 내 붓이 쥐어져 있었다.\n\n젖은 흙 냄새와 다른 냄새가 섞여 있었다. 붓대에 글씨가 있었다. 붉은 것으로 쓴 글씨였다. “네 붓이 사람을 죽였다.”\n\n“이 사람 붓을 샀소?”\n\n골목에서 포도청 사람이 걸어오고 있었다. 누가 신고했는지 너무 빨랐다. 나는 붓대를 들여다봤다. 붓 끝이 젖어 있었다. 먹이 아니라 피였다.\n\n나는 이 붓을 만든 손을 안다. 붓대 아래쪽에 내 낙관이 찍혀 있었다. 내가 사흘 전에 만든 붓이었다.",
+        "visual_prompt": "dead man sitting against a brush shop wall at dawn, brush in his hand, red writing on the handle",
         "visual_category": "era",
         "visual_tags": [
           "joseon",
-          "shop",
-          "morning"
+          "alley",
+          "dawn"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "값을 낮춰 빨리 판다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -1,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "붓 한 자루가 팔렸다. 손님은 다음에도 왔지만 값을 깎으려 했다."
-          },
-          {
-            "id": "1B",
-            "label": "붓대에 이름을 새겨 준다",
+            "label": "붓을 그대로 두고 포도청을 기다린다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -5,
+              "health": -2,
+              "wealth": -4,
               "luck": 2,
-              "reputation": 2
+              "reputation": 4
             },
-            "outcome_text": "손님은 이름을 몇 번이나 들여다보았다. 붓값보다 그 이름이 오래 남았다."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "과거를 앞둔 선비가 붓을 외상으로 가져가겠다고 한다. 낙방하면 갚을 수 없다고 한다.",
-        "visual_prompt": "young scholar at a wooden counter, brush and paper, afternoon shadow, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "scholar",
-          "deal"
-        ],
-        "choices": [
+            "outcome_text": "포도청 사람이 붓을 집어 들었다. “네 낙관이 있구나.” 그들이 필방 안을 뒤졌다. 붓 스물 자루가 전부 바닥에 떨어 졌다. 나는 벽에 기대어 그것을 봤다."
+          },
           {
-            "id": "2A",
-            "label": "외상으로 준다",
+            "id": "1B",
+            "label": "붓대의 글씨를 손으로 문질러 지운다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 0,
-              "luck": -5,
-              "reputation": 1
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": -3
             },
-            "outcome_text": "선비는 붓을 품에 넣고 달려갔다. 약속은 방목과 함께 사라질 수도 있었다."
+            "outcome_text": "피가 손바닥에 묻었다. 글씨는 지워지지 않았다. 대신 손바닥에 붉은 자국이 남았다. 포도청 사람이 내 손을 봤다. “그건 뭐냐.” “붓을 닦았습니다.” 그가 내 손을 잡아 뒤집었다.",
+            "flag": "wiped-handle"
           },
           {
-            "id": "2B",
-            "label": "값을 받고 준다",
+            "id": "1C",
+            "label": "붓대를 부러뜨려 속을 확인한다",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": -4,
-              "luck": 1,
+              "wealth": 1,
+              "luck": 6,
               "reputation": 1
             },
-            "outcome_text": "선비는 주머니를 털어 값을 냈다. 붓은 팔렸고 장부는 맞았다."
+            "outcome_text": "붓대가 소리 없이 갈라졌다. 속이 비어 있었다. 안에 종이 조각이 말려 들어 있었다. 나는 그것을 손바닥으로 가렸다. 포도청 사람이 골목을 돌아 나왔다.",
+            "flag": "broke-brush",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "ledger-memory"
+              ]
+            }
           }
         ],
-        "visual_group": "deal"
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "붓대에 쓴 글씨를 읽어라.",
+          "hint": "피로 쓴 글씨는 마르면 검게 변합니다. 손끝으로 문질러 보세요.",
+          "data": {
+            "text": "네 붓이 사람을 죽였다",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "붓대에 새겨진 듯한 글씨가 드러났다. 앞부분에 작은 글씨가 더 있었다. 삼 년 전. 그 날짜를 나는 안다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "flag": "read-handle"
+          },
+          "lose": {
+            "text": "글씨가 번져 읽을 수 없게 되었다. 손바닥만 붉어졌다. 등 뒤에서 발소리가 멈췄다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "아침 · 골목",
+        "situation": "포도청 사람이 나를 골목에 세워 두고 필방으로 들어갔다. 골목 어귀에 사내 하나가 서서 나를 봤다. 관복이 아니었다. 양반도 아니었다. 말을 타지 않았는데 신이 좋았다.\n\n“붓장이요?”\n\n“그렇소.”\n\n“죽은 사람은 붓을 사러 왔던 게 아니오.” 그가 다가왔다. “붓을 돌려주러 왔던 거요. 자네 붓에 문제가 있었으니까.”\n\n“무슨 문제요.”\n\n“붓대 속에 든 것.” 그가 웃었다. “사흘 뒤에 과거가 있소. 그때가 되면 자네 필체로 쓴 답안이 성균관에 올라갈 거요.”\n\n그가 돌아섰다. “스승에게 물어보시오. 붓은 손을 기억한다고 하더군.”",
+        "visual_prompt": "narrow alley in hanok village, messenger in plain clothes blocking the path, morning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "alley",
+          "stranger"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "스승의 집으로 곧장 달려간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "스승의 집 문은 잠겨 있었다. 사흘째 잠긴 자국이었다. 담을 넘어 마당에 들어서자 재단 위에 미완성 붓이 놓여 있었다. 손때가 마르지 않았다.",
+            "flag": "went-master"
+          },
+          {
+            "id": "2B",
+            "label": "붓대 속 종이를 꺼내 읽는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "종이는 손톱만 했다. 안에 숫자 하나와 글자 둘이 있었다. 갑(甲) 삼(三). 과거 답안의 자리였다. 삼 년 전 답안에도 같은 숫자가 있었는지 나는 기억하려 했다.",
+            "flag": "read-slip"
+          },
+          {
+            "id": "2C",
+            "label": "사내의 뒤를 밟는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 0
+            },
+            "outcome_text": "그는 성균관이 아니라 서쪽 큰집으로 갔다. 대문에 하인이 넷이었다. 문패에는 영의정 댁이라 적혀 있었다. 그는 문지기에게 말없이 종이 한 장을 주고 들어갔다.",
+            "flag": "followed-man",
+            "requires": {
+              "traits_any": [
+                "street-smart",
+                "sharp-eye"
+              ]
+            }
+          }
+        ]
       },
       {
         "turn": 3,
-        "is_issue_event": true,
-        "situation": "사대부 저택의 서리가 붓을 대량으로 가져가며 값을 나중에 주겠다고 한다.",
-        "visual_prompt": "large gate of a noble house, servant with a wooden box, rain, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "is_issue_event": false,
+        "scene": "낮 · 필방",
+        "situation": "필방 안은 어질러져 있었다. 포도청이 다 뒤진 뒤였다. 붓 스물 자루가 부러져 바닥에 굴렀다. 나는 그것을 하나씩 주워 상자에 담았다.\n\n외상 장부가 벽에 걸려 있었다. 포도청이 이것은 보지 않았다. 붓은 값이 나가지 않으니 도둑맞을 일이 없고, 그래서 장부도 훔쳐 갈 이유가 없다.\n\n장부에는 이름과 날짜만 적혀 있었다. 죽은 사내 이름이 사흘 전에 있었다. 그 옆에 붓 두 자루. 그런데 그 위에, 같은 이름으로 엿새 전, 보름 전, 스무날 전에도 붓이 적혀 있었다.\n\n한 사람이 스무 날 동안 붓을 여섯 자루 샀다. 쓴 흔적도 없이.",
+        "visual_prompt": "brush shop interior in disarray, wall ledger, broken brushes on the floor, afternoon light",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "joseon",
-          "gate",
-          "rain"
+          "shop",
+          "ledger"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "값을 받지 않고 넘긴다",
+            "label": "장부를 떼어 품에 넣는다",
             "tags": [
-              "순응"
+              "계산"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": 0,
-              "luck": 0,
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
               "reputation": 1
             },
-            "outcome_text": "저택 사람이 나중에 값을 보냈다. 조금 늦었지만 조금 모자랐다."
+            "outcome_text": "장부를 품에 넣었다. 벽에 못 자국이 남았다. 나가려는데 문 앞에 아이가 서 있었다. “붓장이 아저씨.” 그가 손을 내밀었다. “누가 이걸 주라고 했어요.” 봉투였다. 안에 은 한 냥.",
+            "flag": "took-ledger"
           },
           {
             "id": "3B",
-            "label": "값을 먼저 받고 넘긴다",
+            "label": "장부를 벽에 그대로 두고 사본을 만든다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -4,
-              "luck": -4,
-              "reputation": 3
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
             },
-            "outcome_text": "서리는 눈썹을 올렸다. 대신 골목 사람들이 그 이야기를 좋아했다."
+            "outcome_text": "종이에 옮겨 적었다. 손이 떨려 글씨가 흐려졌다. 원본은 제자리에 걸었다. 다음 날 아침 그 장부는 벽에 없었다. 못만 남아 있었다.",
+            "flag": "copied-ledger"
           },
           {
             "id": "3C",
-            "label": "서리에게 지난번 외상 장부를 조용히 내민다",
+            "label": "이름을 하나씩 기억하며 장부를 넘긴다",
             "tags": [
-              "계산",
-              "정직"
+              "계산"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 4,
-              "luck": 1,
-              "reputation": 3
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
             },
-            "outcome_text": "서리는 장부를 보고 값을 다시 계산했다. 말은 필요 없었다.",
+            "outcome_text": "스물두 이름이었다. 그중 넷이 올해 과거에 오른 사람들이었다. 셋은 붓을 한 자루씩 샀고, 하나만 여섯 자루를 샀다. 여섯 자루 산 사람은 죽은 사내의 형이었다.",
+            "flag": "known-names",
             "requires": {
               "traits_any": [
                 "ledger-memory",
@@ -196,148 +276,794 @@
             }
           }
         ],
-        "visual_group": "crisis"
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "장부의 붓을 이름별로 갈라 세어라.",
+          "hint": "이름이 같으면 한 칸에 모으세요. 여러 번 산 사람이 있습니다.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "one",
+                "label": "한 자루",
+                "icon": "一"
+              },
+              {
+                "id": "many",
+                "label": "여러 자루",
+                "icon": "多"
+              },
+              {
+                "id": "none",
+                "label": "장부에 없음",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "b1",
+                "label": "김생",
+                "note": "스무 날 새 여섯",
+                "bin": "many"
+              },
+              {
+                "id": "b2",
+                "label": "박 진사",
+                "note": "한 번",
+                "bin": "one"
+              },
+              {
+                "id": "b3",
+                "label": "이 서방",
+                "note": "이름 없음",
+                "bin": "none"
+              }
+            ]
+          },
+          "win": {
+            "text": "여섯 자루를 산 이름은 하나뿐이었다. 김생. 죽은 사내였다. 그는 붓을 쓰지 않고 모으고 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "counted-brushes",
+            "item": "jo-ledger"
+          },
+          "lose": {
+            "text": "장부가 찢어졌다. 종이 조각이 바닥에 흩어졌다. 나는 무릎을 꿇고 그것을 주웠다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
       },
       {
         "turn": 4,
-        "is_issue_event": false,
-        "situation": "오후, 손님이 끊겼다. 낙향한 문인이 글씨를 써 달라며 먹을 갈고 있다.",
-        "visual_prompt": "quiet shop, an old writer grinding ink, paper spread on the floor, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "is_issue_event": true,
+        "scene": "저녁 · 성균관 앞",
+        "situation": "성균관 앞에 방이 붙었다. 사흘 뒤 과거. 응시생들이 밤낮으로 글을 외웠다. 그들 중 누가 붓을 사러 왔는지 나는 알았다. 이십 년 동안 이 골목에서 붓을 만들어 왔으니까.\n\n“올해는 삼백 명이 든다더라.”\n\n“삼백 명 중에 오를 사람은 스물아홉이고.”\n\n누가 웃었다. “돈 있는 집은 답안을 사겠지.”\n\n웃음이 크지 않았다. 다들 아는 이야기였으니까. 나는 그 자리에 서서 붓대 속 종이를 떠올렸다. 갑 삼. 답안의 자리. 답안 한 장에 은 스무 냥. 붓 하나에 은 한 푼. 스무 배의 값이 붓대 속에 들어 있었다.",
+        "visual_prompt": "crowd and exam notice in front of the national academy, evening, scholars with brushes",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "joseon",
-          "writer",
-          "calm"
+          "academy",
+          "crowd"
         ],
         "choices": [
           {
             "id": "4A",
-            "label": "글씨를 써 주고 값을 받는다",
+            "label": "붓대 속 종이를 성균관에 고한다",
             "tags": [
-              "계산"
+              "정직"
             ],
             "stat_change": {
-              "health": 1,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": 1
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 6
             },
-            "outcome_text": "글씨는 잘 나왔다. 값은 적었지만 오후가 길지 않았다."
+            "outcome_text": "성균관 문지기에게 종이를 냈다. 그는 그것을 받아 들고 나를 오래 봤다. “이런 것은 대신(臺諫)에 내야 하오.” 그는 종이를 돌려주지 않았다. 나는 빈손으로 돌아왔다.",
+            "flag": "reported"
           },
           {
             "id": "4B",
-            "label": "차를 내고 이야기를 듣는다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "문인은 서울 소식을 오래 이야기했다. 그중 한 가지가 나중에 값이 되었다."
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "다락에서 오래된 먹이 나왔다. 빛깔이 남다르다.",
-        "visual_prompt": "attic of an old shop, dusty ink sticks, single beam of light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "attic",
-          "ink"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "값을 알아보고 비싸게 판다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 2,
-              "luck": -1,
-              "reputation": 1
-            },
-            "outcome_text": "먹은 좋은 값에 팔렸다. 사 간 사람은 아무 말 없이 가져갔다."
-          },
-          {
-            "id": "5B",
-            "label": "제자에게 나눠 준다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 3
-            },
-            "outcome_text": "제자는 먹을 받고 한참을 절했다. 훗날 그 제자가 붓을 대신 팔러 왔다."
-          }
-        ],
-        "visual_group": "windfall"
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "서책 상인이 판본을 함께 찍자고 한다. 대신 당신 이름은 빼자고.",
-        "visual_prompt": "book merchant with printed sheets, wooden press, dim back room, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "books",
-          "press"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "이름을 빼고 참여한다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 1,
-              "luck": 0,
-              "reputation": -4
-            },
-            "outcome_text": "책은 잘 팔렸다. 책 뒤에는 다른 이름만 남았다."
-          },
-          {
-            "id": "6B",
-            "label": "이름을 넣어 달라고 한다",
+            "label": "응시생들에게 붓대를 검사하겠다고 알린다",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -5,
-              "wealth": -4,
-              "luck": -3,
-              "reputation": 4
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "상인은 한참 망설였다. 이름은 작게, 그래도 들어갔다."
+            "outcome_text": "“제 붓 중에 속이 빈 것이 있습니다. 값 없이 바꿔 드리겠습니다.” 응시생들이 웃었지만 몇은 얼굴이 굳었다. 그중 하나가 나를 따라왔다. “그 붓, 누가 만들었소.” “저입니다.” “누가 시켰소.”",
+            "flag": "offered-check"
+          },
+          {
+            "id": "4C",
+            "label": "값을 올려 붓을 팔아 증거를 모은다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "붓 값을 세 배로 올렸다. 어차피 사야 하는 사람들은 샀다. 은을 모아 두었다. 나중에 무슨 일이 생기면 이 돈으로 사람을 사야 할지도 모른다. 그 생각을 하면서도 나는 값을 받았다."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "밤 · 과거장 뒤",
+        "situation": "과거장은 성균관 뒤편에 있었다. 밤에 담을 넘었다. 답안을 넣는 함이 마당에 세 개 놓여 있었다. 뚜껑에 봉인이 붙어 있었다.\n\n봉인을 뜯는 것은 쉽지 않았다. 종이가 두 겹이고, 관인이 그 위를 눌렀다. 나는 봉투를 들고 촛불 아래로 갔다.\n\n갑 삼. 함 하나에 답안 스물아홉 장. 그중 세 번째 장이 갑 삼이었다.\n\n봉인을 뜯으면 그 답안을 볼 수 있다. 그리고 뜯은 흔적이 남으면, 내일 아침 과거가 무효가 된다. 삼백 명이 십 년을 걸린 하루가 취소된다.",
+        "visual_prompt": "night courtyard behind exam hall, three sealed boxes, candle, brush in hand",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "exam",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "봉인을 뜯어 답안을 본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": -2
+            },
+            "outcome_text": "봉인이 소리 없이 갈라졌다. 세 번째 장을 꺼냈다. 글씨가 나와 같았다. 획 하나까지 같았다. 나는 답안을 접어 품에 넣었다. 그 순간 마당에 불이 켜졌다.",
+            "flag": "opened-seal"
+          },
+          {
+            "id": "5B",
+            "label": "봉인 흔적을 남기지 않고 돌아선다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "봉인을 원래대로 붙였다. 손이 떨려 관인이 조금 비뚤었다. 담을 넘어 나왔다. 뒤에서 누가 기침을 했다. 돌아봤지만 아무도 없었다."
+          },
+          {
+            "id": "5C",
+            "label": "함을 통째로 바꿔치기한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": -3
+            },
+            "outcome_text": "빈 함 하나를 미리 준비해 갔다. 답안을 옮기고 빈 함을 놓았다. 무거웠다. 담을 넘다 함 모서리가 벽에 부딪혔다. 소리가 골목까지 갔다.",
+            "flag": "swapped-box",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "봉인을 원래 자리에 정확히 눌러라.",
+          "hint": "관인을 봉인 위 표시된 자리로 옮기고 꾹 누르세요. 조금만 비뚤아도 흔적이 남습니다.",
+          "data": {
+            "x": 0.64,
+            "y": 0.45,
+            "pressLabel": "봉인 누르기"
+          },
+          "win": {
+            "text": "관인이 봉인 위에 정확히 겹쳤다. 종이가 살짝 젖었지만 아무도 알아보지 못할 것이다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sealed-clean"
+          },
+          "lose": {
+            "text": "관인이 비뚤게 찍혔다. 봉인이 접힌 자리가 생겼다. 나는 손으로 문질러 보았지만 종이는 기억하고 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -2
+            }
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "새벽 · 스승의 집",
+        "situation": "스승의 집 마당은 비어 있었다. 삼 년 전 스승이 죽었을 때도 이렇게 비어 있었다. 나는 그때 관을 메고 장지를 골랐다.\n\n재단 위에 붓이 놓여 있었다. 손때가 새것이었다. 붓대 아래 내 낙관이 찍혀 있었다.\n\n스승은 내 낙관을 쓰지 않았다. 스승은 자기 낙관을 썼다. 그런데 이 붓에는 내 낙관이 있었다.\n\n벽에 걸린 붓 꾸러미를 내렸다. 하나씩 풀어 봤다. 전부 같은 낙관. 전부 내 붓. 스승의 방에 내 붓이 스물이나 있었다.\n\n나는 앉아서 손을 봤다. 이 붓들을 만든 손. 내 손이었다. 그런데 나는 기억하지 못한다.",
+        "visual_prompt": "empty master courtyard, brush rack with twenty brushes, all bearing the same seal",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "courtyard",
+          "brushes"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "붓을 전부 챙겨 필방으로 가져간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "보퉁이에 스물 자루를 쌌다. 무거웠다. 골목을 나서는데 마당 쪽에서 발소리가 났다. 돌아보니 아무도 없었다. 재단 위에 있던 붓만 없어져 있었다.",
+            "flag": "took-brushes"
+          },
+          {
+            "id": "6B",
+            "label": "붓대마다 속을 확인한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "스물 중 넷이 비어 있었다. 넷 다 같은 크기. 넷 다 같은 날 만들어진 듯했다. 나는 그중 하나를 꺾어 종이를 꺼냈다. 숫자가 적혀 있었다. 갑 삼. 그리고 다른 숫자 하나. 계(癸) 사(四).",
+            "flag": "checked-handles",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "ledger-memory"
+              ]
+            }
           },
           {
             "id": "6C",
-            "label": "내 이름을 넣고 판본 뒤에 장부 한 장을 붙인다",
+            "label": "재단에 내려앉아 스승을 기다린다",
             "tags": [
-              "정직",
+              "안전"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "해가 기울 때까지 앉아 있었다. 아무도 오지 않았다. 어두워지자 마당에 그림자가 하나 생겼다. 사람이 아니라 나무 그림자였다. 나는 일어나 문을 닫았다."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "낮 · 영의정 댁 문간",
+        "situation": "영의정 댁 문간은 골목 하나를 다 차지하고 있었다. 하인 넷이 문 앞에 서 있었고, 그 옆에 붓 장수가 하나 앉아 있었다. 나는 그를 알았다. 같은 골목에서 붓을 만드는 사람.\n\n“자네도 불렸나.”\n\n“무슨 일로.”\n\n“답안 붓을 대라고 하더군.” 그가 목소리를 낮췄다. “붓대 속이 비어야 한다고 하더니, 이제는 필체를 맞추라고 하더라.”\n\n“누구 필체를.”\n\n그가 나를 봤다. “자네 필체를.”\n\n문이 열렸다. 하인이 나를 불렀다. 안에서 누가 기다리고 있었다. 그를 보자 나는 숨을 삼켰다. 스승이었다. 삼 년 전에 내가 관을 메고 장지까지 갔던 사람.",
+        "visual_prompt": "large noble gate with servants, brush makers waiting, noon",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "joseon",
+          "gate",
+          "noble"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "스승 앞에 무릎을 꿇는다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": 1
+            },
+            "outcome_text": "무릎이 절로 꿇렸다. 스승이 내 머리 위에 손을 얹었다. “자라지 않았구나.” 손이 무거웠다. 그 무게가 예전과 같아서 나는 아무 말도 하지 못했다.",
+            "flag": "knelt"
+          },
+          {
+            "id": "7B",
+            "label": "관을 메고 장지에 갔던 일을 말한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“제가 관을 메고 장지까지 갔습니다. 흙을 덮었습니다. 그 관 안에 누가 있었습니까.” 스승이 웃었다. “돌이었지.” 그는 손을 내저었다. “돌은 무겁다. 사람은 가볍고.” 마당이 조용해졌다.",
+            "flag": "confronted-master"
+          },
+          {
+            "id": "7C",
+            "label": "필체를 맞춰 달라는 요구를 종이에 받아 온다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 5,
+              "luck": 4,
+              "reputation": -1
+            },
+            "outcome_text": "하인이 종이를 내밀었다. 요구 사항이 여섯 줄이었다. 그중 마지막 줄을 읽고 손이 멈췄다. “제자가 만든 붓으로 쓰는 것을 원칙으로 한다.” 나는 그 종이를 접어 품에 넣었다.",
+            "flag": "got-order"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "밤 · 필방 뒷방",
+        "situation": "필방 뒤에 붓을 말리는 방이 있다. 그 방 벽에 붓 스물 자루가 걸려 있었다. 내가 만든 것도 있고, 아닌 것도 있었다.\n\n아닌 붓은 붓대가 조금 길었다. 스승의 방식이었다. 스승은 붓대를 길게 만들어 손이 미끄러지지 않게 했다.\n\n긴 붓대 하나를 풀었다. 속이 비어 있었다. 종이가 나왔다. 답안 한 장이었다. 갑 삼. 필체는 나였다.\n\n그런데 끝에 붓은 다르게 눌려 있었다. 나는 문장을 쓸 때 마지막 획을 오른쪽으로 눌러 끝낸다. 이 답안은 왼쪽으로 눌러 끝냈다. 스승이 내 필체를 흉내 낸 것이다. 다만 손버릇 하나까지는 못 가져갔다.",
+        "visual_prompt": "brush drying room at night, long-handled brush opened, exam answer sheet unrolled",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "room",
+          "paper"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "답안을 들고 포도청으로 간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "포도청에 답안을 냈다. 포도청 사람은 답안을 읽다가 말았다. “이 글씨는 누구 것이오.” “제 글씨입니다.” “그런데 자네가 쓴 게 아니라고?” “그렇습니다. 흉내 낸 것입니다.”",
+            "flag": "gave-answer"
+          },
+          {
+            "id": "8B",
+            "label": "답안의 끝획을 그 자리에서 따라 써 본다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "내 붓으로 같은 문장을 썼다. 끝획이 오른쪽으로 눌렸다. 두 장을 나란히 놓으니 다르게 보였다. 그리고 같은 점이 하나 있었다. 두 글씨 모두 종이 끝에서 살짝 말려 올라갔다. 같은 붓을 쓴 흔적이었다.",
+            "flag": "proved-hand"
+          },
+          {
+            "id": "8C",
+            "label": "답안을 그대로 두고 나온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "답안을 다시 말아 넣고 붓대를 닫았다. 걸어 두고 방을 나왔다. 문 밖에 사람이 서 있었다. 죽은 사내와 닮은 얼굴이었다. “형을 찾으시오?” 내가 물었다. 그는 대답하지 않았다."
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "붓대 속 종이의 번호를 맞춰라.",
+          "hint": "답안의 자리 번호입니다. 갑은 첫째, 그다음 수를 읽으세요.",
+          "data": {
+            "answer": "0304",
+            "clue": "갑 삼. 그리고 계 사. 서로 다른 과거의 답안 번호입니다."
+          },
+          "win": {
+            "text": "갑 삼과 계 사. 서로 다른 해의 같은 자리. 같은 사람이 세 번 그 자리에 답안을 넣었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-number"
+          },
+          "lose": {
+            "text": "숫자를 잘못 돌렸다. 종이가 말려 들어가 다시 꺼낼 수 없게 되었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "새벽 · 필방",
+        "situation": "새벽에 연기 냄새로 깼다. 필방 뒤 말리는 방에서 연기가 나고 있었다. 나는 물을 끼얹고 들어갔다. 벽에 걸린 붓이 다 탔다. 붓대가 숯이 되어 바닥에 흩어져 있었다.\n\n한 자루만 남아 있었다. 긴 붓대. 스승의 붓. 그것도 반쯤 탔다.\n\n문 밖에 물동이가 놓여 있었다. 누가 불을 지르고 물동이를 두고 갔다. 물동이는 마을 공용 것이다. 우리 골목 물동이에는 표시가 있었다. 붉은 실을 감아 둔 자국.\n\n나는 그 자국을 봤다. 어제 영의정 댁 문간에서 하인이 든 물동이에도 같은 자국이 있었다.",
+        "visual_prompt": "burnt brush drying room at dawn, half burned long brush, water jar outside with red thread mark",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "fire",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "남은 붓을 챙겨 골목 사람들에게 보인다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "반쯤 탄 붓을 들고 골목으로 나갔다. 사람들이 모였다. “이 붓은 제 것이 아닙니다. 스승의 것입니다. 그리고 어젯밤 이 집에 불을 지른 사람은 영의정 댁 사람입니다.”"
+          },
+          {
+            "id": "9B",
+            "label": "물동이를 들고 영의정 댁으로 간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "물동이를 들고 대문 앞에 놓았다. 하인이 나왔다. “이 물동이가 어젯밤 우리 집 앞에 있었소.” 하인의 얼굴이 굳었다. 문이 닫혔다. 안에서 소리가 났다. 누가 누구를 부르는 소리.",
+            "flag": "returned-jar"
+          },
+          {
+            "id": "9C",
+            "label": "불을 끄고 아무 일도 없던 것처럼 붓을 다시 만든다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": -3,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "재를 쓸고 새 붓을 묶었다. 손이 기억했다. 붓을 묶는 동안 눈물이 났다. 왜 나는지 몰랐다. 재가 손등에 묻어 검은 줄이 생겼다."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "아침 · 붓 창고",
+        "situation": "필방 뒤에 작은 창고가 있다. 스승이 쓰던 창고였다. 삼 년 동안 열지 않았다. 자물쇠는 녹슬어 있었다.\n\n문을 열자 종이 냄새가 쏟아졌다. 답안이 쌓여 있었다. 백 장은 넘었다. 전부 같은 필체. 전부 내 필체.\n\n가장 아래 장을 꺼냈다. 십 년 전 것이다. 글씨가 조금 서툴렀다. 그때의 내 필체였다. 나는 그 장을 손에 들고 오래 서 있었다.\n\n나는 십 년 동안 붓을 만들었다. 스승은 십 년 동안 그 붓으로 답안을 썼다. 내가 만든 붓이 몇 사람을 과거에 올려 보냈는지, 이 종이 무게가 말해 주고 있었다.",
+        "visual_prompt": "old storeroom stacked with answer sheets, ten years of identical handwriting, morning",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "joseon",
+          "storeroom",
+          "paper"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "답안을 전부 마당으로 옮긴다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "백 장을 마당에 옮겼다. 무더기였다. 골목 사람들이 담 너머로 봤다. “이게 뭐요.” “십 년 동안 제 붓으로 쓴 답안입니다.” 아무도 웃지 않았다.",
+            "flag": "moved-answers"
+          },
+          {
+            "id": "10B",
+            "label": "가장 오래된 답안 한 장만 챙긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "십 년 전 장을 접어 품에 넣었다. 나머지는 그대로 두고 문을 닫았다. 자물쇠를 다시 채웠다. 증거는 많으면 무너진다. 하나면 충분하다.",
+            "flag": "kept-one"
+          },
+          {
+            "id": "10C",
+            "label": "답안을 태운다",
+            "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 5
+              "wealth": 0,
+              "luck": -1,
+              "reputation": -3
             },
-            "outcome_text": "장부가 붙은 책은 값보다 오래 남았다. 이름도 함께.",
+            "outcome_text": "마당에서 태웠다. 연기가 골목을 덮었다. 백 장이 타는 데 반 시진이 걸렸다. 재가 눈처럼 내렸다. 나는 그 앞에 서 있었다. 아무 말도 하지 않았다."
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "창고의 자물쇠를 열어라.",
+          "hint": "열쇠는 붓대 속에 들어 있습니다. 녹슨 자물쇠는 천천히 돌려야 열립니다.",
+          "data": {
+            "cue": "붓대 속에 열쇠가 하나. 스승은 열쇠를 붓 안에 숨기는 버릇이 있었다."
+          },
+          "win": {
+            "text": "자물쇠가 무너지듯 열렸다. 종이 냄새가 쏟아졌다. 답안 백 장. 전부 같은 필체.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-storeroom",
+            "item": "jo-sword"
+          },
+          "lose": {
+            "text": "열쇠가 부러졌다. 자물쇠는 그대로였다. 나는 문틈으로 안을 들여다봤다. 종이가 보였다.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "낮 · 영의정 댁 마당",
+        "situation": "마당에 사람이 늘어서 있었다. 스승이 가운데 서 있었고, 그 옆에 죽은 사내의 형이 있었다. 하인이 나를 끌고 들어왔다.\n\n“자네 붓으로 답안을 썼소.” 스승이 말했다. “그 답안으로 세 사람이 과거에 올랐소. 이제 그 사람들이 자네를 원하오.”\n\n“스승님이 쓰셨습니다.”\n\n“나는 붓을 쥔 적이 없네.” 그가 웃었다. “붓은 자네가 만들었고, 답안은 자네 필체요. 손은 자네 손이지.”\n\n마당이 조용해졌다. 죽은 사내의 형이 나를 봤다. “형이 왜 죽었는지 아시오. 붓을 돌려주러 왔다가, 붓대 속을 본 뒤로.”\n\n스승이 말했다. “붓은 손을 기억한다고 가르쳤지. 그 말은 내가 한 말이야.”",
+        "visual_prompt": "noble courtyard with master and servants, the dead man brother, noon",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "courtyard",
+          "confrontation"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "그 말을 스승에게 되돌려준다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "“붓은 손을 기억합니다. 그러니 스승님 손이 기억할 겁니다. 십 년 동안 백 장을 쓴 손입니다.” 스승의 얼굴에서 웃음이 내려갔다. 그는 손을 소매 속에 넣었다.",
+            "flag": "returned-words"
+          },
+          {
+            "id": "11B",
+            "label": "죽은 사내의 형에게 답안을 보여 준다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "품에서 십 년 전 답안을 꺼냈다. 형이 그것을 받아 들고 오래 봤다. “이 글씨… 우리 집안 글씨요.” “아닙니다. 제 글씨입니다. 십 년 전 제 글씨입니다.” 형의 손이 떨렸다.",
+            "flag": "showed-brother"
+          },
+          {
+            "id": "11C",
+            "label": "스승에게 값을 제안한다",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 9,
+              "luck": -3,
+              "reputation": -5
+            },
+            "outcome_text": "“제가 계속 붓을 만들겠습니다. 필체도 맞추겠습니다. 대신 제 이름을 장부에서 지워 주십시오.” 스승이 나를 오래 봤다. “자네는 장부에 없네. 처음부터.” 그 말이 더 아팠다.",
+            "flag": "made-deal"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "read-handle",
+            "label": "붓대에 새겨진 날짜",
+            "line": "붓대에 있던 글씨 앞부분의 날짜. 삼 년 전, 스승의 장례일이었다.",
+            "choice": {
+              "id": "11D",
+              "label": "붓대의 날짜를 마당에서 읽어 준다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "“이 붓대에 날짜가 있습니다. 삼 년 전 스승 장례일입니다.” 나는 붓대를 들어 보였다. “그날 이 붓을 만든 손은 이 마당에 한 사람뿐입니다. 장지에 가서 관을 멘 저는 붓을 잡지 않았습니다.”"
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "아침 · 과거 발표",
+        "situation": "과거 발표날. 성균관 앞에 명단이 붙었다. 스물아홉 이름. 그중 셋은 내 붓을 샀던 이름들이었다.\n\n사람들이 명단 앞에서 웃고 울었다. 한 노인이 아들의 이름을 찾아 손을 떨렸다. 그 옆에서 청년이 명단을 다시 봤다. 이름이 없었다. 그는 아무 말도 하지 않고 돌아섰다.\n\n나는 명단 앞에 섰다. 스물아홉 이름 중 하나가 죽은 사내의 동생 이름이었다. 형이 죽은 다음 날 과거를 봤고, 오늘 이름이 올랐다.\n\n그 자리에서 스승이 내 어깨에 손을 얹었다. “자네가 만든 붓이 저 이름을 올렸네. 나쁘지 않아.”\n\n“아닙니다.” 내가 말했다. “나쁩니다.”",
+        "visual_prompt": "exam result list posted on a wall, crowd of scholars, morning, brush in hand",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "joseon",
+          "exam",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "명단 앞에서 붓대 속 종이를 읽는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "종이를 꺼내 읽었다. 갑 삼. 계 사. 두 해의 같은 자리. 사람들이 조용해졌다. “작년에도 이 자리였습니다. 재작년에도요.” 한 사람이 명단에서 손을 뗐다.",
+            "flag": "read-in-front"
+          },
+          {
+            "id": "12B",
+            "label": "스승의 손을 명단 앞에서 잡는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "스승의 손목을 잡았다. 손가락 마디가 굳어 있었다. 십 년 동안 붓을 쥔 손이 아니라, 십 년 동안 남의 손을 쓴 손이었다. “이 손으로 쓴 게 아닙니다. 그런데 이 손이 시켰습니다.”",
+            "flag": "held-hand"
+          },
+          {
+            "id": "12C",
+            "label": "명단을 떼어 포도청에 들고 간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 7
+            },
+            "outcome_text": "명단을 떼어 냈다. 사람들이 소리쳤다. 나는 그 소리를 등지고 걸었다. 포도청 문 앞에서 명단을 들고 서니, 문지기가 안으로 들어가 나오지 않았다.",
+            "flag": "took-list",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "저녁 · 필방",
+        "situation": "저녁에 필방으로 돌아왔다. 문이 열려 있었다. 안에 스승이 앉아 있었다. 손에 새 붓을 들고 있었다. 붓대가 길었다.\n\n“앉게.”\n\n“무슨 일로 오셨습니까.”\n\n“자네 붓을 사러.” 그가 웃었다. “마지막으로 하나만 만들게. 내 필체로 쓴 답안이 필요하네. 이번에는 자네가 아니고 내가 쓸 걸세.”\n\n그 말이 무슨 뜻인지 나는 알았다. 스승은 내 필체를 더 이상 흉내 낼 수 없다. 손이 굳었으니까. 그래서 이제 내 손이 필요하다. 붓을 만드는 손이 아니라, 붓을 쥐는 손이.\n\n“거절하면 어떻게 됩니까.”\n\n“자네가 죽인 사람이 하나 더 늘겠지.” 그가 담담하게 말했다. “이번에는 붓대가 아니라 목에 붉은 글씨가 쓰일 걸세.”",
+        "visual_prompt": "brush shop at evening, master seated holding a long brush, two shadows on paper wall",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "joseon",
+          "shop",
+          "evening"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "붓을 만들되 답안 대신 다른 글을 쓴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 2,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "나는 붓을 만들었다. 그리고 붓대 속에 내가 쓴 종이를 넣었다. 십 년 동안의 답안 목록이었다. 스승은 그것을 알아보지 못하고 가져갔다. 다음 날 아침, 그 종이가 대신(臺諫)의 손에 있었다.",
+            "flag": "planted-list"
+          },
+          {
+            "id": "13B",
+            "label": "붓을 꺾어 스승 앞에 놓는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "붓을 무릎에 걸쳐 꺾었다. 소리가 났다. “이제 못 만듭니다.” 스승이 나를 봤다. 오래 봤다. 그리고 일어났다. “그 손으로 다른 일을 하게 될 거야.” 그는 나갔다. 문을 닫지 않았다.",
+            "flag": "broke-brush-final"
+          },
+          {
+            "id": "13C",
+            "label": "스승의 손을 붙잡고 골목으로 끌고 나간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 9
+            },
+            "outcome_text": "팔을 잡아 끌었다. 그는 저항하지 않았다. 골목으로 나서자 사람들이 나왔다. 나는 명단과 답안과 붓을 든 채 소리쳤다. “십 년 동안 이 사람이 답안을 썼습니다. 제 붓으로.” 스승은 웃고 있었다.",
+            "flag": "dragged-out",
             "requires": {
               "items_all": [
                 "jo-ledger"
@@ -345,208 +1071,36 @@
             }
           }
         ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "과거 날이 다가왔다. 붓이 불티나게 팔리고 골목이 붐빈다.",
-        "visual_prompt": "crowded alley near a shop, scholars with paper bundles, spring light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "alley",
-          "crowd"
-        ],
-        "choices": [
+        "echoes": [
           {
-            "id": "7A",
-            "label": "값을 올려 판다",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 2,
-              "luck": -1,
-              "reputation": -4
-            },
-            "outcome_text": "붓은 다 팔렸다. 값을 물었던 사람들이 고개를 저었다."
-          },
-          {
-            "id": "7B",
-            "label": "값을 그대로 두고 순서를 지킨다",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "줄이 길었지만 아무도 새치기하지 않았다."
-          }
-        ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "옆집에서 불이 났다. 바람이 이쪽으로 분다.",
-        "visual_prompt": "night fire in a narrow alley, sparks, water buckets, smoke, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "fire",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "붓과 먹을 먼저 옮긴다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "재산은 지켰다. 옆집 사람은 아무 말도 하지 않았다."
-          },
-          {
-            "id": "8B",
-            "label": "물을 나르며 불을 막는다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -11,
-              "wealth": -12,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "새벽에 불이 꺼졌다. 두 집이 남았고, 골목이 당신을 기억했다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "흉년이라 종이와 먹 값이 폭등했다. 관아가 물건을 거둬 가겠다고 한다.",
-        "visual_prompt": "official cart in front of shops, empty shelves, grey sky, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "office",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "물건을 숨긴다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -3,
-              "luck": 2,
-              "reputation": -5
-            },
-            "outcome_text": "관아는 빈 선반만 보고 갔다. 골목 사람들은 숨긴 곳을 눈치챘다."
-          },
-          {
-            "id": "9B",
-            "label": "내놓는다",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": -12,
-              "luck": 0,
-              "reputation": 2
-            },
-            "outcome_text": "선반이 비었다. 대신 관아 명단에 이름이 남지 않았다."
-          },
-          {
-            "id": "9C",
-            "label": "종이와 먹을 관아에 내되 값을 장부에 남긴다",
-            "tags": [
-              "순응",
-              "정직"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -6,
-              "luck": 1,
-              "reputation": 4
-            },
-            "outcome_text": "내놓은 물건과 남은 값을 함께 적었다. 뒷말이 없었다.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
+            "flag": "counted-brushes",
+            "label": "여섯 자루를 산 사람",
+            "line": "김생은 붓을 쓰지 않고 모았다. 여섯 자루. 스무 날 동안.",
+            "choice": {
+              "id": "13D",
+              "label": "여섯 자루를 스승 앞에 늘어놓는다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "붓 여섯 자루를 탁자에 늘어놓았다. “이 사람은 붓을 사서 쓰지 않았습니다. 모았습니다. 스승님을 의심했기 때문입니다.” 스승이 그 붓들을 봤다. “그래서 죽였네.” 그가 아주 조용히 말했다."
             }
           }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "도화서의 서리가 붓을 공납하라고 한다. 값은 관에서 정한다.",
-        "visual_prompt": "palace workshop gate, official in green robes, wooden box of brushes, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "palace",
-          "official"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "공납한다",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": -4,
-              "luck": 0,
-              "reputation": 2
-            },
-            "outcome_text": "붓이 궁으로 들어갔다. 골목에서는 그것도 자랑이 되었다."
-          },
-          {
-            "id": "10B",
-            "label": "값을 다시 청한다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -2,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "서리는 값을 조금 올려 주었다. 대신 다음 공납은 더 커졌다."
-          }
-        ],
-        "visual_group": "crowd"
+        ]
       }
     ],
     "secret_achievement": {
       "id": "jo-brush-name",
       "title": "붓대에 새긴 이름",
-      "hint": "외상을 달가워하지 말고, 장부에 적힌 약속을 지켜 보세요.",
+      "hint": "붓은 손을 기억합니다. 누구의 손이었는지 끝까지 확인하세요.",
       "condition": {
         "min_stats": {
-          "reputation": 46
+          "reputation": 58
         },
         "tags_all": [
           "정직"
@@ -556,11 +1110,11 @@
     },
     "hidden_ending": {
       "title": "값을 매기지 않은 붓",
-      "description": "한양에서 가장 비싼 붓은 값이 적힌 붓이 아니었다. 누군가의 이름을 붓대에 새겨 준 붓이었다. 그 이름들은 나중에 과거 방목에 올랐고, 당신은 방목 맨 끝에 작은 글씨로 남았다.",
+      "description": "그해 과거는 무효가 되었고, 이듬해 다시 치러졌다. 필방은 다시 문을 열었다. 다만 붓대 아래 낙관을 찍지 않기로 했다. 낙관이 없으면 누구 붓인지 알 수 없다고 사람들이 물었을 때, 그는 이렇게 말했다. 붓은 손을 기억하니까.",
       "condition": {
         "min_stats": {
-          "reputation": 50,
-          "luck": 46
+          "reputation": 60,
+          "luck": 56
         },
         "items_all": [
           "jo-ledger"
@@ -574,26 +1128,26 @@
     "endings": {
       "legendary": {
         "title": "한양에서 가장 값진 붓",
-        "description": "과거를 본 선비들이 당신의 필방을 먼저 찾았다. 붓은 값이 아니라 이름으로 팔렸다.",
+        "description": "십 년의 답안이 폐기되고, 스물아홉 명단이 다시 씌어졌다. 서촌 골목 사람들은 그 뒤로 붓을 사러 올 때 낙관을 먼저 확인했다. 낙관이 있는 붓은 아직 사람이 만드는 붓이라는 뜻이었다.",
         "condition": {
           "min_stats": {
-            "reputation": 51,
-            "wealth": 7
+            "reputation": 58,
+            "wealth": 30
           }
         }
       },
       "normal": {
         "title": "골목 끝 필방",
-        "description": "문을 닫지 않고 열흘을 지냈다. 붓은 몇 자루 팔렸고, 약속은 하나도 잃지 않았다.",
+        "description": "필방은 그대로 있다. 붓값은 그대로다. 다만 요즘은 붓을 팔 때 붓대를 한 번들여다보고 건넨다. 손님이 이상하게 여기면, 붓이 가벼운지 확인한 것이라고 말한다.",
         "condition": {
           "min_stats": {
-            "reputation": 43
+            "reputation": 44
           }
         }
       },
       "bad": {
         "title": "마른 먹",
-        "description": "먹은 마르고 붓은 굳었다. 문을 두드리는 소리도 뜸해졌다.",
+        "description": "붓은 타 버렸고 답안은 남았다. 봄에 그 명단의 셋이 벼슬을 받았다. 골목에는 붓 만드는 집이 하나 줄었다.",
         "condition": {}
       }
     }

@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-01",
     "date": "2026-12-01",
-    "generated_at": "2026-12-07T11:02:59+09:00",
+    "generated_at": "2026-12-08T07:49:48+09:00",
     "generator": "manual-translation",
-    "source": "archive-backfill",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "1970s factory, ten nights on the line",
-    "meta_description": "Become the night shift leader of an export factory in 1970s Korea. Ten choices between delivery dates, safety gear and the layoff list.",
+    "page_title": "1970s Export Factory: The Night Foreman",
+    "meta_description": "An arm went into the press. The name field on the accident report was blank. Twelve scenes, one erased name.",
     "keywords": [
-      "1970s Korea",
-      "factory night shift",
-      "export line",
-      "historical story",
-      "life simulation"
+      "1970s export factory",
+      "night foreman",
+      "industrial accident",
+      "erased roster",
+      "era possession"
     ],
-    "og_title": "1970s Korean factory, the night shift leader",
-    "og_description": "The line does not stop. Only people do.",
+    "og_title": "1970s Export Factory: The Night Foreman",
+    "og_description": "The line never stops. Only people stop. The man who stopped had no name on the roster.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-01"
   },
   "sns_promo_post": {
-    "text": "The line does not stop; only people do. Ten nights as a shift leader in a 1970s export factory. #AnUnlivedToday #10turnlife",
+    "text": "The line never stops. Only people stop. The man who was hurt last night had a blank name field. #AnUnlivedToday #NightForeman #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#10turnlife"
+      "#NightForeman",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "1970s Korea, the night shift leader of an export factory",
-    "era_hook": "The line does not stop. Only people do.",
-    "era_intro": "An industrial estate south of Seoul, and a factory whose lights never go out. The export shipping date is pinned to the wall, and the line turns toward it. You are the night shift leader. Twenty-nine pairs of hands, four machines, and a delivery reminder that comes three times a day are your share of the work.",
-    "era_visual_style": "1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+    "era_title": "1970s Export Factory: The Night Foreman",
+    "era_hook": "The line never stops. Only people stop.",
+    "era_intro": "I am the night foreman on an export line. From eleven at night until morning, thirty people stand at the presses. The sound is always the same. Iron down, iron up.\n\nLast night the rhythm slipped once. An arm went in. The line kept running.\n\nThe accident report came at dawn. The name field was blank. The man was a dispatch worker, so he was not on the roster.\n\nUnder a bunk in the dormitory I found one shoe. The name written inside it I knew. It was the name I removed from a roster five years ago.",
+    "era_visual_style": "1970s export factory floor at night, press machines, fluorescent tubes, safety line painted on concrete, flat vector illustration, limited palette, industrial green and sodium yellow, subtle grain",
     "visual_era": "modern_korea",
     "trending_keywords_used": [
       "수출 단가 인하",
@@ -47,13 +48,14 @@
       "luck": 46,
       "reputation": 40
     },
-    "game_over_reason": "The line passed to the next man, and your name came off the roster.",
+    "game_over_reason": "The line kept running. One name was taken off the roster.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "The night shift begins. Four machines run at once, and the first defect comes off the line.",
-        "visual_prompt": "factory floor at night, fluorescent lamps, conveyor line, steam, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "scene": "Night · Line three",
+        "situation": "The sound was always the same. Iron down, iron up. Fitting your hands into that rhythm was the whole job.\n\nThat night the rhythm slipped once. Very briefly. In that short gap a hand went in.\n\nNobody screamed. A person needs breath to scream. When the press rose there was no hand there.\n\nThe line kept running. Boxes came down from the line before. I hit the emergency stop. The red button went in. The line stopped. The whole factory went quiet.\n\n“Who told you to stop!” A man came running out of the office. “Stop the line and we miss today's quota!”",
+        "visual_prompt": "factory floor at night, press machine stopped, red emergency button, workers standing still",
         "visual_category": "era",
         "visual_tags": [
           "modern_korea",
@@ -63,490 +65,911 @@
         "choices": [
           {
             "id": "1A",
-            "label": "Hide the defect and keep the line running",
+            "label": "Keep the line stopped and find the injured man",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -6,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I looked under the press. Blood. Not a hand. An arm. The man had already been lifted. Nobody said who carried him out. The line stayed stopped until dawn.",
+            "flag": "stopped-line"
+          },
+          {
+            "id": "1B",
+            "label": "Send the man out first and restart the line",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -7,
-              "wealth": 2,
+              "health": -2,
+              "wealth": 5,
               "luck": -2,
               "reputation": -3
             },
-            "outcome_text": "The count came out right. At the next inspection a whole carton came back."
+            "outcome_text": "I put him in the ambulance. But the ambulance came out of the factory garage. It went not to the hospital but toward the dormitory. I started the line again. The quota was met.",
+            "flag": "ran-line"
           },
           {
-            "id": "1B",
-            "label": "Stop the line and find the cause",
+            "id": "1C",
+            "label": "Look closely at what was left under the press",
             "tags": [
-              "정직"
+              "과감"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -3,
-              "luck": 1,
-              "reputation": 3
+              "health": -5,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "You lost an hour. But from that day the defects stopped."
+            "outcome_text": "One glove was left under the press. A name was stitched inside. Black writing on cloth. A name that was not on the roster. I put the glove in my pocket.",
+            "flag": "took-glove",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "cold-reader"
+              ]
+            }
           }
-        ]
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Hit the stop button on the press rhythm.",
+          "hint": "Press when the marker enters the safe band. A moment late and a hand goes in.",
+          "data": {
+            "target": 0.52,
+            "span": 0.12,
+            "period": 2000
+          },
+          "win": {
+            "text": "The red button went in. The line stopped. A moment later and it would have been my hand. Someone clicked their tongue behind me.",
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 0
+            },
+            "flag": "hit-stop"
+          },
+          "lose": {
+            "text": "My hand missed the button. The press came down once more. I will remember that sound.",
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
       },
       {
         "turn": 2,
         "is_issue_event": false,
-        "situation": "The buyer wants the unit price cut by ten percent. Refuse, and next month's order goes elsewhere.",
-        "visual_prompt": "meeting room with a fan, order sheets, two men in short sleeves, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "scene": "Dawn · The office",
+        "situation": "At dawn a form came for the accident record. There was a field the foreman had to fill in himself. Injured party's name, injury, time.\n\nI put the pen on the name field and stopped. I did not know the name of the man who was hurt. I saw him at that line every day but never knew his name. Dispatch workers are not on the roster.\n\n“Leave it blank.” The clerk said. “That gets filled in later.”\n\n“Who fills it in later.”\n\n“When he comes back, presumably.” The clerk took the form. In the corridor he folded it twice. The folded form did not go into the file cabinet. It went into his coat pocket.",
+        "visual_prompt": "administration office at dawn, accident report form, blank name field",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "modern_korea",
           "office",
-          "deal"
+          "report"
         ],
         "choices": [
           {
             "id": "2A",
-            "label": "Take the cut and keep the order",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": 3,
-              "luck": -3,
-              "reputation": 0
-            },
-            "outcome_text": "The volume held. But the overtime doubled."
-          },
-          {
-            "id": "2B",
-            "label": "Refuse and look elsewhere",
+            "label": "Follow the clerk and check the form",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -4,
-              "luck": -5,
+              "wealth": -1,
+              "luck": 5,
               "reputation": 2
             },
-            "outcome_text": "An empty line ran for three days. In that time one new buyer came."
+            "outcome_text": "I caught him at the end of the corridor. “Where does that form go.” He did not look at me. “Head office.” “An accident report to head office?” He looked at me for the first time. “Foreman, have you checked tonight's roster.”",
+            "flag": "followed-clerk"
+          },
+          {
+            "id": "2B",
+            "label": "Write my own record in my notebook",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I wrote in the corner of my notebook. Eleven twenty. Line three. Left arm. Name unknown. I tried to picture his face. Early twenties. Big eyes. Stood in the same spot every day and spoke to nobody.",
+            "flag": "wrote-note"
+          },
+          {
+            "id": "2C",
+            "label": "Ask the clerk whether the man was dispatch",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "“Is he dispatch.” The clerk set the form down. “How would I know.” “He is not on the roster, that is why I ask.” He said quietly, “If he is not on the roster, he does not exist.”"
           }
-        ],
-        "visual_group": "deal"
+        ]
       },
       {
         "turn": 3,
         "is_issue_event": true,
-        "situation": "An order comes down to run the night without a safety check. Two machines have no guards.",
-        "visual_prompt": "unguarded machine rollers, warning lamp off, dark factory aisle, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "scene": "Morning · The factory yard",
+        "situation": "The whole workforce was called into the yard. A man from head office read from a paper. From next month the export unit price drops. So overtime increases.\n\n“Two more hours a day.”\n\nNobody spoke. Someone raised a hand. “What about last night's accident.”\n\nThe head office man turned the page. “There was no accident.”\n\n“The line stopped.”\n\n“The foreman stopped it by mistake.” He looked at me. “Correct, foreman.”\n\nEvery eye in the yard came to me. I was the man who stopped the line last night.",
+        "visual_prompt": "factory yard assembly, workers in rows, company man reading a notice",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "modern_korea",
           "factory",
-          "danger"
+          "assembly"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "Run it as ordered",
+            "label": "Admit I stopped it by mistake",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": 2,
-              "luck": -4,
-              "reputation": -2
+              "health": -3,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -4
             },
-            "outcome_text": "The line ran on time. That nobody was hurt was luck."
+            "outcome_text": "“I misjudged.” The head office man nodded. The yard was silent. The people behind me stepped back one pace each. That was all.",
+            "flag": "took-fault"
           },
           {
             "id": "3B",
-            "label": "Put the guards back on first",
+            "label": "Say in the yard that there was an accident",
             "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 3
-            },
-            "outcome_text": "You were two hours late. But no one lost a hand."
-          },
-          {
-            "id": "3C",
-            "label": "Stop the line while the guards go on and fit them alone all night",
-            "tags": [
-              "안전",
               "과감"
             ],
             "stat_change": {
-              "health": -5,
+              "health": -7,
               "wealth": -4,
-              "luck": 2,
-              "reputation": 3
+              "luck": 6,
+              "reputation": 6
             },
-            "outcome_text": "The guards were fitted by dawn. Not one defect came off the line that day.",
+            "outcome_text": "“Last night at eleven twenty, on line three, an arm went in. I saw it.” The yard stirred. The head office man folded the paper. “Foreman. Meeting room.” His voice was very quiet.",
+            "flag": "said-accident"
+          },
+          {
+            "id": "3C",
+            "label": "Propose using overtime for safety checks",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "“Take thirty minutes of the two hours for safety checks. The quota holds and accidents fall.” The head office man looked at me a long time. “Fast arithmetic.” He wrote something down. I did not see what.",
+            "flag": "proposed-check",
             "requires": {
-              "traits_any": [
-                "iron-will",
-                "iron-body"
-              ]
+              "min_stats": {
+                "reputation": 44
+              }
             }
           }
-        ],
-        "visual_group": "crisis"
+        ]
       },
       {
         "turn": 4,
         "is_issue_event": false,
-        "situation": "Two in the morning, a glass of soju with the others in the dormitory canteen.",
-        "visual_prompt": "dormitory canteen at night, bottles, tired faces, bare bulb, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "scene": "Noon · The dormitory",
+        "situation": "The dispatch dormitory was tacked onto the outside of the factory wall. Six rooms, twelve men. Two-tier bunks.\n\nThe injured man's place was empty. The blanket was folded. Too well folded.\n\n“Where is the man from this bunk.”\n\n“Hospital, they said.”\n\n“Which hospital.”\n\nNobody answered. One man, brushing his teeth, said, “Here, if you go to hospital you do not come back.”\n\nOne shoe was under the bunk. The other was gone. A name was written inside it. The name I removed from a roster five years ago.",
+        "visual_prompt": "company dormitory, empty bunk with folded blanket, one shoe underneath",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "modern_korea",
-          "canteen",
-          "night"
+          "dormitory",
+          "shoe"
         ],
         "choices": [
           {
             "id": "4A",
-            "label": "Have a glass and go to bed",
+            "label": "Ask the dormitory about that name",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -1,
-              "wealth": -9,
-              "luck": 1,
-              "reputation": 1
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
             },
-            "outcome_text": "The laughter broke out. The next morning was a little heavy."
+            "outcome_text": "“Anyone heard this name.” Nobody answered. One man shook his head. “We do not use names here. We use numbers.” “What number was he.” “That one was four seventeen.”",
+            "flag": "asked-name"
           },
           {
             "id": "4B",
-            "label": "Turn in early",
+            "label": "Take the shoe back to the factory",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I wrapped the shoe in cloth and put it in my bag. It weighed nothing. Yet the bag was heavy. On the way back someone watched me from under the wall. I walked with my head down.",
+            "flag": "kept-shoe"
+          },
+          {
+            "id": "4C",
+            "label": "Demand the dispatch roster from the dormitory manager",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "“Show me the dispatch roster.” The manager smiled. “That is at head office.” “Where are the names of the men who live here.” “In my head.” He stopped smiling. “Foreman, look for that and you lose people.”",
+            "flag": "asked-roster"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Evening · The foreman's office",
+        "situation": "The night roster hung on the wall. Thirty names. Names and employee numbers. The paper was old and the edges curled.\n\nBeside it was the accident file. Five years of it. I turned the pages. Twenty-one accidents. Only three carried an injured man's name.\n\nThe other eighteen had a blank name field. Beside each blank was a small mark. A circle. The clerk's mark. The mark they put on people with no name.\n\nOn the top sheet, five years old, there were two marks. One had been erased. Under the erasure a pencil trace was left.",
+        "visual_prompt": "foreman office, roster on the wall, five years of accident files, pencil marks",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "modern_korea",
+          "office",
+          "files"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Rub the erasure with a pencil to find the name",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "I laid the pencil at an angle and rubbed. Letters came up. One family name and two given characters. I knew that name. The man who stood at the same line five years ago.",
+            "flag": "rubbed-name"
+          },
+          {
+            "id": "5B",
+            "label": "Take the whole accident file out",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I carried it out and ran into the clerk. “Where are you taking that.” “To read it.” He did not stop me. He followed me instead. He stood in the office doorway and watched.",
+            "flag": "took-files"
+          },
+          {
+            "id": "5C",
+            "label": "Leave everything and memorise the roster",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "I read the roster from beginning to end. Thirty names. Numbers four hundred to four twenty-nine. One number missing in the middle. Four seventeen. The number of the man who was hurt.",
+            "flag": "memorized-roster",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "sharp-eye"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Bring the erased name back.",
+          "hint": "Rub at an angle with a pencil. The name is pressed into the paper.",
+          "data": {
+            "text": "한수길",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "Han Sugil. The man at line three five years ago. And the name of the man who was hurt last night.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-name"
+          },
+          "lose": {
+            "text": "The paper tore. The name disappeared again. I stood holding the torn piece.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "scene": "Night · Line three",
+        "situation": "The night shift stood again. There was no guard on the press. There should have been a fence. The fence was leaning in the factory corner. Someone had taken it off.\n\n“Where is the fence.”\n\n“Because of the quota.” A worker said. “With the fence on, hands cannot go in, and it slows down.”\n\n“Who ordered it off.”\n\nHe did not answer. He pointed his fingertips at the office. The office window was lit. The head office man was still there.\n\nI went to put the fence back. It was heavy. I could not lift it alone. The workers watched. Nobody came. Whether anyone would come if I put my hands to it first felt like a test.",
+        "visual_prompt": "factory floor, safety fence leaning against a wall, workers watching foreman",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "factory",
+          "safety"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Raise the fence alone",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "I lifted it alone. My arms shook. It took twenty minutes. One worker came later and tightened the bolts. He said nothing. I said nothing.",
+            "flag": "raised-fence"
+          },
+          {
+            "id": "6B",
+            "label": "Stop the work and make everyone raise it",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -8,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I stopped the line. The workers looked at each other. One went first. Two, three. In the end all of them raised the fence. The head office man came down from the office. “Who ordered that.” “I did.”",
+            "flag": "stopped-all"
+          },
+          {
+            "id": "6C",
+            "label": "Leave the fence and go up to the office",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": -2
+            },
+            "outcome_text": "I asked the head office man. “Is it an order to run without the fence.” He sorted papers. “That is the foreman's judgement.” “My judgement is to put it on.” “Then the quota is your responsibility.”",
+            "flag": "asked-office"
+          }
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Keep the spark alive and weld the fence down.",
+          "hint": "Hold the welding rod and keep pressing. A gust puts the spark out.",
+          "data": {
+            "seconds": 10,
+            "gusts": 2
+          },
+          "win": {
+            "text": "The fence welded to the floor. It did not move without a single bolt. One worker stood watching the sparks.",
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 3
+            },
+            "flag": "welded-fence"
+          },
+          "lose": {
+            "text": "The spark went out. The fence tipped and fell. The sound carried across the whole factory.",
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Dawn · The infirmary",
+        "situation": "The factory infirmary was tacked onto the side of a warehouse. No doctor, one nurse for half a day.\n\nOne bed had a curtain round it. I pulled the curtain back. The injured man lay there. His left arm was gone. His eyes were open.\n\n“Han Sugil.”\n\nHe looked at me. A long time. “Foreman. Do you…” His voice cracked. “Do you know me?”\n\n“I learned your name.”\n\nHe tried to smile and stopped. “I was here five years ago too. You did not put my name on the roster then either.”\n\nI could not speak. He went on. “That time I did not give you my name. So I came back. This time to give it.”",
+        "visual_prompt": "factory infirmary, curtained bed, injured man with bandaged arm, dawn light",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "infirmary",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Write his name into the accident record on the spot",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I brought the file and filled the injured party field. Han Sugil. My writing shook. He looked at it. “Now I have a name.” He closed his eyes. His hand loosened on the blanket.",
+            "flag": "wrote-name"
+          },
+          {
+            "id": "7B",
+            "label": "Apologise for five years ago",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "“Five years ago I erased your name. I wanted the foreman's seat, and head office asked for that.” He looked at me a long time. “I know. Head office told me. They said if the foreman takes the seat, he will erase you.”",
+            "flag": "apologized"
+          },
+          {
+            "id": "7C",
+            "label": "Close the curtain and leave without a word",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": 2,
-              "wealth": -6,
-              "luck": 0,
-              "reputation": -1
+              "wealth": -1,
+              "luck": -3,
+              "reputation": -3
             },
-            "outcome_text": "Your body was light. But you were left out of the story."
+            "outcome_text": "I closed the curtain. I closed the door. In the corridor I stood with my hand on the wall. No sound came from the infirmary."
           }
-        ],
-        "visual_group": "rest"
+        ]
       },
       {
-        "turn": 5,
+        "turn": 8,
         "is_issue_event": false,
-        "situation": "You halved the defect rate. The owner calls you in to give you a bonus.",
-        "visual_prompt": "factory office, envelope on desk, manager smiling, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "scene": "Morning · The head office meeting",
+        "situation": "The meeting room had glass walls overlooking the line. The head office man opened a file.\n\n“Last night's accident did not happen. The injured man is dispatch, and dispatch is not on our roster. So it is not our accident.”\n\n“The man worked here.”\n\n“If a man who worked is not on the roster, he did not work.” He held out a pen. “Just confirm with your signature, foreman.”\n\nThe injured party field on the paper was blank. If I signed, that man would not exist in this factory.\n\nBelow the glass, the line was running. As if nothing had happened.",
+        "visual_prompt": "glass-walled meeting room overlooking the factory floor, signature sheet",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "modern_korea",
           "office",
-          "reward"
+          "signature"
         ],
         "choices": [
           {
-            "id": "5A",
-            "label": "Take the bonus",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 5,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "The envelope was thick. The line workers clapped."
-          },
-          {
-            "id": "5B",
-            "label": "Share the bonus with the crew",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "The envelope grew thin. But next day everyone came out early and started the line."
-          }
-        ],
-        "visual_group": "windfall"
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "A union petition is going around. The company demands the list of names.",
-        "visual_prompt": "notice board with a petition, workers looking away, corridor, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "workers",
-          "tension"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "Hand over the list",
+            "id": "8A",
+            "label": "Sign it",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": -7
+              "health": -2,
+              "wealth": 8,
+              "luck": -4,
+              "reputation": -5
             },
-            "outcome_text": "The list went to the company. The next week three people packed their things."
+            "outcome_text": "I signed. The head office man closed the file. “Thank you.” Going out, the workers below looked up through the glass. No expression at all."
           },
           {
-            "id": "6B",
-            "label": "Hide the list",
+            "id": "8B",
+            "label": "Refuse and write his name in",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -5,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "I wrote Han Sugil in the injured party field. The head office man pulled the paper away. “This puts the company in a difficult position.” “That man is past difficult.” The room went quiet.",
+            "flag": "refused-sign"
+          },
+          {
+            "id": "8C",
+            "label": "Take the form down to the line",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I carried the form out of the room and down the stairs and stood in front of the line. “If I sign this, the man who was hurt last night does not exist.” The workers did not stop the line. Only their hands slowed.",
+            "flag": "took-sheet",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Night · The desk drawer",
+        "situation": "The foreman's desk drawer was locked. The key was in the foreman's vest pocket. That vest was given to me five years ago. I inherited it from the man before me.\n\nInside the drawer were envelopes, layered. Personnel papers from five years ago. Inside was a list. Candidates for foreman. Two names, one erased.\n\nBeside the erased name was mine. And in small writing: “Condition for foreman's appointment — roster cleared.”\n\nI sat with that paper a long time. Five years ago I erased a man's name to get into this room. That man came back to the same line, and last night he lost an arm.",
+        "visual_prompt": "foreman desk drawer at night, personnel envelopes, one name erased",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "modern_korea",
+          "drawer",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Take the papers to head office",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "The head office was empty. I set the papers on the desk and left. The next morning they were gone. In their place, on my desk, was a termination notice.",
+            "flag": "handed-hr"
+          },
+          {
+            "id": "9B",
+            "label": "Copy them and hand them to the workers",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -7,
-              "wealth": -8,
-              "luck": -3,
-              "reputation": 5
+              "health": -6,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 7
             },
-            "outcome_text": "You burned the papers. The company found nothing, and the crew bowed their heads quietly."
+            "outcome_text": "I ran twenty copies and pushed them under the dormitory doors. At dawn I went out to the line and nobody was working. Three men held the papers.",
+            "flag": "shared-papers"
           },
           {
-            "id": "6C",
-            "label": "Give the company a safety inspection sheet instead of the list",
+            "id": "9C",
+            "label": "Put the papers back and lock the drawer",
             "tags": [
-              "정직",
-              "과감"
+              "안전"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": -3,
-              "luck": 1,
-              "reputation": 4
+              "health": 3,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -3
             },
-            "outcome_text": "The talk of the list faded, and the inspection sheet went up on the board.",
+            "outcome_text": "I put the envelope back and locked the drawer. The key went into my vest. The vest was heavy. That night the line ran without incident. I did not sit down once until dawn."
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the desk drawer.",
+          "hint": "The key is in the vest pocket. Turn the old lock slowly.",
+          "data": {
+            "cue": "The foreman's vest, inside pocket. I have carried the same key for five years."
+          },
+          "win": {
+            "text": "The drawer opened. Layered envelopes. Five-year-old personnel papers. One list. One erased name.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "open-drawer",
+            "item": "mk-vest"
+          },
+          "lose": {
+            "text": "The key snapped. The drawer held. I sat in front of it until dawn.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 10,
+        "is_issue_event": true,
+        "scene": "Dawn · The factory gate",
+        "situation": "A list went up at the gate before dawn. Names to be laid off. Twenty. All dispatch, and a few regulars.\n\nThe workers stood in front of it. Some found their names. Some did not. Those who did not looked worse.\n\nMy name was on it. At the top. Foreman.\n\n“Why is the foreman's name on it.”\n\n“Because I am being cleared out.” I said. “If I am cleared out, last night's accident has no record. The man who knows the record disappears.”\n\nA sound came from the line. Someone had stopped a press. Then another. One by one they stopped. The factory went quiet.",
+        "visual_prompt": "factory gate at dawn, layoff list on the wall, workers reading, machines stopping",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "modern_korea",
+          "gate",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Tear the list down and stand in front of the line",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 9
+            },
+            "outcome_text": "I tore the list off and stood in front of the line. “This list was made to erase last night. Look at the order. It starts with the men who know.” The line stopped completely.",
+            "flag": "took-list"
+          },
+          {
+            "id": "10B",
+            "label": "Accept the layoff and pack my things",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -3,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I emptied the locker. I hung the vest back and walked out. At the gate I turned. The line was running again. As if nothing had happened."
+          },
+          {
+            "id": "10C",
+            "label": "File a petition demanding the original accident record",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I collected twenty names and wrote a petition. Three pages. I made three copies with the idea of sending one to the labour office. One in the dormitory, one in my bag, one by post.",
+            "flag": "filed-petition",
             "requires": {
               "items_all": [
                 "mk-vest"
               ]
             }
           }
-        ],
-        "visual_group": "deal"
+        ]
       },
       {
-        "turn": 7,
+        "turn": 11,
         "is_issue_event": false,
-        "situation": "Payday. A colleague asks to borrow money for his child's hospital bill.",
-        "visual_prompt": "payday queue, worker holding a pay envelope, evening light, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "scene": "Morning · The office",
+        "situation": "The head office man called me in. My vest lay on the table. The vest I had left in the locker.\n\n“Papers were found in this vest pocket.” He shook an envelope. Five-year-old personnel papers. “Carrying this around is a problem. Company confidentiality.”\n\n“That is the name I erased.”\n\n“Not erased. Cleared. And the foreman signed for it.” He held out another sheet. A signature from five years ago. My writing. “One signature made you foreman. So do it the same way now.”\n\nA pen lay on the table. The same pen as yesterday.",
+        "visual_prompt": "office with a work vest on the table, personnel envelope, pen offered again",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "modern_korea",
-          "payday",
-          "crowd"
+          "office",
+          "pen"
         ],
         "choices": [
           {
-            "id": "7A",
-            "label": "Lend it",
+            "id": "11A",
+            "label": "Sign and take the vest",
             "tags": [
-              "의리"
+              "순응"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": -12,
-              "luck": 2,
-              "reputation": 4
+              "health": -2,
+              "wealth": 9,
+              "luck": -4,
+              "reputation": -5
             },
-            "outcome_text": "Your envelope grew light. He paid it back the next month, and always greeted you first after that."
+            "outcome_text": "I signed. I put on the vest. In the mirror I looked the same as five years ago. There was a key in the pocket. It felt entirely familiar in my hand."
           },
           {
-            "id": "7B",
-            "label": "Explain your own situation and refuse",
+            "id": "11B",
+            "label": "Snap the pen",
             "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "He nodded. The next week his place on the line was empty."
-          }
-        ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "A hand is caught in a machine. The line stops and people gather.",
-        "visual_prompt": "machine stopped, crowd around, red light, smoke, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "accident",
-          "factory"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "Report the accident as it happened",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -11,
-              "luck": 0,
-              "reputation": 4
-            },
-            "outcome_text": "The factory paid a fine. But the guards went back on."
-          },
-          {
-            "id": "8B",
-            "label": "Hide the accident and keep the line running",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": 1,
-              "luck": -3,
-              "reputation": -6
-            },
-            "outcome_text": "The line ran. The injured man quietly packed his things."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "A layoff list goes around. Your name is on it, along with three from your crew.",
-        "visual_prompt": "notice with names on a board, workers reading, cold morning, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "notice",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "Get only your own name off and leave",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": -2,
-              "luck": -2,
-              "reputation": -8
-            },
-            "outcome_text": "Three names came off the list. But the crew went quiet."
-          },
-          {
-            "id": "9B",
-            "label": "Protest together",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -9,
-              "wealth": -10,
-              "luck": -2,
-              "reputation": 5
-            },
-            "outcome_text": "The owner shut the door. Next day only half the line ran."
-          },
-          {
-            "id": "9C",
-            "label": "Show the layoff list to the crew and object together",
-            "tags": [
-              "의리",
               "과감"
             ],
             "stat_change": {
               "health": -7,
-              "wealth": -6,
-              "luck": -1,
+              "wealth": -2,
+              "luck": 6,
               "reputation": 6
             },
-            "outcome_text": "The list was cut in half, and nobody said whose names were left.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
-            }
+            "outcome_text": "I broke the pen across my knee. Ink went over my hand. The head office man stood up. “Foreman.” “I erased a name then. I will not erase one now.” He opened the door. Two guards stood outside.",
+            "flag": "broke-pen"
+          },
+          {
+            "id": "11C",
+            "label": "Write my own name in the injured party field",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "I wrote Han Sugil in the injured party field and wrote my own name in the signature field. The head office man looked at it. “That is not a signature.” “What is it.” “A confession.” He folded the paper.",
+            "flag": "confessed"
           }
         ],
-        "visual_group": "crisis"
+        "echoes": [
+          {
+            "flag": "hit-stop",
+            "label": "The red button I pressed",
+            "line": "If I had not stopped the line that night, nobody would know there was an accident.",
+            "choice": {
+              "id": "11D",
+              "label": "Bring up that button",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "“I stopped that line. If I had not, this paper would not exist either.” The head office man looked at me. “So the foreman takes responsibility?” “No. The company does. Because there is a record.”"
+            }
+          }
+        ]
       },
       {
-        "turn": 10,
+        "turn": 12,
         "is_issue_event": false,
-        "situation": "The day the first export shipment leaves. People gather before dawn at the factory gate.",
-        "visual_prompt": "dawn factory gate, trucks loaded, crowd of workers, banner, 1970s Korean factory district, brick walls, chimney smoke, fluorescent lamps, faded olive palette, flat vector illustration",
+        "scene": "Evening · Line three",
+        "situation": "I stood at the line in the evening. The list was still on the gate. Half the workers had gone home, half stayed.\n\nA fence stood in front of the press. Nobody knew who had raised it. All four bolts were tight.\n\nHan Sugil came out of the infirmary and stood at the end of the line. He was bracing boxes with one arm. I went to him.\n\n“Do not work.”\n\n“I have to.” He said. “I have a name now.”\n\nThe line started. Iron down, iron up. The same sound. I stood beside him. My place was not the foreman's place. It was the end of the line.",
+        "visual_prompt": "factory line at evening, safety fence installed, one armed worker at the end of the line",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "modern_korea",
-          "factory",
-          "dawn"
+          "line",
+          "evening"
         ],
         "choices": [
           {
-            "id": "10A",
-            "label": "Negotiate with the owner, using the output figures",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": 1,
-              "luck": -1,
-              "reputation": 2
-            },
-            "outcome_text": "The owner smiled and promised a bonus. The line turned again."
-          },
-          {
-            "id": "10B",
-            "label": "Have a photograph taken with the crew",
+            "id": "12A",
+            "label": "Work at the end of the line with him",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -5,
-              "luck": 2,
+              "health": -6,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "I stood at the end of the line. I took off the foreman's vest and hung it beside me. The workers looked at me. Nobody spoke. We met the quota by dawn. My arm hurt. Strangely, the pain was good.",
+            "flag": "stood-line"
+          },
+          {
+            "id": "12B",
+            "label": "Send the accident record outside the factory",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "I mailed the record and the petition to a newspaper. On the way back I saw the head office car leaving the factory. The next morning the list at the gate was gone.",
+            "flag": "sent-record"
+          },
+          {
+            "id": "12C",
+            "label": "Keep the foreman's seat and stop the line again",
+            "tags": [
+              "책임"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 3,
+              "luck": 4,
               "reputation": 4
             },
-            "outcome_text": "There are no names on the photo. Still, everyone stood in the same place."
+            "outcome_text": "I put the vest back on. “I am the foreman today. I am stopping the line.” The workers looked at each other. When I pressed the button the line stopped. “Fence inspection, then we start.” Nobody objected.",
+            "flag": "kept-post",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
           }
         ],
-        "visual_group": "crowd"
+        "echoes": [
+          {
+            "flag": "knows-name",
+            "label": "The name Han Sugil",
+            "line": "The name I erased five years ago. This time I wrote it in the record.",
+            "choice": {
+              "id": "12D",
+              "label": "Say the name out loud",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -1,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 7
+              },
+              "outcome_text": "“Han Sugil.” He lifted his head. “Yes.” I did not wait for more. “From today your name goes on the roster. Not a number. A name.” He looked at me a long time. Then he nodded."
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
       "id": "mk-line-name",
-      "title": "The Name Left on the List",
-      "hint": "Even when the numbers must add up, count the people first.",
+      "title": "The Name Left on the Roster",
+      "hint": "Count the people before you count the numbers. Never leave the name field blank.",
       "condition": {
         "min_stats": {
-          "reputation": 33
+          "reputation": 56
         },
         "tags_all": [
           "의리"
@@ -555,15 +978,15 @@
       }
     },
     "hidden_ending": {
-      "title": "The Man Who Held the Line",
-      "description": "Your name is not on the export record. But the people who worked that line told their children about you. The machines were replaced; the story stayed.",
+      "title": "The Man Who Stopped the Line",
+      "description": "That winter the factory got guards on its presses. The cost came out of the quota. The foreman's seat stayed empty and nobody asked for it. Names began to be written on the roster instead of numbers. Twenty-nine names. One of them had no arm on the line.",
       "condition": {
         "min_stats": {
-          "reputation": 38,
-          "luck": 35
+          "reputation": 58,
+          "luck": 52
         },
         "items_all": [
-          "mk-badge"
+          "mk-vest"
         ],
         "tags_all": [
           "의리"
@@ -573,27 +996,27 @@
     },
     "endings": {
       "legendary": {
-        "title": "The Name of a Line That Never Stopped",
-        "description": "You never once missed a shipping date. The owner and the crew both looked for your name first.",
+        "title": "The Name on a Line That Never Stops",
+        "description": "The accident record stayed with the labour office. The factory paid a fine and the guards went on the next week. Names went on the night roster. The number four seventeen was erased that winter.",
         "condition": {
           "min_stats": {
-            "reputation": 40,
-            "wealth": 8
+            "reputation": 56,
+            "wealth": 24
           }
         }
       },
       "normal": {
-        "title": "A Night Shift Leader's Day",
-        "description": "The line turned and the wage came in. Your body took some damage, and your name stayed on the roster.",
+        "title": "A Day in the Night Foreman's Life",
+        "description": "Only half the layoff list was carried out. I lost the foreman's seat and stood at the end of the line. My arm hurt, but I went home every night. Some days that was enough.",
         "condition": {
           "min_stats": {
-            "reputation": 29
+            "reputation": 38
           }
         }
       },
       "bad": {
-        "title": "The Fluorescent Light Went Out",
-        "description": "The line stopped and the lights went out. Next day your name was not on the shift list.",
+        "title": "The Light That Went Out",
+        "description": "The factory closed that spring. Another factory moved into the building. Same presses, same rhythm. The roster carried numbers again.",
         "condition": {}
       }
     }

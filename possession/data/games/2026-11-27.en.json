@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-11-27",
     "date": "2026-11-27",
-    "generated_at": "2026-12-07T11:01:50+09:00",
+    "generated_at": "2026-12-08T07:35:54+09:00",
     "generator": "manual-translation",
-    "source": "archive-backfill",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "Three Kingdoms, ten bargains on the Nangnang road",
-    "meta_description": "Become an iron peddler walking the Nangnang road. Ten choices before iron prices, tolls and a fever decide what is left on your back.",
+    "page_title": "Three Kingdoms: The Iron Merchant at the Broken Wall",
+    "meta_description": "The wall fell and three soldiers died. The blame was nailed to my iron. Thirteen scenes to take back one name.",
     "keywords": [
-      "Three Kingdoms",
-      "iron peddler",
+      "three kingdoms iron merchant",
+      "broken fortress wall",
       "Nangnang road",
-      "historical story",
-      "life simulation"
+      "father's name",
+      "era possession"
     ],
-    "og_title": "Three Kingdoms, the iron peddler of the Nangnang road",
-    "og_description": "A lump of iron could buy a life. Ten days on the road, and one share to keep.",
+    "og_title": "Three Kingdoms: The Iron Merchant at the Broken Wall",
+    "og_description": "Two pounds of iron missing. One erased name. Twelve knots pointing to a night ten years ago.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-11-27"
   },
   "sns_promo_post": {
-    "text": "In a time when a lump of iron could cost a life, one peddler walks ten days of markets. #AnUnlivedToday #10turnlife",
+    "text": "The wall fell and the blame landed on my iron. Twelve knots, two pounds, one erased name. #AnUnlivedToday #IronMerchant #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#10turnlife"
+      "#IronMerchant",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "Three Kingdoms, the iron peddler on the Nangnang road",
-    "era_hook": "A lump of iron could buy a life. Today you keep your own share.",
-    "era_intro": "Three kingdoms faced each other across their borders, each eyeing the other's grain and iron. Men who collected tolls appeared at every pass that led to Nangnang. You are a peddler who carries iron on his back from market to market. Iron is dear, and dear things change people. At dawn today, in the first market, someone is already naming a price for your load.",
-    "era_visual_style": "ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+    "era_title": "Three Kingdoms: The Iron Merchant at the Broken Wall",
+    "era_hook": "A fallen wall, two pounds of iron missing. The blame was written in my name.",
+    "era_intro": "The wall fell and three soldiers died before dawn. They bound me and stood me in front of a scale. The governor said my iron was too light, so the wall came down.\n\nI am the only man in this village who touches iron. Since the price rose, I am the only place iron comes from. That is why someone chose me to stand here.\n\nTen years ago my father died building this wall. The village says he took the construction money and ran. I believed them for ten years.\n\nThere was black grit in the broken face of my iron. Sand. That night I tied a rope with twelve knots around my wrist.",
+    "era_visual_style": "earthen wall fortress at dawn, iron ingots and a broken rampart, grey river light, hemp rope and tally tags, flat vector illustration, limited palette, muted ochre and ash, subtle grain",
     "visual_era": "ancient",
     "trending_keywords_used": [
       "철값 폭등",
@@ -42,297 +43,313 @@
       "마을 이주"
     ],
     "starting_stats": {
-      "health": 52,
+      "health": 50,
       "wealth": 40,
       "luck": 48,
       "reputation": 42
     },
-    "game_over_reason": "The iron was left, but there was no shoulder left to carry it.",
+    "game_over_reason": "The iron stayed in the storehouse. The name was scratched out of the village.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "Dawn at the market. The iron on your back is still cold. The first customer asks your price while another trader watches from behind.",
-        "visual_prompt": "sunrise over a thatched village market, iron ingots on a wooden frame, few silhouettes, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "scene": "Dawn · The broken wall",
+        "situation": "The chain bit into my wrists. Below the wall, three men lay side by side among the stones. Only their feet showed. Stones covered the rest.\n\nThe governor rolled one of my ingots with his boot. “This is your iron. Last night it snapped, the wall came down, and three soldiers died.”\n\n“My iron does not snap.”\n\n“Then what did?” He pulled a ledger from his belt and threw it in my face. “The delivered weight is written here. Weigh it yourself. If it matches before sunrise, I let you keep your neck.”\n\nPeople stood behind the wall and watched. Nobody spoke. Since the price of iron rose, I am the only one in this village who handles it. Someone picked me to stand here.",
+        "visual_prompt": "collapsed earthen rampart before dawn, three covered bodies under stones, bound iron merchant, iron ingots on frozen ground, limited palette, subtle grain",
         "visual_category": "era",
         "visual_tags": [
           "ancient",
-          "market",
+          "fortress",
           "dawn"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "Undercut the price and sell fast",
+            "label": "Weigh the iron exactly as the ledger says",
             "tags": [
-              "계산"
+              "순응"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": 4,
-              "luck": 0,
-              "reputation": -1
+              "health": -3,
+              "wealth": -6,
+              "luck": -2,
+              "reputation": 2
             },
-            "outcome_text": "Half of it went by midday. Your hands felt lighter, and so did your name."
+            "outcome_text": "The scale came up two pounds short. The governor did not even look at the number. “Light iron, a fallen wall.” People nodded. They put me in the pit beside the office storehouse. The chain left marks on my wrists."
           },
           {
             "id": "1B",
-            "label": "Hold the price and wait",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "Nobody bought. Still, people remembered a man who would not shout a price he could not keep."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "The village blacksmith wants to take the iron first and pay in grain later. His forge has already gone cold.",
-        "visual_prompt": "blacksmith kneeling by a cold forge, iron ingot in hand, wooden fence, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "forge",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "Let it go on credit",
+            "label": "Shout in the yard that the weight is wrong",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": 6,
-              "luck": -6,
-              "reputation": 1
-            },
-            "outcome_text": "The blacksmith ran off with the iron in his arms. His promise stayed in the wind."
-          },
-          {
-            "id": "2B",
-            "label": "Trade it straight for grain",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "Sacks of grain went onto your frame. The blacksmith did not smile, but you lost nothing."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 3,
-        "is_issue_event": true,
-        "situation": "Fever has broken out in the next village. The road is closed, and only those carrying herbs may pass.",
-        "visual_prompt": "blocked dirt road between villages, cloth banners, smoke in the distance, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "road",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "3A",
-            "label": "Sell the herbs at a high price",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 8,
-              "luck": -4,
-              "reputation": -10
-            },
-            "outcome_text": "Only those who paid crossed. Fingers pointed at your back all the way over."
-          },
-          {
-            "id": "3B",
-            "label": "Share the herbs and cross together",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -10,
-              "wealth": -7,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "You cooled children's foreheads all night. The next morning the road opened."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "A mountain pass on the border, and the sun going down. The inn charges double; the rock overhang costs nothing.",
-        "visual_prompt": "mountain pass at dusk, stone shelter, cold wind lines, distant lamp, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "pass",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "Pay and sleep at the inn",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -8,
-              "luck": 0,
-              "reputation": 0
-            },
-            "outcome_text": "You slept in a warm room. The next day your steps were light."
-          },
-          {
-            "id": "4B",
-            "label": "Sleep in the shelter of the rock",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -9,
+              "health": -5,
               "wealth": -2,
-              "luck": 2,
-              "reputation": 0
+              "luck": 3,
+              "reputation": 1
             },
-            "outcome_text": "No blanket, but the load was untouched. The stars were unusually many."
+            "outcome_text": "The governor stopped smiling. “Then who took it?” Every eye in the yard turned to me, then stopped on the deputy, Seolhan. He stepped back. His heel broke the frost with a sound like a crack.",
+            "flag": "spoke-weight"
           },
           {
-            "id": "4C",
-            "label": "Light a fire and share the night with the travellers",
+            "id": "1C",
+            "label": "Open the broken face of the iron and show them",
             "tags": [
-              "안전",
-              "의리"
+              "계산"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -4,
-              "luck": 2,
-              "reputation": 3
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 4
             },
-            "outcome_text": "The traders around the fire took turns watching your pack.",
+            "outcome_text": "Black grit was packed into the break. It came off on my fingertip. Sand. The governor bent to look. “What is this.” “The reason the wall fell. Not my iron.” Seolhan stepped forward and put his boot on my hand.",
+            "flag": "saw-sand",
             "requires": {
               "traits_any": [
-                "iron-body",
-                "light-step"
+                "merchant-nose",
+                "sharp-eye"
               ]
             }
           }
         ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "In an abandoned mine you find a lump of bronze. No one saw you.",
-        "visual_prompt": "abandoned mine entrance, scattered bronze pieces, dust beam of light, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "mine",
-          "bronze"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "Take it quietly and sell it",
-            "tags": [
-              "계산"
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Balance the iron against the ledger's weight.",
+          "hint": "Stack the weights on the pan until the beam is level. The ledger says nine pounds.",
+          "data": {
+            "left": 9,
+            "weights": [
+              5,
+              4,
+              3,
+              2,
+              1
             ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 8,
-              "luck": -2,
-              "reputation": -4
-            },
-            "outcome_text": "The bronze fetched a price. Only later did the owner's name come to mind."
+            "tolerance": 0.5,
+            "moves": 6
           },
-          {
-            "id": "5B",
-            "label": "Tell the village and share it",
-            "tags": [
-              "정직"
-            ],
+          "win": {
+            "text": "The beam levelled. The ledger said nine pounds. The iron was seven. Two pounds were gone. The governor kicked the scale over.",
             "stat_change": {
-              "health": -6,
+              "health": 0,
               "wealth": 0,
               "luck": 2,
-              "reputation": 4
+              "reputation": 1
             },
-            "outcome_text": "The villagers dug together. Your share was small; your name grew."
+            "flag": "knows-short-weight"
+          },
+          "lose": {
+            "text": "The pan tipped and the ingots scattered across the yard. The governor kicked them into a ditch.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
           }
-        ],
-        "visual_group": "windfall"
+        }
       },
       {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "The village chief offers to waive your tax if you erase one name from the ledger. The name belongs to a neighbour.",
-        "visual_prompt": "village chief holding a wooden ledger, night interior, oil lamp, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning · Below the wall",
+        "situation": "The crowd drew back behind the wall. Bound as I was, I looked at the rubble. Grey powder was packed between the stones. Not plaster. Sand.\n\n“The wall did not fall because of iron. The mortar was sand. You can scrape it out with a finger.”\n\n“Shut your mouth.” The governor pulled me back by the neck. “This wall went up ten years ago. Your father laid those stones. Father, then son at the iron, and now the wall is down. Is that a coincidence?”\n\nThe yard went quiet. Only then did I understand. He had not put me here because of iron. He had put me here because of a name.",
+        "visual_prompt": "grey sand between broken wall stones, villagers watching, young man bound by rope, morning light on frozen mud",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "ancient",
-          "ledger",
-          "night"
+          "wall",
+          "sand"
         ],
         "choices": [
           {
-            "id": "6A",
-            "label": "Erase the name",
+            "id": "2A",
+            "label": "Kneel and offer to pay for everything",
             "tags": [
               "순응"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": 2,
-              "luck": 2,
-              "reputation": -6
+              "wealth": -3,
+              "luck": -1,
+              "reputation": -3
             },
-            "outcome_text": "Your name vanished from the tax notice. The neighbour never learned why."
+            "outcome_text": "“I will make it good.” He let go of my neck. My iron went into the office storehouse instead. People turned away one by one. Nobody looked to the end. Behind me, Seolhan laughed. “A merchant counts fast.”"
           },
           {
-            "id": "6B",
-            "label": "Leave the ledger as it is",
+            "id": "2B",
+            "label": "Take a fistful of the wall and throw it across the yard",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "Sand scattered over the frost. Someone gasped. “This is your wall. Not earth. Sand.” Seolhan pushed my wrist up. “Are we letting a prisoner loose in the yard to entertain us.” The governor said nothing. He only looked down at the sand for a long time.",
+            "flag": "sand-thrown"
+          },
+          {
+            "id": "2C",
+            "label": "Recite the construction ledger's numbers from memory",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "“Ten years ago the ledger records twenty-four cartloads of sand. The wall required forty cartloads of earth.” The governor looked at me properly for the first time. “Why do you have that ledger in your head.” “My father taught me to count. He said to write the number beside the name.”",
+            "flag": "knew-ledger",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Noon · The office storehouse",
+        "situation": "Inside, iron and mould shared the air in equal parts. My iron sat in the corner, and iron tally tags hung along the wall in a row. One tag for every delivery. That was the custom.\n\nI took down the first tag. Thumbprints had worn the back smooth. Of the twelve, three carried a different seal. Not mine. And behind the tags hung a knotted cord.\n\nMy hand froze on the cord. This was how my father counted grain sacks. One, two, three. The cord ended at twelve.\n\nHe gave me this cord the day the wall was finished. “I left my share in the wall. Find it when you are grown.” I had forgotten that sentence for ten years.",
+        "visual_prompt": "archive room with iron tally tags on wooden wall, iron ingots, knot counting rope, lamp light",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ancient",
+          "storehouse",
+          "tally"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Hang the tags back and secretly copy the foreign seal",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I copied the seal and put it inside my coat. Not one tag was out of place. Footsteps passed outside. Seolhan. He did not open the door; he stood there a long while, then went."
+          },
+          {
+            "id": "3B",
+            "label": "Pull three tags and take them to the governor",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": -7,
-              "luck": 0,
+              "health": -3,
+              "wealth": -1,
+              "luck": 2,
               "reputation": 4
             },
-            "outcome_text": "The chief clicked his tongue. Next day at the market, people greeted you first."
+            "outcome_text": "The governor held the tags a long time. “This seal is not an office seal.” He pressed them back into my hand. “Keep them. Whoever comes looking for these is the one who did it.”",
+            "flag": "held-tags"
+          },
+          {
+            "id": "3C",
+            "label": "Untie the cord and count all twelve knots",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "Twelve. Twelve cartloads. The same number my father left before he died. I wound the cord around my wrist. The thick knots pressed into the bone. Now I thought I understood why he hung it here.",
+            "flag": "knows-twelve"
           }
         ],
-        "visual_group": "deal"
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the iron tags by the seal they carry.",
+          "hint": "Read each seal. Anything that is not an office seal goes to the separate slot.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "office",
+                "label": "Office seal",
+                "icon": "印"
+              },
+              {
+                "id": "other",
+                "label": "Other seal",
+                "icon": "?"
+              },
+              {
+                "id": "hold",
+                "label": "No seal",
+                "icon": "-"
+              }
+            ],
+            "cards": [
+              {
+                "id": "p1",
+                "label": "Ninth month",
+                "note": "office seal",
+                "bin": "office"
+              },
+              {
+                "id": "p2",
+                "label": "Tenth month",
+                "note": "different seal",
+                "bin": "other"
+              },
+              {
+                "id": "p3",
+                "label": "Eleventh month",
+                "note": "no seal",
+                "bin": "hold"
+              }
+            ]
+          },
+          "win": {
+            "text": "Three tags went where they belonged. The knotted cord stayed in my hand. Twelve knots. Twelve cartloads.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-twelve",
+            "item": "an-count-rope"
+          },
+          "lose": {
+            "text": "One tag went into the wrong place. The bag shifted and the whole wall of tags came down. The storekeeper opened the door.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
       },
       {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "An envoy's party enters the border. The price of iron rises in a single day.",
-        "visual_prompt": "crowded market street, banners, cart frames, distant palanquin, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "turn": 4,
+        "is_issue_event": true,
+        "scene": "Evening · The office yard",
+        "situation": "Twenty people had gathered in the yard. A notice on the office wall said iron would be priced double from today. The reason was one line. Wall repairs.\n\n“Does that mean my sickle costs double too?” someone asked.\n\nSeolhan raised a hand and smiled. “Not double. Triple. Do you know how much iron one wall takes?” He looked my way. “Ask the merchant. He would know best.”\n\nEvery eye came back to me. The wall fell and the price rose, and my iron stood in the place where the price was decided. Nobody trusted me. That frightened me more than the chain.",
+        "visual_prompt": "courtyard with villagers and an official notice, iron price announcement, dusk, cold crowd",
         "visual_category": "event",
+        "visual_group": "windfall",
         "visual_tags": [
           "ancient",
           "market",
@@ -340,46 +357,664 @@
         ],
         "choices": [
           {
-            "id": "7A",
-            "label": "Sell everything now",
+            "id": "4A",
+            "label": "Offer my iron for the wall without payment",
             "tags": [
-              "계산"
+              "의리"
             ],
             "stat_change": {
-              "health": -7,
-              "wealth": 5,
-              "luck": 0,
-              "reputation": 0
+              "health": -6,
+              "wealth": -10,
+              "luck": 4,
+              "reputation": 8
             },
-            "outcome_text": "You let go at the highest price. There was no greed left in it."
+            "outcome_text": "The yard went quiet. The governor looked at me a long time. “Your iron is light, though.” “That is why I give it. If it comes short, I will cut it from my own body.” Someone laughed and someone bowed his head. Seolhan did not laugh. His hand had stopped at his belt.",
+            "flag": "offered-iron"
           },
           {
-            "id": "7B",
-            "label": "Wait for tomorrow's price",
+            "id": "4B",
+            "label": "Take the price and hand over my iron",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 12,
+              "luck": -4,
+              "reputation": -6
+            },
+            "outcome_text": "The silver was heavy in my palm. Seolhan clapped my shoulder. “A wise man.” That night my iron was gone from the storehouse, mixed into the office stock. I would never again know which ingot was mine.",
+            "flag": "sold-iron"
+          },
+          {
+            "id": "4C",
+            "label": "Demand the pricing ledger be read out in the yard",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "“If you set a price, there must be grounds. How many pounds a wall takes — read that ledger here.” People stirred. Seolhan spoke quickly. “Who publishes an office ledger.” The governor looked at him. “Read it.” Seolhan went white.",
+            "flag": "demanded-ledger",
+            "requires": {
+              "min_stats": {
+                "reputation": 44
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Night · The river landing",
+        "situation": "I went down to the landing at night. The water was loud. A boat lay against the reeds. The men unloading it wore office tags at their belts.\n\n“Who goes there.”\n\nI did not answer. I looked at the boat. Iron ingots, wrapped. Twelve of them. The same number as the knots.\n\nA stranger climbed down from the deck. His accent came from Nangnang. “This is bought goods. I paid the price.” His eyes fell on the cord at my wrist and stayed there. “That cord. Where did you get it.”\n\nThen the boat pushed off. Men shoved me. I went into the water up to the chest. My hands came out holding nothing.",
+        "visual_prompt": "night river bank with reeds, wooden boat loaded with wrapped iron ingots, lantern light on water",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "river",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Jump in and grab the boat line",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 1,
-              "luck": -4,
-              "reputation": 1
+              "health": -8,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "The price rose again next day, but the envoy's men closed the road."
+            "outcome_text": "The water cut like a blade. I held the line and was dragged, and I tore one ingot loose. My palm split. An office seal was stamped on the ingot. Not mine. Same weight, different iron."
           },
           {
-            "id": "7C",
-            "label": "Tie the rest with a knot and settle next month's share in advance",
+            "id": "5B",
+            "label": "Step back and read the marks in the mud",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": 9,
-              "luck": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "Tracks in the mud. Twelve crossings. And one set of footprints going not to the landing but up toward the wall. Small feet. Not shoes. Straw.",
+            "flag": "saw-tracks"
+          },
+          {
+            "id": "5C",
+            "label": "Ask the Nangnang man about my father's name",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
               "reputation": 2
             },
-            "outcome_text": "One knot bound next month's share too. You did not have to wait for a price.",
+            "outcome_text": "“That cord was my father's.” His face hardened. “The stonecutter… is he still alive?” He did not wait for an answer. He leapt aboard, the line came free, and the boat slid into the dark. “The wall!” he shouted. “Look under the wall!” That was the last of it.",
+            "flag": "asked-nakrang",
+            "requires": {
+              "traits_any": [
+                "cold-reader",
+                "soft-tongue"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Dawn · The clerk's room",
+        "situation": "The clerk's room was empty. The clerk had gone home for the night, or had simply not been called. Candle wax had gone cold. The construction ledger lay open on the desk.\n\nOn the last page a name had been erased. Not with an eraser — scraped with a fingernail. The paper had raised a little where it was hurt. I held the page up against the candle.\n\nIn the pressed hollow the strokes remained. Jin. Half of the next stroke survived. The governor's family name was Jin. Jinseok. The governor's son.\n\nHis son was not among the three dead soldiers. A son's name in the ledger meant a son's money had gone into this wall.",
+        "visual_prompt": "clerk office at dawn, roof-tile ledger with scratched out name, candle stub, lamplight through paper",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "ledger",
+          "candlelight"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take the scraped page to the governor as it is",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "He did not look at the ledger. He looked at my face. “When your father built this wall, I sold this wall. The price was my son.” He pressed a finger on the page. “The boy carried the sand. I told him to.”",
+            "flag": "chief-confessed"
+          },
+          {
+            "id": "6B",
+            "label": "Copy the ledger and put it inside my coat",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "I copied the page and slid it inside my coat. I singed the original lightly with the candle and covered it as if nothing had happened. At the door, someone was standing. Seolhan. “Studying late?” In his hand was the same ledger.",
+            "flag": "copied-ledger"
+          },
+          {
+            "id": "6C",
+            "label": "Look for my father's grave site in the ledger",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "Beside my father's name was a small note. ‘South wall, third foundation stone.’ I read it three times. His words came back to me. I left my share in the wall. It had not been a number. It had been a place.",
+            "flag": "knew-grave"
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Bring the scraped name back into the light.",
+          "hint": "Rub the surface with your fingertips. The ink is still pressed into the paper.",
+          "data": {
+            "text": "진석",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "Jin. And then Seok. The governor's son's name rose out of the paper. The governor had scraped it out himself.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "flag": "knows-jin"
+          },
+          "lose": {
+            "text": "The dust balled under my fingers and covered the letters again. The clerk's footsteps came back. I closed the ledger.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "Noon · Before the gate",
+        "situation": "Office men had lined people up before the gate. A notice said the village below the wall would be cleared. Those who moved would get three sacks of grain. Those who did not would get nothing.\n\n“Who would live where a wall has fallen,” Seolhan shouted. “This is a kindness.”\n\nAn old man caught my sleeve. “My family has been here three generations. Three sacks, and go where?”\n\nI held his hand and looked at the wall. The collapse was on the far side from the village. The village side stood whole. There was no reason to clear it. Except that the ground there was a road, and a new toll on the road would be money.",
+        "visual_prompt": "village gate with eviction notice, line of villagers, guards, midday winter light",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "ancient",
+          "village",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Sign the relocation list first",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 8,
+              "luck": -3,
+              "reputation": -5
+            },
+            "outcome_text": "I put my name at the top and took three sacks of grain. The old man did not sign to the end. That night his window stayed dark. In the morning his belongings were lying in his yard.",
+            "flag": "signed-move"
+          },
+          {
+            "id": "7B",
+            "label": "Pull stones from both walls in front of everyone",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I walked to the wall and pulled a stone. Then I pulled one from the village side. Sand on one, clay on the other. “This is the side that fell. Not our houses.” People stirred. Seolhan called for the clerk. The clerk did not come.",
+            "flag": "showed-wall"
+          },
+          {
+            "id": "7C",
+            "label": "Ask the governor to repair the wall instead of moving people",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "“Repairing the wall is cheaper than moving people. I will supply the iron; the people will carry the earth.” The governor was silent a long time. “Will you oversee it?” “The deputy should oversee. I only handle iron.” Seolhan smiled at that. For the first time the smile reached his eyes.",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Night · The governor's room",
+        "situation": "Three candles were lit. The governor was not sitting. He stood looking out of the window. His back looked much more bent.\n\n“My son did not die.”\n\nHe spoke first. “He disappeared the night the wall came down. He was not among the three bodies. I erased the name. A dead son was the only way I survived.”\n\n“Why tell me.”\n\n“Because you found the name.” He turned. His eyes were wet. “Your father saved me. When the wall came down, I was underneath. He pushed me out and took my place.”\n\nI could not speak. My father had not died under a wall. He had pushed the governor out and lain down in his place. And for ten years the village had said he stole the construction money and ran.",
+        "visual_prompt": "governor room at night, three candles, old man standing at a window, shadow long on the wall",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "room",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Ask him to give my father's name back before the village",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 7
+            },
+            "outcome_text": "“Say it in the yard tomorrow. What my father did.” The governor shook his head. “Then I die.” “My father is already dead. Only the name is left.” He pinched out a candle with his fingers. His palm went white.",
+            "flag": "asked-name"
+          },
+          {
+            "id": "8B",
+            "label": "Ask what happened to his son",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“Your son carried the sand. Who told him to?” The governor did not answer. Instead he pushed a tag across the desk. A Nangnang trade pass. “Take this to the landing. What your father left is there.”",
+            "flag": "has-trade-pass"
+          },
+          {
+            "id": "8C",
+            "label": "Ask nothing and leave",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "I closed the door and went out. At the end of the corridor I met Seolhan. He studied my face a long time. “What did the governor say.” “He talked about my father.” Seolhan's shoulders came down a little. I knew then that he had been afraid.",
+            "flag": "kept-quiet"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Night · The landing storehouse",
+        "situation": "Seolhan called me to the landing storehouse. Nobody else was there. He poured liquor. His hands were steady.\n\n“Your father was a thief. The whole village knows it.”\n\n“My father pushed the governor out of that wall.”\n\n“He did.” Seolhan nodded. “That is why the governor is still alive.” He set the cup down. “But listen. I carried the sand to that wall. I needed money. I put it in the ledger under my son's name, and my son ran. The governor knows and cannot throw me out. Without me, the story of the wall goes out into the world.”\n\nHe smiled. “So you be quiet too. Quiet, and you live.”\n\nThe door closed behind me. I was alone in the storehouse.",
+        "visual_prompt": "riverside warehouse at night, two cups on a barrel, lantern, closed door, shadows",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "warehouse",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Grab Seolhan on the spot",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "I took him by the collar. He did not resist. He laughed instead. “Go on. There is not a single witness.” The door opened and three office men came in. They took me. Seolhan straightened his collar and walked out.",
+            "flag": "grabbed-aide"
+          },
+          {
+            "id": "9B",
+            "label": "Nod and walk out quietly",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": -1
+            },
+            "outcome_text": "I emptied the cup and left. He shut the door with a relieved face. I did not forget a word. The day he carried the sand, my son's name, what the governor knew. Outside I wrote it on my palm. My fingers were frozen and the letters came out crooked.",
+            "flag": "heard-all"
+          },
+          {
+            "id": "9C",
+            "label": "Repeat what the Nangnang man said",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "“He said to look under the wall.” Seolhan's cup stopped. “Who.” “A Nangnang man at the landing. He knew my father's name.” Seolhan set the cup down. It made a sound. “That man is still alive?”",
+            "flag": "heard-all",
+            "requires": {
+              "traits_any": [
+                "cold-reader",
+                "street-smart"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Dawn · Under the wall",
+        "situation": "The place my father left. South wall, third foundation stone. I lifted the stones one by one. My nails split. My shoulders gave out.\n\nUnder the third stone was a small hollow. Something wrapped in oiled cloth. Inside were two iron ingots. Exactly two pounds.\n\nAnd a note. My father's hand. “I leave my share here. If the wall falls, find this first. Walls fall not from iron but from earth.”\n\nTwo pounds. The two pounds the governor said were missing were here. My father knew ten years ago that this wall would fall. And he had taken out his own share and buried it here. And died as the thief who took it.",
+        "visual_prompt": "digging under a wall cornerstone at dawn, oilcloth bundle, two iron ingots, broken nails",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "ancient",
+          "wall",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Carry the iron to the governor",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "The governor weighed the two ingots in his hand and said nothing. “Your father left these.” “Yes.” He set them on the desk. “Then this wall was kept by your father. Not sold by me.”",
+            "flag": "showed-iron"
+          },
+          {
+            "id": "10B",
+            "label": "Read the note first and leave the iron buried",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "There was more writing on the back, small. ‘The sand came from the west. The boat carried an office seal.’ I nearly swallowed the paper. Instead I folded it under my foot. The iron went back into the ground. Evidence comes out all at once.",
+            "flag": "hid-iron"
+          },
+          {
+            "id": "10C",
+            "label": "Bury the iron again at my father's grave and bow",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "I put the iron back and covered it with earth. My knees soaked through. “Father. Now I know.” Footsteps behind me. An old man. A stonecutter who had worked the wall. “Your father told me. When your son comes, show him this place.”",
+            "flag": "met-stonecutter"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Morning · The office yard",
+        "situation": "The yard filled again. Today it was not a relocation notice but a toll decree. Every load crossing the landing would be taxed. Iron, grain, salt. The tax would be collected not by the office but by a “delegated party.”\n\n“Who is the delegated party,” I asked.\n\nSeolhan stepped forward. “I am.”\n\nThe yard went silent. He unfolded a paper. “And as security for this tax, the office takes the land below the wall. It is fallen land anyway.”\n\nI took the knotted cord from my coat. Twelve knots. Two pounds of iron. The pass the governor had given me. Three things in my hands. Every eye in the yard was on me.",
+        "visual_prompt": "courtyard with villagers, toll decree posted, iron ingots and rope in hands, morning crowd",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ancient",
+          "courtyard",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Raise the cord and speak of the twelve cartloads",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "“My father left this cord. One knot, one cartload of sand. Twelve.” People stirred. “Twelve cartloads of sand went into this wall. Forty cartloads of earth should have.” The smile went off Seolhan's face.",
+            "flag": "counted-aloud"
+          },
+          {
+            "id": "11B",
+            "label": "File a written objection to the toll",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "I handed the clerk an objection. He folded it and put it in his coat. “When will there be an answer.” “In time.” He turned away. He walked not toward the office but toward the landing.",
+            "flag": "filed-objection"
+          },
+          {
+            "id": "11C",
+            "label": "Hold out the two pounds and ask Seolhan the price",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "“What is this iron worth.” Seolhan looked at it. His face hardened. “Where did you…” “My father's grave.” He did not touch it. He stepped back two paces. “This is not mine.” The yard was watching him.",
+            "flag": "confronted-aide",
+            "requires": {
+              "items_all": [
+                "an-count-rope"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Noon · The clerk's room",
+        "situation": "Twelve wooden tally sticks lay bound on the desk. Wall construction passes. The cord binding them was tied the way my father tied his knots.\n\nEach stick carried a date and a number of cartloads. I read the carved numbers with my fingers. One, two, three. At the last stick my hand stopped.\n\nThe number was not cartloads. It was people. Twelve. The men who carried the sand. And on the back of the last stick was a name. Jinseok. The governor's son. The son had not run away. He had gone, taking the men who carried the sand.\n\nIf he was alive, he was the only one who knew why this wall really fell.",
+        "visual_prompt": "clerk office with twelve wooden tally sticks bound by cord, carved numbers, after",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "tally",
+          "office"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Carry the twelve sticks into the village",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I laid them out in the village hall. The old stonecutter read them one by one. “This is my name… this is that house's son…” All twelve were village men. One of them was a dead soldier. He had not been a soldier. He had carried sand.",
+            "flag": "told-village"
+          },
+          {
+            "id": "12B",
+            "label": "Match the stick numbers against the ledger",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "The numbers fit exactly. Two pounds short. Twelve cartloads. Iron doubled. Only one thing did not fit. In the office ledger those twelve cartloads were recorded as earth.",
+            "flag": "matched-ledger"
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the wooden sticks to the number carved in them.",
+          "hint": "Read the last stick. It is not cartloads. It is people.",
+          "data": {
+            "answer": "012",
+            "clue": "The number of men who carried the sand. Twelve."
+          },
+          "win": {
+            "text": "The sticks stopped at twelve. Below it, one name. Jinseok. The governor's son.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-jin-seok"
+          },
+          "lose": {
+            "text": "The cord came undone and twelve sticks scattered on the floor. I knelt and picked them up one by one and strung them again.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "Dawn · Before the gate",
+        "situation": "The gate opened at dawn. People came up from the landing. More than twenty. They carried sickles and clubs. The man at their head had earth smeared on his face.\n\nThe governor shouted from the wall. “Close the gate!”\n\n“Do not close it,” I said. “These people did not come to pay a tax. They are the men who carried the sand into this wall.”\n\nSeolhan spoke behind me. “Then you go out and explain it. Your father built this wall.”\n\nThe gate opened half way. Cold air came in. In my hands were the knotted cord, the two pounds of iron, and twelve sticks. Everything my father had left me in ten years.",
+        "visual_prompt": "dawn at fortress gate, crowd with farm tools approaching, governor on the wall, iron ingots held up",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "ancient",
+          "gate",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Open the gate and read the sticks aloud",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 9
+            },
+            "outcome_text": "I opened the gate and read the names one by one. Each name stopped the man in front. When I held up the last stick the yard was silent. “This name is Jinseok. The governor's son. He carried the sand. And he is alive.” On the wall, the governor folded.",
+            "flag": "opened-gate"
+          },
+          {
+            "id": "13B",
+            "label": "Push Seolhan outside and shut the gate",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "Seolhan screamed. The gate closed. He was outside. Inside, people looked at me. Nobody spoke. The governor came down the steps and took my shoulder. “Your father did this. Sent others out first and stayed himself.”",
+            "flag": "pushed-aide"
+          },
+          {
+            "id": "13C",
+            "label": "Set the two pounds on the threshold and call my father's name",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "I set the two ingots on the threshold. Iron struck stone and rang. “The iron this wall was short is here. My father buried it. The wall did not fall for want of iron. The mortar was sand.” Outside went quiet. Someone put down a sickle.",
+            "flag": "laid-iron",
             "requires": {
               "items_all": [
                 "an-count-rope"
@@ -387,212 +1022,103 @@
             }
           }
         ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "Three thieves follow your load on the road. The sun is going down.",
-        "visual_prompt": "narrow mountain trail, three silhouettes behind, long shadows, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "trail",
-          "threat"
-        ],
-        "choices": [
+        "echoes": [
           {
-            "id": "8A",
-            "label": "Stand and fight",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": 3
-            },
-            "outcome_text": "You lost one ingot and cut your forehead. You did not show your back."
+            "flag": "spoke-weight",
+            "label": "What I shouted in the yard",
+            "line": "I shouted in the yard that the weight was wrong. Nobody listened then.",
+            "choice": {
+              "id": "13E",
+              "label": "Say it again, this time at the gate",
+              "tags": [
+                "과감",
+                "의리"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "“I said the weight was wrong. Nobody listened then.” The men outside looked at each other. The man in front lowered his sickle. “I heard that,” someone said. On the wall, the governor lowered his hand."
+            }
           },
           {
-            "id": "8B",
-            "label": "Give up half and walk on",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -11,
-              "luck": 2,
-              "reputation": 0
-            },
-            "outcome_text": "The thieves were satisfied. With the half that remained you opened the next market."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "A bad harvest. The village storehouse stands empty and grain prices look at the sky.",
-        "visual_prompt": "dry field, empty grain sacks, thin livestock, grey sky, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "field",
-          "famine"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "Buy up the grain",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 6,
-              "luck": -2,
-              "reputation": -8
-            },
-            "outcome_text": "You filled your storehouse. Villagers passed it without greeting you."
-          },
-          {
-            "id": "9B",
-            "label": "Share it with the neighbours",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -9,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "You shared one meal. That winter nobody starved."
-          },
-          {
-            "id": "9C",
-            "label": "Share the grain and take payment after the harvest",
-            "tags": [
-              "의리",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": -5,
-              "luck": 3,
-              "reputation": 5
-            },
-            "outcome_text": "The households you wrote down brought their grain first the next year.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
+            "flag": "saw-sand",
+            "label": "The sand in the iron",
+            "line": "Black grit packed into the broken iron. It had come from the wall.",
+            "choice": {
+              "id": "13D",
+              "label": "Show the broken face to the men outside",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "I broke the ingot and held up the face. Black grit fell into my palm. “This was the wall's mortar. The iron did not break. The wall could not hold it.” An old man knelt. “I carried that earth. I thought it was sand.”"
             }
           }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "A new village chief says he will put the iron peddler on the payroll to collect taxes.",
-        "visual_prompt": "village gate, crowd of villagers, official banner, morning light, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "gate",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "Take the post",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 2,
-              "luck": -2,
-              "reputation": 2
-            },
-            "outcome_text": "You became the man who collected. The road grew easy; the looks grew different."
-          },
-          {
-            "id": "10B",
-            "label": "Keep trading",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -1,
-              "luck": 3,
-              "reputation": 1
-            },
-            "outcome_text": "You took up the pack again. The road was still a road."
-          }
-        ],
-        "visual_group": "crowd"
+        ]
       }
     ],
     "secret_achievement": {
-      "id": "an-bronze-mirror",
-      "title": "The Face Left in the Mirror",
-      "hint": "Choose people before price, and never erase a name from the ledger.",
+      "id": "an-wall-name",
+      "title": "Two Pounds in the Wall",
+      "hint": "Trust the weight, and count your father's knots. Show loyalty twice.",
       "condition": {
         "min_stats": {
-          "reputation": 32
+          "reputation": 60
         },
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
     },
     "hidden_ending": {
-      "title": "A Name That Outlasted Iron",
-      "description": "People came without a discount, and the road opened without a waiver. The village remembers your name not in a ledger but in a song. Iron rusts; the song does not.",
+      "title": "The Two Pounds My Father Left",
+      "description": "Under the third foundation stone of the south wall, wrapped in oiled cloth, two pounds of iron were buried. Nobody looked for ten years. When the wall was rebuilt, the stonecutters set one more small stone at that spot. A stone carved with a weight instead of a name.",
       "condition": {
         "min_stats": {
-          "reputation": 39,
-          "luck": 43
+          "reputation": 62,
+          "luck": 58
         },
         "items_all": [
-          "an-bronze"
+          "an-count-rope"
         ],
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
     },
     "endings": {
       "legendary": {
-        "title": "The Name That Shared Iron",
-        "description": "The forge and the market both wait for your iron. You are remembered not as a man who named a price, but as one who kept it.",
+        "title": "The Man Who Knew the Weight",
+        "description": "The wall went up again. The men who carried sand lost their names and the man who supplied the iron gained one. A small line was carved into the gate. This fortress stands on two pounds of weight.",
         "condition": {
           "min_stats": {
-            "reputation": 41,
-            "wealth": 30
+            "reputation": 60,
+            "wealth": 20
           }
         }
       },
       "normal": {
-        "title": "One Pack, One Share of a Day",
-        "description": "You neither made much nor lost much. The iron was heavy and the meal was good. Ten days were enough.",
+        "title": "A Day in the Iron Merchant's Life",
+        "description": "Rebuilding took one season. For that season I made iron, weighed it, and counted knots. My father's name came quietly back to the village.",
         "condition": {
           "min_stats": {
-            "reputation": 27
+            "reputation": 42
           }
         }
       },
       "bad": {
-        "title": "Rusted Iron",
-        "description": "Chasing a price, you lost the road. What iron remained rusted, and no one was left to ask after you.",
+        "title": "Light Iron",
+        "description": "I spent the winter in the pit. Someone else rebuilt the wall. In spring half the village was empty. Tax notices were nailed to those doors.",
         "condition": {}
       }
     }

@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-07T22:28:46.927Z",
+  "updated_at": "2026-12-07T23:57:07.811Z",
   "count": 12,
   "latest": "2026-12-08",
   "games": [
@@ -71,50 +71,50 @@
     {
       "date": "2026-12-06",
       "game_id": "2026-12-06",
-      "era_title": "Late Joseon, a peddler on the market road",
-      "era_hook": "Everything you own rides on your back, from market to market.",
-      "era_intro": "Late Joseon. Markets open every five days. Men carried salt and cotton cloth on their backs and walked from one market town to the next. Prices were settled by bargaining, and credit was kept in a ledger. Today you are a twenty-eight-year-old peddler. One pack, one ledger, and a market that does not know your name yet are waiting.",
+      "era_title": "Late Joseon: The Peddler on the Market Road",
+      "era_hook": "At the market I opened my rack and found another man's papers inside.",
+      "era_intro": "A peddler lives on one back rack. Buy where it is cheap, sell where it is dear. The walking in between is all of it.\n\nTen years on the market roads. I have one colleague. His name is Maksoe. We made one promise: we never carry each other's load.\n\nThis dawn I reached the market and opened my rack. My goods were not inside. Sealed government papers, and a seal with blood on it.\n\nThe tax collector was killed last night. And his seal came out of my rack.",
       "visual_era": "joseon",
       "keywords": [
         "Joseon peddler",
-        "market day",
-        "rice price",
-        "interactive story",
-        "life simulation"
+        "market road",
+        "toll tax",
+        "swapped back rack",
+        "era possession"
       ],
-      "page_title": "Late Joseon peddler, ten choices at the market",
-      "meta_description": "Become a peddler carrying salt and cotton between markets in late Joseon. Ten choices before tolls, rice prices and a guild.",
+      "page_title": "Late Joseon: The Peddler on the Market Road",
+      "meta_description": "I opened my back rack at the market and found another man's papers inside. A bloodied seal. Twelve scenes, one heavy load.",
       "trending_keywords_used": [
         "통행세 인상",
         "쌀값 폭등",
         "상권 독점"
       ],
       "ending_titles": {
-        "legendary": "A Name That Connects Markets",
-        "normal": "One Pack, One Honest Life",
-        "bad": "An Empty Pack"
+        "legendary": "The Name That Holds the Market",
+        "normal": "One Rack, One Man's Life",
+        "bad": "The Empty Rack"
       },
       "secret_title": "The Name Left in the Ledger",
-      "source": "fallback-1",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-12-06.en.json"
     },
     {
       "date": "2026-12-05",
       "game_id": "2026-12-05",
-      "era_title": "A ruined kingdom, the knight who lost his name",
-      "era_hook": "The king is gone and only the oath remains. Today you choose who keeps it.",
-      "era_intro": "The kingdom has fallen, but the knight's oath is still written on the parchment. The wall is half down, and the people left call each other by their places, not their names. You are the last knight. This morning three people stand before the ruined gate. Each asks for something different.",
+      "era_title": "Ruined Kingdom: The Knight Without a Name",
+      "era_hook": "The king was dead, and my signature lay beside him on the ice.",
+      "era_intro": "The kingdom is half fallen. The wall stands and the grain is gone. The king has kept the gate shut for ten years.\n\nI am the knight commander who holds that gate. Until last night I stood with my back to it, facing inward.\n\nAt dawn the gate opened. The king lay outside. A dark mark on his neck and a sword in his hand.\n\nBeside him was an oath. My name on it, in my own hand. The man who killed the king.",
       "visual_era": "fantasy",
       "keywords": [
         "ruined kingdom",
-        "last knight",
-        "oath",
-        "fantasy story",
-        "life simulation"
+        "knight without a name",
+        "royal oath",
+        "empty throne",
+        "era possession"
       ],
-      "page_title": "Ruined kingdom, ten oaths of the last knight",
-      "meta_description": "Become the last knight of a fallen kingdom. Ten choices between an empty throne, raiders and the oath still written on parchment.",
+      "page_title": "Ruined Kingdom: The Knight Without a Name",
+      "meta_description": "The king lies dead at the gate, and beside him an oath with my signature on it. Twelve scenes, one erased name.",
       "trending_keywords_used": [
         "왕위 공백",
         "곡식 부족",
@@ -122,259 +122,259 @@
       ],
       "ending_titles": {
         "legendary": "The Oath Left in the Ruins",
-        "normal": "A Day of the Last Knight",
+        "normal": "A Day in the Last Knight's Life",
         "bad": "The Broken Oath"
       },
       "secret_title": "The Signature on the Oath",
-      "source": "archive-backfill",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-12-05.en.json"
     },
     {
       "date": "2026-12-04",
       "game_id": "2026-12-04",
-      "era_title": "2086, a data courier in orbit",
-      "era_hook": "Data has no weight. Its price does.",
-      "era_intro": "2086. Data still travels between Earth and orbit by hand, because there is a last stretch that automation cannot take. You are the courier who crosses that stretch. Today's load is a single data chip, and the recipient is somewhere among three orbital stations.",
+      "era_title": "2086: The Orbital Data Courier",
+      "era_hook": "Data has no weight. Its price is heavy.",
+      "era_intro": "In 2086 I ride a courier shuttle around orbital ring three. Twenty-three deliveries a day, one chip to one person.\n\nOn this ring a person exists as a record. Without a record the doors do not open.\n\nToday a checkpoint flagged one chip as void. A record with no owner. Number 117.\n\nThe company told me to recover it. The inspector told me to forget it. And 117 was also my registration number.",
       "visual_era": "sci_future",
       "keywords": [
-        "2086 courier",
-        "orbital station",
-        "data chip",
-        "sci-fi story",
-        "interactive fiction"
+        "2086 orbit",
+        "data courier",
+        "void record",
+        "record deletion",
+        "era possession"
       ],
-      "page_title": "2086 orbital data courier, ten turns of chips",
-      "meta_description": "Become a 2086 data courier between orbital stations. Ten choices before censorship, fares and automation.",
+      "page_title": "2086: The Orbital Data Courier",
+      "meta_description": "A checkpoint flagged one record as void. No owner, number 117. Twelve scenes. My registration number was 117 too.",
       "trending_keywords_used": [
         "데이터 검열",
         "궤도 요금 인상",
         "자동화 대체"
       ],
       "ending_titles": {
-        "legendary": "The Last Delivery in Orbit",
-        "normal": "One Clean Run",
+        "legendary": "The Last Delivery on the Ring",
+        "normal": "One Safe Run",
         "bad": "The Recovered Chip"
       },
-      "secret_title": "A Record That Was Not Erased",
-      "source": "archive-backfill",
+      "secret_title": "The Record That Would Not Erase",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-12-04.en.json"
     },
     {
       "date": "2026-12-03",
       "game_id": "2026-12-03",
-      "era_title": "2026, an intern living alone for the first time",
-      "era_hook": "Payday is ten days off, the deposit was yesterday. Today I need a fridge.",
-      "era_intro": "Twenty-four, a six-pyeong room, first time living alone. After the deposit, 430,000 won is left in the account. Your first week at the company; at home the bedding is still on the floor. People call this period growing up, but for the person in it every day is a budget meeting.",
+      "era_title": "2026: The Door Lock of My First Flat",
+      "era_hook": "On the night the deposit cleared, the door code had changed.",
+      "era_intro": "It took two years of interning to save the deposit. I signed the contract, and instead of a key I got a door code.\n\nThe first night, the code did not work. The building office said there was only one code, the one the landlord set.\n\nIn the closet I found a stranger's ID and a note. Do not live here.\n\nOn the inside wall of the closet there was writing scratched with a fingernail. The wall is thin.",
       "visual_era": "contemporary",
       "keywords": [
-        "2026 Seoul",
         "first flat",
-        "intern life",
-        "modern story",
-        "life simulation"
+        "deposit fraud",
+        "door lock",
+        "closet ID card",
+        "era possession"
       ],
-      "page_title": "2026, an intern's first flat and ten paydays",
-      "meta_description": "Become an intern waiting for a first paycheck in a six-pyeong room. Ten choices before unpaid overtime, a deposit scam and delivery fees.",
+      "page_title": "2026: The Door Lock of My First Flat",
+      "meta_description": "The first night in my first flat, the door code had been changed. A stranger's ID in the closet. Twelve scenes, five tenants in one flat.",
       "trending_keywords_used": [
         "전세 사기",
         "배달값 인상",
         "무급 야근"
       ],
       "ending_titles": {
-        "legendary": "The Name That Started in Six Pyeong",
-        "normal": "Ten Days of a First Flat",
-        "bad": "The Key Returned"
+        "legendary": "A Name That Started in Six Pyeong",
+        "normal": "Ten Days of My First Flat",
+        "bad": "The Key I Handed Back"
       },
       "secret_title": "The Name on the First Payday",
-      "source": "archive-backfill",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-12-03.en.json"
     },
     {
       "date": "2026-12-02",
       "game_id": "2026-12-02",
-      "era_title": "1999, the operator of a PC communication club",
-      "era_hook": "When the modem rang, the world opened one line at a time. Tonight my board opens.",
-      "era_intro": "1999, when every household put a modem on the phone line. You run a small club bulletin board that comes alive at night. There is only one line, and posts go up slowly. Still, twenty-odd people are waiting for them. Tonight, for the first time, you feel the board might burst.",
+      "era_title": "1999: Bulletin Board Moderator",
+      "era_hook": "Every night at two, a post appears under the missing member's ID.",
+      "era_intro": "Three modem tones and the world opens. Beep, hiss, beep. I have heard that sound for twelve years.\n\nTwenty-two members. A meet-up once a month in a tea house. Membership forms, twenty-two of them, split between two moderators.\n\nGyoulnamu has not answered his phone for three days. And at two this morning a post went up under his ID. Do not look for me.\n\nOnly two people can register a scheduled post. Me, and the co-moderator, Jinho.",
       "visual_era": "contemporary",
       "keywords": [
-        "1999 PC communication",
-        "online club",
-        "modem era",
-        "nostalgic story",
-        "life simulation"
+        "1999 online community",
+        "bulletin board moderator",
+        "scheduled post",
+        "member list",
+        "era possession"
       ],
-      "page_title": "1999 PC bulletin board, ten logins",
-      "meta_description": "Become the operator of a 1999 PC communication club that opened with a modem's noise. Ten choices before phone bills and real names.",
+      "page_title": "1999: Bulletin Board Moderator",
+      "meta_description": "A member vanished and posts appear under his ID at 2 a.m. every night. Twelve scenes, one scheduled send.",
       "trending_keywords_used": [
         "회선 독점",
         "유료화 바람",
         "온라인 명예훼손"
       ],
       "ending_titles": {
-        "legendary": "The Busiest Board",
-        "normal": "The Connect Tone at Dawn",
-        "bad": "The Line Went Dead"
+        "legendary": "The Busiest Board Around",
+        "normal": "The Modem at Dawn",
+        "bad": "The Line That Went Dead"
       },
       "secret_title": "The Last Post on the Board",
-      "source": "archive-backfill",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-12-02.en.json"
     },
     {
       "date": "2026-12-01",
       "game_id": "2026-12-01",
-      "era_title": "1970s Korea, the night shift leader of an export factory",
-      "era_hook": "The line does not stop. Only people do.",
-      "era_intro": "An industrial estate south of Seoul, and a factory whose lights never go out. The export shipping date is pinned to the wall, and the line turns toward it. You are the night shift leader. Twenty-nine pairs of hands, four machines, and a delivery reminder that comes three times a day are your share of the work.",
+      "era_title": "1970s Export Factory: The Night Foreman",
+      "era_hook": "The line never stops. Only people stop.",
+      "era_intro": "I am the night foreman on an export line. From eleven at night until morning, thirty people stand at the presses. The sound is always the same. Iron down, iron up.\n\nLast night the rhythm slipped once. An arm went in. The line kept running.\n\nThe accident report came at dawn. The name field was blank. The man was a dispatch worker, so he was not on the roster.\n\nUnder a bunk in the dormitory I found one shoe. The name written inside it I knew. It was the name I removed from a roster five years ago.",
       "visual_era": "modern_korea",
       "keywords": [
-        "1970s Korea",
-        "factory night shift",
-        "export line",
-        "historical story",
-        "life simulation"
+        "1970s export factory",
+        "night foreman",
+        "industrial accident",
+        "erased roster",
+        "era possession"
       ],
-      "page_title": "1970s factory, ten nights on the line",
-      "meta_description": "Become the night shift leader of an export factory in 1970s Korea. Ten choices between delivery dates, safety gear and the layoff list.",
+      "page_title": "1970s Export Factory: The Night Foreman",
+      "meta_description": "An arm went into the press. The name field on the accident report was blank. Twelve scenes, one erased name.",
       "trending_keywords_used": [
         "수출 단가 인하",
         "안전 설비 미비",
         "해고 소문"
       ],
       "ending_titles": {
-        "legendary": "The Name of a Line That Never Stopped",
-        "normal": "A Night Shift Leader's Day",
-        "bad": "The Fluorescent Light Went Out"
+        "legendary": "The Name on a Line That Never Stops",
+        "normal": "A Day in the Night Foreman's Life",
+        "bad": "The Light That Went Out"
       },
-      "secret_title": "The Name Left on the List",
-      "source": "archive-backfill",
+      "secret_title": "The Name Left on the Roster",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-12-01.en.json"
     },
     {
       "date": "2026-11-30",
       "game_id": "2026-11-30",
-      "era_title": "1920s Gyeongseong, a letterpress shop",
-      "era_hook": "One piece of type changed a page, and a page changed people.",
-      "era_intro": "Behind Jongno in Gyeongseong, a small letterpress shop. Newspapers, magazines and books are printed in this narrow room. Type is heavy and ink does not come out easily. Tonight the press must turn again, and the form still does not say what will be printed.",
+      "era_title": "1920s Gyeongseong: The Letterpress Shop",
+      "era_hook": "One page the censor pulled. The man who wrote it was dead under the press.",
+      "era_intro": "I set type through the night in a print shop in the middle of Gyeongseong. Lead, oil, ink. Twenty years of the same handwork.\n\nLast night a censor told me to pull one page. The headline said: who pays our bills. The reporter who wrote it, Yunjae, came out dead from under the press this morning.\n\nThere was one lead letter set backwards in the case. The last letter he touched.\n\nThe owner said it: one letter reversed turns the whole sentence around. I had forgotten that for fifteen years.",
       "visual_era": "modern_korea",
       "keywords": [
         "1920s Gyeongseong",
-        "letterpress",
-        "typesetter",
-        "historical story",
-        "life simulation"
+        "letterpress shop",
+        "censorship",
+        "reversed type",
+        "era possession"
       ],
-      "page_title": "1920s Gyeongseong, ten lines of type",
-      "meta_description": "Become a typesetter in a Gyeongseong letterpress shop. Ten choices before censorship, unpaid wages and a night run.",
+      "page_title": "1920s Gyeongseong: The Letterpress Shop",
+      "meta_description": "The censor told me to pull one page. The man who wrote it was dead under the press. Thirteen scenes, one reversed letter.",
       "trending_keywords_used": [
         "검열 강화",
         "임금 체불",
         "독립 출판"
       ],
       "ending_titles": {
-        "legendary": "The Most Exact Type in Gyeongseong",
-        "normal": "The Typesetter of the Night Shift",
-        "bad": "A Torn Page"
+        "legendary": "The Most Accurate Type in Gyeongseong",
+        "normal": "The Compositor Who Works Nights",
+        "bad": "The Torn Page"
       },
-      "secret_title": "The Type Left on the Page",
-      "source": "archive-backfill",
+      "secret_title": "The Letter Left on the Page",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-11-30.en.json"
     },
     {
       "date": "2026-11-29",
       "game_id": "2026-11-29",
-      "era_title": "Late Joseon, a brush shop in Seochon",
-      "era_hook": "One brush carried a man's whole future. Today you keep your own.",
-      "era_intro": "A narrow alley in Seochon, Hanseong, and a small shop that sells brushes and ink. Scholars with examinations ahead knock at the door, and behind them come clerks, merchants and the office. A brush costs little, but the name of the man who holds it costs a great deal. This morning the first customer knocks from outside.",
+      "era_title": "Late Joseon: The Brush Shop in Seochon",
+      "era_hook": "A dead man was holding my brush. The handle carried red writing.",
+      "era_intro": "I make brushes in Seochon, in Hanyang. I stamp the seal below the handle and shape the tip by hand. Twenty years of that and nothing else.\n\nAt dawn I opened the door and a man was sitting dead against the wall. My brush was in his hand. On the handle, written in red: your brush killed him.\n\nThree years ago I carried my master's coffin to the grave. It was heavy. I thought that was natural.\n\nBut yesterday the dead man had not come to buy a brush. He had come to return one. There was an exam answer sheet rolled inside the handle.",
       "visual_era": "joseon",
       "keywords": [
-        "late Joseon",
-        "brush shop",
-        "Hanseong",
-        "historical story",
-        "life simulation"
+        "Joseon brush shop",
+        "brush maker",
+        "exam fraud",
+        "brush handle",
+        "era possession"
       ],
-      "page_title": "Joseon Hanseong, ten brushes in a Seochon shop",
-      "meta_description": "Become the keeper of a brush shop in Seochon, Hanseong. Ten choices before scholars, clerks and a palace levy.",
+      "page_title": "Late Joseon: The Brush Shop in Seochon",
+      "meta_description": "A dead man at my door, my brush in his hand. On the handle, in blood: your brush killed him. Thirteen scenes of accusation.",
       "trending_keywords_used": [
         "장인 수난",
         "사대부 농간",
         "과거 열풍"
       ],
       "ending_titles": {
-        "legendary": "The Dearest Brush in Hanseong",
+        "legendary": "The Most Precious Brush in Hanyang",
         "normal": "The Shop at the End of the Alley",
         "bad": "Dry Ink"
       },
-      "secret_title": "The Name Carved into the Handle",
-      "source": "archive-backfill",
+      "secret_title": "The Name on the Handle",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-11-29.en.json"
     },
     {
       "date": "2026-11-28",
       "game_id": "2026-11-28",
-      "era_title": "Goryeo Kaesong, the price in the market row",
-      "era_hook": "When the Song ship comes in, the man who knows the price first wins.",
-      "era_intro": "In Kaesong the price of a thing changes three times a day. When a ship arrives from Song, silver and silk spill onto the quay, and whoever moves first, reading the sails, takes the price. You are a merchant who has earned one stall in the market row. This morning a horn sounded at the harbour. The ship is in, and everyone is looking at your face.",
+      "era_title": "Goryeo Gaegyeong: The Price of Grain",
+      "era_hook": "My storehouse was empty and grain piled up in my name. The price tripled.",
+      "era_intro": "In Gaegyeong the price of grain tripled in a single day. All over the market you could hear people start to count on their fingers and then give up.\n\nThat dawn my storehouse was empty. A thousand sacks gone, and three sacks of someone else's grain left behind with my name on the tags.\n\nThe guild master, Choi Man, pointed at me in front of the crowd. He said my father had done the same thing fifteen years ago. Hearing that, I doubted my father's grave for the first time.\n\nMy father is recorded as dead. But a tag that appeared yesterday carried his name.",
       "visual_era": "goryeo",
       "keywords": [
-        "Goryeo Kaesong",
-        "market merchant",
-        "Song trade",
-        "historical story",
-        "life simulation"
+        "Goryeo Gaegyeong",
+        "grain merchant",
+        "price spike",
+        "hidden grain",
+        "era possession"
       ],
-      "page_title": "Goryeo Kaesong, ten prices in the market row",
-      "meta_description": "Become a merchant haggling in the Kaesong market of Goryeo. Ten choices before a Song ship, a doubled tax and a price ring.",
+      "page_title": "Goryeo Gaegyeong: The Price of Grain",
+      "meta_description": "My storehouse was empty and grain tripled overnight. The hidden grain was bought in my dead father's name. Thirteen scenes in the market.",
       "trending_keywords_used": [
         "값 폭등",
         "세금 인상",
         "상단 담합"
       ],
       "ending_titles": {
-        "legendary": "The Name That Moved the Market",
-        "normal": "One Stall, One Merchant",
-        "bad": "The Empty Stall"
+        "legendary": "The Man Who Lowered the Price",
+        "normal": "One Stall of a Merchant",
+        "bad": "The Empty Market"
       },
       "secret_title": "The Last Line of the Ledger",
-      "source": "archive-backfill",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-11-28.en.json"
     },
     {
       "date": "2026-11-27",
       "game_id": "2026-11-27",
-      "era_title": "Three Kingdoms, the iron peddler on the Nangnang road",
-      "era_hook": "A lump of iron could buy a life. Today you keep your own share.",
-      "era_intro": "Three kingdoms faced each other across their borders, each eyeing the other's grain and iron. Men who collected tolls appeared at every pass that led to Nangnang. You are a peddler who carries iron on his back from market to market. Iron is dear, and dear things change people. At dawn today, in the first market, someone is already naming a price for your load.",
+      "era_title": "Three Kingdoms: The Iron Merchant at the Broken Wall",
+      "era_hook": "A fallen wall, two pounds of iron missing. The blame was written in my name.",
+      "era_intro": "The wall fell and three soldiers died before dawn. They bound me and stood me in front of a scale. The governor said my iron was too light, so the wall came down.\n\nI am the only man in this village who touches iron. Since the price rose, I am the only place iron comes from. That is why someone chose me to stand here.\n\nTen years ago my father died building this wall. The village says he took the construction money and ran. I believed them for ten years.\n\nThere was black grit in the broken face of my iron. Sand. That night I tied a rope with twelve knots around my wrist.",
       "visual_era": "ancient",
       "keywords": [
-        "Three Kingdoms",
-        "iron peddler",
+        "three kingdoms iron merchant",
+        "broken fortress wall",
         "Nangnang road",
-        "historical story",
-        "life simulation"
+        "father's name",
+        "era possession"
       ],
-      "page_title": "Three Kingdoms, ten bargains on the Nangnang road",
-      "meta_description": "Become an iron peddler walking the Nangnang road. Ten choices before iron prices, tolls and a fever decide what is left on your back.",
+      "page_title": "Three Kingdoms: The Iron Merchant at the Broken Wall",
+      "meta_description": "The wall fell and three soldiers died. The blame was nailed to my iron. Thirteen scenes to take back one name.",
       "trending_keywords_used": [
         "철값 폭등",
         "길목 세금",
         "마을 이주"
       ],
       "ending_titles": {
-        "legendary": "The Name That Shared Iron",
-        "normal": "One Pack, One Share of a Day",
-        "bad": "Rusted Iron"
+        "legendary": "The Man Who Knew the Weight",
+        "normal": "A Day in the Iron Merchant's Life",
+        "bad": "Light Iron"
       },
-      "secret_title": "The Face Left in the Mirror",
-      "source": "archive-backfill",
+      "secret_title": "Two Pounds in the Wall",
+      "source": "archive-rewrite",
       "is_fallback": false,
       "path": "data/games/2026-11-27.en.json"
     }

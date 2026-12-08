@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-11-29",
     "date": "2026-11-29",
-    "generated_at": "2026-12-07T11:02:28+09:00",
+    "generated_at": "2026-12-08T07:37:13+09:00",
     "generator": "manual-translation",
-    "source": "archive-backfill",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "Joseon Hanseong, ten brushes in a Seochon shop",
-    "meta_description": "Become the keeper of a brush shop in Seochon, Hanseong. Ten choices before scholars, clerks and a palace levy.",
+    "page_title": "Late Joseon: The Brush Shop in Seochon",
+    "meta_description": "A dead man at my door, my brush in his hand. On the handle, in blood: your brush killed him. Thirteen scenes of accusation.",
     "keywords": [
-      "late Joseon",
-      "brush shop",
-      "Hanseong",
-      "historical story",
-      "life simulation"
+      "Joseon brush shop",
+      "brush maker",
+      "exam fraud",
+      "brush handle",
+      "era possession"
     ],
-    "og_title": "Joseon Hanseong, the brush shop of Seochon",
-    "og_description": "One brush could carry a man's whole future. Ten days behind the counter.",
+    "og_title": "Late Joseon: The Brush Shop in Seochon",
+    "og_description": "My brush killed him, the handle said. For ten years that brush had been writing other men's answers.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-11-29"
   },
   "sns_promo_post": {
-    "text": "In a Seochon alley, one brush carried a scholar's whole future. Ten days of a shopkeeper. #AnUnlivedToday #10turnlife",
+    "text": "A dead man at my door, my brush in his hand. On the handle, in blood: your brush killed him. #AnUnlivedToday #BrushShop #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#10turnlife"
+      "#BrushShop",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "Late Joseon, a brush shop in Seochon",
-    "era_hook": "One brush carried a man's whole future. Today you keep your own.",
-    "era_intro": "A narrow alley in Seochon, Hanseong, and a small shop that sells brushes and ink. Scholars with examinations ahead knock at the door, and behind them come clerks, merchants and the office. A brush costs little, but the name of the man who holds it costs a great deal. This morning the first customer knocks from outside.",
-    "era_visual_style": "late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+    "era_title": "Late Joseon: The Brush Shop in Seochon",
+    "era_hook": "A dead man was holding my brush. The handle carried red writing.",
+    "era_intro": "I make brushes in Seochon, in Hanyang. I stamp the seal below the handle and shape the tip by hand. Twenty years of that and nothing else.\n\nAt dawn I opened the door and a man was sitting dead against the wall. My brush was in his hand. On the handle, written in red: your brush killed him.\n\nThree years ago I carried my master's coffin to the grave. It was heavy. I thought that was natural.\n\nBut yesterday the dead man had not come to buy a brush. He had come to return one. There was an exam answer sheet rolled inside the handle.",
+    "era_visual_style": "joseon hanok brush shop at dawn, hanging brushes on a wall rack, paper window light, stone alley, flat vector illustration, limited palette, muted ink black and paper white, subtle grain",
     "visual_era": "joseon",
     "trending_keywords_used": [
       "장인 수난",
@@ -47,147 +48,226 @@
       "luck": 50,
       "reputation": 44
     },
-    "game_over_reason": "The ink was left, but there was no hand left to write.",
+    "game_over_reason": "The brush shop closed. That year's examination went ahead as planned.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "Outside the door the first customer weighs a brush. He studies the weight of the handle longer than the price.",
-        "visual_prompt": "small stationery shop interior, brushes hanging, ink stones, morning light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "scene": "Dawn · Before the brush shop",
+        "situation": "I opened the door and a man was sitting there. Leaning against the wall, hands in his lap. My brush was in his hand.\n\nWet earth and something else mixed in the air. There was writing on the handle. Written in red. “Your brush killed him.”\n\n“Did this man buy a brush from you?”\n\nMen from the police office were walking up the alley. Someone had reported it, and too quickly. I looked closely at the handle. The tip was wet. Not ink. Blood.\n\nI know the hand that made this brush. My seal was stamped below the handle. I had made it three days ago.",
+        "visual_prompt": "dead man sitting against a brush shop wall at dawn, brush in his hand, red writing on the handle",
         "visual_category": "era",
         "visual_tags": [
           "joseon",
-          "shop",
-          "morning"
+          "alley",
+          "dawn"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "Cut the price and sell quickly",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -1,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "One brush sold. He came back, but he wanted a discount again."
-          },
-          {
-            "id": "1B",
-            "label": "Carve his name into the handle",
+            "label": "Leave the brush and wait for the police",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -5,
+              "health": -2,
+              "wealth": -4,
               "luck": 2,
-              "reputation": 2
+              "reputation": 4
             },
-            "outcome_text": "He looked at the name several times. It lasted longer than the price would have."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "A scholar before the examination asks to take a brush on credit. If he fails, he says, he cannot pay.",
-        "visual_prompt": "young scholar at a wooden counter, brush and paper, afternoon shadow, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "scholar",
-          "deal"
-        ],
-        "choices": [
+            "outcome_text": "A constable picked up the brush. “Your seal is on it.” They searched the shop. Twenty brushes went to the floor. I stood against the wall and watched."
+          },
           {
-            "id": "2A",
-            "label": "Let him take it on credit",
+            "id": "1B",
+            "label": "Rub the writing off the handle",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 0,
-              "luck": -5,
-              "reputation": 1
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": -3
             },
-            "outcome_text": "He put the brush inside his coat and ran. The promise could vanish with the list of results."
+            "outcome_text": "Blood came off on my palm. The writing did not. Instead a red mark stayed on my hand. The constable saw it. “What is that.” “I wiped the brush.” He took my hand and turned it over.",
+            "flag": "wiped-handle"
           },
           {
-            "id": "2B",
-            "label": "Ask for the price",
+            "id": "1C",
+            "label": "Break the handle open and look inside",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": -4,
-              "luck": 1,
+              "wealth": 1,
+              "luck": 6,
               "reputation": 1
             },
-            "outcome_text": "He emptied his purse and paid. The brush was sold and the ledger balanced."
+            "outcome_text": "The handle split silently. It was hollow. A slip of paper was rolled inside. I covered it with my palm. The constable came around the corner of the alley.",
+            "flag": "broke-brush",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "ledger-memory"
+              ]
+            }
           }
         ],
-        "visual_group": "deal"
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Read the writing on the brush handle.",
+          "hint": "Writing in blood goes black as it dries. Rub it with your fingertips.",
+          "data": {
+            "text": "네 붓이 사람을 죽였다",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "Letters came up as if carved. And at the start, smaller writing. A date three years ago. I know that date.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "flag": "read-handle"
+          },
+          "lose": {
+            "text": "The letters ran and became unreadable. Only my palm went red. Behind me a footstep stopped.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning · The alley",
+        "situation": "The constable left me standing in the alley and went into the shop. A man stood at the mouth of the alley, watching me. Not in uniform. Not a noble. He had no horse, but his shoes were good.\n\n“You make brushes?”\n\n“I do.”\n\n“The dead man did not come to buy a brush.” He came closer. “He came to return one. There was something wrong with it.”\n\n“What was wrong.”\n\n“What was inside the handle.” He smiled. “The examination is in three days. When it comes, an answer sheet in your handwriting will go up to the hall.”\n\nHe turned away. “Ask your master. He used to say a brush remembers the hand.”",
+        "visual_prompt": "narrow alley in hanok village, messenger in plain clothes blocking the path, morning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "alley",
+          "stranger"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Run straight to my master's house",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "The gate was locked. Locked for three days. I climbed the wall into the yard. On the workbench lay a half-finished brush. The hand-grease on it had not dried.",
+            "flag": "went-master"
+          },
+          {
+            "id": "2B",
+            "label": "Unroll the paper from the handle and read it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "The paper was the size of a fingernail. A number and two characters. Gap, three. The seat of an answer sheet. I tried to remember whether the answer sheet three years ago had the same number.",
+            "flag": "read-slip"
+          },
+          {
+            "id": "2C",
+            "label": "Follow the man",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 0
+            },
+            "outcome_text": "He went not to the academy but to a large house in the west. Four servants at the gate. The plaque read: the house of the chief minister. He handed a paper to the gatekeeper and went in without a word.",
+            "flag": "followed-man",
+            "requires": {
+              "traits_any": [
+                "street-smart",
+                "sharp-eye"
+              ]
+            }
+          }
+        ]
       },
       {
         "turn": 3,
-        "is_issue_event": true,
-        "situation": "A servant from a noble house takes brushes in bulk and says the price will come later.",
-        "visual_prompt": "large gate of a noble house, servant with a wooden box, rain, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "is_issue_event": false,
+        "scene": "Noon · The brush shop",
+        "situation": "The shop had been turned over. Twenty brushes lay broken on the floor. I picked them up one by one and put them in a box.\n\nThe credit ledger still hung on the wall. The police had not touched it. A brush costs so little that nobody steals one, so nobody steals the ledger either.\n\nOnly names and dates. The dead man's name was there three days ago. Two brushes beside it. And above that, the same name six days ago, fifteen days ago, twenty days ago.\n\nOne man had bought six brushes in twenty days. Without writing a stroke.",
+        "visual_prompt": "brush shop interior in disarray, wall ledger, broken brushes on the floor, afternoon light",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "joseon",
-          "gate",
-          "rain"
+          "shop",
+          "ledger"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "Hand them over without payment",
+            "label": "Tear the ledger off the wall and pocket it",
             "tags": [
-              "순응"
+              "계산"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": 0,
-              "luck": 0,
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
               "reputation": 1
             },
-            "outcome_text": "The house sent the money later. A little late, and a little short."
+            "outcome_text": "I took it. A nail mark stayed on the wall. At the door a child was standing. “Mister brush maker.” He held out his hand. “Someone told me to give you this.” An envelope. One nyang of silver inside.",
+            "flag": "took-ledger"
           },
           {
             "id": "3B",
-            "label": "Ask for the price first",
+            "label": "Copy the ledger and leave the original hanging",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -4,
-              "luck": -4,
-              "reputation": 3
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
             },
-            "outcome_text": "The servant raised his eyebrows. But the alley liked the story."
+            "outcome_text": "I copied it onto paper. My hand shook and the writing blurred. I hung the original back. The next morning it was gone from the wall. Only the nail was left.",
+            "flag": "copied-ledger"
           },
           {
             "id": "3C",
-            "label": "Quietly show the servant last time's credit ledger",
+            "label": "Read every name and commit them to memory",
             "tags": [
-              "계산",
-              "정직"
+              "계산"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 4,
-              "luck": 1,
-              "reputation": 3
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
             },
-            "outcome_text": "The servant read the ledger and recalculated. No words were needed.",
+            "outcome_text": "Twenty-two names. Four of them had passed the examination this year. Three had bought one brush each. Only one had bought six. The man who bought six was the dead man's elder brother.",
+            "flag": "known-names",
             "requires": {
               "traits_any": [
                 "ledger-memory",
@@ -196,148 +276,794 @@
             }
           }
         ],
-        "visual_group": "crisis"
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the ledger's brushes by name.",
+          "hint": "Put the same name in one slot. One man bought several.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "one",
+                "label": "One brush",
+                "icon": "一"
+              },
+              {
+                "id": "many",
+                "label": "Several",
+                "icon": "多"
+              },
+              {
+                "id": "none",
+                "label": "Not in ledger",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "b1",
+                "label": "Kim Saeng",
+                "note": "six in twenty days",
+                "bin": "many"
+              },
+              {
+                "id": "b2",
+                "label": "Park the scholar",
+                "note": "once",
+                "bin": "one"
+              },
+              {
+                "id": "b3",
+                "label": "Lee",
+                "note": "no name",
+                "bin": "none"
+              }
+            ]
+          },
+          "win": {
+            "text": "Only one name bought six. Kim Saeng. The dead man. He had been collecting brushes, not using them.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "counted-brushes",
+            "item": "jo-ledger"
+          },
+          "lose": {
+            "text": "The ledger tore. Scraps of paper across the floor. I got down on my knees and picked them up.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
       },
       {
         "turn": 4,
-        "is_issue_event": false,
-        "situation": "In the afternoon the customers stop. A writer who has left the capital grinds ink and asks you to write for him.",
-        "visual_prompt": "quiet shop, an old writer grinding ink, paper spread on the floor, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
+        "is_issue_event": true,
+        "scene": "Evening · Before the academy",
+        "situation": "The examination notice went up in front of the academy. Three days. Candidates recited day and night. I knew which of them had bought brushes. I had made brushes in this alley for twenty years.\n\n“Three hundred this year, they say.”\n\n“Twenty-nine will pass.”\n\nSomeone laughed. “Rich families buy the answer.”\n\nThe laugh was not loud. Everyone knew. I stood there thinking of the paper in the handle. Gap, three. The seat of an answer sheet. Twenty nyang of silver for a sheet. One coin for a brush. Twenty times the price was inside the handle.",
+        "visual_prompt": "crowd and exam notice in front of the national academy, evening, scholars with brushes",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "joseon",
-          "writer",
-          "calm"
+          "academy",
+          "crowd"
         ],
         "choices": [
           {
             "id": "4A",
-            "label": "Write it and take the fee",
+            "label": "Report the paper inside the handle to the academy",
             "tags": [
-              "계산"
+              "정직"
             ],
             "stat_change": {
-              "health": 1,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": 1
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 6
             },
-            "outcome_text": "The writing came out well. The fee was small, but the afternoon was not long."
+            "outcome_text": "I gave it to the gatekeeper. He turned it over and looked at me a long time. “This goes to the censors.” He did not give it back. I went home empty-handed.",
+            "flag": "reported"
           },
           {
             "id": "4B",
-            "label": "Pour tea and listen to him",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "He talked about news from the capital for a long time. One piece of it later turned into money."
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "In the attic you find old ink sticks. Their colour is not ordinary.",
-        "visual_prompt": "attic of an old shop, dusty ink sticks, single beam of light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "attic",
-          "ink"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "Find out their worth and sell them dear",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 2,
-              "luck": -1,
-              "reputation": 1
-            },
-            "outcome_text": "The ink sold at a good price. The buyer took it away without a word."
-          },
-          {
-            "id": "5B",
-            "label": "Share them with your apprentice",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 3
-            },
-            "outcome_text": "The apprentice bowed for a long while. Years later he came to sell brushes in your place."
-          }
-        ],
-        "visual_group": "windfall"
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "A book merchant proposes printing a woodblock edition together. In exchange, your name comes off.",
-        "visual_prompt": "book merchant with printed sheets, wooden press, dim back room, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "books",
-          "press"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "Join without your name",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 1,
-              "luck": 0,
-              "reputation": -4
-            },
-            "outcome_text": "The book sold well. Only other names were left on the back page."
-          },
-          {
-            "id": "6B",
-            "label": "Ask for your name to be included",
+            "label": "Offer to check every candidate's brush for free",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -5,
-              "wealth": -4,
-              "luck": -3,
-              "reputation": 4
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "He hesitated a long while. Your name went in small, but it went in."
+            "outcome_text": "“Some of my brushes are hollow. I will exchange them at no cost.” Candidates laughed, but a few went still. One followed me. “Who made that brush.” “I did.” “Who told you to.”",
+            "flag": "offered-check"
+          },
+          {
+            "id": "4C",
+            "label": "Raise my prices and gather evidence with the money",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "I tripled the price. Those who had to buy, bought. I put the silver aside. If something happened I might need it to buy a person. I took the money while thinking that."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Night · Behind the examination hall",
+        "situation": "The examination hall was behind the academy. I climbed the wall at night. Three answer boxes stood in the yard. Each lid carried a seal.\n\nBreaking a seal was not simple. Two layers of paper and an official stamp pressed across both. I carried one box under the candle.\n\nGap, three. Twenty-nine sheets to a box. The third sheet was gap, three.\n\nIf I broke the seal I could read that sheet. And if the break showed, the exam was void in the morning. Three hundred men's ten years, cancelled in one day.",
+        "visual_prompt": "night courtyard behind exam hall, three sealed boxes, candle, brush in hand",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "exam",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Break the seal and read the sheet",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": -2
+            },
+            "outcome_text": "The seal parted without a sound. I took out the third sheet. The handwriting was mine. Every stroke. I folded it into my coat. At that moment the yard lights came on.",
+            "flag": "opened-seal"
+          },
+          {
+            "id": "5B",
+            "label": "Press the seal back and turn away",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "I pressed the seal back. My hand shook and the stamp sat a little crooked. I climbed out. Behind me someone coughed. I turned but there was nobody."
+          },
+          {
+            "id": "5C",
+            "label": "Swap the whole box",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": -3
+            },
+            "outcome_text": "I had brought an empty box. I moved the sheets and put the empty one in place. It was heavy. Going over the wall, a corner struck the stone. The sound went down the alley.",
+            "flag": "swapped-box",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Press the seal back into exactly the right place.",
+          "hint": "Drag the stamp onto the marked spot and press hard. A crooked seal leaves a fold.",
+          "data": {
+            "x": 0.64,
+            "y": 0.45,
+            "pressLabel": "봉인 누르기"
+          },
+          "win": {
+            "text": "The stamp overlapped the seal exactly. The paper dampened a little, but no one would notice.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sealed-clean"
+          },
+          "lose": {
+            "text": "The stamp sat crooked. A crease appeared in the seal. I rubbed it with my hand, but paper remembers.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -2
+            }
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Dawn · My master's house",
+        "situation": "The yard was empty. It had been empty three years ago too, when my master died. I carried the coffin and chose the grave site.\n\nA brush lay on the workbench. The hand-grease on it was fresh. Below the handle was my seal.\n\nMy master never used my seal. He used his own. Yet this brush carried mine.\n\nI took down the bundle of brushes on the wall and untied them one by one. The same seal on all of them. All my brushes. Twenty of my brushes in my master's room.\n\nI sat and looked at my hands. The hands that made these brushes. Mine. And I could not remember making them.",
+        "visual_prompt": "empty master courtyard, brush rack with twenty brushes, all bearing the same seal",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "courtyard",
+          "brushes"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take all the brushes back to the shop",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I wrapped twenty brushes in cloth. Heavy. As I left the alley, a footstep came from the yard. I turned. Nobody. The brush that had been on the workbench was gone.",
+            "flag": "took-brushes"
+          },
+          {
+            "id": "6B",
+            "label": "Open the handle of every brush",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "Four of the twenty were hollow. All four the same size. All four made on the same day, it seemed. I broke one and took out the paper. A number. Gap, three. And another number. Gye, four.",
+            "flag": "checked-handles",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "ledger-memory"
+              ]
+            }
           },
           {
             "id": "6C",
-            "label": "Put my name in and bind a ledger sheet behind the edition",
+            "label": "Sit at the workbench and wait for my master",
             "tags": [
-              "정직",
+              "안전"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I sat until the sun leaned. Nobody came. When it grew dark a shadow appeared in the yard. Not a person. A tree. I got up and shut the door."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "Noon · The chief minister's gate",
+        "situation": "The gate took up a whole alley. Four servants at the front, and beside them a brush maker sat on a stool. I knew him. He worked two alleys over.\n\n“You were called too?”\n\n“What for.”\n\n“They want answer brushes.” He lowered his voice. “First the handle had to be hollow. Now they want the handwriting matched.”\n\n“Whose handwriting.”\n\nHe looked at me. “Yours.”\n\nThe gate opened. A servant called me in. Someone was waiting inside. When I saw him my breath stopped. My master. The man whose coffin I carried three years ago.",
+        "visual_prompt": "large noble gate with servants, brush makers waiting, noon",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "joseon",
+          "gate",
+          "noble"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Kneel before my master",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": 1
+            },
+            "outcome_text": "My knees went down on their own. He put a hand on my head. “You have not grown.” The hand was heavy. The weight was the same as before, and I could not speak.",
+            "flag": "knelt"
+          },
+          {
+            "id": "7B",
+            "label": "Speak of carrying his coffin to the grave",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“I carried your coffin to the grave. I covered it with earth. Who was inside.” My master smiled. “Stones.” He waved a hand. “Stones are heavy. A man is light.” The yard went quiet.",
+            "flag": "confronted-master"
+          },
+          {
+            "id": "7C",
+            "label": "Take the written demand for his handwriting",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 5,
+              "luck": 4,
+              "reputation": -1
+            },
+            "outcome_text": "A servant held out a paper. Six lines of demands. Reading the last line, my hand stopped. “The brush of the disciple's making is to be used, as a rule.” I folded it into my coat.",
+            "flag": "got-order"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Night · The drying room",
+        "situation": "Behind the shop is the room where brushes dry. Twenty brushes hung on the wall. Some were mine. Some were not.\n\nThe ones that were not had longer handles. My master's way. He made handles long so the hand would not slip.\n\nI untied one long brush. Hollow. Paper came out. An answer sheet. Gap, three. The hand was mine.\n\nBut the final stroke had been pressed differently. When I write, I press the last stroke to the right. This sheet pressed left. My master had imitated my hand. He had not managed to take one habit of it.",
+        "visual_prompt": "brush drying room at night, long-handled brush opened, exam answer sheet unrolled",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "room",
+          "paper"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Take the sheet to the police office",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "The constable read it and stopped. “Whose writing is this.” “Mine.” “But you did not write it?” “No. It was imitated.”",
+            "flag": "gave-answer"
+          },
+          {
+            "id": "8B",
+            "label": "Write the same sentence and compare the last stroke",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "I wrote the same sentence with my own brush. My last stroke pressed right. Side by side, the two sheets differed. And they shared one thing. Both curled slightly at the edge of the paper. The same brush had been used.",
+            "flag": "proved-hand"
+          },
+          {
+            "id": "8C",
+            "label": "Put the sheet back and leave the room",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I rolled the sheet and closed the handle and hung it back. Outside the door a man stood. His face resembled the dead man's. “Are you looking for your brother,” I asked. He did not answer."
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the dial to the seat number from the handle.",
+          "hint": "It is the seat of the answer sheet. Gap is the first, then the number.",
+          "data": {
+            "answer": "0304",
+            "clue": "Gap, three. And gye, four. Two different years, the same seat."
+          },
+          "win": {
+            "text": "Gap three and gye four. The same seat in two different years. The same man had put a sheet in that seat three times.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-number"
+          },
+          "lose": {
+            "text": "I turned the number wrong. The paper rolled back in and would not come out again.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Dawn · The brush shop",
+        "situation": "I woke at dawn to the smell of smoke. Smoke was coming from the drying room behind the shop. I threw water and went in. Every brush on the wall had burned. Handles lay on the floor as charcoal.\n\nOnly one was left. A long handle. My master's brush. Half burned.\n\nA water jar stood outside the door. Whoever set the fire had left the jar behind. The jar was the alley's common one. Our alley's jar had a mark. A red thread tied around the handle.\n\nI knew that mark. Yesterday at the chief minister's gate, the servant's jar had the same mark.",
+        "visual_prompt": "burnt brush drying room at dawn, half burned long brush, water jar outside with red thread mark",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "fire",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Carry the burned brush into the alley and show people",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I took the half-burned brush out to the alley. People gathered. “This is not mine. It is my master's. And last night the man who set this fire came from the chief minister's house.”"
+          },
+          {
+            "id": "9B",
+            "label": "Carry the water jar to the chief minister's gate",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I set the jar down at the gate. A servant came out. “This jar was in front of my shop last night.” His face hardened. The gate shut. Inside there were voices.",
+            "flag": "returned-jar"
+          },
+          {
+            "id": "9C",
+            "label": "Put out the fire and start making brushes as if nothing happened",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": -3,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I swept the ash and bound new brushes. My hands remembered. Tears came while I bound them. I did not know why. Ash marked a black line across my hand."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Morning · The brush storehouse",
+        "situation": "Behind the shop was a small storehouse. My master's. I had not opened it in three years. The lock had rusted.\n\nWhen the door opened, the smell of paper poured out. Answer sheets were stacked inside. More than a hundred. All in the same hand. All mine.\n\nI took the bottom sheet. Ten years old. The writing was a little clumsy. My writing then. I stood holding that sheet a long time.\n\nI made brushes for ten years. My master wrote answers with them for ten years. How many men my brushes had sent up through the examination, the weight of this paper was telling me.",
+        "visual_prompt": "old storeroom stacked with answer sheets, ten years of identical handwriting, morning",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "joseon",
+          "storeroom",
+          "paper"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Carry every sheet into the yard",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "I moved a hundred sheets into the yard. A heap. People looked over the wall. “What is this.” “Ten years of answer sheets written with my brushes.” Nobody laughed.",
+            "flag": "moved-answers"
+          },
+          {
+            "id": "10B",
+            "label": "Take only the oldest sheet",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I folded the ten-year-old sheet into my coat. I left the rest and closed the door. I put the lock back on. Too much evidence collapses. One piece is enough.",
+            "flag": "kept-one"
+          },
+          {
+            "id": "10C",
+            "label": "Burn the sheets",
+            "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 5
+              "wealth": 0,
+              "luck": -1,
+              "reputation": -3
             },
-            "outcome_text": "The book with the ledger bound in outlasted its price. The name too.",
+            "outcome_text": "I burned them in the yard. Smoke covered the alley. A hundred sheets took half an hour. Ash fell like snow. I stood in front of it and said nothing."
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the storehouse lock.",
+          "hint": "The key is inside a brush handle. Turn the rusted lock slowly.",
+          "data": {
+            "cue": "A key inside a brush handle. My master's habit was to hide keys in brushes."
+          },
+          "win": {
+            "text": "The lock gave as if it had crumbled. The smell of paper poured out. A hundred answer sheets in the same hand.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-storeroom",
+            "item": "jo-sword"
+          },
+          "lose": {
+            "text": "The key snapped. The lock held. I looked through the gap in the door. Paper was visible inside.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Noon · The chief minister's yard",
+        "situation": "The yard was lined with people. My master stood in the middle, and beside him the dead man's elder brother. A servant pulled me in.\n\n“Your brushes wrote answer sheets,” my master said. “Three men passed with them. Those men want you now.”\n\n“You wrote them.”\n\n“I never held a brush.” He smiled. “You made the brush, the writing is yours, the hand is yours.”\n\nThe yard went quiet. The dead man's brother looked at me. “Do you know why my brother died? He came to return a brush, and then he looked inside the handle.”\n\nMy master said, “I taught you that a brush remembers the hand. Those were my words.”",
+        "visual_prompt": "noble courtyard with master and servants, the dead man brother, noon",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "courtyard",
+          "confrontation"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Give the words back to him",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "“A brush remembers the hand. Then your hand will remember. Ten years and a hundred sheets.” The smile went off my master's face. He put his hand inside his sleeve.",
+            "flag": "returned-words"
+          },
+          {
+            "id": "11B",
+            "label": "Show the ten-year-old sheet to the brother",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I took the sheet from my coat. The brother took it and looked a long time. “This writing… it is our family's writing.” “No. It is mine. Mine, ten years ago.” His hand shook.",
+            "flag": "showed-brother"
+          },
+          {
+            "id": "11C",
+            "label": "Offer my master a bargain",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 9,
+              "luck": -3,
+              "reputation": -5
+            },
+            "outcome_text": "“I will keep making brushes. I will keep matching the hand. In return, take my name out of the ledger.” My master looked at me a long time. “You were never in the ledger.” That hurt more.",
+            "flag": "made-deal"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "read-handle",
+            "label": "The date on the handle",
+            "line": "Small writing at the start of the handle. A date three years ago. The day of my master's funeral.",
+            "choice": {
+              "id": "11D",
+              "label": "Read the date aloud in the yard",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "“There is a date on this handle. Three years ago. The day of my master's funeral.” I held it up. “The hand that made this brush that day is the only one in this yard. I was at the grave carrying a coffin. I was not holding a brush.”"
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Morning · The results",
+        "situation": "Results day. The list went up in front of the academy. Twenty-nine names. Three of them had bought my brushes.\n\nPeople laughed and wept in front of the list. An old man found his son's name and his hands shook. Beside him a young man read the list again. His name was not there. He said nothing and turned away.\n\nI stood before the list. One of the twenty-nine was the name of the dead man's younger brother. He had sat the exam the day after his brother died, and today his name was up.\n\nMy master put a hand on my shoulder. “Your brushes put that name up. Not bad.”\n\n“No,” I said. “It is bad.”",
+        "visual_prompt": "exam result list posted on a wall, crowd of scholars, morning, brush in hand",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "joseon",
+          "exam",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Read the paper from the handle in front of the list",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "I took out the paper and read. Gap three. Gye four. The same seat in two years. People hushed. “Last year this seat. The year before too.” One man took his hand off the list.",
+            "flag": "read-in-front"
+          },
+          {
+            "id": "12B",
+            "label": "Take my master's hand in front of the list",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I took his wrist. The knuckles were hard. Not a hand that had held a brush for ten years. A hand that had used other hands for ten years. “This hand did not write it. But this hand ordered it.”",
+            "flag": "held-hand"
+          },
+          {
+            "id": "12C",
+            "label": "Tear the list off the wall and take it to the police",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 7
+            },
+            "outcome_text": "I tore the list down. People shouted. I walked away from the noise. At the police office door I stood holding the list, and the gatekeeper went inside and did not come out.",
+            "flag": "took-list",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Evening · The brush shop",
+        "situation": "I came back to the shop at evening. The door was open. My master sat inside. He had a new brush in his hand. A long handle.\n\n“Sit.”\n\n“Why are you here.”\n\n“To buy a brush from you.” He smiled. “One last one. I need an answer sheet in my own hand. This time I will write it, not you.”\n\nI understood what that meant. My master could no longer imitate my hand. His had stiffened. So now he needed my hand. Not the hand that made brushes. The hand that held them.\n\n“And if I refuse.”\n\n“Then one more person you killed.” He said it calmly. “This time the red writing goes on your throat, not the handle.”",
+        "visual_prompt": "brush shop at evening, master seated holding a long brush, two shadows on paper wall",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "joseon",
+          "shop",
+          "evening"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Make the brush but put a different paper inside",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 2,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "I made the brush. Inside the handle I put paper of my own. A list of ten years of answer sheets. My master did not recognise it and took it away. The next morning that paper was in the censors' hands.",
+            "flag": "planted-list"
+          },
+          {
+            "id": "13B",
+            "label": "Break the brush and set it in front of him",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I broke it across my knee. The sound rang. “I cannot make them any more.” My master looked at me. A long look. Then he rose. “That hand will do other work.” He left without closing the door.",
+            "flag": "broke-brush-final"
+          },
+          {
+            "id": "13C",
+            "label": "Drag my master out into the alley",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 9
+            },
+            "outcome_text": "I took his arm and pulled. He did not resist. In the alley people came out. I shouted, holding the list and the sheets and the brush. “For ten years this man wrote the answers. With my brushes.” My master was smiling.",
+            "flag": "dragged-out",
             "requires": {
               "items_all": [
                 "jo-ledger"
@@ -345,208 +1071,36 @@
             }
           }
         ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "The examination day comes near. Brushes sell like sparks and the alley is crowded.",
-        "visual_prompt": "crowded alley near a shop, scholars with paper bundles, spring light, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "alley",
-          "crowd"
-        ],
-        "choices": [
+        "echoes": [
           {
-            "id": "7A",
-            "label": "Raise the price",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 2,
-              "luck": -1,
-              "reputation": -4
-            },
-            "outcome_text": "Every brush sold. The people who had asked the price shook their heads."
-          },
-          {
-            "id": "7B",
-            "label": "Keep the price and the queue",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "The line was long, but nobody cut in."
-          }
-        ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "Fire breaks out next door. The wind blows this way.",
-        "visual_prompt": "night fire in a narrow alley, sparks, water buckets, smoke, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "fire",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "Move the brushes and ink out first",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "You saved your goods. The neighbour said nothing."
-          },
-          {
-            "id": "8B",
-            "label": "Carry water and stop the fire",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -11,
-              "wealth": -12,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "The fire died before dawn. Two houses survived, and the alley remembered you."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "A poor harvest sent the price of paper and ink soaring. The office says it will take the stock.",
-        "visual_prompt": "official cart in front of shops, empty shelves, grey sky, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "office",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "Hide the goods",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -3,
-              "luck": 2,
-              "reputation": -5
-            },
-            "outcome_text": "The office saw empty shelves and left. The alley noticed where you had hidden them."
-          },
-          {
-            "id": "9B",
-            "label": "Hand them over",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": -12,
-              "luck": 0,
-              "reputation": 2
-            },
-            "outcome_text": "The shelves were empty. But your name stayed off the office's list."
-          },
-          {
-            "id": "9C",
-            "label": "Give the paper and ink to the office but write the value in the ledger",
-            "tags": [
-              "순응",
-              "정직"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -6,
-              "luck": 1,
-              "reputation": 4
-            },
-            "outcome_text": "You wrote down what you gave, and what was owed. No one talked behind your back.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
+            "flag": "counted-brushes",
+            "label": "The man who bought six",
+            "line": "Kim Saeng did not write with his brushes. He collected them. Six in twenty days.",
+            "choice": {
+              "id": "13D",
+              "label": "Lay the six brushes in front of my master",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "I laid six brushes on the table. “This man bought brushes and did not use them. He collected them. Because he suspected you.” My master looked at the brushes. “So I killed him.” He said it very quietly."
             }
           }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "A clerk of the painting bureau orders brushes as tribute. The office sets the price.",
-        "visual_prompt": "palace workshop gate, official in green robes, wooden box of brushes, late Joseon era, hanbok silhouettes, paper lanterns, wooden shopfront, ink wash palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "joseon",
-          "palace",
-          "official"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "Pay the tribute",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": -4,
-              "luck": 0,
-              "reputation": 2
-            },
-            "outcome_text": "The brushes went into the palace. In the alley it became something to boast about."
-          },
-          {
-            "id": "10B",
-            "label": "Ask for the price again",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -2,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "The clerk raised it a little. But the next tribute grew larger."
-          }
-        ],
-        "visual_group": "crowd"
+        ]
       }
     ],
     "secret_achievement": {
       "id": "jo-brush-name",
-      "title": "The Name Carved into the Handle",
-      "hint": "Do not welcome credit, and keep every promise written in the ledger.",
+      "title": "The Name on the Handle",
+      "hint": "A brush remembers the hand. Follow whose hand it was to the end.",
       "condition": {
         "min_stats": {
-          "reputation": 46
+          "reputation": 58
         },
         "tags_all": [
           "정직"
@@ -556,11 +1110,11 @@
     },
     "hidden_ending": {
       "title": "The Brush With No Price",
-      "description": "The dearest brush in Hanseong was not the one with a price. It was the one with someone's name carved into it. Those names later appeared on the examination list, and yours stayed at the very end in small letters.",
+      "description": "That year's examination was voided and held again the next year. The brush shop opened its doors again. Only this time no seal was stamped below the handle. When people asked how to tell whose brush it was without a seal, he answered: a brush remembers the hand.",
       "condition": {
         "min_stats": {
-          "reputation": 50,
-          "luck": 46
+          "reputation": 60,
+          "luck": 56
         },
         "items_all": [
           "jo-ledger"
@@ -573,27 +1127,27 @@
     },
     "endings": {
       "legendary": {
-        "title": "The Dearest Brush in Hanseong",
-        "description": "Scholars who sat the examination came to your shop first. The brushes sold by name, not by price.",
+        "title": "The Most Precious Brush in Hanyang",
+        "description": "Ten years of answer sheets were voided and the twenty-nine names written again. After that, people in Seochon checked the seal before buying a brush. A brush with a seal is still a brush made by a person.",
         "condition": {
           "min_stats": {
-            "reputation": 51,
-            "wealth": 7
+            "reputation": 58,
+            "wealth": 30
           }
         }
       },
       "normal": {
         "title": "The Shop at the End of the Alley",
-        "description": "You kept the door open for ten days. A few brushes sold, and not one promise was lost.",
+        "description": "The shop is still there. The price of a brush is the same. Only now he looks into the handle once before handing one over. If a customer finds it strange, he says he was checking whether it was light.",
         "condition": {
           "min_stats": {
-            "reputation": 43
+            "reputation": 44
           }
         }
       },
       "bad": {
         "title": "Dry Ink",
-        "description": "The ink dried and the brushes stiffened. Fewer and fewer people knocked at the door.",
+        "description": "The brushes burned and the sheets remained. In spring three of those names received office. The alley has one fewer brush shop.",
         "condition": {}
       }
     }

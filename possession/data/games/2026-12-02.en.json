@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-02",
     "date": "2026-12-02",
-    "generated_at": "2026-12-07T11:03:16+09:00",
+    "generated_at": "2026-12-08T07:49:48+09:00",
     "generator": "manual-translation",
-    "source": "archive-backfill",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "1999 PC bulletin board, ten logins",
-    "meta_description": "Become the operator of a 1999 PC communication club that opened with a modem's noise. Ten choices before phone bills and real names.",
+    "page_title": "1999: Bulletin Board Moderator",
+    "meta_description": "A member vanished and posts appear under his ID at 2 a.m. every night. Twelve scenes, one scheduled send.",
     "keywords": [
-      "1999 PC communication",
-      "online club",
-      "modem era",
-      "nostalgic story",
-      "life simulation"
+      "1999 online community",
+      "bulletin board moderator",
+      "scheduled post",
+      "member list",
+      "era possession"
     ],
-    "og_title": "1999, the operator of a PC communication club",
-    "og_description": "One line, twenty waiting readers, and a board that might burst tonight.",
+    "og_title": "1999: Bulletin Board Moderator",
+    "og_description": "The modem sings and the world opens a line at a time. One of those lines was pointing at me.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-02"
   },
   "sns_promo_post": {
-    "text": "When the modem rang, the world opened one line at a time. Ten nights of a 1999 board operator. #AnUnlivedToday #10turnlife",
+    "text": "Every night at two, a post appears under the ID of a member who vanished. Every night. #AnUnlivedToday #BulletinBoard #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#10turnlife"
+      "#BulletinBoard",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "1999, the operator of a PC communication club",
-    "era_hook": "When the modem rang, the world opened one line at a time. Tonight my board opens.",
-    "era_intro": "1999, when every household put a modem on the phone line. You run a small club bulletin board that comes alive at night. There is only one line, and posts go up slowly. Still, twenty-odd people are waiting for them. Tonight, for the first time, you feel the board might burst.",
-    "era_visual_style": "Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+    "era_title": "1999: Bulletin Board Moderator",
+    "era_hook": "Every night at two, a post appears under the missing member's ID.",
+    "era_intro": "Three modem tones and the world opens. Beep, hiss, beep. I have heard that sound for twelve years.\n\nTwenty-two members. A meet-up once a month in a tea house. Membership forms, twenty-two of them, split between two moderators.\n\nGyoulnamu has not answered his phone for three days. And at two this morning a post went up under his ID. Do not look for me.\n\nOnly two people can register a scheduled post. Me, and the co-moderator, Jinho.",
+    "era_visual_style": "1999 Korean one room flat at night, beige CRT monitor glow, modem with blinking lights, stacked diskettes, flat vector illustration, limited palette, muted beige and cathode blue, subtle grain",
     "visual_era": "contemporary",
     "trending_keywords_used": [
       "회선 독점",
@@ -47,340 +48,932 @@
       "luck": 50,
       "reputation": 42
     },
-    "game_over_reason": "The line went dead. Nobody logged in again.",
+    "game_over_reason": "The line was cut. The board closed and the list was gone.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "Eleven at night, the first connect tone rings out. You have to put up today's notice.",
-        "visual_prompt": "1990s room with a CRT monitor, modem lights, telephone cable, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "2 a.m. · My one-room flat",
+        "situation": "The modem sang its connection tone. Beep, static, beep. When that sound ends, the world opens a line at a time.\n\nOne new post on the board. Two in the morning exactly. Posted by Gyoulnamu.\n\nGyoulnamu did not come to the meet-up yesterday. He has not answered his phone for three days. It was the first time a post had gone up under his ID.\n\nTitle: do not look for me.\n\nThe body was one line. “Do not look for me. If you find me, you get hurt.”\n\nAnd at two this morning another line had been added. “Moderator, only you know.”\n\nI read that three times. At yesterday's meet-up I sent Gyoulnamu a private message. Nobody knew what it said.",
+        "visual_prompt": "1999 one room flat, CRT monitor with bulletin board, modem lights blinking at 2am",
         "visual_category": "era",
         "visual_tags": [
           "contemporary",
-          "computer",
+          "pc",
           "night"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "Chase views with a provocative title",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": 1,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "The view count jumped at once. Half the replies were curses."
-          },
-          {
-            "id": "1B",
-            "label": "Post it short but exact",
+            "label": "Leave the post and post a notice to the members",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -5,
+              "health": -3,
               "wealth": -1,
-              "luck": 1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I did not delete it. I posted a notice. “We cannot reach Gyoulnamu. If anyone knows anything, message the moderator.” Three messages came before dawn. All of them said they did not know.",
+            "flag": "posted-notice"
+          },
+          {
+            "id": "1B",
+            "label": "Leave the post and check the access log",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I went into moderator mode. Access log. Gyoulnamu's last login was four days ago at eleven forty. Nothing since. Yet a post had appeared. There is only one way to post without logging in.",
+            "flag": "checked-log"
+          },
+          {
+            "id": "1C",
+            "label": "Go straight to Gyoulnamu's flat",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I left before dawn. His flat was two stops away. I knocked. No sound. Three days of newspapers were wedged in the mailbox. I pulled them out and sat on the stairs.",
+            "flag": "went-house"
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the board posts by the board rules.",
+          "hint": "There are notice, chat and report slots. Where does a two a.m. post go?",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "notice",
+                "label": "Notice",
+                "icon": "!"
+              },
+              {
+                "id": "talk",
+                "label": "Chat",
+                "icon": "~"
+              },
+              {
+                "id": "report",
+                "label": "Report",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "g1",
+                "label": "Gyoulnamu's post",
+                "note": "2 a.m.",
+                "bin": "report"
+              },
+              {
+                "id": "g2",
+                "label": "Meet-up photos",
+                "note": "attached",
+                "bin": "talk"
+              },
+              {
+                "id": "g3",
+                "label": "Moderator note",
+                "note": "mine",
+                "bin": "notice"
+              }
+            ]
+          },
+          "win": {
+            "text": "Three posts, three slots. When Gyoulnamu's post went to the report slot, a time appeared in the listing. Two exactly. Every day the same time.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
               "reputation": 2
             },
-            "outcome_text": "Few saw it. But the next day someone asked the right question."
+            "flag": "sorted-posts"
+          },
+          "lose": {
+            "text": "A post went into the wrong slot. Members started asking each other on the board. “What is the moderator doing.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
           }
-        ]
+        }
       },
       {
         "turn": 2,
         "is_issue_event": false,
-        "situation": "The network company offers money to put ads on your board.",
-        "visual_prompt": "two men at a table with a contract, CRT glow, evening, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "Morning · The board",
+        "situation": "I logged on in the morning and the board had turned over. Twenty posts in the night. Half worried about Gyoulnamu. Half suspected me.\n\n“Was the moderator not the last to see him.”\n\n“They say two of them stayed after the meet-up.”\n\nA meet-up photo was up. Twenty-two people. I looked at it a long time. At the far end, by the window, Gyoulnamu was not there. He had not come, they said. But in the window glass on the right a figure was reflected.\n\nGyoulnamu had taken the photo.",
+        "visual_prompt": "bulletin board full of posts, group photo with a reflection in the window, morning",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "contemporary",
-          "contract",
-          "office"
+          "bbs",
+          "photo"
         ],
         "choices": [
           {
             "id": "2A",
-            "label": "Take the ads",
+            "label": "Save the photo and enlarge the reflection",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 4,
-              "luck": -2,
-              "reputation": -4
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "Ads went up on the board. People laughed at first."
+            "outcome_text": "I downloaded the file and enlarged it. The pixels broke but the outline held. One shoulder was lower than the other. Only one man stood like that. The co-moderator, Jinho.",
+            "flag": "saw-photo"
           },
           {
             "id": "2B",
-            "label": "Refuse",
+            "label": "Post an explanation on the board",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -8,
-              "luck": 2,
-              "reputation": 3
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
             },
-            "outcome_text": "The board stayed clean. The phone bill stayed the same."
+            "outcome_text": "“I did not meet Gyoulnamu separately after the meet-up. The last contact was a message.” Twenty comments went up. One said: “Why not tell us what the message said.”"
+          },
+          {
+            "id": "2C",
+            "label": "Call the co-moderator, Jinho",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "Jinho answered on the third ring. “What.” “Have you heard from Gyoulnamu.” “No.” Too fast. “What did you do yesterday.” “I was home.” He took a breath after he said it. I remembered that breath.",
+            "flag": "called-coop"
           }
-        ],
-        "visual_group": "deal"
+        ]
       },
       {
         "turn": 3,
         "is_issue_event": true,
-        "situation": "One member posted another's real name. A request to delete it comes in.",
-        "visual_prompt": "screen full of text, two hands on a keyboard, dark room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "Afternoon · The offline meet-up",
+        "situation": "The meet-up always happened in the same tea house. Today twenty came. The missing member was the loudest subject in the room.\n\nAt the next table a salesman from a telecom company handed out cards. “Paid line service starts this month. Sign up as a club and it is cheap.”\n\n“It is free now.”\n\n“Free ends soon.” He smiled. “Give me your member list and I will cut the joining fee.”\n\nThe list. Twenty-two names, the front six digits of their resident numbers, phone numbers, home addresses. All of it on the membership forms. Two moderators held those forms between them.",
+        "visual_prompt": "offline club meeting in a coffee house, telecom salesman handing out cards",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "contemporary",
-          "screen",
-          "tension"
+          "meeting",
+          "salesman"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "Delete it and let it pass",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": -3
-            },
-            "outcome_text": "The post vanished. The man who wrote it carried on elsewhere."
-          },
-          {
-            "id": "3B",
-            "label": "Tell the whole board",
+            "label": "Tell him the list is not for sale",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": -6,
-              "luck": 0,
-              "reputation": 4
-            },
-            "outcome_text": "The board got loud. But a rule came out of it."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "Two in the morning, the line slows. Should you step away for a moment?",
-        "visual_prompt": "dim room, monitor glowing, empty cup, telephone, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "room",
-          "quiet"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "Stay up all night",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -8,
+              "health": -3,
               "wealth": -3,
-              "luck": 1,
-              "reputation": 1
+              "luck": 4,
+              "reputation": 6
             },
-            "outcome_text": "You answered every post. By morning your eyes were swollen and the board was clean."
+            "outcome_text": "“The member list is not available.” The salesman shrugged. “Then no paid line.” He left. Jinho looked out of the window. “Why cut him off so flat.” “The list is people.” Jinho laughed. “People are money.”",
+            "flag": "refused-list"
           },
           {
-            "id": "4B",
-            "label": "Lie down for a moment",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -6,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "You closed your eyes. Two hours later two complaints were up."
-          },
-          {
-            "id": "4C",
-            "label": "Cut the line for a while and answer everything in the morning",
-            "tags": [
-              "계산",
-              "안전"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -2,
-              "luck": 1,
-              "reputation": 1
-            },
-            "outcome_text": "The answers you left in the morning read longer than the silence did.",
-            "requires": {
-              "traits_any": [
-                "street-smart",
-                "sharp-eye"
-              ]
-            }
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "Old club files turn up in a compressed archive. People ask for them.",
-        "visual_prompt": "old floppy disks and CD cases, CRT glow, desk, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "disk",
-          "find"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "Share them for a fee",
+            "id": "3B",
+            "label": "Ask what the discount would be",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 4,
-              "luck": -2,
-              "reputation": -3
+              "health": -1,
+              "wealth": 5,
+              "luck": 3,
+              "reputation": -2
             },
-            "outcome_text": "Payments came in. The people who had expected them free quietly left."
+            "outcome_text": "“How much would you cut.” He produced a paper. Three thousand won a member. Twenty-two members, sixty-six thousand. My monthly wage that year was seven hundred thousand. I kept the number in my head.",
+            "flag": "asked-price"
+          },
+          {
+            "id": "3C",
+            "label": "Check whether Jinho is holding the forms",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "“Show me your half of the forms.” Jinho opened his bag. Paper in an envelope. Twenty-two sheets. Except there were twenty-three. At the back, one more form. Gyoulnamu's. Unsigned.",
+            "flag": "counted-forms",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "ledger-memory"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Night · Moderator mode",
+        "situation": "Moderator mode has functions members cannot see. Scheduled posting is one. You can set the time a post is written apart from the time it goes up.\n\nI opened the scheduled list. A name was there. Gyoulnamu. Time, two every morning. Registered four days ago.\n\nFour days ago. The day of his last login.\n\nThree posts were left. The first went up yesterday. The second today. The third goes up at two tomorrow morning.\n\nRegistering a scheduled post needs the moderator password. Two people know it. Me and Jinho.",
+        "visual_prompt": "dark room with operator console, scheduled post list, three pending posts",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "console",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Open tomorrow's post and read it now",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "I opened it. Two lines. “Tomorrow before dawn, come to the server room. Alone.” And below it a number. Four seventeen. I could not remember where I had seen that number.",
+            "flag": "read-third"
+          },
+          {
+            "id": "4B",
+            "label": "Cancel all scheduled posts",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I deleted all three. The letters vanished from the screen. Then at two in the morning they were back. Same posts, same time. Whoever I deleted them from registered them again."
+          },
+          {
+            "id": "4C",
+            "label": "Print the schedule and put it in an envelope",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "The printer spat paper. I folded it into an envelope and put it in my bag, not the post office. Evidence sent by post disappears. Twelve years in this neighbourhood taught me that.",
+            "flag": "printed-list"
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the server room door code.",
+          "hint": "The number is in tomorrow's post. Four seventeen.",
+          "data": {
+            "answer": "0417",
+            "clue": "The number under the third post. Four seventeen."
+          },
+          "win": {
+            "text": "The door opened. The server was running. Fan noise, disk noise. Four seventeen was written somewhere in this room.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-code"
+          },
+          "lose": {
+            "text": "The code was wrong. Access denied, three times. I sat on the stairs and waited for dawn.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Before dawn · Gyoulnamu's flat",
+        "situation": "The door was locked with a bolt, not a lock. I looked at the window beside it. The curtain was half open.\n\nA computer was on inside. The monitor light was green. It had been green for three days.\n\nThe room was tidy. The blanket was folded, one cup washed and upside down. Not the room of a man who ran. The room of a man someone tidied.\n\nA diskette lay on the desk. The label said: memberlist_final.\n\nAnd the monitor carried a login screen. The ID was not Gyoulnamu's. It was Jinho's.",
+        "visual_prompt": "empty flat with a powered on computer, a labelled diskette, curtain half open",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "flat",
+          "diskette"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Take the diskette",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I put it in my pocket. On the stairs, footsteps. Jinho was coming up. I passed him. “Where are you going.” “Home.” In his hand was the same diskette.",
+            "flag": "took-disk"
           },
           {
             "id": "5B",
-            "label": "Release them free",
+            "label": "Leave the screen as it is",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I photographed the screen. A film camera. The flash made the room white. In that instant something moved outside the window. The curtain shifted a little.",
+            "flag": "photographed"
+          },
+          {
+            "id": "5C",
+            "label": "Get the key from the landlord and go in properly",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "The landlord looked at me a long time. “What has he done.” “He is in my club. No contact for three days.” He handed me the key. We looked around together. “Someone came here yesterday,” he said. “A man the same age.”",
+            "flag": "with-landlord"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "scene": "Morning · The board",
+        "situation": "In the morning a post went up on the board. Titled: to the moderator. Posted anonymously.\n\n“Gyoulnamu argued with the moderator after the meet-up. There is a witness.”\n\nComments came within moments. “Who is the witness.” “Name the ID.” “Report it.”\n\nI read it with my hands shaking. It was not true. But to deny it I would have to say where I was that night. I was home alone. No witness.\n\nThe phone rang. Jinho. “Did you see it.” “I saw it.” “Lie low for a while. I will clean it up.” Before he hung up he said, “For your own good.”",
+        "visual_prompt": "bulletin board with an anonymous accusation post, phone ringing, morning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "bbs",
+          "accusation"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Post a flat denial",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "“I did not meet Gyoulnamu after the meet-up. Whoever the witness is, give your ID and tell everyone where I was.” The comments stopped. Twenty minutes later the anonymous post was deleted.",
+            "flag": "wrote-rebuttal"
+          },
+          {
+            "id": "6B",
+            "label": "Delete the post and watch quietly",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "I deleted it. The space said: deleted post. Members looked at that space a long time. A deleted post lasts longer than one left up."
+          },
+          {
+            "id": "6C",
+            "label": "Check the author's access log",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "I opened the log. The IP was there. The club office line. Two people have office keys. Me and Jinho. I was not in the office that night.",
+            "flag": "checked-ip",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "street-smart"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Night · The board",
+        "situation": "Deleted posts are not deleted. The board has a recycle bin, and only the moderator sees it. No member knows that.\n\nI opened the bin. Twenty-three deleted posts. One of them was Gyoulnamu's post from two this morning. It had already been deleted. The record showed who deleted it.\n\nDeleted by: Jinho.\n\nThe body was different from what went up. The original began: “Do not look for me. It is not that I am leaving. Someone is putting me out.”\n\nThat sentence was missing from the posted version. Jinho had removed that one sentence and posted it again.",
+        "visual_prompt": "night, bulletin board recycle bin, deleted posts list with deleter id",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "archive",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Print the original and keep it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "Three copies. One in the bag, one in the desk drawer, one on a floppy that never went near the office server. Three places. One of them survives.",
+            "flag": "kept-original"
+          },
+          {
+            "id": "7B",
+            "label": "Show Jinho the original",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "Jinho looked at it a long time. “I did not delete that.” “The record says your ID.” “Anyone can go in under another ID.” He said it and then shut his mouth. It sounded like something he was telling himself.",
+            "flag": "confronted-coop"
+          },
+          {
+            "id": "7C",
+            "label": "Open the recycle bin to the members",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "Opening the bin broke the board rules. I posted a notice. “From today the deleted posts can be seen.” Twenty members logged on in twenty minutes. The server gave out once.",
+            "flag": "opened-bin"
+          }
+        ],
+        "interactive": {
+          "type": "drop_slot",
+          "prompt": "Put the deleted posts back on their proper boards.",
+          "hint": "Read what kind of post it is. Reports go to the report board.",
+          "data": {
+            "variant": "slot",
+            "bins": [
+              {
+                "id": "notice",
+                "label": "Notice",
+                "icon": "!"
+              },
+              {
+                "id": "talk",
+                "label": "Chat",
+                "icon": "~"
+              },
+              {
+                "id": "report",
+                "label": "Report",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "r1",
+                "label": "Gyoulnamu's original",
+                "note": "2 a.m.",
+                "bin": "report"
+              },
+              {
+                "id": "r2",
+                "label": "Meet-up photos",
+                "note": "attached",
+                "bin": "talk"
+              },
+              {
+                "id": "r3",
+                "label": "Moderator note",
+                "note": "mine",
+                "bin": "notice"
+              }
+            ]
+          },
+          "win": {
+            "text": "Three posts went back where they belonged. The recycle bin emptied. Only the deletion record was left. Deleted by: Jinho.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "restored-posts"
+          },
+          "lose": {
+            "text": "A post went to the wrong board. A member saw it and commented. “Why is this here.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "2 a.m. · The tea house",
+        "situation": "Two in the morning. The scheduled time. I was in the tea house. Jinho had asked me to come.\n\n“Did you come alone?”\n\n“Yes.”\n\nHe pushed a glass of water toward me. His hand was shaking. “Gyoulnamu came to me. He said not to sell the list. You would never do a thing like that, I thought.”\n\n“Did you sell it.”\n\n“Not yet.” He tapped the table twice. “But I already signed the contract. Cancelling means a penalty.”\n\n“Then where is Gyoulnamu.”\n\nHe did not answer. He looked at the clock instead. Two past two. He looked like a man who knew that time.",
+        "visual_prompt": "coffee house at 2am, two glasses of water, one man watching the clock",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "cafe",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Hold him and demand the contract",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I took his arm. He did not resist. He took a paper out of his bag. Twenty-two names at the top of the contract. And below them my signature. A signature I had never made.",
+            "flag": "saw-contract"
+          },
+          {
+            "id": "8B",
+            "label": "Ask again where Gyoulnamu is",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "“Where is he.” He bowed his head. “I do not know. Truly.” “Then what was the post you deleted.” “That was…” He could not finish. A car passed outside. He watched it.",
+            "flag": "asked-where"
+          },
+          {
+            "id": "8C",
+            "label": "Ask nothing and leave the tea house",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "I got up and left. As the door closed he said, “Be careful.” I did not look back. In the alley someone followed me. Two blocks later they were gone."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Morning · The club office",
+        "situation": "The salesman came back to the office. This time not alone. Two men from the company with him.\n\n“We are here for the list as agreed.”\n\n“The contract is void. The signature was forged.”\n\nThe salesman smiled. “That is not for you to judge. A signature is a contract.” He unfolded the paper. Twenty-two member sheets and the signature page. The signature looked very like mine. I had seen Jinho copy my hand before, whenever he wrote the club rules for me.\n\nMembers were gathering outside the office. One shouted. “Did you sell the list?”\n\nTwenty-two pairs of eyes came to me.",
+        "visual_prompt": "club office, telecom staff with contract, members crowding at the door",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "contract"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Write my name and prove the signature is forged",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "I wrote my name and set it beside the contract. They were different. The contract signature cut the last stroke short. Mine runs long. The salesman's face hardened.",
+            "flag": "proved-forgery"
+          },
+          {
+            "id": "9B",
+            "label": "Hand over the list and pay the penalty myself",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -10,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "“Take the list. I will pay the penalty.” The members went quiet. One left. Then two, then three. Five were left in the office."
+          },
+          {
+            "id": "9C",
+            "label": "Give the forms back to the members first",
             "tags": [
               "의리"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -4,
-              "luck": 2,
-              "reputation": 4
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 8
             },
-            "outcome_text": "The files spread. That night the logins doubled."
+            "outcome_text": "I handed out the twenty-two sheets one at a time. “This belongs to you, not to me. Whether to sell it is yours to decide.” The salesman reached out. Nobody gave him anything.",
+            "flag": "returned-forms",
+            "requires": {
+              "items_all": [
+                "ct-receipt"
+              ]
+            }
           }
-        ],
-        "visual_group": "windfall"
+        ]
       },
       {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "A man offers money to use your modem line at night.",
-        "visual_prompt": "two people at a doorway, telephone cable, night street, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Before dawn · The server room",
+        "situation": "The server room was under the office. One server, one modem rack. A number pad on the door.\n\nInside it was hot. The fan never stopped. I opened the server log. Access records, stacked by time.\n\nThree days ago at two in the morning. Gyoulnamu's account accessed. The IP was not the office. A number from another district. Only one member lived in that district. Jinho.\n\nAt the bottom of the log was a file transfer. Destination, the telecom company's file server. File name: memberlist_final. Transfer time: eleven last night.\n\nAt eleven last night Jinho called me and said to lie low.",
+        "visual_prompt": "server room at dawn, logs on a CRT, modem rack, hot air",
         "visual_category": "event",
+        "visual_group": "windfall",
         "visual_tags": [
           "contemporary",
-          "doorway",
-          "deal"
+          "server",
+          "logs"
         ],
         "choices": [
           {
-            "id": "6A",
-            "label": "Let him",
+            "id": "10A",
+            "label": "Copy the log to a diskette",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I copied it to a diskette. Before the copy finished the power went out. Someone had pulled the breaker from outside. I pulled the diskette and stood in the dark.",
+            "flag": "copied-log"
+          },
+          {
+            "id": "10B",
+            "label": "Delete the transferred file",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": -2
+            },
+            "outcome_text": "I deleted it. I checked the command three times and pressed. The file name vanished from the screen. But if the company had a copy, it was pointless. I knew that and deleted it anyway.",
+            "flag": "deleted-file"
+          },
+          {
+            "id": "10C",
+            "label": "Leave the log and go back up to call the members",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I went back to the office and posted a notice. “Come to the office at four. I have something to show you.” Ten people were at the door at twenty to four.",
+            "flag": "called-members"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the server room's number lock.",
+          "hint": "The number was in the third post. Four digits, four seventeen.",
+          "data": {
+            "cue": "Four seventeen. That number is somewhere in the server log too."
+          },
+          "win": {
+            "text": "The lock gave. The server fan poured out of the door gap. Hot air, old dust.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "open-server",
+            "item": "ct-receipt"
+          },
+          "lose": {
+            "text": "The lock held. I stood with my palm against the door. Only the fan inside.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Before dawn · The office",
+        "situation": "Jinho was in the office. Alone. Sitting in front of the monitor.\n\n“Where is Gyoulnamu.”\n\n“He is alive.” He said. “I did not threaten him. He came to me first and told me not to sell the list. I could not cancel the contract. So he said he would post under his own name. Scheduled. Every night at two. So members would rise up.”\n\n“Then why delete it.”\n\n“One sentence was the problem.” He pointed at the monitor. “Someone is putting me out. That one line points at me.”\n\n“So who is posting now.”\n\nHe did not answer. A scheduled post for tomorrow at two waited on the screen.",
+        "visual_prompt": "office before dawn, one man at the monitor, scheduled post waiting",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "confession"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Suggest going to see Gyoulnamu now, together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "“Let us go together. You apologise in person.” He looked at me a long time. Then he stood. “I can do that.” He picked up his bag. There were about twenty diskettes in it.",
+            "flag": "go-together"
+          },
+          {
+            "id": "11B",
+            "label": "Open the scheduled post and read it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "One line. “Two before dawn today, the office. The list is here.” And an attachment. Twenty-two member sheets, scanned. If this went up, the list would spread across the whole board.",
+            "flag": "saw-pending"
+          },
+          {
+            "id": "11C",
+            "label": "Leave him and go to Gyoulnamu's flat alone",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I ran. Two stops. There was light in the window for the first time in three days. I knocked. A footstep inside. The door opened.",
+            "flag": "went-alone"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Two a.m. · The office",
+        "situation": "Two exactly. The modem sang. The scheduled post went up. A new post on the board.\n\nThe author was Gyoulnamu. One line. “The list was not sold. The signature was forged. And I am alive.”\n\nA second line was attached. “One of the two moderators deleted this post. The record of the deletion remains.”\n\nJinho looked at the monitor. I looked with him. Two past two. Twenty members were logged on. The user list went from twenty to thirty.\n\nJinho stood. “I will go.”\n\n“Where.”\n\n“Anywhere.” He opened the door. In the corridor stood the members.",
+        "visual_prompt": "2am office, members crowding the corridor, monitor glow on faces",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Stop Jinho in front of everyone",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "“Jinho tried to sell the list. He forged the signature. He did not threaten Gyoulnamu. He only deleted the post.” Jinho bowed his head. One member came out and took his shoulder. Nobody hit him.",
+            "flag": "faced-everyone"
+          },
+          {
+            "id": "12B",
+            "label": "Let Jinho go and take the blame alone",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "“Go.” I said. He went. I stood before the members. “The contract carried my signature. It was forged, but I failed to guard it. That is mine.” Twenty people looked at me quietly.",
+            "flag": "took-blame"
+          },
+          {
+            "id": "12C",
+            "label": "Hand the list to the members and close the board",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": 3,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "The line got faster. Your own hours shrank."
-          },
-          {
-            "id": "6B",
-            "label": "Refuse and keep your hours",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -9,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "The line was slow, but the promise held."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "A proposal for an offline meet-up goes up. Half say yes, half are afraid.",
-        "visual_prompt": "crowded chat screen, names scrolling, then a cafe table, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "cafe",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "Hold the meet-up",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -10,
-              "luck": 2,
+              "wealth": 1,
+              "luck": 5,
               "reputation": 5
             },
-            "outcome_text": "Eight came. It was awkward, and they met again the next week."
-          },
-          {
-            "id": "7B",
-            "label": "Keep it online only",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": -4,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "The board carried on quietly. But offline, nobody knew you."
-          },
-          {
-            "id": "7C",
-            "label": "Publish the meet-up accounts with the receipts",
-            "tags": [
-              "정직",
-              "의리"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "The day you posted the accounts, someone wrote \"I trust this\" for the first time.",
+            "outcome_text": "I closed the board. I tore the twenty-two sheets and gave one to each. “I will open it tomorrow and we will open it with new rules.” The members went one by one. The last one closed the door.",
+            "flag": "closed-board",
             "requires": {
               "items_all": [
                 "ct-receipt"
@@ -388,165 +981,36 @@
             }
           }
         ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "Smoke comes from the computer. The hard drive is burning.",
-        "visual_prompt": "CRT monitor with smoke, hand reaching for the power plug, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "fire",
-          "room"
-        ],
-        "choices": [
+        "echoes": [
           {
-            "id": "8A",
-            "label": "Pull the plug and save the data",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -11,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "The drive survived. The board was still there."
-          },
-          {
-            "id": "8B",
-            "label": "Back up the posts first",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -11,
-              "wealth": -9,
-              "luck": -2,
-              "reputation": 3
-            },
-            "outcome_text": "You burned your hand. You did not lose a single post."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "The phone bill arrives. This month it has doubled.",
-        "visual_prompt": "phone bill on a table, calculator, dim lamp, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "bill",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "Ask the board for donations",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 2
-            },
-            "outcome_text": "People sent a little each. Some left their names, some did not."
-          },
-          {
-            "id": "9B",
-            "label": "Switch to a paid membership",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 1,
-              "luck": -2,
-              "reputation": -5
-            },
-            "outcome_text": "Membership halved. The bill got lighter."
-          },
-          {
-            "id": "9C",
-            "label": "Instead of donations, open the ad slots honestly",
-            "tags": [
-              "계산",
-              "정직"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 2,
-              "luck": 2,
-              "reputation": 3
-            },
-            "outcome_text": "Two lines of advertising paid the phone bill. The posts stayed.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
+            "flag": "checked-log",
+            "label": "The last login, four days ago",
+            "line": "Gyoulnamu's last login was four days ago. Yet posts went up.",
+            "choice": {
+              "id": "12D",
+              "label": "Put the access log on the screen",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "I put the access log up on the monitor. “This man has not logged in for four days. Yet posts went up. Scheduled posts. Only two people can register one.” The members looked at the screen."
             }
           }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "The new millennium is coming. Someone proposes a last post on the board.",
-        "visual_prompt": "screen with a countdown, many names in a list, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "countdown",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "Leave a long one",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "Twenty replies came. Dawn broke."
-          },
-          {
-            "id": "10B",
-            "label": "Promise the next login and hang up",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": -3,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "The line dropped and the modem sound stopped. The promise stayed."
-          }
-        ],
-        "visual_group": "crowd"
+        ]
       }
     ],
     "secret_achievement": {
       "id": "ct-board-name",
       "title": "The Last Post on the Board",
-      "hint": "Leave something that outlasts the view count. What you do not delete remains.",
+      "hint": "A deleted post is not gone. Check access logs and scheduled sends.",
       "condition": {
         "min_stats": {
-          "reputation": 42
+          "reputation": 54
         },
         "tags_all": [
           "정직"
@@ -555,12 +1019,12 @@
       }
     },
     "hidden_ending": {
-      "title": "The Person Behind the Nickname",
-      "description": "The board is gone. But the people who met there still remember each other's names ten years later. Your nickname never became a real name, and everyone knew who you were.",
+      "title": "The Person Behind the Handle",
+      "description": "The club survived. One rule was added: use handles instead of names. And the member list went into each member's own keeping, not the moderators'. At the monthly meet-up people called each other by handle, and at the end each said their real name once. That once was the point.",
       "condition": {
         "min_stats": {
-          "reputation": 46,
-          "luck": 48
+          "reputation": 56,
+          "luck": 54
         },
         "items_all": [
           "ct-receipt"
@@ -573,27 +1037,27 @@
     },
     "endings": {
       "legendary": {
-        "title": "The Busiest Board",
-        "description": "Posts went up even at dawn. People treated that board as a neighbourhood.",
+        "title": "The Busiest Board Around",
+        "description": "That winter the club grew to forty members. Nobody sold the list. Gyoulnamu logged back in in spring. He kept his handle, and his first post was two lines. Thank you for coming.",
         "condition": {
           "min_stats": {
-            "reputation": 48,
-            "wealth": 8
+            "reputation": 54,
+            "wealth": 30
           }
         }
       },
       "normal": {
-        "title": "The Connect Tone at Dawn",
-        "description": "The line was slow and the posts were short. Still, for ten days the board was alive.",
+        "title": "The Modem at Dawn",
+        "description": "The board is still open. There are fewer members. Every dawn I listen to the connection tone, check the new posts, and go back to bed. Without that sound I cannot sleep.",
         "condition": {
           "min_stats": {
-            "reputation": 38
+            "reputation": 40
           }
         }
       },
       "bad": {
-        "title": "The Line Went Dead",
-        "description": "Phone bills piled up and the line was cut. The last post stayed on the board.",
+        "title": "The Line That Went Dead",
+        "description": "The line was cut. It never came back. That winter the telecom company started paid service, and the club was only a name.",
         "condition": {}
       }
     }

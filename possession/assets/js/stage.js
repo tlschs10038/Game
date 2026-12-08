@@ -185,6 +185,7 @@ export class Stage {
     window.__stage3d = dio;
     this.root.classList.add('is-3d');
     this.sync3d();
+    this.bindMoveUI();
     this.showLookHint();
   }
 
@@ -192,6 +193,8 @@ export class Stage {
   drop3d() {
     this.stage3d = null;
     this.root.classList.remove('is-3d');
+    const move = this.root.querySelector('#stage-move');
+    if (move) move.hidden = true;
     if (this.canvas3dEl) this.canvas3dEl.style.opacity = '0';
     this.hideLookHint();
     window.__stage3d = null;
@@ -219,6 +222,46 @@ export class Stage {
     this.hideLookHint();
     this._hintShow = setTimeout(() => this.lookEl?.classList.add('is-on'), 1200);
     this._lookTimer = setTimeout(() => this.hideLookHint(), 13000);
+  }
+
+  /* ------------------------- v14: 이동 · 줌 버튼 ------------------------- */
+
+  /** 무대 위 이동·줌 컨트롤을 3D 에 연결한다(폴백이면 숨김). */
+  bindMoveUI() {
+    const host = this.root.querySelector('#stage-move');
+    if (!host) return;
+    host.hidden = false;
+    if (host.dataset.bound === '1') return;
+    host.dataset.bound = '1';
+    const stopHold = () => {
+      clearTimeout(this._holdTimer);
+      if (this._holding) {
+        this.stage3d?.holdBy(this._holding, false);
+        this._holding = null;
+      }
+    };
+    host.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-move]');
+      if (!btn) return;
+      this.stage3d?.steer(btn.dataset.move);
+      window.__sfx?.tap?.();
+    });
+    // 누르고 있으면 계속 걷는다 — 한 번 톡은 한 걸음.
+    host.addEventListener('pointerdown', (e) => {
+      const btn = e.target.closest('[data-move]');
+      if (!btn) return;
+      const dir = btn.dataset.move;
+      if (dir === 'in' || dir === 'out' || dir === 'home') return;
+      clearTimeout(this._holdTimer);
+      this._holdTimer = setTimeout(() => {
+        this._holding = dir;
+        this.stage3d?.holdBy(dir, true);
+      }, 240);
+    });
+    for (const ev of ['pointerup', 'pointerleave', 'pointercancel']) {
+      host.addEventListener(ev, stopHold);
+    }
+    this._moveStop = stopHold;
   }
 
   hideLookHint() {
@@ -449,6 +492,7 @@ export class Stage {
   stopLoop() {
     cancelAnimationFrame(this.raf);
     this.raf = 0;
+    this._moveStop?.();
     this.stage3d?.setPaused(true);
   }
 

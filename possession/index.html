@@ -305,6 +305,31 @@
         <figcaption id="scene-cap"></figcaption>
         <p class="look-hint look-hint--stage" id="stage-look" hidden><span aria-hidden="true">↔</span> <span data-look-text>드래그해서 둘러보기</span></p>
 
+        <!-- 3D 이동 · 줌 (3D 무대일 때만 보인다) -->
+        <div class="stagemove" id="stage-move" hidden>
+          <div class="stagemove__pad" role="group" aria-label="무대에서 걷기">
+            <button class="stagemove__btn stagemove__btn--fwd" type="button" data-move="fwd" aria-label="앞으로 걷기">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+            </button>
+            <button class="stagemove__btn stagemove__btn--left" type="button" data-move="left" aria-label="왼쪽으로 걷기">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            </button>
+            <button class="stagemove__btn stagemove__btn--back" type="button" data-move="back" aria-label="뒤로 물러나기">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </button>
+            <button class="stagemove__btn stagemove__btn--right" type="button" data-move="right" aria-label="오른쪽으로 걷기">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="stagemove__zoom" role="group" aria-label="무대 확대·복귀">
+            <button class="stagemove__btn" type="button" data-move="in" aria-label="확대">＋</button>
+            <button class="stagemove__btn" type="button" data-move="out" aria-label="축소">－</button>
+            <button class="stagemove__btn stagemove__btn--home" type="button" data-move="home" aria-label="정면으로 복귀">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11l8-6 8 6v8a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg>
+            </button>
+          </div>
+        </div>
+
         <!-- 손전등 탐색 (어두운 장면) -->
         <div class="scan" id="scan" hidden>
           <div class="scan__dark" id="scan-dark" aria-hidden="true"></div>

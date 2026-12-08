@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-11-27",
     "date": "2026-11-27",
-    "generated_at": "2026-11-27T21:00:00+09:00",
-    "generator": "factory-v1",
-    "source": "archive-backfill",
+    "generated_at": "2026-12-08T07:30:00+09:00",
+    "generator": "manual-rewrite-v11",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "삼국 시대 철 장수, 열 번의 흥정",
-    "meta_description": "낙랑 길에서 철을 지고 걷는 장수가 되어 보세요. 철값과 세금, 전염병 앞에서 열 번의 선택이 마지막 등짐을 정합니다.",
+    "page_title": "삼국 시대, 무너진 성벽의 철 장수",
+    "meta_description": "성이 무너지고 병사 셋이 죽었다. 죄는 내 쇠에 뒤집어씌워졌다. 열세 장면, 이름 하나를 되찾는 밤.",
     "keywords": [
-      "삼국 시대",
-      "철 장수",
+      "삼국 시대 철 장수",
+      "무너진 성벽",
       "낙랑 길",
-      "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "아버지의 이름",
+      "시대 빙의"
     ],
-    "og_title": "삼국 시대 철 장수, 열 번의 흥정",
-    "og_description": "낙랑 길에서 철을 지고 걷는 장수가 되어 보세요. 철값과 세금, 전염병 앞에서 열 번의 선택이 마지막 등짐을 정합니다.",
+    "og_title": "삼국 시대, 무너진 성벽의 철 장수",
+    "og_description": "모자란 쇠 두 근. 지워진 이름 하나. 열두 개의 매듭이 십 년 전 밤을 가리킨다.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-11-27"
   },
   "sns_promo_post": {
-    "text": "쇠 한 덩이에 목숨이 오가던 삼국 시대, 철 장수의 열흘 #살아본적없는오늘 #10턴인생",
+    "text": "성이 무너지고 죄는 내 쇠에 씌워졌다. 매듭 열둘, 쇠 두 근, 지워진 이름 하나. #살아본적없는오늘 #철장수 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
-      "#10턴인생"
+      "#철장수",
+      "#스토리게임"
     ]
   },
   "game_data": {
-    "era_title": "삼국 시대, 낙랑 길의 철 장수",
-    "era_hook": "쇠 한 덩이에 사람 목숨이 오갔다. 오늘은 내 몫을 지키는 날.",
-    "era_intro": "삼국이 국경을 맞대고 서로의 곡식과 쇠를 탐하던 시기. 낙랑으로 통하는 길목마다 세를 걷는 자들이 생겼다. 당신은 등에 철 덩이를 지고 장과 장을 잇는 장수다. 쇠는 값이 세고, 값이 센 물건은 사람을 바꾼다. 오늘 새벽, 첫 장터에서 누군가 당신의 철을 값으로 부르고 있다.",
-    "era_visual_style": "ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+    "era_title": "삼국 시대, 무너진 성벽의 철 장수",
+    "era_hook": "무너진 성벽, 모자란 쇠 두 근. 죄는 내 이름에 씌워졌다.",
+    "era_intro": "성벽이 무너져 병사 셋이 죽은 새벽, 나는 결박된 채 저울 앞에 섰다. 성주는 말했다. 네 쇠가 가벼워서 성이 내려앉았다고.\n\n이 마을에서 쇠를 만지는 사람은 나 하나다. 철값이 오른 뒤로 쇠를 대는 자리가 하나뿐이었으니까. 그래서 누군가 나를 골라 세웠다.\n\n아버지는 십 년 전 이 성벽을 쌓다 죽었다. 마을 사람들은 그가 공사 돈을 훔쳐 달아났다고 말한다. 나는 그 말을 십 년 동안 믿었다.\n\n부러진 쇠의 단면에 검은 알갱이가 박혀 있었다. 모래였다. 그날 밤, 나는 열두 개의 매듭이 달린 줄을 손목에 감았다.",
+    "era_visual_style": "earthen wall fortress at dawn, iron ingots and a broken rampart, grey river light, hemp rope and tally tags, flat vector illustration, limited palette, muted ochre and ash, subtle grain",
     "visual_era": "ancient",
     "trending_keywords_used": [
       "철값 폭등",
@@ -42,297 +43,313 @@
       "마을 이주"
     ],
     "starting_stats": {
-      "health": 52,
+      "health": 50,
       "wealth": 40,
       "luck": 48,
       "reputation": 42
     },
-    "game_over_reason": "철은 남았지만 지고 갈 어깨가 없었다.",
+    "game_over_reason": "쇠는 창고에 남았다. 이름은 마을에서 지워졌다.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "새벽 장터. 등짐의 철이 아직 차갑다. 첫 손님이 값을 묻고, 뒤에서 다른 상인이 눈치를 본다.",
-        "visual_prompt": "sunrise over a thatched village market, iron ingots on a wooden frame, few silhouettes, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "scene": "새벽 · 무너진 성벽",
+        "situation": "쇠사슬이 손목을 물었다. 성벽 아래, 돌무더기 사이에 사람 셋이 나란히 누워 있었다. 발만 보였다. 나머지는 돌이 덮고 있었다.\n\n성주가 내 철 덩이를 발로 굴렸다. “이게 네 쇠다. 어젯밤 이 쇠가 부러져서 성이 내려앉았다. 병사 셋이 죽었다.”\n\n“제 쇠는 부러지지 않습니다.”\n\n“그럼 뭐가 부러졌냐.” 그는 허리춤에서 장부를 뽑아 내 얼굴에 던졌다. “납품한 무게가 적혀 있다. 네 손으로 달아 봐라. 해가 뜨기 전에 장부와 똑같이 나오면 목을 살려 주마.”\n\n성벽 뒤에 사람들이 서서 나를 봤다. 아무도 말하지 않았다. 철값이 오른 뒤로 이 마을에서 쇠를 만지는 사람은 나 하나뿐이었다. 누군가 나를 골라 세운 것이다.",
+        "visual_prompt": "collapsed earthen rampart before dawn, three covered bodies under stones, bound iron merchant, iron ingots on frozen ground, limited palette, subtle grain",
         "visual_category": "era",
         "visual_tags": [
           "ancient",
-          "market",
+          "fortress",
           "dawn"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "값을 낮게 불러 빨리 판다",
+            "label": "장부와 똑같이 달아 본다",
             "tags": [
-              "계산"
+              "순응"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": 4,
-              "luck": 0,
-              "reputation": -1
+              "health": -3,
+              "wealth": -6,
+              "luck": -2,
+              "reputation": 2
             },
-            "outcome_text": "반나절 만에 절반이 나갔다. 손은 가벼워졌고 이름은 조금 가벼워졌다."
+            "outcome_text": "저울이 두 근 모자랐다. 성주는 그 숫자를 보지도 않고 손을 들었다. “가벼운 쇠로 성을 쌓았으니 성이 무너졌지.” 사람들이 고개를 끄덕였다. 나는 관청 창고 옆 토굴에 갇혔다. 손목에 쇠사슬 자국이 남았다."
           },
           {
             "id": "1B",
-            "label": "값을 지키고 기다린다",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "아무도 사 가지 않았다. 대신 값을 함부로 부르지 않는 사람으로 기억되었다."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "마을 대장장이가 철을 먼저 가져가고 곡식으로 갚겠다고 한다. 그의 화덕은 이미 식어 있다.",
-        "visual_prompt": "blacksmith kneeling by a cold forge, iron ingot in hand, wooden fence, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "forge",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "외상으로 넘긴다",
+            "label": "무게가 다르다고 마당에서 소리친다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": 6,
-              "luck": -6,
-              "reputation": 1
-            },
-            "outcome_text": "대장장이는 철을 안고 달려갔다. 갚겠다는 말은 바람에 남았다."
-          },
-          {
-            "id": "2B",
-            "label": "곡식과 곧바로 맞바꾼다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "곡식 자루가 등짐에 올랐다. 대장장이는 웃지 않았지만 손해는 없었다."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 3,
-        "is_issue_event": true,
-        "situation": "이웃 마을에 열병이 돌았다. 길이 막히고, 약초를 가진 사람만 길을 지날 수 있다.",
-        "visual_prompt": "blocked dirt road between villages, cloth banners, smoke in the distance, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "road",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "3A",
-            "label": "약초를 값 비싸게 판다",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 8,
-              "luck": -4,
-              "reputation": -10
-            },
-            "outcome_text": "값을 치른 사람만 길을 건넜다. 뒤에서 손가락질이 따라왔다."
-          },
-          {
-            "id": "3B",
-            "label": "약초를 나눠 주고 함께 지난다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -10,
-              "wealth": -7,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "밤새 아이들의 이마를 식혔다. 다음 날 길이 열렸다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "국경 고갯길, 해가 진다. 객줏집은 값이 두 배이고, 바위 그늘은 무료다.",
-        "visual_prompt": "mountain pass at dusk, stone shelter, cold wind lines, distant lamp, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "pass",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "값을 치르고 객줏집에서 잔다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -8,
-              "luck": 0,
-              "reputation": 0
-            },
-            "outcome_text": "따뜻한 방에서 잤다. 다음 날 걸음이 가벼웠다."
-          },
-          {
-            "id": "4B",
-            "label": "바위 그늘에서 노숙한다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -9,
+              "health": -5,
               "wealth": -2,
-              "luck": 2,
-              "reputation": 0
+              "luck": 3,
+              "reputation": 1
             },
-            "outcome_text": "이불은 없었지만 등짐은 그대로였다. 별이 유난히 많았다."
+            "outcome_text": "성주가 웃지 않았다. “그럼 누가 덜어 갔나.” 마당의 눈이 한꺼번에 나를 봤다가, 대리 설한의 얼굴에서 멈췄다. 설한은 한 걸음 물러섰다. 물러서는 발이 눈을 밟아 소리가 났다.",
+            "flag": "spoke-weight"
           },
           {
-            "id": "4C",
-            "label": "불을 피워 길가 사람들과 밤을 함께 지샌다",
+            "id": "1C",
+            "label": "부러진 쇠의 단면을 벌려 보인다",
             "tags": [
-              "안전",
-              "의리"
+              "계산"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -4,
-              "luck": 2,
-              "reputation": 3
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 4
             },
-            "outcome_text": "불 곁에 앉은 상인들이 내 등짐을 번갈아 지켜 주었다.",
+            "outcome_text": "쇠가 부러진 면에 검은 알갱이가 박혀 있었다. 손끝으로 문지르자 떨어졌다. 모래였다. 성주가 고개를 숙여 들여다봤다. “이게 뭐냐.” “성이 무너진 이유입니다. 제 쇠가 아니라.” 그 순간 설한이 앞으로 나와 내 손을 밟았다.",
+            "flag": "saw-sand",
             "requires": {
               "traits_any": [
-                "iron-body",
-                "light-step"
+                "merchant-nose",
+                "sharp-eye"
               ]
             }
           }
         ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "버려진 폐광에서 놋덩이를 찾았다. 아무도 보지 않았다.",
-        "visual_prompt": "abandoned mine entrance, scattered bronze pieces, dust beam of light, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "mine",
-          "bronze"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "몰래 가져다 판다",
-            "tags": [
-              "계산"
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "장부의 무게와 쇠를 저울에 맞춰라.",
+          "hint": "추를 접시에 올려 수평을 만드세요. 장부에는 아홉 근이라 적혀 있습니다.",
+          "data": {
+            "left": 9,
+            "weights": [
+              5,
+              4,
+              3,
+              2,
+              1
             ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 8,
-              "luck": -2,
-              "reputation": -4
-            },
-            "outcome_text": "놋은 값이 나갔다. 광산 주인의 이름이 뒤늦게 떠올랐다."
+            "tolerance": 0.5,
+            "moves": 6
           },
-          {
-            "id": "5B",
-            "label": "마을에 알리고 나눈다",
-            "tags": [
-              "정직"
-            ],
+          "win": {
+            "text": "수평이 됐다. 그런데 장부의 눈금은 아홉 근, 쇠는 일곱 근. 두 근이 없었다. 성주가 저울을 발로 밀었다.",
             "stat_change": {
-              "health": -6,
+              "health": 0,
               "wealth": 0,
               "luck": 2,
-              "reputation": 4
+              "reputation": 1
             },
-            "outcome_text": "마을 사람들이 함께 캤다. 당신 몫은 적었고, 이름은 커졌다."
+            "flag": "knows-short-weight"
+          },
+          "lose": {
+            "text": "접시가 들썩이다 넘어졌다. 쇠가 마당에 흩어졌다. 성주가 그것을 발로 차 구덩이에 밀어 넣었다.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
           }
-        ],
-        "visual_group": "windfall"
+        }
       },
       {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "촌주가 세를 면제해 주겠다며 장부에서 이름 하나를 지우라고 한다. 지울 이름은 이웃이다.",
-        "visual_prompt": "village chief holding a wooden ledger, night interior, oil lamp, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "아침 · 성벽 아래",
+        "situation": "사람들이 성벽 뒤로 물러섰다. 나는 결박된 채 돌무더기를 봤다. 돌 사이에 회색 가루가 잔뜩 끼어 있었다. 회반죽이 아니었다. 모래였다.\n\n“성벽이 무너진 건 쇠 때문이 아닙니다. 돌을 붙인 흙이 모래였습니다. 손가락으로도 긁힙니다.”\n\n“닥쳐.” 성주가 내 목덜미를 잡아당겼다. “이 성은 십 년 전에 올렸다. 그때 네 아비가 돌을 쌓았다. 아비에 이어 아들이 쇠를 대고, 이제 성이 무너졌다. 이게 우연이냐.”\n\n마당이 조용해졌다. 나는 그제야 알았다. 성주가 나를 여기 세운 건 철 때문이 아니었다. 이름 때문이었다.",
+        "visual_prompt": "grey sand between broken wall stones, villagers watching, young man bound by rope, morning light on frozen mud",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "ancient",
-          "ledger",
-          "night"
+          "wall",
+          "sand"
         ],
         "choices": [
           {
-            "id": "6A",
-            "label": "이름을 지워 준다",
+            "id": "2A",
+            "label": "무릎을 꿇고 배상하겠다고 말한다",
             "tags": [
               "순응"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": 2,
-              "luck": 2,
-              "reputation": -6
+              "wealth": -3,
+              "luck": -1,
+              "reputation": -3
             },
-            "outcome_text": "세금 고지서에서 이름이 사라졌다. 이웃은 끝까지 이유를 몰랐다."
+            "outcome_text": "“제가 배상하겠습니다.” 성주가 손을 놓았다. 대신 내 철이 전부 관청 창고로 실렸다. 사람들이 하나씩 돌아섰다. 아무도 마지막까지 보지 않았다. 등 뒤에서 설한이 웃었다. “역시 장수는 셈이 빠르네.”"
           },
           {
-            "id": "6B",
-            "label": "장부를 그대로 둔다",
+            "id": "2B",
+            "label": "성벽 흙을 한 움큼 쥐어 마당에 뿌린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "모래가 눈 위에 흩어졌다. 누가 숨을 들이켰다. “이게 성벽입니다. 흙이 아니라 모래입니다.” 설한이 앞으로 나와 내 손목을 밀어 올렸다. “죄인을 마당에 풀어 놓고 구경하십니까.” 성주는 아무 말도 하지 않았다. 다만 그 모래를 오래 내려다봤다.",
+            "flag": "sand-thrown"
+          },
+          {
+            "id": "2C",
+            "label": "성벽 축조 장부의 숫자를 그대로 외워 지적한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "“십 년 전 장부에 모래 스물네 수레가 적혀 있습니다. 성벽에 들어갈 흙은 마흔 수레였고요.” 성주가 처음으로 나를 똑바로 봤다. “그 장부를 네가 왜 외우고 있나.” “아비가 셈을 가르쳐 줬습니다. 이름 옆에 숫자를 적으라고.”",
+            "flag": "knew-ledger",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "낮 · 관청 창고",
+        "situation": "창고 안은 쇠 냄새와 곰팡이 냄새가 반씩 섞여 있었다. 내 철은 구석에 쌓여 있었고, 벽에는 철패가 죽 붙어 있었다. 납품할 때마다 나무패를 하나씩 걸어 두는 관례였다.\n\n첫 패를 떼어 보니 뒷면에 손때가 묻어 있었다. 열두 개 중 셋이 다른 관인이었다. 내가 찍은 인이 아니었다. 그리고 패 뒤에 매듭 줄이 하나 걸려 있었다.\n\n매듭 줄을 만지자 손이 굳었다. 아버지가 곡식 섬을 세던 방식이다. 하나, 둘, 셋. 열둘에서 줄이 끝났다.\n\n아버지는 성벽이 완성된 날 이 줄을 나에게 줬다. “성벽에 내 몫을 남겼다. 네가 자라면 찾아라.” 그 말을 십 년 동안 잊고 살았다.",
+        "visual_prompt": "archive room with iron tally tags on wooden wall, iron ingots, knot counting rope, lamp light",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ancient",
+          "storehouse",
+          "tally"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "패를 원래대로 걸고 관인만 몰래 베낀다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "베낀 인을 품에 넣었다. 패는 하나도 흐트러뜨리지 않았다. 문 밖에서 발소리가 지나갔다. 설한이었다. 그는 창고 문을 열지 않고 한참 서 있다가 갔다."
+          },
+          {
+            "id": "3B",
+            "label": "패 셋을 뽑아 성주에게 들고 간다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": -7,
-              "luck": 0,
+              "health": -3,
+              "wealth": -1,
+              "luck": 2,
               "reputation": 4
             },
-            "outcome_text": "촌주는 혀를 찼다. 다음 날 장터에서 사람들이 먼저 인사했다."
+            "outcome_text": "성주는 패를 받아 들고 오래 보았다. “이 인은… 관청 인이 아니야.” 그는 패를 도로 나에게 쥐여 주며 말했다. “네가 들고 있어라. 누구든 이걸 찾으러 오면, 그놈이 범인이다.”",
+            "flag": "held-tags"
+          },
+          {
+            "id": "3C",
+            "label": "매듭 줄을 풀어 열두 개를 다 세어 본다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "열두 개. 열두 수레. 아버지가 죽기 전 마지막으로 남긴 숫자와 같았다. 나는 줄을 손목에 감았다. 굵은 매듭이 손목을 눌렀다. 아버지가 이걸 왜 여기 걸어 두었는지, 그제야 알 것 같았다.",
+            "flag": "knows-twelve"
           }
         ],
-        "visual_group": "deal"
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "철패를 관인에 따라 갈라 걸어라.",
+          "hint": "패의 관인을 보세요. 관청 인이 아니면 따로 놓습니다.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "office",
+                "label": "관청 인",
+                "icon": "印"
+              },
+              {
+                "id": "other",
+                "label": "다른 인",
+                "icon": "?"
+              },
+              {
+                "id": "hold",
+                "label": "인 없음",
+                "icon": "-"
+              }
+            ],
+            "cards": [
+              {
+                "id": "p1",
+                "label": "구월 납품",
+                "note": "관청 인",
+                "bin": "office"
+              },
+              {
+                "id": "p2",
+                "label": "시월 납품",
+                "note": "인 다름",
+                "bin": "other"
+              },
+              {
+                "id": "p3",
+                "label": "동짓달 납품",
+                "note": "인 없음",
+                "bin": "hold"
+              }
+            ]
+          },
+          "win": {
+            "text": "패 셋이 제자리에 걸렸다. 매듭 줄이 손에 남았다. 열두 개의 매듭. 열두 수레.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-twelve",
+            "item": "an-count-rope"
+          },
+          "lose": {
+            "text": "패 하나가 엉뚱한 곳에 걸렸다. 자루가 흔들려 벽의 패가 우르르 떨어졌다. 창고지기가 문을 열고 들어왔다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
       },
       {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "국경에 사신단이 들어온다. 철값이 하루 만에 오른다.",
-        "visual_prompt": "crowded market street, banners, cart frames, distant palanquin, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
+        "turn": 4,
+        "is_issue_event": true,
+        "scene": "저녁 · 관청 마당",
+        "situation": "마당에 사람이 스무 명쯤 모였다. 관청 종이에 오늘부터 철값을 두 배로 매긴다는 글이 붙었다. 이유는 한 줄이었다. 성벽 보수.\n\n“그럼 우리가 쓰는 낫값도 두 배요?” 누가 물었다.\n\n설한이 웃으며 손을 들었다. “두 배가 아니라 세 배가 될 겁니다. 성벽 하나에 쇠가 얼마나 들어가는지 아십니까.” 그는 내 쪽을 봤다. “장수에게 물어보시죠. 이 사람이 제일 잘 알 겁니다.”\n\n사람들의 눈이 다시 나에게 왔다. 성벽이 무너져서 값이 오르는데, 그 값을 정하는 자리에 내 쇠가 놓여 있었다. 누구도 나를 믿지 않았다. 나는 그게 제일 무서웠다.",
+        "visual_prompt": "courtyard with villagers and an official notice, iron price announcement, dusk, cold crowd",
         "visual_category": "event",
+        "visual_group": "windfall",
         "visual_tags": [
           "ancient",
           "market",
@@ -340,46 +357,664 @@
         ],
         "choices": [
           {
-            "id": "7A",
-            "label": "지금 전부 판다",
+            "id": "4A",
+            "label": "내 철을 값없이 성벽에 대겠다고 나선다",
             "tags": [
-              "계산"
+              "의리"
             ],
             "stat_change": {
-              "health": -7,
-              "wealth": 5,
-              "luck": 0,
-              "reputation": 0
+              "health": -6,
+              "wealth": -10,
+              "luck": 4,
+              "reputation": 8
             },
-            "outcome_text": "값이 가장 높을 때 손을 털었다. 욕심은 없었다."
+            "outcome_text": "마당이 조용해졌다. 성주가 나를 오래 봤다. “네 철이 가벼운데?” “그래서 제가 댑니다. 모자라면 제 살을 깎아 채우겠습니다.” 누가 웃었고, 누가 고개를 숙였다. 설한은 웃지 않았다. 그의 손이 허리춤에서 멈춰 있었다.",
+            "flag": "offered-iron"
           },
           {
-            "id": "7B",
-            "label": "내일 값을 기다린다",
+            "id": "4B",
+            "label": "값을 받고 내 철을 넘긴다",
+            "tags": [
+              "탐욕"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 12,
+              "luck": -4,
+              "reputation": -6
+            },
+            "outcome_text": "은이 손바닥에 무거웠다. 설한이 내 어깨를 두드렸다. “현명하십니다.” 밤에 창고에 가 보니 내 철이 없었다. 관청 몫과 섞여 있었다. 어느 것이 내 쇠인지 다시는 알 수 없게.",
+            "flag": "sold-iron"
+          },
+          {
+            "id": "4C",
+            "label": "값을 정하는 장부를 공개하라고 요구한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "“값을 매기려면 근거가 있어야 합니다. 성벽 하나에 쇠가 몇 근 들어가는지, 그 장부를 마당에서 읽읍시다.” 사람들이 술렁였다. 설한이 서둘러 말했다. “관청 장부를 어디다 공개합니까.” 성주가 그를 봤다. “공개해라.” 설한의 얼굴이 하얘졌다.",
+            "flag": "demanded-ledger",
+            "requires": {
+              "min_stats": {
+                "reputation": 44
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "밤 · 강가 나루",
+        "situation": "밤에 나루로 내려갔다. 물소리가 컸다. 갈대 사이에 배 한 척이 붙어 있었다. 짐을 내리는 사람들의 허리에 관청 패가 걸려 있었다.\n\n“누구냐.”\n\n나는 대답하지 않고 배 위를 봤다. 철 덩이가 싸여 있었다. 열두 덩이. 매듭 줄과 같은 숫자였다.\n\n배 위에서 낯선 사내가 내려왔다. 낙랑 말투였다. “이건 사온 물건이오. 값은 다 치렀소.” 그가 내 손목의 매듭 줄을 봤다. 눈이 그 줄에 오래 머물렀다. “그 줄… 어디서 났소.”\n\n그 순간 배가 밀려났다. 사람들이 나를 밀었다. 나는 물에 반쯤 빠졌다. 손에 남은 건 아무것도 없었다.",
+        "visual_prompt": "night river bank with reeds, wooden boat loaded with wrapped iron ingots, lantern light on water",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "river",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "물에 뛰어들어 배를 붙잡는다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 1,
-              "luck": -4,
-              "reputation": 1
+              "health": -8,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "다음 날 값은 더 올랐다. 대신 사신단이 길을 닫았다."
+            "outcome_text": "물이 칼처럼 아팠다. 배 밧줄을 붙잡고 끌려가며 철 덩이 하나를 뜯어냈다. 손바닥이 찢어졌다. 덩이에는 관청 인이 찍혀 있었다. 내 것이 아니었다. 같은 무게, 다른 쇠."
           },
           {
-            "id": "7C",
-            "label": "매듭으로 남은 철과 다음 달 몫을 미리 정한다",
+            "id": "5B",
+            "label": "물러나 배의 흔적을 살핀다",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": 9,
-              "luck": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "모래 위에 자국이 남아 있었다. 열두 번 왕복한 자국. 그리고 발자국 하나가 나루가 아니라 성벽 쪽으로 올라가 있었다. 발이 작았다. 신이 아니라 짚으로 엮은 것.",
+            "flag": "saw-tracks"
+          },
+          {
+            "id": "5C",
+            "label": "낙랑 사내에게 아버지 이름을 묻는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
               "reputation": 2
             },
-            "outcome_text": "매듭 하나로 다음 달 몫까지 묶었다. 값을 기다리지 않아도 됐다.",
+            "outcome_text": "“이 줄은 아버지 겁니다.” 사내의 얼굴이 굳었다. “그 석수… 아직 살아 있소?” 그는 대답을 듣지 않고 배로 뛰어올랐다. 밧줄이 풀렸다. 배가 어둠으로 밀려갔다. “성벽! 성벽 밑을 뒤져 보시오!” 그가 소리쳤다. 마지막 말이었다.",
+            "flag": "asked-nakrang",
+            "requires": {
+              "traits_any": [
+                "cold-reader",
+                "soft-tongue"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "새벽 · 서기실",
+        "situation": "서기실은 비어 있었다. 서기가 밤새 집에 갔는지, 아니면 부르지 못했는지. 촛농이 식어 있었다. 축조 장부가 탁자 위에 펼쳐져 있었다.\n\n마지막 장에 이름 하나가 지워져 있었다. 지우개가 아니라 손톱으로 긁어낸 자국. 종이가 살짝 상했다. 나는 등을 촛불에 비춰 들었다.\n\n눌린 자리에 글씨가 남아 있었다. 진. 그 다음 획이 반쯤 남아 있었다. 성주의 성이 진이었다. 진석. 성주의 아들 이름이었다.\n\n아들이 죽은 병사 셋 중에 들었던 게 아니다. 장부에 아들 이름이 있었다는 건, 아들이 이 성벽 공사에 돈을 댔다는 뜻이었다.",
+        "visual_prompt": "clerk office at dawn, roof-tile ledger with scratched out name, candle stub, lamplight through paper",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "ledger",
+          "candlelight"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "긁힌 이름을 그대로 성주에게 가지고 간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "성주는 장부를 보지 않았다. 내 얼굴만 봤다. “네 아비가 이 성을 쌓을 때, 나는 이 성을 팔았다. 그 대가로 아들을 들였다.” 그는 손가락으로 장부를 눌렀다. “그 애가 모래를 실었어. 내가 시켰다.”",
+            "flag": "chief-confessed"
+          },
+          {
+            "id": "6B",
+            "label": "장부를 베껴 내 품에 넣는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "베낀 종이를 가슴에 넣었다. 촛불에 원본을 살짝 그을려 아무 일 없던 것처럼 덮었다. 나가려는데 문 밖에 누가 서 있었다. 설한이었다. “밤새 공부하십니까.” 그의 손에 같은 장부가 들려 있었다.",
+            "flag": "copied-ledger"
+          },
+          {
+            "id": "6C",
+            "label": "아버지 무덤 자리를 장부에서 찾는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "아버지 이름 옆에 작은 글씨가 있었다. ‘성벽 남쪽 세 번째 초석.’ 나는 그 문장을 세 번 읽었다. 아버지가 나에게 한 말이 떠올랐다. 성벽에 내 몫을 남겼다. 그건 숫자가 아니라 자리였다.",
+            "flag": "knew-grave"
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "긁힌 이름을 밝혀라.",
+          "hint": "손끝으로 먼지를 밀어내세요. 눌린 자리에 글씨가 남아 있습니다.",
+          "data": {
+            "text": "진석",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "진. 그리고 석. 성주의 아들 이름이 종이 밑에서 올라왔다. 성주가 이 이름을 지웠다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "flag": "knows-jin"
+          },
+          "lose": {
+            "text": "먼지가 손끝에 뭉쳐 글씨를 더 덮었다. 서기가 돌아오는 발소리가 났다. 나는 장부를 덮었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "낮 · 성문 앞",
+        "situation": "성문 앞에 관청 사람들이 줄을 세웠다. 성벽 아래 마을을 걷어낸다는 공고였다. 이주하는 집에는 곡식 석 섬. 이주하지 않으면 보상이 없다.\n\n“성벽이 무너진 자리에 누가 살겠소.” 설한이 소리쳤다. “이건 은혜입니다.”\n\n노인 하나가 내 소매를 잡았다. “우리 집은 여기서 세 대째요. 곡식 석 섬 받고 어디로 가란 말이오.”\n\n나는 그 손을 잡고 성벽을 봤다. 무너진 자리는 마을 반대편이었다. 마을 쪽 성벽은 멀쩡했다. 걷어낼 이유가 없었다. 다만 그 자리 땅이 길목이었고, 길목 세금을 새로 매기면 돈이 되었다.",
+        "visual_prompt": "village gate with eviction notice, line of villagers, guards, midday winter light",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "ancient",
+          "village",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "이주 서명을 먼저 한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 8,
+              "luck": -3,
+              "reputation": -5
+            },
+            "outcome_text": "내 이름을 맨 위에 올렸다. 곡식 석 섬을 받았다. 노인은 끝까지 서명하지 않았다. 밤에 그 집 창에 불이 꺼져 있었다. 다음 날 아침, 그 집 마당에 짐이 나뒹굴어 있었다.",
+            "flag": "signed-move"
+          },
+          {
+            "id": "7B",
+            "label": "무너진 자리와 마을 자리를 사람들 앞에서 비교한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 성벽으로 걸어가 돌을 하나 뽑았다. 그리고 마을 쪽 성벽에서도 하나 뽑았다. 한쪽은 모래, 한쪽은 찰흙. “무너진 쪽은 여기입니다. 우리 집이 아닙니다.” 사람들이 술렁였다. 설한이 서기를 불렀다. 서기가 오지 않았다.",
+            "flag": "showed-wall"
+          },
+          {
+            "id": "7C",
+            "label": "성주에게 마을 대신 성벽을 고치자고 청한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "“사람을 옮기는 것보다 성벽을 고치는 게 쌉니다. 제가 철을 대고, 사람들은 흙을 나릅니다.” 성주는 오래 말이 없었다. “네가 감독하겠나.” “감독은 설한 대리님이 하십시오. 저는 쇠만 만집니다.” 그 말에 설한이 웃었다. 처음으로 눈까지 웃었다.",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "밤 · 성주의 방",
+        "situation": "촛불이 세 개나 켜져 있었다. 성주는 앉아 있지 않았다. 서서 창밖을 보고 있었다. 등이 훨씬 굽어 보였다.\n\n“내 아들은 죽지 않았다.”\n\n그가 먼저 말했다. “무너진 밤에 없어졌다. 시신 셋 중에 없었다. 나는 이름을 지웠다. 죽은 것으로 해야 내가 살아남는다.”\n\n“왜 알려 주십니까.”\n\n“네가 그 이름을 찾았으니까.” 그는 돌아섰다. 눈이 젖어 있었다. “네 아비가 나를 살렸다. 성벽이 무너질 때 아래에 있던 사람이 나였어. 그이가 나를 밀어냈다. 그리고 자기가 깔렸다.”\n\n나는 아무 말도 하지 못했다. 아버지는 성벽에 깔려 죽은 게 아니었다. 성주를 밀어내고 깔린 것이었다. 그런데 십 년 동안 마을 사람들은 아버지가 공사 대금을 훔쳐 달아났다고 말했다.",
+        "visual_prompt": "governor room at night, three candles, old man standing at a window, shadow long on the wall",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "room",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "아버지 이름을 마을 앞에서 되돌려 달라고 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 7
+            },
+            "outcome_text": "“내일 마당에서 말씀해 주십시오. 아버지가 무엇을 했는지.” 성주는 고개를 저었다. “그러면 내가 죽는다.” “아버지는 이미 죽었습니다. 이름만 남았습니다.” 그는 촛불 하나를 손으로 눌러 껐다. 손바닥이 하얗게 질렸다.",
+            "flag": "asked-name"
+          },
+          {
+            "id": "8B",
+            "label": "아들에게 무슨 일이 있었는지 캐묻는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“아드님은 모래를 실었습니다. 누가 시켰습니까.” 성주가 대답하지 않았다. 대신 탁자 위의 패 하나를 나에게 밀었다. 낙랑 무역패였다. “이걸 가지고 나루로 가라. 네 아비가 남긴 게 거기 있다.”",
+            "flag": "has-trade-pass"
+          },
+          {
+            "id": "8C",
+            "label": "아무것도 묻지 않고 나온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "문을 닫고 나왔다. 복도 끝에서 설한과 마주쳤다. 그는 내 얼굴을 오래 봤다. “성주가 무슨 말을 하던가.” “아버지 이야기를 했습니다.” 설한의 어깨가 조금 내려갔다. 그가 안심했다는 걸 나는 알아챘다.",
+            "flag": "kept-quiet"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "밤 · 나루 창고",
+        "situation": "설한이 나를 불렀다. 나루 창고에는 사람이 없었다. 그가 술을 따랐다. 손이 떨리지 않았다.\n\n“자네 아비는 훔친 놈이야. 그건 마을이 다 알아.”\n\n“아버지는 성주를 밀어냈습니다.”\n\n“그래.” 그가 고개를 끄덕였다. “그래서 성주가 아직 살아 있지.” 잔을 내려놓았다. “그런데 말이야. 그날 성벽에 모래를 실은 건 나야. 돈이 필요했어. 아들 이름으로 장부에 적었고, 아들은 도망갔어. 성주는 그걸 알면서 나를 못 버려. 내가 없으면 성벽 이야기가 세상에 나가니까.”\n\n그가 웃었다. “그러니 자네도 조용히 해. 조용하면 살아.”\n\n뒤에서 문이 닫히는 소리가 났다. 창고에 나 혼자 남았다.",
+        "visual_prompt": "riverside warehouse at night, two cups on a barrel, lantern, closed door, shadows",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "warehouse",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "그 자리에서 설한을 붙잡는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "나는 그의 멱살을 잡았다. 그는 저항하지 않았다. 대신 웃었다. “잡아 봐. 증인은 하나도 없어.” 문이 열리고 관청 사람 셋이 들어왔다. 그들은 나를 잡았다. 설한은 옷깃을 정리하고 나갔다.",
+            "flag": "grabbed-aide"
+          },
+          {
+            "id": "9B",
+            "label": "고개를 끄덕이고 조용히 나온다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": -1
+            },
+            "outcome_text": "나는 잔을 비우고 나왔다. 그가 안심한 얼굴로 문을 닫았다. 나는 그의 말을 하나도 잊지 않았다. 모래를 실은 날짜, 아들 이름, 성주가 아는 사실. 창고 밖에서 나는 그것을 손바닥에 적었다. 손가락이 얼어 글씨가 삐뚤었다.",
+            "flag": "heard-all"
+          },
+          {
+            "id": "9C",
+            "label": "낙랑 사내의 말을 그대로 옮긴다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "“성벽 밑을 뒤져 보라고 하더군요.” 설한의 잔이 멈췄다. “누가.” “나루에서 만난 낙랑 사람입니다. 아버지 이름을 아는 사람이었습니다.” 설한이 잔을 내려놓았다. 소리가 났다. “그자가 아직 살아 있었어?”",
+            "flag": "heard-all",
+            "requires": {
+              "traits_any": [
+                "cold-reader",
+                "street-smart"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "새벽 · 성벽 밑",
+        "situation": "아버지가 남긴 자리. 성벽 남쪽 세 번째 초석. 나는 돌을 하나씩 들어냈다. 손톱이 갈라졌다. 어깨가 남아나지 않았다.\n\n세 번째 초석 밑에 작은 구덩이가 있었다. 기름 먹인 천에 싸인 것이 들어 있었다. 열어 보니 철덩이 두 개. 무게가 정확히 두 근이었다.\n\n그리고 쪽지 하나. 아버지의 글씨였다. “내 몫은 여기 둔다. 성벽이 무너지면 이것부터 찾아라. 성벽은 쇠가 아니라 흙으로 무너진다.”\n\n두 근. 성주가 말한 모자란 두 근이 여기 있었다. 아버지는 십 년 전에 성이 무너질 것을 알고 있었다. 그리고 자기 몫의 쇠를 빼서 여기 묻었다. 그 쇠를 빼먹은 도둑으로 몰아 죽은 채로.",
+        "visual_prompt": "digging under a wall cornerstone at dawn, oilcloth bundle, two iron ingots, broken nails",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "ancient",
+          "wall",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "그 쇠를 들고 성주 앞에 간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "성주는 쇠 두 근을 손에 올려 보고 아무 말도 하지 않았다. “네 아비가 이걸 남겼어.” “예.” 그는 쇠를 탁자에 놓았다. “그러면 이 성벽은 네 아비가 지킨 거다. 내가 판 게 아니고.”",
+            "flag": "showed-iron"
+          },
+          {
+            "id": "10B",
+            "label": "쪽지를 먼저 읽고 쇠는 묻어 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "쪽지 뒷면에 작은 글씨가 더 있었다. ‘모래를 실은 건 서쪽에서 왔다. 배에 관청 인이 있었다.’ 나는 쪽지를 삼켜 버릴 뻔했다. 대신 접어 신발 밑에 넣었다. 쇠는 다시 묻었다. 증거는 한 번에 꺼내야 한다.",
+            "flag": "hid-iron"
+          },
+          {
+            "id": "10C",
+            "label": "아버지 무덤에 쇠를 다시 묻고 절한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "쇠를 다시 묻고 흙을 덮었다. 무릎이 젖었다. “아버지. 이제 알았습니다.” 뒤에서 발소리가 났다. 노인이었다. 성벽을 고치던 석수였다. “네 아비가 나한테 말했지. 아들이 오면 이 자리를 알려 주라고.”",
+            "flag": "met-stonecutter"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "아침 · 관청 마당",
+        "situation": "마당에 사람이 다시 모였다. 오늘은 이주 공고가 아니라 길목 세금 공고였다. 나루를 지나는 짐에는 모두 세를 매긴다. 철, 곡식, 소금. 세금은 관청이 아니라 ‘위탁 받은 자’가 걷는다고 적혀 있었다.\n\n“위탁 받은 자가 누구요.” 내가 물었다.\n\n설한이 앞으로 나왔다. “접니다.”\n\n마당이 조용해졌다. 그가 종이를 펼쳤다. “그리고 이 세금의 담보로 성벽 아래 땅을 관청이 맡습니다. 어차피 무너진 땅입니다.”\n\n나는 품에서 매듭 줄을 꺼냈다. 열두 개. 그리고 쇠 두 근. 그리고 성주가 나에게 준 패. 손에 쥔 것이 세 개뿐이었다. 마당의 눈이 전부 나를 봤다.",
+        "visual_prompt": "courtyard with villagers, toll decree posted, iron ingots and rope in hands, morning crowd",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ancient",
+          "courtyard",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "매듭 줄을 높이 들고 열두 수레를 말한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "“이 줄은 아버지가 남긴 겁니다. 매듭 하나가 모래 수레 하나입니다. 열둘.” 사람들이 술렁였다. “무너진 성벽에는 모래가 열두 수레 들어갔습니다. 흙은 마흔 수레가 들어가야 합니다.” 설한의 얼굴에서 웃음이 내려갔다.",
+            "flag": "counted-aloud"
+          },
+          {
+            "id": "11B",
+            "label": "세금 공고에 이의를 적어 낸다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "서기에게 이의서를 냈다. 서기는 그것을 받아 접어 품에 넣었다. “언제 답이 옵니까.” “때가 되면.” 서기가 돌아섰다. 그가 걷는 방향은 관청이 아니라 나루였다.",
+            "flag": "filed-objection"
+          },
+          {
+            "id": "11C",
+            "label": "설한에게 쇠 두 근을 내밀며 값을 묻는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "“이 쇠가 얼마입니까.” 설한이 쇠를 봤다. 얼굴이 굳었다. “그건… 어디서.” “아버지 무덤입니다.” 그는 쇠를 만지지 않았다. 대신 두 걸음 물러섰다. “이건 내 물건이 아니야.” 마당의 사람들이 그를 봤다.",
+            "flag": "confronted-aide",
+            "requires": {
+              "items_all": [
+                "an-count-rope"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "낮 · 서기실",
+        "situation": "서기실 책상 위에 목간이 놓여 있었다. 성벽 공사 때 쓴 출입 목간. 열두 개가 실로 꿰여 있었다. 실은 아버지의 매듭 줄과 같은 방식이었다.\n\n목간마다 날짜와 수레 수가 새겨져 있었다. 나는 손가락으로 새긴 숫자를 더듬었다. 하나, 둘, 셋… 마지막 목간에서 손이 멈췄다.\n\n그 수는 수레가 아니라 사람이었다. 열둘. 모래를 실은 사람 수였다. 그리고 마지막 목간 뒷면에 이름이 하나 있었다. 진석. 성주의 아들. 아들은 도망간 게 아니라, 모래를 실은 사람들을 데리고 사라졌다.\n\n그가 살아 있다면, 이 성벽이 무너진 이유를 아는 사람은 그뿐이었다.",
+        "visual_prompt": "clerk office with twelve wooden tally sticks bound by cord, carved numbers, after",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ancient",
+          "tally",
+          "office"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "목간 열둘을 들고 마을로 나간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "마을회관에 목간을 펼쳤다. 늙은 석수가 하나씩 읽었다. “이건 내 이름… 이건 저 집 아들…” 열두 이름이 전부 마을 사람이었다. 그중 하나가 죽은 병사였다. 그는 병사가 아니라 모래를 실은 사람이었다.",
+            "flag": "told-village"
+          },
+          {
+            "id": "12B",
+            "label": "목간의 숫자를 장부와 대조한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "숫자가 장부와 딱 맞았다. 모자란 두 근. 열두 수레. 그리고 철값 두 배. 맞지 않는 것은 하나뿐이었다. 관청 장부에는 이 열두 수레가 ‘흙’으로 적혀 있었다.",
+            "flag": "matched-ledger"
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "꿰인 순서대로 목간의 숫자를 맞춰라.",
+          "hint": "마지막 목간에 새겨진 수를 읽으세요. 열두 사람이었습니다.",
+          "data": {
+            "answer": "012",
+            "clue": "모래를 실은 사람 수. 열둘."
+          },
+          "win": {
+            "text": "목간의 숫자가 열둘에서 멈췄다. 그 아래 이름 하나. 진석. 성주의 아들.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-jin-seok"
+          },
+          "lose": {
+            "text": "목간을 꿰는 실이 풀렸다. 열둘이 흩어져 바닥에 떨어졌다. 나는 무릎을 꿇고 하나씩 주워 다시 꿰었다.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "새벽 · 성문 앞",
+        "situation": "새벽에 성문이 열렸다. 나루 쪽에서 사람이 올라왔다. 스무 명도 넘었다. 손에 낫과 몽둥이가 있었다. 선두에 선 사내는 얼굴에 흙을 묻히고 있었다.\n\n성주가 성문 위에서 소리쳤다. “문을 닫아라!”\n\n“닫으면 안 됩니다.” 내가 말했다. “저 사람들은 세금을 내러 온 게 아닙니다. 성벽에 모래를 실은 사람들입니다.”\n\n설한이 내 뒤에서 말했다. “그럼 자네가 나가서 설명해. 자네 아비가 쌓은 성이니까.”\n\n문이 반쯤 열렸다. 찬 바람이 들어왔다. 내 손에는 매듭 줄과 쇠 두 근과 목간 열둘이 있었다. 십 년 동안 아버지가 나에게 남긴 것 전부였다.",
+        "visual_prompt": "dawn at fortress gate, crowd with farm tools approaching, governor on the wall, iron ingots held up",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "ancient",
+          "gate",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "문을 열고 목간을 읽어 준다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 9
+            },
+            "outcome_text": "나는 문을 열고 목간을 하나씩 읽었다. 이름을 읽을 때마다 앞사람이 멈췄다. 마지막 목간을 들었을 때 마당이 조용했다. “이 이름은 진석입니다. 성주님 아들입니다. 이 사람이 모래를 실었습니다. 그리고 지금 살아 있습니다.” 성문 위에서 성주가 주저앉았다.",
+            "flag": "opened-gate"
+          },
+          {
+            "id": "13B",
+            "label": "설한을 문밖으로 밀어 내고 문을 닫는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "설한이 비명을 질렀다. 문이 닫혔다. 그는 밖에 남았다. 안에서 사람들이 나를 봤다. 아무도 말하지 않았다. 성주가 계단을 내려와 내 어깨를 잡았다. “네 아비가 이랬다. 남을 먼저 내보내고 자기가 남았어.”",
+            "flag": "pushed-aide"
+          },
+          {
+            "id": "13C",
+            "label": "쇠 두 근을 문턱에 놓고 아버지 이름을 부른다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "쇠 두 근을 문턱에 놓았다. 철이 돌에 부딪쳐 소리가 났다. “이 성벽에 모자란 쇠는 여기 있습니다. 아버지가 묻어 둔 것입니다. 성벽은 이 쇠가 없어서 무너진 게 아닙니다. 흙이 모래였기 때문입니다.” 바깥이 조용해졌다. 누가 낫을 내려놓았다.",
+            "flag": "laid-iron",
             "requires": {
               "items_all": [
                 "an-count-rope"
@@ -387,212 +1022,103 @@
             }
           }
         ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "길목에서 도둑 셋이 등짐을 노리고 따라온다. 해가 지고 있다.",
-        "visual_prompt": "narrow mountain trail, three silhouettes behind, long shadows, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "trail",
-          "threat"
-        ],
-        "choices": [
+        "echoes": [
           {
-            "id": "8A",
-            "label": "맞서 싸운다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": 3
-            },
-            "outcome_text": "철 덩이 하나를 잃고 이마를 다쳤다. 대신 등을 보이지 않았다."
+            "flag": "spoke-weight",
+            "label": "마당에서 소리친 말",
+            "line": "내가 마당에서 소리쳤다. 무게가 다르다고. 그때 아무도 듣지 않았다.",
+            "choice": {
+              "id": "13E",
+              "label": "그때 한 말을 다시, 이번엔 문 앞에서 말한다",
+              "tags": [
+                "과감",
+                "의리"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "“무게가 다르다고 했습니다. 그때는 아무도 듣지 않았습니다.” 문밖의 사내들이 서로를 봤다. 앞사람이 낫을 내렸다. “그 말, 나도 들었소.” 누군가 말했다. 성문 위에서 성주가 손을 내렸다."
+            }
           },
           {
-            "id": "8B",
-            "label": "절반을 내주고 간다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -11,
-              "luck": 2,
-              "reputation": 0
-            },
-            "outcome_text": "도둑들은 만족했다. 남은 절반으로 다음 장을 열었다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "흉년이 들었다. 마을 창고가 비고, 곡식 값이 하늘을 본다.",
-        "visual_prompt": "dry field, empty grain sacks, thin livestock, grey sky, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "field",
-          "famine"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "곡식을 사재기한다",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 6,
-              "luck": -2,
-              "reputation": -8
-            },
-            "outcome_text": "창고를 채웠다. 마을 사람들이 창고 앞을 지나며 인사를 하지 않았다."
-          },
-          {
-            "id": "9B",
-            "label": "이웃과 나눈다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -9,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "한 끼를 나눴다. 그 겨울, 아무도 굶어 죽지 않았다."
-          },
-          {
-            "id": "9C",
-            "label": "곡식을 나누고 값을 추수 뒤로 미룬다",
-            "tags": [
-              "의리",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": -5,
-              "luck": 3,
-              "reputation": 5
-            },
-            "outcome_text": "이름을 적어 둔 집들이 이듬해 곡식을 먼저 들고 왔다.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
+            "flag": "saw-sand",
+            "label": "쇠에 박힌 모래",
+            "line": "부러진 쇠에 박혀 있던 검은 알갱이. 그건 성벽에서 온 모래였다.",
+            "choice": {
+              "id": "13D",
+              "label": "쇠의 단면을 문밖 사람들에게 보인다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "쇠를 부러뜨려 단면을 들었다. 검은 알갱이가 손바닥에 떨어졌다. “이게 성벽 흙이었습니다. 쇠가 부러진 게 아니라, 성벽이 쇠를 물고 서 있지 못했습니다.” 노인 하나가 무릎을 꿇었다. “내가 이 흙을 날랐소. 모래인 줄 알았소.”"
             }
           }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "새 촌주가 철 장수를 관에 붙여 세를 걷게 하겠다고 한다.",
-        "visual_prompt": "village gate, crowd of villagers, official banner, morning light, ancient Korean village, thatched huts, earthen walls, iron ingots, mountain ridge, muted ochre palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "ancient",
-          "gate",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "관에 붙는다",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 2,
-              "luck": -2,
-              "reputation": 2
-            },
-            "outcome_text": "세를 걷는 사람이 되었다. 길이 편해졌고, 시선이 달라졌다."
-          },
-          {
-            "id": "10B",
-            "label": "장사를 계속한다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -1,
-              "luck": 3,
-              "reputation": 1
-            },
-            "outcome_text": "등짐을 다시 졌다. 길은 여전히 길었다."
-          }
-        ],
-        "visual_group": "crowd"
+        ]
       }
     ],
     "secret_achievement": {
-      "id": "an-bronze-mirror",
-      "title": "거울에 남은 얼굴",
-      "hint": "값보다 사람을 먼저 고르고, 장부에 이름을 지우지 마세요.",
+      "id": "an-wall-name",
+      "title": "성벽에 남은 두 근",
+      "hint": "쇠의 무게를 믿고, 아버지의 매듭을 세어 보세요. 의리를 두 번 보이세요.",
       "condition": {
         "min_stats": {
-          "reputation": 32
+          "reputation": 60
         },
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
     },
     "hidden_ending": {
-      "title": "쇠보다 오래 남은 이름",
-      "description": "값을 낮추지 않아도 사람이 찾아왔고, 세를 면제받지 않아도 길이 열렸다. 마을 사람들이 당신 이름을 장부가 아니라 노래로 기억한다. 쇠는 녹슬어도 그 노래는 녹슬지 않는다.",
+      "title": "아버지가 남긴 두 근",
+      "description": "성벽 남쪽 세 번째 초석 아래, 기름 먹인 천에 싸여 두 근의 쇠가 묻혀 있었다. 십 년 동안 아무도 찾지 않았다. 훗날 성벽을 다시 쌓은 석수들은 그 자리에 작은 돌을 하나 더 놓았다. 이름 대신 무게를 새긴 돌이었다.",
       "condition": {
         "min_stats": {
-          "reputation": 39,
-          "luck": 43
+          "reputation": 62,
+          "luck": 58
         },
         "items_all": [
-          "an-bronze"
+          "an-count-rope"
         ],
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
     },
     "endings": {
       "legendary": {
-        "title": "철을 나눈 이름",
-        "description": "마을의 대장간과 장터가 모두 당신의 철을 기다린다. 값을 부르는 사람이 아니라 값을 지키는 사람으로 남았다.",
+        "title": "무게를 아는 사람",
+        "description": "성벽은 다시 올라갔다. 모래를 실은 자들은 이름을 잃었고, 쇠를 댄 자는 이름을 얻었다. 성문에는 작은 글씨가 새겨졌다. 이 성은 두 근의 무게로 서 있다.",
         "condition": {
           "min_stats": {
-            "reputation": 41,
-            "wealth": 30
+            "reputation": 60,
+            "wealth": 20
           }
         }
       },
       "normal": {
-        "title": "등짐 하나, 제 몫의 하루",
-        "description": "크게 벌지도 잃지도 않았다. 쇠는 무거웠고 밥은 맛있었다. 그것으로 충분한 열흘이었다.",
+        "title": "철 장수의 하루",
+        "description": "성을 다시 쌓는 데는 한 계절이 걸렸다. 나는 그 계절 동안 쇠를 만들고, 무게를 달고, 매듭을 세었다. 아버지 이름은 마을에서 조용히 돌아왔다.",
         "condition": {
           "min_stats": {
-            "reputation": 27
+            "reputation": 42
           }
         }
       },
       "bad": {
-        "title": "녹슨 쇠",
-        "description": "값을 쫓다 길을 잃었다. 남은 철은 녹슬었고, 물어볼 사람도 남지 않았다.",
+        "title": "가벼운 쇠",
+        "description": "토굴에서 겨울을 났다. 성벽은 다른 사람이 다시 쌓았다. 봄에 나와 보니 마을 절반이 빈집이었다. 그 집들 문에는 세금 공고가 붙어 있었다.",
         "condition": {}
       }
     }

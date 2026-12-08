@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-04",
     "date": "2026-12-04",
-    "generated_at": "2026-12-04T21:00:00+09:00",
-    "generator": "factory-v1",
-    "source": "archive-backfill",
+    "generated_at": "2026-12-08T07:30:00+09:00",
+    "generator": "manual-rewrite-v11",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "2086 궤도 데이터 배달원, 열 번의 칩",
-    "meta_description": "궤도 정거장을 오가는 2086년 데이터 배달원이 되어 보세요. 검열과 요금, 자동화 앞에서 열 번의 선택.",
+    "page_title": "2086년, 궤도 데이터 배달원",
+    "meta_description": "검문에서 결번 기록 하나가 걸렸다. 주인 없는 117번. 열두 장면, 내 번호가 117이었다.",
     "keywords": [
-      "2086 미래",
+      "2086 궤도",
       "데이터 배달원",
-      "궤도 정거장",
-      "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "결번 기록",
+      "기록 삭제",
+      "시대 빙의"
     ],
-    "og_title": "2086 궤도 데이터 배달원, 열 번의 칩",
-    "og_description": "궤도 정거장을 오가는 2086년 데이터 배달원이 되어 보세요. 검열과 요금, 자동화 앞에서 열 번의 선택.",
+    "og_title": "2086년, 궤도 데이터 배달원",
+    "og_description": "데이터는 무게가 없다. 대신 값이 무겁다. 그 값이 내 이름이었다.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-04"
   },
   "sns_promo_post": {
-    "text": "데이터는 무게가 없다, 대신 값이 무겁다. 2086 궤도 배달원의 열흘 #살아본적없는오늘 #10턴인생",
+    "text": "결번 기록 하나. 주인 없는 117번. 그리고 내 등록번호도 117이었다. #살아본적없는오늘 #궤도배달원 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
-      "#10턴인생"
+      "#궤도배달원",
+      "#스토리게임"
     ]
   },
   "game_data": {
     "era_title": "2086년, 궤도 데이터 배달원",
     "era_hook": "데이터는 무게가 없다. 대신 값이 무겁다.",
-    "era_intro": "2086년, 지구와 궤도 사이를 오가는 데이터 배달은 여전히 사람이 한다. 자동화가 못 하는 마지막 구간이 있기 때문이다. 당신은 그 구간을 오가는 배달원이다. 오늘의 짐은 데이터 칩 하나, 수신인은 궤도 정거장 셋 중 어딘가에 있다.",
-    "era_visual_style": "orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+    "era_intro": "2086년, 궤도 제3환을 도는 배달선에 탄다. 하루 스물세 건, 칩 하나에 사람 하나.\n\n이 궤도에서 사람은 기록으로 존재한다. 기록이 없으면 문이 열리지 않는다.\n\n오늘 검문에서 칩 하나가 결번으로 걸렸다. 주인이 없는 기록. 번호는 117.\n\n회사는 그 기록을 회수하라고 했다. 검문원은 잊으라고 했다. 그런데 117은 내 등록번호이기도 했다.",
+    "era_visual_style": "orbital station corridor in 2086, sealed data cases, cold blue strip lights, cargo drones, thin atmosphere haze, flat vector illustration, limited palette, steel blue and warning amber, subtle grain",
     "visual_era": "sci_future",
     "trending_keywords_used": [
       "데이터 검열",
@@ -47,337 +48,207 @@
       "luck": 48,
       "reputation": 40
     },
-    "game_over_reason": "칩은 회수되었고, 배달 기록에서 당신 이름이 지워졌다.",
+    "game_over_reason": "기록이 삭제되었다. 문이 열리지 않았다.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "출발 전 검수. 칩 하나와 산소통 하나, 그리고 오늘의 경로가 화면에 뜬다.",
-        "visual_prompt": "orbital dock, cargo crates, holographic route, cold light, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "scene": "밤 · 궤도 검문소",
+        "situation": "검문소 문이 닫히자 공기가 한 번 무거워졌다. 배달 가방을 올려놓으라고 했다. 칩 열둘이 스캔을 통과하고, 마지막 하나에서 경보가 울렸다.\n\n“결번이오.”\n\n“무슨 뜻입니까.”\n\n“주인이 없는 기록이오.” 검문원이 화면을 돌려 보여 줬다. 등록번호 칸에 117이 떠 있었다. 이름 칸은 비어 있었다. “이런 건 배달하면 안 되는 겁니다. 어디서 받았소.”\n\n“회수함에서요. 표준 절차입니다.”\n\n“절차에는 이름이 있어야 하오.” 그가 칩을 집어 들었다. “이건 삭제 요청된 기록이오. 배달이 아니라 회수 대상이지.”\n\n뒤에서 다음 배달원이 기다리고 있었다. 나는 그의 손에 든 칩을 봤다. 라벨에 작은 글씨가 있었다. 발신 번호. 117.",
+        "visual_prompt": "orbital checkpoint, scanner alarm, sealed data chip in an inspector hand",
         "visual_category": "era",
         "visual_tags": [
           "sci_future",
-          "dock",
-          "dawn"
+          "checkpoint",
+          "chip"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "가장 빠른 경로를 고른다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": 4,
-              "luck": -3,
-              "reputation": 1
-            },
-            "outcome_text": "예정보다 일찍 도착했다. 대신 검문을 두 번 통과했다.",
-            "flag": "fast-route"
-          },
-          {
-            "id": "1B",
-            "label": "기록이 남는 경로를 고른다",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 0,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "느려도 경로가 남았다. 나중에 그 기록이 당신을 살렸다.",
-            "flag": "recorded-route"
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "정거장 상인이 칩을 한 번만 복제하면 값을 두 배로 주겠다고 한다.",
-        "visual_prompt": "narrow station corridor, glowing chip in a case, two figures, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "corridor",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "복제를 허락한다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 7,
-              "luck": -6,
-              "reputation": -4
-            },
-            "outcome_text": "값은 두 배가 되었다. 수신인의 경고음이 다음 날 울렸다.",
-            "flag": "copied-chip"
-          },
-          {
-            "id": "2B",
-            "label": "거절한다",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -1,
-              "luck": 2,
-              "reputation": 3
-            },
-            "outcome_text": "상인은 어깨를 으쓱했다. 칩은 원본 그대로였다.",
-            "flag": "no-copy"
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 3,
-        "is_issue_event": true,
-        "situation": "궤도 검열대가 칩의 내용을 보자고 한다. 규정에는 없지만 총구가 있다.",
-        "visual_prompt": "checkpoint with scanners, uniformed figures, cold neon, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "checkpoint",
-          "tension"
-        ],
-        "choices": [
-          {
-            "id": "3A",
-            "label": "보여 준다",
+            "label": "칩을 넘기고 그 자리에서 나온다",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 2,
-              "luck": 0,
-              "reputation": -5
-            },
-            "outcome_text": "검열은 통과했다. 수신인은 받은 데이터가 줄었다고 말했다."
-          },
-          {
-            "id": "3B",
-            "label": "암호화 키를 숨긴다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -9,
-              "wealth": -2,
-              "luck": -4,
-              "reputation": 4
-            },
-            "outcome_text": "스캐너가 세 번 울렸다. 끝내 열리지 않았다."
-          },
-          {
-            "id": "3C",
-            "label": "검열대에 빈 칩을 내밀고 진짜는 산소통에 숨긴다",
-            "tags": [
-              "과감",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -6,
+              "health": -2,
               "wealth": 2,
               "luck": -3,
-              "reputation": 3
-            },
-            "outcome_text": "검열대는 빈 칩을 오래 들여다보다 돌려줬다. 총구가 내려갔다.",
-            "requires": {
-              "traits_any": [
-                "nameless-prodigy",
-                "golden-spoon"
-              ]
-            }
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "정거장 대기실, 다음 셔틀까지 세 시간. 산소가 조금 부족하다.",
-        "visual_prompt": "waiting lounge with oxygen gauge, long window, stars, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "lounge",
-          "rest"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "산소통을 새로 산다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -10,
-              "luck": 0,
-              "reputation": 0
-            },
-            "outcome_text": "숨이 편해졌다. 통장은 조금 가벼워졌다."
-          },
-          {
-            "id": "4B",
-            "label": "아껴 쓰고 버틴다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -10,
-              "wealth": -1,
-              "luck": 1,
-              "reputation": 0
-            },
-            "outcome_text": "머리가 어지러웠다. 셔틀은 제시간에 왔다."
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "폐기된 화물칸에서 쓸 만한 부품을 발견했다.",
-        "visual_prompt": "abandoned cargo bay, scattered components, dim light, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "cargo",
-          "find"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "팔아서 현금으로 만든다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 7,
-              "luck": -2,
               "reputation": -1
             },
-            "outcome_text": "부품은 좋은 값에 팔렸다. 대신 정비소에 이름이 남았다."
+            "outcome_text": "칩을 넘겼다. 검문원이 봉투에 넣고 봉인했다. 배달은 취소 처리되었다. 시스템에는 내가 배달을 거부한 것으로 남았다. 그 기록은 그날 저녁 평가에 반영되었다.",
+            "flag": "handed-chip"
           },
           {
-            "id": "5B",
-            "label": "정비소에 기증한다",
+            "id": "1B",
+            "label": "칩이 회수함에서 나왔다고 주장한다",
             "tags": [
-              "의리"
+              "정직"
             ],
             "stat_change": {
               "health": -4,
               "wealth": -2,
-              "luck": 2,
-              "reputation": 4
+              "luck": 4,
+              "reputation": 3
             },
-            "outcome_text": "정비사가 고개를 숙였다. 다음 정비는 무료였다."
-          }
-        ],
-        "visual_group": "windfall"
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "자동화 회사가 배달원을 줄이겠다고 한다. 당신 경로를 넘기면 보상을 준다.",
-        "visual_prompt": "corporate office with holographic charts, two chairs, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "office",
-          "deal"
-        ],
-        "choices": [
+            "outcome_text": "“회수함 기록을 확인하십시오. 제 손으로 넣은 게 아닙니다.” 검문원이 기록을 열었다. 회수함 로그에 그 칩이 없었다. 그는 나를 봤다. “로그에 없으면, 당신이 가져온 겁니다.”",
+            "flag": "claimed-bin"
+          },
           {
-            "id": "6A",
-            "label": "경로를 넘긴다",
+            "id": "1C",
+            "label": "검문원이 칩을 봉인하는 순간을 본다",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 5,
-              "luck": 0,
-              "reputation": -5
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "보상이 들어왔다. 다음 주에 동료 셋이 배달 목록에서 사라졌다."
-          },
-          {
-            "id": "6B",
-            "label": "거절하고 동료들과 이야기한다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "동료들이 모였다. 회사는 결정을 미뤘다."
-          },
-          {
-            "id": "6C",
-            "label": "경로를 넘기는 대신 기록을 그대로 복제해 남긴다",
-            "tags": [
-              "정직",
-              "과감"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -3,
-              "luck": 1,
-              "reputation": 4
-            },
-            "outcome_text": "회사는 경로를 가져갔고, 동료들은 기록을 가졌다. 둘 다 내 이름을 기억했다.",
+            "outcome_text": "검문원이 봉투에 칩을 넣고 봉인했다. 봉인 라벨에 번호를 적었다. 117. 그런데 봉투를 서랍에 넣지 않고 자기 코트 주머니에 넣었다. 규정에는 없는 동작이었다.",
+            "flag": "saw-pocket",
             "requires": {
-              "items_all": [
-                "sf-chip"
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
               ]
             }
           }
         ],
-        "visual_group": "deal",
-        "echoes": [
-          {
-            "flag": "no-copy",
-            "label": "복제하지 않은 칩",
-            "line": "정거장에서 복제를 거절했다는 말이 동료들 사이에 돌았다. 회의실 문이 묻지도 않고 열렸다.",
-            "choice": {
-              "id": "6D",
-              "label": "깨끗한 칩을 근거로 동료들을 대변한다",
-              "tags": [
-                "정직"
-              ],
-              "stat_change": {
-                "health": -3,
-                "wealth": -2,
-                "luck": 3,
-                "reputation": 7
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "배달 칩을 수신 구역별로 갈라라.",
+          "hint": "수신 구역 번호를 보세요. 주인이 없는 칩이 하나 있습니다.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "ring1",
+                "label": "제1환",
+                "icon": "1"
               },
-              "outcome_text": "한 번도 칩을 복제해 팔지 않았다. 그 사실 하나로 내 기록이 증거가 되었다."
+              {
+                "id": "ring3",
+                "label": "제3환",
+                "icon": "3"
+              },
+              {
+                "id": "void",
+                "label": "결번",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "의료 기록",
+                "note": "제1환",
+                "bin": "ring1"
+              },
+              {
+                "id": "c2",
+                "label": "근무 기록",
+                "note": "제3환",
+                "bin": "ring3"
+              },
+              {
+                "id": "c3",
+                "label": "라벨 없음",
+                "note": "번호 117",
+                "bin": "void"
+              }
+            ]
+          },
+          "win": {
+            "text": "칩 열둘이 갈렸다. 결번 칸에 놓인 칩의 라벨이 떨어졌다. 그 밑에 다른 번호가 새겨져 있었다. 117.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-chips"
+          },
+          "lose": {
+            "text": "칩 하나가 바닥에 떨어져 굴렀다. 검문소 바닥은 자기장으로 닦여 있었다. 칩이 배수구로 빨려 갔다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
             }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "새벽 · 배달선",
+        "situation": "배달선은 제3환을 도는 작은 선이었다. 좌석 넷, 화물칸 하나. 창밖으로 궤도가 천천히 돌았다.\n\n단말이 울렸다. 회사 보안팀이었다. 화면에 글자만 떴다. “배달원 한도윤. 오늘 배달 목록에서 제117번 항목을 제외한다. 해당 항목은 회수 대상이다. 회수하지 않으면 계약 위반.”\n\n117. 검문소에서 본 번호였다.\n\n“회수는 누가 합니까.”\n\n“검문소에서 처리합니다.”\n\n“그런데 칩은 검문원 주머니에 들어갔습니다.”\n\n답장이 오지 않았다. 화면이 삼 초 동안 멈췄다. 그 삼 초가 이상하게 길었다. 그리고 새 글자가 떴다. “해당 정보는 확인할 수 없습니다.”",
+        "visual_prompt": "delivery shuttle cabin, cargo bay, warning message on a screen, orbital window",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "shuttle",
+          "message"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "회수 지시를 따르고 목록에서 뺀다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "목록에서 117을 지웠다. 화면이 조용해졌다. 그날 배달은 순조로웠다. 평가 점수가 이 점 올랐다. 집에 와서 칩 라벨을 떠올렸다. 117. 두 번 다시 쓰지 않겠다고 생각했다.",
+            "flag": "obeyed"
+          },
+          {
+            "id": "2B",
+            "label": "검문원의 신원을 조회한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "검문원 신원을 조회했다. 이름은 나오지 않았다. 소속만 나왔다. 회수 관리부. 나는 회수 관리부라는 이름을 처음 들었다. 배달 회사에 그런 부서가 있는지 몰랐다.",
+            "flag": "checked-inspector"
+          },
+          {
+            "id": "2C",
+            "label": "회사에 117의 발신자를 묻는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "“117번 항목의 발신자가 누굽니까.” 답장이 빨랐다. “발신자 정보는 배달원에게 제공되지 않습니다.” “그런데 수신인도 없습니다.” 이번에는 답장이 없었다. 삼십 분 뒤 단말이 다시 울렸다. “상담원 연결은 근무 시간에 가능합니다.”",
+            "flag": "asked-sender"
           }
         ]
       },
       {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "정거장 광장에 사람이 몰렸다. 요금 인상 반대 시위다.",
-        "visual_prompt": "station plaza, crowd, banners, neon reflections, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "turn": 3,
+        "is_issue_event": true,
+        "scene": "아침 · 제3환 광장",
+        "situation": "제3환 광장에 사람이 모였다. 궤도 통행료가 다음 달부터 두 배가 된다는 공고였다. 광장 스크린에 숫자가 떠 있었다.\n\n“두 배면 저는 못 다녀요.” 옆에 서 있던 노인이 말했다. “병원이 제1환에 있어요.”\n\n“데이터는 무게가 없는데 요금은 왜 오릅니까.” 누가 소리쳤다.\n\n스크린이 답을 보여 주지 않았다. 대신 광고가 흘렀다. ‘궤도물류, 당신의 기록을 안전하게.’ 나는 그 문장을 읽다가 손이 멈췄다. 안전하게. 기록을 안전하게. 지운다는 말을 그렇게 쓴다.",
+        "visual_prompt": "ring three plaza with a crowd under a fare increase screen, orbital dome",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "sci_future",
           "plaza",
@@ -385,159 +256,554 @@
         ],
         "choices": [
           {
-            "id": "7A",
-            "label": "시위에 선다",
+            "id": "3A",
+            "label": "통행료 인상 반대 서명을 받는다",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -9,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 4
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
             },
-            "outcome_text": "목소리를 냈다. 다음 날 요금은 그대로였다."
+            "outcome_text": "광장에서 서명을 받았다. 백 명이 넘었다. 노인이 서명란에 손을 대지 못해 내가 대신 적어 주었다. 이름 석 자. 그가 몇 번이고 확인했다. “이거 지워지지 않지요.”",
+            "flag": "signed-petition"
           },
           {
-            "id": "7B",
-            "label": "짐을 지고 지나간다",
+            "id": "3B",
+            "label": "광장을 떠나 배달을 계속한다",
             "tags": [
-              "안전"
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 6,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "배달을 계속했다. 오늘 스물세 건. 수당이 붙었다. 저녁에 광장 스크린이 꺼져 있었다. 사람들도 없었다. 아무 일도 없었다는 듯이."
+          },
+          {
+            "id": "3C",
+            "label": "광장 스크린의 안내 문구를 자세히 읽는다",
+            "tags": [
+              "계산"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": -3
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "배달은 늦지 않았다. 광장의 소리는 뒤로 멀어졌다."
+            "outcome_text": "문구 밑에 작은 글씨가 있었다. ‘기록 보관 기간은 요금제에 따라 달라집니다.’ 요금제. 사람의 기록이 요금제에 따라 사라진다는 뜻이었다. 나는 그 문장을 단말에 적어 두었다.",
+            "flag": "read-fine",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
           }
-        ],
-        "visual_group": "crowd"
+        ]
       },
       {
-        "turn": 8,
+        "turn": 4,
         "is_issue_event": false,
-        "situation": "궤도 밖에서 미세 파편이 배달선을 스쳤다. 산소 경보가 울린다.",
-        "visual_prompt": "damaged delivery pod, flashing warning, debris field, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "scene": "낮 · 검문소",
+        "situation": "오후에 다시 검문소를 지나야 했다. 같은 검문원이 서 있었다. 이번에는 나를 알아봤다.\n\n“어제 그 칩.” 그가 낮게 말했다. “잊으시오.”\n\n“잊으라는 게 무슨.”\n\n“그 칩은 이미 처리되었소.” 그가 손을 내밀었다. “가방.”\n\n가방을 넘겼다. 그는 스캔을 두 번 돌렸다. 두 번째는 규정에 없는 절차였다. 화면에 아무것도 뜨지 않자 그는 고개를 끄덕이고 도장을 찍었다. 통과 도장. 도장을 찍는 손이 조금 떨렸다.\n\n“한 가지 물어봐도 됩니까.” 내가 말했다. “117은 누구였습니까.”\n\n그가 도장을 놓았다. “그런 질문은 하지 마시오. 저도 그렇게 배웠소.”",
+        "visual_prompt": "checkpoint counter, stamp press, two scans, inspector uneasy",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "sci_future",
-          "pod",
-          "danger"
+          "checkpoint",
+          "stamp"
         ],
         "choices": [
           {
-            "id": "8A",
-            "label": "수리하고 계속 간다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -2,
-              "luck": -3,
-              "reputation": 2
-            },
-            "outcome_text": "패치가 붙었다. 손은 떨렸고 칩은 무사했다."
-          },
-          {
-            "id": "8B",
-            "label": "정거장으로 회항한다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -10,
-              "luck": 1,
-              "reputation": -1
-            },
-            "outcome_text": "배달은 하루 늦었다. 수신인은 기다려 주었다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "수신인이 사라졌다. 칩을 넘길 곳이 없고, 회수 요청만 들어온다.",
-        "visual_prompt": "empty station locker, chip in hand, red notice, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "locker",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "회수 요청에 응한다",
+            "id": "4A",
+            "label": "도장이 찍힌 통과증을 받아 나온다",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": -4,
+              "health": -1,
               "wealth": 2,
-              "luck": 0,
-              "reputation": -4
+              "luck": 1,
+              "reputation": 1
             },
-            "outcome_text": "칩은 회수되었다. 기록에는 미배달로 남았다."
+            "outcome_text": "통과증을 받았다. 종이에 붉은 도장이 찍혀 있었다. 요즘은 종이를 쓰지 않는데 이 검문소만 종이를 썼다. 이유는 간단했다. 종이는 지워도 흔적이 남는다."
           },
           {
-            "id": "9B",
-            "label": "다른 수신인을 찾아 나선다",
+            "id": "4B",
+            "label": "검문원에게 처리 기록을 요구한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "“117의 처리 기록을 제게도 보여 주십시오. 제가 배달한 물건입니다.” 그는 나를 오래 봤다. 그리고 화면을 돌렸다. 처리 기록에는 한 줄만 있었다. ‘회수 완료. 처리자: 본인.’ 본인. 나였다.",
+            "flag": "saw-record"
+          },
+          {
+            "id": "4C",
+            "label": "검문원의 코트 주머니를 본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": -1
+            },
+            "outcome_text": "주머니가 비어 있었다. 어제 그 칩이 들어 있던 자리였다. 대신 봉인 라벨 한 장이 삐져나와 있었다. 117이 적힌 라벨. 그는 내 시선을 알아채고 손을 주머니에 넣었다.",
+            "flag": "saw-label",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "통과 도장을 정확한 자리에 찍어라.",
+          "hint": "통과증의 표시된 자리로 도장을 옮기고 꾹 누르세요.",
+          "data": {
+            "x": 0.6,
+            "y": 0.5,
+            "pressLabel": "도장 찍기"
+          },
+          "win": {
+            "text": "도장이 또렷하게 찍혔다. 통과증 아래쪽에 작은 숫자가 인쇄되어 있었다. 117. 이 도장에는 번호가 따라온다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "stamped"
+          },
+          "lose": {
+            "text": "도장이 번졌다. 검문원이 새 통과증을 꺼냈다. “다시 줄 테니 조용히 하시오.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "저녁 · 제1환 주거구",
+        "situation": "117의 수신 주소는 제1환 주거구 3동 1107호였다. 칩은 없었지만 주소는 기억하고 있었다.\n\n문 앞에 섰다. 초인종을 눌렀다. 안에서 발소리가 났다가 멈췄다. 다시 눌렀다. 문이 반쯤 열렸다. 노인이 서 있었다.\n\n“누구시오.”\n\n“배달입니다. 117번.”\n\n노인이 문을 닫으려 했다. 나는 발을 넣었다. “그 기록, 제가 배달하려고 했습니다.”\n\n그가 멈췄다. “누가 보냈소.”\n\n“모릅니다. 발신자 칸이 비어 있었습니다.”\n\n노인이 나를 오래 봤다. “그건 내 아들 기록이오. 삼 년 전에 궤도에서 사라졌소.”",
+        "visual_prompt": "apartment door in ring one housing block, old man at the door, evening",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "apartment",
+          "oldman"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "노인에게 기록을 배달하려 했던 일을 설명한다",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -2,
-              "luck": -3,
-              "reputation": 5
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
             },
-            "outcome_text": "이름 하나를 찾아냈다. 칩은 전달되었고, 기록은 지워졌다."
+            "outcome_text": "나는 검문소에서 있었던 일을 다 말했다. 노인이 벽에 손을 짚었다. “삼 년 동안 아무 연락이 없었소. 회사는 사고라고만 했소. 그런데 기록이 나왔다는 거요.” 그가 나를 봤다. “그 기록을 찾아 주시오.”",
+            "flag": "promised"
           },
           {
-            "id": "9C",
-            "label": "회수 요청을 거절하고 수신인의 마지막 좌표로 간다",
+            "id": "5B",
+            "label": "아들의 등록번호를 묻는다",
             "tags": [
-              "의리",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "“아드님 등록번호가 어떻게 됩니까.” 노인이 말했다. “백십칠이오.” 숫자를 들으면서 나는 이상한 기분이 들었다. 어디서 많이 본 수였다. 단말을 열어 내 등록번호를 확인하려다 멈췄다.",
+            "flag": "asked-number"
+          },
+          {
+            "id": "5C",
+            "label": "아무 말도 하지 않고 돌아선다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "돌아섰다. 노인이 문을 닫지 않고 나를 봤다. 복도 끝에서 돌아봤을 때도 그 자리에 서 있었다. 다음 날 그 집 문에는 회수 안내문이 붙어 있었다."
+          }
+        ],
+        "interactive": {
+          "type": "drop_slot",
+          "prompt": "배달 칩을 알맞은 수신함에 넣어라.",
+          "hint": "이름과 호수를 맞추세요. 주소가 없는 칩은 결번함으로 갑니다.",
+          "data": {
+            "variant": "slot",
+            "bins": [
+              {
+                "id": "h1107",
+                "label": "1107호",
+                "icon": "1"
+              },
+              {
+                "id": "h1109",
+                "label": "1109호",
+                "icon": "1"
+              },
+              {
+                "id": "void",
+                "label": "결번함",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "k1",
+                "label": "한도윤",
+                "note": "1107호",
+                "bin": "h1107"
+              },
+              {
+                "id": "k2",
+                "label": "박 서방",
+                "note": "1109호",
+                "bin": "h1109"
+              },
+              {
+                "id": "k3",
+                "label": "이름 없음",
+                "note": "117",
+                "bin": "void"
+              }
+            ]
+          },
+          "win": {
+            "text": "칩이 제자리에 들어갔다. 1107호 수신함이 한 번 울렸다. 안에서 발소리가 났다. 문이 열리지 않았다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "delivered-117",
+            "item": "sf-chip"
+          },
+          "lose": {
+            "text": "칩이 엉뚱한 수신함에 들어갔다. 그 집 주인이 칩을 꺼내 들고 나를 불렀다. “이거 누구 겁니까.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "scene": "밤 · 배달원 대기실",
+        "situation": "대기실 스크린에 공지가 떴다. 다음 달부터 제3환 배달은 자동 드론이 맡는다. 배달원 계약은 갱신하지 않는다.\n\n대기실에 열 명이 있었다. 아무도 말하지 않았다. 한 사람이 일어나 사물함을 열었다. 그걸 시작으로 다들 사물함을 열었다.\n\n내 사물함에는 아무것도 없었다. 원래 없다. 계약직은 사물함을 받지 못한다.\n\n“한도윤 씨.” 뒤에서 누가 불렀다. 회수 관리부 사람이었다. 검문소에서 본 그 사람은 아니었다. “잠깐 이야기 좀 하시죠.”\n\n“여기서 하십시오.”\n\n“그럼 여기서 하죠.” 그가 종이를 내밀었다. “서명만 하시면 다음 달 계약은 갱신됩니다. 조건은 하나입니다. 117에 대해 아무것도 모른다고 하시면 됩니다.”",
+        "visual_prompt": "crew waiting room, lockers, staff from recovery division with a form",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "locker",
+          "offer"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "서명하고 계약을 갱신한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 7,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "서명했다. 다음 달에도 배달을 계속할 수 있었다. 대기실을 나서는데 동료 하나가 나를 봤다. 아무 말도 하지 않았다. 그 눈이 오래 남았다."
+          },
+          {
+            "id": "6B",
+            "label": "서명하지 않고 117에 대해 물어본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "“117이 누굽니까.” 그가 종이를 접었다. “계약은 갱신되지 않습니다.” “알겠습니다. 그런데 117이 누굽니까.” 그는 잠깐 웃었다. “끝까지 물어보시네요. 그게 사라진 이유입니다.”",
+            "flag": "refused-form"
+          },
+          {
+            "id": "6C",
+            "label": "종이를 받아 들고 조건을 읽어 본다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "종이를 읽었다. 조건은 한 줄이었다. 그런데 아래에 작은 글씨가 있었다. ‘본 서명은 117 관련 기록의 열람 권한을 포기하는 것으로 간주한다.’ 열람 권한. 배달원에게 그런 권한이 있었다.",
+            "flag": "read-fine-print",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "새벽 · 수리실",
+        "situation": "수리실은 배달선 정비소 뒤에 있었다. 칩 판독기가 하나 있었다. 낡았지만 돌아갔다.\n\n내 sf-chip은 없었다. 대신 검문소에서 떨어진 라벨 한 장을 주머니에 넣어 두었다. 117이 적힌 라벨. 라벨을 판독기에 넣었다. 화면에 글자가 떴다.\n\n‘기록 등급: 삭제 요청. 신청자: 궤도물류 인사부. 사유: 계약 종료.’\n\n그 아래에 등록번호가 있었다. 117. 그리고 이름 칸.\n\n이름 칸은 지워져 있었다. 지운 자리에 다른 글씨가 남아 있었다. 판독기가 그것을 복원했다. 세 글자였다. 한도윤.",
+        "visual_prompt": "repair room at night, chip label in a reader, restored text on screen",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "repair",
+          "label"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "내 등록번호를 확인한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "단말로 내 등록번호를 열었다. 백십칠. 처음부터 그 번호였다. 삼 년 전 이 회사에 들어올 때 받은 번호. 나는 화면을 오래 봤다. 내 이름이 지워진 자리가 아직 화면에 남아 있었다.",
+            "flag": "knows-self"
+          },
+          {
+            "id": "7B",
+            "label": "판독기를 통째로 뜯어 데이터를 빼낸다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "판독기 뒷면을 열었다. 기억 장치가 작았다. 그것을 빼서 주머니에 넣었다. 수리실 문이 열렸다. 정비사가 서 있었다. “뭐 하는 겁니까.” “고칩니다.” 그가 문을 닫았다.",
+            "flag": "took-memory"
+          },
+          {
+            "id": "7C",
+            "label": "라벨을 원래대로 돌려놓고 나온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "라벨을 주머니에 다시 넣었다. 판독기 화면을 지웠다. 수리실을 나와 복도에 섰다. 복도 스크린에 내 배달 실적이 떠 있었다. 이번 달 스물세 건. 이름 옆에 번호가 있었다. 117."
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "지워진 이름을 복원하라.",
+          "hint": "판독기 손잡이를 돌려 지운 자리를 밀어내세요. 이름이 남아 있습니다.",
+          "data": {
+            "text": "한도윤",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "세 글자가 올라왔다. 한도윤. 내 이름이었다. 삭제 신청자: 궤도물류 인사부.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-name"
+          },
+          "lose": {
+            "text": "화면이 꺼졌다. 판독기가 과열로 멈췄다. 나는 라벨을 쥐고 어둠 속에 서 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "아침 · 제3환 통로",
+        "situation": "아침에 배달선에 오르려는데 탑승이 거부되었다. 단말에 ‘자격 심사 중’이 떠 있었다.\n\n“언제 끝납니까.”\n\n“심사 결과가 나오면 알려 드립니다.”\n\n통로 끝에 회수 관리부 사람이 서 있었다. 그가 다가왔다. “한도윤 씨. 배달선은 오늘 못 타십니다.” “이유가 뭡니까.” “기록상 이유입니다.” 그가 단말을 보여 줬다. 내 상태가 ‘삭제 요청 접수’로 되어 있었다.\n\n“제가 삭제를 요청한 적이 없습니다.”\n\n“신청자는 회사입니다.” 그는 아주 조용히 말했다. “계약이 끝나면 기록도 끝납니다. 삼 년 전에 그렇게 계약하셨습니다.”",
+        "visual_prompt": "boarding gate, access denied screen, recovery staff blocking the corridor",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "gate",
+          "denied"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "계약서를 찾아 조항을 확인한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "계약서 사본은 단말에 있었다. 스물세 쪽. 마지막 쪽에 그 조항이 있었다. ‘계약 종료 시 근무 기록은 회사가 보유하며, 배달원 개인 기록은 삭제될 수 있다.’ 나는 그 문장을 세 번 읽었다.",
+            "flag": "read-contract"
+          },
+          {
+            "id": "8B",
+            "label": "통로를 밀고 지나간다",
+            "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -7,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 6
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 1
             },
-            "outcome_text": "빈 방에서 칩을 받은 사람은 없었다. 대신 아이가 문을 열었다.",
-            "requires": {
-              "min_stats": {
-                "wealth": 55
-              }
-            }
-          }
-        ],
-        "visual_group": "crisis",
-        "echoes": [
+            "outcome_text": "어깨로 밀었다. 그가 붙잡았다. 통로 경보가 울렸다. 문이 자동으로 닫혔다. 나는 문 앞에 서서 유리 너머로 배달선이 떠나는 것을 봤다. 내 자리에는 드론이 실려 있었다."
+          },
           {
-            "flag": "recorded-route",
-            "label": "기록이 남는 경로",
-            "line": "첫날 고른 기록 경로가, 이 수신인이 존재했다는 유일한 증거로 남아 있다.",
-            "choice": {
-              "id": "9D",
-              "label": "경로 기록을 증거로 제출한다",
-              "tags": [
-                "정직"
-              ],
-              "stat_change": {
-                "health": -2,
-                "wealth": 0,
-                "luck": 5,
-                "reputation": 6
-              },
-              "outcome_text": "기록에는 검문과 시각이 모두 남아 있었다. 회수 요청이 철회되고, 수신인에게 다시 이름이 생겼다."
+            "id": "8C",
+            "label": "그에게 내 기록을 누가 보는지 묻는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "“제 기록을 누가 봅니까. 삭제가 끝나면.” 그가 잠깐 멈췄다. “인사부입니다.” “인사부가 왜 제 근무 기록을 봅니까.” “기록이 아니라…” 그가 말을 삼켰다. “그냥 돌아가십시오.”",
+            "flag": "asked-viewer"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "낮 · 광장",
+        "situation": "광장 스크린에 새 공고가 떴다. 궤도 요금 인상에 대한 보상으로 ‘기록 보관 서비스’를 시작한다고 했다. 요금을 더 내면 내 기록을 더 오래 보관해 준다.\n\n“기록을 왜 돈 주고 보관합니까.” 노인이 소리쳤다. 광장 사람들이 고개를 돌렸다.\n\n스크린이 답했다. ‘귀하의 기록은 귀하의 자산입니다.’\n\n나는 그 문장을 읽고 웃었다. 자산. 그러면 자산을 삭제하는 것은 무엇인가. 회수. 나는 그 단어들을 나란히 놓고 봤다. 요금을 못 내면 기록이 사라진다. 기록이 사라지면 사람도 사라진다. 이 궤도에서 사람은 기록으로 존재했다.",
+        "visual_prompt": "plaza screen announcing record storage fee, crowd below, dome light",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "plaza",
+          "screen"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "광장에서 기록 보관료를 못 내는 사람들을 모은다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "광장 기둥에 종이를 붙였다. 이름과 번호를 적게 했다. 스물 명이 적었다. 그중 하나가 나였다. 117. 노인이 내 번호를 보고 말했다. “아들 번호랑 같소.”",
+            "flag": "gathered"
+          },
+          {
+            "id": "9B",
+            "label": "보관료를 내고 내 기록을 산다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -8,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "보관료를 냈다. 한 달 치가 배달 수당 닷새 치였다. 결제가 끝나자 단말에 ‘보관 보장’ 표시가 떴다. 그 표시를 보면서도 마음이 놓이지 않았다. 사는 것은 시간이지 기록이 아니었다.",
+            "flag": "paid-storage"
+          },
+          {
+            "id": "9C",
+            "label": "스크린 뒤편의 서버실 위치를 찾는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "광장 스크린 뒤에 문이 하나 있었다. 직원 출입문이었다. 문 옆 안내판에 ‘기록 보관 서버 — 제3환’이라 적혀 있었다. 번호 자물쇠가 달려 있었다. 네 자리.",
+            "flag": "found-server",
+            "requires": {
+              "traits_any": [
+                "street-smart",
+                "sharp-eye"
+              ]
             }
           }
         ]
@@ -545,74 +811,286 @@
       {
         "turn": 10,
         "is_issue_event": false,
-        "situation": "지구로 돌아가는 마지막 셔틀. 정거장 사람들이 배웅한다.",
-        "visual_prompt": "boarding gate, small crowd, shuttle window with earth below, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "scene": "밤 · 기록 보관 서버실",
+        "situation": "광장 문은 잠겨 있었다. 자물쇠는 네 자리. 번호를 몰랐지만 하나는 알고 있었다. 117. 네 자리로 맞추려면 앞에 0을 붙이면 된다.\n\n문이 열렸다. 서버가 차가운 소리를 냈다. 기록이 사는 곳은 늘 추웠다.\n\n단말을 열었다. 117번 기록이 있었다. 재생하면 삼 년 전 영상이 나왔다. 배달선 안. 남자가 앉아 있었다. 카메라에 얼굴이 잡혔다. 나였다.\n\n영상 속 내가 말했다. “기록을 남기겠습니다. 이 회사는 계약이 끝나면 사람을 지웁니다. 제 이름은 한도윤, 등록번호 117입니다.”\n\n그리고 영상이 끊겼다.",
+        "visual_prompt": "cold server room, record playback of the narrator three years ago",
         "visual_category": "event",
+        "visual_group": "windfall",
         "visual_tags": [
           "sci_future",
-          "gate",
-          "dawn"
+          "server",
+          "record"
         ],
         "choices": [
           {
             "id": "10A",
-            "label": "다음 배달을 약속한다",
+            "label": "기록을 복사한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "복사를 시작했다. 진행률이 십 퍼센트에서 멈췄다. 다시 시작했다. 사십 퍼센트. 서버실 온도가 올라갔다. 누가 밖에서 냉각을 껐다.",
+            "flag": "copied-record"
+          },
+          {
+            "id": "10B",
+            "label": "노인을 불러 함께 본다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "노인을 데려왔다. 영상을 함께 봤다. 노인이 화면을 만졌다. “이 사람은 내 아들이 아니오.” 그가 말했다. “이 사람은 삼 년 전에 우리 아들 기록을 배달하던 사람이오.” 나는 그 말을 이해하는 데 오래 걸렸다.",
+            "flag": "watched-with-oldman"
+          },
+          {
+            "id": "10C",
+            "label": "기록을 삭제한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "삭제 명령을 넣었다. 진행률이 올라갔다. 구십오 퍼센트에서 멈췄다. 오 퍼센트가 남았다. 나는 남은 오 퍼센트를 볼 수 없었다. 서버가 스스로 잠겼다.",
+            "flag": "deleted-self",
+            "requires": {
+              "items_all": [
+                "sf-chip"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "서버실 문의 번호 자물쇠를 열어라.",
+          "hint": "번호는 내 등록번호입니다. 네 자리로 맞추세요.",
+          "data": {
+            "cue": "117. 앞에 0을 붙이면 네 자리가 된다."
+          },
+          "win": {
+            "text": "자물쇠가 풀렸다. 서버실 문이 열렸다. 차가운 공기가 쏟아졌다. 기록은 늘 추운 곳에 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-server",
+            "item": "sf-chip"
+          },
+          "lose": {
+            "text": "자물쇠가 걸렸다. 세 번 틀리자 경보가 울렸다. 복도 불이 켜졌다.",
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "새벽 · 서버실",
+        "situation": "영상의 마지막 장면을 다시 돌렸다. 남자는 카메라를 끄기 전에 한 가지만 더 말했다. “이 기록을 누가 보게 되면, 제 번호를 확인해 주십시오.”\n\n번호를 확인했다. 117.\n\n내 등록번호도 117이다. 삼 년 전 입사할 때 받았다. 그런데 영상 속 남자는 삼 년 전에 이미 117이었다. 같은 번호를 두 사람이 쓸 수는 없다.\n\n한 사람이 사라지면 번호가 비고, 그 번호는 다음 사람에게 간다.\n\n나는 그제야 이해했다. 내 번호는 나에게 온 것이 아니었다. 누군가의 번호가 나에게 온 것이었다. 그리고 그 누군가는, 지금 화면 속에서 나를 보고 있었다.",
+        "visual_prompt": "server room, two record files with the same number on screen",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "server",
+          "twist"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "영상 속 남자의 마지막 발언을 찾아 재생한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "기록을 이십 분 더 돌렸다. 영상 끝에 소리만 남은 구간이 있었다. 남자가 말했다. “나를 지운 사람은 회사가 아니라, 나를 대신할 사람을 뽑은 사람입니다.”",
+            "flag": "heard-last"
+          },
+          {
+            "id": "11B",
+            "label": "인사부 기록을 열어 내 채용 담당자를 찾는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "인사부 기록은 열리지 않았다. 대신 채용 공고가 남아 있었다. 삼 년 전. 자격: 궤도 배달 경력. 특기: 기록 관리. 나는 그 공고를 읽고 손이 떨렸다. 나는 이 일을 하려고 이 회사에 온 게 아니었다.",
+            "flag": "found-hiring"
+          },
+          {
+            "id": "11C",
+            "label": "노인에게 이 사실을 알린다",
             "tags": [
               "의리"
             ],
             "stat_change": {
               "health": -4,
               "wealth": -1,
-              "luck": 2,
-              "reputation": 3
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "사람들이 손을 흔들었다. 약속은 기록에 남았다."
-          },
+            "outcome_text": "노인에게 전화했다. “아드님 기록을 찾았습니다. 그런데 그 기록은 아드님 것이 아닙니다.” 노인이 오래 말이 없었다. “그럼 우리 아들은 어디 있소.” 나는 대답하지 못했다. 대신 서버실 창밖을 봤다. 궤도가 돌고 있었다.",
+            "flag": "told-oldman"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "아침 · 궤도",
+        "situation": "아침이 왔다. 궤도에는 아침이 없다. 조명이 시간을 정한다. 조명이 밝아지자 서버실도 밝아졌다.\n\n단말에 회수 관리부 메시지가 와 있었다. “한도윤 씨. 기록을 찾으셨군요. 이제 선택하십시오. 기록을 넘기면 계약이 갱신됩니다. 넘기지 않으면 기록이 삭제됩니다. 둘 다 기록입니다.”\n\n나는 화면을 오래 봤다. 삭제되면 나는 없다. 넘기면 나는 있지만 아무것도 모른다.\n\n창밖으로 궤도가 돌았다. 그 궤도에 사는 사람은 전부 기록으로 존재한다. 기록이 없는 사람은 이 궤도에서 걸을 수 없다. 문이 열리지 않는다.",
+        "visual_prompt": "server room at artificial morning, final message on screen, orbit outside",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "server",
+          "choice"
+        ],
+        "choices": [
           {
-            "id": "10B",
-            "label": "조용히 자리에 앉는다",
+            "id": "12A",
+            "label": "기록을 광장에 공개한다",
             "tags": [
-              "안전"
+              "의리"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 1,
-              "luck": 0,
-              "reputation": 0
+              "health": -6,
+              "wealth": -4,
+              "luck": 7,
+              "reputation": 9
             },
-            "outcome_text": "창밖으로 지구가 커졌다. 몸은 편했고 마음은 조용했다."
+            "outcome_text": "광장 스크린에 연결했다. 기록이 떴다. 삼 년 전 영상, 같은 번호 두 개, 채용 공고. 광장 사람들이 모였다. 스크린 앞에서 아무도 말하지 않았다. 노인이 앞으로 나와 화면을 가리켰다. “이 사람은 내 아들이 아니오. 하지만 내 아들을 찾아준 사람이오.”",
+            "flag": "published"
+          },
+          {
+            "id": "12B",
+            "label": "기록을 넘기고 계약을 갱신한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 10,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "넘겼다. 계약이 갱신되었다. 다음 달 배달 목록이 왔다. 목록 맨 아래에 117이 있었다. 회수 대상. 나는 그 줄을 오래 봤다. 그리고 목록을 열어 두었다."
+          },
+          {
+            "id": "12C",
+            "label": "기록을 남겨 두고 배달선을 타고 궤도를 떠난다",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -6,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "기록을 서버에 남겨 두었다. 삭제 명령을 취소하고, 사본을 세 군데에 나눠 두었다. 그리고 배달선에 올랐다. 이번엔 배달이 아니라 도망이었다. 궤도 밖으로 나가는 문은 하나뿐이고, 그 문에는 요금이 붙는다.",
+            "flag": "left-orbit"
           }
         ],
-        "visual_group": "crowd"
+        "echoes": [
+          {
+            "flag": "saw-record",
+            "label": "처리자: 본인",
+            "line": "처리 기록에 적혀 있었다. 회수 완료. 처리자: 본인.",
+            "choice": {
+              "id": "12D",
+              "label": "그 기록을 화면에 띄운다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "“117의 처리자는 본인으로 되어 있습니다. 그런데 저는 그 기록을 처리한 적이 없습니다. 제 번호가 117이기 때문에 그렇게 적힌 겁니다.” 화면에 두 개의 117이 나란히 떴다. 같은 번호, 두 사람."
+            }
+          },
+          {
+            "flag": "asked-number",
+            "label": "노인이 말한 번호",
+            "line": "노인이 아들 번호를 말했다. 백십칠. 내 번호와 같았다.",
+            "choice": {
+              "id": "12E",
+              "label": "노인 앞에서 내 번호를 보여 준다",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 6,
+                "reputation": 5
+              },
+              "outcome_text": "단말을 노인에게 보여 줬다. 내 등록번호 117. 노인이 화면과 나를 번갈아 봤다. “그러면 우리 아들 번호는 어디로 간 거요.” “비었습니다. 비면 다음 사람에게 갑니다. 그게 저였습니다.”"
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
       "id": "sf-chip-name",
       "title": "지워지지 않은 기록",
-      "hint": "빠른 길보다 기록이 남는 길을 골라 보세요.",
+      "hint": "빠른 길보다 기록이 남는 길을 고르세요. 번호를 끝까지 확인하세요.",
       "condition": {
         "min_stats": {
-          "reputation": 37
+          "reputation": 54
         },
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
     },
     "hidden_ending": {
       "title": "무게 없는 이름",
-      "description": "데이터는 지워졌지만, 그 데이터를 받은 사람들의 기억은 지워지지 않았다. 궤도 어딘가에 당신 이름이 파일이 아니라 사람으로 남았다.",
+      "description": "기록은 남았고, 번호는 회수되었다. 궤도 사무국은 등록번호를 사람 이름과 함께 보관하도록 규칙을 바꾸었다. 그 뒤로 제3환 배달원 번호는 다시 쓰이지 않는다. 117은 비어 있다. 비어 있는 번호가 한 사람을 가리킨다.",
       "condition": {
         "min_stats": {
-          "reputation": 42,
-          "luck": 42
+          "reputation": 56,
+          "luck": 52
         },
         "items_all": [
           "sf-chip"
         ],
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
@@ -620,26 +1098,26 @@
     "endings": {
       "legendary": {
         "title": "궤도의 마지막 배달",
-        "description": "검열망도 당신 경로는 읽지 못했다. 데이터는 제시간에 도착했고, 이름은 기록 밖에 남았다.",
+        "description": "기록이 공개된 날, 제3환 광장 스크린이 세 시간 동안 꺼지지 않았다. 회수 관리부는 폐지되었고, 등록번호는 재사용되지 않게 되었다. 마지막 배달은 117번 칸으로 갔다. 수신인은 비어 있었다.",
         "condition": {
           "min_stats": {
-            "reputation": 44,
-            "wealth": 26
+            "reputation": 54,
+            "wealth": 28
           }
         }
       },
       "normal": {
         "title": "한 번의 무사고",
-        "description": "칩은 도착했고 몸은 돌아왔다. 궤도는 오늘도 조용히 돌았다.",
+        "description": "계약은 갱신되었다. 배달은 계속된다. 다만 요즘은 배달 목록을 열 때마다 맨 아래까지 읽는다. 117이 있는지 확인하려고. 아직 없다.",
         "condition": {
           "min_stats": {
-            "reputation": 32
+            "reputation": 40
           }
         }
       },
       "bad": {
         "title": "회수된 칩",
-        "description": "칩은 회수되고 경로는 삭제되었다. 남은 것은 빈 산소통 하나였다.",
+        "description": "기록이 삭제되고 번호가 반납되었다. 배달선은 드론이 대신 탄다. 제3환 광장에는 새 광고가 걸렸다. 당신의 기록을 안전하게.",
         "condition": {}
       }
     }

@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-11-28",
     "date": "2026-11-28",
-    "generated_at": "2026-12-07T11:02:09+09:00",
+    "generated_at": "2026-12-08T07:36:37+09:00",
     "generator": "manual-translation",
-    "source": "archive-backfill",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "Goryeo Kaesong, ten prices in the market row",
-    "meta_description": "Become a merchant haggling in the Kaesong market of Goryeo. Ten choices before a Song ship, a doubled tax and a price ring.",
+    "page_title": "Goryeo Gaegyeong: The Price of Grain",
+    "meta_description": "My storehouse was empty and grain tripled overnight. The hidden grain was bought in my dead father's name. Thirteen scenes in the market.",
     "keywords": [
-      "Goryeo Kaesong",
-      "market merchant",
-      "Song trade",
-      "historical story",
-      "life simulation"
+      "Goryeo Gaegyeong",
+      "grain merchant",
+      "price spike",
+      "hidden grain",
+      "era possession"
     ],
-    "og_title": "Goryeo Kaesong, the merchant of the market row",
-    "og_description": "Song ships, doubled taxes, fixed prices. Ten days in one stall.",
+    "og_title": "Goryeo Gaegyeong: The Price of Grain",
+    "og_description": "Grain vanished and the price tripled. The name erased from the ledger was my father's.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-11-28"
   },
   "sns_promo_post": {
-    "text": "In Kaesong the price changes three times a day. Ten days of a Goryeo merchant. #AnUnlivedToday #10turnlife",
+    "text": "My storehouse was empty but grain was stacked in my name. My dead father is still writing in the ledger. #AnUnlivedToday #MarketPrice #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#10turnlife"
+      "#MarketPrice",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "Goryeo Kaesong, the price in the market row",
-    "era_hook": "When the Song ship comes in, the man who knows the price first wins.",
-    "era_intro": "In Kaesong the price of a thing changes three times a day. When a ship arrives from Song, silver and silk spill onto the quay, and whoever moves first, reading the sails, takes the price. You are a merchant who has earned one stall in the market row. This morning a horn sounded at the harbour. The ship is in, and everyone is looking at your face.",
-    "era_visual_style": "Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+    "era_title": "Goryeo Gaegyeong: The Price of Grain",
+    "era_hook": "My storehouse was empty and grain piled up in my name. The price tripled.",
+    "era_intro": "In Gaegyeong the price of grain tripled in a single day. All over the market you could hear people start to count on their fingers and then give up.\n\nThat dawn my storehouse was empty. A thousand sacks gone, and three sacks of someone else's grain left behind with my name on the tags.\n\nThe guild master, Choi Man, pointed at me in front of the crowd. He said my father had done the same thing fifteen years ago. Hearing that, I doubted my father's grave for the first time.\n\nMy father is recorded as dead. But a tag that appeared yesterday carried his name.",
+    "era_visual_style": "goryeo marketplace at dawn, wooden grain stalls, straw sacks and tally slips, roof tiles wet with rain, flat vector illustration, limited palette, muted celadon and clay, subtle grain",
     "visual_era": "goryeo",
     "trending_keywords_used": [
       "값 폭등",
@@ -42,167 +43,561 @@
       "상단 담합"
     ],
     "starting_stats": {
-      "health": 50,
+      "health": 48,
       "wealth": 42,
       "luck": 50,
       "reputation": 40
     },
-    "game_over_reason": "The ledger was left behind, but there was no one left to ask the price.",
+    "game_over_reason": "My stall was torn down. The price stayed triple all winter.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "A horn sounds at the harbour. A Song ship has come in, and the market traders run for it all at once.",
-        "visual_prompt": "harbor with wooden pier, merchant ships, crates, morning fog, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "scene": "Dawn · Empty storehouse",
+        "situation": "I opened the storehouse and saw the floor. A thousand sacks had been stacked there until yesterday. Now there was only a rat's trail.\n\nThree sacks sat in the corner. Not mine. The tag on them carried my name. The brushwork was very fine. Not a merchant's hand.\n\n“What is this.”\n\nThe voice came from behind me. Guild master Choi Man stood with four men. “Grain in your name came out of your storehouse. And all the guild's grain has vanished. This morning the price tripled.”\n\nHe smiled. “A remarkable coincidence.”\n\nI looked at his hands. Flour was dusted across the back of one. The kind of flour that only comes from handling sacks before dawn.",
+        "visual_prompt": "empty grain warehouse at dawn, three stranger sacks with name slips, men at the door, lantern",
         "visual_category": "era",
         "visual_tags": [
           "goryeo",
-          "harbor",
+          "warehouse",
           "dawn"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "Run first and name your price",
+            "label": "Sort the tags and find the ones that are not mine",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "Two of the three were not in my name. Fine brushwork, numbers in Chinese characters. I put them inside my coat. Choi Man watched my hand. “What are you hiding.” “My own goods.”"
+          },
+          {
+            "id": "1B",
+            "label": "Point at the flour on Choi Man's hand",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": 4,
-              "luck": -2,
-              "reputation": 0
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
             },
-            "outcome_text": "You caught the first crate at half price. The eyes of the traders behind you were sharp."
+            "outcome_text": "“There is flour on your hand, master.” People looked. He put the hand behind his back. “I ate rice cake this morning.” He said it too quickly. Then he turned to his men. “Hold this one.”",
+            "flag": "saw-flour"
           },
           {
-            "id": "1B",
-            "label": "Settle the price with the other traders",
+            "id": "1C",
+            "label": "Follow the cart tracks on the floor",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "The tracks led to the back door. A dragged sack. A few grains lay on the sill. The tracks went not to the market but toward the government office. I memorised the direction.",
+            "flag": "saw-cart",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the tags by the storehouse they name.",
+          "hint": "Read the storehouse on each tag. One of them does not belong to my storehouse.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "mine",
+                "label": "My store",
+                "icon": "內"
+              },
+              {
+                "id": "west",
+                "label": "West store",
+                "icon": "西"
+              },
+              {
+                "id": "none",
+                "label": "No store",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "s1",
+                "label": "Rice, ten sacks",
+                "note": "my name",
+                "bin": "mine"
+              },
+              {
+                "id": "s2",
+                "label": "Beans, five sacks",
+                "note": "west store",
+                "bin": "west"
+              },
+              {
+                "id": "s3",
+                "label": "Barley, three sacks",
+                "note": "no storehouse",
+                "bin": "none"
+              }
+            ]
+          },
+          "win": {
+            "text": "Sorted three ways. The west store tag belongs to a storehouse that does not exist in this market. Only one man could have made that tag.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "flag": "sorted-slips"
+          },
+          "lose": {
+            "text": "The tags mixed. Wind took one into the yard and Choi Man's boot came down on it.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning · The market",
+        "situation": "A line formed in front of the market for grain at triple price. Rice that cost one nyang a sack cost three. A price no child or old person could pay.\n\nChoi Man stood before the crowd. “The price is set when the boat comes in. The boat from Song has not arrived. Be patient.”\n\nSomething about that caught in me. If the boat came, the price would fall. Yet people heard it and bought more. As if they knew the boat would not come.\n\nBehind me someone muttered. “They say that man hid the grain.” The voice was very small. Small voices travel the whole market.",
+        "visual_prompt": "grain market crowd at dawn, high prices on wooden boards, worried faces, straw sacks",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "goryeo",
+          "market",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Throw my storehouse open so they can see it is empty",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I opened the doors and people looked in. A bare floor. “My grain is gone too. I was robbed as well.” A woman stopped crying. Choi Man watched from a distance, rubbing his hands together.",
+            "flag": "opened-store"
+          },
+          {
+            "id": "2B",
+            "label": "Sell my remaining sacks at half price",
             "tags": [
               "의리"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -1,
-              "luck": 0,
-              "reputation": 3
+              "wealth": -6,
+              "luck": 5,
+              "reputation": 8
             },
-            "outcome_text": "The price was a little lower, but nobody was stabbed in the back."
+            "outcome_text": "I opened the sacks and sold at half price in front of the market. People crowded in and it was gone in moments. Choi Man came close and spoke at my ear. “Do this and you are in on the price too.” “No. I sold in the open.”",
+            "flag": "sold-cheap"
+          },
+          {
+            "id": "2C",
+            "label": "Ask Choi Man the name of the boat",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "“What is the boat called.” He paused. “A Song trader.” “Yesterday you said a Nangnang boat.” The market went quiet. He shrugged with a smile. “There is more than one boat.” He walked off. His steps were fast.",
+            "flag": "asked-ship"
           }
         ]
       },
       {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "A silk wholesaler offers a discount if you take the whole lot before tonight.",
-        "visual_prompt": "warehouse interior, stacked silk bolts, lantern light, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "silk",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "Buy the whole lot",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": 6,
-              "luck": -6,
-              "reputation": 1
-            },
-            "outcome_text": "The warehouse filled. If the price rose you would do well; if it fell you would lose badly."
-          },
-          {
-            "id": "2B",
-            "label": "Buy half and pass the rest on",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 0,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "You split the risk in two. The other trader was grateful."
-          },
-          {
-            "id": "2C",
-            "label": "Work out the day the price will rise, buy half, and leave a written pledge",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 8,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "One sheet of pledge kept the price for you. The silk sold slowly and dear.",
-            "requires": {
-              "traits_any": [
-                "merchant-nose",
-                "thrifty"
-              ]
-            }
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
         "turn": 3,
-        "is_issue_event": true,
-        "situation": "The office has doubled this month's tax. No reason is written anywhere.",
-        "visual_prompt": "government office gate, official notices, crowd of merchants, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "is_issue_event": false,
+        "scene": "Noon · The dock",
+        "situation": "Only two boats lay at the Gaegyeong dock. One had rotten oars. The other had not finished unloading. No Song trader among them.\n\nThe dock master puffed on his pipe. “One came in five days ago. Did not unload. Sitting there, waiting for the price.”\n\n“Who told them to.”\n\n“How would I know.” He laughed. “But the owner is not a market man. And the storehouse for that grain is not in the market either. It is the west store.”\n\nThe west store. The name from the tags. At the end of the dock I looked at the boat. A small boat was tied alongside. Men were moving between them.",
+        "visual_prompt": "river dock at noon, moored grain ship with sails furled, small boat alongside, dock master",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "goryeo",
-          "office",
-          "notice"
+          "dock",
+          "ship"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "Pay it as it stands",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -12,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "Your purse grew thin. But your name was not struck off the list."
-          },
-          {
-            "id": "3B",
-            "label": "Protest with the other traders",
+            "label": "Row out to the boat at night",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -9,
-              "luck": 2,
-              "reputation": 4
+              "health": -7,
+              "wealth": 2,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "The clerk shut the door. But the market people put you at the front."
+            "outcome_text": "The water came to my knees. I held the rope and pulled myself along the hull. A thousand sacks of grain. A tag on every sack, and one tag carried my name. The same brushwork as the west store tags.",
+            "flag": "boarded-ship"
+          },
+          {
+            "id": "3B",
+            "label": "Ask the dock master what the boat would cost",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "“What is a boat worth.” He laughed. “Why.” “I want to buy it.” He set the pipe down. “That boat has an owner. And the owner is the highest man inside the walls.” He pointed a finger at the government office.",
+            "flag": "heard-owner"
+          },
+          {
+            "id": "3C",
+            "label": "Cut the boat's mooring line",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": -2
+            },
+            "outcome_text": "I cut the line. The boat drifted out slowly. I lay flat at the end of the dock and held my breath. Shouts rose from the deck. Men jumped into the water to catch it. One of them saw me. I remembered his face. Choi Man's runner.",
+            "flag": "cut-anchor"
           }
-        ],
-        "visual_group": "crisis"
+        ]
       },
       {
         "turn": 4,
-        "is_issue_event": false,
-        "situation": "At night, under the lamp, you balance the ledger. One line does not add up.",
-        "visual_prompt": "night interior, ledger and abacus, oil lamp, wooden shelves, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "is_issue_event": true,
+        "scene": "Evening · Before the office",
+        "situation": "A new notice hung at the government office. All grain trade would be taxed at a tenth of the price. The trouble was the sentence after it: the guild would collect the tax on the office's behalf.\n\n“If the guild collects it, the guild sets it,” someone said.\n\n“So only the market men get rich.”\n\nPeople looked at me. I was a market man too. My father had held that place. When he died the place came to me, and the grain went to other people.\n\nThe clerk raised his brush. “Name and ledger.” My ledger was in the storehouse. The storehouse held nothing.",
+        "visual_prompt": "government office wall with new grain tax decree, evening crowd, clerk with brush",
         "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "goryeo",
+          "office",
+          "evening"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Say the ledger is at the store and ask for until tomorrow",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "The clerk wrote my name. “Bring it by morning.” On the way home someone followed me. The runner. He said nothing, but he passed my gate twice.",
+            "flag": "delayed-ledger"
+          },
+          {
+            "id": "4B",
+            "label": "Hand over my father's old ledger",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "The clerk read page by page. Suddenly his hand stopped. “This line is fifteen years old.” He looked up. “And this counterparty is still trading.”",
+            "flag": "old-ledger",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          },
+          {
+            "id": "4C",
+            "label": "Refuse the collection and tell the market",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "“This tax is not collected by the guild but by the office. If someone takes a cut in the middle, next year it doubles.” People nodded. Behind me Choi Man spoke with a smile. “Does this man know what happened in his storehouse this morning?” The yard went quiet.",
+            "flag": "refused-tax"
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Press the office seal squarely onto the tax ledger.",
+          "hint": "Drag the seal to the marked place and press firmly. A smudged seal means a torn page.",
+          "data": {
+            "x": 0.58,
+            "y": 0.52,
+            "pressLabel": "관인 찍기"
+          },
+          "win": {
+            "text": "The seal came out clean. The paper took the red. Erasing it now would mean tearing the ledger.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 2
+            },
+            "flag": "stamped-ledger"
+          },
+          "lose": {
+            "text": "The seal smeared. A name disappeared under a red blot. The clerk clicked his tongue. “Copy it out again.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -2
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Night · Behind the storehouse",
+        "situation": "I went back to the back door at night. The grains on the sill were still there. I followed them along the wall to a brick that had come loose. A scrap of sackcloth was caught in the gap.\n\nInside, I heard sacks being counted. Two men. One was Choi Man. The other I did not know, but his speech was court speech.\n\n“Put it in the west store. When the price rises, we sell.”\n\n“The office posted a notice today.”\n\n“Which is why today is the top. Tomorrow nobody buys.”\n\nLaughter came over the wall. I put my hand on the brick and held my breath. Flour came off on my palm. It was warm. As if a hand had just been there.",
+        "visual_prompt": "brick wall with a loose stone, grain sacks silhouetted behind, night lantern glow",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "goryeo",
+          "wall",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Pull out another brick and look inside",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "A mountain of sacks. The west store was supposed to be empty. Men looked at me. Not Choi Man. The runner. And behind him a third man. My father's old clerk.",
+            "flag": "saw-inside"
+          },
+          {
+            "id": "5B",
+            "label": "Take a ledger and pull out one sack",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "One sack came out. Heavy. The mouth was tied with a knot. Our family's knot. The way my father taught me. I stopped with my hands on the knot.",
+            "flag": "got-sack",
+            "requires": {
+              "traits_any": [
+                "merchant-nose",
+                "ledger-memory"
+              ]
+            }
+          },
+          {
+            "id": "5C",
+            "label": "Do nothing and go home to sleep",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I covered the grains on the sill again. At home I lay down. Sleep did not come. Before dawn I rose and went to the storehouse. The sacks were gone. The floor was clean. Too clean."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Dawn · My father's old shop",
+        "situation": "The shop my father ran is empty now. The door is shut, the signboard taken down. Yet three sacks stood in front of the door. Someone had left them before dawn.\n\nA tag was attached. The sender was my father's name. A dead man's name.\n\nI turned the tag over. The date was yesterday.\n\nThe old man next door opened his door. “That man is still trading, then.”\n\n“Who said he died.”\n\nThe old man looked at me. “I heard he passed three days ago.” He pointed a finger outside the wall. “At the west market, I heard.”\n\nIt has been fifteen years since I bowed at my father's grave. I have never once looked at who is inside it.",
+        "visual_prompt": "empty shop with a faded signboard, three grain sacks with name slips at the door, dawn",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "goryeo",
+          "shop",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Go to the west market to find my father",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I walked a day beyond the gate. The west market overflowed with grain. Cheap. And here someone collected grain in my father's name. Choi Man's runner.",
+            "flag": "went-west"
+          },
+          {
+            "id": "6B",
+            "label": "Open my father's grave",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 7,
+              "reputation": -3
+            },
+            "outcome_text": "I went to the grave in the dark and dug a sack's worth of earth. A stone came up. No name tablet, no bones. Six stones. Each one carved with a number. One, two, three… six cartloads. The same as the sacks in the west store.",
+            "flag": "emptied-grave"
+          },
+          {
+            "id": "6C",
+            "label": "Take only the tag and shut the shop again",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": -1
+            },
+            "outcome_text": "I took the tag. The sacks would be lying there, I knew, but I left them. At home I studied the brushwork. It was the handwriting my mother used. My mother died five years ago.",
+            "flag": "kept-slip"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "Noon · The guild hall",
+        "situation": "The guild closed its doors and met. Twenty men or so. Choi Man stood at the front, my father's old clerk seated beside him.\n\n“There is talk of lowering the price. If we end this today, what do we eat next year?”\n\n“But if people cannot buy, that is no good either.”\n\n“If they cannot buy, they do not buy.” Choi Man smiled. “When they starve they will find a way.”\n\nSome laughed. Ten did not. Choi Man looked at each of those faces. Then he sent a paper around. “Those who agree to lower the price, write your name.”\n\nThe paper had thirty lines. A signature was a merchant's standing. Sign and you stood in the street. Do not sign and you stood outside it.",
+        "visual_prompt": "merchant guild room with closed doors, twenty men, a tally sheet passing along",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "goryeo",
+          "guild",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Write my name in agreement",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I wrote my name. The man beside me stared at it a long time. Choi Man folded the paper. “Good. Then trade outside the market.” That evening my stall was removed.",
+            "flag": "signed-down"
+          },
+          {
+            "id": "7B",
+            "label": "Refuse to sign and walk out",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -6,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "I handed the paper back. “I am sorry.” The door closed behind me. I do not know how many men had left the market this way in twenty years. Outside, my stall had already been cleared.",
+            "flag": "left-guild"
+          },
+          {
+            "id": "7C",
+            "label": "Read the paper again, line by line",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I read from the first line. Three of the signatures belonged to dead men. A merchant who died fifteen years ago, a woman five years ago, and my father. Choi Man pulled the paper away. “Those lines are old.” “Do you set today's price with old signatures.”",
+            "flag": "read-names",
+            "requires": {
+              "min_stats": {
+                "reputation": 44
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Night · The guild master's house",
+        "situation": "One window of Choi Man's house was dark. The study. The clerk opened it for me and went outside to take the air.\n\nThe tax ledger lay open on the desk. The one I had sealed today. I turned the pages. On the last page a line had been erased. The paper was stiff with damage.\n\nI rubbed it with my finger. Ink had been pressed into the paper below. A name came up. Reading it, my heart caught in my throat.\n\nFifteen years ago. Date and hand exactly as written. And beside the name a small number. Six.",
+        "visual_prompt": "scholar room at night, grain tax ledger opened on a table, erased line under a lamp",
+        "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "goryeo",
           "ledger",
@@ -210,341 +605,468 @@
         ],
         "choices": [
           {
-            "id": "4A",
-            "label": "Sit up all night making the ledger balance",
+            "id": "8A",
+            "label": "Copy the erased line by hand",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -2,
-              "luck": 1,
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
               "reputation": 1
             },
-            "outcome_text": "The numbers came right only at dawn. You found the line that had cost you."
+            "outcome_text": "I put the copy inside my coat. Footsteps in the corridor. The clerk came back and saw me. “What are you doing there.” “Reading the ledger.” His face hardened. “What did you see.” “My father's name.”",
+            "flag": "copied-line"
           },
           {
-            "id": "4B",
-            "label": "Close the ledger and sleep",
+            "id": "8B",
+            "label": "Take the whole ledger to the market",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "I got out with the ledger and ran into the clerk. He did not stop me. He followed. I carried the ledger into the market yard and opened it in front of people. “Read this.”",
+            "flag": "took-ledger"
+          },
+          {
+            "id": "8C",
+            "label": "Close the window and leave without touching anything",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": 2,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": 0
-            },
-            "outcome_text": "The numbers were still there tomorrow. Your body recovered."
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "Under a Song crate, one more silver ingot. It is not written in the ledger.",
-        "visual_prompt": "open wooden crate, silver ingot, spilled fabric, dim warehouse, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "silver",
-          "windfall"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "Take it quietly",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 7,
-              "luck": -2,
-              "reputation": -3
-            },
-            "outcome_text": "The ingot went into your purse. The ledger knows nothing."
-          },
-          {
-            "id": "5B",
-            "label": "Return it to the Song merchant",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -2,
+              "wealth": -1,
               "luck": 2,
-              "reputation": 5
+              "reputation": -1
             },
-            "outcome_text": "He thanked you in mixed words. On the next ship your share came off first."
+            "outcome_text": "I closed the window and went out. The clerk came back and started. “Why were you inside.” “I wrote a few lines.” I remembered his brushwork. The ledger's hand, and the tags'. Very fine."
           }
         ],
-        "visual_group": "windfall"
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "An office clerk holds out a sheet and offers to cut your tax. In exchange, one name comes off.",
-        "visual_prompt": "clerk in a corridor, folded ledger paper, shadowed stone wall, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "clerk",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "Erase the name",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 2,
-              "luck": 2,
-              "reputation": -7
-            },
-            "outcome_text": "The tax fell. The man whose name was erased never knew."
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Bring back the name that was erased.",
+          "hint": "Rub the pressed hollow with your fingertips. The ink is still under the paper.",
+          "data": {
+            "text": "김의선",
+            "cover": "ink"
           },
-          {
-            "id": "6B",
-            "label": "Hand the sheet back",
-            "tags": [
-              "정직"
-            ],
+          "win": {
+            "text": "Ink rose. Kim Uiseon. My mother's name. Beside it a small number. Six.",
             "stat_change": {
-              "health": -6,
-              "wealth": -8,
-              "luck": 0,
-              "reputation": 4
-            },
-            "outcome_text": "The clerk shut his mouth. The market talked about it for a long time."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "The market traders gather to fix prices. Stay out, and they will attack you with prices.",
-        "visual_prompt": "gathering of merchants in a wooden hall, raised hands, lanterns, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "meeting",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "Join the price fixing",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 4,
-              "luck": 0,
-              "reputation": -3
-            },
-            "outcome_text": "The price was fixed. Customers sighed every time they asked it."
-          },
-          {
-            "id": "7B",
-            "label": "Undercut them alone",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -6,
+              "health": 0,
               "wealth": 0,
-              "luck": -4,
+              "luck": 5,
               "reputation": 2
             },
-            "outcome_text": "Customers flooded in. The traders quietly wrote down your name."
+            "flag": "knows-name"
           },
-          {
-            "id": "7C",
-            "label": "Open the ledger and quote a public price instead",
-            "tags": [
-              "정직",
-              "과감"
-            ],
+          "lose": {
+            "text": "The paper wet through and tore. The letters were unreadable. I stood holding a scrap between my fingers.",
             "stat_change": {
-              "health": -4,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "The numbers in the ledger were faster than words. A few traders quietly took back their hands.",
-            "requires": {
-              "items_all": [
-                "gr-ledger"
-              ]
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -1
             }
           }
-        ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "A band of robbers appears outside the wall. The market people guard the gate all night.",
-        "visual_prompt": "city gate at night, torches, armed silhouettes, stone wall, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "gate",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "Take a place at the gate",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "You held a spear all night. The robbers withdrew, and next day everyone called your name."
-          },
-          {
-            "id": "8B",
-            "label": "Go guard your own warehouse",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -1,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "Your goods were safe. The story at the gate became someone else's."
-          }
-        ],
-        "visual_group": "crisis"
+        }
       },
       {
         "turn": 9,
-        "is_issue_event": true,
-        "situation": "A poor harvest sent grain prices soaring. A line forms at the market to buy.",
-        "visual_prompt": "empty grain stalls, long line of people, thin sacks, grey sky, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "is_issue_event": false,
+        "scene": "Dawn · The storehouse",
+        "situation": "I went to the storehouse before dawn. The door stood open. Three men were inside. The runner and two others. They were moving sacks. When I came in, they stopped.\n\n“You should go.”\n\n“This storehouse is mine.”\n\n“The master said we could use it.” The runner took my arm. I shook off his wrist. One sack tipped over. Grain poured across the floor. And out of it came paper. Not a tag. A torn page from the tax ledger.",
+        "visual_prompt": "warehouse at dawn, spilled grain on the floor, torn page half buried, three men",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "goryeo",
-          "grain",
-          "crowd"
+          "warehouse",
+          "grain"
         ],
         "choices": [
           {
             "id": "9A",
-            "label": "Raise the price again",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 6,
-              "luck": -2,
-              "reputation": -9
-            },
-            "outcome_text": "The line grew longer. Someone borrowed money to buy."
-          },
-          {
-            "id": "9B",
-            "label": "Lower the price and share it out",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "The warehouse emptied. But you became the warmest name in the market."
-          },
-          {
-            "id": "9C",
-            "label": "Pass the grain to neighbours at cost and leave your name",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "Word of grain sold without a markup reached beyond the market.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
-            }
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "The king's envoy summons the market traders to accept a new coinage. The rate is fixed.",
-        "visual_prompt": "palace courtyard, official envoy, bronze coins on a tray, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "palace",
-          "envoy"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "Accept it",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 2
-            },
-            "outcome_text": "The new coins entered the ledger. It would only take time to get used to them."
-          },
-          {
-            "id": "10B",
-            "label": "Bargain over the rate again",
+            "label": "Stand on the page and fight",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": 2,
-              "luck": -3,
+              "health": -10,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "I put my foot on the page and wrestled with the runner. My elbow caught a face. They threw me down. They took the page. What stayed in my hand was grain with someone else's blood on it."
+          },
+          {
+            "id": "9B",
+            "label": "Pick up the page and back away",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 5,
               "reputation": 1
             },
-            "outcome_text": "The envoy smiled and raised it a little. He also remembered your name."
+            "outcome_text": "I took the page out of the spilled grain and put it inside my coat. The runner shoved me. Even falling, my hand stayed on my chest. The paper was stiff over my heart."
+          },
+          {
+            "id": "9C",
+            "label": "Ask the runner whose name the master writes the ledger in",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "“Does the master write the ledger in dead men's names.” The runner's hands stopped. “…I do not know.” He put down the sack and left. Outside, he locked the door on me. I was shut in."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Morning · The west store",
+        "situation": "The west store was half a day's walk from the market. Three padlocks on the door. One key. A nail was driven into the wall beside the door, and the key hung on it. The old storekeeper's habit.\n\nThe door opened. The place was full. A thousand sacks at least. Every sack had a tag. The same brushwork. The writing from the ledger yesterday.\n\nA small box sat in the corner. Inside were an abacus and a letter. The first line read: “Uiseon. When this is done, let us leave Gaegyeong.”\n\nMy mother's name. A letter to my mother. Written by my father.",
+        "visual_prompt": "sealed granary full of sacks, three padlocks, small box with an abacus and a letter",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "goryeo",
+          "granary",
+          "secret"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Read the letter to the end",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "Six pages. A plan to release grain when the price peaked and then leave. And the last page. “When you grow up I will not hand this to you. I did not put your name in the ledger.” No signature.",
+            "flag": "read-letter"
+          },
+          {
+            "id": "10B",
+            "label": "Take the letter and abacus to the office",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "The clerk read the letter and stood up. “Where did this come from.” “The west storehouse. Beside twenty-six sacks.” He looked out of the window. “I cannot take this.”",
+            "flag": "gave-office"
+          },
+          {
+            "id": "10C",
+            "label": "Decide to give the grain to the market",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -8,
+              "luck": 6,
+              "reputation": 9
+            },
+            "outcome_text": "I opened the sacks and carted them into the market yard. No payment. People lined up. Nobody spoke. A woman came and bowed to me. I could not answer that bow.",
+            "flag": "shared-grain",
+            "requires": {
+              "min_stats": {
+                "reputation": 48
+              }
+            }
           }
         ],
-        "visual_group": "crowd"
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the west store's locks.",
+          "hint": "Insert the key and turn the handle slowly. The old storekeeper hung his key on a nail.",
+          "data": {
+            "cue": "Three locks, one key. The old storekeeper hung the key on a nail beside the door."
+          },
+          "win": {
+            "text": "Three clicks and the door gave. The smell of grain poured out. Twenty-six sacks. The west ledger said six.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "open-granary",
+            "item": "gr-abacus"
+          },
+          "lose": {
+            "text": "The key snapped. The lock held. I stood with my forehead against the door for a long time.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Noon · The market yard",
+        "situation": "The yard was full. The story had gone around. The price had risen not because grain was short but because grain had been hidden.\n\nChoi Man stood in the middle and raised a hand. “The man who hid it is here.” He pointed at me. “This one's father did the same thing fifteen years ago. Hid grain, forced the price. The father died and the son took the shop.”\n\nPeople looked at me. I took the letter from my coat. A letter to my mother, written by my father.\n\n“I did not inherit that shop,” I said. “I inherited a debt. I have been paying my father's debt.”\n\nChoi Man laughed. “Then do you know where the debt came from.”",
+        "visual_prompt": "market courtyard, guild master pointing at the narrator, crowd turning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "goryeo",
+          "market",
+          "confrontation"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Read the letter aloud in the yard",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "At the first line the crowd hushed. When my mother's name came up someone gasped. By the last line Choi Man's face was white. “I did not put your name in the ledger.” That sentence stayed in the yard.",
+            "flag": "read-aloud"
+          },
+          {
+            "id": "11B",
+            "label": "Demand the debt document",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "“Show me the debt. Where did the money I paid go.” Choi Man produced a paper. The creditor was not the market. It was the west store. And the west store's owner was not Choi Man. That name had been erased.",
+            "flag": "saw-debt"
+          },
+          {
+            "id": "11C",
+            "label": "Say nothing and walk out of the yard",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I turned and walked. A stone hit my shoulder from behind. It did not hurt. Strangely, it did not hurt. That night there was not one sack left in my storehouse."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "saw-flour",
+            "label": "The flour on his hand",
+            "line": "That dawn there was flour on Choi Man's hand. He said he had eaten rice cake.",
+            "choice": {
+              "id": "11E",
+              "label": "Point at that hand again",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "“That dawn there was flour on your hand. You said you ate rice cake.” The yard went quiet. “Rice cake does not dust the back of your hand. Sacks do.” Choi Man put his hand behind his back. People looked at it."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Evening · Before the market",
+        "situation": "By evening five hundred people stood in front of the market. The price was triple again today. A man tipped over a stall. Grain spilled into the street. Hands reached for it.\n\nOffice guards came out and did nothing. Choi Man climbed onto the market gate and shouted. “The boat comes tomorrow morning! The price falls tomorrow!”\n\n“You said that yesterday!”\n\n“This time it is true!”\n\nThen a cart came in from the back. A west store cart. It was heaped with sacks. The crowd surged toward it. The carter shouted. “Out of the way! This is office property!”\n\nOffice property, out of the west store. I turned that sentence over.",
+        "visual_prompt": "crowd outside the market at dusk, overturned stall, grain spilled on the street, cart arriving",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "goryeo",
+          "crowd",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Stop the cart and read the tags aloud",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "I stood in front of the cart and pulled the tags. The sender was a dead man's name. As I read, the carter shoved me. I read it to the end from the ground. People surrounded the cart.",
+            "flag": "stopped-cart"
+          },
+          {
+            "id": "12B",
+            "label": "Offer my storehouse at half price on one condition",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -6,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "“From tonight I sell at half price in my name. In return, publish the office ledger tomorrow morning.” People stirred. Choi Man came down from the gate. “You are out of your mind.” “No. I did the arithmetic.”",
+            "flag": "opened-market"
+          },
+          {
+            "id": "12C",
+            "label": "Stop the cart and shout for the west store's owner",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“Who owns the west store!” The carter did not answer. “You say it is office property, so why does it come out of the west store.” He turned the cart. Grain poured into the street. People picked it up. Nobody stopped him.",
+            "flag": "asked-owner",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Dawn · The landing",
+        "situation": "I went to the landing at dawn. The boat had not come. Instead a storehouse boat was raising anchor. A man stood at the rail. Past forty, with the eyes of a man of eighty.\n\nI knew him at once. Fifteen years.\n\n“Father.”\n\nHe looked at me. He was not surprised. “You have grown.”\n\n“Who is in the grave.”\n\n“Nobody.” He said it calmly. “I had to be dead for the ledger to live. That is trade.”\n\nSacks were coming down from the boat. West store sacks. A boat carrying grain out while the price climbed. While people went hungry.\n\n“Did mother know.”\n\nHe did not answer. He held out a hand. “Come with me. It is finished here.”",
+        "visual_prompt": "dawn river dock, grain ship about to sail, older man on deck reaching out a hand",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "goryeo",
+          "dock",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Refuse the hand and cut the mooring line",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 9
+            },
+            "outcome_text": "I cut the line. The boat drifted. My father put his hand on the rail and looked at me. “There are a thousand sacks on this boat. If you cut it loose, Gaegyeong starves.” “No. If you let it go, the office opens the storehouse.” The west store doors were already opening.",
+            "flag": "cut-rope"
+          },
+          {
+            "id": "13B",
+            "label": "Board the boat and set terms",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 6,
+              "luck": 4,
+              "reputation": -2
+            },
+            "outcome_text": "“Unload the grain and I will come with you.” He laughed. “You learned to bargain.” Sacks came down. People poured onto the landing. I watched it from the deck. More than ten thousand people came for grain.",
+            "flag": "boarded-ship"
+          },
+          {
+            "id": "13C",
+            "label": "Drag my father off the boat",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "I climbed the rail and pulled him. He did not resist. We went into the water together. It was cold. He took my arm and did not let go. From the deck the runner shouted. “The line!”",
+            "flag": "pulled-father"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "asked-ship",
+            "label": "The boat's name, twice changed",
+            "line": "Yesterday a Nangnang boat, today a Song trader. Choi Man said two names for one boat.",
+            "choice": {
+              "id": "13D",
+              "label": "Say it in front of my father",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 2,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "“The master called this boat Nangnang, then a Song trader. What did you call it.” My father closed his eyes for a moment. “That friend talks too much.” “Not too much. There were two boats. One at the west store, one here.”"
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
-      "id": "gr-ledger-name",
+      "id": "gr-market-name",
       "title": "The Last Line of the Ledger",
-      "hint": "Never doctor a tax ledger, and count people before profit.",
+      "hint": "Read the names before you read the prices. Find the erased line in the ledger.",
       "condition": {
         "min_stats": {
-          "reputation": 36
+          "reputation": 58
         },
         "tags_all": [
           "정직"
@@ -553,15 +1075,15 @@
       }
     },
     "hidden_ending": {
-      "title": "The Merchant Who Did Not Know the Price",
-      "description": "In Kaesong a merchant who does not know the price is called a fool. Yet people handed their goods to that fool first. Credit never written in a ledger became the dearest thing in the city.",
+      "title": "The Man Who Did Not Know the Price",
+      "description": "The grain was released in the end. On the day the price fell, the market men said nothing. A new lock went on the west store, and my father's ledger was tied shut at the bottom of an office storehouse. After that Gaegyeong had one young merchant who read the ledger before the price.",
       "condition": {
         "min_stats": {
-          "reputation": 42,
-          "luck": 44
+          "reputation": 60,
+          "wealth": 34
         },
         "items_all": [
-          "gr-ledger"
+          "gr-abacus"
         ],
         "tags_all": [
           "정직"
@@ -571,27 +1093,27 @@
     },
     "endings": {
       "legendary": {
-        "title": "The Name That Moved the Market",
-        "description": "When you named a price, the market moved with it. Song merchants and office clerks checked your name first.",
+        "title": "The Man Who Lowered the Price",
+        "description": "That winter the price of grain in Gaegyeong came back from triple. The guild chose a new master, and my father's name was not in that seat. The last line of the ledger was blank. A blank line is the most accurate, people said.",
         "condition": {
           "min_stats": {
-            "reputation": 45,
-            "wealth": 27
+            "reputation": 58,
+            "wealth": 30
           }
         }
       },
       "normal": {
-        "title": "One Stall, One Merchant",
-        "description": "One stall, one ledger. You did not make much, but you never lied about a price.",
+        "title": "One Stall of a Merchant",
+        "description": "I lived the winter on one stall. The price fell in spring. The market men never called me back, but the people in the street still found my stall.",
         "condition": {
           "min_stats": {
-            "reputation": 31
+            "reputation": 40
           }
         }
       },
       "bad": {
-        "title": "The Empty Stall",
-        "description": "Chasing a price, you lost the people. The stall stood empty and a lock went on the door.",
+        "title": "The Empty Market",
+        "description": "More people went hungry that winter. Half the market shut in spring. I went to another town. There too the price was triple, and the ledger carried someone's father's name.",
         "condition": {}
       }
     }

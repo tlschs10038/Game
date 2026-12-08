@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-11-28",
     "date": "2026-11-28",
-    "generated_at": "2026-11-28T21:00:00+09:00",
-    "generator": "factory-v1",
-    "source": "archive-backfill",
+    "generated_at": "2026-12-08T07:30:00+09:00",
+    "generator": "manual-rewrite-v11",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "고려 개경 시전 상인, 열 번의 값",
-    "meta_description": "고려 개경 시전에서 값을 다투는 상인이 되어 보세요. 송 상인과 세금, 담합 앞에서 열 번의 선택이 마지막 장부를 정합니다.",
+    "page_title": "고려 개경, 시전의 값",
+    "meta_description": "내 창고가 비었고 곡식 값이 세 배로 뛰었다. 숨긴 곡식의 주인이 죽은 내 아버지였다면. 열세 장면의 값흥정.",
     "keywords": [
       "고려 개경",
-      "시전 상인",
-      "송 상인",
-      "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "시전 곡물상",
+      "값 폭등",
+      "숨긴 곡식",
+      "시대 빙의"
     ],
-    "og_title": "고려 개경 시전 상인, 열 번의 값",
-    "og_description": "고려 개경 시전에서 값을 다투는 상인이 되어 보세요. 송 상인과 세금, 담합 앞에서 열 번의 선택이 마지막 장부를 정합니다.",
+    "og_title": "고려 개경, 시전의 값",
+    "og_description": "곡식이 사라지고 값이 세 배로 뛰었다. 장부에 지워진 이름은 아버지의 것이었다.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-11-28"
   },
   "sns_promo_post": {
-    "text": "개경 시전의 값은 하루에 세 번 바뀐다. 오늘의 고려 상인 #살아본적없는오늘 #10턴인생",
+    "text": "내 창고가 비었는데 내 이름으로 곡식이 쌓여 있었다. 죽은 아버지가 지금도 장부를 쓰고 있다. #살아본적없는오늘 #시전의값 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
-      "#10턴인생"
+      "#시전의값",
+      "#스토리게임"
     ]
   },
   "game_data": {
     "era_title": "고려 개경, 시전의 값",
-    "era_hook": "송 상인의 배가 들어오면 먼저 값을 아는 사람이 이긴다.",
-    "era_intro": "개경의 시전은 하루에도 값이 세 번 바뀐다. 송에서 온 배가 들어오면 은과 비단이 풀리고, 값은 그 배의 돛을 보고 먼저 움직이는 사람이 가져간다. 당신은 시전 한 칸을 세로 얻은 상인이다. 오늘 아침, 부두에서 나팔이 울렸다. 배가 들어왔고, 모두가 당신의 얼굴을 본다.",
-    "era_visual_style": "Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+    "era_hook": "내 창고는 비었고 내 이름으로 곡식이 쌓였다. 값은 세 배가 되었다.",
+    "era_intro": "고려 개경, 곡물 값이 하루 만에 세 배가 되었다. 사람들이 좌판 앞에서 계산을 하다가 그만두는 소리가 거리마다 들렸다.\n\n그날 새벽 내 창고는 비어 있었다. 천 섬이 사라지고, 내 이름이 적힌 남의 자루 세 개만 남아 있었다.\n\n시전 행수 최만은 사람들 앞에서 나를 가리켰다. 이 사람의 아버지도 십오 년 전 같은 짓을 했다고. 나는 그 말을 듣고 처음으로 무덤을 의심했다.\n\n아버지는 죽은 것으로 되어 있다. 그런데 어제 붙은 전표에 아버지의 이름이 있었다.",
+    "era_visual_style": "goryeo marketplace at dawn, wooden grain stalls, straw sacks and tally slips, roof tiles wet with rain, flat vector illustration, limited palette, muted celadon and clay, subtle grain",
     "visual_era": "goryeo",
     "trending_keywords_used": [
       "값 폭등",
@@ -42,167 +43,561 @@
       "상단 담합"
     ],
     "starting_stats": {
-      "health": 50,
+      "health": 48,
       "wealth": 42,
       "luck": 50,
       "reputation": 40
     },
-    "game_over_reason": "장부는 남았지만 값을 물을 사람이 없었다.",
+    "game_over_reason": "좌판이 철거되었다. 값은 그해 겨울 내내 세 배였다.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "부두에서 나팔이 울린다. 송의 배가 들어왔고, 시전 상인들이 한꺼번에 달려간다.",
-        "visual_prompt": "harbor with wooden pier, merchant ships, crates, morning fog, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "scene": "새벽 · 빈 창고",
+        "situation": "창고 문을 열자 바닥이 보였다. 어제까지 곡식 자루가 천 섬은 쌓여 있었다. 지금은 쥐 한 마리 지나갈 자국만 남아 있었다.\n\n그런데 구석에 자루가 세 개 놓여 있었다. 내 것이 아니었다. 자루에 붙은 전표에는 내 이름이 적혀 있었다. 붓글씨가 아주 곱았다. 장사꾼 글씨가 아니었다.\n\n“이게 뭐요.”\n\n뒤에서 목소리가 났다. 시전 행수 최만이 사람 넷을 데리고 서 있었다. “네 창고에서 네 이름으로 곡식이 나왔소. 그리고 시전 곡식이 몽땅 사라졌소. 오늘 아침 값이 세 배로 뛰었고.”\n\n그가 웃었다. “참 기막힌 우연이지.”\n\n나는 그의 손을 봤다. 손등에 밀가루가 묻어 있었다. 새벽에 곡식을 만진 사람만 묻는 가루였다.",
+        "visual_prompt": "empty grain warehouse at dawn, three stranger sacks with name slips, men at the door, lantern",
         "visual_category": "era",
         "visual_tags": [
           "goryeo",
-          "harbor",
+          "warehouse",
           "dawn"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "가장 먼저 달려가 값을 잡는다",
+            "label": "전표를 정리해 내 이름이 아닌 것을 가려낸다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "전표 셋 중 둘은 내 이름이 아니었다. 붓글씨가 곱고, 숫자가 한자로 적혀 있었다. 나는 그것을 품에 넣었다. 최만이 그 손을 봤다. “뭘 감추는 게요.” “제 물건을 챙깁니다.”"
+          },
+          {
+            "id": "1B",
+            "label": "최만의 손등을 가리킨다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": 4,
-              "luck": -2,
-              "reputation": 0
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
             },
-            "outcome_text": "첫 상자를 반값에 잡았다. 뒤따라온 상인들의 눈이 매서웠다."
+            "outcome_text": "“행수님 손에 밀가루가 묻었습니다.” 사람들이 최만의 손을 봤다. 그는 손을 등 뒤로 숨겼다. “아침에 떡을 먹었소.” 말이 너무 빨랐다. 그가 사람들을 돌아보며 말했다. “이놈을 잡아 두어라.”",
+            "flag": "saw-flour"
           },
           {
-            "id": "1B",
-            "label": "다른 상인과 함께 값을 정한다",
+            "id": "1C",
+            "label": "창고 바닥의 수레 자국을 따라간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "자국이 뒷문으로 이어졌다. 자루를 끌고 간 자리였다. 문턱에 곡식 몇 알이 떨어져 있었다. 자국은 시전이 아니라 관청 쪽으로 갔다. 나는 그 방향을 외웠다.",
+            "flag": "saw-cart",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "전표를 창고별로 갈라라.",
+          "hint": "전표에 적힌 창고 이름을 보세요. 내 창고가 아닌 것이 있습니다.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "mine",
+                "label": "내 창고",
+                "icon": "內"
+              },
+              {
+                "id": "west",
+                "label": "서창",
+                "icon": "西"
+              },
+              {
+                "id": "none",
+                "label": "창고 없음",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "s1",
+                "label": "쌀 열 섬",
+                "note": "내 이름",
+                "bin": "mine"
+              },
+              {
+                "id": "s2",
+                "label": "콩 다섯 섬",
+                "note": "서창",
+                "bin": "west"
+              },
+              {
+                "id": "s3",
+                "label": "보리 세 섬",
+                "note": "창고 이름 없음",
+                "bin": "none"
+              }
+            ]
+          },
+          "win": {
+            "text": "셋으로 갈렸다. 서창 전표는 이 시전에 없는 창고다. 최만이 그 전표를 만들 수 있는 사람은 하나뿐이었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "flag": "sorted-slips"
+          },
+          "lose": {
+            "text": "전표가 섞였다. 바람이 불어 마당으로 날아갔다. 하나를 주우려다 최만의 발에 밟혔다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "아침 · 시전",
+        "situation": "값이 세 배로 뛴 곡식을 사려고 시전 앞에 사람이 늘어섰다. 어제까지 한 섬에 은 한 냥이던 쌀이 세 냥이었다. 아이나 노인은 살 수 없는 값이었다.\n\n최만이 사람들 앞에 서서 말했다. “값은 배가 들어올 때 정해집니다. 송에서 오는 배가 아직 안 들어왔소. 참으시오.”\n\n그 말이 이상하게 걸렸다. 배가 들어오면 값이 떨어진다는 뜻인데, 사람들은 그 말을 듣고도 더 샀다. 배가 오지 않는다는 걸 아는 사람처럼.\n\n내 뒤에서 누가 중얼거렸다. “저 사람이 곡식을 숨겼다며.” 목소리가 아주 작았지만, 그 작은 소리가 시전을 다 돌았다.",
+        "visual_prompt": "grain market crowd at dawn, high prices on wooden boards, worried faces, straw sacks",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "goryeo",
+          "market",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "내 창고를 활짝 열어 아무것도 없음을 보인다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "창고 문을 열자 사람들이 들여다봤다. 빈 바닥이었다. “제 곡식도 없어졌습니다. 저도 당했습니다.” 한 여자가 울음을 그쳤다. 최만이 멀리서 그 광경을 봤다. 손을 비비고 있었다.",
+            "flag": "opened-store"
+          },
+          {
+            "id": "2B",
+            "label": "값을 절반으로 낮춰 내 몫을 팔아 버린다",
             "tags": [
               "의리"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -1,
-              "luck": 0,
-              "reputation": 3
+              "wealth": -6,
+              "luck": 5,
+              "reputation": 8
             },
-            "outcome_text": "값은 조금 낮았지만 아무도 뒤통수를 치지 않았다."
+            "outcome_text": "남은 자루를 풀어 시전 앞에서 절반 값에 팔았다. 사람들이 몰려와 순식간에 동이 났다. 최만이 다가와 귀에 대고 말했다. “이러면 자네도 값올림에 한몫 끼는 거야.” “아뇨. 저는 앞에서 팔았습니다.”",
+            "flag": "sold-cheap"
+          },
+          {
+            "id": "2C",
+            "label": "최만에게 배 이름을 묻는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "“배 이름이 무엇입니까.” 최만이 잠깐 멈췄다. “송 상선이오.” “어제는 낙랑 배라고 하셨습니다.” 시전이 조용해졌다. 최만이 웃으며 어깨를 으쓱했다. “배가 한 척이오.” 그는 돌아섰다. 걸음이 빨랐다.",
+            "flag": "asked-ship"
           }
         ]
       },
       {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "비단 도매상이 오늘 밤 안으로 전량을 사 가면 값을 깎아 주겠다고 한다.",
-        "visual_prompt": "warehouse interior, stacked silk bolts, lantern light, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "silk",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "전량을 사들인다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": 6,
-              "luck": -6,
-              "reputation": 1
-            },
-            "outcome_text": "창고가 가득 찼다. 값이 오르면 크게 벌고, 내리면 크게 잃는다."
-          },
-          {
-            "id": "2B",
-            "label": "절반만 사고 나머지는 남에게 넘긴다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 0,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "위험을 반으로 나눴다. 다른 상인이 고마워했다."
-          },
-          {
-            "id": "2C",
-            "label": "값이 오를 날을 계산해 절반만 사고 약조를 남긴다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 8,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "약조 한 장이 값을 대신 지켜 주었다. 비단은 천천히, 비싸게 팔렸다.",
-            "requires": {
-              "traits_any": [
-                "merchant-nose",
-                "thrifty"
-              ]
-            }
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
         "turn": 3,
-        "is_issue_event": true,
-        "situation": "관청이 이번 달 세를 두 배로 올렸다. 이유는 적혀 있지 않다.",
-        "visual_prompt": "government office gate, official notices, crowd of merchants, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "is_issue_event": false,
+        "scene": "낮 · 부두",
+        "situation": "개경 나루에는 배가 두 척뿐이었다. 한 척은 썩은 노가 달려 있었고, 한 척은 짐을 다 부리지도 않았다. 송 상선이라 할 만한 배는 없었다.\n\n부두지기가 담뱃대를 뻥뻥 불며 말했다. “닷새 전에 한 척 들어왔소. 곡식을 안 내리고 그대로 세워 뒀소. 값이 오르면 내리겠다고.”\n\n“누가 그랬소.”\n\n“그걸 내가 아오.” 그가 웃었다. “다만 그 배 주인은 시전 사람이 아니오. 곡식을 내릴 창고도 시전이 아니고. 서창이오.”\n\n서창. 방금 전표에서 본 이름이었다. 나는 부두 끝에서 배를 봤다. 배 옆에 작은 배 한 척이 붙어 있었다. 사람이 오가고 있었다.",
+        "visual_prompt": "river dock at noon, moored grain ship with sails furled, small boat alongside, dock master",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "goryeo",
-          "office",
-          "notice"
+          "dock",
+          "ship"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "세를 그대로 낸다",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -12,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "주머니가 얇아졌다. 대신 이름은 명단에서 지워지지 않았다."
-          },
-          {
-            "id": "3B",
-            "label": "상인들과 함께 항의한다",
+            "label": "밤에 작은 배를 타고 올라간다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -9,
-              "luck": 2,
-              "reputation": 4
+              "health": -7,
+              "wealth": 2,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "서리가 문을 닫았다. 대신 시전 사람들이 당신을 앞에 세웠다."
+            "outcome_text": "물이 무릎까지 찼다. 밧줄을 붙잡고 배 옆에 붙었다. 곡식 자루가 천 섬은 실려 있었다. 전표가 자루마다 붙어 있었다. 그중 하나에 내 이름이 있었다. 서창전표와 같은 필체.",
+            "flag": "boarded-ship"
+          },
+          {
+            "id": "3B",
+            "label": "부두지기에게 그 배의 값을 물어 산다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "“배 한 척 값이 얼마요.” 그가 웃었다. “그걸 왜.” “사겠습니다.” 그는 담뱃대를 내려놓았다. “그 배는 이미 주인이 있소. 그리고 그 주인은 성 안에서 제일 높은 사람이오.” 그가 손가락으로 관청 쪽을 가리켰다.",
+            "flag": "heard-owner"
+          },
+          {
+            "id": "3C",
+            "label": "배의 닻줄을 끊어 버린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": -2
+            },
+            "outcome_text": "닻줄을 끊었다. 배가 천천히 밀려났다. 나는 부두 끝에 엎드려 숨을 죽였다. 배 위에서 고함이 났다. 사람들이 배를 붙잡으려 물에 뛰어들었다. 그중 하나가 나를 봤다. 얼굴을 기억했다. 최만의 사환이었다.",
+            "flag": "cut-anchor"
           }
-        ],
-        "visual_group": "crisis"
+        ]
       },
       {
         "turn": 4,
-        "is_issue_event": false,
-        "situation": "밤, 등불 아래 장부를 정리한다. 숫자가 맞지 않는 줄이 하나 있다.",
-        "visual_prompt": "night interior, ledger and abacus, oil lamp, wooden shelves, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "is_issue_event": true,
+        "scene": "저녁 · 관청 앞",
+        "situation": "관청 앞에 새 공문이 붙었다. 곡물 거래에는 모두 세금을 매긴다. 세금은 값의 십 분의 일. 문제는 그 세금을 시전이 대신 걷는다는 문장이었다.\n\n“시전이 걷으면, 시전이 정하는 거 아닙니까.” 누가 말했다.\n\n“그러니 시전 사람들만 부자가 되지.”\n\n사람들이 나를 봤다. 나도 시전 사람이었다. 아버지가 그 자리에 있었으니까. 아버지가 죽고 나서 자리는 내 것이 되었고, 곡식은 다른 사람 것이 되었다.\n\n서기가 붓을 들고 이름을 물었다. “이름과 장부를 대시오.” 내 장부는 창고에 있었다. 창고에는 아무것도 없었다.",
+        "visual_prompt": "government office wall with new grain tax decree, evening crowd, clerk with brush",
         "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "goryeo",
+          "office",
+          "evening"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "장부를 창고에 두었다 하고 내일까지 미룬다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "서기가 이름을 적었다. “내일 아침까지 대시오.” 집으로 가는 길에 누가 뒤에서 따라왔다. 사환이었다. 그는 아무 말도 하지 않고 내 집 앞을 두 번 지나갔다.",
+            "flag": "delayed-ledger"
+          },
+          {
+            "id": "4B",
+            "label": "아버지의 옛 장부를 내민다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "아버지 장부에는 거래가 날짜별로 적혀 있었다. 서기가 한 줄씩 읽었다. 갑자기 손이 멈췄다. “이 줄은… 열다섯 해 전인데.” 서기가 나를 봤다. “이 거래처가 지금도 살아 있소.”",
+            "flag": "old-ledger",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          },
+          {
+            "id": "4C",
+            "label": "세금 걷는 일을 거절하고 시전 사람들에게 알린다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "“이 세금은 시전이 걷는 게 아니라 관청이 걷는 겁니다. 중간에 누가 손을 대면 다음 해에는 두 배가 됩니다.” 사람들이 고개를 끄덕였다. 최만이 뒤에서 웃으며 말했다. “이 사람이 오늘 창고에 무슨 일이 있었는지 아시오?” 마당이 조용해졌다.",
+            "flag": "refused-tax"
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "세금 장부에 관인을 바로 찍어라.",
+          "hint": "장부의 이름 칸 옆, 표시된 자리에 관인을 또렷하게 찍으세요.",
+          "data": {
+            "x": 0.58,
+            "y": 0.52,
+            "pressLabel": "관인 찍기"
+          },
+          "win": {
+            "text": "관인이 또렷하게 찍혔다. 종이가 붉게 물들었다. 그것을 지우려면 장부를 찢어야 한다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 2
+            },
+            "flag": "stamped-ledger"
+          },
+          "lose": {
+            "text": "관인이 번졌다. 이름 하나가 붉은 얼룩에 덮였다. 서기가 혀를 찼다. “부가하고 다시 가져오시오.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -2
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "밤 · 창고 뒤문",
+        "situation": "밤에 창고 뒤문에 다시 갔다. 문턱에 떨어진 곡식이 아직 있었다. 나는 그것을 따라 창고 뒷벽까지 갔다. 벽돌 하나가 무너져 있었다. 벽돌 틈에 가마니 조각이 끼어 있었다.\n\n안쪽에서 자루를 세는 소리가 들렸다. 사람이 둘. 하나는 최만이었다. 다른 하나는 누구인지 모르겠는데, 말투가 궁중투였다.\n\n“서창에 넣어 두시오. 값이 오르면 그때 내지.”\n\n“관청이 오늘 공고를 냈습니다.”\n\n“그러니 오늘이 최고지. 내일은 아무도 안 사.”\n\n웃음소리가 벽을 넘어왔다. 나는 벽에 손을 대고 숨을 죽였다. 손바닥에 곡식 가루가 묻었다. 따뜻했다. 방금 만진 사람의 손기운처럼.",
+        "visual_prompt": "brick wall with a loose stone, grain sacks silhouetted behind, night lantern glow",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "goryeo",
+          "wall",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "벽돌을 하나 더 빼고 안을 본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "벽돌을 빼자 자루가 산처럼 쌓인 창고가 보였다. 서창은 비어 있어야 했다. 사람들이 나를 봤다. 최만이 아니었다. 사환이었다. 그리고 그 뒤에 사람 하나가 서 있었다. 아버지의 옛 점원이었다.",
+            "flag": "saw-inside"
+          },
+          {
+            "id": "5B",
+            "label": "장부를 들고 자루를 빼 온다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "자루 하나를 끌어냈다. 무거웠다. 자루 입구에 매듭이 묶여 있었다. 매듭 방식이 우리 집 방식이었다. 아버지가 알려 준 방법. 나는 매듭을 풀다 손을 멈췄다.",
+            "flag": "got-sack",
+            "requires": {
+              "traits_any": [
+                "merchant-nose",
+                "ledger-memory"
+              ]
+            }
+          },
+          {
+            "id": "5C",
+            "label": "아무것도 하지 않고 그대로 되돌아와 잠을 잔다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "문턱에 떨어진 곡식을 다시 덮었다. 집에 와 누웠다. 잠이 오지 않았다. 새벽에 조용히 일어나 창고로 갔다. 자루가 없어져 있었다. 바닥은 깨끗했다. 너무 깨끗했다."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "새벽 · 아버지의 옛 가게",
+        "situation": "아버지가 쓰던 가게 터는 지금 비어 있다. 문은 닫혔고 간판은 떼였다. 그런데 문 앞에 자루가 세 개 놓여 있었다. 새벽에 누가 두고 갔다.\n\n자루에 전표가 붙어 있었다. 발신인에 아버지 이름이 있었다. 죽은 사람 이름이었다.\n\n나는 전표를 뒤집었다. 날짜는 어제였다.\n\n가게 옆집 노인이 문을 열고 나왔다. “그 사람, 아직 장사하더구려.”\n\n“누가 죽었다고 하던가요.”\n\n노인이 나를 봤다. “사흘 전에 세상을 떴다고 하던데.” 그가 손가락으로 성 밖을 가리켰다. “서쪽 장시라 하더이다.”\n\n아버지의 무덤에 절한 지가 십오 년이다. 그 무덤 안에 누가 있는지 나는 한 번도 보지 않았다.",
+        "visual_prompt": "empty shop with a faded signboard, three grain sacks with name slips at the door, dawn",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "goryeo",
+          "shop",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "서쪽 장시로 아버지를 찾아간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "성문을 나서서 하루를 걸었다. 서쪽 장시는 곡식이 넘쳤다. 여기서는 값이 쌌다. 그리고 여기서 아버지 이름으로 곡식을 받는 사람이 있었다. 최만의 사환이었다.",
+            "flag": "went-west"
+          },
+          {
+            "id": "6B",
+            "label": "아버지 무덤을 파 본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 7,
+              "reputation": -3
+            },
+            "outcome_text": "어두워져 무덤으로 갔다. 흙을 한 자루 캐자 돌이 나왔다. 명패도 뼈도 없다. 돌이 여섯 개. 돌마다 숫자가 새겨져 있었다. 하나, 둘, 셋… 여섯 수레. 서창의 곡식 자루 수와 같았다.",
+            "flag": "emptied-grave"
+          },
+          {
+            "id": "6C",
+            "label": "전표만 떼어 들고 가게를 다시 닫아 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": -1
+            },
+            "outcome_text": "전표를 뗐다. 자루는 쓰러져 있을 걸 알지만 그대로 두었다. 집에 와서 전표의 붓글씨를 살펴봤다. 어머니가 쓰던 글씨와 같았다. 어머니는 오 년 전에 죽었다.",
+            "flag": "kept-slip"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "낮 · 시전 상단",
+        "situation": "시전 상단이 문을 닫고 모였다. 스무 명쯤 되었다. 최만이 앞에 서고, 아버지의 옛 점원이 옆에 앉았다.\n\n“값을 내리자는 말이 나오는데, 오늘로 끝내면 다음 해에 우리가 뭐 먹고 살겠소.”\n\n“그런데 사람들이 못 사면 안 되지.”\n\n“못 사면 안 사면 되네.” 최만이 웃었다. “굶으면 알아서 줄겠지.”\n\n몇몇이 따라 웃었다. 열 사람은 웃지 않았다. 최만이 그 얼굴들을 하나씩 봤다. 그리고 종이를 돌리며 말했다. “값을 내리는 데 동의하시는 분은 이름을 쓰시오.”\n\n종이는 서른 줄이었다. 서명이 곧 장사꾼의 신분이었다. 쓰면 거리에 서고, 안 쓰면 문 밖에 섰다.",
+        "visual_prompt": "merchant guild room with closed doors, twenty men, a tally sheet passing along",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "goryeo",
+          "guild",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "이름을 쓰고 값을 내리는 데 동의한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "내 이름을 썼다. 옆 사람이 그걸 보고 한참을 봤다. 최만은 종이를 받아 들고 접었다. “좋소. 그러면 자네는 시전 밖에서 장사하시오.” 그날 저녁 내 좌판이 철거되었다.",
+            "flag": "signed-down"
+          },
+          {
+            "id": "7B",
+            "label": "이름을 쓰지 않고 나온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -6,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "종이를 돌려줬다. “죄송합니다.” 문을 나서자 문이 뒤에서 닫혔다. 이런 방식으로 시전 밖으로 나오는 사람이 이십 년 사이 몇 명이었는지 모른다. 나가서 봤더니 좌판이 이미 치워져 있었다.",
+            "flag": "left-guild"
+          },
+          {
+            "id": "7C",
+            "label": "종이에 나뒹굴 것을 펼쳐 다시 읽는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "나는 종이를 펼쳐 첫 줄부터 읽었다. 서명 중 셋이 죽은 사람 이름이었다. 열다섯 해 전에 죽은 상인, 오 년 전에 죽은 여인, 그리고 아버지. 최만이 종이를 빼앗았다. “그 줄은 오래된 거요.” “오래된 서명으로 오늘 값을 정하십니까.”",
+            "flag": "read-names",
+            "requires": {
+              "min_stats": {
+                "reputation": 44
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "밤 · 행수 집",
+        "situation": "최만의 집에 불이 꺼진 창이 하나 있었다. 서재였다. 점원이 열어 주고는 문 밖으로 나가 바람을 쐬었다.\n\n탁자 위에 세금 장부가 펼쳐 있었다. 오늘 관인을 찍은 그 장부였다. 나는 장부를 넘겼다. 마지막 장에 지운 줄이 하나 있었다. 종이가 흠집으로 뻣뻣했다.\n\n손가락으로 문질렀다. 먹이 종이 밑으로 눌려 있었다. 이름이 나왔다. 그 이름을 읽다가 심장이 목에 걸렸다.\n\n열다섯 해 전. 날짜도 글씨도 다 그대로였다. 그리고 이름 옆에 작은 수가 있었다. 여섯.",
+        "visual_prompt": "scholar room at night, grain tax ledger opened on a table, erased line under a lamp",
+        "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "goryeo",
           "ledger",
@@ -210,341 +605,468 @@
         ],
         "choices": [
           {
-            "id": "4A",
-            "label": "장부를 맞추느라 밤을 새운다",
+            "id": "8A",
+            "label": "지운 줄의 이름을 손으로 베껴 온다",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -2,
-              "luck": 1,
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
               "reputation": 1
             },
-            "outcome_text": "새벽에야 숫자가 맞았다. 손해 한 줄을 찾아냈다."
+            "outcome_text": "베낀 종이를 가슴에 넣었다. 복도에 발소리가 났다. 점원이 돌아와 나를 봤다. “거기서 뭐 하십니까.” “장부를 봤습니다.” 그의 얼굴이 굳었다. “뭐가 보이던가요.” “아버지 이름이 보였습니다.”",
+            "flag": "copied-line"
           },
           {
-            "id": "4B",
-            "label": "장부를 덮고 잔다",
+            "id": "8B",
+            "label": "그 줄을 장부째 들고 시전으로 간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "장부를 들고 나오다가 점원과 부딪쳤다. 그는 나를 막지 않았다. 대신 쫓아왔다. 나는 장부를 들고 시전 마당으로 들어가 사람들 앞에 펼쳤다. “이 장부를 읽어 보십시오.” 사람들이 몰려들었다.",
+            "flag": "took-ledger"
+          },
+          {
+            "id": "8C",
+            "label": "아무것도 건드리지 않고 창을 닫고 나온다",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": 2,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": 0
-            },
-            "outcome_text": "숫자는 내일도 거기 있었다. 몸은 회복되었다."
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "송 상자의 밑에서 은괴 하나가 더 나왔다. 장부에는 없다.",
-        "visual_prompt": "open wooden crate, silver ingot, spilled fabric, dim warehouse, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "silver",
-          "windfall"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "조용히 챙긴다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 7,
-              "luck": -2,
-              "reputation": -3
-            },
-            "outcome_text": "은괴는 주머니로 들어갔다. 장부는 아무것도 모른다."
-          },
-          {
-            "id": "5B",
-            "label": "송 상인에게 돌려준다",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -2,
+              "wealth": -1,
               "luck": 2,
-              "reputation": 5
+              "reputation": -1
             },
-            "outcome_text": "송 상인은 한자를 섞어 고맙다고 했다. 다음 배에서 당신 몫이 먼저 내렸다."
+            "outcome_text": "창을 닫고 나왔다. 점원이 돌아와 나를 보고 놀랐다. “왜 안에 있었습니까.” “몇 줄 적었습니다.” 나는 그의 필체를 기억했다. 장부의 필체, 그리고 전표의 필체. 붓글씨가 아주 곱았다."
           }
         ],
-        "visual_group": "windfall"
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "관청 서리가 장부 한 장을 내밀며 세금을 줄여 주겠다고 한다. 대신 이름 하나를 지우자고.",
-        "visual_prompt": "clerk in a corridor, folded ledger paper, shadowed stone wall, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "clerk",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "이름을 지운다",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 2,
-              "luck": 2,
-              "reputation": -7
-            },
-            "outcome_text": "세금이 줄었다. 지워진 이름의 주인은 끝까지 몰랐다."
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "지운 줄의 이름을 드러내라.",
+          "hint": "손끝으로 눌린 자리를 문지르세요. 먹이 종이 밑에 남아 있습니다.",
+          "data": {
+            "text": "김의선",
+            "cover": "ink"
           },
-          {
-            "id": "6B",
-            "label": "장부를 되돌려 준다",
-            "tags": [
-              "정직"
-            ],
+          "win": {
+            "text": "먹이 올라왔다. 김의선. 어머니 이름이었다. 옆에 작은 수 하나. 여섯.",
             "stat_change": {
-              "health": -6,
-              "wealth": -8,
-              "luck": 0,
-              "reputation": 4
-            },
-            "outcome_text": "서리는 입을 다물었다. 시전 사람들이 그 이야기를 오래 했다."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "시전 상인들이 값을 맞추자고 모였다. 참여하지 않으면 값으로 공격받는다.",
-        "visual_prompt": "gathering of merchants in a wooden hall, raised hands, lanterns, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "meeting",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "담합에 참여한다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 4,
-              "luck": 0,
-              "reputation": -3
-            },
-            "outcome_text": "값이 고정되었다. 손님들은 값을 물을 때마다 한숨을 쉬었다."
-          },
-          {
-            "id": "7B",
-            "label": "혼자 값을 낮춰 판다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -6,
+              "health": 0,
               "wealth": 0,
-              "luck": -4,
+              "luck": 5,
               "reputation": 2
             },
-            "outcome_text": "손님이 몰렸다. 상인들은 당신 이름을 조용히 적어 두었다."
+            "flag": "knows-name"
           },
-          {
-            "id": "7C",
-            "label": "장부를 펴서 담합 대신 공개된 값을 부른다",
-            "tags": [
-              "정직",
-              "과감"
-            ],
+          "lose": {
+            "text": "종이가 젖어 찢어졌다. 글씨는 읽을 수 없었다. 나는 찢어진 조각을 손가락에 쥔 채로 서 있었다.",
             "stat_change": {
-              "health": -4,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "장부에 적힌 숫자가 말보다 빨랐다. 몇몇 상인이 조용히 손을 뗐다.",
-            "requires": {
-              "items_all": [
-                "gr-ledger"
-              ]
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -1
             }
           }
-        ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "성 밖에 도적 떼가 나타났다. 시전 사람들이 밤새 문을 지킨다.",
-        "visual_prompt": "city gate at night, torches, armed silhouettes, stone wall, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "gate",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "문을 지키는 데 나선다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "밤새 창을 들었다. 도적은 물러났고, 다음 날 모두가 이름을 불렀다."
-          },
-          {
-            "id": "8B",
-            "label": "창고를 지키러 간다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -1,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "내 물건은 지켰다. 성문 쪽 이야기는 남의 일이 되었다."
-          }
-        ],
-        "visual_group": "crisis"
+        }
       },
       {
         "turn": 9,
-        "is_issue_event": true,
-        "situation": "흉년이라 곡물값이 폭등했다. 시전에는 곡식을 사려는 사람이 줄을 섰다.",
-        "visual_prompt": "empty grain stalls, long line of people, thin sacks, grey sky, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
+        "is_issue_event": false,
+        "scene": "새벽 · 창고",
+        "situation": "새벽에 창고로 갔다. 문이 열려 있었다. 안에 사람이 셋 있었다. 사환이었다. 그들이 자루를 옮기고 있었다. 내가 문을 열자 그들이 멈췄다.\n\n“나가야겠습니다.”\n\n“이 창고는 제 것입니다.”\n\n“행수님이 쓰라고 하셨습니다.” 사환이 내 팔을 잡았다. 나는 그의 손목을 뿌리쳤다. 자루 하나가 넘어졌다. 곡식이 바닥에 쏟아졌다. 그 속에서 종이가 나왔다. 전표가 아닌 종이. 세금 장부의 페이지를 찢어 낸 조각이었다.",
+        "visual_prompt": "warehouse at dawn, spilled grain on the floor, torn page half buried, three men",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "goryeo",
-          "grain",
-          "crowd"
+          "warehouse",
+          "grain"
         ],
         "choices": [
           {
             "id": "9A",
-            "label": "값을 더 올린다",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 6,
-              "luck": -2,
-              "reputation": -9
-            },
-            "outcome_text": "줄은 더 길어졌다. 누군가는 빚을 내서 샀다."
-          },
-          {
-            "id": "9B",
-            "label": "값을 낮춰 조금씩 나눈다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "창고가 비었다. 대신 시전에서 가장 따뜻한 이름이 되었다."
-          },
-          {
-            "id": "9C",
-            "label": "곡식을 이웃에게 값 그대로 넘기고 이름을 남긴다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "값을 붙이지 않은 곡식이 시전 밖까지 소문이 났다.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
-            }
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "왕의 사신이 시전 상인을 불러 새 화폐를 받으라고 한다. 값은 정해져 있다.",
-        "visual_prompt": "palace courtyard, official envoy, bronze coins on a tray, Goryeo era city, tiled roofs, wooden market stalls, stone gate, celadon and fog palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "goryeo",
-          "palace",
-          "envoy"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "받아들인다",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 2
-            },
-            "outcome_text": "새 화폐가 장부에 들어왔다. 익숙해지는 데 시간이 걸릴 뿐이었다."
-          },
-          {
-            "id": "10B",
-            "label": "값을 다시 흥정한다",
+            "label": "조각을 밟고 싸운다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": 2,
-              "luck": -3,
+              "health": -10,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "나는 조각을 발로 밟고 사환과 엉겼다. 팔꿈치가 얼굴에 닿았다. 사람들이 나를 넘어뜨렸다. 조각은 그들이 가져갔다. 대신 내 손에 하나 남았다. 다른 사람의 피가 묻은 곡식이었다."
+          },
+          {
+            "id": "9B",
+            "label": "조각을 주워 품에 넣고 물러난다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 5,
               "reputation": 1
             },
-            "outcome_text": "사신은 웃으며 값을 조금 올렸다. 대신 이름을 기억해 두었다."
+            "outcome_text": "쏟아진 곡식 사이에서 조각을 집어 품에 넣었다. 사환이 나를 밀었다. 넘어지면서도 손을 가슴에 놓았다. 종잇조각이 심장 위에서 뻣뻣했다."
+          },
+          {
+            "id": "9C",
+            "label": "사환에게 최만이 누구 이름으로 장부를 쓰는지 묻는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "“행수님이 죽은 사람 이름으로 장부를 쓰십니까.” 사환이 손을 멈췄다. “…저는 모릅니다.” 그는 자루를 놓고 나갔다. 문 밖에서 창고 문을 밖에서 잠갔다. 나는 창고에 갇혔다."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "아침 · 서창",
+        "situation": "서창은 시전에서 반나절 걸음이었다. 문 앞에 자물쇠가 셋 달려 있었다. 열쇠는 하나. 옆 창고 문 옆에 못 하나가 박혀 있었고, 거기에 열쇠가 걸려 있었다. 옛 창고지기의 버릇이었다.\n\n문이 열렸다. 안이 가득했다. 천 섬은 넉넉했다. 자루마다 전표가 붙어 있었다. 전부 같은 필체. 어제 본 장부의 그 글씨.\n\n구석에 작은 상자 하나가 놓여 있었다. 열어 보니 주판 하나와 편지 한 장. 편지의 첫 줄은 이랬다. “의선아. 이 일이 끝나면 개경을 떠나자.”\n\n어머니 이름이었다. 어머니에게 보낸 편지였다. 쓴 사람은 아버지.",
+        "visual_prompt": "sealed granary full of sacks, three padlocks, small box with an abacus and a letter",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "goryeo",
+          "granary",
+          "secret"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "편지를 끝까지 읽는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "편지는 여섯 장이었다. 값이 오르면 곡식을 내놓고 떠날 계획이 적혀 있었다. 그리고 마지막 장. “네가 자라면 이 일을 네게 넘기지 않겠다. 네 이름은 장부에 올리지 않았다.” 서명이 없었다.",
+            "flag": "read-letter"
+          },
+          {
+            "id": "10B",
+            "label": "편지와 주판을 들고 관청으로 간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "관청에 편지와 주판을 냈다. 서기가 편지를 읽더니 자리에서 일어났다. “어디서 났소.” “서창입니다. 스물엿 자루 옆에 있었습니다.” 서기가 창밖을 봤다. “이것은 내가 맡을 수 없소.”",
+            "flag": "gave-office"
+          },
+          {
+            "id": "10C",
+            "label": "곡식을 시전 사람들에게 나눠 주기로 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -8,
+              "luck": 6,
+              "reputation": 9
+            },
+            "outcome_text": "자루를 열고 시전 앞마당으로 실어 냈다. 값은 받지 않았다. 사람들이 줄을 섰다. 아무도 말하지 않았다. 한 여자가 내 앞에 와서 절했다. 그 절에 나는 대답하지 못했다.",
+            "flag": "shared-grain",
+            "requires": {
+              "min_stats": {
+                "reputation": 48
+              }
+            }
           }
         ],
-        "visual_group": "crowd"
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "서창의 자물쇠를 열어라.",
+          "hint": "열쇠를 구멍에 끼우고, 손잡이를 천천히 돌리세요. 못에 걸린 열쇠가 단서입니다.",
+          "data": {
+            "cue": "자물쇠는 셋, 열쇠는 하나. 옛 창고지기는 열쇠를 문 옆 못에 걸어 두었다."
+          },
+          "win": {
+            "text": "자물쇠가 세 번 울리고 열렸다. 곡식 냄새가 밖으로 쏟았다. 스물엿 자루. 서창 장부에 여섯이라고 적혀 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "open-granary",
+            "item": "gr-abacus"
+          },
+          "lose": {
+            "text": "열쇠가 부러졌다. 자물쇠는 그대로였다. 나는 문에 이마를 대고 오래 서 있었다.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "낮 · 시전 마당",
+        "situation": "마당에 사람이 가득했다. 서창 이야기가 돌았다. 값이 오른 건 곡식이 없어서가 아니라 곡식이 숨겨져 있어서라는 이야기.\n\n최만이 마당 가운데 서서 손을 들었다. “숨긴 사람이 여기 있소.” 그가 나를 가리켰다. “이 사람 아비가 십오 년 전 같은 짓을 했소. 곡식을 숨기고 값올림을 했소. 그 아비가 죽어서 아들이 가게를 물려받았소.”\n\n사람들이 나를 봤다. 나는 품에서 편지를 꺼냈다. 어머니에게 보낸 편지. 아버지가 쓴 편지.\n\n“그 가게는 물려받은 게 아닙니다.” 내가 말했다. “빚으로 받았습니다. 아버지가 남긴 빚을 제가 갚고 있습니다.”\n\n최만이 웃었다. “그럼 그 빚이 어디서 왔는지 아시오.”",
+        "visual_prompt": "market courtyard, guild master pointing at the narrator, crowd turning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "goryeo",
+          "market",
+          "confrontation"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "편지를 마당에서 소리 내어 읽는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "첫 줄을 읽자 사람들이 조용해졌다. 어머니 이름이 나오자 누가 숨을 들이켰다. 마지막 줄을 읽었을 때 최만의 얼굴이 하얘졌다. “네 이름은 장부에 올리지 않았다.” 마당에 그 문장이 남았다.",
+            "flag": "read-aloud"
+          },
+          {
+            "id": "11B",
+            "label": "빚 문서를 요구한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "“빚 문서를 보여 주십시오. 제가 갚은 돈이 어디로 갔는지.” 최만이 종이를 꺼냈다. 빚의 채권자는 시전이 아니라 서창이었다. 서창의 주인은 최만이 아니었다. 이름이 지워져 있었다.",
+            "flag": "saw-debt"
+          },
+          {
+            "id": "11C",
+            "label": "아무 말도 하지 않고 마당을 나선다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "등을 돌려 걸었다. 뒤에서 돌이 날아와 어깨에 맞았다. 아프지 않았다. 이상하게 아프지 않았다. 밤에 창고에 가 보니 자루가 하나도 없었다."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "saw-flour",
+            "label": "손등의 밀가루",
+            "line": "그 새벽 최만의 손등에 묻어 있던 밀가루. 아침에 떡을 먹었다고 했다.",
+            "choice": {
+              "id": "11E",
+              "label": "그 손을 다시 가리킨다",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "“그날 새벽, 행수님 손등에 밀가루가 묻어 있었습니다. 떡을 먹었다고 하셨죠.” 마당이 조용해졌다. “떡은 손등에 묻지 않습니다. 자루를 들면 묻습니다.” 최만이 손을 등 뒤로 숨겼다. 사람들이 그 손을 봤다."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "저녁 · 시전 앞",
+        "situation": "저녁에 시전 앞에 사람이 오백 명쯤 모였다. 값이 오늘도 세 배였다. 한 사내가 좌판을 엎었다. 곡식이 길에 쏟아졌다. 사람들이 손을 뻗었다.\n\n관청 군졸이 나왔지만 아무것도 하지 않았다. 최만이 시전 문 위에 올라가 소리쳤다. “내일 아침 배가 들어옵니다! 값이 내립니다!”\n\n“어제도 그랬소!” 누가 소리쳤다.\n\n“오늘은 진짜요!”\n\n그때 뒤쪽에서 수레가 들어왔다. 서창 수레였다. 수레 위에 자루가 가득했다. 사람들이 수레를 향해 몰려갔다. 수레꾼이 소리쳤다. “비켜! 이건 관청 물건이야!”\n\n관청 물건인데 서창에서 나왔다. 나는 그 문장을 곱씹었다.",
+        "visual_prompt": "crowd outside the market at dusk, overturned stall, grain spilled on the street, cart arriving",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "goryeo",
+          "crowd",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "수레를 막고 전표를 사람들 앞에서 읽는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "나는 수레 앞에 섰다. 전표를 떼어 읽었다. 발신인에 죽은 이름이 있었다. 읽는 동안 수레꾼이 나를 밀었다. 나는 넘어지면서도 끝까지 읽었다. 사람들이 수레를 둘러쌌다.",
+            "flag": "stopped-cart"
+          },
+          {
+            "id": "12B",
+            "label": "값을 내리는 조건으로 내 창고를 내놓는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -6,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "“제 이름으로 오늘 저녁부터 절반 값에 팝니다. 대신 내일 아침 관청 장부를 공개하십시오.” 사람들이 술렁였다. 최만이 문 위에서 내려왔다. “자네 미쳤어.” “아닙니다. 계산한 겁니다.”",
+            "flag": "opened-market"
+          },
+          {
+            "id": "12C",
+            "label": "수레를 세우고 서창의 주인 이름을 소리친다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“서창 주인이 누구요!” 수레꾼이 대답하지 않았다. “관청 물건이라면서 왜 서창에서 나옵니까.” 그는 수레를 돌렸다. 곡식이 길에 쏟아졌다. 사람들이 그것을 주웠다. 아무도 그를 막지 않았다.",
+            "flag": "asked-owner",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "새벽 · 나루",
+        "situation": "새벽에 나루에 갔다. 배가 들어오지 않았다. 대신 창고 배 한 척이 닻을 올리고 있었다. 뱃전에 사람이 서 있었다. 마흔은 넘어 보이는데, 눈은 여든 같았다.\n\n나는 그를 알아봤다. 십오 년 만이었다.\n\n“아버지.”\n\n그가 나를 봤다. 놀라지 않았다. “커졌구나.”\n\n“무덤에 누가 있습니까.”\n\n“아무도.” 그가 담담하게 말했다. “나를 죽은 것으로 해야 장부가 살아남아. 그게 장사야.”\n\n배 위에서 자루가 내려오고 있었다. 서창의 자루였다. 값이 오르는 동안 곡식을 실어 나르는 배. 사람들이 굶는 동안.\n\n“어머니는 알고 있었습니까.”\n\n그가 대답하지 않았다. 대신 손을 내밀었다. “같이 가자. 여기서는 다 끝났어.”",
+        "visual_prompt": "dawn river dock, grain ship about to sail, older man on deck reaching out a hand",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "goryeo",
+          "dock",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "손을 잡지 않고 배의 닻줄을 끊는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 9
+            },
+            "outcome_text": "닻줄을 끊었다. 배가 밀려났다. 아버지가 뱃전에 손을 얹고 나를 봤다. “이 배에 곡식이 천 섬이야. 네가 끊으면 개경 사람들이 굶어.” “아닙니다. 이 배를 풀면 관청이 곡식을 내놓습니다.” 서창 문이 열리고 있었다.",
+            "flag": "cut-rope"
+          },
+          {
+            "id": "13B",
+            "label": "배에 오르며 조건을 건다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 6,
+              "luck": 4,
+              "reputation": -2
+            },
+            "outcome_text": "“곡식을 내리면 같이 갑니다.” 아버지가 웃었다. “네가 값흥정을 배웠구나.” 자루가 내려졌다. 사람들이 나루로 몰려왔다. 나는 그 광경을 배 위에서 봤다. 만 명이 넘는 사람이 곡식을 받으러 왔다.",
+            "flag": "boarded-ship"
+          },
+          {
+            "id": "13C",
+            "label": "아버지를 배에서 끌어내린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "나는 뱃전을 넘어 아버지를 잡아당겼다. 그는 저항하지 않았다. 물에 빠졌다. 함께 빠졌다. 물이 차가웠다. 그가 내 팔을 잡았다. 놓지 않았다. 배 위에서 사환이 소리쳤다. “닻줄이요!”",
+            "flag": "pulled-father"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "asked-ship",
+            "label": "배 이름을 두 번 물었다",
+            "line": "어제는 낙랑 배, 오늘은 송 상선. 최만은 배 이름을 두 번 바꿔 말했다.",
+            "choice": {
+              "id": "13D",
+              "label": "그 배 이름을 아버지 앞에서 말한다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 2,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "“행수는 이 배를 낙랑 배라고 했다가 송 상선이라고 했습니다. 아버지는 뭐라고 하셨습니까.” 아버지가 잠깐 눈을 감았다. “그 친구는 입이 싸.” “입이 싼 게 아니라, 배가 두 척이었습니다. 한 척은 서창에, 한 척은 여기.”"
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
-      "id": "gr-ledger-name",
+      "id": "gr-market-name",
       "title": "장부의 마지막 줄",
-      "hint": "세금 장부를 고치지 말고, 사람을 먼저 세어 보세요.",
+      "hint": "값을 읽기 전에 이름을 읽으세요. 장부에 지운 줄을 찾아내면 열립니다.",
       "condition": {
         "min_stats": {
-          "reputation": 36
+          "reputation": 58
         },
         "tags_all": [
           "정직"
@@ -553,15 +1075,15 @@
       }
     },
     "hidden_ending": {
-      "title": "값을 모르는 상인",
-      "description": "개경에서 값을 모르는 상인은 바보라 불린다. 그런데 이상하게, 그 바보에게만 사람이 먼저 물건을 맡겼다. 장부에 적히지 않은 신용이 개경에서 가장 비싼 값이 되었다.",
+      "title": "값을 모르는 사람",
+      "description": "곡식은 결국 풀렸다. 값이 내려간 날 시전 사람들은 아무 말도 하지 않았다. 서창 문에는 새 자물쇠가 걸렸고, 아버지의 장부는 관청 창고 맨 아래에 묶였다. 그 뒤로 개경에는 값이 오르면 장부를 먼저 보는 젊은 상인이 하나 생겼다.",
       "condition": {
         "min_stats": {
-          "reputation": 42,
-          "luck": 44
+          "reputation": 60,
+          "wealth": 34
         },
         "items_all": [
-          "gr-ledger"
+          "gr-abacus"
         ],
         "tags_all": [
           "정직"
@@ -571,27 +1093,27 @@
     },
     "endings": {
       "legendary": {
-        "title": "시전을 움직인 이름",
-        "description": "당신이 값을 부르면 시전이 따라 움직였다. 송 상인도, 서리도 당신의 이름을 먼저 확인했다.",
+        "title": "값을 내린 사람",
+        "description": "그 겨울 개경의 곡식 값은 세 배에서 되돌아왔다. 시전은 새 행수를 뽑았고, 그 자리에 아버지 이름은 없었다. 장부의 마지막 줄은 비어 있었다. 비어 있는 줄이 제일 정확하다고 사람들은 말했다.",
         "condition": {
           "min_stats": {
-            "reputation": 45,
-            "wealth": 27
+            "reputation": 58,
+            "wealth": 30
           }
         }
       },
       "normal": {
         "title": "한 칸의 상인",
-        "description": "시전 한 칸, 장부 한 권. 크게 벌지 않았지만 값을 속이지도 않았다.",
+        "description": "좌판 하나로 겨울을 났다. 곡식 값은 봄에 내렸다. 시전 사람들은 나를 다시 불러 주지 않았지만, 거리 사람들은 여전히 내 좌판을 찾았다.",
         "condition": {
           "min_stats": {
-            "reputation": 31
+            "reputation": 40
           }
         }
       },
       "bad": {
         "title": "빈 시전",
-        "description": "값을 쫓다 사람을 잃었다. 시전 한 칸이 비었고, 문에는 자물쇠가 걸렸다.",
+        "description": "겨울에 굶는 사람이 늘었다. 봄에 시전 문이 절반 닫혔다. 나는 다른 고을로 갔다. 그곳에서도 값은 세 배였고, 장부에는 누군가의 아버지 이름이 적혀 있었다.",
         "condition": {}
       }
     }

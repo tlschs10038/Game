@@ -3,39 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-04",
     "date": "2026-12-04",
-    "generated_at": "2026-12-04T21:00:00+09:00",
-    "generator": "factory-v1",
-    "source": "archive-backfill",
+    "generated_at": "2026-12-08T07:39:42+09:00",
+    "generator": "manual-translation",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "2086 orbital data courier, ten turns of chips",
-    "meta_description": "Become a 2086 data courier between orbital stations. Ten choices before censorship, fares and automation.",
+    "page_title": "2086: The Orbital Data Courier",
+    "meta_description": "A checkpoint flagged one record as void. No owner, number 117. Twelve scenes. My registration number was 117 too.",
     "keywords": [
-      "2086 courier",
-      "orbital station",
-      "data chip",
-      "sci-fi story",
-      "interactive fiction"
+      "2086 orbit",
+      "data courier",
+      "void record",
+      "record deletion",
+      "era possession"
     ],
-    "og_title": "2086, the data courier in orbit",
-    "og_description": "A weightless chip with a heavy price. Ten choices across the orbital stations.",
+    "og_title": "2086: The Orbital Data Courier",
+    "og_description": "Data has no weight. Its price is heavy. The price was my name.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-04"
   },
   "sns_promo_post": {
-    "text": "A weightless chip with a heavy price. Ten choices across the orbital stations. #AnUnlivedToday #scifi #10turnlife",
+    "text": "One void record. No owner, number 117. And my registration number was 117 too. #AnUnlivedToday #OrbitalCourier #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#scifi",
-      "#10turnlife"
+      "#OrbitalCourier",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "2086, a data courier in orbit",
-    "era_hook": "Data has no weight. Its price does.",
-    "era_intro": "2086. Data still travels between Earth and orbit by hand, because there is a last stretch that automation cannot take. You are the courier who crosses that stretch. Today's load is a single data chip, and the recipient is somewhere among three orbital stations.",
-    "era_visual_style": "orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+    "era_title": "2086: The Orbital Data Courier",
+    "era_hook": "Data has no weight. Its price is heavy.",
+    "era_intro": "In 2086 I ride a courier shuttle around orbital ring three. Twenty-three deliveries a day, one chip to one person.\n\nOn this ring a person exists as a record. Without a record the doors do not open.\n\nToday a checkpoint flagged one chip as void. A record with no owner. Number 117.\n\nThe company told me to recover it. The inspector told me to forget it. And 117 was also my registration number.",
+    "era_visual_style": "orbital station corridor in 2086, sealed data cases, cold blue strip lights, cargo drones, thin atmosphere haze, flat vector illustration, limited palette, steel blue and warning amber, subtle grain",
     "visual_era": "sci_future",
     "trending_keywords_used": [
       "데이터 검열",
@@ -48,337 +48,207 @@
       "luck": 48,
       "reputation": 40
     },
-    "game_over_reason": "The chip was recovered and your name was erased from the delivery record.",
+    "game_over_reason": "The record was deleted. The door would not open.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "Pre-flight inspection. One chip, one oxygen tank, and today's route on the screen.",
-        "visual_prompt": "orbital dock, cargo crates, holographic route, cold light, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "scene": "Night · Orbital checkpoint",
+        "situation": "The air got heavier when the checkpoint door closed. They told me to put the delivery bag on the scanner. Eleven chips passed. The last one set off the alarm.\n\n“Void.”\n\n“What does that mean.”\n\n“A record with no owner.” The inspector turned the screen to me. In the registration field: 117. The name field was empty. “You do not deliver this. Where did you get it.”\n\n“From the returns box. Standard procedure.”\n\n“Procedure requires a name.” He picked up the chip. “This is a deletion-requested record. Not a delivery. A recovery.”\n\nBehind me the next courier waited. I looked at the chip in his hand. Small writing on the label. Sender number. 117.",
+        "visual_prompt": "orbital checkpoint, scanner alarm, sealed data chip in an inspector hand",
         "visual_category": "era",
         "visual_tags": [
           "sci_future",
-          "dock",
-          "dawn"
+          "checkpoint",
+          "chip"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "Take the fastest route",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": 4,
-              "luck": -3,
-              "reputation": 1
-            },
-            "outcome_text": "You arrived early. But you passed two inspections on the way.",
-            "flag": "fast-route"
-          },
-          {
-            "id": "1B",
-            "label": "Take the route that leaves a record",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 0,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "Slow, but the route was logged. That record saved you later.",
-            "flag": "recorded-route"
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "A station trader offers double the fee if you let him copy the chip once.",
-        "visual_prompt": "narrow station corridor, glowing chip in a case, two figures, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "corridor",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "Allow the copy",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 7,
-              "luck": -6,
-              "reputation": -4
-            },
-            "outcome_text": "The fee doubled. The recipient's warning alarm went off the next day.",
-            "flag": "copied-chip"
-          },
-          {
-            "id": "2B",
-            "label": "Refuse",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -1,
-              "luck": 2,
-              "reputation": 3
-            },
-            "outcome_text": "The trader shrugged. The chip stayed original.",
-            "flag": "no-copy"
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 3,
-        "is_issue_event": true,
-        "situation": "An orbital inspection crew wants to see the contents of the chip. It is not in the regulations, but their guns are.",
-        "visual_prompt": "checkpoint with scanners, uniformed figures, cold neon, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "checkpoint",
-          "tension"
-        ],
-        "choices": [
-          {
-            "id": "3A",
-            "label": "Show them",
+            "label": "Hand over the chip and leave",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 2,
-              "luck": 0,
-              "reputation": -5
-            },
-            "outcome_text": "The inspection passed. The recipient said the data had shrunk."
-          },
-          {
-            "id": "3B",
-            "label": "Hide the encryption key",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -9,
-              "wealth": -2,
-              "luck": -4,
-              "reputation": 4
-            },
-            "outcome_text": "The scanner beeped three times. It never opened."
-          },
-          {
-            "id": "3C",
-            "label": "Hand over a blank chip and hide the real one in the oxygen tank",
-            "tags": [
-              "과감",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -6,
+              "health": -2,
               "wealth": 2,
               "luck": -3,
-              "reputation": 3
-            },
-            "outcome_text": "The crew stared at the blank chip for a long time, then returned it. The gun lowered.",
-            "requires": {
-              "traits_any": [
-                "nameless-prodigy",
-                "golden-spoon"
-              ]
-            }
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "In the station waiting room there are three hours until the next shuttle. Your oxygen is running a little short.",
-        "visual_prompt": "waiting lounge with oxygen gauge, long window, stars, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "lounge",
-          "rest"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "Buy a new oxygen tank",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -10,
-              "luck": 0,
-              "reputation": 0
-            },
-            "outcome_text": "Breathing came easy. The account grew a little lighter."
-          },
-          {
-            "id": "4B",
-            "label": "Conserve and push through",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -10,
-              "wealth": -1,
-              "luck": 1,
-              "reputation": 0
-            },
-            "outcome_text": "Your head swam. The shuttle arrived on time."
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "You find usable parts in an abandoned cargo bay.",
-        "visual_prompt": "abandoned cargo bay, scattered components, dim light, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "cargo",
-          "find"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "Sell them for cash",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 7,
-              "luck": -2,
               "reputation": -1
             },
-            "outcome_text": "The parts fetched a good price. But the repair shop remembered my name."
+            "outcome_text": "I handed it over. He put it in an envelope and sealed it. The delivery was cancelled. The system recorded that I had refused a delivery. That went into my evening review.",
+            "flag": "handed-chip"
           },
           {
-            "id": "5B",
-            "label": "Donate them to the repair shop",
+            "id": "1B",
+            "label": "Insist the chip came from the returns box",
             "tags": [
-              "의리"
+              "정직"
             ],
             "stat_change": {
               "health": -4,
               "wealth": -2,
-              "luck": 2,
-              "reputation": 4
+              "luck": 4,
+              "reputation": 3
             },
-            "outcome_text": "The mechanic bowed. The next repair was free."
-          }
-        ],
-        "visual_group": "windfall"
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "An automation company says it will cut couriers. Hand over your route and there is a bonus.",
-        "visual_prompt": "corporate office with holographic charts, two chairs, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "office",
-          "deal"
-        ],
-        "choices": [
+            "outcome_text": "“Check the returns log. I did not put it in.” He opened the log. The chip was not there. He looked at me. “If it is not in the log, you brought it.”",
+            "flag": "claimed-bin"
+          },
           {
-            "id": "6A",
-            "label": "Hand over the route",
+            "id": "1C",
+            "label": "Watch closely while he seals the chip",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 5,
-              "luck": 0,
-              "reputation": -5
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "The bonus arrived. The next week, three colleagues disappeared from the delivery list."
-          },
-          {
-            "id": "6B",
-            "label": "Refuse and talk to the others",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "The couriers gathered. The company postponed its decision."
-          },
-          {
-            "id": "6C",
-            "label": "Copy the record and leave it behind instead",
-            "tags": [
-              "정직",
-              "과감"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -3,
-              "luck": 1,
-              "reputation": 4
-            },
-            "outcome_text": "The company took the route; the couriers kept the record. Both remembered my name.",
+            "outcome_text": "He put the chip in an envelope and sealed it. He wrote the number on the seal. 117. Then he did not put the envelope in the drawer. He put it in his coat pocket. That was not procedure.",
+            "flag": "saw-pocket",
             "requires": {
-              "items_all": [
-                "sf-chip"
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
               ]
             }
           }
         ],
-        "visual_group": "deal",
-        "echoes": [
-          {
-            "flag": "no-copy",
-            "label": "The chip you never copied",
-            "line": "One of the couriers heard you refused the copy at the station. They let you into the meeting without asking why.",
-            "choice": {
-              "id": "6D",
-              "label": "Speak for the couriers with a clean chip",
-              "tags": [
-                "정직"
-              ],
-              "stat_change": {
-                "health": -3,
-                "wealth": -2,
-                "luck": 3,
-                "reputation": 7
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the delivery chips by receiving ring.",
+          "hint": "Read each ring number. One chip has no owner.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "ring1",
+                "label": "Ring one",
+                "icon": "1"
               },
-              "outcome_text": "I had never sold a copy of a chip. That was enough for them to trust my record as evidence."
+              {
+                "id": "ring3",
+                "label": "Ring three",
+                "icon": "3"
+              },
+              {
+                "id": "void",
+                "label": "Void",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "Medical record",
+                "note": "ring one",
+                "bin": "ring1"
+              },
+              {
+                "id": "c2",
+                "label": "Shift record",
+                "note": "ring three",
+                "bin": "ring3"
+              },
+              {
+                "id": "c3",
+                "label": "No label",
+                "note": "number 117",
+                "bin": "void"
+              }
+            ]
+          },
+          "win": {
+            "text": "Twelve chips sorted. The label fell off the one in the void slot. Under it another number was etched. 117.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-chips"
+          },
+          "lose": {
+            "text": "A chip fell and rolled. The checkpoint floor was magnetically cleaned. The chip went into the drain.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
             }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Before dawn · The courier shuttle",
+        "situation": "The shuttle was small. Four seats, one cargo bay. Outside the window the ring turned slowly.\n\nThe terminal chimed. Company security. Text only. “Courier Han Doyun. Item 117 is removed from today's delivery list. It is a recovery target. Failure to recover is a contract breach.”\n\n117. The number from the checkpoint.\n\n“Who does the recovery.”\n\n“The checkpoint handles it.”\n\n“The chip went into the inspector's pocket.”\n\nNo answer. The screen froze for three seconds. Those three seconds were oddly long. Then new text. “That information is unavailable.”",
+        "visual_prompt": "delivery shuttle cabin, cargo bay, warning message on a screen, orbital window",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "shuttle",
+          "message"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Comply and remove it from the list",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I deleted 117. The screen went quiet. The day's deliveries went smoothly. My score went up. At home I thought of the label. 117. I decided never to think about it again.",
+            "flag": "obeyed"
+          },
+          {
+            "id": "2B",
+            "label": "Look up the inspector's identity",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "No name came up. Only a department. Recovery Management. I had never heard of that department in a delivery company.",
+            "flag": "checked-inspector"
+          },
+          {
+            "id": "2C",
+            "label": "Ask the company who sent 117",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "“Who is the sender of item 117.” The answer was fast. “Sender information is not provided to couriers.” “There is no recipient either.” This time no answer came. Thirty minutes later the terminal chimed. “Counselling is available during business hours.”",
+            "flag": "asked-sender"
           }
         ]
       },
       {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "A crowd fills the station plaza. They are protesting a fare increase.",
-        "visual_prompt": "station plaza, crowd, banners, neon reflections, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "turn": 3,
+        "is_issue_event": true,
+        "scene": "Morning · Ring three plaza",
+        "situation": "People had gathered in the ring three plaza. A notice said the orbital toll would double next month.\n\n“Double and I cannot go,” an old man beside me said. “The hospital is on ring one.”\n\n“Data has no weight, so why does the toll go up.”\n\nNo answer came. An advertisement played instead. Orbital Logistics: your records, safely. I read that sentence and my hand stopped. Safely. Records, safely. That is how they say deleted.",
+        "visual_prompt": "ring three plaza with a crowd under a fare increase screen, orbital dome",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "sci_future",
           "plaza",
@@ -386,159 +256,554 @@
         ],
         "choices": [
           {
-            "id": "7A",
-            "label": "Stand with the protest",
+            "id": "3A",
+            "label": "Collect signatures against the toll increase",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -9,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 4
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
             },
-            "outcome_text": "You raised your voice. The next day the fare was unchanged."
+            "outcome_text": "I collected in the plaza. Over a hundred. The old man could not hold a pen, so I wrote it for him. Three characters. He checked it several times. “This does not get erased, does it.”",
+            "flag": "signed-petition"
           },
           {
-            "id": "7B",
-            "label": "Carry the load past the crowd",
+            "id": "3B",
+            "label": "Leave the plaza and keep delivering",
             "tags": [
-              "안전"
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 6,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "I kept delivering. Twenty-three today. The bonus came with it. In the evening the plaza screen was dark. So were the people. As if nothing had happened."
+          },
+          {
+            "id": "3C",
+            "label": "Read the fine print on the plaza screen",
+            "tags": [
+              "계산"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": -3
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "The delivery was on time. The noise of the plaza fell away behind me."
+            "outcome_text": "Small writing under the notice. Record retention depends on your plan. Plan. So a person's record disappears depending on a plan. I wrote the sentence in my terminal.",
+            "flag": "read-fine",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
           }
-        ],
-        "visual_group": "crowd"
+        ]
       },
       {
-        "turn": 8,
+        "turn": 4,
         "is_issue_event": false,
-        "situation": "Micro-debris grazes the delivery craft outside orbit. The oxygen alarm sounds.",
-        "visual_prompt": "damaged delivery pod, flashing warning, debris field, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "scene": "Noon · The checkpoint",
+        "situation": "I had to pass the checkpoint again in the afternoon. The same inspector was there. This time he recognised me.\n\n“That chip.” He said it quietly. “Forget it.”\n\n“What do you mean forget it.”\n\n“It has already been processed.” He held out his hand. “Bag.”\n\nI handed it over. He ran the scan twice. The second pass was not procedure. When the screen showed nothing he nodded and pressed the stamp. A pass stamp. The hand pressing it shook slightly.\n\n“May I ask one thing,” I said. “Who was 117.”\n\nHe set the stamp down. “Do not ask that question. That is what I was taught too.”",
+        "visual_prompt": "checkpoint counter, stamp press, two scans, inspector uneasy",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "sci_future",
-          "pod",
-          "danger"
+          "checkpoint",
+          "stamp"
         ],
         "choices": [
           {
-            "id": "8A",
-            "label": "Patch it and keep going",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -2,
-              "luck": -3,
-              "reputation": 2
-            },
-            "outcome_text": "The patch held. My hands shook; the chip was safe."
-          },
-          {
-            "id": "8B",
-            "label": "Turn back to the station",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -10,
-              "luck": 1,
-              "reputation": -1
-            },
-            "outcome_text": "The delivery was a day late. The recipient waited."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "The recipient has disappeared. There is nowhere to deliver the chip, and only a recall request comes in.",
-        "visual_prompt": "empty station locker, chip in hand, red notice, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "sci_future",
-          "locker",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "Answer the recall",
+            "id": "4A",
+            "label": "Take the stamped pass and go",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": -4,
+              "health": -1,
               "wealth": 2,
-              "luck": 0,
-              "reputation": -4
+              "luck": 1,
+              "reputation": 1
             },
-            "outcome_text": "The chip was recovered. The record shows it undelivered."
+            "outcome_text": "I took the pass. A red stamp on paper. Nobody uses paper now, except this checkpoint. The reason is simple. Paper leaves a mark even when you erase it."
           },
           {
-            "id": "9B",
-            "label": "Go looking for another recipient",
+            "id": "4B",
+            "label": "Ask the inspector for the processing record",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "“Show me 117's processing record. I carried it.” He looked at me a long time. Then he turned the screen. One line. Recovery complete. Processed by: self. Self. Me.",
+            "flag": "saw-record"
+          },
+          {
+            "id": "4C",
+            "label": "Look at the inspector's coat pocket",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": -1
+            },
+            "outcome_text": "The pocket was empty. Where the chip had been. A seal label stuck out. The label marked 117. He noticed my look and put his hand in the pocket.",
+            "flag": "saw-label",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Press the pass stamp exactly where it belongs.",
+          "hint": "Move the stamp to the marked spot on the pass and press hard.",
+          "data": {
+            "x": 0.6,
+            "y": 0.5,
+            "pressLabel": "도장 찍기"
+          },
+          "win": {
+            "text": "The stamp came out clean. Small numbers were printed under the pass. 117. This stamp carries the number with it.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "stamped"
+          },
+          "lose": {
+            "text": "The stamp smeared. The inspector took out a fresh pass. “Here. Be quiet.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Evening · Ring one housing",
+        "situation": "117's receiving address was ring one housing, block three, unit 1107. The chip was gone but I remembered the address.\n\nI stood at the door and pressed the bell. A footstep inside and then it stopped. I pressed again. The door opened a hand's width. An old man.\n\n“Who are you.”\n\n“Delivery. Number 117.”\n\nHe tried to shut the door. I put my foot in it. “That record. I was meant to deliver it.”\n\nHe stopped. “Who sent it.”\n\n“I do not know. The sender field was empty.”\n\nHe looked at me a long time. “That is my son's record. He disappeared on the ring three years ago.”",
+        "visual_prompt": "apartment door in ring one housing block, old man at the door, evening",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "apartment",
+          "oldman"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Explain what happened at the checkpoint",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -2,
-              "luck": -3,
-              "reputation": 5
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
             },
-            "outcome_text": "You found a name. The chip was delivered and the record erased."
+            "outcome_text": "I told him everything. He put a hand on the wall. “Three years with no word. The company only said accident. And now a record.” He looked at me. “Find that record.”",
+            "flag": "promised"
           },
           {
-            "id": "9C",
-            "label": "Refuse the recall and go to the recipient's last coordinates",
+            "id": "5B",
+            "label": "Ask his son's registration number",
             "tags": [
-              "의리",
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "“What was his number.” “One hundred seventeen,” he said. Something odd went through me as I heard it. A number I had seen often. I opened my terminal to check my own and stopped.",
+            "flag": "asked-number"
+          },
+          {
+            "id": "5C",
+            "label": "Say nothing and turn away",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "I turned. He did not close the door; he stood and watched me. At the end of the corridor I looked back and he was still there. The next day a recovery notice was on his door."
+          }
+        ],
+        "interactive": {
+          "type": "drop_slot",
+          "prompt": "Put the delivery chips into the right receiving boxes.",
+          "hint": "Match names and unit numbers. A chip without an address goes to the void box.",
+          "data": {
+            "variant": "slot",
+            "bins": [
+              {
+                "id": "h1107",
+                "label": "Unit 1107",
+                "icon": "1"
+              },
+              {
+                "id": "h1109",
+                "label": "Unit 1109",
+                "icon": "1"
+              },
+              {
+                "id": "void",
+                "label": "Void box",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "k1",
+                "label": "Han Doyun",
+                "note": "unit 1107",
+                "bin": "h1107"
+              },
+              {
+                "id": "k2",
+                "label": "Park",
+                "note": "unit 1109",
+                "bin": "h1109"
+              },
+              {
+                "id": "k3",
+                "label": "No name",
+                "note": "117",
+                "bin": "void"
+              }
+            ]
+          },
+          "win": {
+            "text": "The chip went into its box. The unit 1107 box chimed once. A footstep inside. The door did not open.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "delivered-117",
+            "item": "sf-chip"
+          },
+          "lose": {
+            "text": "The chip went into the wrong box. The owner took it out and called after me. “Whose is this.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "scene": "Night · The courier waiting room",
+        "situation": "A notice went up on the waiting room screen. From next month ring three deliveries go to automatic drones. Courier contracts will not be renewed.\n\nTen people were in the room. Nobody spoke. One got up and opened his locker. Then everyone opened their lockers.\n\nMy locker was empty. It always was. Contract staff do not get lockers.\n\n“Han Doyun.” Someone called from behind. Recovery Management. Not the checkpoint man. “A word.”\n\n“Say it here.”\n\n“Then here.” He held out paper. “Sign this and your contract renews next month. One condition. You know nothing about 117.”",
+        "visual_prompt": "crew waiting room, lockers, staff from recovery division with a form",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "locker",
+          "offer"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Sign and renew",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 7,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "I signed. I could keep delivering next month. Leaving the room, one colleague looked at me. He said nothing. That look stayed."
+          },
+          {
+            "id": "6B",
+            "label": "Refuse and ask about 117",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "“Who is 117.” He folded the paper. “Your contract will not be renewed.” “Understood. But who is 117.” He smiled briefly. “You keep asking to the end. That is why you were deleted.”",
+            "flag": "refused-form"
+          },
+          {
+            "id": "6C",
+            "label": "Take the paper and read the conditions",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "One line of condition. And below it small print. “This signature is taken as waiving access rights to records concerning 117.” Access rights. Couriers had such rights.",
+            "flag": "read-fine-print",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Before dawn · The repair room",
+        "situation": "The repair room was behind the shuttle depot. One chip reader. Old, but it ran.\n\nMy own chip was gone. Instead I had the label that fell at the checkpoint. The label marked 117. I put it in the reader. Letters came up.\n\nRecord class: deletion requested. Requester: Orbital Logistics, HR. Reason: contract ended.\n\nBelow that, a registration number. 117. And the name field.\n\nThe name field was erased. Something else remained in the hollow. The reader restored it. Three characters. Han Doyun.",
+        "visual_prompt": "repair room at night, chip label in a reader, restored text on screen",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "repair",
+          "label"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Check my own registration number",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "I opened my registration on the terminal. One hundred seventeen. It had been that from the start. The number I was given three years ago when I joined. I looked at the screen a long time. My erased name was still on it.",
+            "flag": "knows-self"
+          },
+          {
+            "id": "7B",
+            "label": "Open the reader and pull the memory",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I opened the back. The memory unit was small. I pulled it and put it in my pocket. The repair room door opened. A mechanic stood there. “What are you doing.” “Repairing it.” He shut the door.",
+            "flag": "took-memory"
+          },
+          {
+            "id": "7C",
+            "label": "Put the label back and leave",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I put the label back in my pocket. I wiped the reader screen. Out in the corridor I stood. The corridor screen showed my delivery score. Twenty-three this month. A number beside my name. 117."
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Restore the erased name.",
+          "hint": "Turn the reader handle and push back the erasure. The name is still there.",
+          "data": {
+            "text": "한도윤",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "Three characters came up. Han Doyun. My name. Requester: Orbital Logistics, HR.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-name"
+          },
+          "lose": {
+            "text": "The screen went dark. The reader had overheated. I stood in the dark holding the label.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Morning · Ring three corridor",
+        "situation": "In the morning my boarding was refused. The terminal said eligibility under review.\n\n“When does it finish.”\n\n“We will let you know when the review is done.”\n\nAt the end of the corridor the recovery man stood. He came over. “Han Doyun. You cannot board today.” “Why.” “On record.” He showed me the terminal. My status read: deletion request received.\n\n“I never requested deletion.”\n\n“The requester is the company.” He said it very quietly. “When a contract ends the record ends. You signed that three years ago.”",
+        "visual_prompt": "boarding gate, access denied screen, recovery staff blocking the corridor",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "gate",
+          "denied"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Find the contract and check the clause",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "The copy was on my terminal. Twenty-three pages. The clause was on the last. “On contract end the company retains work records and the courier's personal record may be deleted.” I read it three times.",
+            "flag": "read-contract"
+          },
+          {
+            "id": "8B",
+            "label": "Push past him down the corridor",
+            "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -7,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 6
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 1
             },
-            "outcome_text": "No one was in the empty room to take the chip. A child opened the door.",
-            "requires": {
-              "min_stats": {
-                "wealth": 55
-              }
-            }
-          }
-        ],
-        "visual_group": "crisis",
-        "echoes": [
+            "outcome_text": "I went in with my shoulder. He held me. The corridor alarm went off. The door closed automatically. I stood at the glass and watched the shuttle leave. A drone was loaded in my seat."
+          },
           {
-            "flag": "recorded-route",
-            "label": "The route that was logged",
-            "line": "The route record you chose on the first day is the only proof that this recipient ever existed.",
-            "choice": {
-              "id": "9D",
-              "label": "Submit the route record as proof",
-              "tags": [
-                "정직"
-              ],
-              "stat_change": {
-                "health": -2,
-                "wealth": 0,
-                "luck": 5,
-                "reputation": 6
-              },
-              "outcome_text": "The record showed every checkpoint and every hour. The recall was withdrawn, and the recipient had a name again."
+            "id": "8C",
+            "label": "Ask him who reads my record",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "“Who reads my record. After the deletion.” He paused. “HR.” “Why does HR read my work record.” “Not the record…” He swallowed it. “Just go back.”",
+            "flag": "asked-viewer"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Noon · The plaza",
+        "situation": "A new notice went up on the plaza screen. As compensation for the toll increase, they would start a record retention service. Pay more and your record is kept longer.\n\n“Why pay to keep a record.” The old man shouted. People turned.\n\nThe screen answered. Your record is your asset.\n\nI read that and laughed. Asset. Then what is deleting an asset. Recovery. I put the words side by side. If you cannot pay, the record goes. If the record goes, the person goes. On this ring a person exists as a record.",
+        "visual_prompt": "plaza screen announcing record storage fee, crowd below, dome light",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "plaza",
+          "screen"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Gather the people who cannot pay",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "I put a sheet of paper on a plaza pillar. Name and number. Twenty people wrote. One of them was me. 117. The old man saw my number. “That is my son's number.”",
+            "flag": "gathered"
+          },
+          {
+            "id": "9B",
+            "label": "Pay and buy my record's retention",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -8,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I paid. A month's retention cost five days of courier bonus. When the payment went through the terminal showed retention guaranteed. Even seeing it, I was not easy. What I had bought was time, not a record.",
+            "flag": "paid-storage"
+          },
+          {
+            "id": "9C",
+            "label": "Find where the record server is",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "There was a door behind the plaza screen. Staff only. A sign beside it: record archive server, ring three. A number pad. Four digits.",
+            "flag": "found-server",
+            "requires": {
+              "traits_any": [
+                "street-smart",
+                "sharp-eye"
+              ]
             }
           }
         ]
@@ -546,101 +811,313 @@
       {
         "turn": 10,
         "is_issue_event": false,
-        "situation": "The last shuttle back to Earth. The station people see you off.",
-        "visual_prompt": "boarding gate, small crowd, shuttle window with earth below, orbital station interior, neon signage, cargo drones, cold cyan palette, flat vector illustration",
+        "scene": "Night · The record archive",
+        "situation": "The plaza door was locked. Four digits. I did not know the code, but I knew one number. 117. With a leading zero it makes four.\n\nThe door opened. The server made a cold sound. Records live in cold places.\n\nI opened the terminal. Record 117 was there. Playing it showed video from three years ago. Inside a shuttle. A man sat. The camera caught his face. It was me.\n\nOn the video I said: “I am leaving a record. This company deletes people when contracts end. My name is Han Doyun, registration 117.”\n\nAnd the video cut.",
+        "visual_prompt": "cold server room, record playback of the narrator three years ago",
         "visual_category": "event",
+        "visual_group": "windfall",
         "visual_tags": [
           "sci_future",
-          "gate",
-          "dawn"
+          "server",
+          "record"
         ],
         "choices": [
           {
             "id": "10A",
-            "label": "Promise the next delivery",
+            "label": "Copy the record",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "The copy started. It stopped at ten percent. I started it again. Forty. The server room got warmer. Someone outside had cut the cooling.",
+            "flag": "copied-record"
+          },
+          {
+            "id": "10B",
+            "label": "Bring the old man to watch it with me",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I brought him. We watched together. He touched the screen. “This is not my son.” “What.” “This is the man who delivered my son's record three years ago.” It took me a long time to understand that.",
+            "flag": "watched-with-oldman"
+          },
+          {
+            "id": "10C",
+            "label": "Delete the record",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I entered the delete command. The progress rose. It stopped at ninety-five. Five percent left. I could not see the last five percent. The server locked itself.",
+            "flag": "deleted-self",
+            "requires": {
+              "items_all": [
+                "sf-chip"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the server room's number lock.",
+          "hint": "The number is my registration number. Four digits.",
+          "data": {
+            "cue": "117. A leading zero makes four."
+          },
+          "win": {
+            "text": "The lock released. The server room door opened. Cold air poured out. Records are always kept cold.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-server",
+            "item": "sf-chip"
+          },
+          "lose": {
+            "text": "The lock held. Three wrong tries set off the alarm. The corridor lights came on.",
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Before dawn · The server room",
+        "situation": "I played the last part of the video again. Before turning the camera off the man said one more thing. “If anyone sees this record, check my number.”\n\nI checked the number. 117.\n\nMy registration number is also 117. I got it when I joined three years ago. But the man in the video was 117 three years ago. Two people cannot share one number.\n\nWhen one person disappears a number is freed, and that number goes to the next person.\n\nOnly then did I understand. The number had not come to me. Someone's number had come to me. And that someone was now looking at me from the screen.",
+        "visual_prompt": "server room, two record files with the same number on screen",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "server",
+          "twist"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Find the last thing he said",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "I ran twenty more minutes. At the end there was a stretch with sound only. The man said: “The person who erased me was not the company. It was the person who hired someone to replace me.”",
+            "flag": "heard-last"
+          },
+          {
+            "id": "11B",
+            "label": "Open the HR record and find my recruiter",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "The HR record would not open. The job posting remained. Three years ago. Requirements: orbital delivery experience. Skill: record management. Reading it, my hands shook. I had not come to this company for this job.",
+            "flag": "found-hiring"
+          },
+          {
+            "id": "11C",
+            "label": "Tell the old man",
             "tags": [
               "의리"
             ],
             "stat_change": {
               "health": -4,
               "wealth": -1,
-              "luck": 2,
-              "reputation": 3
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "People waved. The promise stayed in the record."
-          },
+            "outcome_text": "I called him. “I found your son's record. But that record is not your son's.” He was silent a long time. “Then where is my son.” I could not answer. I looked out of the server room window. The ring was turning.",
+            "flag": "told-oldman"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Morning · The ring",
+        "situation": "Morning came. There is no morning on the ring. The lights decide the time. When the lights came up the server room came up with them.\n\nA message from Recovery Management waited. “Han Doyun. You found the record. Now choose. Hand over the record and your contract renews. Do not hand it over and the record is deleted. Both are records.”\n\nI looked at the screen a long time. Deleted and I am not. Handed over and I am, but knowing nothing.\n\nOutside, the ring turned. Everyone on that ring exists as a record. A person without a record cannot walk here. The doors do not open.",
+        "visual_prompt": "server room at artificial morning, final message on screen, orbit outside",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "server",
+          "choice"
+        ],
+        "choices": [
           {
-            "id": "10B",
-            "label": "Sit down quietly",
+            "id": "12A",
+            "label": "Publish the record in the plaza",
             "tags": [
-              "안전"
+              "의리"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 1,
-              "luck": 0,
-              "reputation": 0
+              "health": -6,
+              "wealth": -4,
+              "luck": 7,
+              "reputation": 9
             },
-            "outcome_text": "Earth grew larger outside the window. My body was easy and my mind quiet."
+            "outcome_text": "I routed it to the plaza screen. The record went up. Three-year-old video, two numbers the same, the job posting. People gathered. Nobody spoke in front of the screen. The old man came forward and pointed. “This is not my son. But this is the man who found my son.”",
+            "flag": "published"
+          },
+          {
+            "id": "12B",
+            "label": "Hand over the record and renew",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 10,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I handed it over. The contract renewed. The next month's delivery list came. At the bottom was 117. Recovery target. I looked at that line a long time. And left the list open."
+          },
+          {
+            "id": "12C",
+            "label": "Keep the record and leave the ring",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -6,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I left the record on the server. I cancelled the delete and split copies in three places. And I boarded a shuttle. Not a delivery this time. A run. There is one door out of the ring, and it costs.",
+            "flag": "left-orbit"
           }
         ],
-        "visual_group": "crowd"
+        "echoes": [
+          {
+            "flag": "saw-record",
+            "label": "Processed by: self",
+            "line": "The processing record said it. Recovery complete. Processed by: self.",
+            "choice": {
+              "id": "12D",
+              "label": "Put that record on the screen",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "“The processor of 117 is listed as self. But I never processed it. It says that because my number is 117.” Two 117s appeared side by side on the screen. Same number, two people."
+            }
+          },
+          {
+            "flag": "asked-number",
+            "label": "The number the old man said",
+            "line": "The old man said his son's number. One hundred seventeen. The same as mine.",
+            "choice": {
+              "id": "12E",
+              "label": "Show him my number",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 6,
+                "reputation": 5
+              },
+              "outcome_text": "I held the terminal out to him. My registration, 117. He looked from the screen to me. “Then where did my son's number go.” “It was freed. When a number is freed it goes to the next person. That was me.”"
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
       "id": "sf-chip-name",
-      "title": "A Record That Was Not Erased",
-      "hint": "Choose the road that leaves a record rather than the fastest one.",
+      "title": "The Record That Would Not Erase",
+      "hint": "Choose the road that leaves a record over the fast one. Check the number to the end.",
       "condition": {
         "min_stats": {
-          "reputation": 37
+          "reputation": 54
         },
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
     },
     "hidden_ending": {
-      "title": "A Name Without Weight",
-      "description": "The data was erased, but the memory of those who received it was not. Somewhere in orbit your name remains, not as a file but as a person.",
+      "title": "A Name With No Weight",
+      "description": "The record stayed and the number was recovered. The orbital office changed its rule and registration numbers are now kept with a person's name. Since then ring three courier numbers are never reused. 117 is empty. An empty number points at one man.",
       "condition": {
         "min_stats": {
-          "reputation": 42,
-          "luck": 42
+          "reputation": 56,
+          "luck": 52
         },
         "items_all": [
           "sf-chip"
         ],
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
     },
     "endings": {
       "legendary": {
-        "title": "The Last Delivery in Orbit",
-        "description": "The censors could not read your route. The data arrived on time, and your name stayed outside the record.",
+        "title": "The Last Delivery on the Ring",
+        "description": "On the day the record went public the ring three plaza screen stayed lit for three hours. Recovery Management was abolished and registration numbers were never reused. The last delivery went to slot 117. The recipient field was empty.",
         "condition": {
           "min_stats": {
-            "reputation": 44,
-            "wealth": 26
+            "reputation": 54,
+            "wealth": 28
           }
         }
       },
       "normal": {
-        "title": "One Clean Run",
-        "description": "The chip arrived and the body returned. Orbit turned quietly again today.",
+        "title": "One Safe Run",
+        "description": "The contract renewed. Deliveries go on. Only now I read to the bottom of the list every time before I open it. To see whether 117 is there. Not yet.",
         "condition": {
           "min_stats": {
-            "reputation": 32
+            "reputation": 40
           }
         }
       },
       "bad": {
         "title": "The Recovered Chip",
-        "description": "The chip was recovered and the route deleted. All that remained was an empty oxygen tank.",
+        "description": "The record was deleted and the number returned. Drones fly the shuttles now. A new advertisement hangs over ring three plaza. Your records, safely.",
         "condition": {}
       }
     }

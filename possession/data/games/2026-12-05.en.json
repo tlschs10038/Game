@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-05",
     "date": "2026-12-05",
-    "generated_at": "2026-12-07T11:03:50+09:00",
+    "generated_at": "2026-12-08T07:40:11+09:00",
     "generator": "manual-translation",
-    "source": "archive-backfill",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "Ruined kingdom, ten oaths of the last knight",
-    "meta_description": "Become the last knight of a fallen kingdom. Ten choices between an empty throne, raiders and the oath still written on parchment.",
+    "page_title": "Ruined Kingdom: The Knight Without a Name",
+    "meta_description": "The king lies dead at the gate, and beside him an oath with my signature on it. Twelve scenes, one erased name.",
     "keywords": [
       "ruined kingdom",
-      "last knight",
-      "oath",
-      "fantasy story",
-      "life simulation"
+      "knight without a name",
+      "royal oath",
+      "empty throne",
+      "era possession"
     ],
-    "og_title": "Ruined kingdom, the last knight with no name",
-    "og_description": "The king is gone and only the oath remains. Ten days at a broken gate.",
+    "og_title": "Ruined Kingdom: The Knight Without a Name",
+    "og_description": "The king is gone and only the oath remains. My name was written on it.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-05"
   },
   "sns_promo_post": {
-    "text": "The king is gone and only the oath remains. Ten days of the last knight in a ruined kingdom. #AnUnlivedToday #10turnlife",
+    "text": "The king lay dead at the gate and beside him an oath with my signature. I had stood with my back to that gate all night. #AnUnlivedToday #KnightWithoutName #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#10turnlife"
+      "#KnightWithoutName",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "A ruined kingdom, the knight who lost his name",
-    "era_hook": "The king is gone and only the oath remains. Today you choose who keeps it.",
-    "era_intro": "The kingdom has fallen, but the knight's oath is still written on the parchment. The wall is half down, and the people left call each other by their places, not their names. You are the last knight. This morning three people stand before the ruined gate. Each asks for something different.",
-    "era_visual_style": "ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+    "era_title": "Ruined Kingdom: The Knight Without a Name",
+    "era_hook": "The king was dead, and my signature lay beside him on the ice.",
+    "era_intro": "The kingdom is half fallen. The wall stands and the grain is gone. The king has kept the gate shut for ten years.\n\nI am the knight commander who holds that gate. Until last night I stood with my back to it, facing inward.\n\nAt dawn the gate opened. The king lay outside. A dark mark on his neck and a sword in his hand.\n\nBeside him was an oath. My name on it, in my own hand. The man who killed the king.",
+    "era_visual_style": "ruined stone kingdom gate at dawn, broken banners in mud, a bare sword, dead grass plain beyond the wall, flat vector illustration, limited palette, muted iron grey and ember orange, subtle grain",
     "visual_era": "fantasy",
     "trending_keywords_used": [
       "왕위 공백",
@@ -47,339 +48,907 @@
       "luck": 50,
       "reputation": 44
     },
-    "game_over_reason": "The gate came down, and there was no one left to hear the oath.",
+    "game_over_reason": "The gate shut. The commander's name was thrown outside the wall.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "Before the ruined gate, three people ask for different things. Who do you see first?",
-        "visual_prompt": "ruined castle gate, three figures waiting, grey morning, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "scene": "Dawn · Before the gate",
+        "situation": "When the gate opened there was frost on the ground, not snow. The king lay on it. A dark mark on his neck and a sword in his hand.\n\nBeside him an oath had fallen. Paper the royal clerk uses. The sentence read: the knight commander killed the king. The kingdom therefore casts him out.\n\nAt the bottom was a signature. My name. In my handwriting.\n\n“Commander.” Someone behind me spoke. People inside the gate were looking at me. Nobody came closer. Until last night I had been guarding this gate. With my back to it, facing inward.",
+        "visual_prompt": "ruined gate at dawn, dead king on the frost, oath parchment with a name",
         "visual_category": "era",
         "visual_tags": [
           "fantasy",
           "gate",
-          "morning"
+          "king"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "See the farmer who asks for grain first",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -7,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "You gave up one sack of grain. Inside the gate there was applause."
-          },
-          {
-            "id": "1B",
-            "label": "See the merchant who names a price first",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 2,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "The bargain was settled first. The farmer waited behind."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "A travelling caravan offers grain in exchange for a pass through the gate.",
-        "visual_prompt": "merchant caravan at a broken wall, covered carts, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "fantasy",
-          "caravan",
-          "deal"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "Give them the pass",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 4,
-              "luck": -2,
-              "reputation": 0
-            },
-            "outcome_text": "The grain came in. A strange banner went up on the gate."
-          },
-          {
-            "id": "2B",
-            "label": "Name a price and take only the grain",
+            "label": "Pick up the oath and read it",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -6,
+              "health": -3,
               "wealth": -1,
-              "luck": 1,
-              "reputation": 2
+              "luck": 4,
+              "reputation": 3
             },
-            "outcome_text": "The caravan took its money and unloaded the grain. The gate stayed as it was."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 3,
-        "is_issue_event": true,
-        "situation": "Raiders light fires below the wall. You must hold it through the night.",
-        "visual_prompt": "raiders camped below a broken wall, fires, night, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "fantasy",
-          "wall",
-          "night"
-        ],
-        "choices": [
-          {
-            "id": "3A",
-            "label": "Close the gate and hold",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -5,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "The gate held. The people inside did not sleep."
+            "outcome_text": "The paper was stiff in my hand. Part of the ink was still wet. Below the signature there was no small clerk's mark. Clerks skip the mark when they hurry. This oath had been written in a hurry.",
+            "flag": "read-oath"
           },
           {
-            "id": "3B",
-            "label": "Go out and meet them head on",
+            "id": "1B",
+            "label": "Draw my sword and order the gate shut",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -12,
-              "wealth": -3,
-              "luck": -3,
-              "reputation": 4
+              "health": -5,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 2
             },
-            "outcome_text": "Your sword broke. The raiders withdrew."
+            "outcome_text": "“Shut the gate. Nobody leaves.” The gate closed. People shouted from inside. “The knight killed the king!” I stood on the steps with my sword drawn. Outside, a raider horn sounded.",
+            "flag": "closed-gate"
+          },
+          {
+            "id": "1C",
+            "label": "Look at the king's hands",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "There was no blood on the king's fingers. There was blood on the sword. The king had not been holding it. Someone had placed it. I did not say so aloud.",
+            "flag": "saw-hands",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "cold-reader"
+              ]
+            }
           }
         ],
-        "visual_group": "crisis"
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Read the pressed writing under the oath.",
+          "hint": "Hold the paper at an angle and let the light through. There is writing beneath.",
+          "data": {
+            "text": "내 이름을 지워라",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "Under the oath was another sentence. In the king's hand. Erase my name. And below it the clerk's signature. My master's name.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-command"
+          },
+          "lose": {
+            "text": "The paper tore. The sentence was gone. I stood at the gate holding a torn scrap.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
       },
       {
-        "turn": 4,
+        "turn": 2,
         "is_issue_event": false,
-        "situation": "An old chapel inside the wall. One candle and half a loaf left.",
-        "visual_prompt": "chapel interior with candle, broken pews, cold light, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "scene": "Morning · Inside the gate",
+        "situation": "A crowd gathered in the yard. The king's body was covered with cloth. Nobody said who covered it.\n\n“The commander killed him.”\n\n“He was alone at the gate last night.”\n\n“Why would the king go outside.”\n\nNobody could answer that. The king had no reason to go out. Outside were starving villages. Inside was grain.\n\nMy master came out behind me. The royal clerk. White hair, black robe. “Commander.” He said it quietly. “Say nothing now. Speaking makes it worse.”",
+        "visual_prompt": "courtyard crowd around a covered body, old scribe in black, morning",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "fantasy",
-          "chapel",
-          "rest"
+          "courtyard",
+          "crowd"
         ],
         "choices": [
           {
-            "id": "4A",
-            "label": "Share the bread",
+            "id": "2A",
+            "label": "Follow my master's advice and stay silent",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I shut my mouth. People surrounded me and cursed. My master stood between us and blocked them. “No hand on him before judgement.” That was the loudest voice. I stood behind it."
+          },
+          {
+            "id": "2B",
+            "label": "Tell the yard what happened last night",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "“Last night I stood with my back to this gate. Facing in. The king passed behind me.” The yard went quiet. “Then who opened it,” someone asked. Everyone looked at my master. His face did not change.",
+            "flag": "spoke-night"
+          },
+          {
+            "id": "2C",
+            "label": "Ask my master about the handwriting on the oath",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "“That oath is in your hand, master.” He took it and looked. “It is mine.” “Did you write my name too.” “The signature is yours.” He folded it and handed it back. His hands folded it very precisely.",
+            "flag": "asked-scribe"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": true,
+        "scene": "Noon · The palace yard",
+        "situation": "The nobles gathered in the palace yard. The king was dead with no heir. There was no queen, and the king's brother died at the border ten years ago.\n\n“Who takes the throne.”\n\n“The commander killed the king. So the commander should be king.” Someone said it with a laugh.\n\n“A commander cannot be king. He is sworn.”\n\nSworn. A knight of the kingdom swears to the king. When the king dies, where does the oath go. Nobody had taught me that.\n\nThen my master stepped forward. “The king left something.” He held up a sealed document. “His last will. Concerning the commander's fate.”",
+        "visual_prompt": "noble court in the ruined palace yard, sealed royal will, noon",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "fantasy",
+          "court",
+          "nobles"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Ask for the will to be read aloud",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "“Read it. Here in the yard.” My master broke the seal. Two sheets. The first concerned the throne. The second was blank. Empty paper. The nobles stirred.",
+            "flag": "read-will"
+          },
+          {
+            "id": "3B",
+            "label": "Check the will's seal",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "The seal carried the king's mark. The mark was on the ring the king wore. That ring was now on my master's hand. I looked at it. He put the hand inside his sleeve.",
+            "flag": "saw-seal"
+          },
+          {
+            "id": "3C",
+            "label": "Call the people before the will is read",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": -7,
-              "luck": 1,
-              "reputation": 2
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
             },
-            "outcome_text": "The children ate first. The candle burned a long time."
+            "outcome_text": "“Call the people. A king's will is read before the king's people.” The nobles laughed. But people began pouring in from inside the gate. My master held the document to his chest.",
+            "flag": "called-people",
+            "requires": {
+              "min_stats": {
+                "reputation": 44
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Afternoon · The granary",
+        "situation": "The granary stood behind the palace. The door was locked. The lock was new.\n\nA ledger hung beside the door. Grain issued by village. The last record was fifteen days old. Nothing after that.\n\n“Open the door,” I said.\n\n“The clerk has the key.”\n\nI looked through the gap in the door. Sacks were stacked inside. A thousand at least. And a man stood in front of them with his back to me. My master. He had one sack open and was kneeling at it. The sack was empty.\n\nA thousand sacks were empty.",
+        "visual_prompt": "granary door with a new lock, ledger on a nail, empty sacks inside",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "fantasy",
+          "granary",
+          "ledger"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Break the door down",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I put my shoulder to it. The boards split. The sacks were stacked, but all half empty. Grain on top, sand below. Someone had refilled the sacks and stacked them again.",
+            "flag": "broke-door"
           },
           {
             "id": "4B",
-            "label": "Eat alone and sleep",
+            "label": "Take the ledger into the village",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "Villagers surrounded the ledger. “We received nothing last month.” “It says here you did.” “Then who received it.” One man put a finger on a name. That name was not in the village.",
+            "flag": "took-ledger"
+          },
+          {
+            "id": "4C",
+            "label": "Wait for my master inside the granary",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I sat at the door and waited. He came out in the evening. He did not start at the sight of me. “You saw.” “I saw.” He stroked one sack. “Sand is heavy. Heavier than grain. People believe weight.”",
+            "flag": "met-in-granary"
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the granary's sacks.",
+          "hint": "Separate grain from sand. They weigh the same, but they are not the same.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "grain",
+                "label": "Grain",
+                "icon": "穀"
+              },
+              {
+                "id": "sand",
+                "label": "Sand",
+                "icon": "沙"
+              },
+              {
+                "id": "none",
+                "label": "Empty",
+                "icon": "-"
+              }
+            ],
+            "cards": [
+              {
+                "id": "s1",
+                "label": "Wheat sack",
+                "note": "grain on top only",
+                "bin": "sand"
+              },
+              {
+                "id": "s2",
+                "label": "Barley sack",
+                "note": "village ration",
+                "bin": "grain"
+              },
+              {
+                "id": "s3",
+                "label": "Wet sack",
+                "note": "empty",
+                "bin": "none"
+              }
+            ]
+          },
+          "win": {
+            "text": "The sacks split. Half were sand. All of them were recorded as grain. That difference killed the king.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "counted-sacks",
+            "item": "fa-oath"
+          },
+          "lose": {
+            "text": "The stack collapsed. Sand poured across the floor. The storekeeper came running. “Do not touch that!”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Night · The clerk's room",
+        "situation": "The clerk's room was lit by one candle. My master was not seated. On the desk lay a draft of the oath.\n\nThe draft carried no name of mine. Instead this sentence: the king died by his own hand. No one killed him.\n\nBelow it another sentence had been erased. There were nail marks in the erasure. I held the paper to the candle. The erased sentence came up. The king erased himself to save his people.\n\nMy master had written that sentence, erased it, and put my name in its place. Why.",
+        "visual_prompt": "clerk room at night, oath drafts on the desk, one sentence erased",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fantasy",
+          "clerk",
+          "drafts"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Take the draft to my master",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "He was on the wall. I held out the draft. He looked at it. “Why erase it.” “The king told me to.” “The king is dead.” He looked down at the plain. “Before that.”",
+            "flag": "confronted"
+          },
+          {
+            "id": "5B",
+            "label": "Show the draft to the people",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I posted it on the village hall. People gathered to read. “The king died by his own hand?” “Then why does it say the knight killed him.” Voices rose. Someone shouted. “Bring the clerk!”",
+            "flag": "posted-draft"
+          },
+          {
+            "id": "5C",
+            "label": "Burn the draft",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": 2,
-              "wealth": -5,
-              "luck": 0,
+              "wealth": -1,
+              "luck": -3,
               "reputation": -2
             },
-            "outcome_text": "Your stomach was full. The chapel was quiet."
-          },
-          {
-            "id": "4C",
-            "label": "Give the rest of the bread to the children outside the gate",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -4,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "Half a loaf became six pieces. Nobody said they were hungry.",
-            "requires": {
-              "traits_any": [
-                "iron-will",
-                "child-of-fate"
-              ]
-            }
+            "outcome_text": "I fed it to the candle. The sentence went red one last time as it burned. Ash fell on the desk. The door opened. My master stood there. “What did you burn.” “Nothing.” He looked at the ash."
           }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "In the fallen tower you find a piece of a crown. It would fetch a price.",
-        "visual_prompt": "collapsed tower, glinting crown fragment, dust, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "fantasy",
-          "tower",
-          "crown"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "Sell it and repair the wall",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 6,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "One section of the wall stood again. The crown was gone."
-          },
-          {
-            "id": "5B",
-            "label": "Show it to the people",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -3,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "They gathered around. Their faces believed the kingdom still existed."
-          }
-        ],
-        "visual_group": "windfall"
+        ]
       },
       {
         "turn": 6,
         "is_issue_event": true,
-        "situation": "A surviving noble offers to make you king and asks you to sign an oath.",
-        "visual_prompt": "noble with a scroll and seal, candlelit hall, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
+        "scene": "Morning · Inside the gate",
+        "situation": "In the morning a line of people formed at the gate. Villagers. Starving people.\n\n“Open the granary.”\n\n“The granary is the king's.”\n\n“The king is dead.”\n\nInside the gate the nobles stood. None took out a granary key. I stood behind them. The commander's place is at the king's right hand. That place was empty now.\n\nA woman came forward with a child. “Knight. May we come inside the gate.”\n\nInside the gate was grain. Outside the gate were people. Opening it was breaking an order.",
+        "visual_prompt": "starving villagers at the gate, nobles inside, morning light",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "fantasy",
-          "hall",
-          "scroll"
+          "gate",
+          "hunger"
         ],
         "choices": [
           {
             "id": "6A",
-            "label": "Sign it",
+            "label": "Open the gate and take them to the granary",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -6,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "I opened it. People came in. I stood them in front of the granary and told them to break the door. Nobles shouted. I drove my sword into the ground. “Whoever wants to die first, step out.”",
+            "flag": "opened-granary"
+          },
+          {
+            "id": "6B",
+            "label": "Demand the granary key from the nobles",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "“Hand over the key. The king's people are starving.” The nobles looked at each other. One said, “The clerk has the key.” Everyone looked at my master. He took a key from his pocket. His hand did not shake.",
+            "flag": "demanded-key"
+          },
+          {
+            "id": "6C",
+            "label": "Shut the gate and send them back",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": -5
+            },
+            "outcome_text": "I shut the gate. Stones came over it. One hit my shoulder. I sat on the steps and counted the night. By dawn it was quiet outside. Quiet was the worst of it."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Night · The wall",
+        "situation": "I went up on the wall at night. Many fires were visible on the plain. Raiders. Thirty at least.\n\nThere was nobody else on the wall. The soldiers had gone home after the king died. What was left was me and one torch.\n\nA lit torch makes the castle look alive. Put it out and it looks empty. The torch kept going out in the wind. I cupped my hands around it.\n\nMy master came up behind me. “Light them all.” “There is no oil.” “The oil is in the storehouse.” “There is no grain in the storehouse.” He stopped.",
+        "visual_prompt": "night on the wall, distant campfires on the plain, one torch in the wind",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fantasy",
+          "wall",
+          "torch"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Light every torch on the wall",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": 3,
-              "luck": -4,
-              "reputation": 1
+              "health": -7,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "The crown was heavy. The nobles bowed first."
+            "outcome_text": "I poured all the oil. Twenty torches lit. The wall went bright. The fires on the plain stopped. A few drew back. I stood on the wall until dawn.",
+            "flag": "lit-wall"
           },
           {
-            "id": "6B",
-            "label": "Hand the oath back",
+            "id": "7B",
+            "label": "Put out the torches and open the gate",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I put them out. In the dark I opened the gate. The fires moved. I stood alone at the gate with my sword drawn. The first man came. “There is nobody in the castle.” “There is one.”",
+            "flag": "opened-dark"
+          },
+          {
+            "id": "7C",
+            "label": "Ask my master where the grain went",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "“Where did a thousand sacks go.” He looked down at the plain. “To the plain.” “To the raiders?” “No.” He said. “To the people who became raiders.” It took me a long time to understand.",
+            "flag": "asked-grain",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Light the torch against the wind.",
+          "hint": "Hold the torch and keep pressing. A gust takes the fire away.",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "The fire caught. I carried it along the wall, one to the next. The castle looked alive.",
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 0
+            },
+            "flag": "torches"
+          },
+          "lose": {
+            "text": "The fire went out. The back of my hand burned. The wall went dark. The fires on the plain came closer.",
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 0,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Dawn · The gate",
+        "situation": "At dawn there was knocking at the gate. Three times, slowly. I looked down from the wall. One man. Unarmed.\n\n“I came to see the knight commander.”\n\n“Who are you.”\n\n“A man this castle drove out three years ago.” He said. “Because I received no grain.”\n\nI opened the gate. He came in. He stopped at the sight of the people in the yard. “There are still people here.” “We knew you were coming today.” “We arrived three days ago. The gate would not open, so we waited.”",
+        "visual_prompt": "dawn at the gate, unarmed leader of the raiders entering, courtyard",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fantasy",
+          "gate",
+          "parley"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Take him to the palace and read the will together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I gathered people in the yard. My master read the will. The second sheet was blank. The man said, “Blank paper is a will?” “Blank paper is the king's last word,” my master said. The man laughed.",
+            "flag": "read-together"
+          },
+          {
+            "id": "8B",
+            "label": "Split the grain and open the gate",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -8,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "We opened the granary and divided the sacks in two. Grain from sand. Sand for wall repairs, grain for people. The man watched and then knelt. “This is what the king should have done.”",
+            "flag": "shared-store"
+          },
+          {
+            "id": "8C",
+            "label": "Ask him who killed the king",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "“Your people killed the king.” He shook his head. “We never came near the gate. Three days on the plain.” He raised a hand and pointed. “None of us met the king.”",
+            "flag": "denied-kill",
+            "requires": {
+              "traits_any": [
+                "cold-reader",
+                "sharp-eye"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Noon · The yard",
+        "situation": "The yard was packed. Half from inside the gate, half from outside. They faced each other.\n\n“These people killed the king.”\n\n“We never came near the gate.”\n\n“Who would believe raiders killed the king.”\n\n“Who would believe the commander did.”\n\nMy master stood in the middle and raised a hand. “Here is the oath. The commander's signature is on it. This one document is enough.”\n\nHe looked at me. “Commander. Will you say this document is false.”\n\nEvery eye in the yard came to me. The signature was my hand. I had never written it.",
+        "visual_prompt": "courtyard confrontation, both sides facing, scribe holding the oath",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "fantasy",
+          "courtyard",
+          "oath"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Say the signature is forged and show why",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "“My signature ends by pressing the last stroke to the left.” I wrote my name on the ground and set the oath beside it. They looked different. “My master wrote this. He is the only man who learned my hand.”",
+            "flag": "proved-forgery"
+          },
+          {
+            "id": "9B",
+            "label": "Admit the signature and say I killed the king",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 4,
+              "luck": -5,
+              "reputation": -6
+            },
+            "outcome_text": "“That is my signature.” The yard went quiet. “Then you killed the king.” “I killed him.” I said it and laid my sword down. My master closed his eyes."
+          },
+          {
+            "id": "9C",
+            "label": "Show the people the blank sheet of the will",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "I held up the second sheet of the will. Blank paper. “The king's last word is here. Saying nothing was his last word.” People looked at the paper. Someone wept.",
+            "flag": "showed-blank",
+            "requires": {
+              "min_stats": {
+                "reputation": 48
+              }
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Night · The underground room",
+        "situation": "There was a door under the palace. A door the king had never opened in life. The lock was the shape of the king's seal. Without the ring it would not open.\n\nThe ring was on my master's hand. I did not wait for him. I struck the lock with my sword. The iron broke.\n\nInside was not a storehouse but a room. One desk, one chair, and a map on the wall. The map showed villages beyond the wall, each marked with a red dot.\n\nOn the desk was a letter. In the king's hand. To the knight commander. The seal had not been broken.",
+        "visual_prompt": "underground room with a map of villages marked in red, sealed letter from the king",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "fantasy",
+          "underground",
+          "letter"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Break the seal and read",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "The seal parted. Three pages. The first began: when I die the only man to read this is not the one who killed me but the one who guarded me.",
+            "flag": "read-letter"
+          },
+          {
+            "id": "10B",
+            "label": "Count the red dots on the map",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "Twenty-seven marks. Twenty-seven villages. All marked. Beside each a small date. Last winter. The day grain stopped in each village.",
+            "flag": "counted-map"
+          },
+          {
+            "id": "10C",
+            "label": "Take the letter unopened to my master",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I carried it to his room. When he saw the seal he stood up. “Where did you get that.” “Underground. It is the king's letter to me.” For the first time, his face broke.",
+            "flag": "gave-letter"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the king's seal lock.",
+          "hint": "Without the ring, strike the lock. Set the blade in the groove and twist.",
+          "data": {
+            "cue": "A lock shaped like the king's seal. The key is the ring. The ring is on another man's hand."
+          },
+          "win": {
+            "text": "The iron broke. The door opened. Not a storehouse: a room. Desk, chair, map. And a sealed letter.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-vault",
+            "item": "fa-oath"
+          },
+          "lose": {
+            "text": "The blade slipped. The lock held. A footstep in the corridor. I withdrew into the shadow.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Dawn · The wall",
+        "situation": "I finished the letter and went up on the wall. My master was there. He stood with a hand on the parapet, looking at the plain.\n\n“The king took his own life,” I said. “He had sent grain to twenty-seven villages and knew there was none left. If the people learned it, the throne would fall. So he died first and took all of it on himself.”\n\n“Yes,” he said.\n\n“Then why my name.”\n\nHe turned. “The king told me to. One knight had to be named. If the people believe a knight killed the king, they shut the gate. And the raiders do not come to the castle.”\n\n“So you erased my name.”\n\n“No.” He said. “I did not erase your name. I kept your name. I erased the king's.”",
+        "visual_prompt": "dawn on the wall, old scribe and knight, plains below",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fantasy",
+          "wall",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Ask him to give the king's name back",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "“Give the king his name back. People should know what he did.” He shook his head. “If they know, the king's last wish falls.” “Then my name falls in its place.”",
+            "flag": "asked-name"
+          },
+          {
+            "id": "11B",
+            "label": "Take the ring from his hand",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "“Give me the ring. It is the king's.” He drew it off and gave it to me. A mark remained on his finger. “Now you are the clerk.” “No. Now I am the witness.”",
+            "flag": "took-ring"
+          },
+          {
+            "id": "11C",
+            "label": "Say nothing and go down from the wall",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": -2
+            },
+            "outcome_text": "I went down. On the stairs I looked back. He still had his hand on the parapet. The morning sun lit his back. His shadow lay long down the wall."
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Morning · Before the gate",
+        "situation": "In the morning the gate opened. People stood outside. Inside and outside faced each other.\n\nI stood on the threshold. The king's letter was in my hand. My master was on the wall.\n\n“Commander,” someone called. “Did you kill the king.”\n\nBefore I answered I looked up at the wall. My master shook his head. Very slightly.\n\nI raised the letter. Read it and the king's name returns and mine falls. Do not read it and my name stays and the king's name goes.",
+        "visual_prompt": "gate at morning, crowd inside and outside, knight holding a letter",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "fantasy",
+          "gate",
+          "choice"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Read the letter and give the king back his name",
             "tags": [
               "정직"
             ],
             "stat_change": {
               "health": -6,
-              "wealth": -9,
-              "luck": 2,
-              "reputation": 4
+              "wealth": -3,
+              "luck": 7,
+              "reputation": 9
             },
-            "outcome_text": "The noble's face hardened. But the people inside raised their heads."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "Refugees crowd the gate. There is no room and no grain.",
-        "visual_prompt": "crowd at the gate, bundles, children, dusk, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "fantasy",
-          "gate",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "Take them in",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -9,
-              "wealth": -11,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "You shared the space. There was not enough grain that evening."
+            "outcome_text": "I read it. The yard was silent. Nobody moved while I read. At the last sentence my master knelt on the wall. “The king told me to. To name a knight.” I folded the letter.",
+            "flag": "read-aloud"
           },
           {
-            "id": "7B",
-            "label": "Close the gate halfway",
+            "id": "12B",
+            "label": "Throw the letter in the fire and stay the king's killer",
             "tags": [
-              "안전"
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 3,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I put it in the torch. Nobody spoke while it burned. “I killed the king.” The gate closed. From that day I was not the man who kept the gate but the man shut inside it."
+          },
+          {
+            "id": "12C",
+            "label": "Send the letter up to my master",
+            "tags": [
+              "의리"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": -1,
-              "luck": -2,
-              "reputation": -5
-            },
-            "outcome_text": "The gate stood half shut. Outside, there was crying all night."
-          },
-          {
-            "id": "7C",
-            "label": "Read the oath aloud and take the refugees in on your name",
-            "tags": [
-              "정직",
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -8,
-              "luck": 2,
+              "wealth": 0,
+              "luck": 6,
               "reputation": 6
             },
-            "outcome_text": "The old letters of the oath held firmer than the gate. The people stayed.",
+            "outcome_text": "I tied it to a rope and sent it up. He took it and read a long time. Then he shouted down into the yard. “I erased the king's name. The commander is innocent.”",
+            "flag": "sent-letter",
             "requires": {
               "items_all": [
                 "fa-oath"
@@ -387,185 +956,56 @@
             }
           }
         ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "The wall collapses. There are children below it.",
-        "visual_prompt": "collapsing stone wall, dust, children running, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "fantasy",
-          "wall",
-          "danger"
-        ],
-        "choices": [
+        "echoes": [
           {
-            "id": "8A",
-            "label": "Run in and pull them out",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": 5
-            },
-            "outcome_text": "You pulled out three children. Your back was torn."
-          },
-          {
-            "id": "8B",
-            "label": "Fall back to safety",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -4,
-              "luck": -2,
-              "reputation": -6
-            },
-            "outcome_text": "The wall came down. The dust did not settle all day."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "The granary is empty. Only the seed is left.",
-        "visual_prompt": "empty granary, seed sacks, cold light, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "fantasy",
-          "granary",
-          "famine"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "Eat the seed",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": -3,
-              "luck": -2,
-              "reputation": -4
-            },
-            "outcome_text": "Today you were full. Next spring was gone."
-          },
-          {
-            "id": "9B",
-            "label": "Keep the seed and go hungry for a day",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -11,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "You went hungry. But spring stayed in the granary."
-          },
-          {
-            "id": "9C",
-            "label": "Share out the seed, till the fields and promise the next spring",
-            "tags": [
-              "의리",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -4,
-              "luck": 3,
-              "reputation": 5
-            },
-            "outcome_text": "Everyone remembered the promise made on the day you went hungry.",
-            "requires": {
-              "min_stats": {
-                "reputation": 60
-              }
+            "flag": "saw-hands",
+            "label": "The hands without blood",
+            "line": "There was no blood on the king's hands. There was blood on the sword. The king had not been holding it.",
+            "choice": {
+              "id": "12D",
+              "label": "Say it in the yard",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "“There was no blood on the king's hands. There was blood on the sword. No man holds a sword and keeps his own hand clean.” The yard stirred. “Then who put it there.” I looked up at the wall."
             }
           }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "At dawn people gather before the gate. No crown, no king, but the gate still stands.",
-        "visual_prompt": "gate at dawn, people gathered, repaired stone wall, ruined fantasy kingdom, stone arches, torn banners, twilight palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "fantasy",
-          "gate",
-          "dawn"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "Open the gate wide",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -3,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "The people came in. For the first time the courtyard was crowded."
-          },
-          {
-            "id": "10B",
-            "label": "Guard the gate and check every name",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "The gate was safe. The people waited in line."
-          }
-        ],
-        "visual_group": "crowd"
+        ]
       }
     ],
     "secret_achievement": {
       "id": "fa-oath-name",
       "title": "The Signature on the Oath",
-      "hint": "Do not change an oath lightly, and look at the people at the gate first.",
+      "hint": "Do not change an oath easily. Look at the man before the gate. Check the last stroke of the signature.",
       "condition": {
         "min_stats": {
-          "reputation": 47
+          "reputation": 58
         },
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
     },
     "hidden_ending": {
       "title": "The Knight of a King With No Name",
-      "description": "The crown went to no one. But people came back to the ruins. They did not call you king, yet they bowed only before the gate you raised.",
+      "description": "The king's name came back and the commander's name was erased from the oath. A new line was carved on the gate. It named neither king nor knight. This gate is kept by the man who stands facing inward.",
       "condition": {
         "min_stats": {
-          "reputation": 50,
-          "luck": 44
+          "reputation": 60,
+          "luck": 54
         },
         "items_all": [
           "fa-oath"
         ],
         "tags_all": [
-          "정직"
+          "의리"
         ],
         "tags_min": 2
       }
@@ -573,26 +1013,26 @@
     "endings": {
       "legendary": {
         "title": "The Oath Left in the Ruins",
-        "description": "The kingdom did not return, but the gate stood again. The people wrote your name back into the knight's roll.",
+        "description": "The gate opened again and the grain went out to the villages. The king's name returned to the record and the commander's name stood beside it. In a ruined kingdom, two names were all that was left.",
         "condition": {
           "min_stats": {
-            "reputation": 51,
-            "wealth": 11
+            "reputation": 58,
+            "wealth": 26
           }
         }
       },
       "normal": {
-        "title": "A Day of the Last Knight",
-        "description": "The gate stood half up and a little grain was left. The oath was kept and the name is still there.",
+        "title": "A Day in the Last Knight's Life",
+        "description": "The truth came out but the kingdom did not come back. The wall remained, and half the people. The commander went on keeping the gate. Still facing inward.",
         "condition": {
           "min_stats": {
-            "reputation": 43
+            "reputation": 42
           }
         }
       },
       "bad": {
         "title": "The Broken Oath",
-        "description": "The oath was torn and the gate fell. Only crows remained over the ruins.",
+        "description": "The gate shut and the oath burned. People believed the knight killed the king. That winter twenty-seven villages outside the wall disappeared.",
         "condition": {}
       }
     }

@@ -305,6 +305,73 @@
   .stage__scene figcaption { top: 38%; }
 }
 
+/* ------------------------- 3D 이동 · 줌 조종기 ------------------------- */
+.stagemove {
+  position: absolute;
+  right: 10px;
+  top: 44%;
+  transform: translateY(-50%);
+  z-index: 6;
+  display: none;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  pointer-events: none;
+}
+.stage.is-3d .stagemove { display: flex; }
+.stagemove[hidden] { display: none; }
+/* 조사 카드는 화면 가운데를 덮으므로 그동안은 접어 둔다. */
+.stage.is-inspecting .stagemove { display: none; }
+.stagemove__pad {
+  display: grid;
+  grid-template-columns: repeat(3, 30px);
+  grid-template-rows: repeat(2, 30px);
+  gap: 4px;
+  pointer-events: auto;
+}
+.stagemove__pad .stagemove__btn--fwd { grid-column: 2; grid-row: 1; }
+.stagemove__pad .stagemove__btn--left { grid-column: 1; grid-row: 2; }
+.stagemove__pad .stagemove__btn--back { grid-column: 2; grid-row: 2; }
+.stagemove__pad .stagemove__btn--right { grid-column: 3; grid-row: 2; }
+.stagemove__zoom { display: flex; gap: 4px; pointer-events: auto; }
+.stagemove__btn {
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  color: rgba(244, 236, 220, .82);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1;
+  background: rgba(8, 9, 11, .5);
+  border: 1px solid rgba(246, 240, 226, .16);
+  border-radius: 9px;
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  touch-action: none;
+  cursor: pointer;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+.stagemove__btn svg { width: 15px; height: 15px; }
+.stagemove__btn:hover { background: rgba(246, 240, 226, .14); color: #fff; }
+.stagemove__btn:active { background: rgba(217, 176, 106, .26); border-color: rgba(217, 176, 106, .5); }
+.stagemove__btn--home { color: rgba(217, 176, 106, .9); }
+.stage.is-looking .stagemove { opacity: .35; transition: opacity .3s ease; }
+
+@media (min-width: 768px) {
+  .stagemove { right: 18px; top: 42%; gap: 8px; }
+  .stagemove__pad { grid-template-columns: repeat(3, 34px); grid-template-rows: repeat(2, 34px); gap: 5px; }
+  .stagemove__zoom { gap: 5px; }
+  .stagemove__btn { width: 34px; height: 34px; }
+  .stagemove__btn svg { width: 16px; height: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stagemove__btn { transition: none; }
+}
+
 /* ------------------------------ 손전등 탐색 ------------------------------ */
 .scan {
   position: absolute;

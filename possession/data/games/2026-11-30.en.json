@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-11-30",
     "date": "2026-11-30",
-    "generated_at": "2026-12-07T11:02:45+09:00",
+    "generated_at": "2026-12-08T07:37:45+09:00",
     "generator": "manual-translation",
-    "source": "archive-backfill",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "1920s Gyeongseong, ten lines of type",
-    "meta_description": "Become a typesetter in a Gyeongseong letterpress shop. Ten choices before censorship, unpaid wages and a night run.",
+    "page_title": "1920s Gyeongseong: The Letterpress Shop",
+    "meta_description": "The censor told me to pull one page. The man who wrote it was dead under the press. Thirteen scenes, one reversed letter.",
     "keywords": [
       "1920s Gyeongseong",
-      "letterpress",
-      "typesetter",
-      "historical story",
-      "life simulation"
+      "letterpress shop",
+      "censorship",
+      "reversed type",
+      "era possession"
     ],
-    "og_title": "1920s Gyeongseong, the typesetter of the letterpress shop",
-    "og_description": "One piece of type could change a page. Ten nights at the press.",
+    "og_title": "1920s Gyeongseong: The Letterpress Shop",
+    "og_description": "One reversed letter turns the sentence around. One letter was all the dead man left.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-11-30"
   },
   "sns_promo_post": {
-    "text": "In Gyeongseong, one piece of type could change a page. Ten days of a printer. #AnUnlivedToday #10turnlife",
+    "text": "One lead letter was set backwards in the case. The censor came first, the reporter died twenty minutes later. #AnUnlivedToday #Letterpress #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#10turnlife"
+      "#Letterpress",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "1920s Gyeongseong, a letterpress shop",
-    "era_hook": "One piece of type changed a page, and a page changed people.",
-    "era_intro": "Behind Jongno in Gyeongseong, a small letterpress shop. Newspapers, magazines and books are printed in this narrow room. Type is heavy and ink does not come out easily. Tonight the press must turn again, and the form still does not say what will be printed.",
-    "era_visual_style": "1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+    "era_title": "1920s Gyeongseong: The Letterpress Shop",
+    "era_hook": "One page the censor pulled. The man who wrote it was dead under the press.",
+    "era_intro": "I set type through the night in a print shop in the middle of Gyeongseong. Lead, oil, ink. Twenty years of the same handwork.\n\nLast night a censor told me to pull one page. The headline said: who pays our bills. The reporter who wrote it, Yunjae, came out dead from under the press this morning.\n\nThere was one lead letter set backwards in the case. The last letter he touched.\n\nThe owner said it: one letter reversed turns the whole sentence around. I had forgotten that for fifteen years.",
+    "era_visual_style": "1920s Seoul printing shop at night, iron hand press, lead type cases, hanging bulb, ink stained aprons, flat vector illustration, limited palette, muted soot grey and lamp amber, subtle grain",
     "visual_era": "modern_korea",
     "trending_keywords_used": [
       "검열 강화",
@@ -47,253 +48,884 @@
       "luck": 48,
       "reputation": 42
     },
-    "game_over_reason": "The press stopped, and the next page was never printed.",
+    "game_over_reason": "The press stopped. The pages were seized and the type melted down.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "Setting type before dawn. You must decide which type size carries today's first article.",
-        "visual_prompt": "letterpress workshop at dawn, metal type cases, ink rollers, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "Night · The print shop",
+        "situation": "The censor picked up a page and waved it. The ink was still wet. “Pull this.”\n\n“It has to run tonight.”\n\n“Then run it tomorrow.” He folded the page into his coat. “Where is the man who wrote it.”\n\n“I do not know. He went out last night.”\n\n“Then he did not come back.” He laughed. He shut the door. After he left, a foot showed under the press. One shoe sticking out. Yunjae. Our reporter. Ink on his hand.\n\nI looked at the page again. The headline I was ordered to pull. Who pays our bills.",
+        "visual_prompt": "printing shop at night, inspector folding a page, a shoe visible under the press",
         "visual_category": "era",
         "visual_tags": [
           "modern_korea",
-          "press",
-          "dawn"
+          "printing_shop",
+          "night"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "Set it in the largest type",
+            "label": "Run the press and print more",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -6,
-              "wealth": 3,
-              "luck": -2,
-              "reputation": 1
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
             },
-            "outcome_text": "The page caught the eye. The owner smiled, and someone wrote down your name."
+            "outcome_text": "I turned the wheel. The iron groaned. A hundred pages came out. I put them in the manuscript box and closed the lid. My hands went black. In the street the footsteps came back.",
+            "flag": "printed-more"
           },
           {
             "id": "1B",
-            "label": "Set it small and exact",
+            "label": "Burn the page and stop the machine",
             "tags": [
-              "정직"
+              "안전"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -1,
-              "luck": 1,
+              "health": 2,
+              "wealth": -3,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I put the page in the stove. The smell of ink turned to the smell of burning. I stopped the machine and put out the light. In the dark Yunjae's shoe was visible. I pushed it into the shoe cupboard."
+          },
+          {
+            "id": "1C",
+            "label": "Search Yunjae's pockets",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "A scrap of paper. One letter printed on it. Ban. And a time. Eleven forty. The censor had come at eleven twenty. Yunjae died twenty minutes later.",
+            "flag": "searched-body",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "cold-reader"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the type case back into its compartments.",
+          "hint": "Follow the order of the alphabet. One letter is set the wrong way round.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "consonant",
+                "label": "Consonants",
+                "icon": "ㄱ"
+              },
+              {
+                "id": "vowel",
+                "label": "Vowels",
+                "icon": "ㅏ"
+              },
+              {
+                "id": "odd",
+                "label": "Reversed",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "t1",
+                "label": "First block",
+                "note": "slot one",
+                "bin": "consonant"
+              },
+              {
+                "id": "t2",
+                "label": "Second block",
+                "note": "slot two",
+                "bin": "vowel"
+              },
+              {
+                "id": "t3",
+                "label": "Set backwards",
+                "note": "reversed",
+                "bin": "odd"
+              }
+            ]
+          },
+          "win": {
+            "text": "One letter sat in the case the wrong way round. The spot where Yunjae's hand had last been. The last letter he touched came out of that slot.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
               "reputation": 2
             },
-            "outcome_text": "It printed without a single wrong letter. The people who read it noticed."
+            "flag": "found-type"
+          },
+          "lose": {
+            "text": "The type spilled. I spent the night picking lead off the floor. The censor came back at dawn.",
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
           }
-        ]
+        }
       },
       {
         "turn": 2,
         "is_issue_event": false,
-        "situation": "The publisher says he has no money and asks you to print the book first.",
-        "visual_prompt": "publisher in a worn coat holding manuscript, dim office, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "Dawn · Under the press",
+        "situation": "I laid Yunjae on the sofa in the next room. I could not leave him there. There was no mark on his face. His neck was bent wrong. Ink on his hand. A newspaper man's hand.\n\nThe owner came out at dawn in pyjamas and an overcoat. He saw Yunjae and closed his eyes. “Who else came in.”\n\n“Else?”\n\n“Nothing.” He said it too quickly. “Say nothing. If we call the police, they search us first. Every letter, every page. We close.”\n\n“And Yunjae.”\n\n“Yunjae is dead.” He covered the hand with his coat. “The living have to live.”",
+        "visual_prompt": "dawn in printing shop, body on a sofa covered with a coat, owner in pajamas and overcoat",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "modern_korea",
-          "office",
-          "deal"
+          "printing_shop",
+          "dawn"
         ],
         "choices": [
           {
             "id": "2A",
-            "label": "Print on credit",
+            "label": "Do not report it and look for Yunjae's manuscript first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I opened every drawer in the composing room. No manuscript. Yunjae carried it with him. Someone had taken it. In the bottom of a drawer there was a scorch mark. A fresh one.",
+            "flag": "no-manuscript"
+          },
+          {
+            "id": "2B",
+            "label": "Ask the owner who else had come in",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -5,
-              "wealth": 4,
-              "luck": -6,
-              "reputation": 1
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
             },
-            "outcome_text": "The book came out. Payment slipped to next month, and next month did not come."
+            "outcome_text": "“Who else came in.” He looked at me. “Last month another one died. A compositor from another paper. A story disappeared then too.” He put a hand over his mouth. “I am frightened too.”",
+            "flag": "asked-owner"
           },
           {
-            "id": "2B",
-            "label": "Take the money first",
+            "id": "2C",
+            "label": "Take off Yunjae's shoe and look at his feet",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -3,
               "wealth": 0,
-              "luck": 1,
-              "reputation": 1
+              "luck": 6,
+              "reputation": 0
             },
-            "outcome_text": "He sighed and opened his wallet. The press turned."
-          },
-          {
-            "id": "2C",
-            "label": "Hear him out, half on credit and half in cash",
-            "tags": [
-              "계산",
-              "의리"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 5,
-              "luck": -1,
-              "reputation": 2
-            },
-            "outcome_text": "Half the bill, deferred, came back doubled the next month. The book and the man.",
+            "outcome_text": "Ink on the sole. He had walked on a printed page. He had climbed up on the press before he died. Why.",
+            "flag": "saw-feet",
             "requires": {
               "traits_any": [
-                "cold-reader",
-                "soft-tongue"
+                "sharp-eye",
+                "street-smart"
               ]
             }
           }
-        ],
-        "visual_group": "deal"
+        ]
       },
       {
         "turn": 3,
-        "is_issue_event": true,
-        "situation": "A colonial censor orders a paragraph struck from the form. It is the heart of today's page.",
-        "visual_prompt": "censorship officer in a dark coat reading a proof sheet, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "is_issue_event": false,
+        "scene": "Morning · The composing room",
+        "situation": "The composing room smelled of lead and rice. Three compositors stopped eating and looked at me. Last night I was the last person who spoke to Yunjae.\n\n“What did he say.”\n\n“Money. He said he found out who funds our paper.”\n\n“Who.”\n\n“He did not say. He left this.” I held out a lead letter. Set backwards. “Does anyone know what this means.”\n\nNobody answered. One man put down his spoon. The sound was very loud in that room.",
+        "visual_prompt": "typesetting room with breakfast bowls, three workers, a single lead letter on the table",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "modern_korea",
-          "censor",
-          "tension"
+          "typesetting",
+          "morning"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "Cut it",
+            "label": "Work out the reversed letter alone",
             "tags": [
-              "순응"
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "Type is read from the right. Letters are set backwards. Turn a reversed letter again and the meaning turns. Yunjae's last letter was a turned letter. I rolled it in my palm.",
+            "flag": "flipped-letter"
+          },
+          {
+            "id": "3B",
+            "label": "Ask the compositors who he went to meet",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "“He said he was going to meet someone.” One man spoke. “A call came to the switchboard. Eleven o'clock, he said.” “Who.” “He did not know. A woman's voice, he said.”",
+            "flag": "heard-call"
+          },
+          {
+            "id": "3C",
+            "label": "Ask nothing and start fixing the machine",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "I wiped the machine and oiled it. As if nothing had happened. The men watched me. One took his bowl and went out. In the street someone cursed."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": true,
+        "scene": "Noon · The print shop yard",
+        "situation": "The police came. The censor stood in front. Three men behind him. They laid the pages out in the yard and lifted them one by one.\n\n“Who set this page.”\n\n“I did.”\n\n“Who wrote this headline.”\n\n“Reporters write. I only set the letters.”\n\nThe censor pushed the page into my face. “Then why is a letter missing from this page.” There was a hole in the paper. In the middle of a story, the sentence broke off. A long blank where a letter should be. He smiled. “Who told you to pull it.”",
+        "visual_prompt": "police searching a print shop yard, pages spread on the ground, one letter missing hole",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "press",
+          "search"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Say I pulled it myself",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "“I pulled it. I set it wrong.” The censor looked at me for a while. “Set wrong, and the sentence broke that neatly.” He shook his head. “From today I see every page before it prints.”",
+            "flag": "took-blame"
+          },
+          {
+            "id": "4B",
+            "label": "Say the missing thing is a manuscript, not a letter",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "“It is not a missing letter. It is a missing manuscript. This story had two more lines.” The yard went quiet. The owner cleared his throat. The censor looked at him. “Is that so.”",
+            "flag": "said-manuscript"
+          },
+          {
+            "id": "4C",
+            "label": "Hand him the whole type case to check",
+            "tags": [
+              "계산"
             ],
             "stat_change": {
               "health": -3,
               "wealth": 1,
-              "luck": 0,
-              "reputation": -5
+              "luck": 5,
+              "reputation": 4
             },
-            "outcome_text": "The page went out safely. Readers noticed at once that there was less to read."
+            "outcome_text": "I carried the case out and turned every compartment over. “No letter in this case can print what is not here. So the missing letter never was in this case.” The censor bent over it. His eyes stayed a long time on one slot.",
+            "flag": "showed-case",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "sharp-eye"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp the shop's mark exactly where it belongs.",
+          "hint": "Drag the stamp to the marked spot and press. The censor reads this mark.",
+          "data": {
+            "x": 0.6,
+            "y": 0.56,
+            "pressLabel": "인장 찍기"
+          },
+          "win": {
+            "text": "The mark came out clean. The censor checked it and set the page down. “This one passes.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 3
+            },
+            "flag": "stamped-pass"
+          },
+          "lose": {
+            "text": "The mark smeared. The censor tore the page. “This cannot be used.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -2
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Evening · The tea house",
+        "situation": "I went to the tea house to find whoever had called the switchboard. It was small, and a woman sat at the window. She was the one holding Yunjae's manuscript.\n\n“The reporter left this with me. He said he would come for it this morning.”\n\nOn the envelope was his hand. To someone at the print shop.\n\n“What did he tell you.”\n\n“That he had found out who funds the paper. But the money...” She stopped. “The money comes from the government-general. Under the name of censorship costs.”\n\n“How did he know.”\n\n“The owner of the print shop told him.”",
+        "visual_prompt": "small coffee house at evening, woman at the window with an envelope, steam",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "modern_korea",
+          "cafe",
+          "envelope"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Take the envelope back to the shop",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "I put it inside my coat. Heavy. Someone followed me on the way back. I went around an alley and in by the back door. The envelope was still on my chest.",
+            "flag": "got-envelope"
           },
           {
-            "id": "3B",
-            "label": "Replace it with another paragraph that keeps the meaning",
+            "id": "5B",
+            "label": "Ask her what she was to Yunjae",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "“What is he to you.” She smiled. “I own this tea house and he was a customer. But lately he came almost every day. He was writing something.” “What.” “One letter.”",
+            "flag": "asked-woman"
+          },
+          {
+            "id": "5C",
+            "label": "Leave the envelope unopened on the table",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "“He said to give it to someone at the print shop. Give it to whoever comes.” I left. Turning at the door, I saw her holding the envelope over the candle."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Night · The foundry",
+        "situation": "The foundry was tacked onto the back of the shop. Lead melted there and letters were cast. It was dark at night, but tonight the fire was on.\n\nInside, the owner was melting lead. It ran in the ladle. His hand was skilled. He had been a compositor once.\n\n“Why at this hour.”\n\n“To make the missing letter.” He said it without turning. “The letter Yunjae pulled.”\n\nA mould lay by the fire. A single letter cut into it. Reversed. The letter he was remaking. To erase it.",
+        "visual_prompt": "type foundry at night, lead melting in a ladle, matrix with a single letter, orange fire",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "foundry",
+          "lead"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Knock the ladle away and put out the fire",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -7,
-              "wealth": -3,
-              "luck": -4,
-              "reputation": 4
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "The censor tilted his head. The readers read it and laughed."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "Midnight, one bowl of noodles with the others. The press rests a moment.",
-        "visual_prompt": "late night workshop, bowls of noodles, tired workers, single bulb, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "night",
-          "meal"
-        ],
-        "choices": [
+            "outcome_text": "I struck the ladle and it fell. Lead ran across the floor. The owner shoved me. “Are you mad!” Smoke rose from the fire. We stood in it holding each other. “Why erase it,” I shouted.",
+            "flag": "stopped-founder"
+          },
           {
-            "id": "4A",
-            "label": "Split the cost and eat",
+            "id": "6B",
+            "label": "Look at the mould to see if the letter is double-reversed",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": 2,
-              "wealth": -8,
-              "luck": 0,
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
               "reputation": 1
             },
-            "outcome_text": "The noodles were hot. Split three ways, the burden was small."
+            "outcome_text": "I turned the mould over. The letter was cut backwards. That is right, so that the cast prints forwards. But this mould had been reversed twice. The cast would print backwards. That is why Yunjae's letter could not be read.",
+            "flag": "saw-matrix"
           },
           {
-            "id": "4B",
-            "label": "Buy a colleague a bowl",
+            "id": "6C",
+            "label": "Stand by and let him cast it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": -2
+            },
+            "outcome_text": "I leaned on the wall and watched him work. The lead cooled and hardened. He picked it up and dropped it in the case. Then he looked at me. “You are a man who knows how to keep quiet.”",
+            "flag": "watched-owner"
+          }
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Work the fire and cast the letter.",
+          "hint": "Hold the handle and keep pressing. A gust of wind takes the heat away.",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "The lead melted. I poured it into the mould. A letter came out. Turned over, the letter stood on the other side. Yunjae's last letter.",
+            "stat_change": {
+              "health": 3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 0
+            },
+            "flag": "cast-type"
+          },
+          "lose": {
+            "text": "The fire would not catch. The lead hardened. The owner looked at me with a dark face.",
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "Morning · Before the shop",
+        "situation": "In the morning the compositors gathered at the door. Wages were two months late. The paper said there was no money. Yet the car the censor arrived in was new.\n\n“We do not print today.”\n\n“Then there is no paper.”\n\n“And who loses most if there is no paper?” one said. “Us.”\n\nThe owner stood in the doorway and waved a hand. “I will pay this week. When the censorship passes, the money comes in.”\n\n“Where does the money come from when censorship passes?” I asked. The yard went quiet. The owner looked at me. For a long time.",
+        "visual_prompt": "workers gathered in front of a print shop, unpaid wages, morning, owner at the door",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "modern_korea",
+          "strike",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Stand with the strike",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": 1,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 2
+              "health": -6,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 7
             },
-            "outcome_text": "He nodded without a word. Next day he carried the type for you."
+            "outcome_text": "I sat down in front of the type case. Nobody printed. The paper did not come out. In the evening the censor knocked. Nobody opened. He stood a while and left.",
+            "flag": "joined-strike"
+          },
+          {
+            "id": "7B",
+            "label": "Stay on the owner's side and keep printing",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 6,
+              "luck": -3,
+              "reputation": -5
+            },
+            "outcome_text": "I turned the press alone. Pages came out. The men watched from the street. Nobody came in. At night the owner left an envelope on my desk. Two months of wages.",
+            "flag": "stayed-press"
+          },
+          {
+            "id": "7C",
+            "label": "Ask the owner in front of everyone where the money comes from",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "“What is this money that comes when censorship passes. Censorship costs?” His face hardened. “Where did you hear that.” “Yunjae found out. That is why he died.” The yard stopped breathing.",
+            "flag": "asked-money",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
           }
-        ],
-        "visual_group": "rest"
+        ]
       },
       {
-        "turn": 5,
+        "turn": 8,
         "is_issue_event": false,
-        "situation": "In a pile of waste paper you find a box of old type worth money.",
-        "visual_prompt": "stack of old newspaper bundles, dusty type tray, light through window, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "Night · The switchboard",
+        "situation": "The switchboard was in a corner of the second floor. One telephone, one board. The owner called from here every night.\n\nTonight he was not at his desk. A light blinked on the board. Two lines. One to the censor's office, one to the paper's president.\n\nI lifted the receiver. Nothing. But the order of the blinking lights had been recorded. Someone had written it down with times. Eleven twenty, censorship. Eleven forty, the president.\n\nYunjae died at eleven forty.",
+        "visual_prompt": "switchboard room at night, two blinking lines, handwritten log of calls, telephone",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "modern_korea",
-          "paper",
-          "find"
+          "switchboard",
+          "night"
         ],
         "choices": [
           {
-            "id": "5A",
-            "label": "Sell it for cash",
+            "id": "8A",
+            "label": "Tear off the call log and pocket it",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 6,
-              "luck": -1,
-              "reputation": 0
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "The type sold well. But you could never print with it again."
+            "outcome_text": "I folded it into my coat. A step on the stairs. I sat down in front of the board as if I belonged there. The owner came up. “What are you doing here.” “The line was down.” He did not look at the log.",
+            "flag": "kept-log"
           },
           {
-            "id": "5B",
-            "label": "Leave it with the shop",
+            "id": "8B",
+            "label": "Call the president's number",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I lifted the receiver and dialled. It rang three times and someone answered. “Hello.” The president's voice. I said nothing. “Hello. Who is this.” He asked twice. I hung up. And I remembered whether his voice shook.",
+            "flag": "called-owner"
+          },
+          {
+            "id": "8C",
+            "label": "Do nothing and go back down",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": -1
+            },
+            "outcome_text": "I turned off the board and went down. On the stairs I thought of Yunjae's shoe. He would have come up these stairs. He would have spoken in that room. I stood on the landing and knocked on the wall once."
+          }
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Press the lines in the order the lights came on.",
+          "hint": "Remember the order the lights flashed and press the same order. (1 to 4)",
+          "data": {
+            "rounds": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                3,
+                1
+              ]
+            ]
+          },
+          "win": {
+            "text": "The lines connected in order. Censorship first, the president second. Yunjae was in this room for the twenty minutes between.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "knows-order"
+          },
+          "lose": {
+            "text": "The lines crossed. The board buzzed. The owner started up the stairs.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Dawn · The composing room",
+        "situation": "The composing room light was on before dawn. The owner was burning papers. Sheet after sheet was stacked on the stove and burning. There were envelopes too. Yunjae's envelope.\n\n“Sir.”\n\nHe turned. There was still paper in his hand. “So you saw it too.”\n\n“Saw what.”\n\n“The money.” He put the paper in the stove. “At first they called it censorship costs. Money came in every time a page was passed. With that money we printed the paper. If Yunjae dug that up, the paper closes. You have to eat too.”\n\n“Why did Yunjae die.”\n\nHe did not answer. He closed the stove door.",
+        "visual_prompt": "dawn, burning papers in a stove, owner silhouetted, smoke in the composing room",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "fire",
+          "papers"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Reach into the stove for the envelope",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "I put my hand in the fire. The smell of my own skin burning. I pulled the envelope out. Half burned, but Yunjae's hand was still there. To someone at the print shop. The owner grabbed me. “Let go.” I did not.",
+            "flag": "saved-envelope"
+          },
+          {
+            "id": "9B",
+            "label": "Sit the owner down and demand the story",
             "tags": [
               "정직"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": -3,
-              "luck": 2,
-              "reputation": 2
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "You put the box on the shelf. Later that type saved an entire page."
+            "outcome_text": "“Sit down, sir. I am going to hear everything Yunjae found out.” He stood a long time, then sat. The stove went out. “Yunjae came to me. He told me to cut the money off. I could not.”",
+            "flag": "heard-owner"
           },
           {
-            "id": "5C",
-            "label": "Enter the type box in the ledger and leave it with the shop",
+            "id": "9C",
+            "label": "Ask nothing and leave the composing room",
             "tags": [
-              "정직"
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -2,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "I closed the door and went out. On the stairs I saw Yunjae's shoe. I picked it up and carried it outside and left it in the alley. I did not look back."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Morning · The office safe",
+        "situation": "The owner's office was empty. The safe stood beside the desk. Three dials. I had watched him turn it a few times. He always used the same number. The day the paper was founded.\n\nThere were dozens of envelopes inside. All censorship notices. Titles and dates on the covers. Passed, held, deleted.\n\nAt the bottom, an envelope with Yunjae's headline. Who pays our bills. The verdict was deleted. The date was the day he died. And beside it another name. The compositor in charge.",
+        "visual_prompt": "owner office with an open safe, stacks of censorship notices, morning light",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "modern_korea",
+          "safe",
+          "notices"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Take only Yunjae's envelope",
+            "tags": [
+              "계산"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 4
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "Thanks to one line in the notebook, the box found its owner.",
+            "outcome_text": "I put one envelope in my coat. I left the rest and closed the safe. I turned the dial. My hands shook and missed twice. The third time it locked.",
+            "flag": "took-notice"
+          },
+          {
+            "id": "10B",
+            "label": "Take out every notice and match them to the pages",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "Dozens of sheets on the desk. Deleted stories going back three years. Twelve of them were pages I had set. I read the twelve again. One was Yunjae's first story.",
+            "flag": "matched-notices",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          },
+          {
+            "id": "10C",
+            "label": "Call the owner in with the safe open",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I called him. He stood in the doorway and saw the safe. His face went white. “So you got this far.” He came in slowly and sat. “What now.”",
+            "flag": "called-owner-in"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Set the safe dials and open it.",
+          "hint": "The owner always used the same number. The day the paper was founded.",
+          "data": {
+            "cue": "Three digits. I remember the founding date. He set it every morning."
+          },
+          "win": {
+            "text": "The safe opened. Dozens of censorship notices. At the bottom, an envelope with Yunjae's headline.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "open-safe",
+            "item": "mk-notebook"
+          },
+          "lose": {
+            "text": "The dial spun loose. A footstep outside the office. I stepped back from the safe.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Noon · The print shop",
+        "situation": "The owner called me in. An envelope lay on the table. Thick.\n\n“This month's wages. I put two months extra in.”\n\n“Why.”\n\n“I would like you to keep quiet.” He took out a cigarette and did not light it. “Yunjae is dead. If the paper closes over one dead man, ten people here starve. Will you feed those ten.”\n\n“Yunjae left something.” I said. “One letter. Set backwards.”\n\nHe put the cigarette down. “Do you know what it means.”\n\n“You told me once. One letter reversed turns the sentence around. You taught me that.”",
+        "visual_prompt": "printing shop interior, thick envelope on the table, owner with an unlit cigarette",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "shop",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Take the envelope and keep quiet",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 10,
+              "luck": -4,
+              "reputation": -5
+            },
+            "outcome_text": "I put the envelope in my pocket. Heavy. That night I printed the page. Yunjae's story was not on it. The machine sounded louder than usual."
+          },
+          {
+            "id": "11B",
+            "label": "Return the envelope and show him the letter",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I set the envelope on the table and took out the lead letter and turned it. When I pressed it to paper, a character stood up. Ban. He looked at it. “Ban.” He read it after me. “Ban…”",
+            "flag": "showed-letter"
+          },
+          {
+            "id": "11C",
+            "label": "Take the money but ask for one page of my own",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "“I will take it. In return let me have one page in this issue. Anonymous.” He looked at me. “What page.” “A story about a print shop. About type.” He laughed. “Censorship will never catch that.”",
+            "flag": "bargained",
             "requires": {
               "items_all": [
                 "mk-notebook"
@@ -301,251 +933,182 @@
             }
           }
         ],
-        "visual_group": "windfall"
+        "echoes": [
+          {
+            "flag": "found-type",
+            "label": "The reversed letter",
+            "line": "One letter in the case was set backwards. Yunjae's hand put it there.",
+            "choice": {
+              "id": "11D",
+              "label": "Turn it again in front of the owner and print it",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 5
+              },
+              "outcome_text": "I turned the letter and pressed it to paper. A character stood up. Ban. I set one more beside it and it became two. Treason. The owner stood up out of his chair. “Yunjae left that?”"
+            }
+          }
+        ]
       },
       {
-        "turn": 6,
+        "turn": 12,
         "is_issue_event": true,
-        "situation": "Someone asks you to secretly print a literary magazine. If you are caught, the shop closes.",
-        "visual_prompt": "manuscript on a wooden table, closed shutters, candle, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "Evening · Before the shop",
+        "situation": "Three young men came in the evening. They carried a bundle of manuscript. They wanted to publish independently. No money, they said, but they had paper.\n\n“Can you print it.”\n\n“Censorship will catch it.”\n\n“We know.”\n\n“The shop will close.”\n\n“We know.” They laid the manuscript on the table. The title was The Names We Know. I opened it. The first line read: there is a reporter who died writing this.\n\nI read that line three times. Then I looked at the type case. The owner had gone out for the evening and would not be back until morning.",
+        "visual_prompt": "three young men with manuscripts at the shop door, evening, lamp inside",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "modern_korea",
           "manuscript",
-          "night"
+          "evening"
         ],
         "choices": [
           {
-            "id": "6A",
-            "label": "Print it",
+            "id": "12A",
+            "label": "Run the press and print the manuscript",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": 5,
-              "luck": -8,
-              "reputation": 4
+              "health": -8,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 9
             },
-            "outcome_text": "You printed it overnight. The magazine circulated, and strangers began to visit the shop."
+            "outcome_text": "I ran it all night. A thousand pages came out. My hands blistered. The young men carried them out in bags. At dawn the owner came and looked at the machine. The type was disturbed. “Who ran it.” “I did.”",
+            "flag": "printed-unknown"
           },
           {
-            "id": "6B",
-            "label": "Refuse",
+            "id": "12B",
+            "label": "Take the manuscript and decide tomorrow",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": -1,
-              "wealth": -7,
+              "health": 2,
+              "wealth": -1,
               "luck": 2,
               "reputation": -2
             },
-            "outcome_text": "You closed the door. The magazine was printed elsewhere, and its name became someone else's."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "The workers call a meeting to demand higher wages. Go, and you may be fired.",
-        "visual_prompt": "workers gathering in a narrow courtyard, raised hands, dusk, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "workers",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "Go to the meeting",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -8,
-              "wealth": -8,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "You raised your voice. The owner made a list, and the workers learned your name."
+            "outcome_text": "I took it and put it in the drawer. The young men left. At night I opened the drawer. The manuscript was gone. A censorship notice was in its place. A page inspection tomorrow morning."
           },
           {
-            "id": "7B",
-            "label": "Keep working",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 0,
-              "luck": -1,
-              "reputation": -4
-            },
-            "outcome_text": "The press turned. Outside, there was singing."
-          }
-        ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "Oil leaks under the press and a spark jumps.",
-        "visual_prompt": "printing press with sparks, smoke, hand reaching for a switch, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "press",
-          "fire"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "Stop the machine",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -11,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "Orders were delayed. But the shop survived."
-          },
-          {
-            "id": "8B",
-            "label": "Put out the fire and keep printing",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -1,
-              "luck": -4,
-              "reputation": 1
-            },
-            "outcome_text": "You burned the back of your hand. The page went out on time."
-          },
-          {
-            "id": "8C",
-            "label": "Get your colleague out first and let the machine burn",
-            "tags": [
-              "의리",
-              "과감"
-            ],
-            "stat_change": {
-              "health": -8,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 6
-            },
-            "outcome_text": "The machine burned, but everyone got out. Next day nobody was absent.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
-            }
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "The owner disappears, and the workers he did not pay gather at the door.",
-        "visual_prompt": "closed shop door, workers waiting, unpaid wage notices, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "shop",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "Sell the remaining paper and type and share it out",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -12,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "You shared what could be shared. They remembered that day's share for a long time."
-          },
-          {
-            "id": "9B",
-            "label": "Take only your own share",
+            "id": "12C",
+            "label": "Show the manuscript to the censor first and get a permit",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": -1,
-              "luck": -2,
-              "reputation": -7
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
             },
-            "outcome_text": "You took your share. You did not meet the eyes of those left at the door."
+            "outcome_text": "I took it to the censor. He read it and laughed. “This cannot run.” He tore it up and put the pieces in an envelope and handed it back to me. “Keep this at the shop. Keep it safe.”"
           }
-        ],
-        "visual_group": "crisis"
+        ]
       },
       {
-        "turn": 10,
+        "turn": 13,
         "is_issue_event": false,
-        "situation": "Before dawn the first page goes out. In the street people open the paper.",
-        "visual_prompt": "dawn street, people reading a newspaper, tram wires, quiet city, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "Dawn · Before the press",
+        "situation": "The owner came back at dawn. He stood in front of the press and looked at me. There was ink on the machine. He did not wipe it.\n\n“Did you print.”\n\n“I did.”\n\n“How many.”\n\n“A thousand.”\n\nHe laughed. Very quietly. “I did the same once.” He sat down. “Fifteen years ago. A reporter brought me a story. Censorship said delete it. I printed it. I went to prison for three months, and when I came out the paper was gone.”\n\n“So now you do not print.”\n\n“Now if I print, you go.” He looked at me. “Will you go.”",
+        "visual_prompt": "printing press at dawn, ink on the machine, two men facing each other, lamp low",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "modern_korea",
-          "street",
+          "press",
           "dawn"
         ],
         "choices": [
           {
-            "id": "10A",
-            "label": "Watch the reaction in the street",
+            "id": "13A",
+            "label": "Print it and take the consequences myself",
             "tags": [
-              "과감"
+              "의리"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 2
+              "health": -9,
+              "wealth": -5,
+              "luck": 7,
+              "reputation": 9
             },
-            "outcome_text": "People read that paragraph aloud. Someone laughed behind you."
+            "outcome_text": "I started turning the press. He got up and held the paper at the other side. Together we turned it. The iron sang. By sunrise the pages were stacked in the yard. He said, “You will last longer than I did.”",
+            "flag": "took-press"
           },
           {
-            "id": "10B",
-            "label": "Go back to the shop and prepare the next page",
+            "id": "13B",
+            "label": "Do not print, and hand the machine to him",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": 1,
-              "wealth": 0,
-              "luck": 1,
-              "reputation": 1
+              "health": 3,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -3
             },
-            "outcome_text": "The press turned again. The world was changing, little by little."
+            "outcome_text": "“If I do it, ten people starve. You do it, sir.” He looked at me a long time. Then he nodded. In spring the paper closed. Four of the ten stayed, and I was one of them.",
+            "flag": "handed-over"
+          },
+          {
+            "id": "13C",
+            "label": "Turn one letter and change the headline itself",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "I turned one letter in the case. The headline changed. Who pays our bills became who takes our money. The owner looked at it and laughed a long time. “So the sentence turns around.” He took the other side of the paper.",
+            "flag": "flipped-title",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
           }
         ],
-        "visual_group": "crowd"
+        "echoes": [
+          {
+            "flag": "searched-body",
+            "label": "The paper in his pocket",
+            "line": "The paper from Yunjae's pocket. One letter and eleven forty.",
+            "choice": {
+              "id": "13D",
+              "label": "Set that paper in front of the owner",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "I laid it on the table. “Yunjae died at eleven forty. The censor came at eleven twenty. In those twenty minutes the only people in this building were you and me.” He looked at the paper. “I was not in that room.” “Then who was.”"
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
       "id": "mk-press-name",
-      "title": "The Type Left on the Page",
-      "hint": "When they ask you to strike a line, do not strike it without seeing what remains.",
+      "title": "The Letter Left on the Page",
+      "hint": "Do not simply pull the letter you are told to pull. Look at what stays.",
       "condition": {
         "min_stats": {
-          "reputation": 44
+          "reputation": 58
         },
         "tags_all": [
           "정직"
@@ -554,12 +1117,12 @@
       }
     },
     "hidden_ending": {
-      "title": "The Typesetter With No Name",
-      "description": "Your name never appeared in that newspaper. But the type you left stayed in people's mouths. Sometimes the one who hides his name is remembered longest.",
+      "title": "The Compositor With No Name",
+      "description": "After that, the pages printed at this shop carry no compositor's name. Instead one small letter is printed at the bottom of the page. Set backwards. Nobody ever asked what it meant, and to anyone who did, the answer was that a letter had gone missing.",
       "condition": {
         "min_stats": {
-          "reputation": 49,
-          "luck": 38
+          "reputation": 60,
+          "luck": 54
         },
         "items_all": [
           "mk-notebook"
@@ -572,27 +1135,27 @@
     },
     "endings": {
       "legendary": {
-        "title": "The Most Exact Type in Gyeongseong",
-        "description": "The pages you set had no wrong letters. People read that paper and trusted it.",
+        "title": "The Most Accurate Type in Gyeongseong",
+        "description": "The pages were seized and the shop shut for three days. When it opened again I was the only compositor. That winter the list of deleted stories ran in another paper.",
         "condition": {
           "min_stats": {
-            "reputation": 51,
-            "wealth": 12
+            "reputation": 58,
+            "wealth": 26
           }
         }
       },
       "normal": {
-        "title": "The Typesetter of the Night Shift",
-        "description": "For ten days the press did not stop. Your fingertips were black and the pages were clean.",
+        "title": "The Compositor Who Works Nights",
+        "description": "The paper kept coming out. The stories got a little shorter. I set type, turned pages, and washed my hands at home. The ink on my palms did not come off.",
         "condition": {
           "min_stats": {
-            "reputation": 40
+            "reputation": 42
           }
         }
       },
       "bad": {
-        "title": "A Torn Page",
-        "description": "Confiscated pages lay scattered on the floor. The type had to be gathered up again.",
+        "title": "The Torn Page",
+        "description": "The shop closed that spring. The type was sold for scrap. I went to another paper, and the same censorship was standing at that door.",
         "condition": {}
       }
     }

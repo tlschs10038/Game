@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-02",
     "date": "2026-12-02",
-    "generated_at": "2026-12-02T21:00:00+09:00",
-    "generator": "factory-v1",
-    "source": "archive-backfill",
+    "generated_at": "2026-12-08T07:30:00+09:00",
+    "generator": "manual-rewrite-v11",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "1999년 PC통신 동호회, 열 번의 접속",
-    "meta_description": "모뎀 소리로 열리던 1999년 PC통신 동호회 운영자가 되어 보세요. 회선과 유료화, 명예훼손 앞에서 열 번의 선택.",
+    "page_title": "1999년, PC통신 동호회 운영자",
+    "meta_description": "회원이 사라지고 그 아이디로 글이 올라온다. 새벽 두 시, 매일. 열두 장면의 예약 발송.",
     "keywords": [
-      "1999년 PC통신",
+      "1999 PC통신",
       "동호회 운영자",
-      "모뎀 세대",
-      "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "예약 발송",
+      "회원 명단",
+      "시대 빙의"
     ],
-    "og_title": "1999년 PC통신 동호회, 열 번의 접속",
-    "og_description": "모뎀 소리로 열리던 1999년 PC통신 동호회 운영자가 되어 보세요. 회선과 유료화, 명예훼손 앞에서 열 번의 선택.",
+    "og_title": "1999년, PC통신 동호회 운영자",
+    "og_description": "모뎀 소리가 나면 세상이 한 줄씩 열렸다. 그 줄 중 하나가 나를 가리키고 있었다.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-02"
   },
   "sns_promo_post": {
-    "text": "모뎀 소리가 나면 세상이 한 줄씩 열렸다. 1999년 동호회 운영자의 열흘 #살아본적없는오늘 #10턴인생",
+    "text": "새벽 두 시 정각, 사라진 회원의 아이디로 글이 올라온다. 매일. #살아본적없는오늘 #PC통신 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
-      "#10턴인생"
+      "#PC통신",
+      "#스토리게임"
     ]
   },
   "game_data": {
     "era_title": "1999년, PC통신 동호회 운영자",
-    "era_hook": "모뎀 소리가 나면 세상이 한 줄씩 열렸다. 오늘은 내 게시판이 열린다.",
-    "era_intro": "1999년, 집집마다 전화선에 모뎀을 물리던 시절. 당신은 밤마다 켜지는 작은 동호회 게시판의 운영자다. 회선은 하나뿐이고, 글은 천천히 올라온다. 그래도 그 글을 기다리는 사람이 스무 명은 된다. 오늘 밤, 처음으로 게시판이 터질 것 같은 예감이 든다.",
-    "era_visual_style": "Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+    "era_hook": "사라진 회원의 아이디로 매일 새벽 두 시, 글이 올라온다.",
+    "era_intro": "모뎀 접속음이 세 번 울리면 세상이 열린다. 삐이익, 지지직, 삐이익. 그 소리를 십이 년째 듣고 있다.\n\n동호회 회원 스물둘. 정모는 한 달에 한 번 다방에서. 회원 명단은 가입서 스물두 장, 운영자 둘이 나눠 가진다.\n\n겨울나무가 사흘째 전화를 받지 않는다. 그리고 오늘 새벽 두 시, 그 아이디로 글이 올라왔다. 나를 찾지 말라고.\n\n예약 발송을 등록할 수 있는 사람은 둘뿐이다. 나와, 공동 운영자 진호.",
+    "era_visual_style": "1999 Korean one room flat at night, beige CRT monitor glow, modem with blinking lights, stacked diskettes, flat vector illustration, limited palette, muted beige and cathode blue, subtle grain",
     "visual_era": "contemporary",
     "trending_keywords_used": [
       "회선 독점",
@@ -47,340 +48,932 @@
       "luck": 50,
       "reputation": 42
     },
-    "game_over_reason": "회선이 끊겼다. 다음 접속은 아무도 하지 않았다.",
+    "game_over_reason": "회선이 끊겼다. 게시판은 닫혔고 명단은 사라졌다.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "밤 열한 시, 첫 접속음이 울린다. 오늘의 공지글을 올려야 한다.",
-        "visual_prompt": "1990s room with a CRT monitor, modem lights, telephone cable, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "새벽 · 자취방",
+        "situation": "모뎀이 접속음을 토했다. 삐이익, 지지직, 삐이익. 그 소리가 끝나면 세상이 한 줄씩 열렸다.\n\n게시판에 새 글이 하나 올라와 있었다. 새벽 두 시 정각. 글쓴이 겨울나무.\n\n겨울나무는 어제 정모에 나오지 않았다. 삼 일째 전화를 받지 않았다. 그 아이디로 글이 올라온 것은 그게 처음이었다.\n\n제목: 나를 찾지 마.\n\n본문은 한 줄이었다. “나를 찾지 마. 찾으면 네가 다친다.”\n\n그 아래에 오늘 새벽 두 시 정각에 또 한 줄이 붙어 있었다. “운영자, 너만 알아.”\n\n나는 그 문장을 세 번 읽었다. 어제 정모에서 내가 마지막으로 겨울나무에게 보낸 쪽지가 있었다. 그건 아무도 모르는 말이었다.",
+        "visual_prompt": "1999 one room flat, CRT monitor with bulletin board, modem lights blinking at 2am",
         "visual_category": "era",
         "visual_tags": [
           "contemporary",
-          "computer",
+          "pc",
           "night"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "자극적인 제목으로 조회수를 노린다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": 1,
-              "luck": -2,
-              "reputation": 1
-            },
-            "outcome_text": "조회수가 순식간에 올라갔다. 댓글은 절반이 욕이었다."
-          },
-          {
-            "id": "1B",
-            "label": "짧아도 정확한 공지를 올린다",
+            "label": "글을 지우고 회원들에게 알린다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -5,
+              "health": -3,
               "wealth": -1,
-              "luck": 1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "나는 글을 지우지 않고 공지로 올렸다. “겨울나무 님과 연락이 닿지 않습니다. 아시는 분은 운영자에게 쪽지 주십시오.” 새벽에 쪽지가 세 통 왔다. 전부 “모릅니다”였다.",
+            "flag": "posted-notice"
+          },
+          {
+            "id": "1B",
+            "label": "글을 그대로 두고 접속 기록을 확인한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "운영자 모드에 들어갔다. 접속 기록. 겨울나무의 마지막 접속은 나흘 전 스물세 시 사십 분. 그 뒤로 없었다. 그런데 글이 올라왔다. 접속하지 않고 글을 올릴 수 있는 방법은 하나뿐이었다.",
+            "flag": "checked-log"
+          },
+          {
+            "id": "1C",
+            "label": "겨울나무의 집으로 바로 간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "새벽에 집을 나섰다. 겨울나무의 집은 두 정거장이었다. 문을 두드렸다. 아무 소리도 없었다. 우편함에 신문이 사흘 치 꽂혀 있었다. 나는 그 신문을 뽑아 들고 계단에 앉았다.",
+            "flag": "went-house"
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "게시판 글을 게시판 규칙대로 갈라라.",
+          "hint": "공지·잡담·신고 칸이 있습니다. 오늘 새벽 글은 어디로 가야 합니까.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "notice",
+                "label": "공지",
+                "icon": "!"
+              },
+              {
+                "id": "talk",
+                "label": "잡담",
+                "icon": "~"
+              },
+              {
+                "id": "report",
+                "label": "신고",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "g1",
+                "label": "겨울나무 글",
+                "note": "새벽 두 시",
+                "bin": "report"
+              },
+              {
+                "id": "g2",
+                "label": "정모 후기",
+                "note": "사진 첨부",
+                "bin": "talk"
+              },
+              {
+                "id": "g3",
+                "label": "운영 공지",
+                "note": "내가 씀",
+                "bin": "notice"
+              }
+            ]
+          },
+          "win": {
+            "text": "글 셋이 제자리에 들어갔다. 신고 칸에 겨울나무 글이 놓이자 목록에 시각이 표시됐다. 두 시 정각. 매일 같은 시각.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
               "reputation": 2
             },
-            "outcome_text": "조회수는 적었다. 대신 다음 날 정확한 질문이 올라왔다."
+            "flag": "sorted-posts"
+          },
+          "lose": {
+            "text": "글이 엉뚱한 칸으로 갔다. 회원들이 게시판에서 서로 묻기 시작했다. “운영자 뭐 하냐.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
           }
-        ]
+        }
       },
       {
         "turn": 2,
         "is_issue_event": false,
-        "situation": "통신망 업체가 게시판에 광고를 붙이면 돈을 주겠다고 한다.",
-        "visual_prompt": "two men at a table with a contract, CRT glow, evening, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "아침 · 게시판",
+        "situation": "아침에 접속해 보니 게시판이 뒤집혀 있었다. 밤사이 글 스무 개가 올라왔다. 절반은 겨울나무를 걱정했고, 절반은 나를 의심했다.\n\n“운영자가 마지막으로 본 사람 아니냐.”\n\n“정모 끝나고 둘이 남았다던데.”\n\n정모 사진이 올라와 있었다. 스물두 명이 찍혀 있었다. 나는 사진을 한참 봤다. 사진 맨 끝, 창가 자리에 겨울나무가 없었다. 겨울나무는 정모에 오지 않았다고 했다. 그런데 사진 오른쪽 유리에 사람 하나가 비쳐 있었다.\n\n겨울나무가 사진을 찍고 있었다.",
+        "visual_prompt": "bulletin board full of posts, group photo with a reflection in the window, morning",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "contemporary",
-          "contract",
-          "office"
+          "bbs",
+          "photo"
         ],
         "choices": [
           {
             "id": "2A",
-            "label": "광고를 받는다",
+            "label": "사진을 저장해 유리에 비친 사람을 확대한다",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 4,
-              "luck": -2,
-              "reputation": -4
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "게시판 위에 광고가 붙었다. 사람들은 처음엔 웃었다."
+            "outcome_text": "파일을 내려받아 확대했다. 픽셀이 깨졌지만 실루엣은 남았다. 어깨가 한쪽으로 기울어 있었다. 그런 자세로 서는 사람은 하나뿐이었다. 공동 운영자 진호였다.",
+            "flag": "saw-photo"
           },
           {
             "id": "2B",
-            "label": "거절한다",
+            "label": "게시판에 해명 글을 올린다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -8,
-              "luck": 2,
-              "reputation": 3
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
             },
-            "outcome_text": "게시판은 깨끗했다. 고지서는 그대로였다."
+            "outcome_text": "“저는 겨울나무 님과 정모 뒤에 따로 만나지 않았습니다. 마지막 연락은 쪽지였습니다.” 댓글이 스물 개 붙었다. 그중 하나가 이랬다. “쪽지 내용은 왜 안 밝힘?”"
+          },
+          {
+            "id": "2C",
+            "label": "공동 운영자 진호에게 전화한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "진호는 세 번 만에 받았다. “왜.” “겨울나무 연락됐어?” “몰라.” 말이 너무 빨랐다. “너 어제 뭐 했어.” “집에 있었어.” 그가 말한 뒤에 숨을 한 번 들이켰다. 전화를 끊고 나서 나는 그 숨소리를 기억했다.",
+            "flag": "called-coop"
           }
-        ],
-        "visual_group": "deal"
+        ]
       },
       {
         "turn": 3,
         "is_issue_event": true,
-        "situation": "한 회원이 다른 회원의 실명을 올렸다. 삭제 요구가 들어온다.",
-        "visual_prompt": "screen full of text, two hands on a keyboard, dark room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "오후 · 동호회 오프라인 모임",
+        "situation": "정모는 늘 같은 다방에서 했다. 오늘은 스물 명이 왔다. 사라진 회원 이야기로 시끄러웠다.\n\n그때 옆 테이블에서 통신회사 영업사원이 명함을 돌렸다. “이번 달부터 유료 회선 서비스 나옵니다. 동호회 단위로 계약하시면 싸게 드립니다.”\n\n“지금은 무료예요.”\n\n“무료는 곧 끝납니다.” 그가 웃었다. “회원 명단만 주시면 가입비를 깎아 드리죠.”\n\n명단. 스물두 명의 이름과 주민번호 앞자리, 전화번호, 집 주소. 동호회 회원 가입서에 다 적혀 있었다. 그 서류는 운영자 두 사람이 나눠 가지고 있었다.",
+        "visual_prompt": "offline club meeting in a coffee house, telecom salesman handing out cards",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "contemporary",
-          "screen",
-          "tension"
+          "meeting",
+          "salesman"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "삭제하고 조용히 넘긴다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": -3
-            },
-            "outcome_text": "글이 사라졌다. 쓴 사람은 다른 곳에서 계속했다."
-          },
-          {
-            "id": "3B",
-            "label": "전체 공지로 문제를 알린다",
+            "label": "명단은 줄 수 없다고 말한다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": -6,
-              "luck": 0,
-              "reputation": 4
-            },
-            "outcome_text": "게시판이 시끄러웠다. 대신 규칙이 생겼다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "새벽 두 시, 회선이 느려진다. 잠깐 자리를 비울까.",
-        "visual_prompt": "dim room, monitor glowing, empty cup, telephone, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "room",
-          "quiet"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "그대로 밤을 새운다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -8,
+              "health": -3,
               "wealth": -3,
-              "luck": 1,
-              "reputation": 1
+              "luck": 4,
+              "reputation": 6
             },
-            "outcome_text": "모든 글에 답했다. 아침에는 눈이 붓고 게시판은 깨끗했다."
+            "outcome_text": "“회원 명단은 드릴 수 없습니다.” 영업사원이 어깨를 으쓱했다. “그럼 유료 회선은 없습니다.” 그가 나갔다. 진호가 창밖을 봤다. “왜 그렇게 딱 잘라.” “명단은 사람이야.” 진호가 웃었다. “사람이 돈이지.”",
+            "flag": "refused-list"
           },
           {
-            "id": "4B",
-            "label": "잠깐 눕는다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -6,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "눈을 붙였다. 두 시간 뒤 게시판에 불만 글이 두 개 올라왔다."
-          },
-          {
-            "id": "4C",
-            "label": "회선을 잠깐 끊고 아침에 몰아서 답한다",
-            "tags": [
-              "계산",
-              "안전"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -2,
-              "luck": 1,
-              "reputation": 1
-            },
-            "outcome_text": "끊긴 회선 대신 아침에 남긴 답글이 더 길게 읽혔다.",
-            "requires": {
-              "traits_any": [
-                "street-smart",
-                "sharp-eye"
-              ]
-            }
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "오래된 동호회 자료가 압축 파일로 발견되었다. 사람들이 찾는다.",
-        "visual_prompt": "old floppy disks and CD cases, CRT glow, desk, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "disk",
-          "find"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "유료로 공유한다",
+            "id": "3B",
+            "label": "가입비를 깎는 조건을 물어본다",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 4,
-              "luck": -2,
-              "reputation": -3
+              "health": -1,
+              "wealth": 5,
+              "luck": 3,
+              "reputation": -2
             },
-            "outcome_text": "입금이 들어왔다. 무료로 기대했던 사람들이 조용히 나갔다."
+            "outcome_text": "“얼마나 깎아 줍니까.” 영업사원이 종이를 꺼냈다. 회원 한 명당 삼천 원. 스물두 명이면 육만 원. 그해 내 월급은 칠십만 원이었다. 나는 그 숫자를 머리에 적어 두었다.",
+            "flag": "asked-price"
+          },
+          {
+            "id": "3C",
+            "label": "진호가 명단을 가지고 있는지 확인한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "“명단 네가 가진 쪽 보여 봐.” 진호가 가방을 열었다. 봉투에서 종이가 나왔다. 스물두 장. 그런데 스물세 장이었다. 맨 뒤에 겨울나무 가입서가 한 장 더 있었다. 서명이 없었다.",
+            "flag": "counted-forms",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "ledger-memory"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "밤 · 운영자 모드",
+        "situation": "운영자 모드에는 회원이 볼 수 없는 기능이 몇 개 있다. 예약 발송도 그중 하나였다. 글을 쓴 시각과 올라간 시각을 따로 정할 수 있는 기능.\n\n예약 발송 목록을 열었다. 이름이 서 있었다. 겨울나무. 시각은 매일 새벽 두 시. 등록일은 나흘 전.\n\n나흘 전. 겨울나무의 마지막 접속일이었다.\n\n글은 세 편이 남아 있었다. 첫 편은 어제 올라왔다. 둘째는 오늘. 셋째는 내일 새벽 두 시에 올라간다.\n\n예약 발송을 등록하려면 운영자 비밀번호가 필요하다. 비밀번호를 아는 사람은 둘이다. 나와 진호.",
+        "visual_prompt": "dark room with operator console, scheduled post list, three pending posts",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "console",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "셋째 글의 내용을 미리 연다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "내용을 열었다. 두 줄이었다. “내일 새벽, 전산실로 와. 혼자.” 그리고 아래에 숫자 하나가 적혀 있었다. 사백십칠. 나는 그 숫자를 어디서 봤는지 기억하지 못했다.",
+            "flag": "read-third"
+          },
+          {
+            "id": "4B",
+            "label": "예약 발송을 전부 취소한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "셋을 다 지웠다. 화면에서 글자가 사라졌다. 그런데 새벽 두 시에 다시 떴다. 같은 글. 같은 시각. 지운 사람이 다시 등록한 것이다."
+          },
+          {
+            "id": "4C",
+            "label": "예약 목록을 출력해 봉투에 넣는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 0
+            },
+            "outcome_text": "프린터가 종이를 토했다. 나는 그것을 접어 봉투에 넣고 우체국에 가지 않고 내 가방에 넣었다. 증거는 우편으로 보내면 사라진다. 열두 해 동안 이 동네에서 배운 것이 있었다.",
+            "flag": "printed-list"
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "전산실 문의 비밀번호를 맞춰라.",
+          "hint": "셋째 글에 적힌 숫자가 열쇠입니다. 사백십칠.",
+          "data": {
+            "answer": "0417",
+            "clue": "셋째 글 아래에 적힌 수. 사백십칠."
+          },
+          "win": {
+            "text": "문이 열렸다. 서버가 돌아가는 소리가 났다. 팬 소리, 하드 소리. 사백십칠은 이 방 어딘가에 적혀 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-code"
+          },
+          "lose": {
+            "text": "비밀번호가 틀렸다. 화면에 접속 실패가 세 번 떴다. 나는 계단에 앉아 새벽을 기다렸다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "새벽 · 겨울나무의 집",
+        "situation": "겨울나무의 집 문은 잠겨 있었다. 자물쇠가 아니라 걸쇠로 잠근 집이었다. 나는 옆 창문을 봤다. 커튼이 반쯤 열려 있었다.\n\n안에 컴퓨터가 켜져 있었다. 모니터 불이 초록이었다. 사흘 동안 켜져 있었던 불빛.\n\n방은 정돈되어 있었다. 이불이 개어 있었고, 컵이 하나 설거지되어 뒤집혀 있었다. 도망친 사람의 방이 아니었다. 누가 정리한 방이었다.\n\n책상 위에 디스켓이 하나 놓여 있었다. 라벨에 이렇게 적혀 있었다. ‘회원명단_최종’.\n\n그리고 모니터에는 접속 화면이 떠 있었다. 아이디는 겨울나무가 아니었다. 진호였다.",
+        "visual_prompt": "empty flat with a powered on computer, a labelled diskette, curtain half open",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "flat",
+          "diskette"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "디스켓을 가져간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "디스켓을 주머니에 넣었다. 집을 나서는데 계단에서 발소리가 났다. 진호가 올라오고 있었다. 나는 그를 스쳐 지나쳤다. “어디 가.” “집에.” 그의 손에 같은 디스켓이 들려 있었다.",
+            "flag": "took-disk"
           },
           {
             "id": "5B",
-            "label": "무료로 풀어 놓는다",
+            "label": "모니터 화면을 그대로 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "나는 화면을 사진으로 찍었다. 필름 카메라였다. 플래시가 터지자 방이 하얘졌다. 그 순간 창밖에서 누가 움직였다. 커튼이 조금 흔들렸다.",
+            "flag": "photographed"
+          },
+          {
+            "id": "5C",
+            "label": "집주인에게 열쇠를 받아 정식으로 들어간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "집주인은 나를 오래 봤다. “그 사람이 뭐 하길래.” “동호회 사람입니다. 사흘째 연락이 안 됩니다.” 그가 열쇠를 내줬다. 안을 함께 둘러봤다. 집주인이 말했다. “어제 여기 누가 왔었어. 같은 또래 사내였어.”",
+            "flag": "with-landlord"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "scene": "아침 · 게시판",
+        "situation": "아침에 게시판에 글이 하나 올라왔다. 제목은 ‘운영자에게’. 글쓴이는 익명이었다.\n\n“겨울나무는 운영자와 정모 뒤에 다퉜다. 목격자가 있다.”\n\n댓글이 순식간에 붙었다. “목격자가 누구냐.” “아이디 밝혀라.” “신고한다.”\n\n나는 그 글을 읽으면서 손이 떨렸다. 사실이 아니었다. 그런데 사실이 아닌 것을 반박하려면 내가 어디에 있었는지 말해야 했다. 그날 밤 나는 집에 혼자 있었다. 증인이 없었다.\n\n전화가 왔다. 진호였다. “봤어?” “봤어.” “한동안 잠수 타. 내가 정리할게.” 그가 끊기 전에 말했다. “너를 위해서.”",
+        "visual_prompt": "bulletin board with an anonymous accusation post, phone ringing, morning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "bbs",
+          "accusation"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "그 글에 정면으로 반박 글을 올린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "“저는 정모 뒤에 겨울나무 님을 만나지 않았습니다. 목격자라는 분은 아이디를 밝히고, 제가 어디에 있었는지 말씀해 주십시오.” 글이 올라가자 댓글이 멈췄다. 이십 분 뒤 그 익명 글이 삭제되었다.",
+            "flag": "wrote-rebuttal"
+          },
+          {
+            "id": "6B",
+            "label": "글을 지우고 조용히 지켜본다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "글을 지웠다. 지운 자리에 ‘삭제된 글입니다’가 남았다. 회원들이 그 자리를 오래 봤다. 지운 글은 안 지운 글보다 오래 남는다."
+          },
+          {
+            "id": "6C",
+            "label": "글쓴이의 접속 기록을 조회한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "익명 글의 접속 기록을 열었다. 아이피가 남아 있었다. 동호회 사무실 회선이었다. 사무실 열쇠를 가진 사람은 둘. 나와 진호. 나는 그날 사무실에 가지 않았다.",
+            "flag": "checked-ip",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "street-smart"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "밤 · 게시판",
+        "situation": "삭제된 글은 지워지지 않는다. 게시판에는 휴지통이 있고, 휴지통은 운영자만 볼 수 있다. 그 사실을 아는 회원은 없다.\n\n휴지통을 열었다. 삭제된 글 스물세 개. 그중 하나가 오늘 새벽 두 시에 올라온 겨울나무의 글이었다. 그 글은 이미 삭제되어 있었다. 누가 지웠는지 기록이 남아 있었다.\n\n삭제자: 진호.\n\n글 내용은 올라온 것과 달랐다. 원본은 이렇게 시작했다. “나를 찾지 마. 나는 내가 나가는 게 아니라, 누가 나를 내보내는 거다.”\n\n올라간 글에는 그 문장이 없었다. 진호가 그 문장만 지우고 다시 올린 것이다.",
+        "visual_prompt": "night, bulletin board recycle bin, deleted posts list with deleter id",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "archive",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "원본 글을 출력해 보관한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "세 장을 찍었다. 한 장은 가방에, 한 장은 책상 서랍에, 한 장은 사무실 서버가 아닌 내 플로피에 넣었다. 세 군데에 두면 하나는 살아남는다.",
+            "flag": "kept-original"
+          },
+          {
+            "id": "7B",
+            "label": "진호에게 원본을 보여 주며 물어본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "진호에게 출력한 종이를 내밀었다. 그는 오래 봤다. “이건 내가 지운 게 아니야.” “기록에 네 아이디가 남아 있어.” “남의 아이디로 들어갈 수도 있지.” 그가 말하고 나서 입을 다물었다. 그 말은 스스로에게 하는 말처럼 들렸다.",
+            "flag": "confronted-coop"
+          },
+          {
+            "id": "7C",
+            "label": "휴지통을 회원들에게 공개한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "휴지통 공개는 게시판 규칙 위반이었다. 나는 공지에 올렸다. “오늘부터 삭제된 글을 볼 수 있게 하겠습니다.” 스물 분 만에 회원 스물 명이 접속했다. 서버가 버티지 못하고 한 번 끊겼다.",
+            "flag": "opened-bin"
+          }
+        ],
+        "interactive": {
+          "type": "drop_slot",
+          "prompt": "삭제된 글을 원래 게시판으로 되돌려라.",
+          "hint": "글의 성격을 보고 제자리 게시판에 넣으세요. 신고 글은 신고 칸으로 갑니다.",
+          "data": {
+            "variant": "slot",
+            "bins": [
+              {
+                "id": "notice",
+                "label": "공지",
+                "icon": "!"
+              },
+              {
+                "id": "talk",
+                "label": "잡담",
+                "icon": "~"
+              },
+              {
+                "id": "report",
+                "label": "신고",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "r1",
+                "label": "겨울나무 원본",
+                "note": "새벽 두 시",
+                "bin": "report"
+              },
+              {
+                "id": "r2",
+                "label": "정모 후기",
+                "note": "사진",
+                "bin": "talk"
+              },
+              {
+                "id": "r3",
+                "label": "운영 공지",
+                "note": "내가 씀",
+                "bin": "notice"
+              }
+            ]
+          },
+          "win": {
+            "text": "세 글이 제자리로 돌아갔다. 휴지통 목록이 비었다. 삭제 기록만 남았다. 삭제자: 진호.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "restored-posts"
+          },
+          "lose": {
+            "text": "글이 엉뚱한 칸에 들어갔다. 회원 하나가 그 글을 보고 댓글을 달았다. “이거 왜 여기 있어요.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "새벽 · 다방",
+        "situation": "새벽 두 시. 예약 발송 시각. 나는 다방에 있었다. 진호가 나오라고 했다.\n\n“너 혼자 왔어?”\n\n“응.”\n\n그가 물잔을 밀었다. 손이 떨리고 있었다. “겨울나무가 나한테 왔었어. 명단 팔지 말라고. 너는 그런 거 안 한다고 생각했는데.”\n\n“명단 팔았어?”\n\n“아직.” 그가 손가락으로 탁자를 두 번 두드렸다. “근데 이미 계약서에 서명했어. 취소하면 위약금이 있어.”\n\n“그래서 겨울나무는 어디 있어.”\n\n그가 대답하지 않았다. 대신 시계를 봤다. 두 시 이 분. 그는 그 시각을 알고 있는 사람처럼 보였다.",
+        "visual_prompt": "coffee house at 2am, two glasses of water, one man watching the clock",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "cafe",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "그를 붙잡고 계약서를 요구한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "팔을 잡았다. 그는 저항하지 않았다. 가방에서 종이를 꺼냈다. 계약서 맨 위에 회원 명단 스물두 명이 적혀 있었다. 그 아래에 내 서명이 있었다. 내가 하지 않은 서명이었다.",
+            "flag": "saw-contract"
+          },
+          {
+            "id": "8B",
+            "label": "겨울나무가 어디 있는지 다시 묻는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "“어디 있어.” 그가 고개를 숙였다. “나도 몰라. 진짜로.” “그럼 네가 지운 글은 뭐야.” “그건…” 그는 말을 잇지 못했다. 창밖에서 차 한 대가 지나갔다. 그는 그 차를 봤다.",
+            "flag": "asked-where"
+          },
+          {
+            "id": "8C",
+            "label": "아무것도 묻지 않고 다방을 나온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "일어나서 나왔다. 문을 닫을 때 그가 말했다. “조심해.” 나는 돌아보지 않았다. 골목에서 누가 따라왔다. 두 블록 뒤에서 사라졌다."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "오전 · 동호회 사무실",
+        "situation": "사무실에 영업사원이 다시 왔다. 이번엔 혼자가 아니었다. 회사 사람 둘과 함께였다.\n\n“계약대로 명단 받으러 왔습니다.”\n\n“계약은 무효입니다. 서명이 위조됐습니다.”\n\n영업사원이 웃었다. “그건 저희가 판단할 일이 아닙니다. 서명이 있으면 계약입니다.” 그가 종이를 펼쳤다. 명단 스물두 장과 서명지. 서명지의 글씨는 내 글씨와 아주 비슷했다. 나는 진호가 내 글씨를 흉내 내는 것을 본 적이 있었다. 동호회 회칙을 대신 쓸 때마다.\n\n회원들이 사무실 밖에 모여 있었다. 그중 하나가 소리쳤다. “명단 팔았어?”\n\n스물두 명의 눈이 나에게 왔다.",
+        "visual_prompt": "club office, telecom staff with contract, members crowding at the door",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "contract"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "서명이 위조라고 말하고 필적을 보여 준다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "나는 종이에 내 이름을 썼다. 그리고 계약서의 서명 옆에 놓았다. 둘은 달랐다. 계약서의 서명은 ‘박’의 마지막 획이 짧았다. 내 획은 길다. 영업사원의 얼굴이 굳었다.",
+            "flag": "proved-forgery"
+          },
+          {
+            "id": "9B",
+            "label": "명단을 내주고 위약금을 내가 물겠다고 한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -10,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "“명단 드리겠습니다. 위약금은 제가 냅니다.” 회원들이 조용해졌다. 한 사람이 나갔다. 그리고 둘, 셋. 사무실에 남은 사람은 다섯이었다."
+          },
+          {
+            "id": "9C",
+            "label": "회원들에게 명단을 먼저 돌려준다",
             "tags": [
               "의리"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -4,
-              "luck": 2,
-              "reputation": 4
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 8
             },
-            "outcome_text": "자료가 퍼졌다. 오늘 밤 접속자가 두 배가 되었다."
+            "outcome_text": "명단 스물두 장을 회원들에게 하나씩 나눠 줬다. “이건 제가 아니라 여러분 겁니다. 파실지 말지도 여러분이 정하십시오.” 영업사원이 손을 뻗었다. 아무도 주지 않았다.",
+            "flag": "returned-forms",
+            "requires": {
+              "items_all": [
+                "ct-receipt"
+              ]
+            }
           }
-        ],
-        "visual_group": "windfall"
+        ]
       },
       {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "모뎀 회선을 야간 전용으로 쓰겠다며 돈을 주는 사람이 왔다.",
-        "visual_prompt": "two people at a doorway, telephone cable, night street, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "새벽 · 전산실",
+        "situation": "전산실은 사무실 지하다. 서버 한 대와 모뎀 랙 하나. 문에는 번호 자물쇠가 달려 있었다.\n\n안은 뜨거웠다. 팬 소리가 쉬지 않았다. 서버 로그를 열었다. 접속 기록이 시간순으로 쌓여 있었다.\n\n사흘 전 새벽 두 시. 겨울나무 계정 접속. 아이피는 사무실이 아니었다. 다른 지역 번호였다. 그 지역에 사는 사람은 동호회에 하나뿐이었다. 진호.\n\n로그 맨 아래에 파일 하나가 있었다. 전송 기록. 받는 곳은 통신회사 파일서버. 파일 이름은 ‘회원명단_최종’. 전송 시각은 어제 스물세 시.\n\n어제 스물세 시에 진호는 나에게 전화를 걸어 “한동안 잠수 타”라고 했다.",
+        "visual_prompt": "server room at dawn, logs on a CRT, modem rack, hot air",
         "visual_category": "event",
+        "visual_group": "windfall",
         "visual_tags": [
           "contemporary",
-          "doorway",
-          "deal"
+          "server",
+          "logs"
         ],
         "choices": [
           {
-            "id": "6A",
-            "label": "허락한다",
+            "id": "10A",
+            "label": "로그를 디스켓에 복사한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "디스켓에 담았다. 복사가 끝나기 전에 불이 꺼졌다. 누가 밖에서 두꺼비집을 내렸다. 나는 디스켓을 뽑아 주머니에 넣고 어둠 속에 섰다.",
+            "flag": "copied-log"
+          },
+          {
+            "id": "10B",
+            "label": "전송 파일을 삭제한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": -2
+            },
+            "outcome_text": "파일을 지웠다. 명령어를 세 번 확인하고 눌렀다. 화면에서 파일 이름이 사라졌다. 그런데 통신회사 쪽에 사본이 있으면 소용없는 일이었다. 나는 그걸 알면서 지웠다.",
+            "flag": "deleted-file"
+          },
+          {
+            "id": "10C",
+            "label": "로그를 그대로 두고 사무실로 돌아와 회원들을 부른다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "사무실로 돌아와 게시판에 공지를 올렸다. “새벽 네 시에 사무실로 오십시오. 보여 드릴 것이 있습니다.” 새벽 세 시 사십 분에 문 앞에 열 명이 와 있었다.",
+            "flag": "called-members"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "전산실 문의 번호 자물쇠를 열어라.",
+          "hint": "번호는 셋째 글에 있었습니다. 네 자리, 사백십칠.",
+          "data": {
+            "cue": "사백십칠. 그 수는 서버 로그 어딘가에도 있다."
+          },
+          "win": {
+            "text": "자물쇠가 풀렸다. 서버 팬 소리가 문틈으로 쏟아졌다. 뜨거운 공기, 오래된 먼지 냄새.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "open-server",
+            "item": "ct-receipt"
+          },
+          "lose": {
+            "text": "자물쇠가 걸렸다. 나는 문에 손바닥을 대고 서 있었다. 안에서 팬 소리만 났다.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "새벽 · 사무실",
+        "situation": "사무실에 진호가 와 있었다. 혼자였다. 모니터 앞에 앉아 있었다.\n\n“겨울나무 어디 있어.” 내가 물었다.\n\n“살아 있어.” 그가 말했다. “내가 협박한 게 아니야. 그 사람이 먼저 나한테 와서 명단 팔지 말라고 했어. 나는 계약을 취소할 수 없었어. 그래서 그 사람이 자기 이름으로 글을 올리겠다고 했어. 예약 발송으로. 매일 새벽 두 시에. 그러면 회원들이 들고 일어날 거라고.”\n\n“그런데 왜 글을 지웠어.”\n\n“그 문장이 문제였어.” 그가 모니터를 가리켰다. “‘누가 나를 내보내는 거다.’ 그 한 줄이 있으면, 나를 가리키는 거야.”\n\n“그래서 지금은 누가 글을 올리고 있어.”\n\n그가 대답하지 않았다. 화면에는 내일 새벽 두 시 예약 글이 하나 남아 있었다.",
+        "visual_prompt": "office before dawn, one man at the monitor, scheduled post waiting",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "confession"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "겨울나무를 지금 만나러 가자고 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "“같이 가자. 네가 직접 사과해.” 그가 나를 봤다. 오래 봤다. 그리고 일어났다. “갈 수 있어.” 그는 가방을 챙겼다. 그 가방에 디스켓이 스물 장쯤 들어 있었다.",
+            "flag": "go-together"
+          },
+          {
+            "id": "11B",
+            "label": "예약 글을 열어 내용을 본다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "예약 글을 열었다. 한 줄이었다. “오늘 새벽 두 시, 사무실. 명단은 여기 있다.” 그리고 첨부 파일 하나. 명단 스물두 장을 스캔한 것이었다. 이 글이 올라가면 명단은 게시판 전체에 퍼진다.",
+            "flag": "saw-pending"
+          },
+          {
+            "id": "11C",
+            "label": "진호를 사무실에 두고 혼자 겨울나무 집으로 간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "나는 뛰었다. 두 정거장을 뛰었다. 겨울나무의 집 창문에 불이 켜져 있었다. 사흘 만에 처음이었다. 문을 두드리자 안에서 발소리가 났다. 문이 열렸다.",
+            "flag": "went-alone"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "새벽 두 시 · 사무실",
+        "situation": "두 시 정각. 모뎀이 접속음을 냈다. 예약 글이 올라갔다. 게시판에 새 글이 떴다.\n\n글쓴이는 겨울나무였다. 내용은 한 줄이었다. “명단은 팔리지 않았습니다. 서명은 위조되었습니다. 그리고 나는 살아 있습니다.”\n\n그 아래에 두 번째 줄이 붙었다. “운영자 둘 중 한 명이 이 글을 지웠습니다. 지운 기록은 남아 있습니다.”\n\n진호가 모니터를 봤다. 나도 봤다. 새벽 두 시 이 분. 회원 스물 명이 접속해 있었다. 접속자 목록이 스물에서 서른으로 늘었다.\n\n진호가 일어났다. “나 갈게.”\n\n“어디.”\n\n“아무 데나.” 그가 문을 열었다. 복도에 회원들이 서 있었다.",
+        "visual_prompt": "2am office, members crowding the corridor, monitor glow on faces",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "회원들 앞에서 진호를 세운다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "“진호가 명단을 팔려고 했습니다. 서명은 위조했습니다. 겨울나무를 협박한 것도 아닙니다. 다만 글을 지웠습니다.” 진호가 고개를 숙였다. 회원 하나가 나와서 그의 어깨를 잡았다. 아무도 때리지 않았다.",
+            "flag": "faced-everyone"
+          },
+          {
+            "id": "12B",
+            "label": "진호를 내보내고 나 혼자 책임을 진다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "“가.” 내가 말했다. 그가 나갔다. 나는 회원들 앞에 섰다. “계약서에 제 서명이 있었습니다. 위조였지만, 제가 관리하지 못한 책임입니다.” 스물 명이 조용히 나를 봤다.",
+            "flag": "took-blame"
+          },
+          {
+            "id": "12C",
+            "label": "명단을 회원들에게 돌리고 게시판을 닫는다",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": 3,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "회선은 빨라졌다. 대신 내 접속 시간이 줄었다."
-          },
-          {
-            "id": "6B",
-            "label": "거절하고 시간을 지킨다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -9,
-              "luck": 2,
-              "reputation": 2
-            },
-            "outcome_text": "느린 회선이었지만 약속은 지켜졌다."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "오프라인 번개 모임 제안이 올라왔다. 절반은 나오자고, 절반은 무섭다고 한다.",
-        "visual_prompt": "crowded chat screen, names scrolling, then a cafe table, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "cafe",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "모임을 연다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -10,
-              "luck": 2,
+              "wealth": 1,
+              "luck": 5,
               "reputation": 5
             },
-            "outcome_text": "여덟 명이 나왔다. 어색했지만 다음 주에도 만났다."
-          },
-          {
-            "id": "7B",
-            "label": "온라인만 유지한다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": -4,
-              "luck": 0,
-              "reputation": -2
-            },
-            "outcome_text": "게시판은 조용히 유지되었다. 대신 오프라인에서는 아무도 당신을 몰랐다."
-          },
-          {
-            "id": "7C",
-            "label": "오프라인 모임 회비를 영수증과 함께 공개한다",
-            "tags": [
-              "정직",
-              "의리"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "회비 내역을 올린 날, 처음으로 “믿는다”는 글이 달렸다.",
+            "outcome_text": "나는 게시판을 닫았다. 회원 명단은 스물두 장으로 찢어 각자에게 돌렸다. “내일 다시 열겠습니다. 그때 새 규칙으로 엽시다.” 회원들이 하나씩 돌아갔다. 마지막 사람이 문을 닫았다.",
+            "flag": "closed-board",
             "requires": {
               "items_all": [
                 "ct-receipt"
@@ -388,165 +981,36 @@
             }
           }
         ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "컴퓨터에서 연기가 난다. 하드디스크가 타고 있다.",
-        "visual_prompt": "CRT monitor with smoke, hand reaching for the power plug, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "fire",
-          "room"
-        ],
-        "choices": [
+        "echoes": [
           {
-            "id": "8A",
-            "label": "전원을 뽑고 데이터를 살린다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -11,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "하드는 살았다. 게시판은 그대로 남았다."
-          },
-          {
-            "id": "8B",
-            "label": "일단 글부터 백업한다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -11,
-              "wealth": -9,
-              "luck": -2,
-              "reputation": 3
-            },
-            "outcome_text": "화상을 입었다. 글은 하나도 잃지 않았다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "전화요금 고지서가 왔다. 이번 달은 두 배다.",
-        "visual_prompt": "phone bill on a table, calculator, dim lamp, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "bill",
-          "crisis"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "게시판에 후원을 청한다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 2
-            },
-            "outcome_text": "사람들이 조금씩 보냈다. 이름을 남긴 사람도, 남기지 않은 사람도 있었다."
-          },
-          {
-            "id": "9B",
-            "label": "유료 회원제로 바꾼다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 1,
-              "luck": -2,
-              "reputation": -5
-            },
-            "outcome_text": "회원이 절반으로 줄었다. 고지서는 가벼워졌다."
-          },
-          {
-            "id": "9C",
-            "label": "후원 대신 게시판 광고 자리를 정직하게 연다",
-            "tags": [
-              "계산",
-              "정직"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 2,
-              "luck": 2,
-              "reputation": 3
-            },
-            "outcome_text": "광고 두 줄로 전화요금을 냈다. 글은 그대로 남았다.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
+            "flag": "checked-log",
+            "label": "나흘 전 마지막 접속",
+            "line": "겨울나무의 마지막 접속은 나흘 전. 그런데 글이 올라왔다.",
+            "choice": {
+              "id": "12D",
+              "label": "접속 기록을 화면에 띄운다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "모니터에 접속 기록을 띄웠다. “이 사람은 나흘 전 이후로 접속하지 않았습니다. 그런데 글이 올라왔습니다. 예약 발송입니다. 예약 발송을 등록할 수 있는 사람은 둘뿐입니다.” 회원들이 모니터를 봤다."
             }
           }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "새 천년이 다가온다. 게시판에 마지막 글을 남기자는 제안이 올라왔다.",
-        "visual_prompt": "screen with a countdown, many names in a list, night, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "countdown",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "10A",
-            "label": "긴 글을 남긴다",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "글이 스무 개의 답글을 받았다. 새벽이 밝아 왔다."
-          },
-          {
-            "id": "10B",
-            "label": "다음 접속을 약속하고 끊는다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": -3,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "접속이 끊기고 모뎀 소리가 멈췄다. 약속은 남았다."
-          }
-        ],
-        "visual_group": "crowd"
+        ]
       }
     ],
     "secret_achievement": {
       "id": "ct-board-name",
       "title": "게시판의 마지막 글",
-      "hint": "조회수보다 남는 글을 남겨 보세요. 지우지 않으면 남습니다.",
+      "hint": "지운 글은 지워지지 않습니다. 접속 기록과 예약 발송을 확인하세요.",
       "condition": {
         "min_stats": {
-          "reputation": 42
+          "reputation": 54
         },
         "tags_all": [
           "정직"
@@ -556,11 +1020,11 @@
     },
     "hidden_ending": {
       "title": "닉네임 뒤의 사람",
-      "description": "게시판은 사라졌다. 대신 그 게시판에서 만난 사람들이 십 년 뒤에도 서로의 이름을 기억했다. 당신의 닉네임은 한 번도 실명이 되지 않았지만, 모두가 그 사람을 알았다.",
+      "description": "동호회는 살아남았다. 이름 대신 닉네임을 쓰는 규칙이 하나 늘었고, 회원 명단은 운영자가 아니라 각자 보관하게 되었다. 매달 정모에서 사람들은 서로의 닉네임을 부르고, 끝나면 진짜 이름을 한 번씩 말했다. 그 한 번이 제일 중요했다.",
       "condition": {
         "min_stats": {
-          "reputation": 46,
-          "luck": 48
+          "reputation": 56,
+          "luck": 54
         },
         "items_all": [
           "ct-receipt"
@@ -574,26 +1038,26 @@
     "endings": {
       "legendary": {
         "title": "가장 붐비는 게시판",
-        "description": "새벽에도 글이 올라왔다. 사람들은 그 게시판을 하나의 동네처럼 여겼다.",
+        "description": "동호회는 그해 겨울 회원이 마흔 명이 되었다. 명단은 아무도 팔지 못했다. 겨울나무는 봄에 다시 접속했다. 닉네임을 그대로 썼고, 첫 글은 두 줄이었다. 와서 고맙다고.",
         "condition": {
           "min_stats": {
-            "reputation": 48,
-            "wealth": 8
+            "reputation": 54,
+            "wealth": 30
           }
         }
       },
       "normal": {
         "title": "새벽의 접속음",
-        "description": "회선은 느렸고 글은 짧았다. 그래도 열흘 동안 게시판은 살아 있었다.",
+        "description": "게시판은 계속 열려 있다. 회원은 조금 줄었다. 새벽마다 접속음을 듣고, 새 글을 확인하고, 다시 잠자리에 든다. 그 소리가 없으면 잠이 오지 않는다.",
         "condition": {
           "min_stats": {
-            "reputation": 38
+            "reputation": 40
           }
         }
       },
       "bad": {
         "title": "끊긴 회선",
-        "description": "전화요금 고지서가 쌓이고 회선이 끊겼다. 게시판에는 마지막 글이 남았다.",
+        "description": "회선이 끊겼다. 다시 연결되지 않았다. 그해 겨울 통신회사가 유료 서비스를 시작했고, 동호회는 이름만 남았다.",
         "condition": {}
       }
     }

@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-03",
     "date": "2026-12-03",
-    "generated_at": "2026-12-03T21:00:00+09:00",
-    "generator": "factory-v1",
-    "source": "archive-backfill",
+    "generated_at": "2026-12-08T07:30:00+09:00",
+    "generator": "manual-rewrite-v11",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "2026 첫 자취 인턴, 열 번의 월급",
-    "meta_description": "6평 자취방에서 첫 월급을 기다리는 인턴이 되어 보세요. 무급 야근과 전세 사기, 배달값 앞에서 열 번의 선택.",
+    "page_title": "2026년, 첫 자취의 도어락",
+    "meta_description": "이사 첫날 밤, 도어락 비번이 바뀌어 있었다. 벽장에서 나온 남의 신분증. 열두 장면, 같은 집 다섯 명.",
     "keywords": [
-      "2026 자취",
-      "인턴",
-      "월세 생활",
-      "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "첫 자취",
+      "전세 사기",
+      "도어락",
+      "벽장의 신분증",
+      "시대 빙의"
     ],
-    "og_title": "2026 첫 자취 인턴, 열 번의 월급",
-    "og_description": "6평 자취방에서 첫 월급을 기다리는 인턴이 되어 보세요. 무급 야근과 전세 사기, 배달값 앞에서 열 번의 선택.",
+    "og_title": "2026년, 첫 자취의 도어락",
+    "og_description": "보증금을 다 넣은 날, 문이 저절로 열렸다. 그 집에는 이미 누가 살고 있었다.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-03"
   },
   "sns_promo_post": {
-    "text": "월급은 열흘 뒤, 보증금은 어제. 2026 인턴의 열흘 #살아본적없는오늘 #10턴인생",
+    "text": "이사 첫날 밤, 도어락 비번이 바뀌어 있었다. 벽장에서 나온 신분증. 같은 집에 다섯 명이 살았다. #살아본적없는오늘 #첫자취 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
-      "#10턴인생"
+      "#첫자취",
+      "#스토리게임"
     ]
   },
   "game_data": {
-    "era_title": "2026년, 첫 자취를 시작한 인턴",
-    "era_hook": "월급은 열흘 뒤, 보증금은 어제. 오늘은 냉장고를 사야 한다.",
-    "era_intro": "스물넷, 첫 자취방 6평. 보증금을 빼고 나면 통장에 43만 원이 남았다. 회사에서는 인턴 첫 주, 집에서는 아직 이불이 바닥에 있다. 사람들은 이 시기를 성장이라고 부르지만, 당사자에게는 매일이 예산 회의다.",
-    "era_visual_style": "Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+    "era_title": "2026년, 첫 자취의 도어락",
+    "era_hook": "보증금을 다 넣은 밤, 도어락 비번이 바뀌어 있었다.",
+    "era_intro": "인턴 첫해, 보증금을 모으는 데 이 년이 걸렸다. 계약서에 도장을 찍고 열쇠 대신 도어락 비번을 받았다.\n\n이사 첫날 밤, 그 비번이 바뀌어 있었다. 관리소는 집주인이 정한 비번 하나뿐이라고 했다.\n\n벽장에서 남의 신분증과 메모가 나왔다. 여기 살지 말라고 적혀 있었다.\n\n벽장 안쪽 벽에 손톱으로 긁은 글씨가 있었다. 벽은 얇다.",
+    "era_visual_style": "small Seoul studio apartment at night, cardboard boxes, door lock panel, narrow closet, flat vector illustration, limited palette, muted concrete grey and phone light, subtle grain",
     "visual_era": "contemporary",
     "trending_keywords_used": [
       "전세 사기",
@@ -47,99 +48,236 @@
       "luck": 48,
       "reputation": 42
     },
-    "game_over_reason": "통장 잔고가 0이 되었다. 자취방 열쇠도 함께 반납했다.",
+    "game_over_reason": "짐을 싸서 나왔다. 보증금은 소송으로 남았다.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "이사 첫날. 짐은 세 상자, 이불은 아직 바닥에 있다. 근처 마트에서 뭘 살까.",
-        "visual_prompt": "small studio apartment with moving boxes, bare floor, evening window, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "밤 · 새집",
+        "situation": "이삿짐을 다 들이고 도어락 앞에 섰다. 비밀번호를 눌렀다. 삑. 문이 열리지 않았다. 다시 눌렀다. 삑, 삑. 빨간불.\n\n관리사무소에 전화했다. “비밀번호 바꾸셨어요?”\n\n“아뇨. 그 집은 원래 비번이 하나예요. 집주인이 정해 놓은 거.”\n\n“그런데 안 열립니다.”\n\n잠깐 조용했다. “그럼 누가 바꿨네요.” 전화가 끊겼다.\n\n나는 계단에 앉아 이삿짐을 끌어안고 있었다. 보증금은 어제 다 넣었다. 통장 잔액은 사천 원이었다. 밤 열한 시, 문이 저절로 열렸다. 안에서 누가 문을 열어 준 것처럼.",
+        "visual_prompt": "studio apartment door at night, blinking red lock, boxes in the hallway",
         "visual_category": "era",
         "visual_tags": [
           "contemporary",
-          "room",
-          "move"
+          "apartment",
+          "night"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "가장 싼 것만 산다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": 2,
-              "luck": 0,
-              "reputation": 0
-            },
-            "outcome_text": "몸이 조금 아팠다. 통장은 조금 두꺼워졌다."
-          },
-          {
-            "id": "1B",
-            "label": "좋은 이불을 산다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 2,
-              "wealth": -9,
-              "luck": 1,
-              "reputation": 1
-            },
-            "outcome_text": "첫날 밤은 따뜻했다. 대신 라면을 세 번 먹었다."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "중고 거래에서 냉장고를 반값에 사기로 했다. 판매자가 택배비를 따로 달라고 한다.",
-        "visual_prompt": "secondhand fridge on a handcart, phone in hand, street, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "deal",
-          "street"
-        ],
-        "choices": [
-          {
-            "id": "2A",
-            "label": "택배비를 주고 산다",
-            "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 1,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "냉장고가 들어왔다. 문은 조금 안 닫혔다."
-          },
-          {
-            "id": "2B",
-            "label": "직접 옮긴다",
+            "label": "문을 열고 들어가 집 안을 확인한다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -12,
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "현관 불을 켰다. 신발장 위에 신발 한 짝이 있었다. 여자용이었다. 내 것은 아니다. 집은 비어 있었다. 다만 공기 냄새가 이상했다. 사람이 살다 나간 냄새가 아니라, 사람이 숨어 지낸 냄새.",
+            "flag": "entered"
+          },
+          {
+            "id": "1B",
+            "label": "경찰에 먼저 전화한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
               "wealth": -2,
-              "luck": -2,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "순찰차가 이십 분 뒤에 왔다. 순경이 문을 열어 보고 안을 한 바퀴 돌았다. “아무도 없네요. 주인은 계세요?” “집주인 연락이 안 됩니다.” 순경이 수첩에 적었다. “내일 부동산에 가 보세요.”"
+          },
+          {
+            "id": "1C",
+            "label": "문이 열린 순간의 소리를 기억해 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
               "reputation": 1
             },
-            "outcome_text": "허리를 삐끗했다. 냉장고는 완벽했다."
+            "outcome_text": "도어락이 열리며 모터 소리가 두 번 났다. 그 소리는 안에서 손으로 열었을 때 나는 소리였다. 나는 열린 문틈으로 안을 봤다. 복도 불빛이 벽장 문까지 닿았다. 그 문이 아주 조금 열려 있었다.",
+            "flag": "heard-open",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
+              ]
+            }
           }
         ],
-        "visual_group": "deal"
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "도어락의 새 비밀번호를 풀어라.",
+          "hint": "집주인이 정해 둔 번호는 계약서에 있습니다. 계약일과 같은 수입니다.",
+          "data": {
+            "answer": "1201",
+            "clue": "계약서 작성일. 십이 월 일 일."
+          },
+          "win": {
+            "text": "문이 열렸다. 삐 소리와 함께 모터가 두 번 돌았다. 현관 안쪽에서 발소리가 한 번 났다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "opened-door"
+          },
+          "lose": {
+            "text": "비밀번호가 틀렸다. 세 번 틀리자 도어락이 이십 초 동안 잠겼다. 계단 불이 꺼졌다.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "밤 · 집 안",
+        "situation": "집은 깨끗했다. 너무 깨끗했다. 창틀에 먼지가 없었고, 싱크대 물빼기에는 물기가 없었다. 오늘 누가 이 집을 청소했다.\n\n벽장 문을 열었다. 안에 비상용 손전등과 신분증 하나가 있었다. 신분증 사진은 삼십대 남자, 이름은 김도현. 주소는 이 집이었다.\n\n옆에 메모지가 있었다. 글씨가 급했다. “여기 살지 마. 여기서 나가.”\n\n벽장 안쪽 벽에 긁힌 자국이 있었다. 손톱으로 긁은 것처럼 여러 줄. 그중 하나는 글자처럼 보였다. 나는 손을 대 보고 손을 뗐다. 벽이 따뜻했다.",
+        "visual_prompt": "narrow closet interior, flashlight and ID card, scratch marks on the wall",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "closet",
+          "id"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "신분증과 메모를 챙긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "품에 넣었다. 신분증 사진을 자세히 봤다. 이십대 후반처럼도 보였다. 조명 탓인지 사진이 흐릿했다. 나는 그것을 지갑 안쪽에 넣었다."
+          },
+          {
+            "id": "2B",
+            "label": "관리사무소에 신분증을 보여 주며 물어본다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "관리소장은 신분증을 오래 봤다. “이 사람, 여기 살았어요. 몇 해 전에.” “지금은요?” “나갔지요.” 그가 신분증을 돌려주며 말했다. “그런데 그 뒤로도 택배는 계속 왔어요. 같은 이름으로.”",
+            "flag": "asked-manager"
+          },
+          {
+            "id": "2C",
+            "label": "벽장 안쪽을 손전등으로 비춘다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "빛을 비추자 벽이 보였다. 긁힌 자국이 글자였다. 다섯 글자. ‘벽은 얇다’. 그리고 그 옆에 화살표가 위를 가리키고 있었다. 위에는 아무것도 없었다. 천장뿐이었다.",
+            "flag": "saw-arrow",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "ledger-memory"
+              ]
+            }
+          }
+        ]
       },
       {
         "turn": 3,
         "is_issue_event": true,
-        "situation": "인턴 첫 주, 팀장이 무급 야근을 당연하게 요구한다.",
-        "visual_prompt": "office desk at night, empty chairs, laptop glow, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "아침 · 부동산",
+        "situation": "부동산 문은 닫혀 있었다. 옆집 부동산 주인이 나와서 말했다. “여긴 이 주에 문 닫았어요.”\n\n“제 계약은 여기서 했는데요.”\n\n“그 집 이번 해에만 네 번 나갔어요.” 그가 담배를 꺼냈다. “이름이 다 달라요. 집주인이 다섯 명인 셈이죠.”\n\n“같은 집을 다섯 명한테 세놨다는 겁니까.”\n\n“세놨는지 안 세놨는지는 모르고.” 그가 불을 붙였다. “계약서만 여러 장이지.”\n\n머리 위로 스쳐 지나가는 생각이 있었다. 어제 밤 옆집에서 물소리가 났다. 새벽 두 시에 샤워를 하는 사람이 있었다. 이 건물은 세대마다 샤워 소리가 구분되게 들린다.",
+        "visual_prompt": "real estate office closed, neighboring agent smoking, morning street",
         "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "contemporary",
+          "street",
+          "realestate"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "내 계약서를 들고 등기소에 간다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "등기부등본을 뗐다. 소유자는 한 명이었다. 이름은 내 계약서와 같았다. 다만 생년월일이 달랐다. 계약서의 집주인은 1972년생, 등기부의 소유자는 1994년생이었다.",
+            "flag": "saw-registry"
+          },
+          {
+            "id": "3B",
+            "label": "옆집 부동산 주인에게 계약서 사본을 받는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“이 집 계약서 사본 있으세요?” 그가 문을 열고 서류철을 꺼냈다. 네 장이었다. 네 명의 이름. 네 개의 서명. 그중 두 명의 글씨가 같았다. 잉크 색까지 같았다.",
+            "flag": "got-copies"
+          },
+          {
+            "id": "3C",
+            "label": "관리사무소에 가서 이 건물 세대주 명단을 확인한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "명단에는 세대마다 이름이 하나씩 적혀 있었다. 내 세대에는 내 이름이 아니라 김도현이 적혀 있었다. 관리인이 말했다. “이름은 안 바꾸셨더라고요. 세입자가 자주 바뀌어서요.”",
+            "flag": "saw-list"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "낮 · 회사",
+        "situation": "회사에 지각했다. 인턴은 지각을 하면 하루치 월급이 깎인다. 하루치 월급은 사천 원보다 컸다.\n\n“집에 문제가 있어서요.”\n\n“집이 무슨.” 팀장이 서류를 넘겼다. “오늘 야근이야. 이거 다 끝내.” 시계를 봤다. 여덟 시였다.\n\n나는 자리에 앉아 서류를 넘겼는데 글자가 들어오지 않았다. 머릿속에 어제 밤 소리가 남아 있었다. 새벽 두 시의 샤워 소리. 그리고 문이 저절로 열릴 때의 모터 소리 두 번.\n\n야근을 마치고 열한 시에 집에 왔다. 도어락 비번은 내가 새로 정한 번호로 잘 열렸다. 그런데 발코니 문이 열려 있었다. 나는 아침에 닫았다.",
+        "visual_prompt": "office at night, overtime, intern at a desk, phone screen showing time",
+        "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "contemporary",
           "office",
@@ -147,239 +285,503 @@
         ],
         "choices": [
           {
-            "id": "3A",
-            "label": "그대로 남는다",
+            "id": "4A",
+            "label": "야근을 마치고 바로 집으로 간다",
             "tags": [
-              "순응"
+              "계산"
             ],
             "stat_change": {
-              "health": -12,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": 2
+              "health": -4,
+              "wealth": 6,
+              "luck": 3,
+              "reputation": -1
             },
-            "outcome_text": "새벽 두 시에 퇴근했다. 팀장은 다음 날 아무 말도 하지 않았다."
+            "outcome_text": "열한 시에 집에 도착했다. 발코니 문은 닫혀 있었다. 내가 아침에 닫은 것인지 확실하지 않았다. 나는 문을 잠그고 옷장 앞에 의자를 놓고 잤다.",
+            "flag": "went-home"
           },
           {
-            "id": "3B",
-            "label": "다음 날 정중히 물어본다",
+            "id": "4B",
+            "label": "팀장에게 사정을 말하고 조금 일찍 나간다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": -5,
-              "luck": 1,
+              "health": -2,
+              "wealth": -3,
+              "luck": 4,
               "reputation": 3
             },
-            "outcome_text": "팀장은 잠깐 멈췄다. 그날부터 야근은 반으로 줄었다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "주말, 아무 약속이 없다. 이불을 빨래할까, 하루를 눕힐까.",
-        "visual_prompt": "studio room with sunlight, laundry basket, quiet afternoon, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "home",
-          "rest"
-        ],
-        "choices": [
-          {
-            "id": "4A",
-            "label": "집안일을 다 끝낸다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -1,
-              "wealth": -5,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "방이 깨끗해졌다. 저녁에 혼자 웃었다."
+            "outcome_text": "“집에 누가 들어온 것 같습니다.” 팀장의 얼굴이 굳었다. “경찰은 갔어?” “아직요.” “가 봐.” 그가 말했다. “그거, 회사 일보다 급해.” 그 말이 예상 밖이라 오래 남았다.",
+            "flag": "told-desk"
           },
           {
-            "id": "4B",
-            "label": "하루를 통째로 눕는다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": 3,
-              "wealth": -5,
-              "luck": 1,
-              "reputation": 0
-            },
-            "outcome_text": "휴대폰만 봤다. 월요일이 조금 덜 무서웠다."
-          }
-        ],
-        "visual_group": "rest"
-      },
-      {
-        "turn": 5,
-        "is_issue_event": false,
-        "situation": "팀 회식에서 사장이 \"인턴 중에 네가 제일 낫다\"고 크게 말했다.",
-        "visual_prompt": "team dinner table, raised glasses, warm light, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "dinner",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "5A",
-            "label": "그 자리에서 더 어필한다",
+            "id": "4C",
+            "label": "야근을 마치고 부동산 주인을 찾아간다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": 0,
-              "luck": -1,
-              "reputation": 1
-            },
-            "outcome_text": "눈에 띄었다. 다음 날 일이 두 배가 되었다."
-          },
-          {
-            "id": "5B",
-            "label": "조용히 고맙다고 한다",
-            "tags": [
-              "정직"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": -3,
-              "luck": 1,
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
               "reputation": 2
             },
-            "outcome_text": "과하지 않았다. 팀 동료들이 편하게 말을 걸었다."
-          },
-          {
-            "id": "5C",
-            "label": "칭찬은 짧게 받고 팀에 공을 돌린다",
-            "tags": [
-              "정직",
-              "계산"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": -1,
-              "luck": 2,
-              "reputation": 4
-            },
-            "outcome_text": "그 말이 팀장보다 동료들에게 오래 남았다.",
-            "requires": {
-              "traits_any": [
-                "thrifty",
-                "ledger-memory"
-              ]
-            }
+            "outcome_text": "밤에 부동산 주인의 집을 찾아갔다. 그는 문을 열어 주지 않았다. 문 너머로 말했다. “계약서에 집주인 번호 있어요. 거기다 대 보세요.” “그 번호는 없는 번호입니다.” 잠깐 조용했다. “그럼 저도 모르겠네요.”",
+            "flag": "called-number"
           }
         ],
-        "visual_group": "windfall"
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "이삿짐 서류를 갈라 정리하라.",
+          "hint": "계약서·영수증·집주인 서류를 칸에 맞게 넣으세요. 생년월일이 다르면 표시해 두십시오.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "contract",
+                "label": "계약서",
+                "icon": "契"
+              },
+              {
+                "id": "receipt",
+                "label": "영수증",
+                "icon": "₩"
+              },
+              {
+                "id": "other",
+                "label": "이름 다름",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "d1",
+                "label": "임대차계약서",
+                "note": "내 이름",
+                "bin": "contract"
+              },
+              {
+                "id": "d2",
+                "label": "관리비 영수증",
+                "note": "이번 달",
+                "bin": "receipt"
+              },
+              {
+                "id": "d3",
+                "label": "주민등록등본",
+                "note": "김도현",
+                "bin": "other"
+              }
+            ]
+          },
+          "win": {
+            "text": "서류가 갈렸다. 등본 맨 아래에 세대주 변경 이력이 있었다. 다섯 번. 다섯 명. 전부 같은 집.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-docs"
+          },
+          "lose": {
+            "text": "서류가 섞였다. 영수증이 상자 밑으로 들어갔다. 나중에 보증금 영수증을 찾지 못했다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
       },
       {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "친구가 전세 사기를 당하기 직전이라며 보증금 확인을 도와 달라고 한다.",
-        "visual_prompt": "two people with documents at a cafe table, phone lit, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "밤 · 옥탑 계단",
+        "situation": "밤에 쓰레기를 버리러 나갔다. 계단참에 신발 한 짝이 놓여 있었다. 어제 신발장에서 본 그 신발.\n\n나는 계단을 올라갔다. 옥탑으로 가는 문이 있었다. 잠겨 있었는데, 자물쇠가 새것이었다.\n\n내려오는데 아래층 문이 열렸다. 사내가 나왔다. 삼십대. 수염이 길었다. 나를 보자 굳었다.\n\n“안녕하세요. 새로 들어온 사람입니다. 윗집이세요?”\n\n그가 대답하지 않았다. 대신 내 손에 든 쓰레기 봉투를 봤다. 그리고 말했다. “그 집 벽장은 열지 마세요.”\n\n“왜요.”\n\n“열면…” 그가 말을 멈췄다. “…열면 그 사람이 나옵니다.”",
+        "visual_prompt": "stairwell at night, a barefoot man in the doorway, new padlock on the rooftop door",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "contemporary",
-          "cafe",
-          "papers"
+          "stairwell",
+          "stranger"
         ],
         "choices": [
           {
-            "id": "6A",
-            "label": "계약서를 함께 본다",
+            "id": "5A",
+            "label": "그 사내를 붙잡고 이름을 묻는다",
             "tags": [
-              "정직"
+              "과감"
             ],
             "stat_change": {
-              "health": -7,
-              "wealth": -7,
-              "luck": 1,
-              "reputation": 4
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "등기부에 문제가 있었다. 친구는 계약을 멈췄다."
+            "outcome_text": "팔을 잡았다. 그는 빠져나가지 않았다. 이상하게 힘이 없었다. “이름이 뭐예요.” “김도현.” 나는 주머니의 신분증을 떠올렸다. 사진보다 야윈 얼굴이었다. “이 집에 살았죠.” “살아요.”",
+            "flag": "met-dohyun"
           },
           {
-            "id": "6B",
-            "label": "잘 모른다고 한다",
+            "id": "5B",
+            "label": "그 말을 듣고 벽장을 바로 확인하러 간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "집으로 뛰어 들어가 벽장 문을 열었다. 손전등과 신분증은 그대로였다. 그런데 안쪽 벽의 긁힌 글씨가 늘어 있었다. ‘벽은 얇다’ 옆에 ‘위’라는 글자가 새로 있었다.",
+            "flag": "checked-closet"
+          },
+          {
+            "id": "5C",
+            "label": "아무 말 없이 문을 닫고 들어간다",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -2,
-              "luck": 0,
-              "reputation": -3
+              "health": 2,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -2
             },
-            "outcome_text": "친구는 혼자 계약했다. 석 달 뒤 연락이 끊겼다."
+            "outcome_text": "문을 닫고 들어왔다. 잠가 걸었다. 밤새 발소리가 들렸다. 위에서, 그리고 옆에서. 나는 이불을 뒤집어쓰고 아침을 기다렸다.",
+            "flag": "stayed-in"
           }
-        ],
-        "visual_group": "deal"
+        ]
       },
       {
-        "turn": 7,
+        "turn": 6,
         "is_issue_event": false,
-        "situation": "동료들이 배달 음식을 시키자고 한다. 한 명당 값이 적지 않다.",
-        "visual_prompt": "office desks with food app on screen, lunchtime, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "새벽 · 옥탑",
+        "situation": "새벽 세 시에 위에서 소리가 났다. 의자를 끄는 소리, 그리고 물소리. 옥탑에 사람이 살고 있었다.\n\n계단을 올라갔다. 자물쇠는 걸려 있었는데, 고리가 헐거웠다. 손으로 당기니 빠졌다. 문이 열렸다.\n\n옥탑방은 좁았는데 살 만하게 꾸며져 있었다. 매트 하나, 전기장판 하나, 물통 두 개. 벽에 달력이 걸려 있었고, 오늘 날짜에 동그라미가 쳐져 있었다.\n\n책상 위에 노트가 있었다. 노트에는 날짜별로 사람 이름이 적혀 있었다. 다섯 명. 그 옆에 금액. 전부 보증금 액수였다.\n\n맨 아래 줄에 내 이름과 내 보증금이 적혀 있었다.",
+        "visual_prompt": "rooftop room at 3am, mattress, water jugs, notebook with five names and deposits",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "contemporary",
-          "office",
-          "lunch"
+          "rooftop",
+          "notebook"
         ],
         "choices": [
           {
-            "id": "7A",
-            "label": "같이 시킨다",
+            "id": "6A",
+            "label": "노트를 들고 내려온다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "노트를 품에 넣고 문을 닫았다. 고리를 다시 걸었다. 내려오는 계단에서 아래층 문이 열리는 소리가 났다. 나는 멈추지 않고 내 집으로 들어갔다."
+          },
+          {
+            "id": "6B",
+            "label": "옥탑방에서 김도현을 기다린다",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -9,
-              "luck": 0,
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
               "reputation": 2
             },
-            "outcome_text": "식탁이 시끄러웠다. 오후가 견딜 만했다."
+            "outcome_text": "매트에 앉아 기다렸다. 새벽 네 시에 문이 열렸다. 김도현이 들어왔다. 나를 보고 놀라지 않았다. “여기까지 왔네요.” 그가 앉았다. “이제 이야기해 줄게요.”",
+            "flag": "waited-dohyun"
           },
           {
-            "id": "7B",
-            "label": "도시락을 꺼낸다",
+            "id": "6C",
+            "label": "아무것도 가져가지 않고 내려와 경찰에 신고한다",
             "tags": [
-              "계산"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": -1,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "통장은 지켰다. 대신 대화에서 빠졌다."
-          },
-          {
-            "id": "7C",
-            "label": "회식 대신 각자 계산하고 남은 시간에 자료를 본다",
-            "tags": [
-              "계산"
+              "정직"
             ],
             "stat_change": {
               "health": -1,
               "wealth": -2,
-              "luck": 1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "경찰에 전화했다. “옥탑에 누가 살고 있습니다. 집주인 없이.” 순경이 왔다. 옥탑 문을 열었을 때 방은 비어 있었다. 매트도, 물통도 없었다. 노트만 남아 있었다.",
+            "flag": "called-police"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "아침 · 회사",
+        "situation": "아침에 회사에 갔다. 팀장이 회의실로 불렀다. 회의실에는 다른 인턴 둘도 있었다.\n\n“이번 달까지 인원 정리한다.” 팀장이 종이를 돌렸다. “인턴 중 한 명은 계약 종료야.”\n\n“기준이 뭡니까.”\n\n“성과.”\n\n나는 지난달 성과표를 봤다. 내가 일한 건수가 가장 많았다. 그런데 표의 날짜가 이상했다. 내가 야근한 날들이 다른 사람 이름으로 옮겨져 있었다.\n\n“이 표, 날짜가 바뀐 것 같은데요.”\n\n팀장이 나를 봤다. “바뀐 게 아니야. 네가 한 게 아니야.” 그가 서류를 덮었다. “집 문제 있는 사람은 일도 못 해.”",
+        "visual_prompt": "office meeting room, performance sheet, three interns, morning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "office",
+          "meeting"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "야근 기록을 증명한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "“제 야근은 사내 시스템에 다 남아 있습니다. 접속 기록과 작업 기록이요.” 팀장이 표를 다시 봤다. “그럼 이 표는 누가 만든 거지.” 회의실이 조용해졌다. 옆 인턴이 고개를 숙였다.",
+            "flag": "proved-work"
+          },
+          {
+            "id": "7B",
+            "label": "사직서를 먼저 쓴다",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 3,
               "reputation": 2
             },
-            "outcome_text": "도시락 값을 계산해 둔 덕에 이번 달 교통비가 남았다.",
+            "outcome_text": "사직서를 써서 냈다. 팀장이 그것을 받아 들고 오래 봤다. “집부터 해결하고 와.” “그러면 자리 없잖습니까.” “그럴 거야.” 그가 말했다. 정직한 사람이었다."
+          },
+          {
+            "id": "7C",
+            "label": "아무 말 없이 회의실을 나온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "자리로 돌아와 서류를 정리했다. 옆자리 인턴이 조용히 말했다. “저 표, 팀장이 만든 거 아니에요.” “누가 만들었는데.” “팀장이 시켜서 누가 만들었죠.”"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "저녁 · 집",
+        "situation": "저녁에 집에 와서 벽장 벽을 다시 봤다. 긁힌 글씨는 늘어나 있었다. ‘벽은 얇다. 위로.’\n\n위로. 나는 손전등을 벽장 천장에 비췄다. 천장 널 하나가 다른 색이었다. 손으로 밀자 위로 올라갔다. 다락이었다.\n\n다락에는 이불과 라면 상자, 그리고 계약서 뭉치가 있었다. 다섯 장. 다섯 명. 다섯 명 전부 같은 집. 각 계약서에 집주인 서명이 있었다. 서명 아래 도장이 찍혀 있었다. 도장의 글씨가 전부 같았다.\n\n그리고 맨 위 계약서에 사진이 붙어 있었다. 집주인의 신분증 사진. 김도현이었다. 수염이 없는 김도현.",
+        "visual_prompt": "secret loft above the closet, blankets, instant noodle boxes, five contracts",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "contemporary",
+          "loft",
+          "contracts"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "계약서 다섯 장을 챙겨 나온다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "다섯 장을 다 챙겼다. 그런데 여섯 장째가 더 있었다. 아직 서명이 없는 계약서. 집주인 이름만 적혀 있었다. 그 이름은 김도현이 아니었다. 다른 이름이었다.",
+            "flag": "five-contracts"
+          },
+          {
+            "id": "8B",
+            "label": "김도현을 불러 다락을 함께 본다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "아래층 문을 두드렸다. 김도현이 나왔다. 다락을 보자마자 얼굴이 굳었다. “여기 있었네요.” 그는 다락에 올라가 계약서를 한 장씩 펴 봤다. 손이 떨렸다. “이건 아버지 도장이에요.”",
+            "flag": "showed-dohyun"
+          },
+          {
+            "id": "8C",
+            "label": "다락을 그대로 두고 경찰에 사진을 보낸다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "휴대폰으로 사진을 찍어 경찰 민원에 올렸다. 답장은 없었다. 대신 그날 밤 누가 다락을 비웠다. 남은 것은 빈 라면 상자뿐이었다.",
+            "flag": "sent-photos"
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "벽장 벽의 긁힌 글씨를 읽어라.",
+          "hint": "손전등을 비스듬히 대세요. 긁힌 자리에 먹이 남아 있습니다.",
+          "data": {
+            "text": "벽은 얇다 위",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "벽은 얇다. 위. 두 문장이었다. 벽장 벽 너머가 어디인지, 그리고 다음 장소가 어디인지.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-words"
+          },
+          "lose": {
+            "text": "빛이 흔들려 글씨가 사라졌다. 벽에는 다시 아무것도 없었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "밤 · 집",
+        "situation": "밤에 초인종이 울렸다. 밖에 사람이 셋이었다. 하나는 관리소장, 둘은 모르는 사람.\n\n“이 집 주인 아들입니다.” 한 사람이 말했다. “아버지가 사라졌어요. 이 집에 아버지 물건이 있을 겁니다.”\n\n“아버지가 누굽니까.”\n\n“이 집 주인요.”\n\n나는 문을 반쯤 열고 그를 봤다. 이십대 후반. 계약서의 집주인 사진과 똑같이 생겼다. 등기부의 소유자, 1994년생.\n\n“이 집은 제가 계약했습니다.” 내가 말했다. “집주인은 다른 분입니다.”\n\n“어머니요?” 그가 말했다. “어머니도 사라졌어요. 지난달에.”",
+        "visual_prompt": "three people at the apartment door at night, a young man resembling the owner",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "contemporary",
+          "apartment",
+          "door"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "그를 안으로 들이고 다락을 보여 준다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "문을 열었다. 셋이 들어와 집을 둘러봤다. 다락을 보여 주자 그는 계약서를 한 장 집어 들었다. “이건 어머니 필체예요. 그런데 이 이름은 아버지 거고요.” 그는 벽에 기대어 앉았다.",
+            "flag": "let-in"
+          },
+          {
+            "id": "9B",
+            "label": "경찰을 부른다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "경찰에 전화했다. 순경이 오는 동안 셋은 복도에 서 있었다. 순경이 오자 그들이 말했다. “집주인 가족입니다. 실종 신고한 사람이에요.” 순경이 나를 봤다. “서로 아는 사이 아닌가요.”"
+          },
+          {
+            "id": "9C",
+            "label": "문을 닫고 계약서를 들고 부동산 주인에게 간다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "문을 닫았다. 초인종이 세 번 더 울렸다. 나는 뒤문으로 나와 부동산 주인 집으로 갔다. 그는 계약서 다섯 장을 보고 아무 말도 하지 않았다. 그리고 말했다. “이거, 나도 봤어요. 그래서 문 닫은 거예요.”",
+            "flag": "went-agent"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "새벽 · 옥탑",
+        "situation": "새벽에 옥탑으로 올라갔다. 문은 열려 있었다. 안에 김도현이 앉아 있었다. 무릎에 계약서가 올려져 있었다.\n\n“아버지가 하신 거예요.” 그가 먼저 말했다. “이 건물을 사고, 같은 집을 계속 세놨습니다. 세입자가 나가면 보증금을 안 줬어요. 못 받은 사람은 못 나가고, 그러면 집이 비지 않으니까 또 세놨습니다.”\n\n“당신은요.”\n\n“저는 첫 번째 세입자예요.” 그가 웃었다. “제가 못 나가서 여기 살아요. 아버지가 준 보증금을 못 받아서.”\n\n“아버지는 어디 계십니까.”\n\n그가 계약서를 들어 보였다. 가장 아래 계약서. 서명이 없었다. “아버지는 이 집 벽 안에 있어요.”",
+        "visual_prompt": "rooftop room before dawn, man sitting with contracts, the last unsigned contract",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "contemporary",
+          "rooftop",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "벽 안을 확인하러 내려간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "벽장 벽을 두드렸다. 소리가 비어 있었다. 벽지를 찢자 합판이 나왔고, 합판을 뜯자 공간이 나왔다. 그 안에 여행 가방과 서류가 있었다. 사람은 없었다.",
+            "flag": "opened-wall"
+          },
+          {
+            "id": "10B",
+            "label": "김도현을 경찰과 함께 가게 한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "“같이 가요. 경찰서에.” 그가 고개를 저었다. “저는 못 가요. 나가면 잡혀요.” “왜요.” “무단거주죠.” 나는 그 앞에 앉았다. “그럼 제가 데려갈게요. 제가 신고하면 무단거주가 아니게 됩니다.”",
+            "flag": "with-dohyun"
+          },
+          {
+            "id": "10C",
+            "label": "계약서를 가지고 내려와 신고한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "계약서 여섯 장을 들고 내려왔다. 김도현은 올라가지 않았다. “그거, 제가 아니에요.” 그가 말했다. “그 사람은 아직 살아 있어요. 벽 안이 아니라, 다른 집에.”",
+            "flag": "took-six",
             "requires": {
               "items_all": [
                 "ct-calc"
@@ -387,165 +789,191 @@
             }
           }
         ],
-        "visual_group": "crowd"
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "옥탑 문의 자물쇠를 열어라.",
+          "hint": "자물쇠는 새것인데 고리가 헐겁습니다. 손으로 당겨 보세요.",
+          "data": {
+            "cue": "새 자물쇠, 헐거운 고리. 이 문은 잠그려고 만든 문이 아니다."
+          },
+          "win": {
+            "text": "고리가 빠졌다. 문이 열렸다. 안에 매트 하나, 물통 둘, 그리고 계약서 다섯 장.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-rooftop",
+            "item": "ct-calc"
+          },
+          "lose": {
+            "text": "고리가 걸려 열리지 않았다. 안에서 발소리가 멈췄다.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
       },
       {
-        "turn": 8,
+        "turn": 11,
         "is_issue_event": false,
-        "situation": "월말 카드값과 관리비가 겹쳤다. 잔고가 4만 원 남았다.",
-        "visual_prompt": "phone banking screen, calculator, dim room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "scene": "오전 · 집",
+        "situation": "집에 경찰이 왔다. 두 명이었다. 벽장 벽을 뜯었다. 공간이 나왔다. 여행 가방 하나, 서류철 하나, 그리고 휴대폰 하나.\n\n휴대폰은 충전기에 꽂혀 있었다. 화면이 켜졌다. 잠금이 없었다. 메시지가 스물세 개. 전부 같은 번호에서. “나갈 수 있어요. 보증금 주세요.”\n\n답장은 없었다. 마지막 메시지 날짜는 넉 달 전이었다.\n\n경찰이 나에게 물었다. “이 집 계약서에 집주인 이름이 뭐라고 되어 있습니까.”\n\n“김정숙이라고 되어 있습니다.”\n\n“그분은 석 달 전에 사망 신고가 들어와 있습니다.”",
+        "visual_prompt": "police in the apartment, opened wall cavity, phone and documents",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "contemporary",
-          "bill",
-          "money"
+          "apartment",
+          "police"
         ],
         "choices": [
           {
-            "id": "8A",
-            "label": "부모님께 말한다",
+            "id": "11A",
+            "label": "계약서 다섯 장을 경찰에 넘긴다",
             "tags": [
               "정직"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": 1,
-              "luck": 1,
-              "reputation": -1
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 7
             },
-            "outcome_text": "전화 너머로 한숨이 들렸다. 입금은 다음 날 아침이었다."
+            "outcome_text": "다섯 장을 넘겼다. 경찰이 한 장씩 넘기며 말했다. “이 서명들… 같은 사람 겁니까?” “모르겠습니다. 다만 도장이 같습니다.” 경찰이 고개를 끄덕였다. “이건 사기 사건입니다.”",
+            "flag": "gave-police"
           },
           {
-            "id": "8B",
-            "label": "친구에게 빌린다",
+            "id": "11B",
+            "label": "김도현의 이야기를 경찰에 전한다",
             "tags": [
               "의리"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -1,
-              "luck": -2,
-              "reputation": 0
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "친구는 바로 보냈다. 갚는 날까지 마음이 무거웠다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "인턴 평가 주간. 발표 자료를 동료가 대신 내겠다고 한다.",
-        "visual_prompt": "presentation screen, two laptops, meeting room, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "contemporary",
-          "office",
-          "tension"
-        ],
-        "choices": [
+            "outcome_text": "“옥탑에 사람이 있습니다. 첫 세입자입니다. 사기를 당하고 못 나간 사람입니다.” 경찰이 서로를 봤다. “데려오실 수 있습니까.” 내가 올라갔을 때 옥탑은 비어 있었다. 매트만 남아 있었다.",
+            "flag": "told-about-dohyun"
+          },
           {
-            "id": "9A",
-            "label": "맡긴다",
+            "id": "11C",
+            "label": "내 보증금부터 확인한다",
             "tags": [
-              "안전"
+              "계산"
             ],
             "stat_change": {
               "health": -1,
-              "wealth": -4,
-              "luck": 2,
-              "reputation": -2
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 0
             },
-            "outcome_text": "발표는 매끄러웠다. 질문은 동료가 받았다."
-          },
-          {
-            "id": "9B",
-            "label": "내가 발표한다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -9,
-              "wealth": -3,
-              "luck": -3,
-              "reputation": 4
-            },
-            "outcome_text": "목소리가 떨렸다. 대신 질문에 내 말로 답했다."
-          },
-          {
-            "id": "9C",
-            "label": "발표를 직접 하고 동료 이름을 먼저 부른다",
-            "tags": [
-              "과감",
-              "의리"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": -2,
-              "luck": 1,
-              "reputation": 5
-            },
-            "outcome_text": "발표 뒤 남은 질문은 동료가 받았다. 내 이름도 함께 남았다.",
-            "requires": {
-              "min_stats": {
-                "reputation": 50
-              }
-            }
+            "outcome_text": "계좌를 열었다. 어제 넣은 보증금이 그대로였다. 이체 기록을 봤다. 받는 계좌는 집주인 계좌가 아니었다. 부동산 법인 계좌였다. 그 법인의 대표는 김정숙이었다.",
+            "flag": "checked-deposit"
           }
-        ],
-        "visual_group": "crisis"
+        ]
       },
       {
-        "turn": 10,
-        "is_issue_event": false,
-        "situation": "월급날. 통장에 첫 월급이 찍히고, 방 주인이 관리비를 올리겠다고 한다.",
-        "visual_prompt": "bank app on phone, small room, morning light, Korean city interior, CRT or laptop glow, narrow studio room, muted teal palette, flat vector illustration",
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "저녁 · 집",
+        "situation": "저녁에 짐을 쌌다. 경찰은 이틀 안에 나가라고 했다. 집이 압류될 거라고 했다. 보증금은 소송으로 받아야 한다고 했다. 소송은 일 년 걸린다고 했다.\n\n상자를 다 싸고 나서 벽장을 마지막으로 열었다. 긁힌 글씨가 아직 있었다. 벽은 얇다.\n\n그 위에 새 글씨가 하나 더 있었다. 오늘 생긴 글씨였다. ‘고맙다.’\n\n나는 손가락으로 그 글씨를 만졌다. 벽은 차가웠다. 발소리는 더 이상 들리지 않았다. 대신 창밖에서 누가 내 이름을 불렀다. 돌아보니 아무도 없었다.",
+        "visual_prompt": "packed boxes in the studio, closet wall with new scratch marks, evening",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "contemporary",
-          "room",
-          "morning"
+          "apartment",
+          "evening"
         ],
         "choices": [
           {
-            "id": "10A",
-            "label": "이사 갈 곳을 알아본다",
+            "id": "12A",
+            "label": "보증금 소송을 준비하며 회사에 복귀한다",
             "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": 0,
-              "luck": 0,
-              "reputation": 1
-            },
-            "outcome_text": "새 방은 조금 넓었다. 이삿날이 열흘 뒤로 잡혔다."
-          },
-          {
-            "id": "10B",
-            "label": "협상해서 남는다",
-            "tags": [
-              "정직"
+              "자립"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": -2,
-              "luck": 1,
-              "reputation": 2
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 7
             },
-            "outcome_text": "주인은 5만 원만 올리겠다고 했다. 6평은 그대로 남았다."
+            "outcome_text": "다음 날 회사에 갔다. 팀장에게 사정을 다 말했다. 그는 서류를 덮고 말했다. “소송 서류가 필요하면 회사 법무에 물어봐.” 그 말이 그해 겨울 내내 나를 버텨 주었다.",
+            "flag": "fought"
+          },
+          {
+            "id": "12B",
+            "label": "김도현과 함께 다른 집을 구한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -6,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "김도현과 보증금 없는 방을 하나 구했다. 두 사람이 한 방. 좁았지만 도어락 비번을 우리 둘이 정했다. 그는 처음으로 웃었다. “이 집은 안 바뀌네요.”",
+            "flag": "together",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
+          },
+          {
+            "id": "12C",
+            "label": "집을 나가기 전에 다락에 내 이름을 남긴다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "다락 벽에 연필로 내 이름과 날짜를 적었다. 그 아래 한 줄을 더 적었다. ‘이 집에 산 사람들.’ 다섯 이름을 적고, 내 이름을 여섯 번째로 적었다. 마지막에 물음표를 하나 붙였다.",
+            "flag": "left-name"
           }
         ],
-        "visual_group": "crowd"
+        "echoes": [
+          {
+            "flag": "saw-registry",
+            "label": "등기부의 생년월일",
+            "line": "계약서의 집주인은 1972년생, 등기부의 소유자는 1994년생이었다.",
+            "choice": {
+              "id": "12D",
+              "label": "등기부와 계약서를 나란히 놓고 말한다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 5
+              },
+              "outcome_text": "“계약서의 집주인은 1972년생, 등기부 소유자는 1994년생입니다. 모자와 아들이 같은 이름을 씁니다.” 경찰이 두 장을 번갈아 봤다. “이건 처음부터 계획된 겁니다.”"
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
       "id": "ct-intern-name",
       "title": "첫 월급날의 이름",
-      "hint": "도움을 청하고, 약속한 날짜를 지켜 보세요.",
+      "hint": "도움을 청하고, 약속한 날짜를 지켜 보세요. 벽장 안쪽까지 확인하세요.",
       "condition": {
         "min_stats": {
-          "reputation": 46
+          "reputation": 52
         },
         "tags_all": [
           "정직"
@@ -555,14 +983,14 @@
     },
     "hidden_ending": {
       "title": "6평의 어른",
-      "description": "통장은 두껍지 않았고 집은 좁았다. 그런데 그 방에 들어오면 모두가 한숨을 놓았다. 당신은 그 6평으로 사람을 쉬게 하는 법을 배웠다.",
+      "description": "소송은 일 년 걸렸고, 보증금은 절반만 돌아왔다. 그 집에는 새 세입자가 들어왔다. 그 집 도어락 비번은 이제 세입자가 정한다. 계약서 맨 아래에 작은 글씨가 한 줄 붙어 있다. ‘비밀번호는 세입자가 정합니다.’",
       "condition": {
         "min_stats": {
-          "reputation": 50,
-          "luck": 49
+          "reputation": 54,
+          "luck": 52
         },
         "items_all": [
-          "ct-receipt"
+          "ct-calc"
         ],
         "tags_all": [
           "정직"
@@ -573,26 +1001,26 @@
     "endings": {
       "legendary": {
         "title": "6평에서 시작한 이름",
-        "description": "정규직 제안이 왔고 방은 그대로였다. 사람들은 당신을 그 방에서 먼저 떠올렸다.",
+        "description": "그해 겨울 그 건물주는 사기죄로 입건되었다. 세입자 다섯 명이 함께 소송했다. 이듬해 봄, 그 집 도어락은 세입자가 정한 비번으로 열렸다.",
         "condition": {
           "min_stats": {
-            "reputation": 51,
-            "wealth": 6
+            "reputation": 52,
+            "wealth": 26
           }
         }
       },
       "normal": {
         "title": "첫 자취의 열흘",
-        "description": "냉장고는 중고였고 밥은 직접 했다. 월급은 들어왔고 방은 아직 6평이다.",
+        "description": "열흘 만에 이사를 나왔다. 짐은 처음보다 적었다. 보증금은 절반 돌아왔고, 그 절반으로 다음 집 보증금을 냈다. 이번에는 계약서를 세 번 읽었다.",
         "condition": {
           "min_stats": {
-            "reputation": 44
+            "reputation": 38
           }
         }
       },
       "bad": {
         "title": "반납한 열쇠",
-        "description": "짐을 싸서 나왔다. 가장 아쉬운 것은 냉장고가 아니라 그 방의 조용함이었다.",
+        "description": "보증금은 돌아오지 않았다. 회사도 그만두었다. 그 겨울은 친구 집 소파에서 났다. 봄에 그 집 앞을 지나갔다. 도어락이 새것으로 바뀌어 있었다.",
         "condition": {}
       }
     }

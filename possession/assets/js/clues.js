@@ -11,34 +11,130 @@
  * 수치 보너스는 판정·자물쇠 조건(min_stats)에 그대로 쓰인다 — 조사가 곧 전략이 된다.
  */
 
-/** 단서 세트 — 날짜별 · 턴별. at 은 디오라마 월드 좌표. */
+/** 단서 세트 — 날짜별 · 턴별. at 은 디오라마 월드 좌표. kind: core(이야기 단서) | look(그냥 관찰) */
 export const CLUE_SETS = {
   '2026-12-07': {
+    1: [
+      { id: 'dp-ham', at: [-15, 5, -38], glyph: '🗄', stat: { luck: 2 }, flag: 'clue-ham', kind: 'core' },
+      { id: 'dp-stove', at: [15, -7, -34], glyph: '🔥', stat: { luck: 1 }, kind: 'look' },
+    ],
     2: [
-      { id: 'dp-envelope', at: [-16, 8, -38], glyph: '✉', stat: { luck: 2 }, flag: 'clue-envelope' },
-      { id: 'dp-stamp', at: [15, -4, -32], glyph: '🔖', stat: { reputation: 2 }, flag: 'clue-stamp' },
+      { id: 'dp-envelope', at: [-16, 8, -38], glyph: '✉', stat: { luck: 2 }, flag: 'clue-envelope', kind: 'core' },
+      { id: 'dp-stamp', at: [15, -4, -32], glyph: '🔖', stat: { reputation: 2 }, flag: 'clue-stamp', kind: 'core' },
+    ],
+    3: [
+      { id: 'dp-tracks', at: [-14, -8, -36], glyph: '👣', stat: { luck: 2 }, flag: 'clue-tracks', kind: 'core' },
+      { id: 'dp-bike', at: [14, 4, -34], glyph: '🚲', stat: { luck: 1 }, kind: 'look' },
+    ],
+    4: [
+      { id: 'dp-card', at: [-15, 6, -38], glyph: '🗂', stat: { reputation: 2 }, flag: 'clue-card', kind: 'core' },
+      { id: 'dp-lamp', at: [15, -5, -32], glyph: '🪔', stat: { luck: 1 }, kind: 'look' },
     ],
     5: [
-      { id: 'dp-bowl', at: [-14, -8, -36], glyph: '🍚', stat: { health: 2 }, flag: 'clue-bowl' },
-      { id: 'dp-photo', at: [14, 7, -40], glyph: '📷', stat: { reputation: 2 }, flag: 'clue-photo' },
+      { id: 'dp-bowl', at: [-14, -8, -36], glyph: '🍚', stat: { health: 2 }, flag: 'clue-bowl', kind: 'core' },
+      { id: 'dp-photo', at: [14, 7, -40], glyph: '📷', stat: { reputation: 2 }, flag: 'clue-photo', kind: 'core' },
+    ],
+    6: [
+      { id: 'dp-keys', at: [-14, 2, -34], glyph: '🗝', stat: { luck: 2 }, flag: 'clue-keys', kind: 'core' },
+      { id: 'dp-coat', at: [15, 7, -38], glyph: '🧥', stat: { luck: 1 }, kind: 'look' },
+    ],
+    7: [
+      { id: 'dp-registered', at: [-15, 4, -34], glyph: '📮', stat: { reputation: 2 }, flag: 'clue-registered', kind: 'core' },
+      { id: 'dp-snow', at: [15, -6, -38], glyph: '❄', stat: { luck: 1 }, kind: 'look' },
+    ],
+    8: [
+      { id: 'dp-gate', at: [-15, -2, -36], glyph: '🪵', stat: { luck: 2 }, flag: 'clue-gate', kind: 'core' },
+      { id: 'dp-kettle', at: [15, -7, -32], glyph: '🫖', stat: { health: 1 }, kind: 'look' },
+    ],
+    9: [
+      { id: 'dp-ridge', at: [-14, 9, -40], glyph: '🔥', stat: { luck: 2 }, flag: 'clue-ridge', kind: 'core' },
+      { id: 'dp-cup', at: [15, -6, -34], glyph: '🍵', stat: { health: 1 }, kind: 'look' },
+    ],
+    10: [
+      { id: 'dp-contract', at: [-15, 5, -38], glyph: '📜', stat: { reputation: 2 }, flag: 'clue-contract', kind: 'core' },
+      { id: 'dp-ash', at: [16, -8, -32], glyph: '🪨', stat: { luck: 1 }, kind: 'look' },
+    ],
+    11: [
+      { id: 'dp-stone', at: [-16, -6, -34], glyph: '🪨', stat: { health: 2 }, flag: 'clue-stone', kind: 'core' },
+      { id: 'dp-scarf', at: [15, 6, -38], glyph: '🧣', stat: { luck: 1 }, kind: 'look' },
     ],
     12: [
-      { id: 'dp-lock', at: [-12, -3, -30], glyph: '🔐', stat: { luck: 3 }, flag: 'clue-lock' },
-      { id: 'dp-note', at: [16, 10, -38], glyph: '📝', stat: { reputation: 2 }, flag: 'clue-note' },
+      { id: 'dp-lock', at: [-12, -3, -30], glyph: '🔐', stat: { luck: 3 }, flag: 'clue-lock', kind: 'core' },
+      { id: 'dp-note', at: [16, 10, -38], glyph: '📝', stat: { reputation: 2 }, flag: 'clue-note', kind: 'core' },
+    ],
+    13: [
+      { id: 'dp-kiln', at: [-15, 3, -38], glyph: '🔥', stat: { health: 2 }, flag: 'clue-kiln', kind: 'core' },
+      { id: 'dp-cane', at: [15, -7, -34], glyph: '🦯', stat: { luck: 1 }, kind: 'look' },
+    ],
+    14: [
+      { id: 'dp-debtroll', at: [-15, 6, -36], glyph: '📃', stat: { reputation: 2 }, flag: 'clue-debtroll', kind: 'core' },
+      { id: 'dp-seal', at: [16, -5, -32], glyph: '🔴', stat: { luck: 1 }, kind: 'look' },
+    ],
+    15: [
+      { id: 'dp-letters', at: [-14, 4, -34], glyph: '✉', stat: { luck: 2 }, flag: 'clue-letters', kind: 'core' },
+      { id: 'dp-roofs', at: [16, -8, -40], glyph: '🏘', stat: { reputation: 1 }, kind: 'look' },
     ],
   },
   '2026-12-08': {
+    1: [
+      { id: 'st-gauge', at: [-15, 6, -38], glyph: '📟', stat: { luck: 2 }, flag: 'clue-gauge', kind: 'core' },
+      { id: 'st-murmur', at: [15, -6, -34], glyph: '🔊', stat: { luck: 1 }, kind: 'look' },
+    ],
     2: [
-      { id: 'st-capsule', at: [-16, 6, -38], glyph: '❄', stat: { luck: 3 }, flag: 'clue-capsule' },
-      { id: 'st-manifest', at: [17, 9, -34], glyph: '📋', stat: { reputation: 2 }, flag: 'clue-manifest' },
+      { id: 'st-capsule', at: [-16, 6, -38], glyph: '❄', stat: { luck: 3 }, flag: 'clue-capsule', kind: 'core' },
+      { id: 'st-manifest', at: [17, 9, -34], glyph: '📋', stat: { reputation: 2 }, flag: 'clue-manifest', kind: 'core' },
+    ],
+    3: [
+      { id: 'st-coffee', at: [-15, -3, -36], glyph: '☕', stat: { luck: 2 }, flag: 'clue-coffee', kind: 'core' },
+      { id: 'st-tag', at: [15, 7, -32], glyph: '🏷', stat: { luck: 1 }, kind: 'look' },
+    ],
+    4: [
+      { id: 'st-ring', at: [-15, -7, -36], glyph: '💍', stat: { luck: 2 }, flag: 'clue-ring', kind: 'core' },
+      { id: 'st-bars', at: [15, 5, -34], glyph: '🖐', stat: { luck: 1 }, kind: 'look' },
     ],
     5: [
-      { id: 'st-video', at: [16, 3, -36], glyph: '📺', stat: { luck: 2 }, flag: 'clue-video' },
-      { id: 'st-wrist', at: [-15, -6, -40], glyph: '⌚', stat: { reputation: 2 }, flag: 'clue-wrist' },
+      { id: 'st-video', at: [16, 3, -36], glyph: '📺', stat: { luck: 2 }, flag: 'clue-video', kind: 'core' },
+      { id: 'st-wrist', at: [-15, -6, -40], glyph: '⌚', stat: { reputation: 2 }, flag: 'clue-wrist', kind: 'core' },
+    ],
+    6: [
+      { id: 'st-dust', at: [-15, 4, -38], glyph: '✍', stat: { luck: 2 }, flag: 'clue-dust', kind: 'core' },
+      { id: 'st-pod', at: [15, -7, -34], glyph: '🛰', stat: { luck: 1 }, kind: 'look' },
+    ],
+    7: [
+      { id: 'st-mirror', at: [-15, 6, -38], glyph: '🪞', stat: { luck: 2 }, flag: 'clue-mirror', kind: 'core' },
+      { id: 'st-scar', at: [15, -5, -34], glyph: '🩹', stat: { health: 1 }, kind: 'look' },
+    ],
+    8: [
+      { id: 'st-terminal', at: [-15, 4, -36], glyph: '🖥', stat: { luck: 2 }, flag: 'clue-terminal', kind: 'core' },
+      { id: 'st-seven', at: [16, -6, -40], glyph: '7', stat: { reputation: 1 }, kind: 'look' },
+    ],
+    9: [
+      { id: 'st-papers', at: [-14, 5, -38], glyph: '📄', stat: { reputation: 2 }, flag: 'clue-papers', kind: 'core' },
+      { id: 'st-stamp', at: [15, -7, -32], glyph: '🔴', stat: { luck: 1 }, kind: 'look' },
+    ],
+    10: [
+      { id: 'st-form', at: [-15, 6, -38], glyph: '📝', stat: { reputation: 2 }, flag: 'clue-form', kind: 'core' },
+      { id: 'st-clock', at: [16, -5, -34], glyph: '⏱', stat: { luck: 1 }, kind: 'look' },
     ],
     11: [
-      { id: 'st-original', at: [-14, 4, -34], glyph: '🧊', stat: { reputation: 3 }, flag: 'clue-original' },
-      { id: 'st-plate', at: [15, -8, -38], glyph: '🔖', stat: { health: 2 }, flag: 'clue-plate' },
+      { id: 'st-original', at: [-14, 4, -34], glyph: '🧊', stat: { reputation: 3 }, flag: 'clue-original', kind: 'core' },
+      { id: 'st-plate', at: [15, -8, -38], glyph: '🔖', stat: { health: 2 }, flag: 'clue-plate', kind: 'core' },
+    ],
+    12: [
+      { id: 'st-voice', at: [-15, 6, -36], glyph: '📡', stat: { reputation: 2 }, flag: 'clue-voice', kind: 'core' },
+      { id: 'st-two', at: [15, -6, -34], glyph: '2', stat: { luck: 1 }, kind: 'look' },
+    ],
+    13: [
+      { id: 'st-kid', at: [-14, -4, -34], glyph: '🧒', stat: { luck: 3 }, flag: 'clue-kid', kind: 'core' },
+      { id: 'st-tube', at: [15, 5, -38], glyph: '🧷', stat: { health: 1 }, kind: 'look' },
+    ],
+    14: [
+      { id: 'st-cutter', at: [-15, 2, -36], glyph: '🔧', stat: { health: 2 }, flag: 'clue-cutter', kind: 'core' },
+      { id: 'st-seat', at: [15, -7, -34], glyph: '💺', stat: { luck: 1 }, kind: 'look' },
+    ],
+    15: [
+      { id: 'st-log', at: [-15, 5, -38], glyph: '📈', stat: { luck: 2 }, flag: 'clue-log', kind: 'core' },
+      { id: 'st-comm', at: [16, -6, -34], glyph: '📨', stat: { reputation: 1 }, kind: 'look' },
     ],
   },
 };

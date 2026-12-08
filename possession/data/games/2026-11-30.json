@@ -3,38 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-11-30",
     "date": "2026-11-30",
-    "generated_at": "2026-11-30T21:00:00+09:00",
-    "generator": "factory-v1",
-    "source": "archive-backfill",
+    "generated_at": "2026-12-08T07:30:00+09:00",
+    "generator": "manual-rewrite-v11",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "ko-KR"
   },
   "seo_meta": {
-    "page_title": "1920년대 경성 인쇄공, 열 번의 활자",
-    "meta_description": "경성 활판 인쇄소의 조판공이 되어 보세요. 검열과 임금, 밤샘 조판 앞에서 열 번의 선택이 마지막 지면을 정합니다.",
+    "page_title": "1920년대 경성, 활판 인쇄소",
+    "meta_description": "검열이 지면 한 장을 빼라 했다. 그 기사를 쓴 기자가 인쇄기 밑에서 죽어 있었다. 열세 장면, 뒤집힌 활자.",
     "keywords": [
-      "1920년대 경성",
-      "활판 인쇄",
+      "경성 활판 인쇄소",
       "조판공",
-      "시대 빙의",
-      "10턴 인생 시뮬레이션"
+      "검열",
+      "뒤집힌 활자",
+      "시대 빙의"
     ],
-    "og_title": "1920년대 경성 인쇄공, 열 번의 활자",
-    "og_description": "경성 활판 인쇄소의 조판공이 되어 보세요. 검열과 임금, 밤샘 조판 앞에서 열 번의 선택이 마지막 지면을 정합니다.",
+    "og_title": "1920년대 경성, 활판 인쇄소",
+    "og_description": "활자는 한 자만 뒤집혀도 문장이 뒤집힌다. 죽은 기자가 남긴 활자 하나가 그 증거였다.",
     "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-11-30"
   },
   "sns_promo_post": {
-    "text": "활자 하나가 신문 한 장을 바꾸던 경성, 인쇄공의 열흘 #살아본적없는오늘 #10턴인생",
+    "text": "활자 하나가 거꾸로 꽂혀 있었다. 검열이 먼저 왔고, 기자는 이십 분 뒤에 죽었다. #살아본적없는오늘 #활판인쇄소 #스토리게임",
     "hashtags": [
       "#살아본적없는오늘",
-      "#10턴인생"
+      "#활판인쇄소",
+      "#스토리게임"
     ]
   },
   "game_data": {
     "era_title": "1920년대 경성, 활판 인쇄소",
-    "era_hook": "활자 하나가 신문 한 장을 바꾸고, 신문 한 장이 사람을 바꿨다.",
-    "era_intro": "경성 종로 뒤편, 작은 활판 인쇄소. 신문과 잡지와 책이 이 좁은 방에서 찍혀 나간다. 활자는 무겁고 잉크는 잘 지워지지 않는다. 오늘 밤에도 인쇄기는 돌아가야 하고, 조판 위에는 무엇을 찍을지가 아직 정해지지 않았다.",
-    "era_visual_style": "1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+    "era_hook": "검열이 뺀 지면 한 장, 그 기자를 쓴 사람이 죽어 있었다.",
+    "era_intro": "경성 한복판의 인쇄소에서 밤을 새워 활자를 꽂는다. 납 냄새, 기름 냄새, 먹 냄새. 이십 년 된 손버릇이다.\n\n어젯밤 검열 사내가 지면 한 장을 빼라고 했다. 제목은 ‘누가 우리 돈을 대는가’. 그 기사를 쓴 윤재는 오늘 새벽 인쇄기 밑에서 죽은 채로 나왔다.\n\n활자함에 ㄴ 하나가 거꾸로 꽂혀 있었다. 윤재가 마지막으로 만진 글자였다.\n\n사장은 말했다. 활자는 한 자만 뒤집혀도 문장이 뒤집힌다고. 그 말을 십오 년 동안 잊고 살았다.",
+    "era_visual_style": "1920s Seoul printing shop at night, iron hand press, lead type cases, hanging bulb, ink stained aprons, flat vector illustration, limited palette, muted soot grey and lamp amber, subtle grain",
     "visual_era": "modern_korea",
     "trending_keywords_used": [
       "검열 강화",
@@ -47,253 +48,884 @@
       "luck": 48,
       "reputation": 42
     },
-    "game_over_reason": "인쇄기는 멈췄고, 다음 지면은 찍히지 않았다.",
+    "game_over_reason": "인쇄기가 멈췄다. 지면은 압수되었고 활자는 녹았다.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "새벽 조판. 오늘 지면의 첫 기사를 어떤 활자로 올릴지 정해야 한다.",
-        "visual_prompt": "letterpress workshop at dawn, metal type cases, ink rollers, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "밤 · 인쇄소",
+        "situation": "검열 사내가 지면 하나를 집어 들고 흔들었다. 아직 먹이 마르지 않았다. “이 기사 빼.”\n\n“오늘 밤에 찍어야 합니다.”\n\n“그럼 내일 찍어.” 그가 지면을 접어 코트 안에 넣었다. “이 기사 쓴 사람은 어디 있나.”\n\n“모릅니다. 어젯밤에 나갔습니다.”\n\n“나갔으면 안 들어왔겠지.” 그가 웃었다. 문을 닫고 나갔다. 그가 나간 뒤 인쇄기 밑에서 발이 보였다. 구두 한 짝이 삐져나와 있었다. 윤재였다. 우리 신문사 기자. 손에 먹이 묻어 있었다.\n\n나는 지면을 다시 봤다. 빼라는 기사의 제목은 이랬다. ‘누가 우리 돈을 대는가.’",
+        "visual_prompt": "printing shop at night, inspector folding a page, a shoe visible under the press",
         "visual_category": "era",
         "visual_tags": [
           "modern_korea",
-          "press",
-          "dawn"
+          "printing_shop",
+          "night"
         ],
         "choices": [
           {
             "id": "1A",
-            "label": "눈에 띄는 큰 활자로 올린다",
+            "label": "인쇄기를 돌려 지면을 더 찍는다",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -6,
-              "wealth": 3,
-              "luck": -2,
-              "reputation": 1
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
             },
-            "outcome_text": "지면이 눈에 띄었다. 주인은 웃었고, 누군가는 이름을 적어 두었다."
+            "outcome_text": "인쇄기를 돌렸다. 철이 삐걱거렸다. 지면 백 장이 나왔다. 나는 그것을 원고 상자에 넣고 뚜껑을 덮었다. 손이 검게 물들었다. 문 밖에서 발소리가 돌아왔다.",
+            "flag": "printed-more"
           },
           {
             "id": "1B",
-            "label": "작게, 정확하게 올린다",
+            "label": "지면을 태우고 기계를 세운다",
             "tags": [
-              "정직"
+              "안전"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -1,
-              "luck": 1,
+              "health": 2,
+              "wealth": -3,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "지면을 화덕에 넣었다. 먹 냄새가 탄 냄새로 바뀌었다. 기계를 세우고 불을 껐다. 어둠 속에서 윤재의 구두가 보였다. 나는 그 구두를 신발장에 밀어 넣었다."
+          },
+          {
+            "id": "1C",
+            "label": "윤재의 주머니를 뒤진다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "주머니에 종이 조각이 있었다. 활자 하나가 종이에 찍혀 있었다. ‘반’. 그리고 시각이 적혀 있었다. 열한 시 사십 분. 검열 사내가 온 시각은 열한 시 이십 분이었다. 윤재는 그보다 이십 분 뒤에 죽었다.",
+            "flag": "searched-body",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "cold-reader"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "활자함의 자모를 제자리로 갈라라.",
+          "hint": "한글 자모 순서를 보세요. 엉뚱한 칸에 꽂힌 활자가 있습니다.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "consonant",
+                "label": "자음",
+                "icon": "ㄱ"
+              },
+              {
+                "id": "vowel",
+                "label": "모음",
+                "icon": "ㅏ"
+              },
+              {
+                "id": "odd",
+                "label": "뒤집힘",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "t1",
+                "label": "ㄱ",
+                "note": "첫째 칸",
+                "bin": "consonant"
+              },
+              {
+                "id": "t2",
+                "label": "ㅗ",
+                "note": "둘째 칸",
+                "bin": "vowel"
+              },
+              {
+                "id": "t3",
+                "label": "ㄴ",
+                "note": "거꾸로",
+                "bin": "odd"
+              }
+            ]
+          },
+          "win": {
+            "text": "활자 하나가 거꾸로 꽂혀 있었다. ㄴ. 윤재가 손으로 꽂은 자리였다. 그 자리에서 그가 마지막으로 만진 글자가 나왔다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
               "reputation": 2
             },
-            "outcome_text": "틀린 글자 없이 찍혔다. 읽는 사람은 그걸 알아챘다."
+            "flag": "found-type"
+          },
+          "lose": {
+            "text": "활자가 쏟아졌다. 바닥에 흩어진 납 조각을 줍느라 새벽을 다 썼다. 검열이 아침에 다시 왔다.",
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
           }
-        ]
+        }
       },
       {
         "turn": 2,
         "is_issue_event": false,
-        "situation": "출판사 사장이 돈이 없다며 책을 먼저 찍어 달라고 한다.",
-        "visual_prompt": "publisher in a worn coat holding manuscript, dim office, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "새벽 · 인쇄기 아래",
+        "situation": "윤재를 옆방 소파에 눕혔다. 차마 그대로 둘 수 없었다. 얼굴에 상처는 없었다. 목덜미가 이상하게 꺾여 있었다. 손에 먹이 묻어 있었다. 신문사 사람의 손이었다.\n\n주인 박 사장이 새벽에 나왔다. 잠옷 위에 코트를 걸치고 있었다. 윤재를 보고 눈을 감았다. “누가 또 들어왔나.”\n\n“또요?”\n\n“아니.” 그가 서둘러 말했다. “아무 말도 하지 마. 경찰에 신고하면 우리 인쇄소가 먼저 뒤진다. 활자 다 뒤지고, 지면 다 압수되고, 우리는 문을 닫아.”\n\n“그럼 윤재는요.”\n\n“윤재는 죽었어.” 그가 윤재의 손을 코트로 덮었다. “산 사람이 살아야지.”",
+        "visual_prompt": "dawn in printing shop, body on a sofa covered with a coat, owner in pajamas and overcoat",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "modern_korea",
-          "office",
-          "deal"
+          "printing_shop",
+          "dawn"
         ],
         "choices": [
           {
             "id": "2A",
-            "label": "외상으로 찍는다",
+            "label": "신고하지 않고 윤재의 원고를 먼저 찾는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "조판실 책상 서랍을 전부 열었다. 원고가 없었다. 윤재는 원고를 들고 다녔다. 그 원고를 누가 가져갔다. 서랍 맨 밑에 탄 자국이 있었다. 방금 탄 자국이었다.",
+            "flag": "no-manuscript"
+          },
+          {
+            "id": "2B",
+            "label": "박 사장에게 누가 또 들어왔는지 캐묻는다",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -5,
-              "wealth": 4,
-              "luck": -6,
-              "reputation": 1
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
             },
-            "outcome_text": "책은 나왔다. 값은 다음 달로 미뤄졌고, 다음 달은 오지 않았다."
+            "outcome_text": "“또 들어온 사람이 누굽니까.” 박 사장이 나를 봤다. “지난달에도 하나 죽었어. 다른 신문사 조판공이야. 그때도 기사 하나가 사라졌고.” 그가 손으로 입을 가렸다. “나도 무서워서 그래.”",
+            "flag": "asked-owner"
           },
           {
-            "id": "2B",
-            "label": "값을 받고 찍는다",
+            "id": "2C",
+            "label": "윤재의 구두를 벗겨 발을 본다",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -3,
               "wealth": 0,
-              "luck": 1,
-              "reputation": 1
+              "luck": 6,
+              "reputation": 0
             },
-            "outcome_text": "사장은 한숨을 쉬고 지갑을 열었다. 인쇄기는 돌아갔다."
-          },
-          {
-            "id": "2C",
-            "label": "사장의 사정을 듣고 절반은 외상, 절반은 현금으로 받는다",
-            "tags": [
-              "계산",
-              "의리"
-            ],
-            "stat_change": {
-              "health": -4,
-              "wealth": 5,
-              "luck": -1,
-              "reputation": 2
-            },
-            "outcome_text": "절반만 미룬 값이 다음 달에 두 배로 돌아왔다. 책도, 사람도.",
+            "outcome_text": "발바닥에 먹이 묻어 있었다. 신문 지면을 밟고 걸어간 흔적이었다. 윤재는 죽기 전에 인쇄기를 밟고 올라가 있었다. 왜.",
+            "flag": "saw-feet",
             "requires": {
               "traits_any": [
-                "cold-reader",
-                "soft-tongue"
+                "sharp-eye",
+                "street-smart"
               ]
             }
           }
-        ],
-        "visual_group": "deal"
+        ]
       },
       {
         "turn": 3,
-        "is_issue_event": true,
-        "situation": "총독부 검열관이 조판에서 한 문단을 빼라고 한다. 그 문단은 오늘의 핵심이다.",
-        "visual_prompt": "censorship officer in a dark coat reading a proof sheet, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "is_issue_event": false,
+        "scene": "아침 · 조판실",
+        "situation": "조판실에는 활자 냄새와 밥 냄새가 섞여 있었다. 동료 조판공 셋이 밥을 먹다 말고 나를 봤다. 어제 밤 윤재와 마지막으로 말한 사람이 나였다.\n\n“윤재가 뭐라고 하던.”\n\n“돈 이야기였어. 누가 우리 신문에 돈을 대는지 알아냈다고.”\n\n“누가?”\n\n“말 안 하고 갔어. 대신 이걸 남겼지.” 내가 활자 하나를 꺼냈다. ㄴ이었다. 거꾸로 꽂혀 있던 놈. “이게 무슨 뜻인지 아는 사람.”\n\n아무도 대답하지 않았다. 한 사람이 숟가락을 내려놓았다. 그 소리가 조판실에 크게 났다.",
+        "visual_prompt": "typesetting room with breakfast bowls, three workers, a single lead letter on the table",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "modern_korea",
-          "censor",
-          "tension"
+          "typesetting",
+          "morning"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "지운다",
+            "label": "활자 ㄴ의 의미를 혼자 찾아본다",
             "tags": [
-              "순응"
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "조판은 오른쪽부터 읽는다. 활자는 거꾸로 꽂는다. 거꾸로 꽂힌 활자를 다시 뒤집으면 뜻이 뒤집힌다. 윤재가 마지막으로 남긴 글자는 뒤집힌 글자였다. 나는 활자를 손바닥에 놓고 돌렸다.",
+            "flag": "flipped-letter"
+          },
+          {
+            "id": "3B",
+            "label": "동료들에게 윤재가 누구를 만나러 갔는지 묻는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "“어제 저녁에 누굴 만나러 간다고 했어.” 한 사람이 말했다. “교환실에서 전화가 왔대. 열한 시에 오라고.” “누가?” “모른대. 그런데 여자 목소리였대.”",
+            "flag": "heard-call"
+          },
+          {
+            "id": "3C",
+            "label": "동료들에게 아무것도 묻지 않고 인쇄기부터 고친다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "기계를 닦고 기름을 쳤다. 아무 일도 없던 것처럼. 동료들이 나를 봤다. 한 사람이 밥그릇을 들고 나갔다. 문 밖에서 누가 욕을 했다."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": true,
+        "scene": "낮 · 인쇄소 마당",
+        "situation": "경찰이 왔다. 검열 사내가 앞에 서 있었다. 뒤에 사내 셋. 마당에 지면을 늘어놓고 한 장씩 들춰 봤다.\n\n“이 지면 누가 조판했나.”\n\n“저입니다.”\n\n“이 기사 제목은 누가 썼나.”\n\n“기자가 씁니다. 저는 활자만 꽂습니다.”\n\n검열 사내가 지면을 내 얼굴에 들이밀었다. “그런데 왜 이 지면에 활자가 빠져 있지.” 종이에 구멍이 뚫려 있었다. 기사 한가운데, 문장이 끊겨 있었다. 빠진 자리에 길쭉한 여백이 남아 있었다. 그가 웃었다. “누가 빼라고 했나.”",
+        "visual_prompt": "police searching a print shop yard, pages spread on the ground, one letter missing hole",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "press",
+          "search"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "내가 뺐다고 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -4,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "“제가 뺐습니다. 잘못 꽂았습니다.” 검열 사내가 나를 오래 봤다. “잘못 꽂아서 문장이 저렇게 예쁘게 끊기나.” 그가 고개를 저었다. “오늘부터 지면은 내가 보고 찍는다.”",
+            "flag": "took-blame"
+          },
+          {
+            "id": "4B",
+            "label": "빠진 활자가 아니라 빠진 원고라고 말한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "“활자가 빠진 게 아닙니다. 원고가 빠진 겁니다. 이 기사는 원래 두 줄이 더 있었습니다.” 마당이 조용해졌다. 박 사장이 헛기침을 했다. 검열 사내가 박 사장을 봤다. “그런가.”",
+            "flag": "said-manuscript"
+          },
+          {
+            "id": "4C",
+            "label": "활자함을 통째로 내밀어 확인시킨다",
+            "tags": [
+              "계산"
             ],
             "stat_change": {
               "health": -3,
               "wealth": 1,
-              "luck": 0,
-              "reputation": -5
+              "luck": 5,
+              "reputation": 4
             },
-            "outcome_text": "지면은 무사히 나갔다. 읽을거리가 줄어든 것을 독자들은 금세 알아챘다."
+            "outcome_text": "활자함을 들고 나가 한 칸씩 뒤집었다. “이 함에 없는 활자는 찍을 수 없습니다. 그러니 빠진 활자는 이 함에 있었던 게 아닙니다.” 검열 사내가 함을 들여다봤다. 그의 눈이 한 칸에 오래 머물렀다.",
+            "flag": "showed-case",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "sharp-eye"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "인쇄소 인장을 지면 아래 정확히 찍어라.",
+          "hint": "인장을 표시된 자리로 옮기고 꾹 누르세요. 검열은 이 인장을 봅니다.",
+          "data": {
+            "x": 0.6,
+            "y": 0.56,
+            "pressLabel": "인장 찍기"
+          },
+          "win": {
+            "text": "인장이 또렷하게 찍혔다. 검열 사내가 그것을 확인하고 지면을 내려놓았다. “이 장은 통과.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 3
+            },
+            "flag": "stamped-pass"
+          },
+          "lose": {
+            "text": "인장이 번졌다. 검열 사내가 지면을 찢었다. “이건 못 씁니다.”",
+            "stat_change": {
+              "health": 0,
+              "wealth": -1,
+              "luck": 0,
+              "reputation": -2
+            }
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "저녁 · 다방",
+        "situation": "교환실에서 걸려 온 전화의 주인을 찾아 다방에 갔다. 다방은 작았고, 창가에 여자 하나가 앉아 있었다. 윤재의 원고를 든 사람이었다.\n\n“기자님이 이걸 맡기고 가셨어요. 오늘 아침에 찾아오기로 했는데.”\n\n봉투에는 윤재의 글씨로 이렇게 적혀 있었다. ‘인쇄소 사람에게.’\n\n“기자님이 뭐라고 하던가요.”\n\n“누가 신문에 돈을 대는지 알아냈다고요. 그런데 그 돈이…” 그녀가 말을 멈췄다. “그 돈이 총독부에서 나온대요. 검열비라는 이름으로.”\n\n“그걸 어떻게 알았습니까.”\n\n“인쇄소 주인이 알려 줬대요.”",
+        "visual_prompt": "small coffee house at evening, woman at the window with an envelope, steam",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "modern_korea",
+          "cafe",
+          "envelope"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "봉투를 받아 인쇄소로 돌아간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "봉투를 품에 넣었다. 무거웠다. 돌아가는 길에 누가 따라왔다. 나는 골목을 돌아 인쇄소 뒷문으로 들어갔다. 봉투는 아직 가슴에 있었다.",
+            "flag": "got-envelope"
           },
           {
-            "id": "3B",
-            "label": "다른 문단으로 바꿔 뜻을 남긴다",
+            "id": "5B",
+            "label": "그 여자에게 윤재와의 관계를 묻는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "“기자님과 어떤 사이십니까.” 그녀가 웃었다. “저는 이 다방 주인이고, 기자님은 손님이었어요. 그런데 요즘은 거의 매일 오셨어요. 뭘 쓰고 있었거든요.” “뭘요.” “글자 하나를.”",
+            "flag": "asked-woman"
+          },
+          {
+            "id": "5C",
+            "label": "봉투를 뜯지 않은 채 다방에 두고 나온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "“기자님이 인쇄소 사람에게 주라고 했으니, 인쇄소 사람이 오면 드리시오.” 나는 나왔다. 문을 닫으면서 돌아봤다. 그녀가 봉투를 촛불 위에 들고 있었다."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "밤 · 주조실",
+        "situation": "주조실은 인쇄소 뒤에 붙어 있었다. 납을 녹여 활자를 다시 만드는 곳이다. 밤에는 불을 끄는데, 오늘은 불이 켜져 있었다.\n\n들어가 보니 박 사장이 납을 녹이고 있었다. 국자에 납이 흘렀다. 손이 능숙했다. 조판공 출신이었다.\n\n“왜 이 시간에.”\n\n“빠진 활자를 만들려고.” 그가 말했다. “윤재가 뺀 활자를.”\n\n화덕 옆에 틀이 있었다. 틀에는 글자 하나가 음각으로 새겨져 있었다. ㄴ이었다. 윤재가 꽂은 그 활자. 박 사장이 그걸 다시 만들고 있었다. 지우기 위해서.",
+        "visual_prompt": "type foundry at night, lead melting in a ladle, matrix with a single letter, orange fire",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "foundry",
+          "lead"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "국자를 빼앗아 불을 끈다",
             "tags": [
               "과감"
             ],
             "stat_change": {
               "health": -7,
-              "wealth": -3,
-              "luck": -4,
-              "reputation": 4
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "검열관은 고개를 갸웃했다. 독자들은 읽고 웃었다."
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 4,
-        "is_issue_event": false,
-        "situation": "밤 열두 시, 동료들과 국수 한 그릇. 인쇄기는 잠깐 쉰다.",
-        "visual_prompt": "late night workshop, bowls of noodles, tired workers, single bulb, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "night",
-          "meal"
-        ],
-        "choices": [
+            "outcome_text": "국자를 쳐서 떨어뜨렸다. 납이 바닥에 흘렀다. 박 사장이 나를 밀었다. “미쳤어!” 화덕에서 연기가 올라왔다. 우리는 연기 속에서 서로를 붙잡고 있었다. “왜 지우십니까.” 내가 소리쳤다.",
+            "flag": "stopped-founder"
+          },
           {
-            "id": "4A",
-            "label": "값을 나눠 내고 먹는다",
+            "id": "6B",
+            "label": "틀을 살펴 거꾸로 새겨진 글자인지 본다",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": 2,
-              "wealth": -8,
-              "luck": 0,
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
               "reputation": 1
             },
-            "outcome_text": "국수는 뜨거웠다. 셋이 나눠 내니 부담도 적었다."
+            "outcome_text": "틀을 뒤집어 봤다. 글자가 거꾸로 새겨져 있었다. 그래야 활자를 찍으면 바르게 나온다. 그런데 이 틀은 두 번 뒤집혀 있었다. 찍으면 거꾸로 나오는 활자. 윤재가 남긴 건 그래서 읽히지 않았던 것이다.",
+            "flag": "saw-matrix"
           },
           {
-            "id": "4B",
-            "label": "동료에게 한 그릇 사 준다",
+            "id": "6C",
+            "label": "박 사장을 말리지 않고 옆에서 지켜본다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": -2
+            },
+            "outcome_text": "나는 벽에 기대어 그가 활자를 만드는 것을 봤다. 납이 식어 굳었다. 그는 그것을 집어 활자함에 넣었다. 그리고 나를 봤다. “자네는 입을 다물 줄 아는 사람이야.”",
+            "flag": "watched-owner"
+          }
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "화덕의 불을 붙여 활자를 주조하라.",
+          "hint": "화덕 손잡이를 꾹 누르고 버티세요. 돌풍이 불면 열이 깎입니다.",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "납이 녹았다. 나는 틀에 부었다. 활자 하나가 나왔다. ㄴ. 뒤집어 보니 글자가 반대편에 서 있었다. 윤재의 마지막 글자였다.",
+            "stat_change": {
+              "health": 3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 0
+            },
+            "flag": "cast-type"
+          },
+          "lose": {
+            "text": "불이 붙지 않았다. 납이 굳어 버렸다. 박 사장이 어두운 얼굴로 나를 봤다.",
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "아침 · 인쇄소 앞",
+        "situation": "아침에 조판공들이 문 앞에 모였다. 임금이 두 달째 밀려 있었다. 신문사는 돈이 없다고 했다. 그런데 검열 사내가 타고 온 자동차는 새것이었다.\n\n“오늘부터 안 찍어.”\n\n“그러면 신문이 안 나와.”\n\n“신문이 안 나오면 누가 제일 손해지?” 한 사람이 말했다. “우리지.”\n\n박 사장이 문간에 서서 손을 흔들었다. “이번 주에 다 줄게. 검열 통과되면 돈이 들어와.”\n\n“검열 통과되면 돈이 어디서 들어옵니까.” 내가 물었다. 마당이 조용해졌다. 박 사장이 나를 봤다. 아주 오래 봤다.",
+        "visual_prompt": "workers gathered in front of a print shop, unpaid wages, morning, owner at the door",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "modern_korea",
+          "strike",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "파업에 함께 선다",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": 1,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 2
+              "health": -6,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 7
             },
-            "outcome_text": "동료는 말없이 고개를 끄덕였다. 다음 날 그가 대신 활자를 날라 왔다."
+            "outcome_text": "나는 활자함 앞에 앉았다. 아무도 찍지 않았다. 신문은 나오지 않았다. 저녁에 검열 사내가 와서 문을 두드렸다. 아무도 열지 않았다. 그는 한참 서 있다가 갔다.",
+            "flag": "joined-strike"
+          },
+          {
+            "id": "7B",
+            "label": "박 사장 편에 서서 조판을 계속한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 6,
+              "luck": -3,
+              "reputation": -5
+            },
+            "outcome_text": "나는 혼자 인쇄기를 돌렸다. 지면이 나왔다. 동료들이 창밖에서 나를 봤다. 아무도 들어오지 않았다. 밤에 박 사장이 봉투를 하나 놓고 갔다. 두 달 치 임금이었다.",
+            "flag": "stayed-press"
+          },
+          {
+            "id": "7C",
+            "label": "박 사장에게 돈의 출처를 마당에서 묻는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "“검열 통과되면 들어오는 돈이 무엇입니까. 검열비입니까.” 박 사장의 얼굴이 굳었다. “어디서 그런 말을.” “윤재가 알아냈습니다. 그래서 죽었습니다.” 마당이 숨을 멈췄다.",
+            "flag": "asked-money",
+            "requires": {
+              "min_stats": {
+                "reputation": 46
+              }
+            }
           }
-        ],
-        "visual_group": "rest"
+        ]
       },
       {
-        "turn": 5,
+        "turn": 8,
         "is_issue_event": false,
-        "situation": "폐지 더미에서 값나가는 옛 활자가 한 상자 나왔다.",
-        "visual_prompt": "stack of old newspaper bundles, dusty type tray, light through window, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "밤 · 교환실",
+        "situation": "교환실은 인쇄소 이층 구석에 있었다. 전화 한 대와 교환대 하나. 박 사장이 밤마다 여기서 전화를 걸었다.\n\n오늘은 그가 자리에 없었다. 교환대에 불이 들어와 있었다. 선이 두 개. 하나는 검열 쪽, 하나는 신문사 사장 쪽.\n\n나는 수화기를 들었다. 아무 소리도 나지 않았다. 대신 교환대의 불이 깜빡이는 순서가 남아 있었다. 누가 어디로 먼저 걸었는지. 종이에 적혀 있었다. 시각과 함께. 열한 시 이십 분, 검열. 열한 시 사십 분, 사장.\n\n윤재가 죽은 시각은 열한 시 사십 분이었다.",
+        "visual_prompt": "switchboard room at night, two blinking lines, handwritten log of calls, telephone",
         "visual_category": "event",
+        "visual_group": "crisis",
         "visual_tags": [
           "modern_korea",
-          "paper",
-          "find"
+          "switchboard",
+          "night"
         ],
         "choices": [
           {
-            "id": "5A",
-            "label": "팔아서 현금으로 만든다",
+            "id": "8A",
+            "label": "통화 기록지를 떼어 품에 넣는다",
             "tags": [
               "계산"
             ],
             "stat_change": {
-              "health": -3,
-              "wealth": 6,
-              "luck": -1,
-              "reputation": 0
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
             },
-            "outcome_text": "활자는 좋은 값에 팔렸다. 대신 다시는 그 활자로 찍을 수 없다."
+            "outcome_text": "기록지를 접어 넣었다. 계단에서 발소리가 났다. 나는 교환대 앞에 앉아 있는 척했다. 박 사장이 올라왔다. “뭐 하러 왔나.” “선이 끊겨서요.” 그는 기록지를 보지 않았다.",
+            "flag": "kept-log"
           },
           {
-            "id": "5B",
-            "label": "인쇄소에 남겨 둔다",
+            "id": "8B",
+            "label": "사장 쪽으로 전화를 걸어 본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "수화기를 들고 사장 번호로 걸었다. 세 번 울리고 받았다. “여보세요.” 사장 목소리였다. 나는 대답하지 않았다. “여보세요. 누구십니까.” 그가 두 번 물었다. 나는 끊었다. 그리고 그의 목소리가 떨렸는지 기억했다.",
+            "flag": "called-owner"
+          },
+          {
+            "id": "8C",
+            "label": "아무것도 하지 않고 내려온다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": -1
+            },
+            "outcome_text": "교환대 불을 끄고 내려왔다. 계단에서 윤재의 구두를 떠올렸다. 그는 이 계단을 올라갔을 것이다. 이 방에서 누군가와 말했을 것이다. 나는 계단참에 서서 벽을 한 번 두드렸다."
+          }
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "불이 들어온 순서대로 선을 눌러라.",
+          "hint": "불이 켜진 차례를 기억해 같은 순서로 누르세요. (1~4)",
+          "data": {
+            "rounds": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                3,
+                1
+              ]
+            ]
+          },
+          "win": {
+            "text": "선이 순서대로 이어졌다. 검열이 먼저, 사장이 나중. 윤재는 그 사이 이십 분 동안 이 방에 있었다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "knows-order"
+          },
+          "lose": {
+            "text": "선이 엉켰다. 교환대에서 지직 소리가 났다. 박 사장이 계단을 올라오는 소리가 났다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "새벽 · 조판실",
+        "situation": "새벽에 조판실 불이 켜져 있었다. 박 사장이 서류를 태우고 있었다. 화덕 위에 종이가 겹겹이 쌓여 타고 있었다. 봉투도 있었다. 윤재의 봉투였다.\n\n“사장님.”\n\n그가 돌아봤다. 손에 아직 종이가 들려 있었다. “자네도 봤나.”\n\n“무엇을요.”\n\n“돈.” 그가 종이를 화덕에 넣었다. “처음엔 검열비라고 했어. 지면 하나 넘길 때마다 돈이 들어왔어. 그 돈으로 우리가 신문을 냈어. 윤재가 그것까지 캐면 신문이 망해. 자네도 먹고살아야지.”\n\n“윤재는 왜 죽었습니까.”\n\n그가 대답하지 않았다. 대신 화덕 문을 닫았다.",
+        "visual_prompt": "dawn, burning papers in a stove, owner silhouetted, smoke in the composing room",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "fire",
+          "papers"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "화덕에서 봉투를 꺼낸다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "손을 화덕에 넣었다. 살이 타는 냄새가 났다. 봉투를 끌어냈다. 반쯤 탔지만 윤재의 글씨가 남아 있었다. ‘인쇄소 사람에게.’ 박 사장이 나를 붙잡았다. “놔.” 나는 놓지 않았다.",
+            "flag": "saved-envelope"
+          },
+          {
+            "id": "9B",
+            "label": "박 사장을 의자에 앉히고 이야기를 들을 것을 요구한다",
             "tags": [
               "정직"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": -3,
-              "luck": 2,
-              "reputation": 2
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "상자째 선반에 올렸다. 나중에 그 활자가 한 지면을 살렸다."
+            "outcome_text": "“사장님. 앉으십시오. 윤재가 무엇을 알았는지 제가 다 들을 겁니다.” 그는 오래 서 있다가 앉았다. 화덕이 꺼져 갔다. “윤재는 나한테 왔어. 돈을 끊으라고 했어. 나는 못 끊었어.”",
+            "flag": "heard-owner"
           },
           {
-            "id": "5C",
-            "label": "활자 상자를 장부에 적어 인쇄소에 남긴다",
+            "id": "9C",
+            "label": "아무것도 묻지 않고 조판실을 나온다",
             "tags": [
-              "정직"
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": -2,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "문을 닫고 나왔다. 계단에서 윤재의 구두를 봤다. 나는 그 구두를 들고 밖으로 나갔다. 골목에 버리고 왔다. 돌아보지 않았다."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "아침 · 사장실 금고",
+        "situation": "사장실은 비어 있었다. 금고는 책상 옆에 있었다. 세 자리 다이얼. 박 사장이 다이얼을 돌리는 것을 몇 번 봤다. 그는 늘 같은 수를 넣었다. 신문 창간일.\n\n금고 안에는 봉투가 수십 장이었다. 전부 검열 통보서. 표지에 기사 제목과 날짜가 적혀 있었다. 통과, 보류, 삭제.\n\n맨 아래 봉투에 윤재의 기사 제목이 있었다. ‘누가 우리 돈을 대는가.’ 판정은 삭제. 날짜는 윤재가 죽은 날. 그리고 그 옆에 다른 이름이 하나 있었다. 조판 담당.",
+        "visual_prompt": "owner office with an open safe, stacks of censorship notices, morning light",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "modern_korea",
+          "safe",
+          "notices"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "윤재 기사 봉투만 챙긴다",
+            "tags": [
+              "계산"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 4
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "수첩에 적힌 한 줄 덕에 상자는 주인을 찾았다.",
+            "outcome_text": "봉투 하나를 품에 넣었다. 나머지는 그대로 두고 금고를 닫았다. 다이얼을 돌려 잠갔다. 손이 떨려 두 번 놓쳤다. 세 번째에 잠겼다.",
+            "flag": "took-notice"
+          },
+          {
+            "id": "10B",
+            "label": "통보서를 전부 꺼내 지면과 대조한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "수십 장을 탁자에 펼쳤다. 삭제된 기사 목록이 지난 삼 년치였다. 그중 열두 개는 내가 조판한 지면이었다. 나는 그 열두 개를 다시 읽었다. 그중 하나가 윤재의 첫 기사였다.",
+            "flag": "matched-notices",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "cold-reader"
+              ]
+            }
+          },
+          {
+            "id": "10C",
+            "label": "금고를 열어 둔 채로 사장을 부른다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "사장을 불렀다. 그는 문 앞에 서서 금고를 봤다. 얼굴이 하얘졌다. “자네가 여기까지 왔구나.” 그가 천천히 들어와 의자에 앉았다. “이제 어떻게 할 텐가.”",
+            "flag": "called-owner-in"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "금고의 다이얼을 맞춰 열어라.",
+          "hint": "사장이 늘 넣던 수가 있습니다. 신문 창간일입니다.",
+          "data": {
+            "cue": "세 자리. 창간일은 기억하고 있다. 사장이 매일 아침 같은 수를 넣었다."
+          },
+          "win": {
+            "text": "금고가 열렸다. 검열 통보서가 수십 장. 맨 아래 봉투에 윤재의 기사 제목.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "open-safe",
+            "item": "mk-notebook"
+          },
+          "lose": {
+            "text": "다이얼이 헛돌았다. 사장실 문 밖에서 발소리가 났다. 나는 금고 앞에서 물러섰다.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "낮 · 인쇄소",
+        "situation": "박 사장이 나를 불렀다. 탁자 위에 봉투가 놓여 있었다. 두툼했다.\n\n“이번 달 월급이야. 두 달 치 더 넣었어.”\n\n“왜 이렇게.”\n\n“자네가 조용히 해 주면 좋겠어.” 그가 담배를 꺼냈다. 불을 붙이지 않았다. “윤재는 죽었어. 그 사람 하나 죽은 걸로 신문이 망하면, 여기 있는 사람 열 명이 굶어. 자네가 그 열 명을 먹여 살릴 건가.”\n\n“윤재가 마지막으로 남긴 게 있습니다.” 내가 말했다. “활자 하나요. ㄴ. 거꾸로 꽂혀 있었습니다.”\n\n그가 담배를 내려놓았다. “그게 뭔 뜻인지 알아?”\n\n“활자는 한 자만 뒤집혀도 문장이 뒤집힌다고 하셨죠. 사장님이 가르쳐 주셨습니다.”",
+        "visual_prompt": "printing shop interior, thick envelope on the table, owner with an unlit cigarette",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "modern_korea",
+          "shop",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "봉투를 받고 입을 다문다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 10,
+              "luck": -4,
+              "reputation": -5
+            },
+            "outcome_text": "봉투를 주머니에 넣었다. 무거웠다. 그날 밤 나는 지면을 찍었다. 윤재의 기사는 없었다. 기계 소리가 유난히 크게 들렸다."
+          },
+          {
+            "id": "11B",
+            "label": "봉투를 되돌려주고 활자를 보여 준다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "봉투를 탁자에 놓았다. 그리고 활자 ㄴ을 꺼내 뒤집었다. 뒤집힌 활자를 종이에 찍자 글자가 섰다. ‘반’. 박 사장이 그것을 봤다. “반.” 그가 따라서 읽었다. “반…”",
+            "flag": "showed-letter"
+          },
+          {
+            "id": "11C",
+            "label": "봉투를 받고 대신 기사 한 장을 찍게 해 달라고 한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "“돈은 받겠습니다. 대신 이번 호에 제 글 한 장을 넣게 해 주십시오. 익명으로요.” 박 사장이 나를 봤다. “무슨 글.” “인쇄소 이야기입니다. 활자 이야기요.” 그가 웃었다. “그건 검열이 못 알아봐.”",
+            "flag": "bargained",
             "requires": {
               "items_all": [
                 "mk-notebook"
@@ -301,242 +933,173 @@
             }
           }
         ],
-        "visual_group": "windfall"
+        "echoes": [
+          {
+            "flag": "found-type",
+            "label": "거꾸로 꽂힌 활자",
+            "line": "활자함에 ㄴ 하나가 거꾸로 꽂혀 있었다. 윤재가 손으로 꽂은 자리.",
+            "choice": {
+              "id": "11D",
+              "label": "그 활자를 사장 앞에서 다시 뒤집어 찍는다",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 5
+              },
+              "outcome_text": "활자를 뒤집어 종이에 눌렀다. 글자가 섰다. 반. 그리고 그 옆에 다른 활자를 하나 더 놓으니 두 글자가 되었다. 반역. 박 사장이 의자에서 일어섰다. “윤재가… 그걸 남겼어?”"
+            }
+          }
+        ]
       },
       {
-        "turn": 6,
+        "turn": 12,
         "is_issue_event": true,
-        "situation": "문인 잡지 원고를 몰래 찍어 달라는 부탁이 왔다. 들키면 인쇄소가 문을 닫는다.",
-        "visual_prompt": "manuscript on a wooden table, closed shutters, candle, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "저녁 · 인쇄소 앞",
+        "situation": "저녁에 청년 셋이 찾아왔다. 손에 원고 뭉치를 들고 있었다. 독립 출판을 하겠다고 했다. 돈은 없지만 종이는 있다고 했다.\n\n“찍어 주실 수 있습니까.”\n\n“검열에 걸립니다.”\n\n“압니다.”\n\n“인쇄소가 문을 닫습니다.”\n\n“압니다.” 그들이 원고를 탁자에 놓았다. 제목은 ‘우리가 아는 이름들’이었다. 나는 원고를 폈다. 첫 줄이 이랬다. ‘이 글을 쓰다가 죽은 기자가 있다.’\n\n나는 그 문장을 세 번 읽었다. 그리고 활자함을 봤다. 박 사장은 저녁에 나갔고, 내일 아침까지 돌아오지 않는다.",
+        "visual_prompt": "three young men with manuscripts at the shop door, evening, lamp inside",
         "visual_category": "event",
+        "visual_group": "crowd",
         "visual_tags": [
           "modern_korea",
           "manuscript",
-          "night"
+          "evening"
         ],
         "choices": [
           {
-            "id": "6A",
-            "label": "찍는다",
+            "id": "12A",
+            "label": "인쇄기를 돌려 원고를 찍는다",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": 5,
-              "luck": -8,
-              "reputation": 4
+              "health": -8,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 9
             },
-            "outcome_text": "밤새 찍어 냈다. 잡지는 돌았고, 인쇄소에는 낯선 손님이 늘었다."
+            "outcome_text": "밤새 돌렸다. 지면이 천 장 나왔다. 손이 부르텄다. 청년들이 그것을 가방에 넣고 나갔다. 새벽에 박 사장이 와서 기계를 봤다. 활자가 흐트러져 있었다. “누가 돌렸나.” “제가요.”",
+            "flag": "printed-unknown"
           },
           {
-            "id": "6B",
-            "label": "거절한다",
+            "id": "12B",
+            "label": "원고를 받아 두고 내일 결정하겠다고 한다",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": -1,
-              "wealth": -7,
+              "health": 2,
+              "wealth": -1,
               "luck": 2,
               "reputation": -2
             },
-            "outcome_text": "문을 닫았다. 잡지는 다른 곳에서 찍혔고, 그 이름은 남의 것이 되었다."
-          }
-        ],
-        "visual_group": "deal"
-      },
-      {
-        "turn": 7,
-        "is_issue_event": false,
-        "situation": "동료들이 임금 인상을 요구하는 모임을 연다. 나가면 해고될 수 있다.",
-        "visual_prompt": "workers gathering in a narrow courtyard, raised hands, dusk, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "workers",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "7A",
-            "label": "모임에 나간다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -8,
-              "wealth": -8,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "목소리를 냈다. 주인은 명단을 만들었고, 동료들은 이름을 외웠다."
+            "outcome_text": "원고를 받아 서랍에 넣었다. 청년들이 돌아갔다. 밤에 서랍을 열어 봤다. 원고가 없었다. 대신 검열 통보서가 들어 있었다. 내일 아침 지면 검사가 있다는 통보였다."
           },
           {
-            "id": "7B",
-            "label": "일을 계속한다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -3,
-              "wealth": 0,
-              "luck": -1,
-              "reputation": -4
-            },
-            "outcome_text": "인쇄기는 돌아갔다. 밖에서는 노랫소리가 들렸다."
-          }
-        ],
-        "visual_group": "crowd"
-      },
-      {
-        "turn": 8,
-        "is_issue_event": false,
-        "situation": "인쇄기 아래에서 기름이 새고 불꽃이 튄다.",
-        "visual_prompt": "printing press with sparks, smoke, hand reaching for a switch, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "press",
-          "fire"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "기계를 멈춘다",
-            "tags": [
-              "안전"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -11,
-              "luck": 1,
-              "reputation": 2
-            },
-            "outcome_text": "주문이 밀렸다. 대신 인쇄소는 남았다."
-          },
-          {
-            "id": "8B",
-            "label": "불을 끄고 계속 찍는다",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -12,
-              "wealth": -1,
-              "luck": -4,
-              "reputation": 1
-            },
-            "outcome_text": "손등에 화상을 입었다. 지면은 제때 나갔다."
-          },
-          {
-            "id": "8C",
-            "label": "불길 속에서 동료를 먼저 빼내고 기계는 버린다",
-            "tags": [
-              "의리",
-              "과감"
-            ],
-            "stat_change": {
-              "health": -8,
-              "wealth": -6,
-              "luck": 2,
-              "reputation": 6
-            },
-            "outcome_text": "기계는 탔지만 사람은 다 나왔다. 다음 날 아무도 결근하지 않았다.",
-            "requires": {
-              "min_stats": {
-                "reputation": 55
-              }
-            }
-          }
-        ],
-        "visual_group": "crisis"
-      },
-      {
-        "turn": 9,
-        "is_issue_event": true,
-        "situation": "주인이 사라지고 임금을 받지 못한 동료들이 문 앞에 모였다.",
-        "visual_prompt": "closed shop door, workers waiting, unpaid wage notices, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
-        "visual_category": "event",
-        "visual_tags": [
-          "modern_korea",
-          "shop",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "9A",
-            "label": "남은 종이와 활자를 팔아 나눈다",
-            "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -6,
-              "wealth": -12,
-              "luck": 2,
-              "reputation": 5
-            },
-            "outcome_text": "나눌 수 있는 만큼 나눴다. 동료들은 그날의 몫을 오래 기억했다."
-          },
-          {
-            "id": "9B",
-            "label": "내 몫만 챙긴다",
+            "id": "12C",
+            "label": "원고를 검열에 먼저 보여 주고 허가를 받아 온다",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": -1,
-              "luck": -2,
-              "reputation": -7
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
             },
-            "outcome_text": "몫을 챙겼다. 문 앞에 남은 사람들과 눈을 맞추지 않았다."
+            "outcome_text": "원고를 검열 사내에게 가져갔다. 그는 읽고 웃었다. “이건 안 됩니다.” 그가 원고를 찢었다. 찢은 종이를 봉투에 담아 나에게 돌려줬다. “이걸 인쇄소에 두고 오시오. 잘 보관하라고.”"
           }
-        ],
-        "visual_group": "crisis"
+        ]
       },
       {
-        "turn": 10,
+        "turn": 13,
         "is_issue_event": false,
-        "situation": "새벽, 첫 지면이 나간다. 거리에서 사람들이 그 신문을 펼쳐 든다.",
-        "visual_prompt": "dawn street, people reading a newspaper, tram wires, quiet city, 1930s Korean city, brick shopfronts, hand printing press, tram wires, sepia palette, flat vector illustration",
+        "scene": "새벽 · 인쇄기 앞",
+        "situation": "새벽에 박 사장이 돌아왔다. 인쇄기 앞에 서서 나를 봤다. 기계에 먹이 묻어 있었다. 그는 그것을 닦지 않았다.\n\n“찍었나.”\n\n“찍었습니다.”\n\n“몇 장.”\n\n“천 장.”\n\n그가 웃었다. 아주 작게. “나도 처음에 그랬어.” 그가 의자에 앉았다. “십오 년 전에 말이야. 어떤 기자가 기사를 들고 왔어. 검열이 삭제하라고 했어. 나는 찍었어. 그러고 감옥에 석 달 갔고, 나와 보니 신문사가 없어졌어.”\n\n“그래서 지금은 안 찍으십니까.”\n\n“지금은 찍으면 자네가 간다.” 그가 나를 봤다. “자네가 갈 텐가.”",
+        "visual_prompt": "printing press at dawn, ink on the machine, two men facing each other, lamp low",
         "visual_category": "event",
+        "visual_group": "deal",
         "visual_tags": [
           "modern_korea",
-          "street",
+          "press",
           "dawn"
         ],
         "choices": [
           {
-            "id": "10A",
-            "label": "거리에서 반응을 살핀다",
+            "id": "13A",
+            "label": "찍고 내가 간다",
             "tags": [
-              "과감"
+              "의리"
             ],
             "stat_change": {
-              "health": -5,
-              "wealth": -2,
-              "luck": 2,
-              "reputation": 2
+              "health": -9,
+              "wealth": -5,
+              "luck": 7,
+              "reputation": 9
             },
-            "outcome_text": "사람들이 그 문단을 소리 내 읽었다. 등 뒤에서 누군가 웃었다."
+            "outcome_text": "나는 기계를 돌리기 시작했다. 사장이 일어나 옆에서 종이를 받쳤다. 둘이서 돌렸다. 철이 울었다. 해가 뜰 때쯤 지면이 마당에 쌓였다. 사장이 말했다. “자네가 나보다 오래 버틸 것 같아.”",
+            "flag": "took-press"
           },
           {
-            "id": "10B",
-            "label": "인쇄소로 돌아가 다음 지면을 준비한다",
+            "id": "13B",
+            "label": "찍지 않고 사장에게 기계를 넘긴다",
             "tags": [
               "안전"
             ],
             "stat_change": {
-              "health": 1,
-              "wealth": 0,
-              "luck": 1,
-              "reputation": 1
+              "health": 3,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -3
             },
-            "outcome_text": "인쇄기는 다시 돌아갔다. 세상은 조금씩 바뀌고 있었다."
+            "outcome_text": "“제가 하면 열 명이 굶습니다. 사장님이 하십시오.” 그는 오래 나를 봤다. 그리고 고개를 끄덕였다. 봄에 신문사가 문을 닫았다. 열 명 중 넷이 남았고, 나는 그 넷 중 하나였다.",
+            "flag": "handed-over"
+          },
+          {
+            "id": "13C",
+            "label": "활자를 뒤집어 지면 제목부터 바꾼다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "활자 하나를 뒤집어 끼웠다. 지면 제목이 바뀌었다. ‘누가 우리 돈을 대는가’가 ‘누가 우리 돈을 가져가는가’가 되었다. 사장이 그것을 보고 오래 웃었다. “문장이 뒤집히는구나.” 그가 종이를 받쳤다.",
+            "flag": "flipped-title",
+            "requires": {
+              "min_stats": {
+                "reputation": 50
+              }
+            }
           }
         ],
-        "visual_group": "crowd"
+        "echoes": [
+          {
+            "flag": "searched-body",
+            "label": "주머니 속 종이",
+            "line": "윤재의 주머니에서 나온 종이. 활자 하나와 열한 시 사십 분.",
+            "choice": {
+              "id": "13D",
+              "label": "그 종이를 사장 앞에 놓는다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "종이를 탁자에 놓았다. “윤재는 열한 시 사십 분에 죽었습니다. 검열은 이십 분에 갔고요. 그 이십 분 동안 이 집에 있던 사람은 사장님과 저뿐입니다.” 사장이 종이를 봤다. “나는 그 방에 없었어.” “그럼 누가 있었습니까.”"
+            }
+          }
+        ]
       }
     ],
     "secret_achievement": {
@@ -545,7 +1108,7 @@
       "hint": "지워 달라는 활자를 그냥 지우지 말고, 무엇이 남는지 보세요.",
       "condition": {
         "min_stats": {
-          "reputation": 44
+          "reputation": 58
         },
         "tags_all": [
           "정직"
@@ -555,11 +1118,11 @@
     },
     "hidden_ending": {
       "title": "이름 없는 조판공",
-      "description": "그 신문에는 당신 이름이 한 번도 나오지 않았다. 대신 당신이 남긴 활자가 사람들 입에 오래 남았다. 이름을 감춘 사람이 가장 오래 기억되는 법도 있다.",
+      "description": "그 뒤로 그 인쇄소에서 찍은 지면에는 조판자의 이름이 없다. 대신 지면 맨 아래에 작은 활자 하나가 찍혀 있다. ㄴ. 아무도 그 뜻을 묻지 않았고, 묻는 사람에게는 그저 활자가 하나 빠졌다고 대답했다.",
       "condition": {
         "min_stats": {
-          "reputation": 49,
-          "luck": 38
+          "reputation": 60,
+          "luck": 54
         },
         "items_all": [
           "mk-notebook"
@@ -573,26 +1136,26 @@
     "endings": {
       "legendary": {
         "title": "경성에서 가장 정확한 활자",
-        "description": "당신이 조판한 지면은 틀린 글자가 없었다. 사람들은 그 신문을 믿고 읽었다.",
+        "description": "지면은 압수되었고 인쇄소는 사흘 문을 닫았다. 사흘 뒤 다시 열었을 때 조판공은 나 혼자였다. 그해 겨울, 삭제된 기사 목록이 다른 신문에 실렸다.",
         "condition": {
           "min_stats": {
-            "reputation": 51,
-            "wealth": 12
+            "reputation": 58,
+            "wealth": 26
           }
         }
       },
       "normal": {
         "title": "밤샘 조판공",
-        "description": "열흘 동안 인쇄기는 멈추지 않았다. 손끝은 검었고 지면은 깨끗했다.",
+        "description": "신문은 계속 나왔다. 기사는 조금씩 짧아졌다. 나는 활자를 꽂고, 지면을 넘기고, 집에 와 손을 씻었다. 손바닥의 먹은 잘 지워지지 않았다.",
         "condition": {
           "min_stats": {
-            "reputation": 40
+            "reputation": 42
           }
         }
       },
       "bad": {
         "title": "찢긴 지면",
-        "description": "압수된 지면이 바닥에 흩어졌다. 활자는 다시 주워 담아야 했다.",
+        "description": "인쇄소는 그해 봄에 문을 닫았다. 활자는 고물로 팔렸다. 나는 다른 신문사에 갔지만, 그곳에도 같은 검열이 서 있었다.",
         "condition": {}
       }
     }

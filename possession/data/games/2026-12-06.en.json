@@ -3,39 +3,39 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-06",
     "date": "2026-12-06",
-    "generated_at": "2026-12-06T11:25:37.834Z",
-    "generator": "manual",
-    "source": "fallback-1",
+    "generated_at": "2026-12-08T07:40:41+09:00",
+    "generator": "manual-translation",
+    "source": "archive-rewrite",
     "is_fallback": false,
     "locale": "en"
   },
   "seo_meta": {
-    "page_title": "Late Joseon peddler, ten choices at the market",
-    "meta_description": "Become a peddler carrying salt and cotton between markets in late Joseon. Ten choices before tolls, rice prices and a guild.",
+    "page_title": "Late Joseon: The Peddler on the Market Road",
+    "meta_description": "I opened my back rack at the market and found another man's papers inside. A bloodied seal. Twelve scenes, one heavy load.",
     "keywords": [
       "Joseon peddler",
-      "market day",
-      "rice price",
-      "interactive story",
-      "life simulation"
+      "market road",
+      "toll tax",
+      "swapped back rack",
+      "era possession"
     ],
-    "og_title": "Late Joseon, the peddler on the market road",
-    "og_description": "Everything you own on your back, ten choices from market to market.",
+    "og_title": "Late Joseon: The Peddler on the Market Road",
+    "og_description": "One back rack carries a man's whole fortune from market to market. Today the rack was not mine.",
     "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-06"
   },
   "sns_promo_post": {
-    "text": "Everything you own on your back, ten choices from market to market. #AnUnlivedToday #Joseon #10turnlife",
+    "text": "I opened my back rack at the market and found another man's papers. One bloodied seal. The colleague I walked with for ten years smiled. #AnUnlivedToday #Peddler #StoryGame",
     "hashtags": [
       "#AnUnlivedToday",
-      "#Joseon",
-      "#10turnlife"
+      "#Peddler",
+      "#StoryGame"
     ]
   },
   "game_data": {
-    "era_title": "Late Joseon, a peddler on the market road",
-    "era_hook": "Everything you own rides on your back, from market to market.",
-    "era_intro": "Late Joseon. Markets open every five days. Men carried salt and cotton cloth on their backs and walked from one market town to the next. Prices were settled by bargaining, and credit was kept in a ledger. Today you are a twenty-eight-year-old peddler. One pack, one ledger, and a market that does not know your name yet are waiting.",
-    "era_visual_style": "muted celadon and ochre palette, wide establishing shots, layered mountain silhouettes, paper lantern warm accents, flat vector illustration, limited palette, subtle grain",
+    "era_title": "Late Joseon: The Peddler on the Market Road",
+    "era_hook": "At the market I opened my rack and found another man's papers inside.",
+    "era_intro": "A peddler lives on one back rack. Buy where it is cheap, sell where it is dear. The walking in between is all of it.\n\nTen years on the market roads. I have one colleague. His name is Maksoe. We made one promise: we never carry each other's load.\n\nThis dawn I reached the market and opened my rack. My goods were not inside. Sealed government papers, and a seal with blood on it.\n\nThe tax collector was killed last night. And his seal came out of my rack.",
+    "era_visual_style": "joseon market street at dawn, peddler with a wooden back rack, straw mats, sealed official documents spilled on the ground, flat vector illustration, limited palette, muted straw yellow and ink, subtle grain",
     "visual_era": "joseon",
     "trending_keywords_used": [
       "통행세 인상",
@@ -48,13 +48,14 @@
       "luck": 50,
       "reputation": 38
     },
-    "game_over_reason": "You could no longer walk even with the pack on. The market is still open, but your share of it is over.",
+    "game_over_reason": "The rack was seized. I could neither leave the market nor walk it.",
     "events": [
       {
         "turn": 1,
         "is_issue_event": false,
-        "situation": "A field where the market has gathered. Your pack is half salt, half cotton. At sunrise the crowd surges and the first customer asks your price.",
-        "visual_prompt": "Korean market field at dawn, wooden carrying frames stacked with salt sacks and fabric bolts, crowd gathering, misty mountain ridge, warm lantern light, wide establishing shot, flat vector illustration, muted palette",
+        "scene": "Dawn · The market",
+        "situation": "When I set the rack down my back made a sound. Heavier than yesterday. That was not strange. The market had risen and I had loaded more.\n\nI untied the cloth. My goods were not inside.\n\nSealed documents, layered. Envelopes with the government seal. And below them a seal rolled out. There was blood on my hand. Dried blood.\n\n“What is that.” The stall keeper beside me asked.\n\nBefore I answered I looked at the people. Government men stood at the mouth of the market. One of them pointed at me. “That one.”\n\nLast night the toll collector was killed. And his seal came out of my rack.",
+        "visual_prompt": "dawn market street, peddler opening a back rack, official documents with blood on a seal",
         "visual_category": "era",
         "visual_tags": [
           "joseon",
@@ -64,301 +65,491 @@
         "choices": [
           {
             "id": "1A",
-            "label": "Price low and turn it over fast",
-            "tags": [
-              "검소"
-            ],
-            "stat_change": {
-              "health": -5,
-              "wealth": 9,
-              "luck": 0,
-              "reputation": -1
-            },
-            "outcome_text": "Half of it was gone by noon. Your hands ached and the chest grew light."
-          },
-          {
-            "id": "1B",
-            "label": "Take the price written in your ledger",
+            "label": "Leave the rack and wait for the government men",
             "tags": [
               "정직"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": 3,
-              "luck": 1,
-              "reputation": 7
+              "wealth": -4,
+              "luck": 3,
+              "reputation": 4
             },
-            "outcome_text": "People bargained, and some did not look back. Still, the principle remained."
-          }
-        ]
-      },
-      {
-        "turn": 2,
-        "is_issue_event": false,
-        "situation": "At night the innkeeper offers you credit. Take it now, he says, and you can make a killing at tomorrow's market. But a debt is a debt.",
-        "visual_prompt": "Night interior of a Korean inn, ledger and ink stone on a low wooden table, warm oil lamp, two silhouettes negotiating, deep shadow, close composition, flat vector illustration",
-        "visual_category": "event",
-        "visual_group": "deal",
-        "visual_tags": [
-          "joseon",
-          "ledger",
-          "night"
-        ],
-        "choices": [
+            "outcome_text": "They ran over and surrounded me. They searched the rack and unfolded the papers one by one. The reader's face hardened. “This is not a government document.”",
+            "flag": "waited"
+          },
           {
-            "id": "2A",
-            "label": "Take the credit and grow the stake",
+            "id": "1B",
+            "label": "Take the rack and run",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -4,
-              "wealth": 13,
-              "luck": -8,
-              "reputation": 0
+              "health": -7,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": -4
             },
-            "outcome_text": "The stake grew. Your sleep grew shallow, and one more name was added to the bottom of the ledger.",
-            "flag": "big-stake"
+            "outcome_text": "I ran with the rack. The market was narrow. Hands reached for me. I turned an alley and went over a wall. I could not drop the rack. Drop it and the evidence goes, and without evidence I am the criminal.",
+            "flag": "fled"
+          },
+          {
+            "id": "1C",
+            "label": "Open the envelope and read what is inside",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "Two sheets. The first was a list of merchants' names. Twenty-two. The second had only numbers. Twenty-two lines of numbers. All of them started from the same figure.",
+            "flag": "opened-packet",
+            "requires": {
+              "traits_any": [
+                "ledger-memory",
+                "sharp-eye"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the envelopes in the rack.",
+          "hint": "Sealed government envelopes, merchant ledgers, torn envelopes. Put the opened ones aside.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "sealed",
+                "label": "Sealed",
+                "icon": "封"
+              },
+              {
+                "id": "ledger",
+                "label": "Ledger",
+                "icon": "帳"
+              },
+              {
+                "id": "opened",
+                "label": "Torn open",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "p1",
+                "label": "Sealed envelope",
+                "note": "government seal",
+                "bin": "sealed"
+              },
+              {
+                "id": "p2",
+                "label": "Name list",
+                "note": "twenty-two",
+                "bin": "ledger"
+              },
+              {
+                "id": "p3",
+                "label": "Torn envelope",
+                "note": "already opened",
+                "bin": "opened"
+              }
+            ]
+          },
+          "win": {
+            "text": "The envelopes sorted. One had been torn open and was empty. Someone had opened it first and put it back.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-packet"
+          },
+          "lose": {
+            "text": "The envelopes spilled. Wind took the paper down the market. I got on my knees and gathered it while people watched.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        }
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning · Behind the market",
+        "situation": "My colleague was in the warehouse behind the market. Ten years on the same roads. His name is Maksoe. He had reached this market last night too.\n\n“The rack was changed.” I said.\n\n“Changed how.”\n\n“That is not my rack. Someone swapped it at the inn last night.”\n\nHe laughed. “Your rack was always light. Where would a light rack go.” He opened his tobacco pipe. His hand shook a little. “And where were you last night. I was at the inn.”\n\nThe inn. He brought that up first. I had not asked.",
+        "visual_prompt": "market back warehouse, two peddlers, tobacco pipe, morning",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "warehouse",
+          "colleague"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Check with the innkeeper about last night",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "The innkeeper remembered. “Two guests came in last night. One left before dawn.” “Which one.” “The one who left his rack did not go out.” I heard that and walked out of the warehouse.",
+            "flag": "checked-inn"
           },
           {
             "id": "2B",
-            "label": "Buy only as much as you own",
+            "label": "Ask to see his rack",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "“Let me see your rack.” His face hardened. “Why.” “If mine was swapped, my goods are somewhere.” He did not hand it over. He stood in front of it.",
+            "flag": "asked-rack"
+          },
+          {
+            "id": "2C",
+            "label": "Ask nothing and leave the market",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": 2,
-              "wealth": -3,
-              "luck": 5,
-              "reputation": 2
+              "wealth": -2,
+              "luck": -2,
+              "reputation": -2
             },
-            "outcome_text": "It was small, but it was mine. My steps back home were light.",
-            "flag": "no-debt"
+            "outcome_text": "“Is that so. I must have been wrong.” I left. Turning at the end of the market, I saw him shutting the warehouse door. He shut it in a hurry."
           }
         ]
       },
       {
         "turn": 3,
-        "is_issue_event": false,
-        "situation": "Rain pours down on the road between markets. You have only one cloth to cover the load. Protect your body and the goods get wet.",
-        "visual_prompt": "Heavy rain on a mountain path, a lone figure carrying a pack, wet ground reflections, dark storm clouds, bent grass, flat vector illustration, high contrast silhouettes",
+        "is_issue_event": true,
+        "scene": "Noon · The market gate",
+        "situation": "At noon a notice went up at the market gate. From today the toll doubles. The reason written on it was the collector's death.\n\n“A man dies and the tax goes up?”\n\n“They are making us pay for the dead man's share.”\n\nVendors stirred. One looked at me. “Peddlers do not pay the toll.”\n\nA peddler travels by rack. A light load is taxed little, a heavy load much. One rack holds one man's day. And today my rack was heavy.",
+        "visual_prompt": "market gate with a new toll notice, vendors arguing, noon",
         "visual_category": "event",
-        "visual_group": "crisis",
+        "visual_group": "crowd",
         "visual_tags": [
           "joseon",
-          "rain",
-          "mountain"
+          "market",
+          "toll"
         ],
         "choices": [
           {
             "id": "3A",
-            "label": "Cover the load and walk through the rain",
+            "label": "Pay the toll and stay in the market",
             "tags": [
-              "책임"
+              "순응"
             ],
             "stat_change": {
-              "health": -12,
-              "wealth": 4,
+              "health": -2,
+              "wealth": -6,
               "luck": -2,
-              "reputation": 4
+              "reputation": -1
             },
-            "outcome_text": "The next day your body ached. The load was fine, and your companions reached out first."
+            "outcome_text": "I paid. My purse got lighter. A vendor looked at me. “A peddler paying the toll.” I did not answer. Today I had to pay to stay in the market."
           },
           {
             "id": "3B",
-            "label": "Shelter under a tree",
+            "label": "Go to the office and ask why the toll rose",
             "tags": [
-              "안전"
+              "정직"
             ],
             "stat_change": {
-              "health": 2,
-              "wealth": -8,
-              "luck": 3,
-              "reputation": -3
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
             },
-            "outcome_text": "The rain stopped, but half the market was over. The remaining cotton was damp."
+            "outcome_text": "I stood before the office. A clerk came out. “The reason is in the notice.” “The notice only says a man died.” He looked at me. “Who pays the dead man's share.” “That is for the office to decide.”",
+            "flag": "asked-office"
           },
           {
             "id": "3C",
-            "label": "Send word to a regular and leave the load with him",
+            "label": "Gather the vendors and refuse the toll together",
             "tags": [
-              "계산",
               "의리"
             ],
             "stat_change": {
-              "health": 2,
-              "wealth": 6,
-              "luck": 4,
-              "reputation": 5
+              "health": -5,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 7
             },
-            "outcome_text": "The regular took the load. The rain soaked me instead of the goods.",
+            "outcome_text": "Twenty vendors gathered at the back of the market. “If nobody pays today, what happens.” “The office closes the market.” “Then the office gets nothing either.” People looked at each other. One raised a hand.",
+            "flag": "organized",
             "requires": {
-              "items_all": [
-                "jo-ledger"
-              ]
+              "min_stats": {
+                "reputation": 46
+              }
             }
           }
         ]
       },
       {
         "turn": 4,
-        "is_issue_event": true,
-        "situation": "The magistrate's office has set a new toll on every road into the market. Twice last month's. The peddlers at the checkpoint are muttering.",
-        "visual_prompt": "Crowd of merchants waiting at a toll gate, low wooden fence, dust in cold morning light, resentful silhouettes, wide shot, flat vector illustration, muted earth tones",
+        "is_issue_event": false,
+        "scene": "Evening · The office yard",
+        "situation": "The collector's body lay in the yard. The coffin had not come. People stood around it.\n\n“The seal is missing.” The clerk said. “Without that seal we cannot collect the toll. Without the toll the office closes.”\n\n“The seal came from me.” I said. “But it is not mine.”\n\n“Then whose is it.”\n\nThe yard went quiet. I took the seal from my coat. The seal with blood on it. The blood was the collector's. A man who holds a seal and keeps his own hand clean does not exist. My hand was clean.",
+        "visual_prompt": "government courtyard at evening, seal on the ground, officials watching",
         "visual_category": "event",
-        "visual_group": "crowd",
+        "visual_group": "crisis",
         "visual_tags": [
           "joseon",
-          "crowd",
-          "gate"
+          "courtyard",
+          "seal"
         ],
         "choices": [
           {
             "id": "4A",
-            "label": "Pay the toll and enter",
+            "label": "Show my hands and say there is no blood",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I opened my palms. Clean. “A man who held that seal would have blood on his hand.” The clerk looked a long time. “Then who put it in your rack.” “I will find out.”",
+            "flag": "showed-hands"
+          },
+          {
+            "id": "4B",
+            "label": "Hand the seal to the office and step back",
             "tags": [
               "순응"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": -11,
-              "luck": -2,
-              "reputation": 3
-            },
-            "outcome_text": "You paid and went in. You traded for a day, but a large part of the chest went out at the checkpoint."
-          },
-          {
-            "id": "4B",
-            "label": "Take the back road around",
-            "tags": [
-              "과감"
-            ],
-            "stat_change": {
-              "health": -7,
-              "wealth": 6,
-              "luck": -6,
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
               "reputation": -2
             },
-            "outcome_text": "The side road was long and rough. You saved the toll, but word spread that someone had informed the magistrate."
+            "outcome_text": "The clerk took it and sealed it in an envelope. “The fact that you brought it will also be recorded.” He said. My name went into the envelope with the seal."
+          },
+          {
+            "id": "4C",
+            "label": "Look at the collector's hands",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "There was ink on the collector's fingers. The kind that comes from pressing a seal. But there were calluses on his knuckles too. Not a clerk's hands. The hands of a man who handled ledgers a long time.",
+            "flag": "saw-hands",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "cold-reader"
+              ]
+            }
           }
-        ]
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Press the office seal squarely on the document.",
+          "hint": "Move the seal to the marked place and press. This seal collects the tax.",
+          "data": {
+            "x": 0.6,
+            "y": 0.47,
+            "pressLabel": "인장 찍기"
+          },
+          "win": {
+            "text": "The seal came out clean. Beneath it, another seal mark showed through the paper. This document had originally carried a different seal.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "stamped"
+          },
+          "lose": {
+            "text": "The seal smeared. The clerk said the document must be rewritten. While it was, the people in the yard drifted away.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": -2
+            }
+          }
+        }
       },
       {
         "turn": 5,
         "is_issue_event": false,
-        "situation": "A peddler who walks with you has twisted his ankle. Carrying his load too will slow you down.",
-        "visual_prompt": "Two travelers resting on a roadside, one seated with a wrapped ankle, packs on the ground, long evening shadows, quiet composition, flat vector illustration",
+        "scene": "Night · The inn",
+        "situation": "The inn stands at the mouth of the market. At night peddlers gather. Tonight five. Maksoe among them.\n\nI sat in the corner and opened the ledger. The list of merchant names from the envelope. Twenty-two names. Numbers beside them. Twenty-two lines. All starting from the same figure.\n\nNumbers that start from the same figure. That is a debt. All twenty-two owed the same amount to the same man.\n\nMaksoe came and sat down. “What are you reading.” “A ledger.” “Whose.” “I do not know. There are names but no creditor.”\n\nHe paused. “Then look at the back.” I looked at the back. There was the creditor's name. The collector.",
+        "visual_prompt": "tavern at night, peddlers around a lamp, ledger with numbers",
         "visual_category": "event",
-        "visual_group": "rest",
+        "visual_group": "deal",
         "visual_tags": [
           "joseon",
-          "rest",
-          "road"
+          "tavern",
+          "ledger"
         ],
         "choices": [
           {
             "id": "5A",
-            "label": "Carry his load with him",
+            "label": "Give the ledger to Maksoe and read it together",
             "tags": [
-              "의리"
-            ],
-            "stat_change": {
-              "health": -10,
-              "wealth": -4,
-              "luck": 1,
-              "reputation": 11
-            },
-            "outcome_text": "The day stretched like half a week. But his family learned my name.",
-            "flag": "shared-load"
-          },
-          {
-            "id": "5B",
-            "label": "Hurry ahead and claim a good spot",
-            "tags": [
-              "이기"
-            ],
-            "stat_change": {
-              "health": 3,
-              "wealth": 7,
-              "luck": -3,
-              "reputation": -9
-            },
-            "outcome_text": "I got a good spot. He arrived later and sat down on empty ground."
-          }
-        ]
-      },
-      {
-        "turn": 6,
-        "is_issue_event": true,
-        "situation": "It is a bad harvest year and the price of rice has doubled in three days. People buy millet instead. The rice stacked in your chest weighs on your mind.",
-        "visual_prompt": "Empty grain sacks and a nearly empty market stall, worried buyers, cold gray light, sparse composition, flat vector illustration, muted palette",
-        "visual_category": "event",
-        "visual_group": "crowd",
-        "visual_tags": [
-          "joseon",
-          "market",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "6A",
-            "label": "Hold the rice and sell when it rises more",
-            "tags": [
-              "탐욕"
-            ],
-            "stat_change": {
-              "health": 0,
-              "wealth": 15,
-              "luck": -5,
-              "reputation": -10
-            },
-            "outcome_text": "The price rose further. The chest grew heavy, but familiar faces began avoiding my eyes.",
-            "check": {
-              "base": 46,
-              "stat": "wealth"
-            },
-            "outcomes": {
-              "great": {
-                "text": "값이 세 배까지 뛰었다. 통이 무거워졌지만, 아는 얼굴들이 하나둘 눈을 피했다."
-              },
-              "fail": {
-                "text": "값은 오르다 꺾였고, 쌓아 둔 쌀은 눅눅해졌다. 욕심이 먼저 상했다."
-              }
-            }
-          },
-          {
-            "id": "6B",
-            "label": "Sell the rice at its fair price",
-            "tags": [
-              "정직",
               "의리"
             ],
             "stat_change": {
               "health": -3,
-              "wealth": 9,
-              "luck": 1,
-              "reputation": 10
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
             },
-            "outcome_text": "The price was rising and only we sold fair. Someone thanked us; someone called us fools."
+            "outcome_text": "He read line by line. His hand did not stop. “These names, I know them all.” He said. “But three of them are dead.”",
+            "flag": "read-together"
+          },
+          {
+            "id": "5B",
+            "label": "Put the ledger away and leave the inn",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 0
+            },
+            "outcome_text": "I put it inside my coat. As I left Maksoe said, “Carrying that is dangerous.” “I know.” “If you know, leave it.” I went out. Behind me a chair scraped."
+          },
+          {
+            "id": "5C",
+            "label": "Read the ledger aloud in front of everyone",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I read. Twenty-two names. At the end, the collector's name. The inn went quiet. One man got up and left. Then two. Then three. What remained was me and Maksoe.",
+            "flag": "read-aloud"
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the dial to the debt figure.",
+          "hint": "All twenty-two lines start at the same amount. Set it to three digits.",
+          "data": {
+            "answer": "300",
+            "clue": "Every debt began at the same figure. Three hundred nyang."
+          },
+          "win": {
+            "text": "Three hundred nyang. Twenty-two men at three hundred each. Six thousand six hundred in all. That money would buy half the market's ground.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-debt"
+          },
+          "lose": {
+            "text": "The number would not come. The last page of the ledger had been torn out. The tear was fresh.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "scene": "Dawn · The market",
+        "situation": "The market did not open at dawn. The grain sellers did not come. It was the first time since the toll doubled.\n\nThe price of rice doubled in a day. Nobody knew who raised it. But everybody knew who held the rice.\n\n“There is rice in the office storehouse.”\n\n“Then why not release it.”\n\n“The collector is dead, so they cannot.”\n\nThe collector died, did the storehouse key die too. I turned that sentence over and looked toward the storehouse. Three men stood in front of it. One was the clerk from the office yard.",
+        "visual_prompt": "market street with closed stalls, doubled rice price, dawn",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "shortage"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Go to the storehouse and demand the rice be released",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "“Release the rice. People are starving.” The clerk shook his head. “There is no key.” “Who has it.” “The collector.” “The collector is dead.” “Then there is no key.”",
+            "flag": "demanded-rice"
+          },
+          {
+            "id": "6B",
+            "label": "Find the merchant holding the rice and ask the price",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "The merchant was the warehouse owner behind the market. “Double.” “Why from today.” “Because no rice came in from yesterday.” He said. “The road in was blocked. Nobody knows by whom.”",
+            "flag": "asked-price"
           },
           {
             "id": "6C",
-            "label": "Read where the price will go and propose it to the guild first",
+            "label": "Gather people and make them open the storehouse",
             "tags": [
-              "계산",
-              "정직"
+              "과감"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 10,
-              "luck": -2,
-              "reputation": 5
+              "health": -6,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 7
             },
-            "outcome_text": "I named the turn before it came. People half believed me, half followed.",
+            "outcome_text": "Twenty vendors stood in front of the storehouse. I stood in front. “If there is no key, break it.” The clerk went white. “That is theft.” “If starving people are thieves, what is the office.”",
+            "flag": "rallied",
             "requires": {
-              "traits_any": [
-                "merchant-nose"
-              ]
+              "min_stats": {
+                "reputation": 48
+              }
             }
           }
         ]
@@ -366,179 +557,218 @@
       {
         "turn": 7,
         "is_issue_event": false,
-        "situation": "You fall asleep in the inn courtyard and hear someone going through your pack. The yard is dark and the dog does not bark.",
-        "visual_prompt": "Dark courtyard at night, silhouetted figure crouching beside a travel pack, faint lamp from a window, long shadows, tense low light, flat vector illustration",
+        "scene": "Noon · The collector's house",
+        "situation": "The collector's house was behind the office. The door was locked and the lock carried an office seal. The seal had already been broken.\n\nInside was turned over. Every drawer open, paper across the floor. Someone had been here first.\n\nOne ledger sheet lay on the floor. The collector's hand. Twenty-two names with small marks beside them. Paid, unpaid. Beside the unpaid names were land names.\n\nThe land of those who could not pay went to the office. Seventeen of the twenty-two had not paid.",
+        "visual_prompt": "ransacked tax collector house, papers on the floor, seal broken",
         "visual_category": "event",
         "visual_group": "crisis",
         "visual_tags": [
           "joseon",
-          "night",
-          "crisis"
+          "house",
+          "papers"
         ],
         "choices": [
           {
             "id": "7A",
-            "label": "Shout and wake the yard",
+            "label": "Take the sheet to the merchants",
             "tags": [
-              "책임"
+              "의리"
             ],
             "stat_change": {
-              "health": -8,
-              "wealth": -5,
-              "luck": 2,
-              "reputation": 6
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 5
             },
-            "outcome_text": "The thief went over the wall. With a bruised shoulder, the neighbours called my name."
+            "outcome_text": "I carried it into the market. Merchants crowded round. Some found their names, some did not. One tried to tear it. I caught his hand. “Tear it and the land simply goes.”",
+            "flag": "showed-list"
           },
           {
             "id": "7B",
-            "label": "Hold your breath and watch",
+            "label": "Look for traces of whoever came first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 6,
+              "reputation": 1
+            },
+            "outcome_text": "There was ash on the floor. Tobacco ash. The collector did not smoke. No office man had reason to smoke in this house. Beside the ash were footprints. Straw sandals.",
+            "flag": "saw-ash",
+            "requires": {
+              "traits_any": [
+                "sharp-eye",
+                "street-smart"
+              ]
+            }
+          },
+          {
+            "id": "7C",
+            "label": "Take nothing and close the door",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -1,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "I closed the door and left. The broken seal I left broken. The next morning the house burned. All of it. The ledger too."
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Bring back the erased name.",
+          "hint": "There is another name pressed into the ledger. Rub it with your fingertips.",
+          "data": {
+            "text": "막쇠",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The name came up. Maksoe. The last of the unpaid. And beside it a land name. That land was the market gate.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 2
+            },
+            "flag": "knows-name"
+          },
+          "lose": {
+            "text": "The paper wet through and tore. The name was gone again. I stood holding the torn piece.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Evening · The market",
+        "situation": "In the evening the market people avoided me. I did not need to ask why. A notice had gone round from the office. One peddler was named as a suspect in the collector's murder.\n\n“Peddlers are not to leave the market.”\n\nI sat at the end of the market. My rack had already been seized. All I had left was one ledger sheet.\n\nMaksoe came. He brought liquor. “Have a cup.”\n\n“They say I killed a man.”\n\n“Nobody says that.” He set the cup down. “Only that nobody saw where you were last night. I saw. But.”\n\nHe looked at me. Very slowly.",
+        "visual_prompt": "evening market corner, colleague offering a drink, empty rack",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "threat"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Take the cup and drink",
             "tags": [
               "안전"
             ],
             "stat_change": {
               "health": -2,
-              "wealth": -9,
-              "luck": 4,
-              "reputation": -6
+              "wealth": -1,
+              "luck": 2,
+              "reputation": -1
             },
-            "outcome_text": "One roll of the finest cotton disappeared. I told nobody the next day."
-          }
-        ]
-      },
-      {
-        "turn": 8,
-        "is_issue_event": true,
-        "situation": "A large inn has bought up half the market. Now nothing can be sold without passing through its hands.",
-        "visual_prompt": "Large wooden warehouse dominating a small market street, tiny merchants in its shadow, cold overcast light, wide low angle, flat vector illustration",
-        "visual_category": "event",
-        "visual_group": "crowd",
-        "visual_tags": [
-          "joseon",
-          "market",
-          "crowd"
-        ],
-        "choices": [
-          {
-            "id": "8A",
-            "label": "Join the guild and take a place",
-            "tags": [
-              "순응"
-            ],
-            "stat_change": {
-              "health": -2,
-              "wealth": 9,
-              "luck": 1,
-              "reputation": -5
-            },
-            "outcome_text": "I got a place. But the voice that set my prices grew quieter every day."
+            "outcome_text": "I drank. The liquor burned my throat. He smiled. “That is how a man lives.” He got up and went. There was powder at the bottom of the cup. I touched it and smelled it. Bitter."
           },
           {
             "id": "8B",
-            "label": "Move to a smaller market",
+            "label": "Tip the cup over",
             "tags": [
-              "자립"
+              "과감"
             ],
             "stat_change": {
-              "health": -6,
-              "wealth": -8,
+              "health": -5,
+              "wealth": 0,
               "luck": 5,
-              "reputation": 8
+              "reputation": 2
             },
-            "outcome_text": "Fewer people and a longer road. But the voice calling the price was still mine."
-          }
-        ],
-        "echoes": [
+            "outcome_text": "I tipped it. The liquor ran into the dirt. “You saw me last night? What did you see.” He stood up. “I saw you leave the inn.” “I was at the inn.” “Yes. I saw you leave it.”",
+            "flag": "refused-drink"
+          },
           {
-            "flag": "no-debt",
-            "label": "A ledger with no debt",
-            "line": "The guild man opens his book and finds no loan under your name. He cannot press you the way he presses the others.",
-            "choice": {
-              "id": "8C",
-              "label": "Refuse the guild with a clean ledger",
-              "tags": [
-                "정직"
-              ],
-              "stat_change": {
-                "health": -1,
-                "wealth": -4,
-                "luck": 4,
-                "reputation": 7
-              },
-              "outcome_text": "He closed his book. Without a debt to hold over me, he had nothing to sell but his own price."
-            }
+            "id": "8C",
+            "label": "Ask him to come to the office and testify",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "“If you saw me, come to the office and say so.” His face hardened. “Why would I.” “Because you saw.” He emptied his cup and stood. “I will think about it.” He did not look back.",
+            "flag": "asked-witness"
           }
         ]
       },
       {
         "turn": 9,
-        "is_issue_event": false,
-        "situation": "Snow has come. The dawn road is frozen and the pack is heavier than in summer. One day is left before the next market.",
-        "visual_prompt": "Snowy mountain path before sunrise, single figure with a heavy pack, blue shadows, faint warm light ahead, minimal composition, flat vector illustration",
+        "is_issue_event": true,
+        "scene": "Dawn · The market",
+        "situation": "The market opened again at dawn. Rice came in. The price did not fall. Instead one man had been given the whole rice trade.\n\n“From today we handle all the grain in this market.”\n\n“Who decided.”\n\n“We contracted with the office.”\n\nThe vendors stirred. One shouted. “Then what do we sell.”\n\n“Sell something else.”\n\nI knew that voice. The clerk from the storehouse. Beside him stood Maksoe. Maksoe said nothing. He only held a ledger. The same ledger I had.",
+        "visual_prompt": "market reopening, one grain merchant, scribe and colleague standing together",
         "visual_category": "event",
-        "visual_group": "crisis",
+        "visual_group": "crowd",
         "visual_tags": [
           "joseon",
-          "snow",
-          "crisis"
+          "market",
+          "monopoly"
         ],
         "choices": [
           {
             "id": "9A",
-            "label": "Push on and cross in one day",
+            "label": "Check the ledger in Maksoe's hand in front of everyone",
             "tags": [
               "과감"
             ],
             "stat_change": {
-              "health": -10,
-              "wealth": 8,
-              "luck": -4,
-              "reputation": 0
+              "health": -6,
+              "wealth": -1,
+              "luck": 6,
+              "reputation": 6
             },
-            "outcome_text": "We reached the market at dusk. My fingertips were too frozen to untie the cotton sack.",
-            "check": {
-              "base": 52,
-              "stat": "health"
-            },
-            "outcomes": {
-              "great": {
-                "text": "해가 지기 전에 장에 닿았다. 손끝이 얼었지만 등짐은 온전했다."
-              },
-              "fail": {
-                "text": "길을 잃고 밤을 넘겼다. 장은 끝나 있었고, 몸은 얼어붙었다."
-              }
-            }
+            "outcome_text": "“Where did that ledger come from.” Maksoe held it to his chest. “It is mine.” “It is the same ledger that came out of the collector's house. No creditor name, every debt three hundred.” The market went quiet.",
+            "flag": "exposed-ledger"
           },
           {
             "id": "9B",
-            "label": "Stay a day at the inn",
+            "label": "Ask the clerk the terms of the contract",
             "tags": [
-              "안전"
+              "계산"
             ],
             "stat_change": {
-              "health": 6,
-              "wealth": -7,
-              "luck": 0,
-              "reputation": 2
+              "health": -2,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 1
             },
-            "outcome_text": "One day lost. But I warmed my body and did not force the road."
+            "outcome_text": "“What are the terms.” The clerk showed me. “We buy all the market's grain and we set the price. In return we pay the unpaid taxes for you.” Unpaid taxes. Twenty-two men's debts.",
+            "flag": "asked-terms"
           },
           {
             "id": "9C",
-            "label": "Ask the well-known peddlers for the way",
+            "label": "Gather the vendors and open a new market",
             "tags": [
               "의리"
             ],
             "stat_change": {
-              "health": 0,
-              "wealth": 6,
-              "luck": 3,
-              "reputation": 3
+              "health": -5,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 7
             },
-            "outcome_text": "The peddlers marked the path and one of them carried a load for me.",
+            "outcome_text": "“Open a market outside. From today.” People looked at each other. Ten came out with me. We spread cloth by the river outside office ground. The first day we sold three sacks of salt.",
+            "flag": "new-market",
             "requires": {
               "min_stats": {
-                "reputation": 55
+                "reputation": 50
               }
             }
           }
@@ -547,50 +777,260 @@
       {
         "turn": 10,
         "is_issue_event": false,
-        "situation": "The last market. People recognize your pack. One name in the ledger is still unpaid.",
-        "visual_prompt": "End of a market day, empty stalls, low sun through dust, one merchant closing a ledger, long shadows, warm and muted, flat vector illustration",
-        "visual_category": "era",
+        "scene": "Night · The riverside warehouse",
+        "situation": "The riverside warehouse was empty. It was where peddlers used to leave loads. The door was locked, and the lock was new.\n\nWhen it opened there was a rack inside. My rack. The cloth knot was mine. Twice tied and once turned. Only I tie that knot.\n\nI untied it. My goods were all there. And at the bottom was one more envelope. One I had not put in.\n\nInside was paper. The collector's last record. “Today Maksoe came. He told me to hand over the land. I refused. He took the seal. Tomorrow I will tell the office.”",
+        "visual_prompt": "riverside warehouse at night, returned back rack, sealed note",
+        "visual_category": "event",
+        "visual_group": "windfall",
         "visual_tags": [
           "joseon",
-          "market",
-          "dusk"
+          "warehouse",
+          "note"
         ],
         "choices": [
           {
             "id": "10A",
-            "label": "Close the ledger and pay every debt",
+            "label": "Take the envelope back to the market",
             "tags": [
-              "의리",
-              "정직"
+              "의리"
             ],
             "stat_change": {
-              "health": -2,
-              "wealth": -10,
-              "luck": 2,
-              "reputation": 12
+              "health": -3,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 4
             },
-            "outcome_text": "No debt was left in the ledger. The pack was light and the name was heavy."
+            "outcome_text": "I went back. There was nobody at night. I stood in the middle of the market holding the envelope. By morning this paper would change everything. But before that, I did not know who would move first.",
+            "flag": "went-back"
           },
           {
             "id": "10B",
-            "label": "Keep seed money for the next season",
+            "label": "Take my rack and cross the river",
+            "tags": [
+              "자립"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I lifted the rack. Heavy. Across the river was another market. Three hours on foot. I started walking. There was a boat at the river. A man stood on it. Maksoe.",
+            "flag": "crossed"
+          },
+          {
+            "id": "10C",
+            "label": "Hide in the warehouse and wait",
             "tags": [
               "계산"
             ],
             "stat_change": {
               "health": -4,
-              "wealth": 11,
-              "luck": 0,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 1
+            },
+            "outcome_text": "I hid behind the goods. At three in the morning the door opened. A man came in and looked for the rack. When it was not there he swore quietly. I had heard that voice for ten years.",
+            "flag": "hid",
+            "requires": {
+              "traits_any": [
+                "street-smart",
+                "cold-reader"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the warehouse lock.",
+          "hint": "The key is inside the rack's knot. Untie the knot that is twice tied and once turned.",
+          "data": {
+            "cue": "My knot. Twice tied and once turned. Only I tie that knot."
+          },
+          "win": {
+            "text": "The lock opened. My rack inside. The knot was exactly my knot. Not imitated: this was my rack, brought here and set down.",
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "open-store",
+            "item": "jo-ledger"
+          },
+          "lose": {
+            "text": "The lock held. I looked through the gap. A rack was visible. My rack.",
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 0
+            }
+          }
+        }
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Before dawn · The river",
+        "situation": "I met Maksoe at the river before dawn. He stood on the boat. The rack on the boat was his, not mine.\n\n“Where are you going.”\n\n“Another market.”\n\n“Where were you the night the collector died.”\n\nHe came down off the boat. Water to his ankles. “So you suspect me.” “No. I do not suspect you. I know.” I held up the envelope. “The collector wrote this last. Your name is in it.”\n\nHe looked at me a long time. “Yes. I took the seal. I did not kill him. He looked at me and laughed. He said, if you die, the land is mine. I heard that and picked up the knife.”",
+        "visual_prompt": "riverside before dawn, boat, two peddlers facing each other in shallow water",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "joseon",
+          "river",
+          "confrontation"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Hand him to the office",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "“Come to the office.” He laughed. “And who gains from the office? The office.” “A man is still dead.” He stepped off the boat. “You have not changed in ten years.”",
+            "flag": "handed-over"
+          },
+          {
+            "id": "11B",
+            "label": "Give him the land documents and let him go",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "“Give me the land papers. And go.” He took out the sheets. Twenty-two. I took them and threw them in the water. The paper floated away. “Now nobody loses land.” He looked at me.",
+            "flag": "freed"
+          },
+          {
+            "id": "11C",
+            "label": "Say nothing and walk away with my rack",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -2,
+              "luck": 1,
               "reputation": -3
             },
-            "outcome_text": "I promised myself the next season. One unpaid name stayed in the corner of the ledger."
+            "outcome_text": "I lifted my rack and walked. Behind me he said, “Did my rack look light to you.” I did not turn. Walking, I cried for the first time. Ten years had not been light."
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Morning · The market",
+        "situation": "The market opened in the morning. I stood in the middle of it. In my hands were the envelope, the ledger, and the seal.\n\nPeople gathered. The clerk came. Maksoe did not.\n\nThe clerk spoke first. “Peddler. Without paying the tax you cannot stand in this market.”\n\n“I will pay the tax.” I said. “But first I will read this ledger.”\n\nI unfolded the paper. Twenty-two names. Twenty-two debts. Seventeen pieces of land. And the collector's last record.\n\nThe market went quiet as I read. For the first time, the quiet was good.",
+        "visual_prompt": "morning market, peddler in the center holding papers, crowd listening",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "joseon",
+          "market",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Read it all and cancel the merchants' debts",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 7,
+              "reputation": 9
+            },
+            "outcome_text": "I read to the end. The clerk took the envelope. “This is for the office to handle.” “No. We burn it here.” I put the ledger to the torch. The merchants held their breath. The smell of burning paper spread through the market.",
+            "flag": "burned-debt"
+          },
+          {
+            "id": "12B",
+            "label": "Hand the ledger to the office, pay the tax and trade",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": 1
+            },
+            "outcome_text": "I handed it over and paid. I traded that day. In the afternoon a notice came from the office. The debts cut in half, the land taken by the office. Half the people rejoiced. Half wept."
+          },
+          {
+            "id": "12C",
+            "label": "Tear the ledger into twenty-two pieces and give them out",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "I tore it into twenty-two and gave one to each man. “This is your debt. Whether to burn it or keep it is yours.” Nobody burned theirs. That day nobody in the market paid the toll. Office men came and did nothing.",
+            "flag": "shared-ledger",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
           }
         ],
         "echoes": [
           {
-            "flag": "shared-load",
-            "label": "The family of the man you carried",
-            "line": "At the market gate, the family of the peddler whose load you carried waits with a jar of rice and a place already cleared for your pack."
+            "flag": "knows-debt",
+            "label": "The same figure for all",
+            "line": "Twenty-two debts, all starting at three hundred nyang. One man made them all.",
+            "choice": {
+              "id": "12D",
+              "label": "Say the number in the market",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 1,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "“Twenty-two debts, all three hundred nyang. Not a coincidence. One man made them. He is dead, and someone tried to take them over.” The vendors looked at each other."
+            }
+          },
+          {
+            "flag": "met-in-granary",
+            "label": "Sand is heavier",
+            "line": "Someone said it. Sand is heavier than grain. People believe weight.",
+            "choice": {
+              "id": "12E",
+              "label": "Quote it in the market",
+              "tags": [
+                "계산"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "“My rack was heavy not from grain but from envelopes. An envelope is light. The debt inside it was heavy.” I lifted the ledger. “Do not carry this weight alone.”"
+            }
           }
         ]
       }
@@ -598,11 +1038,10 @@
     "secret_achievement": {
       "id": "ledger-name",
       "title": "The Name Left in the Ledger",
-      "hint": "Choose people before price, and carry the market through to the end.",
+      "hint": "Choose people over price, and turn every page to the end. Check the weight of the rack.",
       "condition": {
         "min_stats": {
-          "reputation": 70,
-          "luck": 55
+          "reputation": 54
         },
         "tags_all": [
           "의리"
@@ -610,39 +1049,13 @@
         "tags_min": 2
       }
     },
-    "endings": {
-      "legendary": {
-        "title": "A Name That Connects Markets",
-        "description": "People remember your name before your price. A man who began with one pack has become the measure of the market. Next season, and the season after.",
-        "condition": {
-          "min_stats": {
-            "reputation": 62,
-            "wealth": 42
-          }
-        }
-      },
-      "normal": {
-        "title": "One Pack, One Honest Life",
-        "description": "You neither made a fortune nor lost one. Ten days traded meals for credit. The numbers in the ledger are small, but there is no name you want erased.",
-        "condition": {
-          "min_stats": {
-            "reputation": 30
-          }
-        }
-      },
-      "bad": {
-        "title": "An Empty Pack",
-        "description": "The pack is light on the way home. All that remains is a damp ledger and a few names. Who will remember you at the next market?",
-        "condition": {}
-      }
-    },
     "hidden_ending": {
-      "title": "The Man Who Left People, Not Numbers",
-      "description": "People come back without asking for a discount, and a name passes checkpoints without a toll. The pack is light and the ledger owes nothing. Next season the market will remember you first.",
+      "title": "The Man Who Left People, Not a Ledger",
+      "description": "The debt ledger burned and the land papers floated downriver. The market opened again. One peddler made a new rule. Never carry another man's rack. But look at the weight together. Ten years on, the rule was still in the market.",
       "condition": {
         "min_stats": {
-          "reputation": 70,
-          "luck": 55
+          "reputation": 56,
+          "luck": 52
         },
         "items_all": [
           "jo-ledger"
@@ -651,6 +1064,32 @@
           "의리"
         ],
         "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Name That Holds the Market",
+        "description": "That winter the market made new rules. The toll was set by the market people, and debts stayed on paper instead of with the office. One peddler became the man who kept those rules.",
+        "condition": {
+          "min_stats": {
+            "reputation": 54,
+            "wealth": 24
+          }
+        }
+      },
+      "normal": {
+        "title": "One Rack, One Man's Life",
+        "description": "In spring I went to another market. My rack was light. The road without a colleague was long, but there was now one person to check the load with at the roadside. Myself.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "The Empty Rack",
+        "description": "The rack never came back. The market forgot that name. The next year there was only one family selling grain in that market.",
+        "condition": {}
       }
     }
   }
