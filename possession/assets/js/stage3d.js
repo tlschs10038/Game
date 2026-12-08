@@ -202,8 +202,8 @@ const SIL_H = 512;
  *  · 폭이 있는 도형은 반대편에까지 그려(좌·제자리·우) 경계에서 잘리지 않는다.
  *  · 뒤쪽(90°~180°)에도 볼 것이 남도록 큰 표적(큰 소나무·탑·문)을 방위를 고루 나눠 세운다.
  */
-function silCanvas(kind, color, tintSeed = 7, hero = 5) {
-  const W = SIL_W;
+function silCanvas(kind, color, tintSeed = 7, hero = 5, width = SIL_W) {
+  const W = width;
   const c = document.createElement('canvas');
   c.width = W; c.height = SIL_H;
   const g = c.getContext('2d');
@@ -479,8 +479,8 @@ function edgeFadeCanvas(topFade = 0.16, bottomFade = 0.08) {
  * 바닥 원반 색 — 발밑은 어둡고 먼 쪽은 안개빛으로 번진다.
  * 단색 판으로 보이거나 원판 끝이 선으로 드러나지 않게 하는 라디얼 그라데이션 + 큰 얼룩.
  */
-function floorCanvas() {
-  const s = 1024;
+function floorCanvas(size = 1024) {
+  const s = size;
   const c = document.createElement('canvas');
   c.width = s; c.height = s;
   const g = c.getContext('2d');
@@ -996,7 +996,7 @@ export class Diorama {
       const name = dbg ? String(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL)) : '';
       this.software = /swiftshader|software|llvmpipe|basic render|mesa offscreen/i.test(name);
     } catch { this.software = false; }
-    if (this.software) { this.qIndex = Q_STEPS.length - 1; this.maxFps = 8; }    if (this.renderer.outputColorSpace !== undefined && THREE.SRGBColorSpace) {
+    if (this.software) { this.qIndex = Q_STEPS.length - 1; this.maxFps = 6; }    if (this.renderer.outputColorSpace !== undefined && THREE.SRGBColorSpace) {
       this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     }
 
@@ -1088,13 +1088,15 @@ export class Diorama {
       depthWrite: false, side: THREE.BackSide, fog: false,
     });
     // 바닥에 깔리는 띠 — 지평선 아래(−24°~−6°)만 덮어 가운데 그림을 흐리지 않는다.
-    this.mist = new THREE.Mesh(new THREE.CylinderGeometry(320, 320, 130, this.software ? 32 : 64, 1, true), this.mistMat);
+    this.mist = new THREE.Mesh(new THREE.CylinderGeometry(320, 320, 130, this.software ? 24 : 64, 1, true), this.mistMat);
     this.mist.position.y = -98;
     this.mist.renderOrder = 1.5;
+    // 소프트웨어 렌더에서는 화면의 아래 3분의 1을 덮는 반투명 띠가 비싸다 — 접는다.
+    if (this.software) this.mist.visible = false;
     this.root.add(this.mist);
 
     // 바닥 — 발밑에서 원경까지 깔리는 받침. (조명 계산을 아끼려 기본 재질)
-    const floorTex = new THREE.CanvasTexture(floorCanvas());
+    const floorTex = new THREE.CanvasTexture(floorCanvas(this.software ? 512 : 1024));
     floorTex.colorSpace = THREE.SRGBColorSpace;
     this.floorMat = new THREE.MeshBasicMaterial({ map: floorTex, fog: true });
     this.floor = new THREE.Mesh(new THREE.CircleGeometry(LAYERS.floor.r, 64), this.floorMat);
@@ -1154,7 +1156,7 @@ export class Diorama {
       this.motes = null;
     }
     if (!this.glowTex) return;
-    const n = this.software ? 10 : 16;
+    const n = this.software ? 6 : 16;
     const rnd = seeded(9182 + (this.artKey?.length || 3));
     const grp = new THREE.Group();
     for (let i = 0; i < n; i++) {
@@ -1241,7 +1243,7 @@ export class Diorama {
     const style = PARTICLE_STYLE[kind] || PARTICLE_STYLE.dust;
     const soft = this.software ? 0.62 : 1;
     // 360° 를 도는 카메라 어느 쪽을 봐도 눈·먼지가 날린다 — 상자도 360° 공간 전체를 덮는다.
-    const count = Math.round(clamp(style.count * 1.35 * (this.mood?.particleMul || 1) * soft, 26, 460));
+    const count = Math.round(clamp(style.count * (this.software ? 1 : 1.35) * (this.mood?.particleMul || 1) * soft, 26, 460));
     const geo = new THREE.BufferGeometry();
     const pos = new Float32Array(count * 3);
    	const vel = new Float32Array(count * 3);
@@ -1530,9 +1532,9 @@ export class Diorama {
     const seed = this.artKey.length + (this.mood?.place?.key?.length || 3);
     if (!force && this._silKind === `${kind}${seed}`) return;
     this._silKind = `${kind}${seed}`;
-    const far = new THREE.CanvasTexture(silCanvas(kind, `#${(pal.tint || '#07080a').replace('#', '')}`, seed, 6));
+    const far = new THREE.CanvasTexture(silCanvas(kind, `#${(pal.tint || '#07080a').replace('#', '')}`, seed, 6, this.software ? 1024 : SIL_W));
     far.colorSpace = THREE.SRGBColorSpace;
-    const near = new THREE.CanvasTexture(silCanvas(kind, '#04050a', seed + 5, 4));
+    const near = new THREE.CanvasTexture(silCanvas(kind, '#04050a', seed + 5, 4, this.software ? 1024 : SIL_W));
     near.colorSpace = THREE.SRGBColorSpace;
     for (const t of [far, near]) {
       t.minFilter = THREE.LinearFilter;
@@ -1706,6 +1708,7 @@ export class Diorama {
       this.updateCamera(0);
       this.renderer.render(this.scene, this.camera);
     } catch (e) {
+      this.lastError = String(e && e.message ? e.message : e);
       this.fail();
     }
   }
@@ -1884,8 +1887,10 @@ export class Diorama {
     if (!Number.isFinite(fps) || fps <= 0) return;
     // 최저 품질에서는 조금 느린 것으로 3D 를 접지 않는다 — 정말 느릴 때만.
     const floor = this.qIndex >= Q_STEPS.length - 1 ? 20 : 34;
-    if (fps >= floor) { this.slowStreak = 0; return; }
+    if (fps >= floor) { this.slowStreak = 0; this._slowSince = 0; return; }
     this.slowStreak = (this.slowStreak || 0) + 1;
+    // 언제부터 느렸는지 — 회전·리사이즈·탭 전환처럼 잠깐 멈추는 순간은 3D 를 접을 이유가 아니다.
+    if (!this._slowSince) this._slowSince = performance.now();
     if (this.slowStreak < 2) return;
     this.degrade();
   }
@@ -1897,11 +1902,14 @@ export class Diorama {
     if (now - this._lastDegrade < 900) return;
     this._lastDegrade = now;
     if (this.qIndex >= Q_STEPS.length - 1) {
-      // 바닥 품질에서도 계속 느릴 때만 2D 로 돌아간다(잠깐 튄 fps 로는 접지 않는다).
-      if ((this.slowStreak || 0) >= 6) this.fail();
+      // 바닥 품질에서도 4초 넘게 계속 느리고, 3D 한 프레임 자체가 무거울 때만 2D 로 돌아간다.
+      //  (다른 작업으로 메인 스레드가 바쁜 경우는 3D 탓이 아니다 — frameMs 로 가른다)
+      const heavy = (this.frameMs || 0) > 50;
+      if ((this.slowStreak || 0) >= 10 && now - (this._slowSince || now) > 4000 && heavy) this.fail();
       return;
     }
     this.slowStreak = 0;
+    this._slowSince = 0;
     this.qIndex += 1;
     this.maxFps = Q_FPS[this.qIndex];
     try {
@@ -2090,6 +2098,10 @@ export class Diorama {
     this.ready = false;
     this.stop();
     clearTimeout(this._ctxTimer);
+    this._ctxLossCount = (this._ctxLossCount || 0) + 1;
+    // 소프트웨어 렌더는 3D 자체가 느려 되살려도 쓸 수 없다. 같은 기기에서 반복해서 잃는 경우도 GPU 가 불안한 것.
+    //  → 두 경우는 기다리지 않고 2D 무대로 내려간다(멈춘 3D 보다 낫다).
+    if (this.software || this._ctxLossCount >= 3) { this.fail(); return; }
     this._ctxTimer = setTimeout(() => { if (this.contextLost) this.fail(); }, 10000);
   }
 

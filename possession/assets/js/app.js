@@ -391,6 +391,16 @@ function renderStart() {
   };
   const startBtn = $('#btn-start');
   startBtn.onclick = startGame;
+  // 전체 이야기 고르기에서 골라 들어온 경우 — 다시 한 번 누르지 않아도 바로 살아 본다(주소에서 표시만 걷어 낸다).
+  const params = new URLSearchParams(location.search);
+  if (params.get('from') === 'eps' && !document.body.classList.contains('is-quiet')) {
+    params.delete('from');
+    const qs = params.toString();
+    try { history.replaceState(null, '', `${location.pathname}${qs ? `?${qs}` : ''}${location.hash}`); } catch { /* noop */ }
+    state.extras?.eps?.close?.();
+    clearTimeout(state._epsAuto);
+    state._epsAuto = setTimeout(() => { if (!document.body.classList.contains('is-playing')) startGame(); }, 260);
+  }
   const fastBtn = $('#btn-fast');
   if (fastBtn) fastBtn.onclick = toggleFast;
 }

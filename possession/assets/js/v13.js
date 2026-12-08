@@ -285,7 +285,6 @@ export function createExtras(api) {
     render(index, current, game) {
       const meta = $('#lobby-meta');
       if (meta) {
-        $;
         const gd = game?.game_data || {};
         const endings = 3 + (gd.hidden_ending ? 1 : 0);
         const scenes = gd.events?.length || 10;
@@ -293,14 +292,94 @@ export function createExtras(api) {
           + `<span><em>${scenes} ${pick('장면', 'scenes')} · ${endings} ${pick('엔딩', 'endings')}</em></span>`;
       }
       const strip = $('#lobby-strip');
-      if (!strip || !index?.games) return;
-      const others = index.games.filter((g) => g.date !== current).slice(0, 6);
-      strip.innerHTML = others.map((g) => `
-        <a class="lobby__ep" href="?date=${encodeURIComponent(g.date)}">
-          <i>${escapeHtml(g.date.replace(/-/g, '.'))}</i>
-          <b>${escapeHtml(g.era_title || '')}</b>
-        </a>`).join('');
-      strip.hidden = !others.length;
+      if (strip && index?.games) {
+        const others = index.games.filter((g) => g.date !== current).slice(0, 6);
+        strip.innerHTML = others.map((g) => `
+          <a class="lobby__ep" href="?date=${encodeURIComponent(g.date)}">
+            <i>${escapeHtml(g.date.replace(/-/g, '.'))}</i>
+            <b>${escapeHtml(g.era_title || '')}</b>
+          </a>`).join('');
+        strip.hidden = !others.length;
+      }
+      eps.render(index, current);
+    },
+  };
+
+  /* ------------------------- 전체 이야기 고르기 ------------------------- */
+  /** 끝까지 살아 본 날짜 — streak 저장소가 그대로 기록한다(그 하루를 끝내야 적힌다). */
+  function playedDates() {
+    try {
+      const raw = localStorage.getItem('da.streak.v1');
+      const days = raw ? JSON.parse(raw)?.days : null;
+      return new Set(Array.isArray(days) ? days : []);
+    } catch {
+      return new Set();
+    }
+  }
+
+  const eps = {
+    total: 0,
+    render(index, current) {
+      const games = index?.games || [];
+      const list = $('#eps-list');
+      const count = $('#ep-count');
+      this.total = games.length;
+      if (count) count.textContent = String(games.length);
+      const totalEl = $('#eps-total');
+      if (totalEl) totalEl.textContent = String(games.length);
+      const lead = $('#eps-lead');
+      if (lead) lead.textContent = t('eps.lead', { n: Math.max(0, games.length - 1) });
+      const open = $('#btn-all-eps');
+      if (open) {
+        open.setAttribute('aria-label', t('eps.openLabel', { n: games.length }));
+        const label = open.querySelector('.ep-open__label');
+        if (label) label.innerHTML = `${escapeHtml(pick('전체 이야기', 'All stories'))} <span id="ep-count">${games.length}</span>${escapeHtml(pick('편 고르기', ' to pick'))}`;
+        const sub = open.querySelector('.ep-open__sub');
+        if (sub) sub.textContent = t('eps.openSub');
+      }
+      const kicker = $('#eps-modal .eps__kicker');
+      if (kicker) kicker.textContent = t('eps.kicker');
+      const title = $('#eps-title');
+      if (title) title.innerHTML = `${escapeHtml(pick('전체 이야기', 'All stories'))} <b id="eps-total">${games.length}</b>${escapeHtml(pick('편', ' stories'))}`;
+      const note = $('#eps-modal .eps__note');
+      if (note) note.textContent = t('eps.note');
+      if (!list) return;
+      const played = playedDates();
+      // 지금 보고 있는 판(한국어 / en/)을 그대로 이어 가도록 — 상대경로는 <base> 때문에 언어를 잃는다.
+      const here = location.pathname.replace(/index\.html$/, '');
+      list.innerHTML = games.map((g, i) => {
+        const isToday = g.date === current;
+        const done = played.has(g.date);
+        const badge = isToday ? t('eps.badgeToday')
+          : done ? t('eps.badgeDone') : t('eps.badgeTodo');
+        const cls = isToday ? ' is-today' : '';
+        const bcls = isToday ? ' eps__badge--today' : done ? ' eps__badge--done' : '';
+        const kw = Array.isArray(g.keywords) && g.keywords.length ? ` · ${g.keywords[0]}` : '';
+        return `<a class="eps__row${cls}" href="${here}?date=${encodeURIComponent(g.date)}&from=eps" role="listitem" data-date="${escapeHtml(g.date)}">
+          <span class="eps__no">${String(i + 1).padStart(2, '0')}</span>
+          <span class="eps__body">
+            <b class="eps__era">${escapeHtml(g.era_title || g.page_title || g.date)}</b>
+            <i class="eps__meta">${escapeHtml(g.date.replace(/-/g, '.'))}${escapeHtml(kw)}</i>
+          </span>
+          <span class="eps__badge${bcls}">${escapeHtml(badge)}</span>
+        </a>`;
+      }).join('');
+    },
+    open() {
+      const host = $('#eps-modal');
+      if (!host) return;
+      host.hidden = false;
+      document.body.classList.add('is-eps');
+      sfx?.tap?.();
+      const first = host.querySelector('.eps__row');
+      setTimeout(() => (first || host.querySelector('.eps__close'))?.focus?.({ preventScroll: true }), 60);
+    },
+    close() {
+      const host = $('#eps-modal');
+      if (!host || host.hidden) return;
+      host.hidden = true;
+      document.body.classList.remove('is-eps');
+      $('#btn-all-eps')?.focus?.({ preventScroll: true });
     },
   };
 
@@ -384,6 +463,10 @@ export function createExtras(api) {
 
   /* ------------------------------ 배선 ------------------------------ */
   function wire() {
+    $('#btn-all-eps')?.addEventListener('click', () => eps.open());
+    $('#eps-modal')?.querySelectorAll('[data-close-eps]').forEach((el) => {
+      el.addEventListener('click', () => eps.close());
+    });
     $('#inv-close')?.addEventListener('click', () => inv.close());
     $('#inv')?.addEventListener('click', (e) => { if (e.target?.id === 'inv') inv.close(); });
     $('#btn-inv')?.addEventListener('click', () => { sfx?.tap?.(); inv.open('view'); });
@@ -392,7 +475,8 @@ export function createExtras(api) {
     $('#btn-evidence')?.addEventListener('click', () => { sfx?.tap?.(); evidence.open(); });
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
-      if (!$('#inv')?.hidden) { inv.close(); e.stopPropagation(); }
+      if (!$('#eps-modal')?.hidden) { eps.close(); e.stopPropagation(); }
+      else if (!$('#inv')?.hidden) { inv.close(); e.stopPropagation(); }
       else if (!$('#clue-card')?.hidden) { clues.close(); e.stopPropagation(); }
     });
     api.state.stage?.onClueTap?.((id) => clues.open(id));
@@ -403,5 +487,5 @@ export function createExtras(api) {
     countdown.start();
   }
 
-  return { scan, clues, inv, evidence, map, lobby, sets, countdown, share, wire, boot, fmtBonus };
+  return { scan, clues, inv, evidence, map, lobby, eps, sets, countdown, share, wire, boot, fmtBonus };
 }

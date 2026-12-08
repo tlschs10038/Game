@@ -149,6 +149,19 @@
           <svg class="cta__arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg>
         </button>
 
+        <button class="ep-open" id="btn-all-eps" type="button" aria-haspopup="dialog" aria-controls="eps-modal">
+          <span class="ep-open__ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M4 6.5h16M4 12h16M4 17.5h16"/><circle cx="2.2" cy="6.5" r="1"/><circle cx="2.2" cy="12" r="1"/><circle cx="2.2" cy="17.5" r="1"/></svg>
+          </span>
+          <span class="ep-open__body">
+            <b class="ep-open__label">All stories <span id="ep-count">12</span></b>
+            <i class="ep-open__sub">past eras · one tap</i>
+          </span>
+          <span class="ep-open__go" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 6l6 6-6 6"/></svg>
+          </span>
+        </button>
+
         <div class="title__foot">
           <div class="modes" role="group" aria-label="Mode">
             <button class="modes__btn is-on" id="btn-mode-normal" type="button" aria-pressed="true">Normal</button>
@@ -160,8 +173,7 @@
       </div>
     </div>
 
-    <!-- 이 시대 이야기 시트 -->
-    <div class="sheet" id="era-sheet" hidden>
+    <!-- 이 시대 이야기 시트 -->    <div class="sheet" id="era-sheet" hidden>
       <div class="sheet__scrim" data-close-sheet></div>
       <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="era-sheet-title">
         <div class="sheet__head">
@@ -199,6 +211,23 @@
           <a href="about.html">About the game</a>
           <a class="lang" href="../" hreflang="ko" lang="ko">한국어판</a>
         </nav>
+      </div>
+    </div>
+
+    <!-- 전체 이야기 고르기 — 지난 시대를 한눈에 보고 1탭으로 시작 -->
+    <div class="eps" id="eps-modal" hidden>
+      <div class="eps__scrim" data-close-eps></div>
+      <div class="eps__panel" role="dialog" aria-modal="true" aria-labelledby="eps-title">
+        <div class="eps__head">
+          <p class="eps__kicker">Choose a story</p>
+          <button class="eps__close" type="button" data-close-eps aria-label="Close">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <h2 class="eps__title" id="eps-title">All stories <b id="eps-total">12</b></h2>
+        <p class="eps__lead" id="eps-lead">Beyond today, 11 other eras are open whenever you want to live them.</p>
+        <div class="eps__list" id="eps-list" role="list"></div>
+        <p class="eps__note">Picking a date starts that story right away · progress stays in this browser</p>
       </div>
     </div>
   </section>

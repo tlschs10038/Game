@@ -2357,3 +2357,214 @@ body.is-playing #screen-mid #btn-mid-next {
   min-height: 56px;
   align-self: center;
 }
+
+/* ==========================================================================
+   v15 — 전체 이야기 고르기 (타이틀 아래 버튼 + 에피소드 선택 시트)
+   ========================================================================== */
+
+/* 시작 버튼 바로 아래 — 눈에 띄되 CTA 를 이기지 않게. */
+.ep-open {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  margin-top: 7px;
+  padding: 6px 11px 6px 9px;
+  border: 1px solid rgba(246, 240, 226, .17);
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .015));
+  color: var(--v9-ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .18s ease, background .18s ease, transform .12s ease;
+}
+.ep-open:hover,
+.ep-open:focus-visible {
+  border-color: rgba(217, 176, 106, .55);
+  background: linear-gradient(180deg, rgba(217, 176, 106, .14), rgba(255, 255, 255, .02));
+}
+.ep-open:active { transform: scale(.99); }
+.ep-open__ico {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  flex: 0 0 auto;
+  border-radius: 9px;
+  background: rgba(217, 176, 106, .13);
+  color: var(--v9-gold-2);
+}
+.ep-open__ico svg { width: 15px; height: 15px; }
+.ep-open__body { display: flex; align-items: baseline; gap: 7px; min-width: 0; flex: 1 1 auto; }
+.ep-open__label { font-size: 13.5px; font-weight: 650; letter-spacing: .01em; white-space: nowrap; }
+.ep-open__label span { color: var(--v9-gold-2); font-variant-numeric: tabular-nums; }
+.ep-open__sub {
+  font-style: normal;
+  font-size: 11.5px;
+  color: var(--v9-ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ep-open__go { flex: 0 0 auto; color: var(--v9-ink-2); display: grid; place-items: center; }
+.ep-open__go svg { width: 15px; height: 15px; }
+
+/* 시트 — 어수선해지지 않게 화면 아래에서 올라온다. */
+.eps {
+  position: fixed;
+  inset: 0;
+  z-index: 96;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.eps__scrim {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 5, 7, .68);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  animation: v9Fade .24s ease both;
+}
+.eps__panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 560px;
+  max-height: 88svh;
+  padding: 16px 0 calc(14px + env(safe-area-inset-bottom));
+  border-radius: 20px 20px 0 0;
+  border: 1px solid var(--v9-line);
+  border-bottom: 0;
+  background: linear-gradient(to bottom, #14151a, #0b0c0f 62%);
+  color: var(--v9-ink);
+  box-shadow: 0 -24px 60px rgba(0, 0, 0, .62);
+  animation: v9Sheet .34s var(--v9-ease) both;
+}
+.eps__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px;
+}
+.eps__kicker {
+  margin: 0;
+  font-size: 10.5px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--v9-gold);
+}
+.eps__close {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--v9-line);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, .04);
+  color: var(--v9-ink-2);
+  cursor: pointer;
+}
+.eps__close svg { width: 16px; height: 16px; }
+.eps__title {
+  margin: 4px 18px 2px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+.eps__title b { color: var(--v9-gold-2); font-variant-numeric: tabular-nums; }
+.eps__lead {
+  margin: 0 18px 10px;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--v9-ink-2);
+}
+.eps__list {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 2px 12px 6px;
+  display: grid;
+  gap: 6px;
+  scrollbar-width: thin;
+}
+.eps__row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 11px;
+  border: 1px solid rgba(246, 240, 226, .12);
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .012));
+  color: var(--v9-ink);
+  text-decoration: none;
+  transition: border-color .16s ease, background .16s ease, transform .12s ease;
+}
+.eps__row:hover,
+.eps__row:focus-visible {
+  border-color: rgba(217, 176, 106, .5);
+  background: linear-gradient(180deg, rgba(217, 176, 106, .12), rgba(255, 255, 255, .02));
+}
+.eps__row:active { transform: scale(.995); }
+.eps__row.is-today { border-color: rgba(217, 176, 106, .42); }
+.eps__no {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .06);
+  font-family: var(--mono, ui-monospace, monospace);
+  font-size: 11px;
+  color: var(--v9-ink-2);
+}
+.eps__row.is-today .eps__no { background: rgba(217, 176, 106, .18); color: var(--v9-gold-2); }
+.eps__body { display: grid; gap: 3px; min-width: 0; flex: 1 1 auto; }
+.eps__era {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.28;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.eps__meta { font-size: 11px; color: var(--v9-ink-2); font-variant-numeric: tabular-nums; }
+.eps__badge {
+  flex: 0 0 auto;
+  padding: 3px 7px;
+  border-radius: 999px;
+  border: 1px solid rgba(246, 240, 226, .18);
+  font-size: 10px;
+  letter-spacing: .02em;
+  color: var(--v9-ink-2);
+  white-space: nowrap;
+}
+.eps__badge--done { border-color: rgba(111, 208, 184, .5); color: #9fe0cd; }
+.eps__badge--today { border-color: rgba(217, 176, 106, .55); color: var(--v9-gold-2); }
+.eps__note {
+  margin: 8px 18px 0;
+  font-size: 11px;
+  color: rgba(244, 236, 220, .48);
+}
+
+@media (min-width: 768px) {
+  .eps { align-items: center; }
+  .eps__panel {
+    max-height: 82svh;
+    border-radius: 20px;
+    border-bottom: 1px solid var(--v9-line);
+    animation: v9SheetUp .3s var(--v9-ease) both;
+  }
+  .eps__list { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ep-open__sub { white-space: normal; }
+}
+@keyframes v9SheetUp {
+  from { opacity: 0; transform: translateY(10px) scale(.985); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eps__panel, .eps__scrim { animation: none; }
+}
