@@ -65,11 +65,11 @@ const MOOD = {
 
 /** 하루의 다섯 구간 — 판 위에 덧입히는 색. */
 const PHASE_TINT = {
-  dawn: { mul: 'rgba(52,40,72,0.34)', lift: 'rgba(120,96,138,0.10)', lightI: 0.62 },
-  morning: { mul: 'rgba(28,34,44,0.20)', lift: 'rgba(180,196,210,0.08)', lightI: 0.5 },
-  noon: { mul: 'rgba(16,20,26,0.10)', lift: 'rgba(230,236,240,0.07)', lightI: 0.38 },
-  dusk: { mul: 'rgba(62,34,26,0.32)', lift: 'rgba(214,142,86,0.12)', lightI: 0.66 },
-  night: { mul: 'rgba(8,14,32,0.46)', lift: 'rgba(70,104,150,0.08)', lightI: 0.74 },
+  dawn: { mul: 'rgba(52,40,72,0.24)', lift: 'rgba(120,96,138,0.10)', lightI: 0.62 },
+  morning: { mul: 'rgba(28,34,44,0.14)', lift: 'rgba(180,196,210,0.08)', lightI: 0.5 },
+  noon: { mul: 'rgba(16,20,26,0.06)', lift: 'rgba(230,236,240,0.07)', lightI: 0.38 },
+  dusk: { mul: 'rgba(62,34,26,0.22)', lift: 'rgba(214,142,86,0.12)', lightI: 0.66 },
+  night: { mul: 'rgba(8,14,32,0.36)', lift: 'rgba(70,104,150,0.08)', lightI: 0.74 },
 };
 
 /** 날씨 — 판 위 공기 한 겹. */

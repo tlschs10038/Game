@@ -481,3 +481,9 @@
   .ep-open { padding-top: 8px; padding-bottom: 8px; }
   .title__foot { margin-top: 0; }
 }
+
+/* 로비(타이틀)는 포스터가 주인공 — 아래쪽 안개를 걷고 색만 살짝 얹는다 */
+#screen-start .p25__atmo {
+  background-image: radial-gradient(120% 40% at 50% -8%, rgba(var(--haze-rgb, 34 26 18) / .34), transparent 72%);
+  background-color: rgba(8, 14, 32, .1);
+}
