@@ -137,6 +137,68 @@ export const CLUE_SETS = {
       { id: 'st-comm', at: [16, -6, -34], glyph: '📨', stat: { reputation: 1 }, kind: 'look' },
     ],
   },
+  '2026-12-10': {
+    1: [
+      { id: 'pt-knock', at: [-15, 5, -38], glyph: '🚪', stat: { luck: 2 }, flag: 'clue-knock', kind: 'core' },
+      { id: 'pt-seal', at: [15, -6, -34], glyph: '🔴', stat: { luck: 1 }, flag: 'clue-seal', kind: 'look' },
+    ],
+    2: [
+      { id: 'pt-sealpair', at: [-15, 5, -38], glyph: '🔴', stat: { luck: 2 }, flag: 'clue-sealpair', kind: 'core' },
+      { id: 'pt-stove', at: [15, -6, -34], glyph: '🪵', stat: { luck: 1 }, flag: 'clue-stove', kind: 'look' },
+    ],
+    3: [
+      { id: 'pt-lantern', at: [-15, 5, -38], glyph: '🔥', stat: { luck: 2 }, flag: 'clue-lantern', kind: 'core' },
+      { id: 'pt-straw', at: [15, -6, -34], glyph: '🌾', stat: { health: 1 }, flag: 'clue-straw', kind: 'look' },
+    ],
+    4: [
+      { id: 'pt-bundle', at: [-15, 5, -38], glyph: '🎒', stat: { luck: 2 }, flag: 'clue-bundle', kind: 'core' },
+      { id: 'pt-shoes', at: [15, -6, -34], glyph: '👟', stat: { luck: 1 }, flag: 'clue-shoes', kind: 'look' },
+    ],
+    5: [
+      { id: 'pt-pencil', at: [-15, 5, -38], glyph: '✍', stat: { luck: 2 }, flag: 'clue-pencil', kind: 'core' },
+      { id: 'pt-news', at: [15, -6, -34], glyph: '📰', stat: { reputation: 1 }, flag: 'clue-news', kind: 'look' },
+    ],
+    6: [
+      { id: 'pt-envelope', at: [-15, 5, -38], glyph: '✉', stat: { reputation: 2 }, flag: 'clue-envelope', kind: 'core' },
+      { id: 'pt-nails', at: [15, -6, -34], glyph: '🖐', stat: { luck: 1 }, flag: 'clue-nails', kind: 'look' },
+    ],
+    7: [
+      { id: 'pt-stamp', at: [-15, 5, -38], glyph: '🔴', stat: { reputation: 2 }, flag: 'clue-stamp', kind: 'core' },
+      { id: 'pt-circle', at: [15, -6, -34], glyph: '⭕', stat: { luck: 1 }, flag: 'clue-circle', kind: 'look' },
+    ],
+    8: [
+      { id: 'pt-lighter', at: [-15, 5, -38], glyph: '🔥', stat: { luck: 2 }, flag: 'clue-lighter', kind: 'core' },
+      { id: 'pt-freshlead', at: [15, -6, -34], glyph: '🔴', stat: { luck: 1 }, flag: 'clue-freshlead', kind: 'look' },
+    ],
+    9: [
+      { id: 'pt-ring', at: [-15, 5, -38], glyph: '🗝', stat: { luck: 2 }, flag: 'clue-ring', kind: 'core' },
+      { id: 'pt-locker', at: [15, -6, -34], glyph: '🔒', stat: { luck: 1 }, flag: 'clue-locker', kind: 'look' },
+    ],
+    10: [
+      { id: 'pt-photo', at: [-15, 5, -38], glyph: '📷', stat: { reputation: 2 }, flag: 'clue-photo', kind: 'core' },
+      { id: 'pt-letter', at: [15, -6, -34], glyph: '✉', stat: { luck: 2 }, flag: 'clue-letter', kind: 'core' },
+    ],
+    11: [
+      { id: 'pt-count', at: [-15, 5, -38], glyph: '📋', stat: { reputation: 2 }, flag: 'clue-count', kind: 'core' },
+      { id: 'pt-frost', at: [15, -6, -34], glyph: '❄', stat: { health: 1 }, flag: 'clue-frost', kind: 'look' },
+    ],
+    12: [
+      { id: 'pt-breaker', at: [-15, 5, -38], glyph: '🔌', stat: { luck: 2 }, flag: 'clue-breaker', kind: 'core' },
+      { id: 'pt-hand', at: [15, -6, -34], glyph: '🖐', stat: { health: 2 }, flag: 'clue-hand', kind: 'core' },
+    ],
+    13: [
+      { id: 'pt-wall', at: [-15, 5, -38], glyph: '✍', stat: { reputation: 2 }, flag: 'clue-wall', kind: 'core' },
+      { id: 'pt-ash', at: [15, -6, -34], glyph: '🔥', stat: { luck: 1 }, flag: 'clue-ash', kind: 'look' },
+    ],
+    14: [
+      { id: 'pt-debt', at: [-15, 5, -38], glyph: '📃', stat: { reputation: 2 }, flag: 'clue-debt', kind: 'core' },
+      { id: 'pt-voice', at: [15, -6, -34], glyph: '🔊', stat: { luck: 2 }, flag: 'clue-voice', kind: 'core' },
+    ],
+    15: [
+      { id: 'pt-crane', at: [-15, 5, -38], glyph: '🏗', stat: { luck: 1 }, flag: 'clue-crane', kind: 'look' },
+      { id: 'pt-tea', at: [15, -6, -34], glyph: '🍵', stat: { health: 2 }, flag: 'clue-tea', kind: 'core' },
+    ],
+  },
 };
 
 /** 손전등 탐색 — 어두운 장면에서만. spots 의 at 도 월드 좌표. */
@@ -147,6 +209,10 @@ export const SCAN_SETS = {
   '2026-12-08': {
     6: { spots: [{ id: 'sc-locker', at: [-15, -4, -36], glyph: '🔒' }, { id: 'sc-marks', at: [14, 8, -34], glyph: '✍' }, { id: 'sc-seat', at: [0, -9, -30], glyph: '🪑' }] },
     11: { spots: [{ id: 'sc-caps', at: [-14, 3, -34], glyph: '🧊' }, { id: 'sc-name', at: [15, -5, -38], glyph: '🏷' }, { id: 'sc-frost', at: [3, 11, -42], glyph: '❄' }] },
+  },
+  '2026-12-10': {
+    3: { spots: [{ id: 'sc-pt-door', at: [-14, 2, -34], glyph: '🚪' }, { id: 'sc-pt-blanket', at: [14, -6, -36], glyph: '🛏' }, { id: 'sc-pt-wall', at: [2, 10, -42], glyph: '✍' }] },
+    12: { spots: [{ id: 'sc-pt-breaker', at: [-15, 4, -34], glyph: '🔌' }, { id: 'sc-pt-frost', at: [15, -7, -38], glyph: '❄' }, { id: 'sc-pt-hook', at: [0, 12, -44], glyph: '🏗' }] },
   },
 };
 
@@ -165,6 +231,10 @@ export const EVIDENCE = {
   '2026-12-08': {
     9: { any: ['clue-manifest', 'clue-capsule', 'sf-chip'], stat: { reputation: 5 }, flag: 'confronted' },
     14: { any: ['clue-original', 'clue-plate', 'sf-chip'], stat: { reputation: 4, health: 2 } },
+  },
+  '2026-12-10': {
+    13: { any: ['clue-photo', 'clue-letter', 'clue-wall', 'mk-notebook'], stat: { reputation: 5, luck: 2 }, flag: 'showed-proof' },
+    14: { any: ['clue-wall', 'clue-letter', 'clue-debt'], stat: { reputation: 4, health: 2 } },
   },
 };
 

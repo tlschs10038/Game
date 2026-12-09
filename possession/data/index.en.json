@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-08T14:46:05.738Z",
-  "count": 13,
-  "latest": "2026-12-09",
+  "updated_at": "2026-12-09T23:05:52.184Z",
+  "count": 14,
+  "latest": "2026-12-10",
   "games": [
+    {
+      "date": "2026-12-10",
+      "game_id": "2026-12-10",
+      "era_title": "1978: Night Inspector at Pier 4, Busan",
+      "era_hook": "Something knocks from inside the container I stamped myself.",
+      "era_intro": "November 1978. Ships leave Pier 4 in Busan at night too. The year the papers announced exports had passed ten billion dollars, and the pier at night did not look that proud. In a frosted yard, men count boxes until dawn, weigh them, and press lead onto seals with a punch.\n\nI am the night inspector in that yard. Contract work. My job is to check that the box matches the paper and put my stamp on it. My mother is in ward 3 of the hospital, and night pay is double.\n\nThis afternoon I stamped one box of machine parts, twelve tons, bound for a ship that leaves for Osaka at six in the morning.\n\nAfter midnight, the box began to make a sound. Three knocks. A pause. Three more. A palm against steel.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "Busan 1978",
+        "night dock",
+        "container mystery",
+        "era possession",
+        "story game"
+      ],
+      "page_title": "1978: Night Inspector at Pier 4, Busan",
+      "meta_description": "Busan, 1978. You inspect cargo through the night on Pier 4. Something is knocking from inside a container you stamped yourself. Fifteen scenes.",
+      "trending_keywords_used": [
+        "수출 100억 달러",
+        "부두 야간 하역",
+        "오사카 밀항"
+      ],
+      "ending_titles": {
+        "legendary": "A Person With No Price",
+        "normal": "The Next Boat",
+        "bad": "The Seal"
+      },
+      "secret_title": "Two Days of Meals",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-10.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w2",
+      "week_label": "December 2026 · Week 2"
+    },
     {
       "date": "2026-12-09",
       "game_id": "2026-12-09",
@@ -35,7 +70,11 @@
       "secret_title": "Blank Signature",
       "source": "manual",
       "is_fallback": false,
-      "path": "data/games/2026-12-09.en.json"
+      "path": "data/games/2026-12-09.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w2",
+      "week_label": "December 2026 · Week 2"
     },
     {
       "date": "2026-12-08",
@@ -66,7 +105,11 @@
       "secret_title": "Witness of Seven Lines",
       "source": "manual",
       "is_fallback": false,
-      "path": "data/games/2026-12-08.en.json"
+      "path": "data/games/2026-12-08.en.json",
+      "category": "mystery",
+      "category_en": "Mystery & SF",
+      "week": "2026-12-w2",
+      "week_label": "December 2026 · Week 2"
     },
     {
       "date": "2026-12-07",
@@ -97,7 +140,11 @@
       "secret_title": "The Last House",
       "source": "archive-backfill",
       "is_fallback": false,
-      "path": "data/games/2026-12-07.en.json"
+      "path": "data/games/2026-12-07.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w1",
+      "week_label": "December 2026 · Week 1"
     },
     {
       "date": "2026-12-06",
@@ -128,7 +175,11 @@
       "secret_title": "The Name Left in the Ledger",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-12-06.en.json"
+      "path": "data/games/2026-12-06.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-12-w1",
+      "week_label": "December 2026 · Week 1"
     },
     {
       "date": "2026-12-05",
@@ -159,7 +210,11 @@
       "secret_title": "The Signature on the Oath",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-12-05.en.json"
+      "path": "data/games/2026-12-05.en.json",
+      "category": "mystery",
+      "category_en": "Mystery & SF",
+      "week": "2026-12-w1",
+      "week_label": "December 2026 · Week 1"
     },
     {
       "date": "2026-12-04",
@@ -190,7 +245,11 @@
       "secret_title": "The Record That Would Not Erase",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-12-04.en.json"
+      "path": "data/games/2026-12-04.en.json",
+      "category": "mystery",
+      "category_en": "Mystery & SF",
+      "week": "2026-12-w1",
+      "week_label": "December 2026 · Week 1"
     },
     {
       "date": "2026-12-03",
@@ -221,7 +280,11 @@
       "secret_title": "The Name on the First Payday",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-12-03.en.json"
+      "path": "data/games/2026-12-03.en.json",
+      "category": "everyday",
+      "category_en": "Work & Now",
+      "week": "2026-12-w1",
+      "week_label": "December 2026 · Week 1"
     },
     {
       "date": "2026-12-02",
@@ -252,7 +315,11 @@
       "secret_title": "The Last Post on the Board",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-12-02.en.json"
+      "path": "data/games/2026-12-02.en.json",
+      "category": "everyday",
+      "category_en": "Work & Now",
+      "week": "2026-12-w1",
+      "week_label": "December 2026 · Week 1"
     },
     {
       "date": "2026-12-01",
@@ -283,7 +350,11 @@
       "secret_title": "The Name Left on the Roster",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-12-01.en.json"
+      "path": "data/games/2026-12-01.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w1",
+      "week_label": "December 2026 · Week 1"
     },
     {
       "date": "2026-11-30",
@@ -314,7 +385,11 @@
       "secret_title": "The Letter Left on the Page",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-11-30.en.json"
+      "path": "data/games/2026-11-30.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-11-w5",
+      "week_label": "November 2026 · Week 5"
     },
     {
       "date": "2026-11-29",
@@ -345,7 +420,11 @@
       "secret_title": "The Name on the Handle",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-11-29.en.json"
+      "path": "data/games/2026-11-29.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-11-w5",
+      "week_label": "November 2026 · Week 5"
     },
     {
       "date": "2026-11-28",
@@ -376,7 +455,11 @@
       "secret_title": "The Last Line of the Ledger",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-11-28.en.json"
+      "path": "data/games/2026-11-28.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-11-w4",
+      "week_label": "November 2026 · Week 4"
     },
     {
       "date": "2026-11-27",
@@ -407,7 +490,11 @@
       "secret_title": "Two Pounds in the Wall",
       "source": "archive-rewrite",
       "is_fallback": false,
-      "path": "data/games/2026-11-27.en.json"
+      "path": "data/games/2026-11-27.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-11-w4",
+      "week_label": "November 2026 · Week 4"
     }
   ]
 }

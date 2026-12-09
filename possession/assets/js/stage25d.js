@@ -57,6 +57,7 @@ const MOOD = {
   'modern-post': { light: '#ffd79a', lx: 72, ly: 46, haze: '#1a2028', sil: 'town', deep: '#070a0e', grade: '#0f1418' },
   'modern-print': { light: '#ffcf8f', lx: 30, ly: 42, haze: '#181d22', sil: 'alley', deep: '#080a0c', grade: '#0f1216' },
   'modern-factory': { light: '#ffc07a', lx: 48, ly: 58, haze: '#151a20', sil: 'factory', deep: '#080a0c', grade: '#0e1216' },
+  'modern-port': { light: '#ffcf8a', lx: 62, ly: 30, haze: '#0f1a22', sil: 'factory', deep: '#05080b', grade: '#0b1218' },
   'contemp-pc': { light: '#7fd3ff', lx: 42, ly: 50, haze: '#0f1724', sil: 'office', deep: '#06080d', grade: '#0a101a' },
   'contemp-studio': { light: '#ffcf9a', lx: 66, ly: 54, haze: '#191a22', sil: 'city', deep: '#08090d', grade: '#0e1016' },
   sci: { light: '#5fe3ff', lx: 50, ly: 52, haze: '#0b1a26', sil: 'station', deep: '#05080d', grade: '#08131c' },

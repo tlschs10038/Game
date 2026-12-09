@@ -61,6 +61,14 @@ const SETS = {
       tags: ['마당', '하역', '트럭', '굴뚝', '밖', 'yard', 'dock', 'truck', 'chimney', 'outside', 'gate'],
     },
   },
+  'modern-port': {
+    a: {
+      tags: ['컨테이너', '상자', '창고', '사무', '검수', '실내', '안', '부두', '야드', 'container', 'warehouse', 'office', 'inside', 'yard'],
+    },
+    b: {
+      tags: ['배', '바다', '방파제', '크레인', '먼', '밖', '새벽', 'ship', 'sea', 'breakwater', 'crane', 'dawn', 'outside'],
+    },
+  },
   'contemp-pc': {
     a: {
       tags: ['pc', '컴퓨터', '모니터', '방', '실내', '동호회', '책상', 'computer', 'monitor', 'room', 'desk', 'screen'],

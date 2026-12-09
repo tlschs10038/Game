@@ -56,6 +56,7 @@ export const STAGE_BG = {
   'modern-post': 'images/stage/modern-post.webp',
   'modern-print': 'images/stage/modern-print.webp',
   'modern-factory': 'images/stage/modern-factory.webp',
+  'modern-port': 'images/stage/modern-port.webp',
   'contemp-pc': 'images/stage/contemp-pc.webp',
   'contemp-studio': 'images/stage/contemp-studio.webp',
   sci: 'images/stage/sci.webp',

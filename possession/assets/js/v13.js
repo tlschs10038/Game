@@ -5,6 +5,7 @@
  * 이 파일은 "무엇을 언제 보여 줄지"만 결정한다.
  */
 import { t, pick, itemName, itemDesc, kindLabel, traitName, traitDesc } from './i18n.js';
+import { posterFor } from './era-art.js';
 import {
   cluesFor, scanFor, evidenceFor, evidenceMatches, setBonus, setProgress, completedSets,
 } from './clues.js';
@@ -317,10 +318,27 @@ export function createExtras(api) {
     }
   }
 
+  /* 아카이브 분류 — index.json 의 category 키와 1:1. 이름만 언어별로 바꾼다. */
+  const EPS_CATS = [
+    { key: 'all', ko: '전체', en: 'All' },
+    { key: 'classic', ko: '고전·전통', en: 'Classics' },
+    { key: 'modern', ko: '근현대·격동기', en: 'Modern Turmoil' },
+    { key: 'everyday', ko: '오늘·직장', en: 'Work & Now' },
+    { key: 'mystery', ko: '미스터리·SF', en: 'Mystery & SF' },
+  ];
+  const catLabel = (key) => {
+    const c = EPS_CATS.find((x) => x.key === key);
+    return c ? pick(c.ko, c.en) : pick('이야기', 'Story');
+  };
+
   const eps = {
     total: 0,
+    filter: 'all',
     render(index, current) {
       const games = index?.games || [];
+      this.games = games;
+      this.current = current; // 이번 렌더의 '오늘' — apply() 가 카드 상태를 다시 그릴 때 쓴다.
+      if (!EPS_CATS.some((c) => c.key === this.filter)) this.filter = 'all';
       const list = $('#eps-list');
       const count = $('#ep-count');
       this.total = games.length;
@@ -354,26 +372,107 @@ export function createExtras(api) {
       const note = $('#eps-modal .eps__note');
       if (note) note.textContent = t('eps.note');
       if (!list) return;
+      list.setAttribute('aria-label', pick('에피소드 아카이브', 'Story archive'));
       const played = playedDates();
       // 지금 보고 있는 판(한국어 / en/)을 그대로 이어 가도록 — 상대경로는 <base> 때문에 언어를 잃는다.
       const here = location.pathname.replace(/index\.html$/, '');
-      list.innerHTML = games.map((g, i) => {
-        const isToday = g.date === current;
-        const done = played.has(g.date);
-        const badge = isToday ? t('eps.badgeToday')
-          : done ? t('eps.badgeDone') : t('eps.badgeTodo');
-        const cls = isToday ? ' is-today' : '';
-        const bcls = isToday ? ' eps__badge--today' : done ? ' eps__badge--done' : '';
-        const kw = Array.isArray(g.keywords) && g.keywords.length ? ` · ${g.keywords[0]}` : '';
-        return `<a class="eps__row${cls}" href="${here}?date=${encodeURIComponent(g.date)}&from=eps" role="listitem" data-date="${escapeHtml(g.date)}">
-          <span class="eps__no">${String(i + 1).padStart(2, '0')}</span>
-          <span class="eps__body">
-            <b class="eps__era">${escapeHtml(g.era_title || g.page_title || g.date)}</b>
-            <i class="eps__meta">${escapeHtml(g.date.replace(/-/g, '.'))}${escapeHtml(kw)}</i>
-          </span>
-          <span class="eps__badge${bcls}">${escapeHtml(badge)}</span>
-        </a>`;
+
+      // 달·주차 묶음 — 최신 주를 맨 위에 두고 펼친 채로 시작한다.
+      const groups = [];
+      const byKey = new Map();
+      for (const g of games) {
+        const key = g.week || g.date.slice(0, 7);
+        if (!byKey.has(key)) {
+          const row = { key, label: g.week_label || g.date.slice(0, 7), items: [] };
+          byKey.set(key, row);
+          groups.push(row);
+        }
+        byKey.get(key).items.push(g);
+      }
+      const newestKey = groups[0]?.key;
+
+      const chips = EPS_CATS.map((c) => {
+        const n = c.key === 'all' ? games.length : games.filter((g) => g.category === c.key).length;
+        return `<button class="eps__chip" type="button" role="tab" data-cat="${c.key}" aria-selected="${c.key === this.filter}">`
+          + `<span>${escapeHtml(pick(c.ko, c.en))}</span><b>${n}</b></button>`;
       }).join('');
+
+      const sections = groups.map((grp) => {
+        const cards = grp.items.map((g) => {
+          const isToday = g.date === current;
+          const done = played.has(g.date);
+          const state = isToday ? t('eps.badgeToday') : done ? t('eps.badgeDone') : t('eps.badgeTodo');
+          const scls = isToday ? ' is-today' : done ? ' is-done' : '';
+          const kw = Array.isArray(g.keywords) && g.keywords.length ? g.keywords[0] : '';
+          return `<a class="epscard${isToday ? ' is-today' : ''}" href="${here}?date=${encodeURIComponent(g.date)}&from=eps" data-date="${escapeHtml(g.date)}" data-cat="${escapeHtml(g.category || 'everyday')}">`
+            + '<span class="epscard__art">'
+            + `<img src="${escapeHtml(posterFor(g))}" alt="" width="320" height="180" loading="lazy" decoding="async">`
+            + `<span class="epscard__cat">${escapeHtml(catLabel(g.category))}</span>`
+            + `<span class="epscard__state${scls}">${escapeHtml(state)}</span>`
+            + '</span>'
+            + '<span class="epscard__body">'
+            + `<b class="epscard__title">${escapeHtml(g.era_title || g.page_title || g.date)}</b>`
+            + `<i class="epscard__meta">${escapeHtml(g.date.replace(/-/g, '.'))}${kw ? ' · ' + escapeHtml(kw) : ''}</i>`
+            + '</span></a>';
+        }).join('');
+        return `<details class="eps__group" data-group="${escapeHtml(grp.key)}"${grp.key === newestKey ? ' open' : ''}>`
+          + `<summary class="eps__grouphead">`
+          + `<span class="eps__grouptitle">${escapeHtml(grp.label)}</span>`
+          + `<span class="eps__groupn" data-total="${grp.items.length}">${grp.items.length}</span>`
+          + '<svg class="eps__chev" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>'
+          + '</summary>'
+          + `<div class="eps__grid">${cards}</div>`
+          + '</details>';
+      }).join('');
+
+      list.innerHTML = `<div class="eps__chips" role="tablist" aria-label="${escapeHtml(pick('이야기 분류', 'Story categories'))}">${chips}</div>`
+        + `<div class="eps__groups">${sections}</div>`
+        + `<p class="eps__empty" hidden>${escapeHtml(pick('이 분류에는 아직 이야기가 없습니다.', 'No stories in this shelf yet.'))}</p>`;
+
+      list.querySelectorAll('.eps__chip').forEach((el) => {
+        el.addEventListener('click', () => {
+          this.filter = el.dataset.cat;
+          this.apply(true);
+          sfx?.tap?.();
+        });
+      });
+      this.newestKey = newestKey;
+      this.apply(true);
+    },
+    /**
+     * 고른 분류만 남기고, 남은 카드가 없는 주차는 접어 숨긴다.
+     * resetOpen=true 이면 분류를 바꾼 것이므로 펼침 상태도 다시 정한다
+     *  — 전체: 최신 주만 펼침 / 분류: 걸린 주 전부 펼침.
+     */
+    apply(resetOpen = false) {
+      const list = $('#eps-list');
+      if (!list) return;
+      list.querySelectorAll('.eps__chip').forEach((el) => {
+        const on = el.dataset.cat === this.filter;
+        el.classList.toggle('is-on', on);
+        el.setAttribute('aria-selected', String(on));
+      });
+      let shown = 0;
+      list.querySelectorAll('.epscard').forEach((card) => {
+        const on = this.filter === 'all' || card.dataset.cat === this.filter;
+        card.hidden = !on;
+        if (on) shown++;
+      });
+      list.querySelectorAll('.eps__group').forEach((grp) => {
+        const cards = [...grp.querySelectorAll('.epscard')];
+        const visible = cards.filter((c) => !c.hidden).length;
+        const n = grp.querySelector('.eps__groupn');
+        if (n) n.textContent = String(visible);
+        const any = visible > 0;
+        grp.hidden = !any;
+        if (!resetOpen || !any) return;
+        // 분류를 고르면 걸린 주차는 펼쳐서 바로 보이게 한다. 전체는 최신 주만 펼침.
+        grp.open = this.filter === 'all' ? grp.dataset.group === this.newestKey : true;
+      });
+      const empty = list.querySelector('.eps__empty');
+      if (empty) empty.hidden = shown > 0;
+      const totalEl = $('#eps-total');
+      if (totalEl) totalEl.textContent = String(shown);
     },
     open() {
       const host = $('#eps-modal');
@@ -381,7 +480,7 @@ export function createExtras(api) {
       host.hidden = false;
       document.body.classList.add('is-eps');
       sfx?.tap?.();
-      const first = host.querySelector('.eps__row');
+      const first = host.querySelector('.epscard');
       setTimeout(() => (first || host.querySelector('.eps__close'))?.focus?.({ preventScroll: true }), 60);
     },
     close() {

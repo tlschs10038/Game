@@ -1,0 +1,1084 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-10",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10T07:28:29+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1978: Night Inspector at Pier 4, Busan",
+    "meta_description": "Busan, 1978. You inspect cargo through the night on Pier 4. Something is knocking from inside a container you stamped yourself. Fifteen scenes.",
+    "keywords": [
+      "Busan 1978",
+      "night dock",
+      "container mystery",
+      "era possession",
+      "story game"
+    ],
+    "og_title": "1978: Night Inspector at Pier 4, Busan",
+    "og_description": "Something knocks from inside the container I stamped myself. There is a person in there.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-10"
+  },
+  "sns_promo_post": {
+    "text": "Something knocks from inside the container I stamped myself. Busan, 1978. Fifteen scenes. #AnUnlivedToday #Busan",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Busan",
+      "#1978"
+    ]
+  },
+  "game_data": {
+    "era_title": "1978: Night Inspector at Pier 4, Busan",
+    "era_hook": "Something knocks from inside the container I stamped myself.",
+    "era_intro": "November 1978. Ships leave Pier 4 in Busan at night too. The year the papers announced exports had passed ten billion dollars, and the pier at night did not look that proud. In a frosted yard, men count boxes until dawn, weigh them, and press lead onto seals with a punch.\n\nI am the night inspector in that yard. Contract work. My job is to check that the box matches the paper and put my stamp on it. My mother is in ward 3 of the hospital, and night pay is double.\n\nThis afternoon I stamped one box of machine parts, twelve tons, bound for a ship that leaves for Osaka at six in the morning.\n\nAfter midnight, the box began to make a sound. Three knocks. A pause. Three more. A palm against steel.",
+    "era_visual_style": "late-1970s Busan harbor at night, wet asphalt and rusted steel containers, sodium floodlights and diesel haze, oilskins and clipboards, muted teal and amber, film grain, cinematic diorama",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "수출 100억 달러",
+      "부두 야간 하역",
+      "오사카 밀항"
+    ],
+    "starting_stats": {
+      "health": 36,
+      "wealth": 38,
+      "luck": 45,
+      "reputation": 44
+    },
+    "game_over_reason": "At six in the morning the ship sailed on schedule, and I stayed in the yard.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "11:40 p.m. · Pier 4 yard",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "port",
+          "container",
+          "rain",
+          "steel"
+        ],
+        "visual_prompt": "wet night dockyard, rows of rusted steel shipping containers under sparse floodlights, a young clerk in a padded jacket holding a clipboard, puddles reflecting light, crane silhouettes, muted teal and amber, film grain, cinematic",
+        "situation": "An hour since the rain stopped. Pier 4 is still wet, and every step throws water up my pant leg. I carry the tally board against my ribs and walk the rows. Thirty-two boxes are mine tonight. Twenty-nine of them got my stamp this afternoon.\n\nK-208. I inspected it at 4:20. The manifest says machine parts, twelve tons, loading at six in the morning on the Osaka ship. The inspector's box carries my stamp. The red ink is still bright, as if it hasn't dried.\n\nThen the box made a sound.\n\nThree knocks. A pause. Three more. A palm, not a fist. Not steel on steel, not cargo shifting, not a voice either. And still I knew what it was. It is the sound a person makes in a locked room in winter.\n\nAt the far end of the yard the foreman's lamp swings slowly. Ko Man-seok. Twenty-two years on this pier, and the man who got me this job.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Take the crowbar and go to 208",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "flag": "went-to-box",
+            "outcome_text": "I walked to the box with the crowbar in my hand. The lead on the seal ring was bright. Stamped this morning, I thought. I reached for it and heard the office door open behind me.\n\nI put the crowbar behind my back. The foreman switched off his lamp and came out. Twenty years of walking this same yard make a step you cannot hide from."
+          },
+          {
+            "id": "1B",
+            "label": "Run to the office and call the foreman",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "called-chief",
+            "outcome_text": "I ran. When I opened the door, Ko was hanging up the phone and turning around. Before I could get my breath back he spoke first.\n\n“It's 208, isn't it.”\n\nI nodded. Instead of answering, he took something out of the drawer and put it in his pocket. I didn't see what it was. Only that his hand shook."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "12:05 a.m. · Pier 4 office",
+        "visual_group": "deal",
+        "visual_tags": [
+          "office",
+          "night",
+          "desk",
+          "lamp",
+          "paper"
+        ],
+        "visual_prompt": "small dock office at midnight, one bare bulb, a coal stove unlit, an older foreman in a worn jacket with two new customs seals on the desk, young clerk standing, smoke, muted amber, film grain, cinematic",
+        "situation": "One bulb was on in the office. Ko sat in front of the stove. An unlit stove. A man who does not light the stove in winter is a man who will not turn around for whoever just opened the door.\n\n“Nobody touches 208 tonight.”\n\n“There was a sound inside.”\n\n“Rats.” He took out a cigarette and put it in his mouth without lighting it. “Cargo ships have rats. Always have.”\n\n“Rats don't knock three times with a palm.”\n\nHis eyes passed over me once. Then he took something from his pocket and set it on the desk. Two customs seals, the lead still gray and bright. New ones. The seals Inspector Cha gave us this morning were in the drawer.\n\n“What are you doing after dawn.”\n\n“Going home.”\n\n“Good.” He put the seals back in his pocket. “Go home. And what you saw tonight, it ends here tonight.”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Tell him I heard a human voice",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "told-chief",
+            "outcome_text": "After I said it, the office went very quiet. Only the refrigerator hummed. Ko stubbed out his cigarette, took out another, and lit this one.\n\n“Tonight you didn't see anything.”\n\n“It's a person.”\n\n“I know.” He sent the smoke at the ceiling. “It's a person.” He didn't ask me anything else."
+          },
+          {
+            "id": "2B",
+            "label": "Say nothing and step back out",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 3,
+              "luck": -1,
+              "reputation": 0
+            },
+            "flag": "kept-quiet",
+            "outcome_text": "I nodded and left. Before the door shut I looked back. Ko was still sitting there with both hands over his face. In twenty years I had never once seen the man sit like that.\n\nOutside, it had started to rain again. From 208 there was no sound at all now. That was worse."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "12:30 a.m. · Container 208",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "container",
+          "dark",
+          "lighter",
+          "wind",
+          "blanket"
+        ],
+        "visual_prompt": "inside a dark steel shipping container, a tiny lighter flame struggling in the wind, straw and newspaper on the floor, a slight figure wrapped in a blanket sitting in the corner, dust in the light, deep shadow, film grain, cinematic",
+        "situation": "Twenty minutes after Ko went back inside, I circled the far side of the yard and came up on 208. A crowbar, a lighter, and a bag of bread from the canteen.\n\nBreaking the seal ring took ten seconds. The lead was soft, like it hadn't cured. Someone had re-stamped it this morning. My fingertips went cold thinking about it.\n\nThe door swung heavy. Out came the smell of oil, of mildew, and under that the smell of a place someone had been locked in. A person sat on the floor with a blanket around them. Small. High school small.\n\nThe flashlight died hours ago. The lighter kept going out, the draft pushing up from the floor. Hold the door wide and the wind got worse. Shut it and I could see nothing at all.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Shield the lighter from the wind and get it lit.",
+          "hint": "Hold it down until the wick catches. Don't let go when the wind hits. (Keyboard: Space)",
+          "data": {
+            "seconds": 10,
+            "gusts": 3
+          },
+          "win": {
+            "text": "It caught. A small yellow light opened half the container. The first thing it showed me wasn't the blanket. It was her eyes.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "saw-face"
+          },
+          "lose": {
+            "text": "It went out. Third time. In the dark she spoke first. “I'm here. I won't run.”",
+            "stat_change": {
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Step inside and crouch in front of her",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "flag": "went-inside",
+            "outcome_text": "Two steps over the sill. Inside was warmer than out. Because of her, or because I wanted it to be.\n\nI crouched and put my hand on the blanket. “You cold?”\n\nShe shook her head. Her lips were split and the blood had dried. “You can't go to the foreman.”\n\nThat was the first thing she said. Not save me. Not thank you. For a while I couldn't say anything at all."
+          },
+          {
+            "id": "3B",
+            "label": "Leave the door half open and ask from outside",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": 0
+            },
+            "flag": "kept-door",
+            "outcome_text": "I opened the door just wide enough for a shoulder and stood out in the yard. The floodlight was behind me, so my face was in the dark.\n\n“What's your name.”\n\nA pause. “…Yeong-ja.”\n\n“Family name.”\n\nNothing. Inside the blanket something papery rustled. She had something in her hands and it was too dark to see what. I didn't open the door further. That was the first line I drew for myself that night."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "12:50 a.m. · Inside 208",
+        "visual_group": "rest",
+        "visual_tags": [
+          "container",
+          "quiet",
+          "girl",
+          "blanket",
+          "bread"
+        ],
+        "visual_prompt": "two people sitting on straw inside a shipping container, a wrapped bundle and a bag of bread between them, dim lantern glow, condensation on steel walls, intimate and tense, muted amber, film grain, cinematic",
+        "situation": "Her name was Go Yeong-ja. Nineteen. She had lived over on the Busanjin side. Her mother died three years ago, and her father works on the docks, she said. Her voice dropped a little on that part.\n\n“How long have you been in here.”\n\n“Since yesterday evening.”\n\n“Two nights in this box?”\n\n“One. Tonight's the last. At six the ship leaves and I'm fine.”\n\n“Where to.”\n\n“Osaka.” She pulled the bundle against her chest. “Jeong-mi's there. She went three years ago. She makes more in a month than a foreman here.”\n\n“And your father.”\n\nShe didn't answer. She pulled the blanket up to her chin. “I told him I died. Last year.”\n\nOutside, the crane cables turned. At six the ship leaves, and this box goes up on the hook and onto the deck. With a person inside it.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Ask her who her father is",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 1
+            },
+            "flag": "asked-father",
+            "outcome_text": "She looked at me. Even in the dark our eyes met.\n\n“Why.”\n\n“He works the docks, you said. Inspection crew or stevedore.”\n\n“…I don't know. I don't ask about my father's work.” She held the blanket tighter. “If I ask, we talk about the grocery bill. About tuition. Then we stop talking to each other.”\n\nOnly then did I realize I had never asked her why she left home."
+          },
+          {
+            "id": "4B",
+            "label": "Ask nothing and hand her the bread",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 2
+            },
+            "flag": "gave-bread",
+            "outcome_text": "I tore the bag open and held it out. She hesitated, then took it. Her hands shook so badly she dropped the first piece. She didn't pick it up. She just ate the second.\n\n“What about you.”\n\n“What.”\n\n“Why are you here. This hour.”\n\n“Night pay.” I said it and my mouth tasted bad. She said nothing. She finished the bread and folded the empty bag and set it on her knees. She folded it very straight."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "1:15 a.m. · Inside 208",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "container",
+          "wall",
+          "pencil",
+          "oil",
+          "newspaper"
+        ],
+        "visual_prompt": "close view of an oil-stained steel container wall with newspapers pasted on it, a faint pencil scrawl half hidden under grease, a hand rubbing it, dim light, gritty texture, muted amber, film grain, cinematic",
+        "situation": "She finished the bread and closed her eyes. Not sleeping, just getting her breath back. I looked around the container.\n\nThere were no machine parts. Straw on the floor, newspaper pasted to the wall, a blanket hung over that. A place a person builds to get through a night. Not in one day. Three days at least.\n\nThe newspaper was dated November 13. Under it someone had pressed something into the paper with a pencil, and grease had run down over it until nothing showed but a dark smear. Oil from the yard floor, climbing the wall.\n\nScrape it with a fingernail and it might come off. Scrape too hard and the paper would go with it. The grease on my fingertips wouldn't wipe away at all.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the grease away and read what's pressed into the wall.",
+          "hint": "Rub slowly with one finger. Scratch too hard and the paper tears with the letters. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "고영자 · 11.14 · 오사카 · 값은 배에서",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "The grease came off on my finger and the writing showed. Pencil at the front, ballpoint at the back. Not the same hand.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "read-wall"
+          },
+          "lose": {
+            "text": "The paper tore. All I could read was “Go Yeong-ja · 11.14”. The rest turned to powder under my fingertip.",
+            "stat_change": {
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Copy the writing into my notebook",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "copied-wall",
+            "outcome_text": "I took out the notebook and wrote it down in pencil. Paid on the boat. Four words.\n\nPaid. So there is someone who pays and someone who collects, and they are not the same person. She would think she had paid her own way. The broker said he collects on the boat. Which meant she might not be the only thing in this box.\n\nI put the notebook in my inside pocket and buttoned it. One button was missing and my fingers missed the hole twice."
+          },
+          {
+            "id": "5B",
+            "label": "Rub it out with the flat of my hand",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 0
+            },
+            "flag": "wiped-wall",
+            "outcome_text": "I wiped the rest of the writing with my palm. Grease came off onto my hand and the letters smeared wider. I hadn't erased it. I had made it unreadable.\n\nThat was fine. What I don't read I don't know, and what I don't know is not mine.\n\nI wiped my hand on my trousers. The grease didn't come off. That smell stayed on my hand until dawn."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": true,
+        "scene": "1:45 a.m. · Canteen at the yard",
+        "visual_group": "deal",
+        "visual_tags": [
+          "shop",
+          "night",
+          "noodles",
+          "envelope",
+          "stranger"
+        ],
+        "visual_prompt": "small dock canteen at night, steaming instant noodles on a table, a stranger in a clean black coat with a thick envelope, an elderly woman behind the counter, bare bulb light, muted amber and teal, film grain, cinematic",
+        "situation": "The canteen in the corner of the yard stays open until two. Mrs. Bong had water on for noodles, and a stranger was sitting at the table in front of the counter.\n\nPast forty, I guessed. Black coat, shoes too clean for this yard. He saw me and raised a hand as if he knew me.\n\n“You're the youngest on inspection.” Two bowls of noodles already ordered. “Ko talks about you. Says you're dependable.”\n\n“Who are you.”\n\n“Song. I run a boarding house in Choryang.” He pushed an envelope across the table. It was thick. “Your mother's hospital bill for this month. Still unpaid, isn't it. Ward 3, bed 402.”\n\nThe water came to a boil. I looked at his hands instead of the envelope. His nails were cut very short. Not a cargo handler's hands.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take the envelope",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 9,
+              "luck": -2,
+              "reputation": -3
+            },
+            "flag": "took-envelope",
+            "outcome_text": "I picked it up and put it in my inside pocket. The paper was thicker than I expected.\n\n“Good boy.” Song smiled. “Bear it once. At six the ship leaves and the whole thing is over.”\n\n“What's in the box.”\n\n“Machine parts.” He pulled his noodles over. “That's what it says, isn't it.”\n\nI know the number on the hospital bill by heart. Three hundred and twenty thousand won. The envelope felt about that thick. I stood up without eating. I wasn't hungry."
+          },
+          {
+            "id": "6B",
+            "label": "Push the envelope back",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "refused-envelope",
+            "outcome_text": "I slid the envelope back across the table. Song looked at it, then at me. He didn't get angry. That was worse.\n\n“Ko was like you at first.” He put the envelope in his pocket. “Twenty years ago. Now he takes it before I offer.”\n\n“I won't be here twenty years.”\n\n“No.” He started eating. “Then tonight's your last night shift.”\n\nI was outside the canteen before I noticed my hands shaking. Mrs. Bong said something after me. I didn't catch it."
+          },
+          {
+            "id": "6C",
+            "label": "Take it, and write the date on the envelope",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 7,
+              "luck": 1,
+              "reputation": -1
+            },
+            "flag": "marked-envelope",
+            "outcome_text": "I took the envelope and got out my pencil. On the back I wrote today's date, and under it, small, Song.\n\nHis eyes narrowed. “What are you doing.”\n\n“Keeping a record. I'm an inspector.”\n\nHe looked at me a long time and then laughed. “Clever. Clever ones don't last.” He paid for the noodles and left. The envelope was in my pocket. It was heavy."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "2:20 a.m. · Pier 4 office",
+        "visual_group": "deal",
+        "visual_tags": [
+          "paper",
+          "stamp",
+          "ink",
+          "desk",
+          "lamp"
+        ],
+        "visual_prompt": "forty customs inspection sheets stacked on a desk, a rubber stamp and ink pad, a rubber stamp landing in a box, hands and paper close up, bare bulb, muted amber, film grain, cinematic",
+        "situation": "Ko pushed the file across the desk to me. It was thick. Forty inspection sheets to get through before morning.\n\n“Inspector Cha comes at six. Have them in order by then.”\n\n“And 208.”\n\n“208 goes on top.” He looked out the window. “The first sheet he picks up is the top one.”\n\nI picked up the stamp. The inspector's stamp. Once the rubber takes ink it smells. Every sheet has a square box for the inspector's mark, and the stamp has to land inside it. Outside the box and the sheet has to be redone, and a redone sheet needs two inspector signatures. One of them mine.\n\nOf the forty, the last was 208. K-208, machine parts, twelve tons, Osaka. Beside the inspector's box someone had drawn a small pencil circle.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp the inspector's box on the K-208 sheet.",
+          "hint": "Center it in the box and press once so the ink doesn't smear. (Keyboard: arrows + Enter)",
+          "data": {
+            "x": 0.63,
+            "y": 0.52,
+            "pressLabel": "Press to stamp"
+          },
+          "win": {
+            "text": "The stamp landed clean inside the box. Inspector: Kim. Three characters of my name. I looked at the sheet twice before the ink dried.",
+            "stat_change": {
+              "luck": 2,
+              "reputation": 1
+            },
+            "flag": "stamped-clean"
+          },
+          "lose": {
+            "text": "The stamp landed outside the box. It has to be redone. Redone means two signatures. Mine, and the foreman's.",
+            "stat_change": {
+              "luck": -2
+            },
+            "flag": "stamped-crooked"
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Slip the 208 sheet into my pocket",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": -1
+            },
+            "flag": "kept-slip",
+            "outcome_text": "Filing the forty, I pulled 208 out and folded it. It went into my inside pocket and I buttoned it. There is a gap in the file now. Nobody counts. I'm the only one counting.\n\nKo spoke without looking up. “Forty sheets.”\n\n“Yes.”\n\n“Forty.” He said it again. I didn't answer. I closed the file."
+          },
+          {
+            "id": "7B",
+            "label": "File all forty, in order",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 3
+            },
+            "flag": "filed-all",
+            "outcome_text": "I filed every sheet, in order, none missing. When the last one went in I pressed the clasp shut. Ink on my hands.\n\n“Done. Forty.”\n\nKo took the file and turned the pages. He turned them slowly. When he finished he said:\n\n“Your father worked the docks.”\n\n“Yes.”\n\n“Which pier.”\n\n“Pier 3.”\n\nHe nodded. He didn't ask anything else."
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "3 a.m. · Office window",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "window",
+          "yard",
+          "silhouette",
+          "smoke",
+          "seal"
+        ],
+        "visual_prompt": "view from a lit office window down onto a frost covered container yard, a lone foreman with a cigarette resealing a container, thin smoke, cold blue night with amber window light, film grain, cinematic",
+        "situation": "The window looks down over the yard. I was sorting papers when my hand stopped.\n\nKo was standing at 208. No lamp. Only the tip of his cigarette moving in the dark. He broke the seal. He didn't open the door, only worked it wide enough for a hand. Put something in. Closed it, took a new seal from his pocket, and pressed it.\n\nThe lead gave with a small dull sound that carried all the way up to the office.\n\nThen he stood at the door for a long time. Finished the cigarette, ground it out with his boot, and turned. He didn't look at the window. I stopped breathing anyway. A man who has spent twenty years in this yard knows when someone is standing behind him.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Open the window and call him",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "faced-chief",
+            "outcome_text": "I opened the window. Cold air took the papers off the desk.\n\n“Foreman.”\n\nHe stopped. He didn't turn around. He stood there a while and then said, very low:\n\n“You saw what's in there.”\n\n“I did.”\n\n“Since when.”\n\n“Since it started knocking.”\n\nHe nodded. His back looked a little bent. “All right. From here it's your conscience, not mine.” He didn't come to the office. He walked off toward the far end of the yard. His steps were very slow."
+          },
+          {
+            "id": "8B",
+            "label": "Hold still and wait for him to pass",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": 0
+            },
+            "flag": "hid-from-chief",
+            "outcome_text": "I stepped back from the window and stood against the wall. Then I picked the papers up again. My hand shook and the stamp slipped twice.\n\nFive minutes later I looked out. The yard was empty. Only the seal on 208 was bright and new.\n\nSheet forty of forty, my name in the inspector's box. I still didn't know what my stamp had approved. Does a stamp pressed in ignorance count as innocence. I sat there thinking it, and I stayed sitting."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "3:40 a.m. · Changing room",
+        "visual_group": "deal",
+        "visual_tags": [
+          "locker",
+          "keys",
+          "flashlight",
+          "steel",
+          "dark"
+        ],
+        "visual_prompt": "narrow changing room with twelve dented steel lockers, one open door, a bundle of keys in a hand, a flickering fluorescent tube, cold steel and shadow, muted teal, film grain, cinematic",
+        "situation": "The changing room is built onto the side of the warehouse. Twelve steel lockers, and the seventh is Ko's. It has a padlock, and the keys hang on a ring in his desk drawer. Twelve keys on a ring. Nobody wrote down which key is which.\n\nI went into his office and took the ring. The drawer wasn't locked. It hasn't been locked in twenty years.\n\nOne of the fluorescent tubes in the changing room was dying and kept flickering. Trying the keys one at a time, I stopped more than once, afraid the locker door would carry out to the yard.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the foreman's locker. One of twelve keys.",
+          "hint": "Fit the key, then turn the handle. A wrong key won't turn. (Keyboard: arrows + Enter)",
+          "data": {
+            "cue": "Seventh locker. The ring has no numbers because he has them memorized."
+          },
+          "win": {
+            "text": "The fifth key. The door gave with a small click. Cigarette smell and old paper came out of it.",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "mk-envelope",
+            "flag": "opened-locker"
+          },
+          "lose": {
+            "text": "The key wouldn't turn. I spent twenty minutes on it. Sweat on my hands, the key slipping twice. The last key on the ring opened it.",
+            "stat_change": {
+              "luck": -1,
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Search the locker",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": -1
+            },
+            "flag": "searched-locker",
+            "outcome_text": "I reached in and felt around. Two packs of cigarettes, a razor, and a bundle of paper. An envelope was folded at the very back.\n\nAs I pulled it out, footsteps sounded behind the door. I froze. They went past toward the yard. Patrol.\n\nI carried the envelope under the fluorescent light. My hand shook and the corner of it tore."
+          },
+          {
+            "id": "9B",
+            "label": "Open it, look, and close it again",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": 0
+            },
+            "flag": "dropped-photo",
+            "outcome_text": "I opened the door and looked. Cigarette smell, a razor, folded paper. I didn't touch any of it and started to shut the door.\n\nA sheet of paper slipped through the gap as it closed. I put out a hand to stop it scattering, and then I was holding it. I knew I shouldn't. My hand had already moved."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "3:55 a.m. · Changing room",
+        "visual_group": "rest",
+        "visual_tags": [
+          "photo",
+          "letter",
+          "hand",
+          "fluorescent",
+          "steel"
+        ],
+        "visual_prompt": "an old black and white photograph held in a working hand under flickering fluorescent light, a father and a girl in school uniform in front of a station, a folded letter, steel lockers behind, muted amber, film grain, cinematic",
+        "situation": "The photograph was taken in front of Busan Station. Ko in a suit, and beside him a girl in a school uniform, laughing. On the back, in pencil: Yeong-ja, first year. The handwriting was very neat.\n\nThe letter had been folded and unfolded three times or so. “Dad. I'm going. I'm sorry. I made two days of meals and put them in the fridge. Save electricity. And smoke less.” Instead of a signature there was a thumbprint. Not ink. A thumbprint drawn in pencil. She must have rubbed pencil on her palm and pressed it to the paper.\n\nThere was a second sheet. Different hand. “We collect on the boat. Three hundred for the girl.”\n\nThe tube flickered and came back. The girl in the photograph was smiling. I had been sitting with her on a blanket half an hour ago.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Take the photo and letter to her",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "showed-photo",
+            "outcome_text": "I put the photo and the letter in my inside pocket and left the changing room. I shut the locker but didn't lock it. A locked locker says I was here.\n\nCrossing the yard, the frost broke under my boots. She was sitting between the containers behind the loading dock with the blanket around her. When I held out the photograph, something in her face gave way for the first time.\n\n“That's… that's my dad…”\n\nI didn't hear the rest. She had her hand over her mouth."
+          },
+          {
+            "id": "10B",
+            "label": "Take only the photograph",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": -1
+            },
+            "flag": "took-photo",
+            "outcome_text": "I took the photograph and put it in my inside pocket. The letter went back into the envelope, back where it was. The letter is ugly. The photograph isn't.\n\nI shut the locker and locked it. When I put the key ring back in his drawer, the handle was still warm. Like someone had just held it.\n\nOut in the yard I took the photograph out once more. Ko in a suit, smiling. Twenty years in this yard, and the man could still make a face like that."
+          },
+          {
+            "id": "10C",
+            "label": "Put everything back",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            },
+            "flag": "replaced-photo",
+            "outcome_text": "I put the photograph and the letter back in the envelope. I even remembered the order. Photo on top, letter under.\n\nI shut the locker, locked it, and put the key ring back in the drawer. Then I washed my hands. Twice, with soap.\n\nMy hands still smelled of cigarettes. The smell of everyone's hands in this yard. Now mine too."
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "4:10 a.m. · Pier 4 office",
+        "visual_group": "deal",
+        "visual_tags": [
+          "inspector",
+          "paper",
+          "frost",
+          "office",
+          "tension"
+        ],
+        "visual_prompt": "a customs inspector in a dark coat counting inspection sheets at a desk before dawn, two assistants by the door, frost on the yard outside, cold blue and amber, film grain, cinematic",
+        "situation": "Inspector Cha arrived with two men. A man who doesn't wear a coat in winter — he picked up the papers before he was through the door.\n\n“Forty sheets?”\n\n“Yes.”\n\nHe counted them one at a time. Forty flicks of a finger against paper, then nothing.\n\n“Start with 208. The six o'clock ship. Osaka.”\n\n“Now, sir?”\n\n“Now.” He stood. “I break the seal. You stand there and confirm.”\n\nI looked out the window. Frost had turned the yard white. From three o'clock on there had been no sound from 208. Last night it came every twenty minutes. Maybe the sound hadn't stopped. Maybe she had run out of strength to make it. One night in a winter box you can take with your teeth clenched. Two you cannot.",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "marked-envelope",
+            "label": "The envelope with the date on it",
+            "line": "Before Cha left the office, Song stood in the doorway and handed him something. The envelope I had written the date on.",
+            "choice": {
+              "id": "11E",
+              "label": "Point at that envelope and speak",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -5,
+                "luck": 4,
+                "reputation": 4
+              },
+              "outcome_text": "“Inspector.” I pointed at the door. “That man handed you an envelope just now.”\n\nCha turned. Song lowered his hand and smiled. A very natural smile. “A token for the inspection. Looking after the men who work nights is my job.”\n\nCha took the envelope. He didn't open it. He weighed it twice, as if guessing the load. Then it went into his inside pocket. “All right. I'll keep it.”\n\nHe didn't look at me. “You keep quiet.”"
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Suggest opening 208 last",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": -1
+            },
+            "flag": "delayed-check",
+            "outcome_text": "I pulled 207 out of the file. “Start with 207, sir. It's frozen cargo. Seal check takes a while.”\n\nInspector Cha looked at me with the same eyes he used on paper. The eyes that smell paper. “Why would frozen cargo take longer.”\n\n“Ice in the seal.”\n\nHe took 207. “Fine. 207 first.” While he broke that seal I stepped back toward the yard twice. My back was wet. In winter."
+          },
+          {
+            "id": "11B",
+            "label": "Go straight to 208",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": 3
+            },
+            "flag": "went-straight",
+            "outcome_text": "I said nothing and followed him out. Frost crunching. At 208 he put his flashlight on the seal.\n\n“This was stamped today.”\n\n“Yes.”\n\n“The lead is too new.” He looked at me. “Seals go on before loading. There's no reason to re-stamp in the morning.”\n\nI had an answer ready. Before it left my mouth, something moved inside the box. Very small. Once. Inspector Cha's hand stopped."
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "4:40 a.m. · The yard",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "breaker",
+          "darkness",
+          "yard",
+          "frost",
+          "running"
+        ],
+        "visual_prompt": "a rusted electrical breaker box on a warehouse wall at night, six switches, a hand reaching for them, the yard behind falling into darkness, frost on asphalt, cold blue and amber, film grain, cinematic",
+        "situation": "Inspector Cha held the flashlight on the seal a long time. Then he said:\n\n“Open it.”\n\nOne of his men took out the seal cutters. Right then a sound came from inside 208. Once. Then again. Cha raised his hand. Everyone stopped.\n\n“What was that.”\n\n“…Rats.”\n\nCha looked at me. Then at the box. The yard was far too quiet for rats. I stepped back twice and thought about where the yard lighting breaker was. The steel box on the warehouse wall. Six switches. Get the order wrong and only the warehouse goes dark.\n\nAnd in that dark, I have to get her out.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Drop the breakers in order and kill the yard lights.",
+          "hint": "Press them in the order the lights came on. Two mistakes and the flashlight comes back. (Keyboard: arrows + Enter)",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                1
+              ]
+            ]
+          },
+          "win": {
+            "text": "The last breaker dropped and the whole yard went out. Only the frosted ground showed. Somewhere in the dark Inspector Cha swore under his breath.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "blackout"
+          },
+          "lose": {
+            "text": "The breaker stuck halfway. The warehouse went dark. The yard didn't. Cha's flashlight stayed fixed on the door of 208.",
+            "stat_change": {
+              "luck": -2,
+              "reputation": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Pull her out in the dark and move her",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "flag": "moved-her",
+            "outcome_text": "I opened the door in the dark and reached in. Her hand found mine first. Cold as ice. I got her out and around behind the container, walking on the balls of my feet so the frost wouldn't crunch.\n\n“Mister.”\n\n“Don't talk.”\n\n“My dad…”\n\n“Don't talk.”\n\nI set her down between the containers behind the loading dock. Forty seconds until the lights came back. In those forty seconds I nearly dropped her twice. She had no weight. Even wrapped in a winter blanket, a person shouldn't be that light."
+          },
+          {
+            "id": "12B",
+            "label": "Tell her through the door not to get on the boat",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": -2,
+              "reputation": 0
+            },
+            "flag": "warned-her",
+            "outcome_text": "I stood in front of 208 in the dark. I didn't open it. I put my palm on the steel and spoke very low.\n\n“Don't get on this boat.”\n\nNothing.\n\n“Listen to me. Don't get on it.”\n\n“…Why.”\n\n“He said he collects on the boat. That means someone decides what you're worth up there. You're not a price.”\n\nInside, something small and breakable fell over. That was her answer. Then the lights came back on. I was still standing at the door, and Inspector Cha's flashlight was on my face."
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "5:10 a.m. · In front of 208",
+        "visual_group": "deal",
+        "visual_tags": [
+          "container",
+          "blanket",
+          "inspection",
+          "pencil",
+          "evidence"
+        ],
+        "visual_prompt": "an opened container with straw and blankets inside, a customs inspector holding a blanket, a rubbed patch on the wall with pencil writing, three men standing in frost, cold dawn light, film grain, cinematic",
+        "situation": "The lights came back. Inspector Cha was angry. An angry man doesn't hurry. He gets very thorough. That was worse.\n\n“Open it.”\n\nThe seal was cut. The door opened. The flashlight went in. Straw, newspaper, a blanket. On the blanket, the shape of someone who had been sitting there. Still warm.\n\nCha picked up the blanket. He looked at it a long time. Then he looked at the floor. A rubbed patch in the grease, and pencil writing still in it. “Go Yeong-ja · 11.14”. And below that, something newly written in another hand. “Inspector, I didn't do this.” I didn't know the handwriting.\n\n“What is this.”\n\nMrs. Bong had taken the blanket, they said. Burned it behind the canteen before dawn. Nobody told me that. But in that moment I knew. I was the only one in this yard who was new.",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "kept-slip",
+            "label": "The sheet I kept",
+            "line": "The 208 sheet is folded in my inside pocket. The file in Cha's hand holds thirty-nine sheets, not forty.",
+            "choice": {
+              "id": "13E",
+              "label": "Take out the 208 sheet and hand it over",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 3,
+                "reputation": 5
+              },
+              "outcome_text": "I unfolded the sheet from my inside pocket. K-208, inspector's box, my stamp.\n\n“I didn't put this one in the file. In case something happened, I kept it separate.”\n\nCha took it and looked at it a long time. Then he slipped it onto the top of his file. “I thought so,” he said. “Night crews all do it. Every one of you keeps something back.”\n\nHe looked up at me. “This time it helped.”"
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "There was a person in there. I saw her",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "admitted",
+            "outcome_text": "After I said it, Cha looked at me for a long time.\n\n“Since when.”\n\n“Since last night.”\n\n“Why tell me now.”\n\n“Because now is the last chance.”\n\nHe took out a notebook. He wrote something. I didn't see it. What I noticed was that he never called the foreman over. Ko was standing at the far side of the yard watching us, and Cha never once called him. Customs has its own arithmetic."
+          },
+          {
+            "id": "13B",
+            "label": "Rats tore the straw. That's all",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -2
+            },
+            "flag": "lied-to-inspector",
+            "outcome_text": "“Rats. They pull the straw apart and it looks like that.”\n\nCha put the blanket down. “All right.” He wrote something on the file. The pen pressed hard enough to dent the paper. “Rats.”\n\nHe put a closure tag on 208 and moved to the next container. I watched the door of 208 close. Then a seal went on it again, this time by Cha's hand. The lead gave. A small dull sound, the same one Ko made last night."
+          },
+          {
+            "id": "13C",
+            "label": "The foreman re-stamped the seal last night",
+            "tags": [
+              "과감"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 6
+            },
+            "flag": "named-chief",
+            "outcome_text": "I opened my notebook. There it was in my own hand. “Go Yeong-ja · 11.14 · Osaka · paid on the boat.” And under it, the time I had written down when the new seal was pressed last night. I had written it out of habit. The bad habit of an inspector.\n\n“At three this morning the foreman re-stamped this seal. I saw it from the office window.”\n\nCha took the notebook. Across the yard Ko dropped his cigarette. He had not dropped a cigarette in twenty years."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "5:40 a.m. · The breakwater",
+        "visual_group": "rest",
+        "visual_tags": [
+          "breakwater",
+          "dawn",
+          "cigarette",
+          "sea",
+          "father"
+        ],
+        "visual_prompt": "two men standing on a harbor breakwater before sunrise, one older foreman lighting a cigarette with shaking hands, gray sea and ship lights behind, cold blue dawn, film grain, cinematic",
+        "situation": "Cha and his men moved on to Pier 3. The six o'clock ship sails on schedule. If the cargo papers are in order, the ship sails. There is no time to open the container again.\n\nKo was standing at the end of Pier 4 on the breakwater, smoking. He didn't say anything when I stood beside him.\n\n“Who burned the blanket.”\n\n“Bong did.”\n\n“On your order.”\n\nHe spat out the cigarette. “On my order. Her grandson is small and if customs takes her the canteen goes and the boarding house goes. If it ends with me, then it ends with me.”\n\n“Do you know who was in there.”\n\nHe didn't answer. He took out another cigarette. The lighter wouldn't catch. His hand was shaking. The hand that had kept six o'clock on this pier for twenty years.",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "gave-bread",
+            "label": "The folded bread bag",
+            "line": "She finished the bread and folded the empty bag and set it on her knees. Very straight. I never told him that.",
+            "choice": {
+              "id": "14E",
+              "label": "Tell him she ate the bread",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 0,
+                "luck": 3,
+                "reputation": 2
+              },
+              "outcome_text": "“I brought her bread. She ate all of it. Then she folded the bag and put it on her knees.”\n\nKo took the cigarette out of his mouth.\n\n“She's always done that. Since she was small. Finish anything and she folds the wrapper. Can't stand to throw things out.”\n\nHe laughed, very briefly. Then the laugh cut off. “I taught her that. Save what you have.”\n\nOut on the water a ship's horn sounded. Ten minutes to six."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Give him the photograph",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "gave-photo",
+            "outcome_text": "I held out the photograph. He put the lighter away first, then took it in both hands. Busan Station, the suit, the school uniform.\n\nHe looked at it a long time. The cigarette burned down between his fingers. Ash blew off into the water.\n\n“Where did you get this.”\n\n“Your locker.”\n\n“…Right.” He put it in his inside pocket. Then he raised his head. His eyes were red but he wasn't crying. “You went to her?”\n\n“Yes.”\n\n“Is she alive?”\n\nHis voice broke on that. In twenty years I had never heard that voice."
+          },
+          {
+            "id": "14B",
+            "label": "Tell him about the letter",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "told-letter",
+            "outcome_text": "“There was a letter. ‘Dad. I'm going. I'm sorry. I made two days of meals and put them in the fridge.’”\n\nHis hand came down. The lighter hit the concrete. He didn't pick it up.\n\n“That girl…”\n\n“And there was a second sheet. Another hand. ‘We collect on the boat. Three hundred for the girl.’”\n\nHe looked at me then, and I had never seen that face on him. Not anger, not grief. The face of a man who has just understood exactly what he did.\n\n“Three hundred is my debt,” he said. “Two hundred and eighty, and the interest.”"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "6 a.m. · Pier 4",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crane",
+          "container",
+          "dawn",
+          "workers",
+          "ship"
+        ],
+        "visual_prompt": "dawn at a busy container yard, a crane lifting a steel container onto a ship, dock workers looking up, breath and diesel smoke in cold air, orange sunrise over gray water, film grain, cinematic",
+        "situation": "At six exactly the siren went. The signal that the ship is leaving. The crane took 208 up. The box swayed a little in the air, and every man in the yard looked up.\n\nShe was between the containers behind the loading dock. She had been there all night. The last time I saw her was 4:50. Sitting with the blanket around her, looking at my face, saying nothing.\n\nWhoever doesn't make the ship waits for the next one. The broker will put a price on the next one too. If nobody in this yard says what happened tonight, next month someone else goes into a box like that. Only it won't be the foreman's daughter.\n\nThere was a cup on the counter outside the canteen. Tea Mrs. Bong had made before dawn. It had gone cold. I picked it up and walked out into the middle of the yard.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Give the customs office the broker and the seal records",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -6,
+              "luck": 4,
+              "reputation": 9
+            },
+            "flag": "reported-broker",
+            "outcome_text": "Inspector Cha called me over on his way back from Pier 3. I opened my notebook. Dates, times, seal numbers, what Song said, and “paid on the boat.”\n\nWhen he finished reading he said, “You write this down and you never work this yard again.”\n\n“I know.”\n\n“Do you.” He closed my notebook. “People who say they know, don't.”\n\nI nodded anyway. A month later nobody in this yard called my name. The boarding house in Choryang had a new owner, and the seals on Pier 4 now took two inspectors to confirm and press. Mrs. Bong stopped charging me for noodles. When I tried to pay she got angry."
+          },
+          {
+            "id": "15B",
+            "label": "Let it be as if nothing happened",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": -4
+            },
+            "flag": "buried",
+            "outcome_text": "I set the cup back down on the counter. Then I took the file into the office. Forty sheets, the marked box, done.\n\nAn hour later Song came into the yard. He sat down in front of me and offered a cigarette. I took it. For the first time, I took it.\n\n“Smart.” He said. “You stay in this yard. The foreman leaves next month. That's one seat open.”\n\nI watched the smoke. It went up and split at the window frame. Where was she then. To keep from thinking it, I watched the smoke a long time."
+          },
+          {
+            "id": "15C",
+            "label": "Work with the foreman to get her out first",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "flag": "sided-chief",
+            "outcome_text": "I went to Ko. “She can't get on that ship. We have to make her another way out.”\n\n“With what.”\n\n“Jeong-mi is in Osaka, she said. If there's a way to send money through her, she doesn't need the boat.”\n\nHe looked at me for a while. Then he took out the photograph and looked at it. “Can I call that girl?”\n\n“There's no phone on the pier.”\n\n“Then I'll walk to Pier 3 and borrow one.”\n\nA man who had not left this yard in twenty years said that. He dropped his cigarette, ground it out, and actually started walking."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "two-days-of-meals",
+      "title": "Two Days of Meals",
+      "hint": "Read what's under the grease, and write down what you saw. Make two honest choices and raise your standing.",
+      "condition": {
+        "min_stats": {
+          "reputation": 70
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "hidden_ending": {
+      "title": "Two Days of Meals in the Fridge",
+      "description": "Customs seized Song's boarding house, and Ko lost the foreman's job. I lost my night notebook too. But that winter I saw a man at the Pier 3 ticket window calling his daughter. His hand shook so badly he dropped the coin three times. The seals on Pier 4 changed that year: two inspectors confirming together before either pressed. There is no name on the first page of that rule. Mrs. Bong puts an extra egg in the noodles whenever she tells the story.",
+      "condition": {
+        "min_stats": {
+          "reputation": 72,
+          "luck": 58
+        },
+        "items_all": [
+          "mk-notebook"
+        ],
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 2
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "A Person With No Price",
+        "description": "The ship left at six and only machine parts were on it. Three days later she called Osaka from the Pier 3 ticket window. She got through the winter on money Jeong-mi sent, and in spring she started selling clothes in the Busanjin market. Ko lost the foreman's job and went down to night loading. I worked that yard one more month and left. The seal rule did change, though. Two men confirm before either presses. My name is not on the first page of it. Mrs. Bong read it once and said, “No name, but the man stayed.”",
+        "condition": {
+          "min_stats": {
+            "reputation": 68,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "The Next Boat",
+        "description": "She didn't get on that ship. Whether the broker put her in a different box or she went home, I never found out. The yard lights came on at the same hour the next night and I pressed the same stamp in the same place. About once a month there was a morning when the hand pressing the seal shook. After that there was one more egg in Mrs. Bong's noodles. Nobody ordered it. It just happened.",
+        "condition": {
+          "min_stats": {
+            "reputation": 50
+          }
+        }
+      },
+      "bad": {
+        "title": "The Seal",
+        "description": "At six in the morning the box went onto the ship on schedule. I stamped the file and went home. My mother's bill was late again the next month, and night pay kept coming. The Osaka ship kept leaving twice a month after that. I started coming to work after it sailed. All winter I did that. Then one morning, pressing a new seal, the lead gave with that small dull sound and I stopped. It only takes that sound to bring the night back.",
+        "condition": {}
+      }
+    }
+  }
+}

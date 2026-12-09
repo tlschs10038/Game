@@ -9,7 +9,7 @@
 /** 무대 배경을 가진 시대 키 (images/stage/{key}.webp). */
 export const ART_KEYS = [
   'ancient', 'goryeo', 'joseon', 'modern-post', 'modern-print',
-  'modern-factory', 'contemp-pc', 'contemp-studio', 'sci', 'fantasy',
+  'modern-factory', 'modern-port', 'contemp-pc', 'contemp-studio', 'sci', 'fantasy',
 ];
 
 /**
@@ -18,6 +18,7 @@ export const ART_KEYS = [
  */
 export function artKeyFor(game) {
   const t = `${game?.era_title || ''} ${game?.era_visual_style || ''}`;
+  if (/부두|항구|하역|검수|컨테이너|밀항|선원/.test(t)) return 'modern-port';
   if (/우체국|편지|집배원/.test(t)) return 'modern-post';
   if (/인쇄|활판|활자/.test(t)) return 'modern-print';
   if (/공장|야간 반장|수출/.test(t)) return 'modern-factory';
