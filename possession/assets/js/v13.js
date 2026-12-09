@@ -406,7 +406,7 @@ export function createExtras(api) {
           const kw = Array.isArray(g.keywords) && g.keywords.length ? g.keywords[0] : '';
           return `<a class="epscard${isToday ? ' is-today' : ''}" href="${here}?date=${encodeURIComponent(g.date)}&from=eps" data-date="${escapeHtml(g.date)}" data-cat="${escapeHtml(g.category || 'everyday')}">`
             + '<span class="epscard__art">'
-            + `<img src="${escapeHtml(posterFor(g))}" alt="" width="320" height="180" loading="lazy" decoding="async">`
+            + `<img src="${escapeHtml(posterFor(g))}?d=${encodeURIComponent(g.date)}" alt="" width="320" height="180" loading="lazy" decoding="async">`
             + `<span class="epscard__cat">${escapeHtml(catLabel(g.category))}</span>`
             + `<span class="epscard__state${scls}">${escapeHtml(state)}</span>`
             + '</span>'
