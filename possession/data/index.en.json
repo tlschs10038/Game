@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-09T23:05:52.184Z",
-  "count": 14,
-  "latest": "2026-12-10",
+  "updated_at": "2026-12-10T19:16:54.280Z",
+  "count": 15,
+  "latest": "2026-12-11",
   "games": [
+    {
+      "date": "2026-12-11",
+      "game_id": "2026-12-11",
+      "era_title": "2003: Three Days Before the Video Shop Closes",
+      "era_hook": "An unlabeled blank tape from the corner of the return slot. A sticky note reads: 'Do not play this.'",
+      "era_intro": "December 2003, Cinema Paradiso at the end of a Sillim-dong alley. Ever since two DVD rooms opened on the next block, business dried up fast, and now the shop closes in three days.\n\nI'm a college student on leave, three months into the night shift here. Boss Oh promised to settle my 1.4 million won in back pay out of the lease deposit, then turned off his phone five days ago.\n\nTonight at 10:30, half-closing the steel shutter, I cleared the return box and found a flat blank VHS tape wedged in the corner. No label, just one yellowed sticky note.\n\n'Boss, please don't ever play this. Just burn it. 1999.12.31.'",
+      "visual_era": "contemporary",
+      "keywords": [
+        "Seoul 2003",
+        "video rental shop",
+        "unlabeled VHS",
+        "era possession",
+        "story game"
+      ],
+      "page_title": "2003: Three Days Before the Video Shop Closes",
+      "meta_description": "Sillim-dong, Seoul, December 2003. Work the closing night shift at a neighborhood video rental shop. An unlabeled blank tape turns up in the return slot. Fifteen scenes.",
+      "trending_keywords_used": [
+        "동네 비디오가게",
+        "밀린 알바비",
+        "라벨 없는 공테이프"
+      ],
+      "ending_titles": {
+        "legendary": "Last Patron of Cinema Paradiso",
+        "normal": "Books Balanced",
+        "bad": "Shutter Down"
+      },
+      "secret_title": "Rewind 1999",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-11.en.json",
+      "category": "everyday",
+      "category_en": "Work & Now",
+      "week": "2026-12-w2",
+      "week_label": "December 2026 · Week 2"
+    },
     {
       "date": "2026-12-10",
       "game_id": "2026-12-10",

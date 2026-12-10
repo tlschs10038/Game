@@ -1,0 +1,1078 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-11",
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T04:16:41+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "2003: Three Days Before the Video Shop Closes",
+    "meta_description": "Sillim-dong, Seoul, December 2003. Work the closing night shift at a neighborhood video rental shop. An unlabeled blank tape turns up in the return slot. Fifteen scenes.",
+    "keywords": [
+      "Seoul 2003",
+      "video rental shop",
+      "unlabeled VHS",
+      "era possession",
+      "story game"
+    ],
+    "og_title": "2003: Three Days Before the Video Shop Closes",
+    "og_description": "An unlabeled blank tape in the return slot. A sticky note on it reads: 'Do not play this.'",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-11"
+  },
+  "sns_promo_post": {
+    "text": "The boss vanished owing three months of pay, and a tape marked 'Do not play' showed up in the return box. Seoul, 2003. Fifteen scenes. #AnUnlivedToday #VideoShop",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#VideoShop",
+      "#2003"
+    ]
+  },
+  "game_data": {
+    "era_title": "2003: Three Days Before the Video Shop Closes",
+    "era_hook": "An unlabeled blank tape from the corner of the return slot. A sticky note reads: 'Do not play this.'",
+    "era_intro": "December 2003, Cinema Paradiso at the end of a Sillim-dong alley. Ever since two DVD rooms opened on the next block, business dried up fast, and now the shop closes in three days.\n\nI'm a college student on leave, three months into the night shift here. Boss Oh promised to settle my 1.4 million won in back pay out of the lease deposit, then turned off his phone five days ago.\n\nTonight at 10:30, half-closing the steel shutter, I cleared the return box and found a flat blank VHS tape wedged in the corner. No label, just one yellowed sticky note.\n\n'Boss, please don't ever play this. Just burn it. 1999.12.31.'",
+    "era_visual_style": "early-2000s Seoul alley video rental shop at night, fluorescent tubes and VHS spines, CRT glow, wet asphalt outside half-drawn metal shutter, muted cyan and warm tungsten, film grain, cinematic",
+    "visual_era": "contemporary",
+    "trending_keywords_used": [
+      "동네 비디오가게",
+      "밀린 알바비",
+      "라벨 없는 공테이프"
+    ],
+    "starting_stats": {
+      "health": 35,
+      "wealth": 38,
+      "luck": 44,
+      "reputation": 42
+    },
+    "game_over_reason": "Three days later the shutter came all the way down, burying both my back pay and the truth inside an empty shop.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Night 1 · 10:35 p.m. · Front counter",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shop",
+          "vhs",
+          "shutter",
+          "neon"
+        ],
+        "visual_prompt": "small Korean video rental shop counter at night, rows of VHS cases behind, young part-timer holding an unlabeled black VHS tape with a yellow sticky note, half-closed metal shutter with rain outside, tungsten and neon light, cinematic",
+        "situation": "Cold wind cuts under the half-drawn shutter. On the counter sit the ledger showing 38,000 won in late fees on Chungking Express and the black blank tape I just pulled from the return slot. Where the label used to be, the plastic is scratched raw like someone scraped it with a knife.\n\nThe handwriting on the sticky note is neat and rushed. 'Boss, please don't ever play this. Just burn it. 1999.12.31.'\n\nNew Year's Eve before the millennium. Boss Oh took over this shop in the spring of 2000, which means this belongs to the previous owner's time. Just then, two black shoe tips stop right under the gap of the shutter.\n\n“Hey kid, still open? It's Choi from the hardware store.”\n\nI know the voice, though he has never knocked on the shutter this late. He is holding two bottles of soju and a black plastic bag.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Hide the tape under the counter and raise the shutter",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "flag": "hid-tape-early",
+            "outcome_text": "I slid the tape into the register drawer and hauled the shutter up. The smell of damp rain walked in with Choi.\n\n“Still no word from Oh? Old man Jung the landlord came by at noon raising hell.” Choi glanced toward the counter and set down a bag of dried squid."
+          },
+          {
+            "id": "1B",
+            "label": "Show him the tape and ask about the previous owner",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 3
+            },
+            "flag": "asked-choi-tape",
+            "outcome_text": "The smile dropped off Choi's face the second I held out the tape. His knuckles went white around the soju bottles.\n\n“Where'd you get that? The return slot?” He looked back toward the shutter and dropped his voice. “That's from the night before the fire here in winter '99. Who the hell dropped that in now?”"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Night 1 · 11:20 p.m. · Old TV beside the counter",
+        "visual_group": "deal",
+        "visual_tags": [
+          "tv",
+          "vhs",
+          "night",
+          "counter",
+          "shadow"
+        ],
+        "visual_prompt": "cramped video rental shop back corner, glowing CRT TV and VCR player on a cluttered desk, young clerk sitting alone under warm bulb, rain streaks on glass door, early 2000s Seoul atmosphere",
+        "situation": "After Choi left, the shop went quiet again. The 14-inch CRT television and Daewoo VCR deck in the corner hummed softly on standby.\n\nWhat Choi let slip stuck in my head. A fire in the winter of '99. Rumor had it the old owner skipped town overnight and Boss Oh bought the lease cheap. And now Boss Oh is doing the exact same disappearing act—with 1.4 million won of my wages.\n\nI flipped open my phone. Fourteen missed calls to 'Boss Oh'. One new text message instead—from the landlord, Jung Deok-bae.\n\n[Clear the shelves by noon day after tomorrow or demolition comes out of the deposit. No pay for anyone.]\n\nMy head throbbed. If I feed this tape into the VCR, will I find leverage—or poke a hornet's nest and lose my tuition money?",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Push the tape into the VCR and hit play",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 0
+            },
+            "flag": "played-tape-first",
+            "outcome_text": "The deck swallowed the tape with a clatter. Snow static filled the screen. From the speaker came rain, scraping metal, and someone panting.\n\n“Oh, this thing is really recording, right?” A voice I knew. My stomach dropped. That was Boss Oh's voice—only four years younger."
+          },
+          {
+            "id": "2B",
+            "label": "Leave the tape alone and dig up the shop lease first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": 0,
+              "reputation": 1
+            },
+            "flag": "checked-lease-first",
+            "outcome_text": "Ghost stories don't pay tuition. I dug through the binder behind the counter and found the March 2000 lease copy.\n\nDeposit twenty million won, rent eight hundred thousand. At the bottom, a handwritten rider in ballpoint pen: 'Current tenant assumes all prior arrears and basement storage contents.' What exactly did Boss Oh inherit?"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Night 1 · 11:50 p.m. · Workbench by the return box",
+        "visual_group": "rest",
+        "visual_tags": [
+          "tape",
+          "desk",
+          "dust",
+          "note",
+          "light"
+        ],
+        "visual_prompt": "close-up of a dusty VHS plastic shell and stained paper insert on a wooden counter under a desk lamp, rag and alcohol bottle beside it, moody 2000s film grain",
+        "situation": "I pulled the tape back out and studied the plastic shell under the desk lamp. Mold and black grime had crusted inside the sleeve seam, and faint red permanent-marker strokes showed beneath it.\n\nI dabbed rubbing alcohol from the head-cleaning kit onto a cotton pad. Scrub too hard and the old ink wipes right off with the dirt. I have to lift the grime gently to read the name.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Wipe the grime off the sleeve seam to read the hidden note.",
+          "hint": "Rub gently across the surface without tearing the ink underneath. (Keyboard: Arrow keys + Enter)",
+          "data": {
+            "text": "Original: Oh Jin-su · Lim So-yeon · Safe #3",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "As the dirt lifted, red letters cleared: 'Original: Oh Jin-su · Lim So-yeon · Safe #3.' Oh Jin-su is Boss Oh's real name. Who is Lim So-yeon?",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            },
+            "item": "vhs-tape",
+            "flag": "read-tape-inside"
+          },
+          "lose": {
+            "text": "Too much alcohol smeared the ink. Only two words stayed legible: 'Oh Jin-su' and 'Safe'.",
+            "stat_change": {
+              "luck": -1
+            },
+            "item": "vhs-tape"
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Search 'Lim So-yeon' in the member database",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "flag": "searched-soyeon",
+            "outcome_text": "The old Windows 98 PC rattled as it pulled up the member list. Two hits for Lim So-yeon. One canceled at the end of '99. The other… still rents In the Mood for Love and Chungking Express.\n\nOh—the quiet woman in the low cap who comes in past midnight and always pays her late fees. Only a home landline was listed."
+          },
+          {
+            "id": "3B",
+            "label": "Search the back storage room for the safe first",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": -2
+            },
+            "flag": "checked-backroom",
+            "outcome_text": "I pushed past the curtain behind the adult section into the back room. Under a stack of moldy tape boxes sat a real steel cashbox coated in dust.\n\nA three-digit combination dial locked the front. When I shook it, paper rustled and something heavy and metallic clinked inside."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Day 2 · 1:10 a.m. · Alley outside the shop",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "alley",
+          "rain",
+          "woman",
+          "shutter",
+          "night"
+        ],
+        "visual_prompt": "quiet wet Seoul alley past midnight, young woman in a dark wool coat standing under a flickering shop sign holding a yellow plastic video bag, cold mist, 2000s film atmosphere",
+        "situation": "While I was brushing dust off my sleeves, knuckles rapped on the glass door. Three taps.\n\nUnder the streetlamp on the wet alley stood a woman in a black cap holding a yellow plastic video bag. Lim So-yeon. She had walked here past midnight to a shuttered shop.\n\nI cracked the door. Her eyes scanned the counter behind me first, sharper than usual.\n\n“Min-jae, did an unlabeled black tape… end up in the return box today?”\n\nHer voice had a thin tremor. She wasn't here about overdue Chungking Express.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Tell her the truth and ask why she wanted it burned",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "told-soyeon-truth",
+            "outcome_text": "Her shoulders dropped the moment I admitted it. Relief and dread crossed her face at once.\n\n“My younger brother shot that.” She sank onto a stool by the counter. “Four years ago, right before the fire here. Oh Jin-su used it to keep my family quiet. Then last night someone slipped it into my mailbox.”"
+          },
+          {
+            "id": "4B",
+            "label": "Play dumb and ask for the 38,000 won late fee first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -6
+            },
+            "flag": "denied-soyeon",
+            "outcome_text": "I kept a straight face and tapped the ledger. “Haven't seen anything like that. Your Chungking Express fee is 38,000 won—settling today?”\n\nSo-yeon stared at me for a long beat, then laid four ten-thousand bills on the counter. “Keep the change. If anyone comes asking for that tape, do not hand it over. You'll get hurt too.”"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Day 2 · 1:40 p.m. · Backroom steel safe",
+        "visual_group": "rest",
+        "visual_tags": [
+          "safe",
+          "dial",
+          "backroom",
+          "dust",
+          "money"
+        ],
+        "visual_prompt": "small dusty steel lockbox with a 3-digit combination dial on a cluttered wooden desk in a dim backroom, old receipts and yellowed sticky notes scattered around, tungsten bulb",
+        "situation": "I caught a few hours of sleep and came back in the afternoon. Boss Oh's phone is still dead, but Safe #3 from the backroom is sitting right in front of me.\n\nA sticky note on the side carried Oh's handwriting: 'Not opening day. Last day of the first year. Last 3 digits of month/day.'\n\nDecember 31, 1999—that narrows the dial down to three numbers. Crack it open and I either get my back pay or the truth from four years ago.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Line up the 3-digit dial on the backroom steel safe.",
+          "hint": "Note clue: last 3 digits of December 31 (2-3-1). (Keyboard: Arrow keys + Enter)",
+          "data": {
+            "answer": "231",
+            "clue": "Last three digits of December 31."
+          },
+          "win": {
+            "text": "At 2-3-1 the latch clicked clean. Inside sat a rubber-banded stack of 500,000 won in cash, an old brass key, and a copy of a 1999 fire department inspection report.",
+            "stat_change": {
+              "wealth": 8,
+              "luck": 4
+            },
+            "item": "vhs-key",
+            "flag": "opened-safe"
+          },
+          "lose": {
+            "text": "The dial jammed. I forced the hinge open with a screwdriver, scraping my knuckles raw. Inside were a key and damp paperwork.",
+            "stat_change": {
+              "health": -4,
+              "luck": -1
+            },
+            "item": "vhs-key"
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Pocket the 500,000 won toward your unpaid wages first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 6,
+              "luck": -4,
+              "reputation": -6
+            },
+            "flag": "took-safe-cash",
+            "outcome_text": "Out of 1.4 million owed, I have to secure at least 500,000 to survive. I scribbled 'Partial back pay received, Kang Min-jae' on the back of a receipt, dropped it in the box, and pocketed the bills.\n\nThe thick wad felt warm against my leg, yet a chill crept up my spine. Would the landlord call this theft?"
+          },
+          {
+            "id": "5B",
+            "label": "Leave the cash untouched and read the 1999 fire report",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "read-fire-report",
+            "outcome_text": "I left the bills alone and unfolded the yellowed report. '1999.12.31 23:40 Ignition. Suspected electrical short.' Underneath, a penciled note in the margin.\n\n'Kerosene cans found in basement boiler room; closed as electrical fault at landlord Jung ○○'s request.'\n\nMy breath caught. Old man Jung covered up an arson four years ago."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Day 2 · 4:10 p.m. · Shop front door",
+        "visual_group": "deal",
+        "visual_tags": [
+          "landlord",
+          "shop",
+          "argument",
+          "paper",
+          "afternoon"
+        ],
+        "visual_prompt": "middle-aged grumpy Korean landlord in a padded vest standing inside a video rental shop pointing at shelves, young clerk holding ledger at the counter, harsh afternoon sunlight through glass door",
+        "situation": "Before I could even fold the report, the glass door slammed open. Landlord Jung Deok-bae marched in wearing a quilted vest, followed by a contractor holding a tape measure.\n\n“Oh still hasn't shown his face? Day after tomorrow at noon we gut this place. You're the clerk, right? Clear every rack and tape out by tonight!”\n\nJung's eyes caught the corner of the 1999 fire report sticking out from my fingers.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Hold up the report and mention the basement fire four years ago",
+            "tags": [
+              "과감"
+            ],
+            "requires": {
+              "min_stats": {
+                "luck": 46
+              }
+            },
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "confronted-landlord",
+            "outcome_text": "“Mr. Jung, should we talk about the kerosene cans in the basement on December 31, '99 in front of your contractor too?”\n\nJung's jaw locked. Seeing the contractor stare, he shoved the man back outside and shut the door. His face went crimson.\n\n“You little punk… what did Oh Jin-su give you? Keep your mouth shut and I'll pay your 1.4 million out of the deposit right now. Hand me that paper.”"
+          },
+          {
+            "id": "6B",
+            "label": "Bow your head and buy time until closing day",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": 0
+            },
+            "flag": "stalled-landlord",
+            "outcome_text": "Picking a fight in front of his contractor only gets me kicked out today. I bowed slightly. “Sorry, sir. I'll finish clearing the stock tonight and call you.”\n\nJung clicked his tongue and walked out. “Damn shop, trouble to the very end.” My knees nearly gave out once the door shut."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "told-soyeon-truth",
+            "label": "So-yeon's handwritten note",
+            "line": "In my pocket I felt the tiny note So-yeon slipped under the counter last night: 'Old man Jung always panics if you mention the '99 kerosene cans.'",
+            "choice": {
+              "id": "6E",
+              "label": "Pull out So-yeon's note and hold it up to Jung",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 3,
+                "luck": 4,
+                "reputation": 5
+              },
+              "outcome_text": "The moment I read 'kerosene cans' out loud, Jung froze solid. His contractor caught the tension and stepped out, leaving Jung sputtering backward out the door."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Day 2 · 7:30 p.m. · Inventory sorting counter",
+        "visual_group": "deal",
+        "visual_tags": [
+          "vhs",
+          "ledger",
+          "counter",
+          "sorting",
+          "evening"
+        ],
+        "visual_prompt": "stacks of colorful VHS rental tapes and an open handwritten ledger on a shop counter, young clerk sorting tapes into cardboard boxes under fluorescent light, 2003 Seoul",
+        "situation": "To protect the deposit and my wages, I need clean records of the stock and late fees. The return bin is overflowing with final rentals, overdue tapes, and water-damaged junk.\n\nA used-video wholesaler is coming tomorrow morning to buy the good stock in bulk. If I sort these properly now, I can secure real cash before the doors shut.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the returned tapes into wholesale stock vs. damaged/discard.",
+          "hint": "Use left/right buttons to separate sellable tapes from damaged ones. (Keyboard: Arrow keys)",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "sell",
+                "label": "Wholesale",
+                "icon": "₩"
+              },
+              {
+                "id": "discard",
+                "label": "Discard",
+                "icon": "✕"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "Chungking Express",
+                "note": "Paid in full · Clean",
+                "bin": "sell"
+              },
+              {
+                "id": "c2",
+                "label": "Shiri",
+                "note": "Snapped ribbon · Cracked",
+                "bin": "discard"
+              },
+              {
+                "id": "c3",
+                "label": "Memories of Murder",
+                "note": "Recent hit · Wholesale",
+                "bin": "sell"
+              },
+              {
+                "id": "c4",
+                "label": "The Contact",
+                "note": "Water mold · Unplayable",
+                "bin": "discard"
+              },
+              {
+                "id": "c5",
+                "label": "Oldboy",
+                "note": "Near-new box · Complete",
+                "bin": "sell"
+              }
+            ]
+          },
+          "win": {
+            "text": "I finished sorting in an hour. Bundling 120 clean tapes and recent hits into the ledger gives me at least 700,000 won in wholesale value.",
+            "stat_change": {
+              "wealth": 7,
+              "reputation": 3
+            },
+            "item": "vhs-ledger",
+            "flag": "sorted-inventory"
+          },
+          "lose": {
+            "text": "Moldy tapes got mixed back into the clean crates twice. The wholesaler's estimate dropped by half.",
+            "stat_change": {
+              "wealth": 2,
+              "health": -3
+            },
+            "item": "vhs-ledger"
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Call the wholesaler directly to set a dawn cash pickup",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": 1,
+              "reputation": -4
+            },
+            "flag": "booked-wholesaler",
+            "outcome_text": "Selling stock without the boss's signature feels risky, but otherwise the landlord takes everything. The wholesaler heard my situation and agreed—cash in hand at six tomorrow morning."
+          },
+          {
+            "id": "7B",
+            "label": "Photocopy the ledger and leave a clean settlement sheet for Oh",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "kept-clean-record",
+            "outcome_text": "Even if this goes to court, nobody is pinning embezzlement on me. I stamped two copies of the ledger and sealed a full settlement breakdown for Boss Oh."
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "Day 2 · 10:45 p.m. · Alley payphone booth",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "payphone",
+          "night",
+          "street",
+          "rain",
+          "neon"
+        ],
+        "visual_prompt": "wet Seoul street at night, glowing green phone booth in light rain, young man inside holding receiver with coins on the ledge, blurry neon signs behind",
+        "situation": "Locking up for the night, my 011 flip phone rang. Restricted caller ID.\n\n“Min-jae. It's me, Oh.”\n\nBilliard balls clacked in the background. Boss Oh finally called.\n\n“Listen, I can't come by tonight, so… did a weird tape drop into the return slot? If you saw it, don't play it. I'll send someone in the morning—hand it to him, and I'll wire your 1.4 million plus 500,000 extra.”\n\nSo-yeon told me to burn it. The boss wants me to hand it over for half a million bonus. Somebody is lying—or both of them are.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Bring up the 1999 fire report and press him",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "pressured-boss",
+            "outcome_text": "“Boss, are we talking about So-yeon's brother, or Landlord Jung's kerosene cans?”\n\nThe pool hall noise faded behind a closing door. Oh drew a sharp breath. “You watched up to there? Hang up. I'm coming in at dawn myself. Don't open that door for anyone.”"
+          },
+          {
+            "id": "8B",
+            "label": "Play along and lock in the 500,000 won bonus promise",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -5
+            },
+            "flag": "accepted-boss-bribe",
+            "outcome_text": "“Yeah, something strange did turn up in the slot. Wire the 1.9 million tomorrow morning and it's yours.”\n\nOh cleared his throat in relief. “Good kid. Just don't watch it.” Yet the moment the call ended, a sour weight settled in my chest."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Day 3 · 2:15 a.m. · Basement storage stairs",
+        "visual_group": "rest",
+        "visual_tags": [
+          "basement",
+          "stairs",
+          "flashlight",
+          "door",
+          "dark"
+        ],
+        "visual_prompt": "narrow concrete stairs leading down to a damp basement storage room, beam of flashlight revealing soot marks on old brick wall and locked iron door, eerie suspense",
+        "situation": "I couldn't sleep and came back to the shop at two in the morning. That brass key from the safe kept nagging at me. There's a narrow iron door leading to the basement that Boss Oh always claimed was sealed due to flooding.\n\nSweeping my flashlight down the concrete steps, black soot stains from the '99 fire still scarred the doorframe. As I fitted the key into the padlock, the front steel shutter rattled violently upstairs.\n\nSomeone is trying to pry their way in.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Kill the light and check who is at the front shutter",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "flag": "checked-shutter-intruder",
+            "outcome_text": "I clicked off the flashlight and crept upstairs. Through the glass door stood Choi from the hardware store, crowbar in hand.\n\nOur eyes met and he froze, then tapped the glass. “Min-jae, old man Jung told me to grab that tape before Oh gets back… I'm sorry. My store deposit is tied up with him too.”"
+          },
+          {
+            "id": "9B",
+            "label": "Unlock the basement door first and hold out inside",
+            "tags": [
+              "과감"
+            ],
+            "requires": {
+              "min_stats": {
+                "luck": 48
+              }
+            },
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "entered-basement-early",
+            "outcome_text": "The key turned cleanly. Inside the soot-stained room, my shoe hit a charred camcorder bag.\n\nInside lay a ruined 8mm camcorder and a pocket notebook dated December 31, 1999. One line on the first page: 'Lim Do-hyun — deceased in '99 building fire. Lim So-yeon's younger brother.'"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Day 3 · 3:30 a.m. · CRT screen at the counter",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "tv",
+          "static",
+          "vhs",
+          "night",
+          "truth"
+        ],
+        "visual_prompt": "darkened video shop counter at 3 AM, bright blue-white static on a 14-inch CRT television, hands adjusting tracking knob on a dusty VCR deck, tense close-up",
+        "situation": "The only way this night ends is watching the tape to the end. I locked the shutter from the inside and sat before the 14-inch CRT.\n\nHeat from the '99 fire warped the magnetic ribbon, making the image roll wildly up and down. I have to lock the VCR's tracking knob right on beat to catch what actually happened in that basement.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Lock the tracking knob the moment the static clears.",
+          "hint": "Press when the needle crosses the green center zone. (Keyboard: Space)",
+          "data": {
+            "speed": 1.35,
+            "sweet": [
+              0.42,
+              0.58
+            ]
+          },
+          "win": {
+            "text": "The rolling picture snapped still! Shaky camcorder footage showed Landlord Jung carrying kerosene cans down the stairs—and Boss Oh grabbing the young man filming him from behind.",
+            "stat_change": {
+              "luck": 6,
+              "reputation": 4
+            },
+            "flag": "restored-footage"
+          },
+          "lose": {
+            "text": "The picture smeared into gray streaks, but the audio came through crystal clear: Jung shouting that the insurance payout would fix everything.",
+            "stat_change": {
+              "luck": -2,
+              "health": -2
+            },
+            "flag": "audio-only-footage"
+          }
+        },
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Dub a backup copy onto a second blank tape",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "copied-evidence",
+            "outcome_text": "I wired two decks together in the corner and dubbed a thirty-minute backup. Holding only the original means one grab ends everything.\n\nI scribbled 'COPY — BACKUP' on the shell and tucked it deep inside my jacket."
+          },
+          {
+            "id": "10B",
+            "label": "Call Lim So-yeon right now and tell her what you saw",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 4
+            },
+            "flag": "called-soyeon-night",
+            "outcome_text": "I dialed the home number from the member database. She picked up before the second ring—wide awake all night.\n\n“Min-jae… did you watch it?” When I said “I saw everything,” a quiet sob broke over the line."
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Day 3 · 8:20 a.m. · Under the morning shutter",
+        "visual_group": "deal",
+        "visual_tags": [
+          "morning",
+          "boss",
+          "car",
+          "envelope",
+          "shutter"
+        ],
+        "visual_prompt": "cold gray morning outside a Seoul video shop, tired man in a wrinkled suit stepping out of a silver sedan holding a white cash envelope, young clerk standing by the open shutter",
+        "situation": "At 8:20 a.m., a beat-up silver Sonata pulled up outside. Oh Jin-su stepped out after five days missing, dark rings under his eyes and stubble on his jaw.\n\nHe walked straight up and pressed a thick white envelope against my chest. Probably my 1.4 million plus the extra 500,000.\n\n“Good work, Min-jae. Hand over the tape now. You're done today, and I'll handle the deposit mess tomorrow.”\n\nThe envelope felt heavy. Take it and give him the tape, and my tuition is safe. Lim So-yeon's brother stays an electrical accident forever.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Push the envelope back and refuse him to his face",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 5
+            },
+            "flag": "refused-boss-cash",
+            "outcome_text": "I shoved the envelope back into his hand. “Boss, the '99 footage is way too clear to sell out for this. I watched it.”\n\nOh's face went white as paper. “Are you insane? You think Jung's gonna let you walk?” He reached for my collar, then froze at footsteps coming up the alley."
+          },
+          {
+            "id": "11B",
+            "label": "Pocket the cash first and stall by saying the tape is in back",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 6,
+              "luck": -4,
+              "reputation": -6
+            },
+            "flag": "took-boss-envelope",
+            "outcome_text": "Walking away from 1.9 million right in front of me felt crazy. I slipped the envelope into my pocket and nodded slowly. “It's stashed deep in the backroom. Wait a second.”\n\nOh narrowed his eyes and started following me in. I have maybe a minute."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "read-fire-report",
+            "label": "Fire report from the safe",
+            "line": "The 1999 fire inspection copy folded in my inside pocket felt stiff against my ribs—the exact sheet Oh wanted buried.",
+            "choice": {
+              "id": "11E",
+              "label": "Show the report and tell Oh to turn himself in",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 6
+              },
+              "outcome_text": "“Boss, this was inside your safe too. Keep running and they'll pin the whole arson on you.” Oh's hands trembled around the cash envelope until he sank onto the curb."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Day 3 · 9:05 a.m. · Cinema Paradiso main floor",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "shop",
+          "confrontation",
+          "police",
+          "morning",
+          "tension"
+        ],
+        "visual_prompt": "tense four-way standoff inside a small video rental shop, landlord and shop owner arguing near the counter while a woman in a dark coat blocks the doorway, fluorescent morning light",
+        "situation": "Chaos broke out in seconds. Landlord Jung stormed through the door, and right behind him Lim So-yeon blocked the exit with one hand inside her coat pocket.\n\n“Oh Jin-su! What did you tell this kid?! Give me that tape right now!” Jung grabbed Oh by the collar.\n\n“Stop right there,” So-yeon said, her voice cutting through the shop. “Now I know who left flowers in my mailbox every year on my brother's memorial day. Mr. Choi from the hardware store is already on his way to the police with me.”\n\nJung's eyes snapped wild. Just as he reached for the steel umbrella stand, police sirens began wailing closer down the block.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Play the tape out loud on the counter TV in front of everyone",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "broadcast-in-shop",
+            "outcome_text": "I hit play without blinking. Jung's voice and the kerosene cans filled the 14-inch screen.\n\nJung lunged to yank the power cord, and I threw my shoulder in his way. Bruised my arm hard, but the screen stayed lit until the sirens stopped outside."
+          },
+          {
+            "id": "12B",
+            "label": "Get So-yeon out the back and drop the shutter on both men",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "protected-soyeon",
+            "outcome_text": "“Go out the back!” I pushed So-yeon toward the storage room and locked the partition door before Jung or Oh could reach it, then hit the shutter switch to box them inside."
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Day 3 · 9:25 a.m. · Rear storage exit",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "door",
+          "keys",
+          "escape",
+          "storage",
+          "alley"
+        ],
+        "visual_prompt": "rusty metal rear exit door inside a cluttered storage room stacked with VHS cardboard boxes, frantic hands testing keys from a ring, dusty shaft of daylight",
+        "situation": "Jung started kicking the wooden partition door. Boom, boom! The hinges won't hold much longer. The iron back exit leading to the side alley has an old brass padlock.\n\nSix keys hang on the counter ring—storage, restroom, display cases. I have to find the right key before the door gives way and hand the tape and report straight to the officers outside.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Find the key that opens the rear exit padlock.",
+          "hint": "Pick the small tarnished brass key with a deep third notch. (Keyboard: Arrow keys + Enter)",
+          "data": {
+            "cue": "세 번째 홈이 깊게 패인 황동 열쇠가 비상문용이다."
+          },
+          "win": {
+            "text": "The third key clicked the padlock open. Cold winter air rushed in—and red-and-blue patrol lights flashed at the mouth of the alley.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "escaped-backdoor"
+          },
+          "lose": {
+            "text": "Two keys jammed while the partition splintered. I slammed my shoulder into the iron door to force it open, bruising my elbow badly.",
+            "stat_change": {
+              "health": -6,
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Hand the original tape and 1999 fire report straight to the police",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "handed-to-police",
+            "outcome_text": "I ran into the alley and handed the officers the tape, the inspection copy, and the charred notebook.\n\n“Evidence for the December 31, 1999 arson in this building. Both suspects are inside.” Two officers sprinted straight into the shop."
+          },
+          {
+            "id": "13B",
+            "label": "Hand over the backup copy and keep the original as wage leverage",
+            "tags": [
+              "계산"
+            ],
+            "requires": {
+              "min_stats": {
+                "wealth": 40
+              }
+            },
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": 0,
+              "reputation": -3
+            },
+            "flag": "kept-leverage",
+            "outcome_text": "I gave the police the backup and a copy of the inventory ledger. As Oh was led out in cuffs, he muttered past me.\n\n“Min-jae… your severance sheet and back pay are in my car's glovebox. Take it.” At least my tuition is safe."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Day 3 · 2:00 p.m. · Bench outside Sillim substation",
+        "visual_group": "deal",
+        "visual_tags": [
+          "bench",
+          "police_station",
+          "coffee",
+          "afternoon",
+          "winter"
+        ],
+        "visual_prompt": "two people sitting on a cold metal bench outside a neighborhood Korean police substation in winter, holding warm canned coffee, quiet sunlight, peaceful aftermath",
+        "situation": "After giving our witness statements, it was already two in the afternoon. Clear winter sky, white breath in the air.\n\nSo-yeon bought two hot canned coffees from the vending machine and pressed one into my cold hands. After four years in the dark, the case is finally moving.\n\n“Thank you, Min-jae,” she said softly. “Wait… if the shop closes today, what happens to your unpaid wages?”\n\nHonestly, that's what still keeps me up. With both Oh and Jung under investigation, nobody knows when the deposit gets settled.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "14A",
+            "label": "File a formal unpaid-wage claim and settle via the wholesale stock",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 3,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "legal-wage-claim",
+            "outcome_text": "“I sorted the clean recent hits for the wholesaler this morning, and I'm filing a labor board claim against the deposit. I'll get what I'm owed.”\n\nSo-yeon smiled faintly. “You've got grit. Until your next semester starts, want to help organize books at my uncle's small publishing office?”"
+          },
+          {
+            "id": "14B",
+            "label": "Laugh it off and head home light-hearted",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 2
+            },
+            "flag": "walked-away-calm",
+            "outcome_text": "“Hey, I'm young—I'll pick up another shift somewhere fast enough.”\n\nI took a sip of the warm coffee and stood up. My wallet's still thin, sure, but at least I'll sleep tonight without that tape hanging over me."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "copied-evidence",
+            "label": "Backup tape inside your jacket",
+            "line": "Inside my jacket pocket, the backup dub I made last night still felt faintly warm.",
+            "choice": {
+              "id": "14E",
+              "label": "Quietly hand the backup tape to Lim So-yeon",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "“Just in case the original gets lost in evidence, I made a copy. Keep this safe.” So-yeon took the tape with both hands and held it tight without a word."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Closing Day · Noon · Shutter down at Cinema Paradiso",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "shutter",
+          "closed",
+          "noon",
+          "street",
+          "farewell"
+        ],
+        "visual_prompt": "closed neighborhood video rental shop in bright winter noon, steel shutter rolled all the way down with a small handwritten closing notice, young man standing with a backpack looking back once",
+        "situation": "Three days later at noon, the steel shutter of Cinema Paradiso rolled all the way to the pavement.\n\nA white sheet taped to the metal read 'Thank you for your patronage' in black marker. Choi from the hardware store stepped out and gave my shoulder a quiet pat.\n\nInside my backpack sat the wholesale cash (or an empty wallet) and the records I'd guarded through three sleepless nights. Winter 2003—DVDs and downloads were about to erase every neighborhood video shop anyway. I paused once in front of the locked shutter.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Slip the final ledger into the mail slot and walk away clean",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "clean-farewell",
+            "outcome_text": "I dropped the neatly balanced ledger into the shop's mail slot. My wallet wasn't heavy, but my shoulders felt lighter than they had in months.\n\nA week later, the labor office and Oh's family settled all 1.4 million won in full. And the publishing job So-yeon introduced paid better—with a heater that actually worked."
+          },
+          {
+            "id": "15B",
+            "label": "You got your money—head straight for Sillim Station without looking back",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -6
+            },
+            "flag": "walked-off-with-cash",
+            "outcome_text": "Whatever happens to this shop, I protected my tuition. I gripped the thick envelope in my pocket and walked briskly toward Sillim Station.\n\nEven passing the subway turnstiles, though, that yellowed sticky note on the tape kept flashing back in my head."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "rewind-1999",
+      "title": "Rewind 1999",
+      "hint": "Turn down the cash, make at least three honest choices, and raise your standing.",
+      "condition": {
+        "min_stats": {
+          "reputation": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "hidden_ending": {
+      "title": "Rewound to December 31, 1999",
+      "description": "The truth of a basement fire buried for four years was unraveled by a 22-year-old part-timer. Jung and Oh faced the law, and Lim So-yeon's family finally placed fresh flowers before her brother's portrait. I got every won of my back pay, and when I returned to campus the next spring, I sometimes walked past that shuttered alley thinking: if I hadn't pressed play that night, my twenty-second winter would have been much lighter—and far more cowardly.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 56
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "Last Patron of Cinema Paradiso",
+        "description": "The shutter came down, yet the shop's final knot was untied clean. Every won of my back pay came through official channels, and the publishing office job So-yeon introduced suited me well. Within a year only DVD rooms remained on the block, though on rainy nights I still remember the hum of that 14-inch CRT.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 50
+          }
+        }
+      },
+      "normal": {
+        "title": "Books Balanced",
+        "description": "After a chaotic three days, I closed out the shop and recovered most of my unpaid wages. The four-year-old fire went to the police, and I made next semester's tuition on time. When they tore down the Cinema Paradiso sign, I looked up once as I walked past.",
+        "condition": {
+          "min_stats": {
+            "reputation": 45
+          }
+        }
+      },
+      "bad": {
+        "title": "Shutter Down",
+        "description": "Caught between quick cash and half-measures, the shutter dropped with nothing settled. Both my back pay and the truth of that night stayed buried. For months I took the long way around the block so I wouldn't hear the metal return flap clang.",
+        "condition": {}
+      }
+    }
+  }
+}

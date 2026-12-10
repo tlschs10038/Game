@@ -1,0 +1,1078 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-11",
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T04:10:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "2003년, 폐업 사흘 전 비디오가게 알바",
+    "meta_description": "2003년 겨울 신림동 골목, 폐업 사흘 전 비디오가게 야간 알바가 되어 보세요. 반납함 구석에서 나온 라벨 없는 공테이프 한 개. 열다섯 장면의 선택.",
+    "keywords": [
+      "2003년 신림동",
+      "비디오가게 알바",
+      "공테이프 미스터리",
+      "시대 빙의",
+      "인터랙티브 스토리"
+    ],
+    "og_title": "2003년, 폐업 사흘 전 비디오가게 알바",
+    "og_description": "반납함 구석에서 나온 라벨 없는 공테이프. 포스트잇엔 '절대 틀지 마세요'라고 적혀 있다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-11"
+  },
+  "sns_promo_post": {
+    "text": "사장님은 잠적했고 알바비는 석 달 치가 밀렸다. 그런데 반납함에서 '절대 틀지 마세요' 적힌 공테이프가 나왔다. 2003년 비디오가게, 열다섯 장면. #살아본적없는오늘 #비디오가게",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#비디오가게",
+      "#2003년"
+    ]
+  },
+  "game_data": {
+    "era_title": "2003년, 폐업 사흘 전 비디오가게 알바",
+    "era_hook": "반납함 구석에서 나온 라벨 없는 공테이프. 포스트잇엔 '절대 틀지 마세요'라고 적혀 있다.",
+    "era_intro": "2003년 12월, 신림동 골목 끝 '시네마 천국'. 옆 골목에 DVD방이 두 곳이나 들어선 뒤로 가게 파리는 날로 굵어졌고, 결국 사흘 뒤 폐업이 잡혔다.\n\n나는 여기서 석 달째 야간 알바를 뛰는 휴학생이다. 오 사장은 보증금 정산해서 밀린 알바비 백사십만 원을 꼭 챙겨 주겠다고 해놓고 닷새째 전화기가 꺼져 있다.\n\n오늘 밤 열시 반, 셔터를 반쯤 내리고 반납함을 비우는데 구석에 납작한 공테이프 하나가 걸려 나왔다. 라벨도 없이 누런 포스트잇 한 장만 딱 붙어 있었다.\n\n'사장님, 이거 절대 틀지 말고 그냥 태워 주세요. 1999.12.31.'",
+    "era_visual_style": "early-2000s Seoul alley video rental shop at night, fluorescent tubes and VHS spines, CRT glow, wet asphalt outside half-drawn metal shutter, muted cyan and warm tungsten, film grain, cinematic",
+    "visual_era": "contemporary",
+    "trending_keywords_used": [
+      "동네 비디오가게",
+      "밀린 알바비",
+      "라벨 없는 공테이프"
+    ],
+    "starting_stats": {
+      "health": 35,
+      "wealth": 38,
+      "luck": 44,
+      "reputation": 42
+    },
+    "game_over_reason": "사흘 뒤 셔터가 완전히 내려갔고, 내 알바비와 진실은 빈 가게에 묻혔다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "첫째 날 밤 10시 35분 · 카운터 앞",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shop",
+          "vhs",
+          "shutter",
+          "neon"
+        ],
+        "visual_prompt": "small Korean video rental shop counter at night, rows of VHS cases behind, young part-timer holding an unlabeled black VHS tape with a yellow sticky note, half-closed metal shutter with rain outside, tungsten and neon light, cinematic",
+        "situation": "셔터 틈으로 찬 바람이 들이친다. 카운터 위엔 '중경삼림' 연체료 삼만 팔천 원이 적힌 장부와 방금 반납함에서 꺼낸 검은 공테이프가 나란히 놓여 있다. 라벨이 붙어 있던 자리는 칼로 긁어낸 듯 거칠다.\n\n포스트잇 글씨는 급하게 갈겨쓴 정자체다. '사장님, 이거 절대 틀지 말고 그냥 태워 주세요. 1999.12.31.'\n\n하필 날짜가 밀레니엄 전날이다. 오 사장이 이 가게를 인수한 게 딱 2000년 봄이었는데, 그럼 전 주인 시절 물건이란 소린가. 그때 반쯤 내린 셔터 아래로 검은 구두 앞코 두 개가 딱 멈춰 섰다.\n\n“총각, 아직 문 열었나? 나 1층 철물점 최 씨야.”\n\n목소리는 익숙한데, 이 시간에 셔터를 두드리는 건 처음이다. 최 씨 아저씨 손엔 웬 소주병 두 개랑 검은 봉지가 들려 있었다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "공테이프를 카운터 밑으로 감추고 셔터를 올린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "flag": "hid-tape-early",
+            "outcome_text": "테이프를 얼른 계산대 서랍에 밀어 넣고 셔터를 올렸다. 최 씨 아저씨가 들어오자마자 눅눅한 비 냄새가 훅 끼쳤다.\n\n“아이고, 오 사장은 아직도 연락 안 돼? 건물주 정 영감 아까 낮에 와서 난리 치고 갔어.” 아저씨는 카운터 쪽을 힐끗 보더니 오징어 봉지를 내려놓았다."
+          },
+          {
+            "id": "1B",
+            "label": "공테이프를 보여 주며 전 사장 시절 이야기를 묻는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 3
+            },
+            "flag": "asked-choi-tape",
+            "outcome_text": "테이프를 내밀자 최 씨 아저씨 얼굴에서 웃음기가 싹 가셨다. 소주병을 쥔 손가락 마디가 하얗게 굳었다.\n\n“야, 너 그걸 어디서 났어? 반납함?” 아저씨가 셔터 쪽을 한 번 돌아보더니 목소리를 낮췄다. “그거 99년 겨울에 여기 불 나기 전 날 밤 거잖아. 누가 그걸 이제 와서 넣었대.”"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "첫째 날 밤 11시 20분 · 카운터 옆 구형 텔레비전",
+        "visual_group": "deal",
+        "visual_tags": [
+          "tv",
+          "vhs",
+          "night",
+          "counter",
+          "shadow"
+        ],
+        "visual_prompt": "cramped video rental shop back corner, glowing CRT TV and VCR player on a cluttered desk, young clerk sitting alone under warm bulb, rain streaks on glass door, early 2000s Seoul atmosphere",
+        "situation": "최 씨 아저씨가 가고 나서 가게는 다시 조용해졌다. 구석의 14인치 브라운관 텔레비전과 대우 VTR 데크가 웅웅거리며 대기 전력을 먹고 있다.\n\n아저씨가 흘린 말이 자꾸 귀에 밟힌다. 99년 겨울 화재. 당시 전 주인이 야반도주를 했고, 그 뒤를 이어 오 사장이 싸게 권리금을 주고 들어왔다는 소문. 그런데 오 사장도 지금 똑같이 잠적 중이다. 내 알바비 백사십만 원을 떼먹고.\n\n핸드폰 액정을 열었다. 통화 목록엔 '오 사장님' 발신 기록만 열네 통째 부재중이다. 대신 문자 한 통이 떴다. 건물주 정 덕배 영감이다.\n\n[모레 정오까지 집기 안 빼면 보증금에서 철거비 다 까고 알바비고 뭐고 없다.]\n\n머리가 지끈거린다. 테이프를 VTR에 넣어 보면 단서가 나올까, 아니면 남의 치부를 건드렸다가 내 돈만 날리는 꼴이 될까.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "2A",
+            "label": "VTR에 테이프를 넣고 재생 버튼을 누른다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 0
+            },
+            "flag": "played-tape-first",
+            "outcome_text": "테이프가 드르륵 빨려 들어갔다. 화면엔 자글거리는 눈보라 노이즈만 가득하다. 오디오 채널에서 들리는 건 빗소리와 쇳소리, 그리고 누군가 숨을 헐떡이는 소리.\n\n“오 형, 이거 진짜 켜져 있는 거 맞지?” 낯익은 목소리다. 순간 심장이 덜컥 내려앉았다. 이건… 우리 가게 오 사장의 젊은 시절 목소리였다."
+          },
+          {
+            "id": "2B",
+            "label": "재생하지 않고 가게 임대차 계약서부터 뒤진다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": 0,
+              "reputation": 1
+            },
+            "flag": "checked-lease-first",
+            "outcome_text": "귀신 씨나락 까먹는 소리보다 당장 내 등록금이 급하다. 카운터 뒤 서류철을 뒤져 2000년 3월 자 임대차 계약서 사본을 찾았다.\n\n보증금 이천만 원, 월세 팔십. 특약 사항 맨 아래에 볼펜으로 덧쓴 글씨가 보였다. '전 임차인 미수금 및 지하 창고 물품 일체는 현 임차인이 승계함.' 오 사장이 뭘 떠안고 들어온 거지?"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "첫째 날 밤 11시 50분 · 반납함 옆 작업대",
+        "visual_group": "rest",
+        "visual_tags": [
+          "tape",
+          "desk",
+          "dust",
+          "note",
+          "light"
+        ],
+        "visual_prompt": "close-up of a dusty VHS plastic shell and stained paper insert on a wooden counter under a desk lamp, rag and alcohol bottle beside it, moody 2000s film grain",
+        "situation": "공테이프를 다시 꺼내 플라스틱 껍데기를 자세히 들여다봤다. 껍데기 안쪽 비닐 틈에 오래된 곰팡이와 검은 먼지가 눌러붙어 있는데, 그 아래로 붉은 유성매직 자국이 희미하게 비친다.\n\n화장솜에 테이프 클리너용 알코올을 묻혔다. 너무 세게 문지르면 오래된 매직 글씨까지 같이 지워질 판이다. 천천히 먼지 층만 걷어내야 누구 이름인지 읽을 수 있다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "비닐 틈의 곰팡이를 닦아내어 숨겨진 글씨를 확인하라.",
+          "hint": "화면을 천천히 문질러 먼지를 걷어내세요. (키보드: 방향키 + Enter)",
+          "data": {
+            "text": "원본: 오진수 · 임소연 · 3번 금고",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "먼지가 걷히자 붉은 글씨가 선명하게 떠올랐다. '원본: 오진수 · 임소연 · 3번 금고'. 오 사장의 본명이 오진수다. 그럼 임소연은 누구지?",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            },
+            "item": "vhs-tape",
+            "flag": "read-tape-inside"
+          },
+          "lose": {
+            "text": "알코올이 너무 많이 묻어서 글씨가 번져 버렸다. 간신히 읽히는 건 '오진수'와 '금고' 두 단어뿐이다.",
+            "stat_change": {
+              "luck": -1
+            },
+            "item": "vhs-tape"
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "회원 명부 컴퓨터에서 '임소연'을 검색한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "flag": "searched-soyeon",
+            "outcome_text": "윈도우 98이 깔린 구형 PC가 드르륵대며 회원 DB를 띄웠다. '임소연'을 치자 두 건이 떴다. 한 명은 99년 말 탈퇴, 다른 한 명은… 지난주까지도 '화양연화'와 '중경삼림'을 빌려 간 단골이다.\n\n아, 맨날 새벽에 모자 눌러쓰고 와서 연체료도 꼬박꼬박 내고 가던 그 누나! 연락처란엔 집 전화번호만 적혀 있었다."
+          },
+          {
+            "id": "3B",
+            "label": "금고가 있을 만한 사장실 창고를 먼저 훑는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": -2
+            },
+            "flag": "checked-backroom",
+            "outcome_text": "성인 비디오 코너 커튼 뒤쪽 창고 문을 열었다. 곰팡내 나는 비디오 박스 더미 밑에, 진짜로 작은 철제 손금고 하나가 먼지를 뒤집어쓴 채 박혀 있었다.\n\n앞엔 3자리 숫자 다이얼 자물쇠가 걸려 있다. 흔들어 보니 안에서 종이 뭉치랑 묵직한 쇠붙이 부딪치는 소리가 났다."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "둘째 날 새벽 1시 10분 · 가게 앞 골목",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "alley",
+          "rain",
+          "woman",
+          "shutter",
+          "night"
+        ],
+        "visual_prompt": "quiet wet Seoul alley past midnight, young woman in a dark wool coat standing under a flickering shop sign holding a yellow plastic video bag, cold mist, 2000s film atmosphere",
+        "situation": "창고 먼지를 털어내는데 가게 유리문 두드리는 소리가 났다. 똑, 똑, 똑. 세 번.\n\n고개를 들자 빗물 고인 골목 불빛 아래 검은 모자를 눌러쓴 여자가 서 있다. 손엔 노란 비디오 가방이 들려 있다. 임소연이다. 이 새벽에 문 닫힌 가게 앞까지 직접 걸어왔다.\n\n유리문을 살짝 열자 그녀가 안쪽 카운터를 먼저 훑었다. 눈빛이 평소보다 훨씬 날카롭다.\n\n“민재 씨, 오늘 반납함에 혹시… 표지 없는 검은 테이프 안 들어왔어요?”\n\n목소리가 미세하게 떨리고 있었다. 그녀가 원한 건 연체된 '중경삼림' 얘기가 아니었다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "솔직히 나왔다고 말하고 왜 태우라고 했는지 묻는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "told-soyeon-truth",
+            "outcome_text": "내가 테이프 이야기를 꺼내자 임소연의 어깨가 힘없이 내려앉았다. 안도와 공포가 동시에 스치는 얼굴이었다.\n\n“그거 내 동생이 마지막으로 찍은 거예요.” 그녀가 카운터 의자에 털썩 주저앉았다. “4년 전 그날 밤, 여기서 불 나기 직전에. 오진수 사장이 그걸 쥐고 우리 식구 입을 막았어요. 근데 어젯밤 누가 내 집 우편함에 그걸 넣어 놨더라고요.”"
+          },
+          {
+            "id": "4B",
+            "label": "모른 척하며 연체료 삼만 팔천 원부터 받는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -6
+            },
+            "flag": "denied-soyeon",
+            "outcome_text": "나는 시치미를 뚝 떼고 장부만 가리켰다. “누나, 그런 건 못 봤고요. 중경삼림 연체료가 삼만 팔천 원인데 오늘 정산하고 가실래요?”\n\n임소연이 나를 한참 뚫어져라 보더니 지갑에서 만 원짜리 네 장을 꺼내 툭 내려놓았다. “거스름돈 됐어요. 만약 누가 그거 찾으러 오면, 절대 주지 마세요. 민재 씨까지 다쳐요.”"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "둘째 날 낮 1시 40분 · 사장실 철제 금고 앞",
+        "visual_group": "rest",
+        "visual_tags": [
+          "safe",
+          "dial",
+          "backroom",
+          "dust",
+          "money"
+        ],
+        "visual_prompt": "small dusty steel lockbox with a 3-digit combination dial on a cluttered wooden desk in a dim backroom, old receipts and yellowed sticky notes scattered around, tungsten bulb",
+        "situation": "쪽잠을 자고 일어나 가게로 나오니 오후다. 오 사장은 여전히 연락 두절. 하지만 창고에서 찾아낸 3번 금고가 눈앞에 있다.\n\n금고 옆 포스트잇 귀퉁이에 오 사장 필체로 적힌 메모가 붙어 있었다. '개업일 아님. 처음 가게 열던 해 마지막 날. 월·일 끝 세 자리.'\n\n1999년 12월 31일이면 숫자가 딱 떨어진다. 다이얼을 돌려 열기만 하면 밀린 내 알바비든, 4년 전 진실이든 뭔가 손에 잡힌다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "사장실 철제 금고의 3자리 숫자 다이얼을 맞춰 열어라.",
+          "hint": "포스트잇 힌트: 1999년 12월 31일의 월·일 끝 세 자리 (231)를 맞추세요. (키보드: 방향키 + Enter)",
+          "data": {
+            "answer": "231",
+            "clue": "1999년 12월 31일의 월·일 끝 세 자리."
+          },
+          "win": {
+            "text": "2-3-1에서 철컥 하고 경쾌한 소리가 났다. 뚜껑을 열자 현금 오십만 원이 묶인 고무줄 뭉치와 낡은 열쇠 하나, 그리고 99년 자 소방서 감식 결과서 사본이 들어 있었다.",
+            "stat_change": {
+              "wealth": 8,
+              "luck": 4
+            },
+            "item": "vhs-key",
+            "flag": "opened-safe"
+          },
+          "lose": {
+            "text": "다이얼이 헛돌다 걸렸다. 힘을 줘서 제끼다 경첩이 휘어지며 겨우 틈이 벌어졌지만, 손가락이 긁혀 피가 배어 나왔다. 안엔 열쇠 하나와 젖은 종이만 남았다.",
+            "stat_change": {
+              "health": -4,
+              "luck": -1
+            },
+            "item": "vhs-key"
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "금고 속 현금 오십만 원을 밀린 알바비 명목으로 먼저 챙긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 6,
+              "luck": -4,
+              "reputation": -6
+            },
+            "flag": "took-safe-cash",
+            "outcome_text": "석 달 치 백사십 중 일단 오십이라도 건져야 산다. 나는 영수증 뒷면에 '밀린 급여 일부 수령, 강민재'라고 적어 금고 안에 대신 넣어 두고 지폐를 주머니에 찔러 넣었다.\n\n두둑한 촉감이 들자마자 왠지 모르게 등이 서늘했다. 이게 도둑질인지 정당한 수령인지, 정 영감이 보면 뭐라 할지."
+          },
+          {
+            "id": "5B",
+            "label": "현금은 그대로 두고 99년 감식 결과서부터 정독한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "read-fire-report",
+            "outcome_text": "돈엔 손대지 않고 누렇게 바랜 감식 서류를 펼쳤다. '1999년 12월 31일 23시 40분 발화. 전기 누전 추정.' 그런데 맨 아래 담당자 소견란에 연필로 덧쓴 메모가 있었다.\n\n'지하 보일러실 등유 통 흔적 확인했으나 건물주 정○○ 요청으로 단순 누전 종결.'\n\n숨이 턱 막혔다. 정 덕배 영감이 4년 전 불을 덮은 장본인이었다."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "둘째 날 오후 4시 10분 · 가게 출입문 앞",
+        "visual_group": "deal",
+        "visual_tags": [
+          "landlord",
+          "shop",
+          "argument",
+          "paper",
+          "afternoon"
+        ],
+        "visual_prompt": "middle-aged grumpy Korean landlord in a padded vest standing inside a video rental shop pointing at shelves, young clerk holding ledger at the counter, harsh afternoon sunlight through glass door",
+        "situation": "서류를 접어 넣기 무섭게 유리문이 쾅 열렸다. 패딩 조끼를 입은 건물주 정 덕배 영감이다. 뒤엔 동네 인테리어 업자처럼 보이는 사내가 줄자를 들고 따라 들어왔다.\n\n“야, 오 사장은 아직도 코빼기도 안 비쳐? 내일모레 정오면 여기 다 뜯어고칠 거야. 너 알바지? 오늘 안으로 진열대고 테이프고 싹 다 치워 놓으라고 전해!”\n\n정 영감의 눈이 카운터 밑 서류 더미에 닿았다. 내가 손에 쥔 99년 감식 서류 모서리가 살짝 삐져나와 있다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "6A",
+            "label": "감식 서류를 내밀며 4년 전 지하 화재 이야기를 꺼낸다",
+            "tags": [
+              "과감"
+            ],
+            "requires": {
+              "min_stats": {
+                "luck": 46
+              }
+            },
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "confronted-landlord",
+            "outcome_text": "“사장님, 99년 12월 31일 지하 보일러실 등유 통 얘기도 인테리어 사장님 앞에서 같이 할까요?”\n\n정 영감의 입이 딱 멈췄다. 인테리어 업자가 의아하게 쳐다보자 영감이 얼른 그를 밖으로 내보내고 문을 닫았다. 얼굴이 시뻘게졌다.\n\n“이 새끼가 어디서 헛소리를… 야, 오진수가 너한테 뭐 줬어? 입 닫고 있으면 네 알바비 백사십만 원 내가 보증금에서 바로 빼 줄 테니까, 당장 그 종이 이리 내놔.”"
+          },
+          {
+            "id": "6B",
+            "label": "고개를 숙이고 모레까지 정리하겠다며 시간을 번다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 0,
+              "reputation": 0
+            },
+            "flag": "stalled-landlord",
+            "outcome_text": "지금 부딪쳐 봐야 인테리어 업자 앞에서 쫓겨나기만 한다. 나는 허리를 굽히며 대답했다. “죄송합니다, 사장님. 오늘 밤까지 재고 정리 다 끝내고 연락드리겠습니다.”\n\n정 영감이 혀를 쯧쯧 차더니 나갔다. “하여간 빌어먹을 놈의 가게, 끝까지 골치네.” 문이 닫히자마자 다리에 힘이 풀렸다."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "told-soyeon-truth",
+            "label": "임소연이 건넨 쪽지",
+            "line": "어젯밤 임소연 씨가 가면서 카운터 밑에 꽂아 둔 작은 쪽지가 주머니에서 만져졌다. '정 영감은 늘 99년 등유 통 얘기에 발작해요.'",
+            "choice": {
+              "id": "6E",
+              "label": "임소연의 쪽지를 꺼내 정 영감 눈앞에 들이민다",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 3,
+                "luck": 4,
+                "reputation": 5
+              },
+              "outcome_text": "내가 쪽지를 읽으며 '등유 통' 세 글자를 꺼내자 정 영감이 그대로 얼어붙었다. 인테리어 업자가 눈치를 채고 자리를 피하자, 정 영감이 씩씩거리며 뒷걸음질 쳤다."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "둘째 날 저녁 7시 30분 · 카운터 장부 정리대",
+        "visual_group": "deal",
+        "visual_tags": [
+          "vhs",
+          "ledger",
+          "counter",
+          "sorting",
+          "evening"
+        ],
+        "visual_prompt": "stacks of colorful VHS rental tapes and an open handwritten ledger on a shop counter, young clerk sorting tapes into cardboard boxes under fluorescent light, 2003 Seoul",
+        "situation": "보증금을 지킬 명분을 만들려면 가게 재고와 미수금 장부부터 깔끔하게 정리해 둬야 한다. 반납함엔 마지막 대여분과 장기 연체분, 그리고 곰팡이 핀 폐기 대상 테이프들이 뒤섞여 산처럼 쌓여 있다.\n\n중고 비디오 도매상이 내일 아침 일괄 매입하러 온다고 했으니, 지금 분류를 끝내 둬야 최소한의 현금이라도 확보할 수 있다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "반납된 비디오 테이프를 상태와 장부 기록에 맞게 빠르게 분류하라.",
+          "hint": "왼쪽/오른쪽 버튼으로 정상 매입분과 폐기·연체분을 구분하세요. (키보드: 방향키)",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "sell",
+                "label": "도매 매입",
+                "icon": "₩"
+              },
+              {
+                "id": "discard",
+                "label": "폐기·파손",
+                "icon": "✕"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "중경삼림 (임소연)",
+                "note": "정산 완료 · 상태 양호",
+                "bin": "sell"
+              },
+              {
+                "id": "c2",
+                "label": "쉬리 (김철수)",
+                "note": "테이프 끊어짐 · 파손",
+                "bin": "discard"
+              },
+              {
+                "id": "c3",
+                "label": "살인의 추억 (신규)",
+                "note": "최신작 · 도매 매입",
+                "bin": "sell"
+              },
+              {
+                "id": "c4",
+                "label": "접속 (미상)",
+                "note": "침수 곰팡이 · 재생 불가",
+                "bin": "discard"
+              },
+              {
+                "id": "c5",
+                "label": "올드보이 (예약)",
+                "note": "가개봉 신작 · 완비",
+                "bin": "sell"
+              }
+            ]
+          },
+          "win": {
+            "text": "한 시간 만에 분류를 끝냈다. 최신작과 양호 테이프 백이십 장을 따로 묶어 장부에 적으니 도매상에서 칠십만 원은 넉넉히 받을 견적이 나왔다.",
+            "stat_change": {
+              "wealth": 7,
+              "reputation": 3
+            },
+            "item": "vhs-ledger",
+            "flag": "sorted-inventory"
+          },
+          "lose": {
+            "text": "중간에 곰팡이 테이프와 정상 테이프가 뒤섞이는 바람에 두 번이나 다시 뒤엎었다. 정산 금액이 반 토막 났다.",
+            "stat_change": {
+              "wealth": 2,
+              "health": -3
+            },
+            "item": "vhs-ledger"
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "도매상에게 직접 전화해 내일 새벽 현금 직거래를 잡는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": 1,
+              "reputation": -4
+            },
+            "flag": "booked-wholesaler",
+            "outcome_text": "사장 허락 없이 재고를 넘기는 게 좀 걸리긴 하지만, 이대로 가면 건물주한테 싹 다 뺏긴다. 도매상 사장도 내 사정을 듣더니 흔쾌히 알겠다고 했다. 내일 새벽 여섯 시, 현금 박치기다."
+          },
+          {
+            "id": "7B",
+            "label": "장부 사본을 복사해 오 사장 집 우편함에라도 꽂아 두기로 한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "kept-clean-record",
+            "outcome_text": "나중에 법적 다툼이 생겨도 내가 횡령했다는 소리는 안 들어야 한다. 장부 두 부를 복사해 도장을 찍고, 오 사장에게 남길 정산 내역서를 따로 묶었다."
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "둘째 날 밤 10시 45분 · 신림동 골목 공중전화 부스",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "payphone",
+          "night",
+          "street",
+          "rain",
+          "neon"
+        ],
+        "visual_prompt": "wet Seoul street at night, glowing green phone booth in light rain, young man inside holding receiver with coins on the ledge, blurry neon signs behind",
+        "situation": "가게 문을 잠그고 집으로 가는 길, 꺼져 있던 가게 유선전화가 아니라 내 011 핸드폰이 울렸다. 발신 번호 표시 제한.\n\n“민재야. 나야. 오 사장.”\n\n수화기 너머로 시끄러운 당구장 소리가 섞여 들린다. 오진수 사장이 드디어 전화를 걸어왔다.\n\n“야, 내가 지금 당장 가게에 못 들어가서 그러는데… 너 혹시 가게에 이상한 테이프 하나 들어온 거 못 봤냐? 만약 봤으면 절대 틀지 말고, 내가 내일 아침에 사람 보낼 테니까 그 사람한테 넘겨. 그럼 네 알바비 백사십만 원 거기에 오십 더 얹어서 보내 줄게.”\n\n단골 임소연은 태우라고 했고, 사장은 사람 보낼 테니 넘기라고 한다. 둘 중 하나는 거짓말을 하고 있거나, 둘 다 나한테 숨기는 게 있다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "8A",
+            "label": "이미 1999년 감식 서류와 테이프 이야기를 꺼내며 압박한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "pressured-boss",
+            "outcome_text": "“사장님, 임소연 씨 동생 얘기예요? 아니면 정 덕배 사장 등유 통 얘기예요?”\n\n전화기 너머 당구장 소리가 멀어지더니 문 닫히는 소리가 났다. 오 사장이 거칠게 숨을 들이켰다. “야, 너 거기까지 봤어? 끊어. 내일 새벽에 내가 직접 간다. 아무한테도 문 열어 주지 마.”"
+          },
+          {
+            "id": "8B",
+            "label": "아무것도 모른 척하며 오십만 원 더 주는 약속만 확답받는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -5
+            },
+            "flag": "accepted-boss-bribe",
+            "outcome_text": "“네 사장님, 잘은 모르겠는데 반납함에 이상한 거 하나 있긴 했어요. 내일 백구십만 원 계좌로 들어오면 바로 넘길게요.”\n\n오 사장이 안도한 듯 헛기침을 했다. “그래, 역시 민재 네가 눈치가 빨라. 절대 보지 마.” 하지만 전화를 끊고 나니 찝찝함이 목구멍까지 차올랐다."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "셋째 날 새벽 2시 15분 · 가게 지하 창고 계단",
+        "visual_group": "rest",
+        "visual_tags": [
+          "basement",
+          "stairs",
+          "flashlight",
+          "door",
+          "dark"
+        ],
+        "visual_prompt": "narrow concrete stairs leading down to a damp basement storage room, beam of flashlight revealing soot marks on old brick wall and locked iron door, eerie suspense",
+        "situation": "잠이 오질 않아 결국 새벽 두 시에 다시 가게로 나왔다. 금고에서 나온 열쇠 하나가 자꾸 신경 쓰였다. 이 가게엔 지하로 내려가는 좁은 철문이 하나 있는데, 오 사장은 늘 거기가 물이 새서 폐쇄했다고 했었다.\n\n손전등을 비추며 철문 앞까지 내려갔다. 문틀 주변 시멘트에 4년 전 불에 탄 시커먼 그을음이 아직도 그대로 남아 있다. 자물쇠 구멍에 금고에서 나온 열쇠를 꽂아 보려는데, 등 뒤 위층 가게 쪽에서 셔터 쇠창살이 덜컹거리는 소리가 났다.\n\n누군가 이 새벽에 가게 안으로 들어오려고 셔터를 흔들고 있다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "9A",
+            "label": "불을 끄고 위층으로 올라가 문 앞의 인물을 확인한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "flag": "checked-shutter-intruder",
+            "outcome_text": "손전등을 끄고 계단을 기어 올라갔다. 유리문 너머로 보인 건 다름 아닌 1층 철물점 최 씨 아저씨였다. 아저씨 손엔 쇠지레가 들려 있었다.\n\n눈이 마주치자 아저씨가 멈칫하더니 문을 두드렸다. “민재야, 오진수 오기 전에 내가 그 테이프만 빼 오라고 정 영감한테… 아, 미안하다. 내 철물점 보증금도 저 영감한테 물려 있어.”"
+          },
+          {
+            "id": "9B",
+            "label": "일단 지하 문부터 열어 보고 안에서 버틴다",
+            "tags": [
+              "과감"
+            ],
+            "requires": {
+              "min_stats": {
+                "luck": 48
+              }
+            },
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "entered-basement-early",
+            "outcome_text": "열쇠가 딱 맞았다. 녹슨 문이 끼이익 열리자 곰팡내와 함께 시커멓게 그을린 낡은 캠코더 가방 하나가 발끝에 걸렸다.\n\n가방 안엔 고장 난 8mm 캠코더와 99년 12월 31일 자 수첩이 들어 있었다. 수첩 첫 장엔 낯선 남자 이름이 적혀 있었다. '임도현 — 이 건물 99년 화재 사망자. 임소연 남동생.'"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "셋째 날 새벽 3시 30분 · 카운터 브라운관 앞",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "tv",
+          "static",
+          "vhs",
+          "night",
+          "truth"
+        ],
+        "visual_prompt": "darkened video shop counter at 3 AM, bright blue-white static on a 14-inch CRT television, hands adjusting tracking knob on a dusty VCR deck, tense close-up",
+        "situation": "결국 공테이프를 끝까지 봐야 이 지긋지긋한 밤이 끝난다. 셔터 자물쇠를 안쪽에서 꽉 걸어 잠그고, 브라운관 텔레비전 앞에 앉았다.\n\n테이프를 다시 넣었다. 4년 전 불에 그을린 탓인지 테이프 자기 필름이 우그러져서 화면이 위아래로 미친 듯이 흔들린다. VTR 앞면의 트래킹(Tracking) 조절 노브를 정확한 박자에 맞춰 눌러 고정해야만, 그날 밤 지하에서 무슨 일이 있었는지 영상이 잡힌다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "노이즈가 가라앉는 순간에 맞춰 트래킹 노브를 고정하라.",
+          "hint": "바늘이 가운데 초록 구간을 지날 때 누르세요. (키보드: 스페이스)",
+          "data": {
+            "speed": 1.35,
+            "sweet": [
+              0.42,
+              0.58
+            ]
+          },
+          "win": {
+            "text": "지직거리던 화면이 딱 멈췄다! 흔들리는 캠코더 화면 속에 정 덕배 건물주가 등유 통을 들고 지하로 내려오는 모습, 그리고 그걸 찍고 있던 젊은 남자(임도현)를 오진수 사장이 뒤에서 잡아끄는 장면이 선명하게 찍혀 있었다.",
+            "stat_change": {
+              "luck": 6,
+              "reputation": 4
+            },
+            "flag": "restored-footage"
+          },
+          "lose": {
+            "text": "화면이 계속 일그러져 얼굴은 흐릿하게 뭉개졌다. 하지만 목소리는 또렷했다. 정 영감의 고함과 “보험금만 타면 다 끝난다”는 외침이 녹음되어 있었다.",
+            "stat_change": {
+              "luck": -2,
+              "health": -2
+            },
+            "flag": "audio-only-footage"
+          }
+        },
+        "choices": [
+          {
+            "id": "10A",
+            "label": "공테이프를 공테이프 하나 더 연결해 복사본을 떠 둔다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "copied-evidence",
+            "outcome_text": "구석에 있던 더빙용 데크 두 대를 연결해 30분짜리 복사본을 하나 더 떴다. 원본 하나만 쥐고 있다간 뺏기거나 부서지면 끝장이다.\n\n복사본엔 '원본 아님 · 백업'이라고 작게 적어 내 점퍼 안주머니 깊숙이 찔러 넣었다."
+          },
+          {
+            "id": "10B",
+            "label": "지금 당장 임소연에게 전화해 영상을 봤다고 알린다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 4
+            },
+            "flag": "called-soyeon-night",
+            "outcome_text": "회원 명부에 있던 집 전화번호를 눌렀다. 신호음이 두 번 가기도 전에 그녀가 받았다. 밤새 뜬눈으로 기다린 목소리였다.\n\n“민재 씨… 봤어요?” 내가 “다 봤어요, 누나”라고 말하자 수화기 너머에서 참았던 울음이 작게 터져 나왔다."
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "셋째 날 아침 8시 20분 · 가게 앞 셔터 아래",
+        "visual_group": "deal",
+        "visual_tags": [
+          "morning",
+          "boss",
+          "car",
+          "envelope",
+          "shutter"
+        ],
+        "visual_prompt": "cold gray morning outside a Seoul video shop, tired man in a wrinkled suit stepping out of a silver sedan holding a white cash envelope, young clerk standing by the open shutter",
+        "situation": "아침 여덟 시 이십 분, 낡은 은색 소나타 한 대가 가게 앞에 섰다. 닷새 만에 모습을 드러낸 오진수 사장이다. 눈 밑이 시커멓고 면도도 못 한 얼굴이었다.\n\n오 사장은 차에서 내리자마자 흰 봉투 하나를 내 가슴에 툭 안겼다. 꽤 두툼하다. 아마 밀린 백사십만 원에 어젯밤 말한 오십까지 들어 있을 거다.\n\n“민재야, 고생 많았다. 이제 그 테이프 나 줘. 넌 오늘부로 일 끝난 거고, 모레 보증금 문제도 내가 알아서 할게.”\n\n손에 들린 흰 봉투가 유난히 무겁다. 이걸 받고 테이프를 넘기면, 내 등록금은 지킨다. 대신 4년 전 지하에서 죽은 임소연 씨 동생은 영원히 단순 누전 사고로 남는다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "11A",
+            "label": "원본 대신 빈 테이프를 주려다, 차라리 정면으로 거절한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -5,
+              "luck": 2,
+              "reputation": 5
+            },
+            "flag": "refused-boss-cash",
+            "outcome_text": "봉투를 도로 오 사장 손에 쥐여 줬다. “사장님, 이거 받고 입 닥치기엔 99년 영상이 너무 선명하더라고요. 제가 틀어 봤습니다.”\n\n오 사장의 얼굴이 종잇장처럼 하얘졌다. “야… 너 미쳤어? 정 영감이 가만있을 줄 알아?” 그가 내 멱살을 잡으려다 골목 어귀에서 걸어오는 누군가를 보고 손을 멈췄다."
+          },
+          {
+            "id": "11B",
+            "label": "일단 봉투를 받아 챙기고 테이프는 창고에 있다고 둘러댄다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 6,
+              "luck": -4,
+              "reputation": -6
+            },
+            "flag": "took-boss-envelope",
+            "outcome_text": "백구십만 원을 눈앞에서 걷어차는 건 미친 짓이다. 일단 봉투를 주머니에 넣고 천천히 고개를 끄덕였다. “저기, 제가 창고 안쪽에 깊숙이 숨겨 뒀거든요. 잠깐만 기다리세요.”\n\n오 사장이 의심스러운 눈초리로 뒤따라 들어오려 했다. 시간은 많아야 1분이다."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "read-fire-report",
+            "label": "금고에서 나온 감식 서류",
+            "line": "안주머니에 접어 넣은 99년 소방서 감식 결과서 사본이 빳빳하게 느껴졌다. 오 사장이 숨기고 싶어 했던 바로 그 종이다.",
+            "choice": {
+              "id": "11E",
+              "label": "감식 서류 사본을 흔들며 오 사장에게 자수를 권한다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 6
+              },
+              "outcome_text": "“사장님, 이 종이도 금고에 있더라고요. 더 도망 다니시면 공범으로만 묶여요.” 오 사장이 흰 봉투를 쥔 손을 부들부들 떨더니 결국 자리에 주저앉았다."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "셋째 날 오전 9시 5분 · 시네마 천국 홀",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "shop",
+          "confrontation",
+          "police",
+          "morning",
+          "tension"
+        ],
+        "visual_prompt": "tense four-way standoff inside a small video rental shop, landlord and shop owner arguing near the counter while a woman in a dark coat blocks the doorway, fluorescent morning light",
+        "situation": "가게 안이 순식간에 아수라장이 됐다. 건물주 정 덕배 영감이 들이닥쳤고, 그 뒤를 따라 임소연 씨가 코트 주머니에 손을 넣은 채 문 앞을 막아섰다.\n\n“오진수! 너 이 새끼, 알바 놈한테 무슨 소리를 지껄인 거야! 당장 그 테이프 내놔!” 정 영감이 오 사장의 멱살을 잡아채며 고함을 질렀다.\n\n“사장님, 그만하시죠.” 임소연 씨가 조용히 말했지만 목소리가 쩌렁쩌렁 울렸다. “동생 기일 때마다 제 우편함에 꽃 두고 가던 분이 누구신지 이제 다 알겠어요. 철물점 최 사장님도 아까 경찰서에 같이 가시겠다고 하셨어요.”\n\n정 영감의 눈이 뒤집혔다. 그가 카운터 옆 쇠파이프 우산꽂이를 집어 들려는 순간, 가게 밖에서 사이렌 소리가 멀리서부터 가까워지고 있었다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "12A",
+            "label": "카운터 VTR로 모두 앞에서 문제의 테이프를 틀어 버린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "broadcast-in-shop",
+            "outcome_text": "나는 망설이지 않고 재생 버튼을 눌렀다. 14인치 브라운관 화면에서 정 영감이 등유 통을 붓는 모습과 목소리가 가게 안을 가득 채웠다.\n\n정 영감이 텔레비전 코드를 뽑으려 달려들었지만, 내가 몸으로 막아섰다. 어깨를 세게 부딪쳐 멍이 들었지만 화면은 꺼지지 않았다."
+          },
+          {
+            "id": "12B",
+            "label": "임소연 씨를 뒤쪽 비상구로 빼고 셔터를 내려 두 사람을 가둔다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "protected-soyeon",
+            "outcome_text": "“누나, 뒤로 나가요!” 나는 임소연 씨를 창고 쪽으로 밀어 넣고, 정 영감과 오 사장이 달려들기 전에 카운터 안쪽 문을 잠가 버렸다. 철제 셔터 스위치를 내리자 가게 안이 갇혔다."
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "셋째 날 오전 9시 25분 · 창고 뒤편 비상문",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "door",
+          "keys",
+          "escape",
+          "storage",
+          "alley"
+        ],
+        "visual_prompt": "rusty metal rear exit door inside a cluttered storage room stacked with VHS cardboard boxes, frantic hands testing keys from a ring, dusty shaft of daylight",
+        "situation": "정 영감이 창고 문을 발로 걷어차기 시작했다. 쾅, 쾅! 나무 문짝이 금방이라도 뜯어질 것 같다. 뒤쪽 골목으로 나가는 철제 비상문엔 낡은 열쇠 자물쇠가 채워져 있다.\n\n카운터 열쇠 꾸러미엔 창고, 화장실, 진열장 열쇠까지 여섯 개가 뒤섞여 있다. 문이 뚫리기 전에 맞는 열쇠를 찾아 돌려서 밖으로 나가야, 경찰관에게 테이프와 서류를 안전하게 넘길 수 있다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "열쇠 꾸러미에서 비상문 자물쇠에 맞는 열쇠를 찾아 열어라.",
+          "hint": "끝이 뭉툭하고 녹이 슨 작은 황동 열쇠를 골라 돌리세요. (키보드: 방향키 + Enter)",
+          "data": {
+            "cue": "세 번째 홈이 깊게 패인 황동 열쇠가 비상문용이다."
+          },
+          "win": {
+            "text": "세 번째 열쇠에서 자물쇠가 철컥 풀렸다. 찬 겨울 공기가 훅 들어왔다. 밖엔 순찰차 경광등이 번쩍이고 있었다.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "escaped-backdoor"
+          },
+          "lose": {
+            "text": "열쇠 두 개가 헛도는 사이 문짝 경첩이 뜯어졌다. 어깨로 비상문을 들이받아 억지로 열어젖히다 팔꿈치를 크게 찧었다.",
+            "stat_change": {
+              "health": -6,
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "순찰차 경찰관에게 원본 테이프와 99년 감식 서류를 전부 제출한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "handed-to-police",
+            "outcome_text": "골목으로 뛰어나와 경찰관에게 테이프와 감식 서류, 그리고 임소연 씨가 갖고 있던 동생의 유품까지 한꺼번에 넘겼다.\n\n“1999년 12월 31일 이 건물 방화 사건 증거입니다. 지금 안에 용의자 두 명 다 있습니다.” 경찰관 두 명이 곧장 가게 안으로 뛰어들어갔다."
+          },
+          {
+            "id": "13B",
+            "label": "복사본만 경찰에 넘기고 원본은 내가 쥔 채 알바비 협상을 이어간다",
+            "tags": [
+              "계산"
+            ],
+            "requires": {
+              "min_stats": {
+                "wealth": 40
+              }
+            },
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": 0,
+              "reputation": -3
+            },
+            "flag": "kept-leverage",
+            "outcome_text": "나는 복사본과 재고 장부 사본을 먼저 제출했다. 오 사장과 정 영감이 수갑을 차고 나오기 직전, 오 사장이 나를 보며 중얼거렸다.\n\n“민재야… 내 차 글러브박스에 네 퇴직 정산서랑 밀린 돈 다 있어. 가져가.” 적어도 내 등록금은 챙겼다."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "셋째 날 오후 2시 · 신림동 파출소 앞 벤치",
+        "visual_group": "deal",
+        "visual_tags": [
+          "bench",
+          "police_station",
+          "coffee",
+          "afternoon",
+          "winter"
+        ],
+        "visual_prompt": "two people sitting on a cold metal bench outside a neighborhood Korean police substation in winter, holding warm canned coffee, quiet sunlight, peaceful aftermath",
+        "situation": "참고인 조사를 마치고 나오니 오후 두 시다. 하늘은 맑은데 입김이 하얗게 나온다.\n\n임소연 씨가 자판기에서 캔커피 두 개를 뽑아 와 내 손에 쥐여 주었다. 따뜻한 온기가 시린 손끝에 번진다. 4년 동안 묵어 있던 사건이 이제야 제자리를 찾아가고 있다.\n\n“민재 씨, 진짜 고마워요.” 그녀가 고개를 숙였다. “근데… 가게가 오늘로 문 닫으면, 당장 밀린 알바비는 어떻게 해요?”\n\n솔직히 그게 제일 걱정이다. 오 사장도 정 영감도 다 조사를 받게 됐으니, 보증금 정산이 언제 끝날지 기약이 없다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "14A",
+            "label": "노동청 체불임금 진정과 도매상 재고 매각으로 정식 청구하겠다고 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 3,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "legal-wage-claim",
+            "outcome_text": "“아침에 분류해 둔 최신작 테이프도 있고, 정 안 되면 노동청에 체불임금 신고 넣어서 보증금에서 압류 걸면 돼요. 걱정 마세요.”\n\n임소연 씨가 작게 웃었다. “민재 씨 정말 야무지네. 혹시… 다음 학기 복학할 때까지 우리 삼촌 작은 출판사에서 정리 알바라도 해 볼래요?”"
+          },
+          {
+            "id": "14B",
+            "label": "괜찮다고 웃어넘기고 그냥 집으로 발길을 돌린다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 2
+            },
+            "flag": "walked-away-calm",
+            "outcome_text": "“에이, 뭐 젊은 놈이 몸으로 때우면 되죠. 다른 알바 금방 구해요.”\n\n캔커피를 한 모금 마시고 자리에서 일어났다. 돈은 좀 꼬였지만, 적어도 어젯밤처럼 그 공테이프 때문에 잠 못 이룰 일은 없을 거다."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "copied-evidence",
+            "label": "점퍼 안주머니의 백업 테이프",
+            "line": "점퍼 안주머니엔 어젯밤 몰래 떠 둔 복사본 테이프가 아직 따뜻하게 남아 있었다.",
+            "choice": {
+              "id": "14E",
+              "label": "백업 테이프를 임소연 씨에게 조용히 건넨다",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "“누나, 혹시 경찰서에서 원본이 훼손될까 봐 제가 하나 더 떠 뒀어요. 이건 누나가 간직하세요.” 임소연 씨가 두 손으로 테이프를 받아 들고는 한참을 말없이 안고 있었다."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "폐업일 정오 · 셔터 내린 시네마 천국 앞",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "shutter",
+          "closed",
+          "noon",
+          "street",
+          "farewell"
+        ],
+        "visual_prompt": "closed neighborhood video rental shop in bright winter noon, steel shutter rolled all the way down with a small handwritten closing notice, young man standing with a backpack looking back once",
+        "situation": "사흘이 지나고 정오가 됐다. '시네마 천국' 셔터가 바닥까지 끝까지 내려왔다.\n\n셔터에 붙은 흰 종이엔 매직으로 '그동안 이용해 주셔서 감사합니다'라고 적혀 있다. 1층 철물점 최 씨 아저씨가 나와서 내 어깨를 툭 치고 들어갔다.\n\n가방 속엔 아까 아침 도매상에서 받은 현금과(또는 빈 지갑과), 며칠 밤을 새우며 지켜 낸 몇 장의 기록이 들어 있다. 2003년 겨울, 곧 DVD와 파일 공유가 동네 비디오가게를 전부 지워 버릴 시대다. 나는 마지막 셔터 앞에서 잠깐 멈춰 섰다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "연체 장부와 정산 내역을 셔터 틈에 꽂고 홀가분하게 돌아선다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "clean-farewell",
+            "outcome_text": "마지막 남은 장부를 정리해 가게 우편함에 꽂아 두었다. 주머니가 두둑하진 않지만, 어깨는 그 어느 때보다 가벼웠다.\n\n일주일 뒤 노동청과 오 사장 가족 쪽에서 연락이 와 밀린 알바비 백사십만 원을 전액 정산받았다. 게다가 임소연 씨가 소개해 준 출판사 알바는 시급이 훨씬 세고 따뜻했다."
+          },
+          {
+            "id": "15B",
+            "label": "챙길 돈만 챙겼으니 뒤도 안 돌아보고 신림역으로 걸어간다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -6
+            },
+            "flag": "walked-off-with-cash",
+            "outcome_text": "남의 가게 사정이야 어찌 됐든 내 등록금은 지켰다. 두둑한 지폐 묶음을 쥔 채 신림역으로 빠르게 걸었다.\n\n하지만 지하철 개찰구를 지나면서도, 반납함 구석에 붙어 있던 누런 포스트잇의 글씨가 자꾸 눈앞에 아른거렸다."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "rewind-1999",
+      "title": "1999년 되감기",
+      "hint": "돈의 유혹을 뿌리치고 정직한 선택을 세 번 이상 이어가며 평판을 높이세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "hidden_ending": {
+      "title": "되감긴 1999년 12월 31일",
+      "description": "4년 동안 덮여 있던 신림동 지하 화재의 진실이 한 알바생의 손에서 풀렸다. 정 덕배와 오진수는 법의 심판을 받았고, 임소연 씨 가족은 비로소 동생의 영정 앞에 새 꽃을 올렸다. 밀린 알바비는 전액 돌려받았고, 다음 해 봄 복학한 캠퍼스에서 나는 가끔 셔터 내린 그 골목 앞을 지나며 생각했다. 그때 VTR 재생 버튼을 누르지 않았더라면, 내 스물두 살 겨울은 훨씬 가벼웠겠지만 훨씬 비겁했을 거라고.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 56
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "시네마 천국의 마지막 손님",
+        "description": "셔터는 내려갔지만 가게가 남긴 마지막 매듭은 깨끗하게 풀렸다. 밀린 알바비는 정식 절차를 거쳐 한 푼도 빠짐없이 돌려받았고, 임소연 씨가 소개해 준 출판사 일은 내 적성에 꽤 맞았다. 이듬해 동네엔 DVD 대여점만 남았지만, 가끔 늦은 밤 빗소리가 들릴 때면 웅웅거리던 14인치 브라운관의 온기가 생각난다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 50
+          }
+        }
+      },
+      "normal": {
+        "title": "정산 완료",
+        "description": "우여곡절 끝에 가게 정리를 마치고 밀린 급여 대부분을 건졌다. 4년 전 화재 사건은 경찰 손에 넘어갔고, 나는 다음 학기 등록금을 무사히 냈다. 시네마 천국 간판이 철거되던 날, 골목을 지나며 괜히 한 번 더 올려다봤다. 그해 겨울은 그렇게 지나갔다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 45
+          }
+        }
+      },
+      "bad": {
+        "title": "내려간 셔터",
+        "description": "눈앞의 돈과 타협하거나 엉뚱한 데서 발이 묶이는 바람에 셔터만 덩그러니 내려갔다. 알바비도, 그날 밤의 진실도 흐지부지 묻혀 버렸다. 한동안 골목만 지나가도 반납함 철판 부딪히는 소리가 들리는 것 같아 돌아서 다녔다.",
+        "condition": {}
+      }
+    }
+  }
+}
