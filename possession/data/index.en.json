@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-10T19:16:54.280Z",
-  "count": 15,
-  "latest": "2026-12-11",
+  "updated_at": "2026-12-11T14:06:42.466Z",
+  "count": 16,
+  "latest": "2026-12-12",
   "games": [
+    {
+      "date": "2026-12-12",
+      "game_id": "2026-12-12",
+      "era_title": "1792: The Secret Copyist of a Hanyang Bookshop",
+      "era_hook": "A tattered manuscript arrives at night. In the margins hides a cipher from an inspector missing ten years.",
+      "era_intro": "Twelfth month of 1792, Munhyanggak, a rental bookshop tucked behind Unjongga in Hanyang. By day we copy romance tales for noblewomen; by night we transcribe clan registers for magistrates.\n\nI've held the brush here for three winters until my fingers grew calluses. Old master Heo vanished days ago to dodge debt collectors, leaving my twenty nyang in back pay up in smoke.\n\nJust as snow started falling at dusk, a man in a bamboo hat dropped off a torn bundle of hanji. No title—just one line in red ink inside the cover.\n\n'Copy one clean volume before sunrise. And never read the red dots beside the text.'",
+      "visual_era": "joseon",
+      "keywords": [
+        "Joseon 1792",
+        "Hanyang bookshop",
+        "secret copyist",
+        "era possession",
+        "story game"
+      ],
+      "page_title": "1792: The Secret Copyist of a Hanyang Bookshop",
+      "meta_description": "Hanyang, winter 1792. Copy popular tales by day and hush-hush commissions by night. Fifteen scenes triggered by a bloodstained manuscript.",
+      "trending_keywords_used": [
+        "조선 세책방",
+        "필사쟁이",
+        "암행어사 밀서"
+      ],
+      "ending_titles": {
+        "legendary": "New Brush of Gyujanggak",
+        "normal": "Copyist Past Dawn",
+        "bad": "Extinguished Lamp"
+      },
+      "secret_title": "Witness of the Red Dots",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-12.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-12-w2",
+      "week_label": "December 2026 · Week 2"
+    },
     {
       "date": "2026-12-11",
       "game_id": "2026-12-11",

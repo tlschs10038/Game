@@ -1,0 +1,982 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-12",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-11T23:05:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1792년, 한양 세책방의 비밀 필사쟁이",
+    "meta_description": "1792년 겨울 한양 운종가 뒷골목, 낮엔 패관소설을 베끼고 밤엔 의뢰서를 필사하는 세책방 필사쟁이가 되어 보세요. 피 묻은 묵서 한 권에서 시작되는 열다섯 장면.",
+    "keywords": [
+      "1792년 한양",
+      "조선 세책방",
+      "필사쟁이",
+      "시대 빙의",
+      "인터랙티브 스토리"
+    ],
+    "og_title": "1792년, 한양 세책방의 비밀 필사쟁이",
+    "og_description": "밤중에 들어온 낡은 필사 의뢰서. 여백에 10년 전 실종된 암행어사의 암구호가 적혀 있다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-12"
+  },
+  "sns_promo_post": {
+    "text": "열 장 베끼면 동전 서 푼. 그런데 오늘 밤 의뢰받은 낡은 책 여백에 10년 전 실종된 어사의 암구호가 적혀 있다. 1792년 한양 세책방, 열다섯 장면. #살아본적없는오늘 #세책방",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#세책방",
+      "#1792년"
+    ]
+  },
+  "game_data": {
+    "era_title": "1792년, 한양 세책방의 비밀 필사쟁이",
+    "era_hook": "밤중에 들어온 낡은 필사 의뢰서. 여백에 10년 전 실종된 어사의 암구호가 적혀 있다.",
+    "era_intro": "1792년 섣달, 한양 운종가 뒷골목 ‘문향각(文香閣)’. 낮엔 여염집 안방에 들어가는 연애소설을 베껴 세주고, 밤엔 관아 나리들이 시키는 족보와 문집을 필사해 주는 곳이다.\n\n나는 여기서 손끝에 굳은살이 배도록 붓을 잡는 삼 년 차 필사쟁이다. 늙은 주인장 허 노인은 빚쟁이 등쌀에 며칠째 행방이 묘연하고, 밀린 품삯 스무 냥은 기약이 없다.\n\n초저녁 눈발이 날릴 때, 삿갓을 푹 눌러쓴 사내가 다 찢어진 한지 묶음 하나를 던져 놓고 갔다. 서책 제목도 없이 표지 안쪽에만 붉은 먹으로 한 줄이 적혀 있었다.\n\n‘내일 해 뜨기 전까지 사본 한 부만 베껴 두어라. 단, 원문 곁의 붉은 점은 절대 읽지 말 것.’",
+    "era_visual_style": "late-Joseon Hanyang alley bookshop at snowy night, oil lamp glow on hanji paper and brush, stacked stitched books, wooden lattice door, warm amber and indigo shadow, cinematic",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "조선 세책방",
+      "필사쟁이",
+      "암행어사 밀서"
+    ],
+    "starting_stats": {
+      "health": 35,
+      "wealth": 38,
+      "luck": 44,
+      "reputation": 42
+    },
+    "game_over_reason": "기름불이 꺼진 세책방 뒤뜰에, 붓을 쥔 내 손과 장부의 진실이 함께 묻혔다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "첫날 해시 초 · 문향각 들창 앞",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "hanok",
+          "books",
+          "lamp",
+          "snow"
+        ],
+        "visual_prompt": "late-Joseon Korean bookshop interior at night, calligraphy copyist holding a worn stitched manuscript by flickering oil lamp, snow falling outside wooden lattice window, dramatic warm and indigo shadows",
+        "situation": "기름 등잔 불빛이 한지 위에서 흔들린다. 사내가 놓고 간 책은 겉보기엔 평범한 농서(農書)인데, 장마다 붉은 먹점이 찍힌 글자만 이어 읽으면 말이 달라진다.\n\n‘선혜청 쌀 삼천 석 · 임자년 횡령 · 증인 유 서리.’\n\n붓을 잡은 손끝이 서늘해졌다. 열 해 전 충청도 암행어사로 나갔다가 강물에 빠져 죽었다던 정 어사의 마지막 수첩이다. 그때 갑자기 삐걱, 문향각 바깥 들창이 열리더니 포도청 군졸 복장의 사내가 문틈으로 고개를 들이밀었다.\n\n“이봐, 허 노인 아직 안 들어왔나? 방금 삿갓 쓴 놈 하나 이 골목으로 들어가는 걸 봤는데.”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "농서 사본을 앞에 펼쳐 덮고 아무도 못 봤다고 시치미를 뗀다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "hid-manuscript-early",
+            "outcome_text": "얼른 붉은 점이 찍힌 장을 뒤집어 엎고 평범한 춘향전 필사본을 위에 올렸다. 군졸은 등잔 불빛 너머 책상 위를 훑어보더니 혀를 찼다.\n\n“겨우 소설이나 베끼는 놈이군. 수상한 놈 오면 바로 鐘樓(종루) 초소로 기별해.”"
+          },
+          {
+            "id": "1B",
+            "label": "방금 책만 맡기고 갔다고 말하며 사내의 행색을 슬쩍 떠본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -1
+            },
+            "flag": "tipped-guard-early",
+            "outcome_text": "군졸의 눈빛이 매섭게 빛났다. 내 손목 근처를 훑어보더니 동전 두 푼을 던져 주었다.\n\n“그 자가 새벽에 찾으러 오거든 붙잡아 두지 말고 바로 종로 끄트머리 육의전 뒷집으로 사람 보내라. 말 새면 네 모가지도 성치 않아.”"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "첫날 자시 · 책장 뒤 골방",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ink",
+          "paper",
+          "night",
+          "desk",
+          "secret"
+        ],
+        "visual_prompt": "Joseon scholar copyist examining a secret ledger under an oil lamp in a small hidden backroom surrounded by tall book stacks",
+        "situation": "군졸이 골목을 빠져나가자 등줄기에 식은땀이 흘렀다. 그냥 돈이나 받고 묵묵히 베껴 주려 했는데, 이 책은 건드리면 목숨이 날아가는 물건이다.\n\n책 맨 뒷장에는 찢어진 한지 조각이 하나 더 끼워져 있었다. ‘남대문 밖 서책 도매상 박 서방에게 이 책의 값을 치르시오’라는 허 노인의 필체.\n\n허 노인이 빚 때문에 도망친 게 아니라, 이 장부 때문에 몸을 피한 거다. 밀린 품삯 스무 냥도 어쩌면 그 도매상이 쥐고 있을지 모른다. 지금 당장 사본을 어떻게 처리할지 정해야 한다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "2A",
+            "label": "붉은 점 암호까지 빼놓지 않고 몰래 사본 두 부를 베껴 둔다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "copied-secret-double",
+            "outcome_text": "손가락이 얼어붙는 줄도 모르고 붓을 놀렸다. 삿갓 쓴 사내에게 줄 사본 한 부와, 내가 품속에 감출 진본 대조본 한 부. 먹물이 마르기도 전에 닭이 첫 울음을 울었다."
+          },
+          {
+            "id": "2B",
+            "label": "위험한 붉은 점은 뺀 평범한 농서로만 베껴서 손 털 준비를 한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "skipped-cipher-copy",
+            "outcome_text": "남의 원한에 내 목을 걸 순 없다. 붉은 점은 일부러 뭉개 버리고 깔끔한 농서 한 권만 완성했다. 품삯만 받아 챙기면 그만이다."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "첫날 축시 · 기름 젖은 표지 앞",
+        "visual_group": "rest",
+        "visual_tags": [
+          "book",
+          "candle",
+          "clue",
+          "ink",
+          "hands"
+        ],
+        "visual_prompt": "close up of old Joseon hanji book cover stained with lamp oil, copyist wiping the stain with a cloth to reveal hidden red seal characters",
+        "situation": "원본 책 표지 안쪽이 기름때와 그을음으로 시커멓게 뭉개져 있었다. 그런데 촛불에 비춰 보니 그을음 아래 희미한 붉은 인주 자국이 비친다.\n\n부엌에서 가져온 마른 짚재와 솜뭉치로 살살 문지르면 기름때만 걷어낼 수 있을 것 같다. 힘을 너무 주면 종이가 찢어져 이름이 날아간다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "표지 안쪽의 기름때를 살살 닦아 숨겨진 인주 글씨를 확인하세요.",
+          "hint": "표면을 여러 번 문질러 가려진 글자를 드러내세요. (키보드: 방향키 + 엔터)",
+          "data": {
+            "text": "어사 정윤 · 비자금 궤짝 · 보물 창고 열쇠"
+          },
+          "win": {
+            "text": "기름때가 걷히자 선명한 붉은 글씨가 떠올랐다. ‘어사 정윤 · 비자금 궤짝 · 사헌부 직계 제보.’ 10년 전 실종된 어사가 직접 찍은 낙관이었다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            }
+          },
+          "lose": {
+            "text": "손힘이 세서 한지가 얇게 벗겨졌다. ‘어사 정윤’ 네 글자만 간신히 읽혔다.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "낙관의 결을 한지에 탁본으로 떠서 허리춤에 숨긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "rubbed-seal-copy",
+            "outcome_text": "얇은 백지에 먹을 옅게 묻혀 어사의 낙관을 그대로 떠냈다. 이것만 있으면 누구 앞에서도 이 책이 진짜라는 걸 증명할 수 있다."
+          },
+          {
+            "id": "3B",
+            "label": "표지를 다시 덮어 모른 척하고 새벽 손님을 기다린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "아는 게 많을수록 밤길이 짧아진다. 표지를 꾹 눌러 덮고 화롯불에 언 손만 녹였다."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": true,
+        "scene": "이튿날 묘시 · 동트기 전 가게 앞",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "dawn",
+          "snow",
+          "visitor",
+          "street",
+          "tension"
+        ],
+        "visual_prompt": "snowy Joseon Hanyang street at blue dawn, young woman in dark cloak knocking on bookshop wooden door looking around nervously",
+        "situation": "동이 트기 직전, 눈 쌓인 골목을 밟고 온 건 어제 그 삿갓 쓴 사내가 아니었다.\n\n남색 장옷을 둘러쓴 젊은 여인이 문틈으로 뛰어들듯 들어오더니 빗장을 걸었다. 뺨이 얼어 빨간데 눈빛만은 서슬이 퍼렇다.\n\n“그 책… 우리 오라버니 수첩이지요? 어젯밤 사내가 포도청에 쫓겨 여기 던져 놓고 갔을 겁니다.”\n\n그녀의 소매 끝이 찢어져 피가 배어 있었다. 10년 전 억울하게 죽은 정윤 어사의 누이, 정서연 아씨였다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "안심시키고 정 어사의 수첩이 여기 있음을 솔직히 털어놓는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "trusted-seoyeon",
+            "outcome_text": "아씨의 눈시울이 순식간에 붉어졌다. 품에서 은가락지 하나를 빼어 내게 쥐여 주려다 말고, 작은 쪽지 한 장을 건넸다.\n\n“고맙소. 이 책 때문에 어제 육의전 도가(都家) 주인 송 대감이 군졸을 풀었소. 조심하시오, 송 대감은 관아 사람 목도 치는 자요.”"
+          },
+          {
+            "id": "4B",
+            "label": "모르는 책이라며 돌려보내고 목숨부터 부지한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "flag": "turned-away-seoyeon",
+            "outcome_text": "“아씨, 여긴 그냥 소설 베끼는 뎁니다.” 냉정하게 고개를 저었다. 정서연 아씨는 실망한 기색을 감추지 못한 채 눈발 속으로 되돌아 나갔다."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "이튿날 진시 · 운종가 끄트머리",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "market",
+          "guards",
+          "snow",
+          "morning",
+          "confrontation"
+        ],
+        "visual_prompt": "Joseon market street in snowy morning, wealthy merchant in silk robe flanked by armed guards confronting a humble book copyist outside the shop",
+        "situation": "아침 밥술도 뜨기 전에 문향각 앞이 시끄러워졌다. 비단 도포를 걸친 중년 사내가 하인 넷을 거느리고 들이닥친 것이다. 육의전의 실세 송 대감이었다.\n\n“허 노인이 빚을 갚지 못해 이 가게 문서는 내 손에 넘어왔다. 당장 가게에 있는 낡은 서책들을 전부 내놓아라. 사헌부 나리께 바칠 게 있어서 말이지.”\n\n송 대감의 눈이 내 손끝과 책상 서랍을 뚫어질 듯 훑었다. 뒤에 선 하인 하나가 몽둥이를 고쳐 쥐었다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "5A",
+            "label": "법도대로 관아 문서 없이는 책 한 권도 못 내준다고 버틴다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "송 대감의 턱수염이 바르르 떨렸다. 하인이 내 어깨를 밀쳐 바닥에 넘어뜨렸지만, 골목 구경꾼들이 모여들자 체면 때문인지 더 치진 못하고 물러났다.\n\n“해 질 녘까지 다시 온다. 뼈 추릴 생각이나 해.”"
+          },
+          {
+            "id": "5B",
+            "label": "허 노인이 남긴 가짜 족보 묶음을 슬쩍 넘겨 시간을 번다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 3,
+              "luck": 2,
+              "reputation": 0
+            },
+            "flag": "fooled-song-ledger",
+            "outcome_text": "“대감님, 어젯밤 찾으시던 게 이 낡은 장부 맞습니까?” 먼지 풀풀 나는 빚 문서를 내밀자 송 대감이 만족스레 낚아채 갔다. 속은 걸 알기 전에 반나절은 벌었다."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "trusted-seoyeon",
+            "label": "정서연 아씨가 준 쪽지",
+            "line": "소매 속에서 아까 아씨가 몰래 건넨 작은 쪽지가 만져졌다. ‘송 대감은 10년 전 남강(南江) 나룻배 얘기를 꺼내면 얼굴이 굳습니다.’",
+            "choice": {
+              "label": "“남강 나룻배에서 잃어버린 쌀이 몇 석이었더라?” 슬쩍 떠본다",
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 5
+              },
+              "outcome_text": "‘남강 나룻배’ 네 글자가 떨어지자 송 대감의 입꼬리가 딱 멈췄다. 구경꾼들이 술렁이기 시작하자 송 대감은 헛기침만 남긴 채 급히 돌아섰다."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "이튿날 사시 · 허 노인의 비밀 궤짝 앞",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "chest",
+          "lock",
+          "wood",
+          "backroom",
+          "puzzle"
+        ],
+        "visual_prompt": "traditional Joseon wooden document chest with a four-character brass combination lock in a sunlit backroom",
+        "situation": "송 대감이 물러난 틈을 타, 허 노인이 쓰던 안방 벽장 밑을 뒤졌다. 마루 널빤지 하나가 들썩이더니 놋쇠 자물쇠가 채워진 작은 오동나무 궤짝이 나왔다.\n\n자물쇠 곁엔 붓으로 쓴 짧은 구절이 붙어 있다. ‘서책을 베낀 해(1792)의 네 자리 수, 간지 대신 숫자로.’",
+        "visual_category": "event",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "올해 연도 네 자리(1792)를 맞춰 허 노인의 궤짝을 여세요.",
+          "hint": "숫자 네 칸을 돌려 1792를 맞춘 뒤 열기를 누르세요. (키보드: 방향키 + 엔터)",
+          "data": {
+            "answer": "1792",
+            "digits": 4
+          },
+          "win": {
+            "text": "찰칵! 묵직한 놋쇠 걸쇠가 풀렸다. 궤짝 안엔 밀린 품삯 스무 냥짜리 어음과, 10년 전 선혜청 쌀 빼돌린 내역의 원본 영수증 두 장이 들어 있었다!",
+            "stat_change": {
+              "wealth": 4,
+              "luck": 4
+            }
+          },
+          "lose": {
+            "text": "자물쇠가 뻑뻑해 어긋났다. 옆판 나무 틈을 칼끝으로 벌려 겨우 종이 몇 장만 빼냈다.",
+            "stat_change": {
+              "health": -3
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "선혜청 영수증을 품에 넣고 남대문 도매상 박 서방을 찾아간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "found-receipts",
+            "outcome_text": "찬 바람을 가르며 남대문 밖으로 달렸다. 박 서방은 영수증을 보자마자 얼굴이 하얗게 질리더니 뒷방으로 나를 끌고 들어갔다."
+          },
+          {
+            "id": "6B",
+            "label": "어음만 챙겨 두고 가게 뒷정리부터 마저 한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 3,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "영수증은 다시 궤짝 깊숙이 감췄다. 당장 배부터 채워야 다음 수를 두지."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "이튿날 오시 · 남대문 밖 세책 도매상",
+        "visual_group": "deal",
+        "visual_tags": [
+          "shop",
+          "merchant",
+          "paper",
+          "noon",
+          "meeting"
+        ],
+        "visual_prompt": "Joseon wholesale paper and book warehouse outside Namdaemun gate, bundles of hanji paper, cautious merchant speaking in low voice",
+        "situation": "남대문 밖 도매상 박 서방은 허 노인의 오랜 벗이었다. 한지 뭉치 뒤에 숨은 허 노인이 핼쑥한 얼굴로 걸어 나왔다.\n\n“네가 그걸 들고 올 줄은 몰랐다. 송 대감 놈이 10년 전 정 어사를 물에 빠뜨린 뒤로 내 목숨까지 노리고 있어.”\n\n허 노인은 오늘 밤 사헌부 감찰 나리가 암행 순찰을 돈다는 귀띔을 해 주었다. 대신 송 대감도 이미 눈치를 채고 길목을 막고 있단다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "7A",
+            "label": "허 노인에게 사헌부에 직접 증언해 달라고 설득한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "persuaded-heo",
+            "outcome_text": "허 노인이 한참 동안 내 눈을 들여다보더니 깊이 한숨을 쉬었다.\n\n“그래, 늙은이가 비겁하게 숨어만 살 순 없지. 오늘 밤 유시(酉時)에 남산 골목 느티나무 아래서 만나자.”"
+          },
+          {
+            "id": "7B",
+            "label": "밀린 품삯 스무 냥부터 지금 당장 정산해 달라고 요구한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": -4
+            },
+            "flag": "took-backpay-early",
+            "outcome_text": "허 노인은 씁쓸하게 웃더니 품에서 엽전 꾸러미 스무 냥을 꺼내 주었다.\n\n“네 몫은 챙겨야지. 난 이 길로 시골로 내려갈 테니 너도 몸 조심해라.”"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "이튿날 미시 · 청계천 수표교 아래",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "bridge",
+          "snow",
+          "ambush",
+          "alley",
+          "danger"
+        ],
+        "visual_prompt": "stone bridge over frozen stream in Joseon Seoul, two thugs blocking the narrow path under snow, tense standoff",
+        "situation": "문향각으로 돌아가는 길, 수표교 다리 아래에서 험상궂은 사내 둘이 앞을 가로막았다. 송 대감이 보낸 왈패들이었다.\n\n“필사쟁이 총각, 아까 대감님께 넘긴 장부가 가짜라며? 품속에 든 진짜배기 순순히 내놓고 지나가자.”\n\n칼집을 쥔 손에 힘이 들어갔다. 뒤로 도망치기엔 다리 위 얼음이 미끄럽다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "8A",
+            "label": "먹물 병을 왈패 얼굴에 뿌리고 시장 인파 속으로 내달린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "check": {
+              "stat": "luck",
+              "base": 62
+            },
+            "outcome_text": "검은 먹물이 눈앞을 가리자 왈패가 비명을 질렀다. 그 틈에 얼어붙은 돌계단을 뛰어올라 시전 난전 사이로 몸을 날렸다."
+          },
+          {
+            "id": "8B",
+            "label": "가진 엽전 몇 푼을 길바닥에 뿌려 시선을 돌린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -5,
+              "luck": 1,
+              "reputation": 0
+            },
+            "outcome_text": "동전 굴러가는 소리에 왈패 하나가 고개를 돌린 순간 뒷골목 담을 넘었다. 주머니는 가벼워졌지만 뼈는 성하다."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "이튿날 신시 · 사헌부 감찰 처소 담장 밖",
+        "visual_group": "deal",
+        "visual_tags": [
+          "seal",
+          "document",
+          "official",
+          "courtyard",
+          "snow"
+        ],
+        "visual_prompt": "Joseon government office wooden table, red wax seal stamp pressing onto official petition paper beside calligraphy brush",
+        "situation": "구사일생으로 빠져나와 사헌부 서리에게 탄원서를 올리려는데, 서리가 인장 없는 사본은 접수조차 안 된다며 손사래를 쳤다.\n\n다행히 아까 정 어사 낙관에 맞춘 대조본과 탄원서 양식이 준비되어 있다. 흔들리지 않게 정위치에 인장을 꾹 눌러 찍어야 접수관이 거절하지 못한다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "탄원서 끝자락 결재란 정위치에 대조 낙관을 찍으세요.",
+          "hint": "가운데 원이 겹치는 순간 클릭하거나 스페이스/엔터를 누르세요.",
+          "data": {},
+          "win": {
+            "text": "반듯하고 선명한 붉은 인장이 한지 위에 찍혔다. 사헌부 서리가 인장을 확인하더니 눈이 휘둥그레져 안쪽 방으로 뛰어 들어갔다.",
+            "stat_change": {
+              "reputation": 5,
+              "luck": 2
+            }
+          },
+          "lose": {
+            "text": "손이 떨려 인장이 비뚤어졌지만, 서리가 글씨를 읽고는 일단 사본함에 꽂아 두었다.",
+            "stat_change": {
+              "reputation": 1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "감찰 나리가 나올 때까지 찬 마당에서 꿇어 기다린다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "met-inspector",
+            "outcome_text": "무릎이 시려 올 즈음, 조복을 걸친 이 감찰이 직접 나와 내 손을 붙들어 일으켰다.\n\n“10년 만에 정윤 선배의 필적을 다시 보는군. 오늘 밤 자시, 육의전 창고를 덮칠 테니 증인들과 함께 오너라.”"
+          },
+          {
+            "id": "9B",
+            "label": "접수만 시켜 두고 몸을 숨기러 문향각으로 돌아간다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "감찰이 움직이길 기다리는 수밖에 없다. 어두워진 골목을 따라 세책방으로 조용히 숨어들었다."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "이튿날 유시 · 눈 내리는 남산 밑 느티나무",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "tree",
+          "night",
+          "snow",
+          "lantern",
+          "ally"
+        ],
+        "visual_prompt": "giant ancient zelkova tree in snowy Joseon night, three figures meeting quietly by paper lantern light",
+        "situation": "약속한 유시, 남산 밑 느티나무 아래엔 정서연 아씨와(또는 어둠 속 그림자뿐인) 포도청 군졸 두 명이 이미 와 있었다.\n\n그때 저 멀리 골목 어귀에서 횃불 열여섯 개가 일제히 켜졌다. 송 대감이 사병들을 이끌고 이쪽을 포위하듯 조여 오고 있었다. 이 위기를 넘겨야 사헌부 감찰과 합류할 수 있다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "10A",
+            "label": "세책방의 빈 등불에 기름을 부어 반대편 언덕에 던져 시선을 끈다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "언덕 숲이 붉게 타오르자 송 대감의 사병 절반이 그쪽으로 우르르 몰려갔다. 그 틈을 타 우리는 개울가 수로로 빠져나왔다."
+          },
+          {
+            "id": "10B",
+            "label": "정 어사의 원문은 사헌부에 맡겼다고 크게 외쳐 기선을 제압한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "송 대감이 흠칫하며 말머리를 멈췄다. 사병들이 우왕좌왕하는 사이, 골목 뒤에서 달려온 정서연 아씨의 인솔로 안전가옥으로 피했다."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "persuaded-heo",
+            "label": "허 노인의 지름길 안내",
+            "line": "약속대로 느티나무 뒤편에서 횃불을 들고 기다리던 허 노인이 손을 흔들며 작은 쪽문을 열었다.",
+            "choice": {
+              "label": "허 노인이 열어 준 한지 창고 비밀 통로로 빠져나간다",
+              "stat_change": {
+                "health": 3,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 4
+              },
+              "outcome_text": "송 대감 사병들이 골목 입구만 지키고 있는 사이, 허 노인의 안내로 창고 밑 배수로를 타고 감찰 숙소까지 땀 한 방울 안 흘리고 닿았다."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "이튿날 술시 · 육의전 뒷방 은밀한 회동",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "silver",
+          "scale",
+          "bribe",
+          "candle",
+          "temptation"
+        ],
+        "visual_prompt": "brass balance scale on wooden table in Joseon merchant room, shiny silver ingots on one side and bound secret manuscript on the other",
+        "situation": "사헌부가 움직이기 직전, 송 대감이 최후의 수로 은밀히 나를 불렀다. 방 한가운데 놋쇠 저울 위엔 은자 오십 냥이 번쩍이고, 반대편 접시엔 내가 베낀 사본이 놓여 있다.\n\n“평생 붓이나 빨다 굶어 죽을 텐가? 이 은자만 받아 들고 내일 새벽 배로 평양만 내려가면, 평생 기와집에서 먹고살 걸세.”\n\n유혹이 묵직하다. 저울의 균형처럼 마음도 한쪽으로 기운다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "양심이냐 은자 오십 냥이냐. 추를 올려 저울 양쪽 무게(12냥)를 맞추세요.",
+          "hint": "추를 눌러 오른쪽 접시에 올리거나 내리며 12를 맞추세요.",
+          "data": {
+            "left": 12,
+            "weights": [
+              2,
+              4,
+              5,
+              8
+            ]
+          },
+          "win": {
+            "text": "저울이 흔들림 없이 수평을 잡았다. 은자의 무게보다 그 붉은 점에 담긴 한 사람의 억울함이 결코 가볍지 않다는 걸 깨달았다.",
+            "stat_change": {
+              "reputation": 4,
+              "luck": 2
+            }
+          },
+          "lose": {
+            "text": "저울이 한쪽으로 쿵 기울었다. 순간 손끝이 떨려 호흡을 고르고 나서야 대답을 꺼냈다.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "은자를 밀어내고 “사람 목숨 값은 냥으로 못 친다”고 거절한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 7
+            },
+            "flag": "refused-silver",
+            "outcome_text": "송 대감의 얼굴이 흙빛으로 변했다. “어리석은 놈! 네가 오늘 밤을 넘길 것 같으냐!” 호위 무사들이 칼을 빼 들었지만, 문밖에서 이미 발소리가 울리고 있었다."
+          },
+          {
+            "id": "11B",
+            "label": "은자 오십 냥을 챙겨 받고 사본만 슬쩍 내어준다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 18,
+              "luck": -6,
+              "reputation": -10
+            },
+            "flag": "took-silver-bribe",
+            "outcome_text": "묵직한 은자 꾸러미가 소매 속으로 들어왔다. 송 대감은 썩소를 지으며 사본을 화로에 던져 태웠다. 잿더미가 된 한지 조각이 밤공기로 흩어졌다."
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "이튿날 해시 · 육의전 비밀 곡식 창고 앞",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "warehouse",
+          "night",
+          "torches",
+          "soldiers",
+          "raid"
+        ],
+        "visual_prompt": "Joseon government inspectors and soldiers with torches surrounding a large timber rice warehouse at snowy night",
+        "situation": "자정이 가까워지자 사헌부 감찰과 금부 도사들이 횃불을 들고 육의전 뒷창고를 에워쌌다. 그런데 창고 문이 이중 철문으로 잠겨 있고, 안에서 장부를 태우는 매캐한 연기 냄새가 새어 나왔다!\n\n“불을 끄기 전에 창고 안으로 들어가야 한다! 어서 저 옆쪽 보조 창고 문 열쇠를 찾아!”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "12A",
+            "label": "물통을 끼얹으며 창고 기둥 틈을 비집고 들어가 장부함을 꺼낸다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 6
+            },
+            "check": {
+              "stat": "health",
+              "base": 65
+            },
+            "outcome_text": "매운 연기를 마시며 몸을 던졌다. 불길이 번지기 직전, 옻칠한 이중 장부함 세 개를 끌어안고 마당으로 굴러 나왔다."
+          },
+          {
+            "id": "12B",
+            "label": "문밖에서 군졸들에게 지름길과 환기창 위치를 알려 준다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "세책방에서 본 도면 기억을 떠올려 뒷담 쪽 물구멍을 짚어 주었다. 군졸들이 도끼로 자물쇠를 부수고 불길을 잡았다."
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "사흘째 자시 · 불 탄 창고 안 철제 궤짝",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "key",
+          "iron",
+          "box",
+          "smoke",
+          "truth"
+        ],
+        "visual_prompt": "charred iron lockbox inside a Joseon warehouse, hand turning a brass key carefully in the lock",
+        "situation": "연기가 걷힌 창고 한구석에서 타지 않은 작은 철제 궤짝이 하나 나왔다. 자물쇠 구멍이 그을음으로 빡빡하게 굳어 있어, 섣불리 비틀면 열쇠가 부러질 판이다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "열쇠가 부러지지 않게 결을 맞춰 철제 궤짝을 여세요.",
+          "hint": "열쇠를 알맞은 각도로 돌린 뒤 클릭하세요. (키보드: 방향키 + 엔터)",
+          "data": {},
+          "win": {
+            "text": "끼이익, 녹슨 쇳소리와 함께 뚜껑이 열렸다. 그 안엔 선혜청 쌀 횡령을 지시한 당상관들의 연명장과 정윤 어사의 진짜 관인이 고스란히 들어 있었다!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 5
+            }
+          },
+          "lose": {
+            "text": "열쇠 끝이 살짝 휘어 금부 군졸이 정으로 자물쇠를 깨야 했다. 그래도 안쪽 문건 절반은 건졌다.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "그 자리에서 이 감찰에게 연명장과 관인을 모두 인계한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "handed-full-evidence",
+            "outcome_text": "이 감찰이 연명장을 받아 들며 깊이 고개를 숙였다. “한 사람의 필사쟁이가 10년 묵은 한을 풀었구나. 임금님께 이 공을 낱낱이 아뢸 것이다.”"
+          },
+          {
+            "id": "13B",
+            "label": "당상관 이름 적힌 한 장만 빼내어 훗날을 기약한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -5
+            },
+            "outcome_text": "혹시 모를 뒤탈을 대비해 큰물고기 이름 한 줄만 소매에 숨겼다. 당장은 조용하겠지만 등 뒤가 영 찜찜하다."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "사흘째 묘시 · 새벽 눈 그친 사헌부 앞마당",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "morning",
+          "snow",
+          "official",
+          "sunlight",
+          "relief"
+        ],
+        "visual_prompt": "clear sunny winter morning in Joseon courtyard after snowfall, young copyist and noblewoman standing together holding warm tea",
+        "situation": "사흘 밤낮이 지나고 마침내 눈이 그쳤다. 송 대감과 연루된 관원들이 줄줄이 압송되는 소리가 담장 너머로 들렸다.\n\n정서연 아씨가 오라버니의 누명을 벗긴 기쁨에 젖어 두 손에 따뜻한 생강차를 들려주었다.\n\n“고맙소. 그런데 허 노인 가게도 문 닫고 밀린 품삯은 어찌 되는 겁니까?”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "14A",
+            "label": "관아의 포상금과 규장각(奎章閣) 서리 필사 자리를 청해 본다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 4,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "“아씨, 전 붓 잡는 재주 하나는 자신 있습니다. 이 감찰 나리께 규장각 정서(正書) 자리나 한 자리 알아봐 달라고 청해 보려구요.” 아씨가 환하게 웃으며 고개를 끄덕였다."
+          },
+          {
+            "id": "14B",
+            "label": "그냥 조용히 세책방으로 돌아가 밀린 소설이나 마저 베끼겠다고 한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 2,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "“높은 양반들 곁은 춥습니다. 전 따뜻한 화롯가에서 연애소설이나 베끼는 게 체질이네요.” 생강차를 한 모금 마시니 온몸이 노곤해졌다."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "copied-secret-double",
+            "label": "품속의 진본 대조본",
+            "line": "첫날 밤 손이 얼도록 두 부씩 베껴 두었던 진본 대조본이 가슴팍에서 바스락거렸다.",
+            "choice": {
+              "label": "가슴에 숨긴 대조본 한 부를 정서연 아씨에게 건넨다",
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "“아씨, 관아에 넘긴 것 말고 오라버니 마지막 필적을 제가 하나 더 떠 두었습니다. 이건 가문에 간직하세요.” 아씨가 두 손으로 책을 안고 한참을 울었다."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "사흘째 오시 · 햇살 드는 문향각 처마 밑",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "bookshop",
+          "sunlight",
+          "winter",
+          "brush",
+          "peace"
+        ],
+        "visual_prompt": "traditional Joseon bookshop storefront in bright winter sunlight, clean stacks of books and calligraphy brushes, copyist smiling peacefully",
+        "situation": "사흘 만에 돌아온 운종가 뒷골목. 밤새 내린 눈이 처마 끝에서 맑은 고드름으로 녹아내리고 있다.\n\n책상 위에는 아직 마저 베끼지 못한 ‘구운몽’ 한 권과 새 먹이 놓여 있다. 나는 붓을 들어 먹물을 듬뿍 찍은 뒤, 새 백지 첫 줄을 내려다보았다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "정윤 어사의 이름을 문향각 서책 기록부 첫머리에 몰래 남겨 둔다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 6
+            },
+            "flag": "recorded-memorial",
+            "outcome_text": "누구도 보지 않는 장부 끝자락에 또박또박 적었다. ‘임자년 겨울, 정 어사의 뜻을 잇다.’ 일주일 뒤 사헌부에서 보낸 포상금과 규장각 필사 임명장이 대문에 당도했다."
+          },
+          {
+            "id": "15B",
+            "label": "이젠 다 잊고 밀린 춘향전 필사본을 빠르게 끝내 돈을 받는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 5,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "세상은 변하지 않는다. 내 손끝에서 나가는 글자만 돈이 되면 그만이다. 붓을 빠르게 놀려 오전 안에 세 권을 마저 끝냈다."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "joseon-red-ink",
+      "title": "붉은 점의 증인",
+      "hint": "은자의 유혹을 거절하고 정직한 선택을 세 번 이상 이어가며 높은 평판을 얻으세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "hidden_ending": {
+      "title": "다시 쓰인 정윤 어사 실록",
+      "description": "10년 동안 강물 아래 묻혀 있던 충청도 암행어사의 진실이 운종가 골목 필사쟁이의 붓끝에서 되살아났다. 송 대감과 탐관오리들은 모두 옥에 갇혔고, 정서연 아씨 집안은 비로소 복권되었다. 임금의 특명으로 규장각 서리 자리를 받은 나는, 그해 겨울 궁궐 뜰에 쌓인 눈을 보며 생각했다. 그날 밤 붉은 점을 그냥 못 본 척했더라면, 평생 남의 글자만 베끼다 내 이름은 한 줄도 못 남겼을 거라고.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 56
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "규장각의 새 붓",
+        "description": "운종가 골목에서 붓을 쥐던 필사쟁이가 나라의 문서를 쓰는 규장각 서리가 되었다. 밀린 품삯 대신 두둑한 포상금을 받았고, 10년 묵은 억울함도 말끔히 씻어 냈다. 이따금 문향각 앞을 지날 때면 허 노인과 차를 나누며 그해 섣달의 눈보라를 떠올린다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 50
+          }
+        }
+      },
+      "normal": {
+        "title": "새벽을 건넌 필사쟁이",
+        "description": "우여곡절 끝에 목숨을 부지하고 밀린 품삯도 챙겼다. 사헌부가 움직여 사건은 일단락되었고, 문향각도 다시 문을 열었다. 손끝의 먹물 자국은 쉽게 지워지지 않지만, 섣달 추위는 무사히 넘겼다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 45
+          }
+        }
+      },
+      "bad": {
+        "title": "꺼진 등잔불",
+        "description": "눈앞의 은자에 흔들리거나 섣불리 움직이다가 세책방의 촛불마저 꺼지고 말았다. 10년 전 어사의 밀서도, 내 품삯 스무 냥도 잿더미와 함께 흩어졌다. 그날 이후 운종가 뒷골목엔 아무도 붓을 잡지 않았다.",
+        "condition": {}
+      }
+    }
+  }
+}

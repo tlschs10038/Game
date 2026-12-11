@@ -1,0 +1,982 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-12",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-11T23:06:28+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1792: The Secret Copyist of a Hanyang Bookshop",
+    "meta_description": "Hanyang, winter 1792. Copy popular tales by day and hush-hush commissions by night. Fifteen scenes triggered by a bloodstained manuscript.",
+    "keywords": [
+      "Joseon 1792",
+      "Hanyang bookshop",
+      "secret copyist",
+      "era possession",
+      "story game"
+    ],
+    "og_title": "1792: The Secret Copyist of a Hanyang Bookshop",
+    "og_description": "A tattered manuscript arrives at night. In the margins hides a cipher from an inspector missing ten years.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-12"
+  },
+  "sns_promo_post": {
+    "text": "Three coins for ten pages—until a worn manuscript arrives with a dead inspector's cipher in the margins. Hanyang, 1792. Fifteen scenes. #AnUnlivedToday #Joseon",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Joseon",
+      "#1792"
+    ]
+  },
+  "game_data": {
+    "era_title": "1792: The Secret Copyist of a Hanyang Bookshop",
+    "era_hook": "A tattered manuscript arrives at night. In the margins hides a cipher from an inspector missing ten years.",
+    "era_intro": "Twelfth month of 1792, Munhyanggak, a rental bookshop tucked behind Unjongga in Hanyang. By day we copy romance tales for noblewomen; by night we transcribe clan registers for magistrates.\n\nI've held the brush here for three winters until my fingers grew calluses. Old master Heo vanished days ago to dodge debt collectors, leaving my twenty nyang in back pay up in smoke.\n\nJust as snow started falling at dusk, a man in a bamboo hat dropped off a torn bundle of hanji. No title—just one line in red ink inside the cover.\n\n'Copy one clean volume before sunrise. And never read the red dots beside the text.'",
+    "era_visual_style": "late-Joseon Hanyang alley bookshop at snowy night, oil lamp glow on hanji paper and brush, stacked stitched books, wooden lattice door, warm amber and indigo shadow, cinematic",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "조선 세책방",
+      "필사쟁이",
+      "암행어사 밀서"
+    ],
+    "starting_stats": {
+      "health": 35,
+      "wealth": 38,
+      "luck": 44,
+      "reputation": 42
+    },
+    "game_over_reason": "In the cold courtyard where the oil lamp died, both my brush and the ledger's truth were buried together.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Night 1 · 9:30 p.m. · Front lattice window",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "hanok",
+          "books",
+          "lamp",
+          "snow"
+        ],
+        "visual_prompt": "late-Joseon Korean bookshop interior at night, calligraphy copyist holding a worn stitched manuscript by flickering oil lamp, snow falling outside wooden lattice window, dramatic warm and indigo shadows",
+        "situation": "The oil lamp flickers over the hanji sheets. At a glance it's an ordinary farming manual—yet stringing together only the characters marked with red ink dots spells something else entirely.\n\n'Three thousand sacks of Tribute Grain · Embezzled Year Imja · Witness Clerk Yu.'\n\nMy fingers went cold around the brush. This was the last notebook of Inspector Jung, who supposedly drowned ten years ago. Right then, the outer shutter creaked open and a police runner poked his head in.\n\n“Hey, is old Heo back? I just saw a fellow in a bamboo hat duck down this alley.”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Flip the manuscript face down and play dumb",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "hid-manuscript-early",
+            "outcome_text": "I flipped the red-dotted sheet under a harmless romance draft. The runner squinted across the desk and clicked his tongue.\n\n“Just scribbling trashy novels, huh. If anyone shady shows up, send word to the Jongno watchpost.”"
+          },
+          {
+            "id": "1B",
+            "label": "Say he only left a book and probe who the man was",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -1
+            },
+            "flag": "tipped-guard-early",
+            "outcome_text": "The runner's eyes sharpened. He tossed two copper coins onto the desk.\n\n“If he comes back at dawn, don't hold him—send word to Master Song's house behind Yugeuijeon. Leak a word and your neck pays for it.”"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Night 1 · Midnight · Backroom behind the shelves",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ink",
+          "paper",
+          "night",
+          "desk",
+          "secret"
+        ],
+        "visual_prompt": "Joseon scholar copyist examining a secret ledger under an oil lamp in a small hidden backroom surrounded by tall book stacks",
+        "situation": "Once the runner left, cold sweat ran down my spine. I just wanted my back pay, not a death warrant.\n\nTucked into the back page was another scrap in Master Heo's hand: 'Collect this book's balance from wholesaler Park outside Namdaemun.'\n\nHeo didn't flee over ordinary debt—he ran because of this ledger. That wholesaler might hold my twenty nyang too. How do I copy this tonight?",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Secretly transcribe two full copies, red-dot cipher and all",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "copied-secret-double",
+            "outcome_text": "I worked the brush until my knuckles went numb—one copy for the bamboo-hat stranger, and one matching proof hidden inside my coat. The rooster crowed just as the ink dried."
+          },
+          {
+            "id": "2B",
+            "label": "Leave out the dangerous red dots and write a plain farming manual",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "skipped-cipher-copy",
+            "outcome_text": "I'm not staking my neck on another man's vendetta. I smudged out the red marks and finished a neat, harmless manual. Just pay me and I'm out."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Night 1 · 2:00 a.m. · Oil-stained cover",
+        "visual_group": "rest",
+        "visual_tags": [
+          "book",
+          "candle",
+          "clue",
+          "ink",
+          "hands"
+        ],
+        "visual_prompt": "close up of old Joseon hanji book cover stained with lamp oil, copyist wiping the stain with a cloth to reveal hidden red seal characters",
+        "situation": "The inner cover of the original book was smeared black with lamp oil and soot. Yet held to the candle, faint red seal ink glowed underneath.\n\nWith dry straw ash and cotton from the kitchen, I can lift the soot without tearing the damp hanji. Rub too hard and the name vanishes.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Gently wipe the oil soot off the inner cover to read the hidden seal.",
+          "hint": "Rub across the stain to reveal the red ink beneath. (Keyboard: Arrow keys + Enter)",
+          "data": {
+            "text": "Inspector Jung Yoon · Slush Chest · Censorate Direct"
+          },
+          "win": {
+            "text": "As the soot lifted, crisp red seal characters emerged: 'Inspector Jung Yoon · Slush Chest · Censorate Direct.' The missing inspector's own stamp.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            }
+          },
+          "lose": {
+            "text": "I pressed too hard and peeled the paper thin. Only 'Inspector Jung Yoon' stayed legible.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Take an ink rubbing of the seal on thin paper and hide it in my sash",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "rubbed-seal-copy",
+            "outcome_text": "I patted light ink over thin white paper and lifted an exact rubbing of the inspector's seal. With this, nobody can deny the ledger is real."
+          },
+          {
+            "id": "3B",
+            "label": "Close the cover, pretend I saw nothing, and wait for dawn",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "The more you know, the shorter your nights. I shut the cover tight and warmed my stiff fingers over the brazier."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": true,
+        "scene": "Day 2 · 5:30 a.m. · Bookshop door before sunrise",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "dawn",
+          "snow",
+          "visitor",
+          "street",
+          "tension"
+        ],
+        "visual_prompt": "snowy Joseon Hanyang street at blue dawn, young woman in dark cloak knocking on bookshop wooden door looking around nervously",
+        "situation": "Just before daybreak, it wasn't the bamboo-hat man who stepped through the snow.\n\nA young noblewoman in a dark cloak slipped inside and bolted the door. Her cheeks were red from the frost, her eyes steady as iron.\n\n“That book… it's my brother's notebook, isn't it? The man chased by guards last night left it here.”\n\nBlood stained her torn sleeve. She was Lady Jung Seo-yeon, sister of the inspector murdered ten years ago.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Reassure her and admit honestly that the notebook is here",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "trusted-seoyeon",
+            "outcome_text": "Tears welled instantly in her eyes. She pulled out a small folded note instead of silver.\n\n“Thank you. Master Song of the silk guild sent those guards after this book. Be careful—he kills even clerks without blinking.”"
+          },
+          {
+            "id": "4B",
+            "label": "Deny everything and send her away to stay safe",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "flag": "turned-away-seoyeon",
+            "outcome_text": "“My lady, we only copy romance tales here.” I shook my head coldly. Disappointed, Lady Jung slipped back out into the falling snow."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Day 2 · 8:00 a.m. · Front of Munhyanggak",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "market",
+          "guards",
+          "snow",
+          "morning",
+          "confrontation"
+        ],
+        "visual_prompt": "Joseon market street in snowy morning, wealthy merchant in silk robe flanked by armed guards confronting a humble book copyist outside the shop",
+        "situation": "Before breakfast, boots crunched outside. A middle-aged merchant in silk robes arrived with four armed retainers—Master Song, the richest broker in Yugeuijeon.\n\n“Old Heo couldn't pay his debt, so this shop's deed is mine. Hand over every old ledger inside. I have a gift to deliver to the Censorate.”\n\nHis eyes locked onto my desk drawer while a guard hefted his wooden club.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Stand firm and refuse to hand over a single sheet without an official warrant",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "Song's beard trembled. A guard shoved me onto the floorboards, yet as neighbors gathered in the alley, Song swallowed his rage and backed off.\n\n“I'll be back at dusk. Have your bones ready.”"
+          },
+          {
+            "id": "5B",
+            "label": "Hand over a bundle of Heo's fake debt ledgers to buy half a day",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 3,
+              "luck": 2,
+              "reputation": 0
+            },
+            "flag": "fooled-song-ledger",
+            "outcome_text": "“My lord, is this dusty ledger what you're looking for?” Song snatched the worthless debt papers and marched off satisfied. That bought us until afternoon."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "trusted-seoyeon",
+            "label": "Lady Jung's folded note",
+            "line": "Inside my sleeve I felt the tiny note Lady Jung passed me at dawn: 'Mention the Namgang ferry boat ten years ago and Song loses his nerve.'",
+            "choice": {
+              "label": "Ask quietly: “How many sacks vanished on that Namgang ferry?”",
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 5
+              },
+              "outcome_text": "The moment 'Namgang ferry' left my lips, Song's smile froze stiff. As alley folk began whispering, he coughed and retreated fast."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Day 2 · 10:00 a.m. · Master Heo's hidden chest",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "chest",
+          "lock",
+          "wood",
+          "backroom",
+          "puzzle"
+        ],
+        "visual_prompt": "traditional Joseon wooden document chest with a four-character brass combination lock in a sunlit backroom",
+        "situation": "While Song was gone, I pried up a loose floorboard beneath Heo's closet. Underneath sat a paulownia chest locked with a four-digit brass dial.\n\nBrushed beside the lock was a short clue: 'The year we copy these books (1792), in four digits.'",
+        "visual_category": "event",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the four digits to the current year (1792) to unlock Heo's chest.",
+          "hint": "Turn the four dials to 1792 and unlock. (Keyboard: Arrow keys + Enter)",
+          "data": {
+            "answer": "1792",
+            "digits": 4
+          },
+          "win": {
+            "text": "Click! Inside lay a twenty-nyang promissory note for my wages—plus two original grain-embezzlement receipts from ten years ago!",
+            "stat_change": {
+              "wealth": 4,
+              "luck": 4
+            }
+          },
+          "lose": {
+            "text": "The brass lock jammed. I wedged the side plank with a knife and pulled out only a few sheets.",
+            "stat_change": {
+              "health": -3
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Tuck the grain receipts inside my coat and run to wholesaler Park",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "found-receipts",
+            "outcome_text": "I sprinted through the freezing wind past Namdaemun. The moment Park saw the receipts, he went pale and dragged me into the back room."
+          },
+          {
+            "id": "6B",
+            "label": "Pocket only the wage note and tidy up the shop first",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 3,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "I hid the receipts back under the floor. A man needs food in his belly before picking fights with guild lords."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Day 2 · Noon · Wholesaler outside Namdaemun",
+        "visual_group": "deal",
+        "visual_tags": [
+          "shop",
+          "merchant",
+          "paper",
+          "noon",
+          "meeting"
+        ],
+        "visual_prompt": "Joseon wholesale paper and book warehouse outside Namdaemun gate, bundles of hanji paper, cautious merchant speaking in low voice",
+        "situation": "Wholesaler Park was Master Heo's oldest friend. From behind stacks of hanji paper stepped Heo himself, gaunt and pale.\n\n“Never thought you'd bring those here. Ever since Song drowned Inspector Jung ten years back, he's been hunting me too.”\n\nHeo whispered that a Censorate inspector was riding patrol tonight—though Song's men were already watching the main gates.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Persuade Heo to testify directly before the Censorate tonight",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "persuaded-heo",
+            "outcome_text": "Heo studied my face for a long moment, then let out a heavy sigh.\n\n“Right—an old man can't hide forever. Meet me under the Namsan zelkova tree at dusk.”"
+          },
+          {
+            "id": "7B",
+            "label": "Demand my twenty nyang in back pay right now",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 8,
+              "luck": -2,
+              "reputation": -4
+            },
+            "flag": "took-backpay-early",
+            "outcome_text": "Heo smiled bitterly and counted out a heavy string of twenty nyang.\n\n“You earned your share. I'm heading for the countryside tonight—watch your back.”"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "Day 2 · 2:00 p.m. · Under Supyogyo Bridge",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "bridge",
+          "snow",
+          "ambush",
+          "alley",
+          "danger"
+        ],
+        "visual_prompt": "stone bridge over frozen stream in Joseon Seoul, two thugs blocking the narrow path under snow, tense standoff",
+        "situation": "Heading back to the shop, two burly thugs blocked the path beneath Supyogyo Bridge—Song's hired muscle.\n\n“Word is you gave our boss fake papers, scribe. Hand over the real ledger in your coat and walk away clean.”\n\nThe stone steps behind me were slick with ice.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Fling my ink bottle into his face and dash into the market crowd",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "check": {
+              "stat": "luck",
+              "base": 62
+            },
+            "outcome_text": "Black ink splashed across his eyes and he roared. I vaulted up the icy steps and vanished between the market stalls."
+          },
+          {
+            "id": "8B",
+            "label": "Scatter copper coins on the snow to distract them",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -5,
+              "luck": 1,
+              "reputation": 0
+            },
+            "outcome_text": "The moment one thug looked down at the rolling coins, I vaulted over the back alley wall. My purse was lighter, my bones intact."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Day 2 · 4:00 p.m. · Gate of the Censorate office",
+        "visual_group": "deal",
+        "visual_tags": [
+          "seal",
+          "document",
+          "official",
+          "courtyard",
+          "snow"
+        ],
+        "visual_prompt": "Joseon government office wooden table, red wax seal stamp pressing onto official petition paper beside calligraphy brush",
+        "situation": "I reached the Censorate office, only for the duty clerk to wave me off—an unstamped petition couldn't even be filed.\n\nThankfully I had the petition draft and the seal impression ready. I have to stamp it squarely on the signature box without smudging.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp the matching seal cleanly onto the petition's signature box.",
+          "hint": "Click or press Space/Enter when the circles align.",
+          "data": {},
+          "win": {
+            "text": "Crisp red ink landed dead center. The clerk checked the seal, went wide-eyed, and sprinted into the inner hall.",
+            "stat_change": {
+              "reputation": 5,
+              "luck": 2
+            }
+          },
+          "lose": {
+            "text": "My hand shook and the stamp tilted, yet the clerk read the text and slipped it into the docket anyway.",
+            "stat_change": {
+              "reputation": 1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Kneel in the snowy courtyard until the Inspector himself steps out",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "met-inspector",
+            "outcome_text": "Just as my knees went numb, Inspector Lee stepped out in robes and lifted me up.\n\n“Ten years since I last saw Senior Jung's hand. Tonight at midnight we raid Song's warehouse—bring the witnesses.”"
+          },
+          {
+            "id": "9B",
+            "label": "Leave the petition filed and slip back to Munhyanggak to hide",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "Nothing left to do but wait for the magistrates to move. I slipped quietly back to the bookshop through the dusk."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Day 2 · 6:00 p.m. · Zelkova tree at Namsan foot",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "tree",
+          "night",
+          "snow",
+          "lantern",
+          "ally"
+        ],
+        "visual_prompt": "giant ancient zelkova tree in snowy Joseon night, three figures meeting quietly by paper lantern light",
+        "situation": "At dusk under the ancient Namsan zelkova tree, Lady Jung and two loyal guards waited in the snow.\n\nSuddenly sixteen torches flared at the alley mouth—Song's private guards closing a ring around us. We have to break out to reach the Censorate raid.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Toss an oil-soaked paper lantern onto the opposite ridge to draw them away",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "Orange flames lit the ridge brush and half of Song's men charged uphill. We slipped through the frozen creek culvert."
+          },
+          {
+            "id": "10B",
+            "label": "Shout that the original ledger is already inside the Censorate",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "Song reined his horse sharp in shock. While his men hesitated, Lady Jung guided us into a safe house behind the alley."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "persuaded-heo",
+            "label": "Master Heo's shortcut",
+            "line": "Just as promised, old Heo waved from behind the zelkova tree with a lantern and swung open a hidden timber door.",
+            "choice": {
+              "label": "Slip through the paper-storage drainage tunnel with Master Heo",
+              "stat_change": {
+                "health": 3,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 4
+              },
+              "outcome_text": "While Song's men watched the alley mouth, Heo guided us under the warehouse culvert straight to the Censorate safe house without breaking a sweat."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Day 2 · 8:00 p.m. · Secret room behind Yugeuijeon",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "silver",
+          "scale",
+          "bribe",
+          "candle",
+          "temptation"
+        ],
+        "visual_prompt": "brass balance scale on wooden table in Joseon merchant room, shiny silver ingots on one side and bound secret manuscript on the other",
+        "situation": "Before the raid struck, Song summoned me alone. On a brass scale sat fifty gleaming silver ingots—and on the other pan, my copy of the ledger.\n\n“Why starve licking ink brushes? Take this silver and board tomorrow's boat to Pyongyang. Live like a gentleman.”\n\nThe silver gleamed under the candle. My heart wavered like the scale.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Silver or conscience—steady the scale needle inside the green center.",
+          "hint": "Stop the needle within the green center mark. (Keyboard: Arrow keys + Enter)",
+          "data": {
+            "left": 12,
+            "weights": [
+              2,
+              4,
+              5,
+              8
+            ]
+          },
+          "win": {
+            "text": "The brass beam leveled steady. No heap of silver outweighs a dead man's buried truth.",
+            "stat_change": {
+              "reputation": 4,
+              "luck": 2
+            }
+          },
+          "lose": {
+            "text": "The beam clanged down to one side. I steadied my breath before giving my answer.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Push the silver away: “A man's life isn't weighed in silver.”",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 7
+            },
+            "flag": "refused-silver",
+            "outcome_text": "Song's face turned to ash. “Fool! You think you'll live to see sunrise?” His swordsmen drew steel—just as marching boots echoed outside."
+          },
+          {
+            "id": "11B",
+            "label": "Pocket the fifty silver ingots and hand over the copy",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 18,
+              "luck": -6,
+              "reputation": -10
+            },
+            "flag": "took-silver-bribe",
+            "outcome_text": "Cold silver slid heavy into my sleeve. Song smirked and tossed the manuscript into the brazier, watching ten years of proof turn to ash."
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Day 2 · 10:00 p.m. · Song's secret grain warehouse",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "warehouse",
+          "night",
+          "torches",
+          "soldiers",
+          "raid"
+        ],
+        "visual_prompt": "Joseon government inspectors and soldiers with torches surrounding a large timber rice warehouse at snowy night",
+        "situation": "Approaching midnight, Censorate inspectors and royal guards ringed Song's timber warehouse with torches. Iron doors stood bolted—and bitter smoke poured from inside as someone torched the ledgers!\n\n“Get inside before the books burn! Someone find a way through!”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Douse myself with water, squeeze through the timber gap, and haul out the chest",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 6
+            },
+            "check": {
+              "stat": "health",
+              "base": 65
+            },
+            "outcome_text": "Choking on thick smoke, I lunged inside and dragged three lacquered ledger boxes into the snow seconds before the rafters caught."
+          },
+          {
+            "id": "12B",
+            "label": "Point the soldiers to the rear drainage vent I memorized from shop maps",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 3
+            },
+            "outcome_text": "Recalling the alley blueprints, I guided the guards to the rear vent. Axes shattered the padlock and water killed the flames."
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Day 3 · Midnight · Scorched iron box inside the warehouse",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "key",
+          "iron",
+          "box",
+          "smoke",
+          "truth"
+        ],
+        "visual_prompt": "charred iron lockbox inside a Joseon warehouse, hand turning a brass key carefully in the lock",
+        "situation": "As the smoke cleared, an unburned iron lockbox sat in the corner. Soot jammed the keyhole tight—twist too hard and the brass key snaps.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Align the key carefully so it doesn't snap inside the soot-jammed lock.",
+          "hint": "Turn the key to the sweet spot and click. (Keyboard: Arrow keys + Enter)",
+          "data": {},
+          "win": {
+            "text": "With a rusty groan, the lid popped open. Inside lay the signed slush list of corrupt ministers and Inspector Jung's true brass seal!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 5
+            }
+          },
+          "lose": {
+            "text": "The key tip bent, forcing a guard to crack the lock with a chisel. Half the papers still survived intact.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Hand every single sheet and the seal straight to Inspector Lee",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "handed-full-evidence",
+            "outcome_text": "Inspector Lee bowed deeply as he took the roster. “A single copyist just cleared ten years of injustice. The King himself will hear your name.”"
+          },
+          {
+            "id": "13B",
+            "label": "Slip one high minister's page into my sleeve for future insurance",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -5
+            },
+            "outcome_text": "I tucked one big name inside my sleeve just in case. Quiet for now, though my back felt cold all the way out."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Day 3 · 6:00 a.m. · Sunny Censorate courtyard",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "morning",
+          "snow",
+          "official",
+          "sunlight",
+          "relief"
+        ],
+        "visual_prompt": "clear sunny winter morning in Joseon courtyard after snowfall, young copyist and noblewoman standing together holding warm tea",
+        "situation": "After three sleepless nights, the snow finally stopped. Beyond the wall, Song and his corrupt officials marched past in chains.\n\nLady Jung pressed a steaming cup of ginger tea into my hands, her eyes bright with relief.\n\n“Thank you. Yet with Heo's shop closing, what happens to your unpaid wages?”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Ask for the official reward and a scribe post at the Royal Library (Gyujanggak)",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 4,
+              "luck": 3,
+              "reputation": 5
+            },
+            "outcome_text": "“My lady, I know my way around a brush. I'll ask Inspector Lee to recommend me as a royal copyist at Gyujanggak.” She smiled warmly and nodded."
+          },
+          {
+            "id": "14B",
+            "label": "Head quietly back to the bookshop and finish copying romance tales",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 2,
+              "luck": 1,
+              "reputation": 2
+            },
+            "outcome_text": "“High halls are too cold for me. Give me a warm brazier and a love story to copy.” One sip of ginger tea thawed my bones."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "copied-secret-double",
+            "label": "Second copy inside your coat",
+            "line": "Inside my coat, the second full copy I transcribed through that freezing first night rustled softly.",
+            "choice": {
+              "label": "Present the second clean copy to Lady Jung Seo-yeon",
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "“Aside from what went to the court, I copied your brother's last hand once more for your family.” Lady Jung cradled the book with both hands and wept."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Day 3 · Noon · Sunlight under Munhyanggak's eaves",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "bookshop",
+          "sunlight",
+          "winter",
+          "brush",
+          "peace"
+        ],
+        "visual_prompt": "traditional Joseon bookshop storefront in bright winter sunlight, clean stacks of books and calligraphy brushes, copyist smiling peacefully",
+        "situation": "Back in the Unjongga alley after three days, icicles dripped bright in the winter sun.\n\nOn my desk sat an unfinished volume of The Cloud Dream of the Nine and a fresh inkstick. I dipped my brush deep and looked down at the blank hanji page.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Inscribe Inspector Jung's name quietly at the front of the shop's ledger",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 6
+            },
+            "flag": "recorded-memorial",
+            "outcome_text": "At the edge of the shop register I wrote neat strokes: 'Winter of Imja, Inspector Jung's truth kept.' A week later, both the royal reward and my Gyujanggak appointment arrived."
+          },
+          {
+            "id": "15B",
+            "label": "Forget the past and finish three romance volumes before noon for cash",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 5,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "The world doesn't change; only ink that pays matters. I flew across the pages and finished three volumes before midday."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "joseon-red-ink",
+      "title": "Witness of the Red Dots",
+      "hint": "Refuse the silver bribe, make at least three honest choices, and raise your standing.",
+      "condition": {
+        "min_stats": {
+          "reputation": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "hidden_ending": {
+      "title": "Annals of Inspector Jung Rewritten",
+      "description": "Truth buried beneath river water for ten years rose again from a humble copyist's brush. Master Song and the corrupt ministers faced the chains, and Lady Jung's household was restored in honor. Appointed a royal scribe at Gyujanggak, I watched winter snow settle on the palace courtyard and thought: had I ignored those red dots, I'd have spent my life copying other people's words without leaving a line of my own.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 56
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "New Brush of Gyujanggak",
+        "description": "The copyist from a back-alley rental shop stepped into the Royal Library as a court scribe. A generous royal reward replaced my lost wages, and a ten-year injustice was washed clean. Whenever I pass Munhyanggak, I share tea with old Heo and recall that snowy winter night.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 50
+          }
+        }
+      },
+      "normal": {
+        "title": "Copyist Past Dawn",
+        "description": "Against all odds I kept my head and recovered my back pay. The Censorate cracked the ring, and Munhyanggak reopened its shutters. Ink stains never quite wash off a copyist's fingers, yet the cold twelfth month passed safely.",
+        "condition": {
+          "min_stats": {
+            "reputation": 45
+          }
+        }
+      },
+      "bad": {
+        "title": "Extinguished Lamp",
+        "description": "Swayed by silver or caught off guard, the bookshop's oil lamp went dark. Both the dead inspector's ledger and my twenty nyang vanished with the ashes. No brush touched paper in that alley again.",
+        "condition": {}
+      }
+    }
+  }
+}
