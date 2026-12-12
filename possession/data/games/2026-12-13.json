@@ -1,0 +1,1021 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-13",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T04:12:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1988년 여의도, 심야 라디오 막내 작가",
+    "meta_description": "1988년 여름 서울 올림픽을 한 달 앞둔 여의도 심야 라디오 스튜디오. 청취자 엽서 더미에서 나온 비리 고발 카세트테이프 하나. 열다섯 장면의 생방송 사투.",
+    "keywords": [
+      "1988년 여의도",
+      "심야 라디오",
+      "막내 작가",
+      "시대 빙의",
+      "인터랙티브 스토리"
+    ],
+    "og_title": "1988년 여의도, 심야 라디오 막내 작가",
+    "og_description": "생방송 10분 전, 청취자 엽서 더미 맨 아래서 차기 본부장의 목소리가 담긴 고발 테이프가 나왔다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-13"
+  },
+  "sns_promo_post": {
+    "text": "생방송 온에어까지 10분. 청취자 사연 엽서 사이에서 차기 본부장의 비리 녹음 테이프가 튀어나왔다. 1988년 여의도 심야 라디오 스튜디오, 열다섯 장면. #살아본적없는오늘 #1988년라디오",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#1988년라디오",
+      "#심야방송"
+    ]
+  },
+  "game_data": {
+    "era_title": "1988년 여의도, 심야 라디오 막내 작가",
+    "era_hook": "생방송 10분 전, 청취자 엽서 더미 맨 아래서 차기 본부장의 목소리가 담긴 고발 테이프가 나왔다.",
+    "era_intro": "1988년 8월, 서울 올림픽 개막을 딱 한 달 앞둔 여의도 방송국 4층 제3스튜디오. 밤 열두 시가 넘었는데도 낡은 선풍기 바람엔 눅눅한 한강 열기가 묻어 나온다.\n\n나는 여기서 석 달째 계약직 막내 작가로 구르는 스물넷 송지훈이다. 오늘 밤 생방송만 사고 없이 넘기면 다음 달 정규직 전환 추천서를 써 주겠다고 강 PD가 입에 침이 마르도록 약속했다.\n\n그런데 1부 광고가 나가기 직전, 익명 청취자 사연 엽서 바구니 맨 밑바닥에서 라벨 없는 맥셀(Maxell) 카세트테이프 하나와 붉은 볼펜 엽서가 튀어나왔다.\n\n‘오늘 새벽 1시 ‘별밤 사연’ 코너에 이 테이프를 트시오. 안 틀면 내일 아침 신문사에 넘깁니다.’",
+    "era_visual_style": "1988 Seoul Yeouido late-night radio studio, warm desk lamp, glowing red ON AIR sign, analog mixer, listener postcards and cassette tapes, humid summer night outside window, cinematic",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1988 서울올림픽",
+      "심야 라디오",
+      "여의도 방송국"
+    ],
+    "starting_stats": {
+      "health": 35,
+      "wealth": 35,
+      "luck": 40,
+      "reputation": 38
+    },
+    "game_over_reason": "온에어 빨간 불이 꺼진 새벽 스튜디오에서, 내 이름과 방송국 출입증은 그날 밤부로 영영 지워졌다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "첫날 밤 12시 50분 · 제3스튜디오 부조정실",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "studio",
+          "night",
+          "cassette",
+          "red_light",
+          "1988"
+        ],
+        "visual_prompt": "1988 Korean late-night radio control room, young junior writer holding an unlabeled cassette tape under a red ON AIR sign, analog mixer and glass window",
+        "situation": "예비 데크에 테이프를 슬쩍 물려 헤드폰을 썼다. 치직거리는 잡음 뒤로 귀에 익은 굵은 목소리가 터져 나왔다.\n\n‘선수촌 배관 자재 단가는 두 배로 올리고, 남는 건 내 비서 실장 통장으로 넣어.’\n\n다음 달 방송국 보도본부장으로 내정된 최 국장 목소리다! 숨이 턱 막히는 순간, 부조정실 철문이 덜컹 열리며 강 PD가 담배 냄새를 몰고 들어왔다.\n\n“송 작가, 1부 사연 다 추렸지? 오늘 최 국장님 모임 끝나고 차에서 우리 방송 들으신단 말이야. 이상한 사연 넣지 마!”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "테이프를 안주머니에 감추고 평범한 연애 사연 엽서만 넘긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "hid-tape-early",
+            "outcome_text": "순간 손이 떨렸지만 웃으며 평범한 엽서 세 장을 내밀었다. 강 PD는 쓱 훑어보더니 담뱃재를 털며 고개를 끄덕였다.\n\n“좋아, 이런 말랑한 걸로 가자고. 10분 뒤에 큐 사인 준다.”"
+          },
+          {
+            "id": "1B",
+            "label": "익명 엽서가 한 통 더 들어왔다고 슬쩍 떠보며 강 PD 표정을 살핀다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "probed-pd-early",
+            "outcome_text": "강 PD 눈꼬리가 매섭게 좁아졌다. 내 손목 근처를 노려보더니 낮게 깔린 목소리로 쏘아붙였다.\n\n“야, 막내가 쓸데없이 뭘 들여다봐. 엽서 바구니 채로 당장 소각실에 내놔. 정규직 날아가고 싶어?”"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "첫날 새벽 1시 10분 · 탕비실 복도 끝",
+        "visual_group": "deal",
+        "visual_tags": [
+          "hallway",
+          "night",
+          "coffee",
+          "payphone",
+          "shadow"
+        ],
+        "visual_prompt": "dimly lit 1988 Seoul broadcast station corridor at 1 AM, vending machine glow, young writer checking a red ink postcard",
+        "situation": "1부 노래가 나가는 4분 동안 탕비실로 빠져나와 붉은 볼펜 엽서를 다시 뒤집었다. 우표 밑에 연필로 아주 작게 적힌 번호가 보인다.\n\n‘여의도 백화점 앞 공중전화 0917. 진실 원하면 2시 정각에 만나자.’\n\n한쪽 주머니엔 정규직 전환 추천서가, 다른 쪽 주머니엔 보도본부장 목줄이 들어 있다. 3분 뒤면 2부 생방송 사연 큐시트를 DJ에게 건네야 한다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "2A",
+            "label": "공중전화 번호 ‘0917’을 손바닥에 적고 테이프 사본을 떠 둘 준비를 한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "copied-tape-secret",
+            "outcome_text": "자료실 구석 공테이프를 하나 챙겨 고속 더빙 버튼에 손을 얹었다. 2분 만에 똑같은 사본 한 개가 주머니에 더 들어왔다. 이제 원본을 뺏겨도 끝이 아니다."
+          },
+          {
+            "id": "2B",
+            "label": "괜히 엮이지 않게 엽서만 챙기고 테이프는 사물함에 처박아 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "stashed-tape-away",
+            "outcome_text": "석 달 동안 밤새워 라면 먹으며 버틴 정규직이다. 남의 비리 파헤치다 길바닥에 나앉을 순 없지. 자물쇠를 채우고 자판기 커피 한 잔을 뽑아 마셨다."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "첫날 새벽 1시 25분 · 엽서 분류 테이블",
+        "visual_group": "deal",
+        "visual_tags": [
+          "postcards",
+          "desk",
+          "pen",
+          "broadcast",
+          "lamp"
+        ],
+        "visual_prompt": "radio studio wooden table covered in handwritten 1988 Korean listener postcards under a warm desk lamp, sorting stack",
+        "situation": "DJ 부스 앞에서 강 PD가 손짓으로 재촉한다. 그런데 바구니 속 엽서 네 장이 뒤섞여 있다. 두 장은 평범한 청취자 사연이고, 두 장은 고발자가 방송국 내부 사정을 흘려 보낸 암호 엽서다.\n\n하나라도 잘못 올리면 생방송 중에 국장 이름이 그대로 전파를 타거나, 반대로 결정적 단서를 버리게 된다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "엽서 네 장을 보고 일반 청취자 사연과 고발자 암호 엽서로 갈라 놓자.",
+          "hint": "올림픽·자재·비자금 단서가 붙은 엽서를 따로 골라야 해요.",
+          "data": {
+            "bins": [
+              {
+                "id": "normal",
+                "label": "일반 사연함"
+              },
+              {
+                "id": "clue",
+                "label": "암호 단서함"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "군인 남친 면회 가는 새벽 첫차",
+                "note": "신청곡: 이선희 J에게",
+                "bin": "normal"
+              },
+              {
+                "id": "c2",
+                "label": "선수촌 B동 배관 두 배 청구서",
+                "note": "발신인: 현장 감리 박",
+                "bin": "clue"
+              },
+              {
+                "id": "c3",
+                "label": "재수생 막내딸 응원 부탁해요",
+                "note": "마포구 아현동 엄마",
+                "bin": "normal"
+              },
+              {
+                "id": "c4",
+                "label": "차기 본부장 비서실 계좌 뒷번호",
+                "note": "우표 뒤 붉은 인주",
+                "bin": "clue"
+              }
+            ]
+          },
+          "win": {
+            "text": "일반 사연 두 장만 정확히 DJ 부스로 넘기고, 암호 엽서 두 장은 안주머니 깊숙이 챙겼다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            }
+          },
+          "lose": {
+            "text": "급하게 고르다 암호 엽서 한 장이 큐시트 밑으로 미끄러졌다. 강 PD 눈길이 닿기 전에 겨우 발로 밟아 가렸다.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "암호 엽서에 적힌 감리 박 씨 연락처를 수첩에 따로 옮겨 적는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "noted-witness-park",
+            "outcome_text": "감리 박 씨의 성함과 구내번호 네 자리를 수첩 모서리에 옮겨 적었다. 익명 제보자가 방송국 바깥에도 아군이 있다는 뜻이다."
+          },
+          {
+            "id": "3B",
+            "label": "괜히 흔적 남기지 않게 암호 엽서 두 장을 찢어 쓰레기통에 버린다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "flag": "trashed-clue-cards",
+            "outcome_text": "갈기갈기 찢어 커피 찌꺼기 밑에 눌러 담았다. 당장 속은 편해졌지만 왠지 손끝이 찜찜하다."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "첫날 새벽 1시 45분 · 방송국 로비 유리문 앞",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "lobby",
+          "rain",
+          "night",
+          "suit",
+          "car"
+        ],
+        "visual_prompt": "1988 Seoul broadcast building glass lobby at 1:45 AM, black sedan parked outside under streetlights, security guard desk",
+        "situation": "2부 광고가 나가는 사이 잠깐 바람을 쐬러 1층 로비로 내려왔다. 그런데 정문 밖에 검은색 그랜저 한 대가 헤드라이트를 켠 채 서 있고, 양복 입은 사내 둘이 경비실 쪽을 기웃거린다.\n\n그중 한 명이 경비 아저씨에게 내 출입증 이름을 대며 묻는 소리가 유리문 틈으로 새어 들어왔다.\n\n“야간 방송 막내 송지훈 씨, 아직 4층에 있죠? 국장님 심부름으로 왔습니다.”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "계단으로 4층에 뛰어 올라가 보도국 당직 기자부터 찾아간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "met-night-reporter",
+            "outcome_text": "5층 보도국 당직실엔 입사 4년 차 윤 기자가 라면을 불어 가며 졸고 있었다. 내 이야기를 듣자 눈이 번쩍 뜨이며 젓가락을 내려놓았다.\n\n“최 국장 건이면 나도 쫓던 거다. 일단 놈들 눈 피해 2시까지만 버텨!”"
+          },
+          {
+            "id": "4B",
+            "label": "비상구 쪽에 숨어 놈들이 그냥 돌아가길 기다린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 0
+            },
+            "flag": "hid-in-stairwell",
+            "outcome_text": "습기 찬 비상계단 뒤에서 숨을 죽였다. 5분쯤 뒤 사내들은 경비실에 쪽지만 남기고 구두 소리를 내며 4층 엘리베이터를 탔다."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": true,
+        "scene": "첫날 새벽 2시 00분 · 여의도 백화점 앞 공중전화",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "payphone",
+          "street",
+          "night",
+          "1988",
+          "fog"
+        ],
+        "visual_prompt": "1988 Yeouido street corner at 2 AM, glowing public telephone booth, mysterious informant in raincoat waiting under streetlamp",
+        "situation": "생방송이 끝나는 2시 정각, 뒷문으로 빠져나와 여의도 백화점 앞 공중전화 부스로 달렸다. 동전을 넣으려는데 비옷 모자를 깊게 눌러쓴 사내가 유리문을 두드렸다.\n\n목이 쉰 현장 감리 박 씨였다. 사내는 내 손목을 꽉 잡으며 떨리는 목소리로 말했다.\n\n“송 작가님, 내일 아침이면 나도 해고당하고 그 서류도 다 불타요. 오늘 밤 안에 진실이든 거래든 결판을 내야 합니다. 날 믿을 수 있소?”",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "met-night-reporter",
+            "label": "윤 기자의 보도국 당직실 약속",
+            "line": "안주머니에서 윤 기자가 급히 쥐여 준 보도국 직통 내선 번호 쪽지가 만져졌다.",
+            "choice": {
+              "label": "윤 기자가 5층에서 기다리고 있다며 박 씨를 즉시 방송국으로 데려간다",
+              "outcome_text": "박 씨 눈빛에 비로소 생기가 돌았다. 둘이 함께 방송국 뒷문으로 뛰어들어 윤 기자 앞에 원본 서류와 테이프를 나란히 펼쳐 놓았다.",
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "박 씨에게서 원본 배관 청구서까지 넘겨받고 끝까지 함께 가겠다고 약속한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "allied-with-park",
+            "outcome_text": "박 씨가 품에서 누런 서류 봉투를 꺼내 쥐여 주었다.\n\n“고맙소, 송 작가. 이건 최 국장이 도장 찍은 진짜 납품 원장입니다.”"
+          },
+          {
+            "id": "5B",
+            "label": "사건이 너무 커졌다며 테이프를 도로 돌려주고 발을 뺀다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "flag": "backed-out-park",
+            "outcome_text": "박 씨는 한참 내 얼굴을 쳐다보다 말없이 테이프를 받아 들었다.\n\n“당신 탓 안 하겠소. 나도 먹고살아야지.” 비옷 자락이 어둠 속으로 멀어졌다."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "이튿날 새벽 2시 25분 · 스튜디오 책상 밑",
+        "visual_group": "rest",
+        "visual_tags": [
+          "desk",
+          "coffee",
+          "paper",
+          "clue",
+          "lamp"
+        ],
+        "visual_prompt": "close-up of a coffee-stained radio script sheet on a studio desk under tungsten light, hidden handwritten memo underneath",
+        "situation": "스튜디오에 돌아와 보니 내 책상 서랍이 억지로 따여 있었고, 어제 강 PD가 들고 있던 큐시트가 커피에 젖어 바닥에 떨어져 있다.\n\n큐시트 뒷면에 누군가 연필로 꾹꾹 눌러 쓴 글씨가 커피 얼룩 아래 희미하게 비친다. 얼룩을 문질러 지워 내면 무슨 거래가 오갔는지 알 수 있다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "커피와 잉크가 번진 큐시트 뒷면을 문질러 숨은 메모를 읽어 내자.",
+          "hint": "종이가 찢어지지 않게 얼룩 위를 고르게 문지르세요.",
+          "data": {
+            "cover": "ink",
+            "text": "최 국장 지시: 새벽 3시 송출실 2번 랙 테이프 수거. 대가: 강 PD 차장 승진."
+          },
+          "win": {
+            "text": "번진 얼룩 사이로 선명한 글씨가 드러났다! 강 PD가 승진을 대가로 최 국장 심부름을 하고 있었다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            }
+          },
+          "lose": {
+            "text": "종이가 젖어 ‘새벽 3시 송출실 2번 랙’이라는 글자만 겨우 남기고 찢어졌다.",
+            "stat_change": {
+              "health": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "찢어진 큐시트 메모를 카메라로 못 찍으니 손으로 그대로 베껴 증거로 챙긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "secured-pd-memo",
+            "outcome_text": "수첩에 날짜와 시간까지 꼼꼼히 적고 강 PD 도장이 찍힌 큐시트 본문도 함께 접어 넣었다. 강 PD가 발뺌 못 할 물증이다."
+          },
+          {
+            "id": "6B",
+            "label": "강 PD와 정면으로 부딪히지 말고 모른 척 자리에 앉아 있는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -2
+            },
+            "flag": "ignored-pd-memo",
+            "outcome_text": "모른 척 원고 정리하는 시늉을 했다. 하지만 등 뒤에서 들려오는 발소리가 영 심상치 않다."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "이튿날 새벽 2시 40분 · 제3스튜디오 복도",
+        "visual_group": "deal",
+        "visual_tags": [
+          "envelope",
+          "bribe",
+          "suit",
+          "corridor",
+          "night"
+        ],
+        "visual_prompt": "1988 broadcast station hallway, senior producer in suit holding out a thick white cash envelope to a young junior writer",
+        "situation": "강 PD가 땀을 뻘뻘 흘리며 복도 모퉁이로 나를 끌어당겼다. 양복 안주머니에서 두툼한 흰 봉투 하나를 꺼내 내 손에 억지로 쥐여 준다.\n\n“송 작가, 세상 그렇게 뻣뻣하게 살면 피곤해. 여기 300만 원 들었어. 다음 주 정규직 발령도 내가 도장 찍어 줄게. 그 테이프만 나 주라. 응?”\n\n반지하 월세 보증금도 못 채우던 내게 300만 원은 일 년 치 월급이나 다름없다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "7A",
+            "label": "봉투를 강 PD 가슴에 도로 밀어 붙이며 끝까지 거부한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "refused-bribe-3m",
+            "outcome_text": "“피디님, 저 정규직보다 잠 편히 자는 게 더 중요합니다.”\n\n강 PD 얼굴이 시뻘겋게 달아올랐다. “미친놈… 오늘 밤 안에 네가 먼저 잘릴 줄 알아!”"
+          },
+          {
+            "id": "7B",
+            "label": "잠깐 눈을 감았다 뜨고 봉투를 받아 들며 사본만 숨겨 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 8,
+              "luck": -3,
+              "reputation": -6
+            },
+            "flag": "took-bribe-3m",
+            "outcome_text": "묵직한 지폐 다발이 손바닥을 눌렀다. 강 PD는 비로소 비릿하게 웃으며 내 어깨를 두드렸다. ‘그래, 사회생활은 이렇게 하는 거지.’"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "이튿날 새벽 2시 55분 · 부조정실 오디오 데크",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mixer",
+          "audio",
+          "needle",
+          "studio",
+          "night"
+        ],
+        "visual_prompt": "1988 analog radio audio mixing console with glowing amber VU meters and faders in a dark control booth",
+        "situation": "3시 심야 재방송 뉴스가 시작되기 5분 전. 강 PD가 수위 아저씨를 부르러 간 틈을 타, 낡은 오디오 데크에 고발 테이프를 걸고 예비 송출 레벨을 맞춰야 한다.\n\n레벨이 너무 높으면 잡음이 찢어지고, 너무 낮으면 목소리가 안 들린다.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "바늘이 녹색 적정 음량 구간에 들어왔을 때 정확히 녹음/송출 레버를 잡자.",
+          "hint": "움직이는 바늘이 중앙 녹색 구간을 지날 때 누르세요.",
+          "data": {
+            "target": 0.5,
+            "span": 0.22,
+            "period": 2100
+          },
+          "win": {
+            "text": "딱! 바늘이 0dB 정중앙에 꽂히며 잡음 없이 선명한 최 국장 목소리가 예비 회선에 물렸다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            }
+          },
+          "lose": {
+            "text": "타이밍이 어긋나 삐- 하는 하울링이 짧게 터졌다. 부조정실 문밖 발소리가 빨라졌다.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "예비 회선을 보도국 녹음실 쪽으로만 몰래 돌려 놓는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "routed-to-newsroom",
+            "outcome_text": "생방송 전파 대신 5층 보도국 내부 회선으로 테이프 음성을 통째로 밀어 넣었다. 이제 놈들이 스튜디오를 부숴도 기록은 남는다."
+          },
+          {
+            "id": "8B",
+            "label": "지금 당장 생방송 라디오 전파에 그냥 실어 버리려 시도한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 0,
+              "reputation": 2
+            },
+            "flag": "tried-live-hijack",
+            "outcome_text": "송출 버튼을 누르자마자 당직 엔지니어가 놀라 달려와 메인 페이더를 확 내려 버렸다. “야, 너 미쳤어?! 경비 불러!”"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "이튿날 새벽 3시 10분 · 4층 비상계단 앞",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "stairs",
+          "confrontation",
+          "night",
+          "guard",
+          "shadow"
+        ],
+        "visual_prompt": "1988 broadcast station stairwell door, two men in dark suits blocking the exit while young writer grips a cassette tape",
+        "situation": "결국 올 것이 왔다. 4층 비상계단 문을 밀고 나오자 아까 로비에 있던 양복 사내 둘과 최 국장 비서 실장이 길을 막아섰다.\n\n비서 실장이 차갑게 웃으며 손을 내밀었다.\n\n“송지훈 씨, 젊은 사람이 앞길 막히면 아깝잖아. 국장님께서 내일 아침 일찍 홍보실 정직원 자리 하나 비워 두셨어. 테이프만 이리 주시지.”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "9A",
+            "label": "빈 껍데기 테이프를 바닥에 던져 시선을 끈 뒤 5층 보도국으로 내달린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "baited-goons-stairwell",
+            "outcome_text": "라벨 없는 공테이프를 복도 반대편으로 냅다 던졌다. 사내들이 우르르 달려드는 사이 계단 두 칸씩 뛰어올라 5층 문을 차고 들어갔다."
+          },
+          {
+            "id": "9B",
+            "label": "홍보실 정직원 조건을 믿고 주머니 속 테이프를 순순히 건넨다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 4,
+              "luck": -4,
+              "reputation": -5
+            },
+            "flag": "surrendered-tape",
+            "outcome_text": "비서 실장은 테이프를 받아 주머니에 넣더니 싸늘하게 돌아섰다.\n\n“고생했소. 내일은 그냥 집에 쉬고 있으쇼.” 그 말에 머릿속이 하얘졌다."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "이튿날 새벽 3시 30분 · 5층 보도국 편집실",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "newsroom",
+          "typewriter",
+          "night",
+          "desk",
+          "papers"
+        ],
+        "visual_prompt": "1988 Korean broadcast newsroom at 3:30 AM, cluttered desks with typewriters and paper stacks, veteran reporter listening to headphones",
+        "situation": "5층 보도국 불빛이 눈부시다. 부장 자리에 앉아 있던 야간 데스크 차장이 굳은 얼굴로 테이프와 내 얼굴을 번갈아 쳐다본다.\n\n“송 작가, 이거 내일 아침 7시 라디오 뉴스에 낼 순 있어. 근데 최 국장이 내일 모레 신임 본부장이야. 확실한 현장 증언이나 물증 하나만 더 없으면 내 모가지도 날아가.”",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "allied-with-park",
+            "label": "감리 박 씨가 건넨 납품 원장",
+            "line": "허리춤에 찔러 둔 누런 서류 봉투, 감리 박 씨가 건넨 최 국장 직인 납품 원장이 손끝에 걸렸다.",
+            "choice": {
+              "label": "최 국장 직인이 찍힌 납품 원장 원본을 차장 책상 위에 펼쳐 보인다",
+              "outcome_text": "차장이 돋보기를 고쳐 쓰더니 두꺼운 주먹으로 책상을 쾅 내리쳤다. “됐다! 이 도장이면 끝장이야. 당장 조판 다시 짜!”",
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "내 이름까지 실명 증인으로 넣어도 좋다며 특종 보도 편성을 밀어붙인다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "signed-on-record",
+            "outcome_text": "차장이 내 어깨를 꽉 쥐었다. “막내 배짱 하나는 기가 막히네. 좋아, 7시 뉴스 톱으로 깐다!”"
+          },
+          {
+            "id": "10B",
+            "label": "내 이름은 꼭 빼고 익명 제보로만 처리해 달라고 조건을 건다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "flag": "kept-anonymous",
+            "outcome_text": "차장이 고개를 끄덕였다. “알았어. 네 신변은 내가 막아 줄 테니 넌 새벽송출실만 확인해.”"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "이튿날 새벽 4시 05분 · 송출실 자료 보관함",
+        "visual_group": "deal",
+        "visual_tags": [
+          "locker",
+          "dial",
+          "tape",
+          "night",
+          "broadcast"
+        ],
+        "visual_prompt": "1988 broadcast station tape archive locker with 4-digit rotary combination lock under dim fluorescent light",
+        "situation": "아침 뉴스 원고는 넘어갔지만, 1988년 라디오는 실제 음성 테이프가 송출 랙에 물려야 나간다. 그런데 최 국장 라인인 기술 팀장이 방금 자료 보관함에 자물쇠를 채우고 퇴근해 버렸다.\n\n잠깐, 아까 붉은 볼펜 엽서 우표 밑에 적혀 있던 그 네 자리 번호가 머리를 스쳤다. 여의도 공중전화 번호 ‘0917’!",
+        "visual_category": "event",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "엽서 우표 밑에서 봤던 네 자리 숫자로 송출실 보관함 자물쇠를 열자.",
+          "hint": "새벽 2시에 달려갔던 공중전화 번호 뒷자리 ‘0917’이에요.",
+          "data": {
+            "answer": "0917",
+            "clue": "힌트: 2턴 엽서에 적힌 공중전화 번호"
+          },
+          "win": {
+            "text": "찰칵! 0-9-1-7을 맞추자 철제 보관함 문이 시원하게 열리고 방송용 마스터 테이프 케이스가 드러났다.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            }
+          },
+          "lose": {
+            "text": "손이 미끄러져 번호가 엇나갔다. 겨우 클립을 꽂아 두 번째 시도 만에 걸쇠를 젖혔다.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "뉴스용 마스터 릴에 고발 음성을 정식 큐 번호로 붙여 대기시킨다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "queued-master-reel",
+            "outcome_text": "노란 스티커에 ‘7시 특집 1번’이라고 또박또박 적어 랙 정중앙에 걸어 두었다. 이젠 엔지니어도 모르고 안 틀 수가 없다."
+          },
+          {
+            "id": "11B",
+            "label": "혹시 몰라 테이프 하나를 보도국 캐비닛에 한 번 더 숨겨 둔다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 2
+            },
+            "flag": "double-backed-reel",
+            "outcome_text": "이중 안전장치까지 걸어 두니 비로소 한숨이 나왔다. 창밖 여의도 한강 위로 희뿌연 새벽빛이 번지기 시작했다."
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "이튿날 새벽 5시 15분 · 방송국 옥상 난간",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "rooftop",
+          "dawn",
+          "seoul",
+          "river",
+          "1988"
+        ],
+        "visual_prompt": "1988 Seoul Yeouido rooftop overlooking Han River at early blue dawn, Olympic banners visible in the distance, cool breeze",
+        "situation": "머리를 식히려 옥상으로 올라오자, 한강 너머 88올림픽 성화 조형물과 63빌딩 위로 파란 새벽이 밝아 오고 있다.\n\n그때 뒤에서 구두 소리가 멈췄다. 최 국장 본인이었다. 양복 자락을 펄럭이며 다가온 최 국장은 의외로 웃고 있었다.\n\n“송 군, 자네 글 솜씨가 아주 좋다고 들었어. 내가 본부장 취임하면 예능·시사 막론하고 메인 작가 자리 하나 떼어 줄게. 아침 7시 전에 저 차장만 말려. 어때?”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "12A",
+            "label": "“국장님, 그 자리는 올림픽 땀 흘린 분들 몫이지 제 몫이 아닙니다.” 정중히 거절한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "rejected-director-offer",
+            "outcome_text": "최 국장의 웃음이 한순간에 싹 가셨다.\n\n“어린놈이 겁이 없구나. 좋아, 아침 7시까지 네가 버티나 내가 버티나 해 보자.”"
+          },
+          {
+            "id": "12B",
+            "label": "시간을 벌기 위해 오늘 밤 안으로 생각해 보겠다고 여지를 남긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": -3
+            },
+            "flag": "stalled-director",
+            "outcome_text": "최 국장은 고개를 끄덕이며 명함 한 장을 내 호주머니에 찔러 넣었다.\n\n“현명한 놈이네. 6시 반까지 내 방으로 연락해.”"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "이튿날 새벽 6시 40분 · 주조정실 비상 송출 문 앞",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "door",
+          "key",
+          "broadcast",
+          "morning",
+          "tension"
+        ],
+        "visual_prompt": "broadcast master control room heavy steel door with brass keyhole, morning light in hallway, dramatic close-up",
+        "situation": "7시 뉴스 시작 20분 전! 최 국장 지시를 받은 경비 팀이 주조정실 메인 전원 스위치를 내려 버리려 몰려오고 있다.\n\n당직 차장이 비상 송출실 마스터키를 내 손에 쥐여 주며 소리쳤다.\n\n“송 작가! 내가 저쪽 막을 테니 네가 안으로 들어가서 3번 비상 송출선 열쇠부터 돌려!”",
+        "visual_category": "event",
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "비상 송출실 마스터키를 꽂고 시계 방향으로 끝까지 돌려 문을 열자.",
+          "hint": "열쇠를 누른 채 끝까지 돌려야 비상 송출선이 잠금 해제됩니다.",
+          "win": {
+            "text": "철컥! 묵직한 황동 잠금장치가 풀리며 비상 송출 패널의 초록불이 일제히 켜졌다!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            }
+          },
+          "lose": {
+            "text": "손에 땀이 차 열쇠가 헛돌았다. 두 번째에야 겨우 문이 열려 간발의 차로 안으로 굴러 들어갔다.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "문을 안에서 걸어 잠그고 7시 시보에 맞춰 뉴스 데크를 바로 가동한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "locked-and-aired",
+            "outcome_text": "뚜, 뚜, 뚜, 삐—! 7시 정각 시보가 울리자마자 앵커의 목소리와 함께 고발 테이프 육성이 서울 전역 라디오 전파를 타고 퍼져 나갔다."
+          },
+          {
+            "id": "13B",
+            "label": "당직 차장에게 열쇠만 넘기고 나는 밖에서 몸싸움을 말린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 2
+            },
+            "flag": "guarded-outside",
+            "outcome_text": "문 앞에서 경비원들과 실랑이를 벌이는 사이, 다행히 차장이 1초 차이로 비상 송출 버튼을 눌러 전파가 살아났다."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "이튿날 오전 7시 30분 · 여의도 방송국 1층 로비",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "morning",
+          "newspaper",
+          "lobby",
+          "reporters",
+          "sunlight"
+        ],
+        "visual_prompt": "1988 Seoul broadcast building lobby bathed in bright morning sunlight, bustling journalists and citizens listening to portable radios",
+        "situation": "7시 뉴스가 끝난 지 30분. 방송국 교환대 전화기가 쉴 새 없이 울리고, 로비 라디오 앞엔 출근하던 직원들과 기자들이 구름처럼 몰려들었다.\n\n방송국 1층으로 내려오자마자 강 PD가 넋이 나간 얼굴로 서 있고, 그 옆에는 밤새 뛰었던 윤 기자와 감리 박 씨가 나를 보며 환하게 웃고 있다.",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "copied-tape-secret",
+            "label": "자료실서 떠 둔 여분의 사본 테이프",
+            "line": "안주머니 속, 어젯밤 자료실에서 미리 복사해 둔 또 한 개의 테이프가 만져졌다.",
+            "choice": {
+              "label": "사본 테이프까지 윤 기자에게 건네 검찰·감사원 제보용으로 쓰게 한다",
+              "outcome_text": "“사본까지 챙겨 뒀어? 완벽하네!” 윤 기자가 엄지를 치켜세우며 아침 신문사 합동 취재팀 쪽으로 뛰어갔다.",
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "강 PD를 지나쳐 윤 기자·박 씨와 뜨거운 자판기 커피를 나눠 마신다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "celebrated-with-allies",
+            "outcome_text": "밤새 잠 한숨 못 잤는데도 200원짜리 자판기 밀크커피가 세상에서 제일 달다. 박 씨가 내 손을 꽉 잡고 몇 번이고 고개를 숙였다."
+          },
+          {
+            "id": "14B",
+            "label": "주목을 피하려고 조용히 뒷문으로 빠져나가 자취방으로 향한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 0
+            },
+            "flag": "slipped-home-quietly",
+            "outcome_text": "복잡한 건 이제 어른들 몫이다. 모자를 눌러쓰고 여의도 버스 정류장으로 걸어 나가는데, 지나가는 택시 라디오에서도 내 원고 소식이 흘러나왔다."
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "사흘 뒤 오전 10시 · 4층 작가실 창가",
+        "visual_group": "rest",
+        "visual_tags": [
+          "sunlight",
+          "desk",
+          "radio",
+          "award",
+          "peace"
+        ],
+        "visual_prompt": "sunny 1988 Seoul radio writers room, clean desk with an invitation letter and vintage radio, warm morning light",
+        "situation": "사흘 만에 다시 출근한 제3스튜디오 작가실. 최 국장은 대기 발령을 받았고, 보도국 차장은 나를 시사 라디오 정식 작가로 추천해 주겠다고 연락이 왔다.\n\n책상 위에는 새로 배달된 청취자 사연 엽서 한 묶음과 낡은 만년필이 놓여 있다. 나는 의자에 앉아 첫 장을 펼쳤다.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "새 큐시트 첫 줄에 ‘작은 목소리도 전파를 탑니다’라고 적고 오늘 방송을 연다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 4,
+              "luck": 4,
+              "reputation": 6
+            },
+            "flag": "wrote-opening-line",
+            "outcome_text": "온에어 빨간 불이 다시 켜졌다. 이번엔 두려움 대신 심장이 묵직하게 뛰었다. 일주일 뒤, 정식 보도·시사 프로그램 메인 작가 발령장이 책상 위에 놓였다."
+          },
+          {
+            "id": "15B",
+            "label": "이번 일로 충분히 알았다며 밀린 원고료만 챙겨 조용히 프리랜서로 옮긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 6,
+              "luck": -1,
+              "reputation": -2
+            },
+            "flag": "went-freelance",
+            "outcome_text": "방송국 정치는 체질에 안 맞는다. 두둑해진 원고료 봉투를 가방에 넣고 홀가분하게 여의도 햇살 속으로 걸어 나왔다."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "seoul-1988-onair",
+      "title": "꺼지지 않은 온에어",
+      "hint": "뇌물과 승진 유혹을 모두 거절하고 정직한 선택을 세 번 이상 이어가며 높은 평판을 얻으세요.",
+      "condition": {
+        "min_stats": {
+          "reputation": 66
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "hidden_ending": {
+      "title": "88년 여름, 전파를 탄 진실",
+      "description": "올림픽 개막을 한 달 앞두고 터진 선수촌 자재 비리 특종은 그해 여름 서울을 뒤흔들었다. 최 국장과 하청 브로커들은 모두 줄줄이 소환됐고, 감리 박 씨와 현장 노동자들은 제 몫을 되찾았다. 정식 시사 라디오 메인 작가로 발탁된 나는, 오늘도 자정이 넘은 스튜디오에서 청취자 엽서 바구니를 제일 먼저 뒤집어 본다. 그날 밤 붉은 볼펜 엽서를 외면하지 않았던 스물넷의 내가 지금도 내 곁에 앉아 있는 기분이다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 70,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "새벽을 지킨 메인 작가",
+        "description": "계약직 막내에서 굵직한 시사 프로그램 메인 작가로 단숨에 올라섰다. 돈봉투 대신 선택한 진실이 전파를 타면서 방송국 안팎에서 누구도 함부로 못 건드리는 이름을 얻었다. 여의도 자판기 커피를 마실 때마다 그해 여름의 후끈한 밤공기가 떠오른다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 50
+          }
+        }
+      },
+      "normal": {
+        "title": "새벽 7시를 건넌 막내",
+        "description": "크고 작은 위기를 넘기고 무사히 방송을 지켜 냈다. 특종은 세상에 나왔고, 나는 밀린 원고료와 함께 당당히 다음 프로그램을 맡게 되었다. 온에어 불빛이 켜질 때마다 손끝이 찌릿한 건 그때의 기억 덕분이다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 45
+          }
+        }
+      },
+      "bad": {
+        "title": "끊긴 전파",
+        "description": "돈봉투와 달콤한 승진 약속 앞에서 흔들리다 테이프도, 자리도 모두 잃고 말았다. 7시 뉴스는 평범한 올림픽 홍보 기사로 채워졌고, 내 방송국 출입증은 그날 아침 쓰레기통에 버려졌다.",
+        "condition": {}
+      }
+    }
+  }
+}

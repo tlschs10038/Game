@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-11T14:06:42.466Z",
-  "count": 16,
-  "latest": "2026-12-12",
+  "updated_at": "2026-12-12T19:13:34.347Z",
+  "count": 17,
+  "latest": "2026-12-13",
   "games": [
+    {
+      "date": "2026-12-13",
+      "game_id": "2026-12-13",
+      "era_title": "1988 Yeouido: Late-Night Radio Junior Writer",
+      "era_hook": "Ten minutes to air, a cassette tape exposing the incoming broadcast chief lands in the listener postcard basket.",
+      "era_intro": "August 1988, Studio 3 on the fourth floor in Yeouido, exactly one month before the Seoul Olympics. Past midnight, the rattling desk fan only pushes humid Han River heat around the booth.\n\nI'm Song Ji-hoon, twenty-four, grinding out my third month as a contract junior writer. Producer Kang swore up and down that if tonight's live show runs clean, my full-time recommendation goes on his desk tomorrow.\n\nThen right before the commercial break, at the very bottom of the anonymous postcard basket, I pulled out an unlabeled Maxell cassette and a postcard scribbled in red ink.\n\n'Play this tape during the 1 a.m. Starry Night letters. Hold it back, and morning papers get it instead.'",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1988 Seoul",
+        "Yeouido radio",
+        "junior writer",
+        "era possession",
+        "story game"
+      ],
+      "page_title": "1988 Yeouido: Late-Night Radio Junior Writer",
+      "meta_description": "Seoul, August 1988, one month before the Olympics. An unlabeled cassette tape hiding a corruption confession turns up in a late-night radio mailbag.",
+      "trending_keywords_used": [
+        "1988 서울올림픽",
+        "심야 라디오",
+        "여의도 방송국"
+      ],
+      "ending_titles": {
+        "legendary": "Head Writer of the Dawn",
+        "normal": "Junior Who Held 7 A.M.",
+        "bad": "Dead Air"
+      },
+      "secret_title": "Unbroken ON AIR",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-13.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w2",
+      "week_label": "December 2026 · Week 2"
+    },
     {
       "date": "2026-12-12",
       "game_id": "2026-12-12",

@@ -1,0 +1,1021 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-13",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T04:13:22+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1988 Yeouido: Late-Night Radio Junior Writer",
+    "meta_description": "Seoul, August 1988, one month before the Olympics. An unlabeled cassette tape hiding a corruption confession turns up in a late-night radio mailbag.",
+    "keywords": [
+      "1988 Seoul",
+      "Yeouido radio",
+      "junior writer",
+      "era possession",
+      "story game"
+    ],
+    "og_title": "1988 Yeouido: Late-Night Radio Junior Writer",
+    "og_description": "Ten minutes to air, a cassette tape exposing the incoming broadcast chief lands in the listener postcard basket.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-13"
+  },
+  "sns_promo_post": {
+    "text": "Ten minutes to ON AIR. Buried under fan postcards sits a cassette exposing the incoming broadcast chief. Yeouido, 1988. Fifteen scenes. #AnUnlivedToday #1988Seoul",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#1988Seoul",
+      "#LateNightRadio"
+    ]
+  },
+  "game_data": {
+    "era_title": "1988 Yeouido: Late-Night Radio Junior Writer",
+    "era_hook": "Ten minutes to air, a cassette tape exposing the incoming broadcast chief lands in the listener postcard basket.",
+    "era_intro": "August 1988, Studio 3 on the fourth floor in Yeouido, exactly one month before the Seoul Olympics. Past midnight, the rattling desk fan only pushes humid Han River heat around the booth.\n\nI'm Song Ji-hoon, twenty-four, grinding out my third month as a contract junior writer. Producer Kang swore up and down that if tonight's live show runs clean, my full-time recommendation goes on his desk tomorrow.\n\nThen right before the commercial break, at the very bottom of the anonymous postcard basket, I pulled out an unlabeled Maxell cassette and a postcard scribbled in red ink.\n\n'Play this tape during the 1 a.m. Starry Night letters. Hold it back, and morning papers get it instead.'",
+    "era_visual_style": "1988 Seoul Yeouido late-night radio studio, warm desk lamp, glowing red ON AIR sign, analog mixer, listener postcards and cassette tapes, humid summer night outside window, cinematic",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1988 서울올림픽",
+      "심야 라디오",
+      "여의도 방송국"
+    ],
+    "starting_stats": {
+      "health": 35,
+      "wealth": 35,
+      "luck": 40,
+      "reputation": 38
+    },
+    "game_over_reason": "Once the ON AIR red sign flickered out at dawn, my name and station pass vanished from Yeouido for good.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Night 1 · 12:50 a.m. · Studio 3 Control Room",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "studio",
+          "night",
+          "cassette",
+          "red_light",
+          "1988"
+        ],
+        "visual_prompt": "1988 Korean late-night radio control room, young junior writer holding an unlabeled cassette tape under a red ON AIR sign, analog mixer and glass window",
+        "situation": "I slipped the tape into the spare deck and put on the headphones. Behind heavy static boomed a deep voice I knew all too well.\n\n'Double the pipe invoice for the Athletes' Village, and wire the margin to my secretary's account.'\n\nThat was Director Choi, slated to become News Chief next month! My breath caught just as the iron door clattered open and Producer Kang walked in reeking of cigarettes.\n\n“Song, got Part 1 letters ready? Director Choi is listening in his car tonight. Keep it clean!”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Slip the tape into my jacket and hand over only harmless love letters",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "hid-tape-early",
+            "outcome_text": "My fingers shook, yet I forced a smile and passed three ordinary postcards across the console. Kang glanced over them and nodded.\n\n“Good. Stick to light romance. Cue goes live in ten.”"
+          },
+          {
+            "id": "1B",
+            "label": "Mention an extra anonymous card just came in and read Kang's face",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "probed-pd-early",
+            "outcome_text": "Kang's eyes narrowed into slits. He stared at my wrist and hissed under his breath.\n\n“Why is a junior poking around? Dump that whole basket in the incinerator right now, unless you want out.”"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Night 1 · 1:10 a.m. · Pantry Hallway",
+        "visual_group": "deal",
+        "visual_tags": [
+          "hallway",
+          "night",
+          "coffee",
+          "payphone",
+          "shadow"
+        ],
+        "visual_prompt": "dimly lit 1988 Seoul broadcast station corridor at 1 AM, vending machine glow, young writer checking a red ink postcard",
+        "situation": "During a four-minute ballad, I ducked into the pantry and flipped the red-ink postcard over. Tiny pencil digits hid beneath the stamp.\n\n'Yeouido Dept. Store payphone 0917. Meet at 2:00 sharp if you want the truth.'\n\nFull-time security sits in one pocket; the incoming chief's neck sits in the other. Part 2 cue sheets are due in three minutes.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Jot '0917' on my palm and prep a high-speed backup copy of the tape",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "copied-tape-secret",
+            "outcome_text": "I grabbed a blank cassette from the archive shelf and hit high-speed dubbing. Two minutes later, a matching copy sat in my pocket. Even if they seize the original, I'm covered."
+          },
+          {
+            "id": "2B",
+            "label": "Keep the card tucked away and lock the tape inside my desk locker",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "stashed-tape-away",
+            "outcome_text": "I survived three months on instant noodles for this full-time shot. No sense losing my livelihood over someone else's scandal. I clicked the padlock shut and grabbed canned coffee."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Night 1 · 1:25 a.m. · Postcard Sorting Desk",
+        "visual_group": "deal",
+        "visual_tags": [
+          "postcards",
+          "desk",
+          "pen",
+          "broadcast",
+          "lamp"
+        ],
+        "visual_prompt": "radio studio wooden table covered in handwritten 1988 Korean listener postcards under a warm desk lamp, sorting stack",
+        "situation": "Through the glass, Producer Kang tapped his watch. Four postcards lay mixed on the table—two genuine listener requests, and two coded whistleblower notes.\n\nSend the wrong card into the DJ booth and the chief's name hits live radio—or worse, I throw away the only lead.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the four postcards into ordinary listener mail versus coded whistleblower clues.",
+          "hint": "Set aside the cards mentioning the Athletes' Village pipes and secret accounts.",
+          "data": {
+            "bins": [
+              {
+                "id": "normal",
+                "label": "Listener Mail"
+              },
+              {
+                "id": "clue",
+                "label": "Coded Clues"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "First train to visit my soldier boyfriend",
+                "note": "Song request: To J",
+                "bin": "normal"
+              },
+              {
+                "id": "c2",
+                "label": "B-Block pipe invoice doubled",
+                "note": "From: Inspector Park",
+                "bin": "clue"
+              },
+              {
+                "id": "c3",
+                "label": "Cheer on my daughter's college retake",
+                "note": "Mom in Mapo",
+                "bin": "normal"
+              },
+              {
+                "id": "c4",
+                "label": "Chief secretary's account digits",
+                "note": "Red stamp under seal",
+                "bin": "clue"
+              }
+            ]
+          },
+          "win": {
+            "text": "I passed only the two harmless requests to the DJ booth and slipped the two coded cards deep into my coat.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            }
+          },
+          "lose": {
+            "text": "In my rush, one coded card slid under the cue sheet. I pinned it under my shoe just before Kang looked down.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Copy Inspector Park's name and extension into my pocket notebook",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "noted-witness-park",
+            "outcome_text": "I noted Inspector Park's four-digit extension in the margin. Whoever tipped me off has eyes inside the station too."
+          },
+          {
+            "id": "3B",
+            "label": "Shred both coded cards into the bin so nothing traces back to me",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "flag": "trashed-clue-cards",
+            "outcome_text": "I tore them into confetti and buried them under coffee grounds. Safer for tonight, though my gut still churned."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Night 1 · 1:45 a.m. · Main Lobby Glass Doors",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "lobby",
+          "rain",
+          "night",
+          "suit",
+          "car"
+        ],
+        "visual_prompt": "1988 Seoul broadcast building glass lobby at 1:45 AM, black sedan parked outside under streetlights, security guard desk",
+        "situation": "During the Part 2 ad break, I stepped down to the lobby for air. Parked outside under the streetlamp idled a black Grandeur sedan, while two men in suits leaned over the security desk.\n\nThrough the glass gap, I heard one of them say my name.\n\n“Junior writer Song Ji-hoon—still up on four? Director Choi sent us.”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Sprint up the stairs to the fifth-floor newsroom and find the night reporter",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "met-night-reporter",
+            "outcome_text": "Reporter Yoon was nodding off over soggy noodles in the fifth-floor duty room. One sentence from me snapped him wide awake.\n\n“Choi's kickbacks? I've been chasing that trail too. Lay low till 2 a.m.!”"
+          },
+          {
+            "id": "4B",
+            "label": "Duck into the stairwell and wait until the men clear out",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 0
+            },
+            "flag": "hid-in-stairwell",
+            "outcome_text": "I held my breath behind the damp fire door. Five minutes later, their dress shoes clicked toward the fourth-floor elevator."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": true,
+        "scene": "Night 1 · 2:00 a.m. · Yeouido Dept. Store Payphone",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "payphone",
+          "street",
+          "night",
+          "1988",
+          "fog"
+        ],
+        "visual_prompt": "1988 Yeouido street corner at 2 AM, glowing public telephone booth, mysterious informant in raincoat waiting under streetlamp",
+        "situation": "As the 2 a.m. sign-off rolled, I slipped out the back door and sprinted to the payphone booth. Before I could drop a coin, a man in a soaked raincoat tapped the glass.\n\nIt was Inspector Park, his voice hoarse and shaking.\n\n“Writer Song, by morning I'm fired and those ledgers turn to ash. Tonight settles it—truth or a buyout. Are you with me?”",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "met-night-reporter",
+            "label": "Reporter Yoon's newsroom note",
+            "line": "In my pocket I felt the direct newsroom extension Reporter Yoon had scribbled for me.",
+            "choice": {
+              "label": "Tell Park Reporter Yoon is waiting on the fifth floor and bring him inside",
+              "outcome_text": "Hope lit up Park's tired eyes. Together we slipped through the back stairs and spread the original ledgers across Yoon's desk.",
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Take the original pipe ledger from Park and promise to see this through",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "allied-with-park",
+            "outcome_text": "Park pulled a thick manila folder from under his coat.\n\n“Thank you, Song. That's the genuine supply ledger with Choi's own seal.”"
+          },
+          {
+            "id": "5B",
+            "label": "Hand the tape back and step out before this ruins my life",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "flag": "backed-out-park",
+            "outcome_text": "Park studied my face in silence, then took the cassette back.\n\n“I won't blame you. We all have to eat.” His raincoat vanished into the dark."
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Day 2 · 2:25 a.m. · Under the Studio Desk",
+        "visual_group": "rest",
+        "visual_tags": [
+          "desk",
+          "coffee",
+          "paper",
+          "clue",
+          "lamp"
+        ],
+        "visual_prompt": "close-up of a coffee-stained radio script sheet on a studio desk under tungsten light, hidden handwritten memo underneath",
+        "situation": "Back upstairs, my desk drawer had been pried open, and Kang's cue sheet lay soaked in spilled coffee on the floor.\n\nPressed through the back of the paper, faint pencil indentations showed beneath the dark stain. Rubbing the smudge away should reveal what deal was cut.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Gently wipe the coffee and ink smudge off the back of the cue sheet to read the memo.",
+          "hint": "Rub evenly over the stain without tearing the damp paper.",
+          "data": {
+            "cover": "ink",
+            "text": "Choi order: pull Tape Rack 2 at 3:00 a.m. Reward: Kang promoted to Deputy Chief."
+          },
+          "win": {
+            "text": "Crisp words surfaced through the stain! Kang was running errands for Choi in exchange for a promotion.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            }
+          },
+          "lose": {
+            "text": "The wet paper tore, leaving only '3:00 a.m. Tape Rack 2' readable.",
+            "stat_change": {
+              "health": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Copy the torn cue-sheet memo by hand and pocket Kang's stamped front page",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "secured-pd-memo",
+            "outcome_text": "I logged the time and date in my notebook along with Kang's stamped cue sheet. He won't talk his way out of this."
+          },
+          {
+            "id": "6B",
+            "label": "Keep my head down and pretend I noticed nothing",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -2
+            },
+            "flag": "ignored-pd-memo",
+            "outcome_text": "I sat back down and shuffled scripts as usual, though the footsteps pacing behind me felt anything but ordinary."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Day 2 · 2:40 a.m. · Studio 3 Corridor",
+        "visual_group": "deal",
+        "visual_tags": [
+          "envelope",
+          "bribe",
+          "suit",
+          "corridor",
+          "night"
+        ],
+        "visual_prompt": "1988 broadcast station hallway, senior producer in suit holding out a thick white cash envelope to a young junior writer",
+        "situation": "Sweating hard, Producer Kang dragged me around the hallway corner and shoved a fat white envelope into my palm.\n\n“Song, life's too short to play hero. There's three million won in there, plus my stamp on your full-time form Monday. Just hand over the tape, yeah?”\n\nThree million won equals a full year of wages while I'm scraping rent in a semi-basement.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Push the envelope right back against Kang's chest and refuse",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "refused-bribe-3m",
+            "outcome_text": "“PD, sleeping clean at night matters more to me than a title.”\n\nKang's face flushed crimson. “You lunatic… see if you survive till dawn!”"
+          },
+          {
+            "id": "7B",
+            "label": "Close my eyes a second, pocket the cash, and keep a hidden backup",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 8,
+              "luck": -3,
+              "reputation": -6
+            },
+            "flag": "took-bribe-3m",
+            "outcome_text": "Heavy bills pressed against my palm. Kang's thin smile returned as he patted my shoulder. 'Smart kid. That's how you last here.'"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Day 2 · 2:55 a.m. · Control Booth Audio Deck",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mixer",
+          "audio",
+          "needle",
+          "studio",
+          "night"
+        ],
+        "visual_prompt": "1988 analog radio audio mixing console with glowing amber VU meters and faders in a dark control booth",
+        "situation": "Five minutes before the 3 a.m. news rerun. While Kang stepped out to fetch security, I loaded the cassette onto the spare deck to feed the backup line.\n\nPush the gain too hot and it clips; too low and the voice vanishes.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Lock the recording fader right as the needle hits the green zone.",
+          "hint": "Tap when the moving needle crosses the center green band.",
+          "data": {
+            "target": 0.5,
+            "span": 0.22,
+            "period": 2100
+          },
+          "win": {
+            "text": "Click! The needle locked dead center at 0 dB, feeding Choi's crisp voice straight into the internal line.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            }
+          },
+          "lose": {
+            "text": "My timing slipped and a sharp feedback squeal burst out. Footsteps outside picked up speed.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Route the spare feed straight to the fifth-floor newsroom recorder",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "routed-to-newsroom",
+            "outcome_text": "Instead of live air, I piped the entire tape straight into the newsroom booth. Even if they smash this studio, the audio survives."
+          },
+          {
+            "id": "8B",
+            "label": "Try punching the tape straight onto the live 3 a.m. broadcast",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 0,
+              "reputation": 2
+            },
+            "flag": "tried-live-hijack",
+            "outcome_text": "The instant I hit send, the night engineer lunged across and slammed the master fader down. “Are you crazy?! Call security!”"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Day 2 · 3:10 a.m. · Fourth-Floor Fire Exit",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "stairs",
+          "confrontation",
+          "night",
+          "guard",
+          "shadow"
+        ],
+        "visual_prompt": "1988 broadcast station stairwell door, two men in dark suits blocking the exit while young writer grips a cassette tape",
+        "situation": "Here it came. Pushing through the fourth-floor fire door, I ran straight into the two lobby suits and Choi's chief secretary.\n\nThe secretary smiled coldly and held out his hand.\n\n“Song Ji-hoon, why throw away a bright career? Director Choi left a PR staff seat open for you tomorrow. Just hand over the tape.”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Toss a decoy blank tape down the hall and bolt up to the newsroom",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "baited-goons-stairwell",
+            "outcome_text": "I flung an unlabeled blank cassette across the corridor. As they lunged for it, I took the stairs two at a time and burst onto five."
+          },
+          {
+            "id": "9B",
+            "label": "Trust the PR job offer and hand over the cassette",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 4,
+              "luck": -4,
+              "reputation": -5
+            },
+            "flag": "surrendered-tape",
+            "outcome_text": "The secretary slipped the tape into his coat and turned ice-cold.\n\n“Good work. Take tomorrow off—permanently.” My mind went blank."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Day 2 · 3:30 a.m. · Fifth-Floor Newsroom",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "newsroom",
+          "typewriter",
+          "night",
+          "desk",
+          "papers"
+        ],
+        "visual_prompt": "1988 Korean broadcast newsroom at 3:30 AM, cluttered desks with typewriters and paper stacks, veteran reporter listening to headphones",
+        "situation": "Fluorescent lights blazed in the fifth-floor newsroom. The night desk chief weighed the cassette in one hand and stared hard at me.\n\n“Song, I can put this on the 7 a.m. radio news. But Choi takes over as News Chief in two days. Without one solid witness or paper trail, my head rolls too.”",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "allied-with-park",
+            "label": "Inspector Park's supply ledger",
+            "line": "Tucked inside my waistband, the thick manila folder with Park's original supply ledger pressed against my ribs.",
+            "choice": {
+              "label": "Spread the original supply ledger stamped by Director Choi across the desk",
+              "outcome_text": "The desk chief adjusted his glasses and slammed his fist on the table. “That's it! With this seal he's finished. Rewrite the 7 a.m. lead!”",
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Put my own name on the record as witness and push the scoop to air",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "signed-on-record",
+            "outcome_text": "The chief gripped my shoulder tight. “Got guts for a junior. Fine—top story at 7 a.m.!”"
+          },
+          {
+            "id": "10B",
+            "label": "Ask to keep my name out and run it strictly as an anonymous tip",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "flag": "kept-anonymous",
+            "outcome_text": "The chief nodded once. “Fair enough. I'll shield your name—just watch the broadcast locker.”"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Day 2 · 4:05 a.m. · Broadcast Tape Archive Locker",
+        "visual_group": "deal",
+        "visual_tags": [
+          "locker",
+          "dial",
+          "tape",
+          "night",
+          "broadcast"
+        ],
+        "visual_prompt": "1988 broadcast station tape archive locker with 4-digit rotary combination lock under dim fluorescent light",
+        "situation": "The 7 a.m. script is locked, but in 1988 radio the physical reel still has to sit on the broadcast rack. Worse, Choi's tech lead padlocked the archive cabinet before clocking out.\n\nWait—those four digits scribbled under the red-ink postcard stamp flashed back: '0917'!",
+        "visual_category": "event",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Dial the four digits from the postcard stamp to unlock the archive cabinet.",
+          "hint": "The last four digits of the payphone from Turn 2: '0917'.",
+          "data": {
+            "answer": "0917",
+            "clue": "Hint: The payphone number on Turn 2's postcard"
+          },
+          "win": {
+            "text": "Click! Dialing 0-9-1-7 popped the steel cabinet open, revealing the master broadcast reels.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            }
+          },
+          "lose": {
+            "text": "My fingers slipped on the dial. Using a paperclip, I pried the latch open on the second try.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Tag the exposé reel as '7 a.m. Feature #1' right at the center of the rack",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "queued-master-reel",
+            "outcome_text": "I slapped a bright yellow sticker on the reel and racked it dead center. No engineer could miss it now."
+          },
+          {
+            "id": "11B",
+            "label": "Stash one more backup reel inside the newsroom filing cabinet",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 2
+            },
+            "flag": "double-backed-reel",
+            "outcome_text": "With a double backup locked away, I finally exhaled. Pale dawn light was already creeping over the Han River."
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Day 2 · 5:15 a.m. · Station Rooftop",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "rooftop",
+          "dawn",
+          "seoul",
+          "river",
+          "1988"
+        ],
+        "visual_prompt": "1988 Seoul Yeouido rooftop overlooking Han River at early blue dawn, Olympic banners visible in the distance, cool breeze",
+        "situation": "Up on the roof for cool air, I watched blue dawn rise behind the Olympic torch monument and the 63 Building.\n\nFootsteps stopped behind me. Director Choi himself stepped out in a crisp suit, wearing an unexpectedly calm smile.\n\n“Song, I heard you write sharp copy. Once I take office, I'll carve out a head writer seat for you. Just talk the desk chief down before 7 a.m. Deal?”",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "12A",
+            "label": "“Sir, that seat belongs to people who built the Games honestly.” Decline politely",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "rejected-director-offer",
+            "outcome_text": "Choi's smile vanished in an instant.\n\n“Fearless little brat. Fine—let's see who's still standing at 7 a.m.”"
+          },
+          {
+            "id": "12B",
+            "label": "Stall for time and say I'll give him an answer before morning",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": -3
+            },
+            "flag": "stalled-director",
+            "outcome_text": "Choi nodded and slipped his card into my breast pocket.\n\n“Smart boy. Call my office by 6:30.”"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Day 2 · 6:40 a.m. · Master Control Emergency Door",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "door",
+          "key",
+          "broadcast",
+          "morning",
+          "tension"
+        ],
+        "visual_prompt": "broadcast master control room heavy steel door with brass keyhole, morning light in hallway, dramatic close-up",
+        "situation": "Twenty minutes to 7 a.m. news! Security men sent by Choi were marching down to cut the main breaker in Master Control.\n\nThe desk chief shoved the emergency broadcast key into my hand.\n\n“Song! I'll hold the hall—get inside and turn Line 3 to live!”",
+        "visual_category": "event",
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Insert the master key and turn it clockwise all the way to unlock emergency transmission.",
+          "hint": "Hold and turn the key completely to release the emergency lock.",
+          "win": {
+            "text": "Clack! The heavy brass bolt slid back and green lights flared across the emergency broadcast panel!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            }
+          },
+          "lose": {
+            "text": "Sweaty palms made the key slip. On the second twist the door popped open just in time.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Bolt the door from inside and fire the news deck right on the 7 a.m. chime",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "locked-and-aired",
+            "outcome_text": "Beep, beep, beep, beeeep—! On the 7 a.m. chime, the anchor's voice and the leaked tape swept across every radio in Seoul."
+          },
+          {
+            "id": "13B",
+            "label": "Pass the key inside to the chief and block the guards at the door",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 2
+            },
+            "flag": "guarded-outside",
+            "outcome_text": "While I shoved back against security in the hall, the desk chief hit the emergency switch with one second to spare."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Day 2 · 7:30 a.m. · First-Floor Lobby",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "morning",
+          "newspaper",
+          "lobby",
+          "reporters",
+          "sunlight"
+        ],
+        "visual_prompt": "1988 Seoul broadcast building lobby bathed in bright morning sunlight, bustling journalists and citizens listening to portable radios",
+        "situation": "Thirty minutes after the broadcast, the station switchboard lit up non-stop while commuters and reporters crowded around lobby radios.\n\nProducer Kang stood frozen in a daze, while Reporter Yoon and Inspector Park beamed at me by the vending machine.",
+        "visual_category": "event",
+        "echoes": [
+          {
+            "flag": "copied-tape-secret",
+            "label": "Spare dub from the archive room",
+            "line": "Inside my coat sat the spare high-speed copy I had dubbed back at 1 a.m.",
+            "choice": {
+              "label": "Hand the spare copy to Yoon for prosecutors and morning newspapers",
+              "outcome_text": "“You even made a backup?! Brilliant!” Yoon gave a thumbs-up and sprinted toward the press pool.",
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Walk past Kang and share hot vending-machine coffee with Yoon and Park",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 2,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "celebrated-with-allies",
+            "outcome_text": "No sleep all night, yet a 200-won milk coffee never tasted sweeter. Park gripped my hand and bowed deeply."
+          },
+          {
+            "id": "14B",
+            "label": "Slip out the back door to avoid the spotlight and head home to crash",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 0
+            },
+            "flag": "slipped-home-quietly",
+            "outcome_text": "Let the brass handle the fallout. As I walked to the Yeouido bus stop, even passing taxis were playing my news script."
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Three Days Later · 10:00 a.m. · Fourth-Floor Writers' Window",
+        "visual_group": "rest",
+        "visual_tags": [
+          "sunlight",
+          "desk",
+          "radio",
+          "award",
+          "peace"
+        ],
+        "visual_prompt": "sunny 1988 Seoul radio writers room, clean desk with an invitation letter and vintage radio, warm morning light",
+        "situation": "Back at my desk three days later. Director Choi was suspended pending inquiry, and the newsroom chief offered to recommend me as a regular current-affairs writer.\n\nA fresh stack of listener postcards and my worn fountain pen waited on the desk. I opened the first blank cue sheet.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Write 'Even quiet voices reach the airwaves' at the top and open today's show",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 4,
+              "luck": 4,
+              "reputation": 6
+            },
+            "flag": "wrote-opening-line",
+            "outcome_text": "The red ON AIR light glowed again, steady and warm. A week later, my official contract as main current-affairs writer arrived on my desk."
+          },
+          {
+            "id": "15B",
+            "label": "Collect my back pay and step out as an independent freelance writer",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 6,
+              "luck": -1,
+              "reputation": -2
+            },
+            "flag": "went-freelance",
+            "outcome_text": "Station politics aren't my game. With a thick fee envelope in my bag, I stepped out into the bright Yeouido sun."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "seoul-1988-onair",
+      "title": "Unbroken ON AIR",
+      "hint": "Turn down both the cash bribe and promotion offer, make at least three honest choices, and build high standing.",
+      "condition": {
+        "min_stats": {
+          "reputation": 66
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "hidden_ending": {
+      "title": "Summer of '88, Truth on the Air",
+      "description": "The Athletes' Village kickback scoop rocked Seoul a month before the Olympic torch lit the sky. Director Choi and his brokers faced investigators, while Inspector Park and site workers got justice. Now head writer of late-night current affairs, I still check the bottom of every listener postcard basket first—feeling that twenty-four-year-old kid sitting right beside me.",
+      "condition": {
+        "min_stats": {
+          "reputation": 70,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "Head Writer of the Dawn",
+        "description": "From contract junior to lead current-affairs writer overnight. Turning down blood money for the truth earned a name nobody in Yeouido dares push around. Every cup of vending-machine coffee still brings back that humid August night.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 50
+          }
+        }
+      },
+      "normal": {
+        "title": "Junior Who Held 7 A.M.",
+        "description": "Through close calls and locked doors, the broadcast survived. The story broke wide open, and I moved onto the next show with my back pay intact. Every time ON AIR lights up, my fingertips still tingle.",
+        "condition": {
+          "min_stats": {
+            "reputation": 45
+          }
+        }
+      },
+      "bad": {
+        "title": "Dead Air",
+        "description": "Swayed by envelopes and hollow promises, I lost both the tape and my desk. The 7 a.m. news ran ordinary Olympic filler, and my station pass landed in the lobby trash.",
+        "condition": {}
+      }
+    }
+  }
+}
