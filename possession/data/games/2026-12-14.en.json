@@ -1,0 +1,1015 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-14",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-14T04:30:29+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1971, Anyang: The Night Operator",
+    "meta_description": "November 1971. The last manual exchange in Anyang, one hour before a fire is set. Fifteen scenes in a single night.",
+    "keywords": [
+      "1971 Anyang",
+      "manual exchange",
+      "telephone operator",
+      "arson warning",
+      "time travel story"
+    ],
+    "og_title": "1971, Anyang: The Night Operator",
+    "og_description": "Ten minutes before midnight, a coded long-distance call comes through my switchboard: burn the warehouse at two. Forty night-shift workers are inside.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-14"
+  },
+  "sns_promo_post": {
+    "text": "Ten minutes before midnight, a coded call lands on my switchboard. 'Burn the warehouse at two.' 1971 Anyang manual exchange, fifteen scenes. #AnUnlivedToday #1971Anyang",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#1971Anyang",
+      "#Switchboard"
+    ]
+  },
+  "game_data": {
+    "era_title": "1971, Anyang: The Night Operator",
+    "era_hook": "At two in the morning, the call that came through my switchboard was an order to burn a warehouse.",
+    "era_intro": "November 1971, Anyang, Gyeonggi Province. This is the last autumn the manual exchange is still alive. When the dial system opens at the end of the month the operators disappear, and only two of us keep a job.\n\nI'm Lee Jiwu, twenty-two, three months into a contract at seat 27. Before I passed the exchange exam I ran machines on the night shift at the 3rd Complex textile mill. My mother worked in that room for twenty years, until her hand gave out. Now I answer its bell.\n\nTonight, a little after midnight, one long-distance request will come through. No name, just a code. The rule says a coded call goes to the chief at once. But the moment I put the receiver to my ear, I hear what it is.\n\nBurn the warehouse at two in the morning. The boiler valve is already locked shut. Forty people sleep in the dormitory next door.",
+    "era_visual_style": "1971 Korea Anyang manual telephone exchange at night, bakelite switchboard, patch cords, red indicator lamps, smoky air, cinematic period detail",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "수동 전화 교환대",
+      "1971년 안양",
+      "방화 예고 통화"
+    ],
+    "starting_stats": {
+      "health": 37,
+      "wealth": 35,
+      "luck": 42,
+      "reputation": 40
+    },
+    "game_over_reason": "The lamps went out over the exchange, and by morning my number and my name had been scraped off the record.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Thu, Nov 18, 11:40 p.m. · Exchange Room",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "switchboard",
+          "night",
+          "operator",
+          "lamp",
+          "1971"
+        ],
+        "visual_prompt": "1971 Korean telephone exchange room at night, young operator at a bakelite manual switchboard with patch cords and red lamps, smoke haze",
+        "situation": "Thursday, November 18, 1971. On the second floor of the Anyang telephone office six manual switchboards buzz all night. At the end of the month the dial system opens and this room closes, Chief Kim Manbok told me yesterday, the way he reads notices off the board. Two permanent positions survive.\n\nI'm Lee Jiwu, twenty-two, three months into a contract. Get through tonight without an incident, the chief said, and he'll put my name in for review.\n\nTen minutes before midnight a long-distance request comes in. The other end is Busan 315, and instead of a caller's name there is only a code: Anyang 27. The rule is that a coded call goes to the chief immediately.\n\nThen I plug in, put the receiver to my ear to check the line, and two men's voices come through as clear as if they were standing behind me.\n\n'Two a.m., warehouse three. Boiler valve is locked. The forty of them can't get out. Insurance is raised to eighty million, so your chairman can sort out his own share.'",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Slide the call slip up my sleeve and act like I'm taking the next request",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "hid-slip-in-sleeve",
+            "outcome_text": "The slip sat stiff inside my sleeve. The chief looked at me twice, then walked off to another operator's seat.\n\n'Jiwu. Call slips from seat 27 come to me. Don't touch them.'\n\nThe quiet of it told me everything. He already knew what that call was."
+          },
+          {
+            "id": "1B",
+            "label": "Hand over the slip the way the chief wants and forget I heard anything",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -2
+            },
+            "flag": "surrendered-slip",
+            "outcome_text": "The moment the slip left my hand, the strength went out of my shoulders. The chief laughed and knocked me lightly on the head.\n\n'That's it. An operator keeps her mouth shut. End of the month, permanent list. Look forward to it.'\n\nThe lamp on the mill line lit up again, and for a long while I couldn't make my hand lift the cord."
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "11:55 p.m. · Seat 27",
+        "visual_group": "deal",
+        "visual_tags": [
+          "switchboard",
+          "headset",
+          "night",
+          "factory",
+          "smoke"
+        ],
+        "visual_prompt": "1971 telephone operator with a headset raising one hand to a switchboard, older supervisor smoking in the chair behind, dim exchange room",
+        "situation": "The moment I pulled the cord, another jack lit. This one came straight from the night shift at Daeyang Textile out in the 3rd Complex.\n\n'Hello, exchange? Could you ask the office whether the material truck came in? People have been standing up all night here, so...'\n\nI knew the voice. Foreman Yun Boksoon. Before I passed the exchange exam she was the one who taught me my job beside thirty-eight running looms.\n\nI turned my head slowly. The chief had pulled his chair right up behind mine and was smoking. In the receiver the foreman was still talking.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Leave her one line only: check the boiler-room valve, right now",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "warned-night-shift",
+            "outcome_text": "'Foreman, forget the truck. Go and look at the boiler-room valve. Right now.'\n\nThe line went quiet. 'Jiwu? That's you, isn't it. What's going on.'\n\nThe chief tapped off his ash and lifted his head. 'An operator doesn't cut into a call. Lee Jiwu.'"
+          },
+          {
+            "id": "2B",
+            "label": "Give her the standard line and take the next request",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -2
+            },
+            "flag": "stayed-official",
+            "outcome_text": "'Material inquiries go to the office. Please call back shortly.'\n\nI read the memorized line like a machine and pulled the cord. Somewhere under the racket of the board I thought I heard her sigh."
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "12:10 a.m. · Call-Slip Rack",
+        "visual_group": "deal",
+        "visual_tags": [
+          "paper",
+          "carbon",
+          "desk",
+          "lamp",
+          "switchboard"
+        ],
+        "visual_prompt": "close-up of stacked carbon-copy telephone call slips on a wooden rack in a 1971 Korean exchange office under warm lamp light",
+        "situation": "While the chief was out smoking, six call slips from after eight o'clock had piled up on the rack. The originals go into his safe; what stays here are the carbons.\n\nThe trouble is the sorting. If a suspicious call gets buried among the business traffic, the police can come and find nothing at all.\n\nI can already hear him coughing in the corridor. My hands have to move first.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the six call slips into ordinary traffic and calls that don't belong.",
+          "hint": "Pick out the ones with the same number, the same code, the late hour.",
+          "data": {
+            "bins": [
+              {
+                "id": "normal",
+                "label": "Ordinary traffic"
+              },
+              {
+                "id": "clue",
+                "label": "Suspicious calls"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "Market co-op, dawn delivery confirmed",
+                "note": "Anyang 3-1140",
+                "bin": "normal"
+              },
+              {
+                "id": "c2",
+                "label": "Busan 315 long distance, calling code 27",
+                "note": "Just before midnight, three minutes",
+                "bin": "clue"
+              },
+              {
+                "id": "c3",
+                "label": "An uncle calling to wish his niece happy birthday",
+                "note": "Suwon 2-3312",
+                "bin": "normal"
+              },
+              {
+                "id": "c4",
+                "label": "Chairman Hwang's house to Secretary Park",
+                "note": "Insurance, eighty million",
+                "bin": "clue"
+              },
+              {
+                "id": "c5",
+                "label": "Hospital emergency room, on-call page",
+                "note": "Anyang 3-0081",
+                "bin": "normal"
+              },
+              {
+                "id": "c6",
+                "label": "3rd Complex office to the boiler room",
+                "note": "Valve lock order",
+                "bin": "clue"
+              }
+            ]
+          },
+          "win": {
+            "text": "Once the piles were straight, the shape showed. Late hour, same code, same name, one line after another.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-clue-slips"
+          },
+          "lose": {
+            "text": "In my hurry a suspicious slip fluttered to the floor. I got my shoe over it just as the chief's steps reached the door.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Copy the times of the three suspicious slips into the corner of my notebook",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "noted-call-times",
+            "outcome_text": "I wrote the hour and four digits into the corner of my notebook. Writing the numbers down made me angry instead of afraid."
+          },
+          {
+            "id": "3B",
+            "label": "Shove the suspicious slips to the bottom where nobody will see them",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "buried-slips",
+            "outcome_text": "I buried them under a heap of ordinary traffic. The chief came back, swept the rack with his eyes, and didn't seem to notice a thing."
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "12:35 a.m. · Pantry by the Exchange",
+        "visual_group": "deal",
+        "visual_tags": [
+          "envelope",
+          "bribe",
+          "smoke",
+          "office",
+          "night"
+        ],
+        "visual_prompt": "1971 Korean office pantry at midnight, supervisor sliding a thick white envelope across a table to a young woman in uniform",
+        "situation": "The chief shut the pantry door and slid an envelope across the table.\n\n'A month's pay. You sit here, plug your cords, keep quiet, and when the dial system comes you're on the permanent list. I go up to the chief's office. Everybody wins.'\n\nThe envelope is the thickness of a palm. Unpaid rent and my mother's hospital bill float up as numbers.\n\nAnd yet his fingertips are trembling. The hand of a man on his second cigarette.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Push the envelope back and lay the call slip from my sleeve on the table",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "refused-envelope",
+            "outcome_text": "The chief's face went white, then he laughed low.\n\n'This the original? Where did you hide it.'\n\n'Chief, my contract ends this month anyway. Whatever happens to me after that doesn't matter.'\n\nThe envelope stayed on the table. He never put it back in his pocket."
+          },
+          {
+            "id": "4B",
+            "label": "Take the envelope into my inner pocket and move my chair next to his",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 7,
+              "luck": -3,
+              "reputation": -6
+            },
+            "flag": "took-envelope",
+            "outcome_text": "The envelope sat heavy against my ribs. Only then did the chief square his shoulders and plant himself beside me.\n\n'There. Get through tonight and everything turns out fine.'\n\nWords that should have sounded like comfort stayed behind like a threat."
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": true,
+        "scene": "1:05 a.m. · Seat 27",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "switchboard",
+          "telephone",
+          "panic",
+          "night",
+          "factory"
+        ],
+        "visual_prompt": "1971 telephone exchange, operator gripping a bakelite receiver with wide eyes, red lamps blinking across the switchboard, dark room",
+        "situation": "The board rang again. This time it came straight from the mill.\n\n'Exchange! Daeyang Textile, 3rd Complex, there's a smell of oil in the boiler room! The valve is locked and we can't get to it. The office won't pick up!'\n\nForeman Yun's voice is splitting. Behind her the women are calling each other's names and someone is dragging a fire extinguisher.\n\nThe wall clock says 1:05. Two o'clock is still nearly an hour away.\n\nThe card on the desk says, in red, that fire calls connect direct to the fire station. The trouble is the smaller line written in front of it: after the chief's approval.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Skip the chief and plug straight into the fire station line",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "flag": "called-fire-station",
+            "outcome_text": "'Anyang fire station.'\n\n'Daeyang Textile, 3rd Complex! Oil smell in the boiler room, the valve is locked, forty people on the night shift!'\n\nBefore I finished, the chief's hand clamped my shoulder. 'Lee Jiwu. What do you think you're doing.'"
+          },
+          {
+            "id": "5B",
+            "label": "Give the foreman the office extension and wait for the chief's approval",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -4
+            },
+            "flag": "asked-chief-first",
+            "outcome_text": "'The office is 3-2170. I'll connect you as soon as the chief approves.'\n\nThe chief turned and spoke low into my ear.\n\n'Good girl. But why hand out the office number. That's an internal line.'"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "1:20 a.m. · The Darkened Exchange",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "dark",
+          "cords",
+          "emergency_light",
+          "hands",
+          "switchboard"
+        ],
+        "visual_prompt": "dark 1971 telephone exchange lit only by a red emergency lamp, hands reaching under a switchboard for patch cords",
+        "situation": "The chief locked the exchange door and pulled the breaker. Every lamp went out at once and only the red emergency light stayed on.\n\n'Tonight ends as an inspection. Nothing goes out until morning. Understood?'\n\nThe moment the door shut I was feeling under the desk for the emergency jacks. Fire station, police, hospital, internal line. Four of them.\n\nPlug them in the wrong order and the fuse goes, and then the night really is over.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Plug the jacks in the order the emergency lamps light and bring the lines back.",
+          "hint": "Follow the order the lamps come on, and tap them in that sequence.",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                2
+              ]
+            ]
+          },
+          "win": {
+            "text": "The last jack went in and the board lit up again. The fire station line is live.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            }
+          },
+          "lose": {
+            "text": "My hand slipped and one jack went in backwards. The fuse smelled of scorched dust, but the second try held.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Under the emergency light, write the times and line states into the exchange log",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "logged-blackout",
+            "outcome_text": "I logged the minute the breaker went down and the minute it came back up. Anyone could see this was not an accident. It was a hand on a switch."
+          },
+          {
+            "id": "6B",
+            "label": "Take my hands off the board and hold my breath in the dark until he comes back",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "waited-in-dark",
+            "outcome_text": "I crouched in the dark and waited for the footsteps to fade. In those few minutes the board never rang once, and that silence was the worst part."
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": true,
+        "scene": "1:35 a.m. · Ground-Floor Entrance",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sedan",
+          "suit",
+          "lobby",
+          "night",
+          "smoke"
+        ],
+        "visual_prompt": "1971 Korean telephone office entrance at night, black sedan parked at an angle, two men in suits at the glass door, smoke in the sky",
+        "situation": "Beyond the glass doors a black sedan pulled up at an angle. A man got out, shook the chief's hand, and a moment later leather heels started up the stairs to the second floor.\n\n'Lee Jiwu? Chairman Hwang's office. We hear an operator has been making prank calls tonight. Let's talk quietly in the office.'\n\nThe chief is standing behind me, blocking the door. The board behind me, two suits in front. Outside the window white smoke is climbing out of the mill chimney, thicker than before.\n\nIf I lock the door, tonight ends in my hands and nowhere else. And my contract number ends today.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Lock the exchange from inside and tie the lines to the fire station and hospital only",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "barricaded-room",
+            "outcome_text": "I turned the handle, locked it, and dragged a desk against the door. A fist hit it twice, then stopped.\n\n'Lee Jiwu. Open up. Before this gets bigger.'\n\nI answered by checking the fire station jack again."
+          },
+          {
+            "id": "7B",
+            "label": "Open the door and go down to explain that I never heard any call",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -5
+            },
+            "flag": "went-to-explain",
+            "outcome_text": "I went down and bowed my head. Secretary Park heard me out with the same smile on his face, then held out a single sheet.\n\n'Your resignation. Let's date it today.'"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "1:45 a.m. · The Safe",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "safe",
+          "dial",
+          "papers",
+          "night",
+          "metal"
+        ],
+        "visual_prompt": "old steel safe with a four-digit rotary dial in a 1971 Korean office, bundles of carbon-copy slips inside, dim light",
+        "situation": "The chief shoved the bundle of original slips into the safe and spun the dial. He shook the door twice on his way out, which tells me he's afraid of what is inside it.\n\nWhat's left are the carbons. Without the originals the police come, and it ends in three words: operator's mistake.\n\nFour digits on the dial. Everyone in the exchange knows he set it to the office number he sat at until last year.\n\nThe number I gave foreman Yun is still going round my head. 3-2170.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the office number on the four-digit dial and open the safe.",
+          "hint": "The last four digits of the office number I gave the mill.",
+          "data": {
+            "answer": "2170",
+            "clue": "Mill office number 3-2170"
+          },
+          "win": {
+            "text": "Click. The dial caught, the door swung, and the bundle of original slips came out still held by a rubber band.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            }
+          },
+          "lose": {
+            "text": "The dial spun past twice. The third try caught, but the footsteps in the corridor are getting closer.",
+            "stat_change": {
+              "health": -2
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Pull the chairman's outgoing slips and copy their times into my notebook",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "copied-originals",
+            "outcome_text": "I picked out the four slips between the chairman's house and the office and copied the times and durations. The originals went back in the same order, rubber band and all."
+          },
+          {
+            "id": "8B",
+            "label": "Leave the originals and shut the safe so the chief never notices",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": -2
+            },
+            "flag": "closed-safe-quietly",
+            "outcome_text": "I closed the door and turned the dial back where it was. No trace left, and now the paper inside belongs to somebody else's story."
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "1:55 a.m. · The Exchange Window",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "window",
+          "factory",
+          "night",
+          "smoke",
+          "decision"
+        ],
+        "visual_prompt": "view through a dark exchange office window at a 1971 factory compound, faint white smoke rising, red brick chimney",
+        "situation": "Through the window I can see the wall of the 3rd Complex. The fire station answered: we confirm on site, then we roll. In a neighborhood with three prank calls a day, a report alone doesn't move a truck.\n\nIf warehouse three goes up, the night shift sleeping in the dormitory next door is trapped first. Foreman Yun said forty people.\n\nIf I leave the board, every call that comes in tonight disappears. But across the bridge it is ten minutes to the mill gate.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Leave the board and run for the mill. People come first",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "ran-to-factory",
+            "outcome_text": "I took the stairs three at a time and my shoulder caught the chief's on the landing. He shouted after me. I didn't turn around.\n\nThe board was still ringing behind me all the way across the bridge. I ran with that sound at my back."
+          },
+          {
+            "id": "9B",
+            "label": "Stay at the board and work the head office, a newspaper and the fire station in turn",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "worked-the-lines",
+            "outcome_text": "Head office night desk, the city desk of the local paper, the fire station duty room. Three jacks in rotation, the same sentence three times.\n\n'Daeyang Textile warehouse three, 3rd Complex, arson warned for two a.m., forty on the night shift.'\n\nI heard somebody at the paper taking notes. That sound steadied my hands a little."
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "2:00 a.m. · The Exchange",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fire",
+          "smoke",
+          "switchboard",
+          "alarm",
+          "night"
+        ],
+        "visual_prompt": "1971 telephone exchange room with orange fire glow outside the window, operator plugging cords fast, all lamps lit at once",
+        "situation": "At two exactly the sky over the 3rd Complex turned red. The window hummed low and black smoke came riding the wind all the way to our roof.\n\nThe board went wild. Mill gate guard, dormitory, office, foreman Yun. All of them saying the same thing.\n\nThe fire trucks are still outside the wall. Six lines can leave this board, and where those six go is my decision.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Throw all six lines to the fire station, hospital and police, and cut the mill off",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 6
+            },
+            "flag": "routed-all-lines",
+            "outcome_text": "I pulled the mill jacks and foreman Yun's voice cut off mid-word. In the same motion the fire station and the hospital came alive.\n\n'Daeyang Textile, warehouse three, right beside the dormitory. Forty people, evacuating.'\n\nSweat pooled in my palm. Every jack I pulled silenced somebody, and my hand kept moving."
+          },
+          {
+            "id": "10B",
+            "label": "Keep the mill lines open and walk the dormitory people out one by one",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 3
+            },
+            "flag": "guided-by-phone",
+            "outcome_text": "'Foreman, everybody in the dormitory out to the yard. Now. Don't even look at the warehouse.'\n\nOn the other end, names and footsteps tangled together. Keeping one fire station jack open through all of it was the most calculating thing I did that night."
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "2:10 a.m. · The Floor Under the Board",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "paper",
+          "water",
+          "smoke",
+          "floor",
+          "hands"
+        ],
+        "visual_prompt": "wet carbon-copy telephone slips scattered on a wooden floor in a smoky 1971 office, a hand rubbing ink stains on paper",
+        "situation": "Call slips are scattered across the exchange floor while the smoke comes in. One of them took on water and the ink has run.\n\nIn this era a slip is written through two sheets. The top goes into the chief's safe, the bottom stays down here on the floor. If I rub the wet sheet with my palm, more may come up than the original ever showed.\n\nMy hand is turning black. If the paper tears, it's over.",
+        "visual_category": "event",
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the wet call slip until the ink runs clear and the writing shows.",
+          "hint": "Rub evenly over the stain, or the paper tears.",
+          "data": {
+            "cover": "ink",
+            "text": "11.18 22:40 Chairman Hwang to Secretary Park · insurance raised to 80 million, filed"
+          },
+          "win": {
+            "text": "The stain lifted and the letters came alive. Two hours before the arson warning, the insurance was raised.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "item": "mk-notebook",
+            "flag": "has-insurance-proof"
+          },
+          "lose": {
+            "text": "The paper tore and left only '80 million' and nothing else. That number is still enough.",
+            "stat_change": {
+              "health": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Dry the wet slip, tuck it inside my notebook and take the stairs",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "secured-copy",
+            "outcome_text": "I folded the slip flat inside my notebook and put it against my chest. One sheet of paper might reorder tonight, the chief first or me."
+          },
+          {
+            "id": "11B",
+            "label": "Fold the slip away and pick up the police line again",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "called-police",
+            "outcome_text": "The police duty officer answered and my breath caught.\n\n'Deliberate arson at Daeyang Textile warehouse three. There is an insurance record as well. Check it with the situation room now.'\n\nI heard pages turning. 'What is the address?'"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "2:25 a.m. · Second-Floor Landing",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "stairs",
+          "confrontation",
+          "smoke",
+          "suit",
+          "glass"
+        ],
+        "visual_prompt": "1971 Korean office stairwell filled with smoke, two men in suits coming up, glass door being smashed, young woman standing firm",
+        "situation": "Secretary Park and two men come up the landing, and below them the chief leans on the rail with nothing left in his face.\n\n'Operator. Come down and write one line saying you were wrong, and this all goes away. The chairman is a generous man.'\n\nThe chief won't look at me. That envelope is still in his hand, and I can't tell whether he hasn't handed it over or has had it handed back.\n\nDown the corridor glass breaks. One of the men is taking a fire extinguisher to the stairwell door.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Shout in Secretary Park's face that the chairman ordered this fire for the insurance",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "shouted-accusation",
+            "outcome_text": "'Chairman Hwang was going to burn forty people for eighty million won!'\n\nThe smile left Secretary Park's face. He raised one hand slowly and signaled the men.\n\n'The operator is running a fever. Cool her down quietly.'"
+          },
+          {
+            "id": "12B",
+            "label": "Say it so only the chief hears: go down now and you're a witness, not an accomplice",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 4
+            },
+            "flag": "offered-chief-witness",
+            "outcome_text": "'Chief. If you go down and speak first, you're a witness, not an accomplice. Come with me.'\n\nHis shoulders shook once, hard. He dropped the envelope on the floor and covered his face with his hand."
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "2:30 a.m. · Outside the Exchange Door",
+        "visual_group": "deal",
+        "visual_tags": [
+          "confession",
+          "money",
+          "smoke",
+          "door",
+          "night"
+        ],
+        "visual_prompt": "middle-aged Korean man collapsed on a stair landing in 1971 clothing, banknotes scattered, young woman holding out a worn notebook",
+        "situation": "The chief sat down on the stair. The envelope fell open and the bills spread like a fan.\n\n'My daughter had two heart surgeries. The chairman said he'd cover the hospital. And I was scared, I was scared they would come for me... You think men like that leave you alone?'\n\nThe glass keeps breaking down the corridor. He lifts his head slowly, as if something I said on the landing has only now reached him.\n\nThe chief can still choose. But the words that make him choose can only be said here, now.",
+        "echoes": [
+          {
+            "flag": "offered-chief-witness",
+            "label": "What I said to him on the landing",
+            "line": "He lifts his head slowly, as if what I said on the landing has only now reached him.",
+            "choice": {
+              "label": "Take the chief by the arm, pull him up and stand him at the police line",
+              "outcome_text": "He got up holding my hand and pressed the police number one digit at a time.\n\n'This is the Anyang telephone office. The Daeyang Textile fire. I'm involved. I'm coming in to turn myself over.'\n\nHis voice shook at the end, but he read it through.",
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 4,
+                "reputation": 6
+              }
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Pull the chief to his feet and sit him down in front of the police line",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 5
+            },
+            "flag": "stood-chief-up",
+            "outcome_text": "I took his hand and hauled him up. His hand was lighter than I expected.\n\n'Chief. Make the call. I'll be right here.'\n\nWhile he lifted the receiver, I stayed at the board and checked the jacks one by one."
+          },
+          {
+            "id": "13B",
+            "label": "Shove the chief aside, get into the exchange and lock the door",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "shoved-chief-aside",
+            "outcome_text": "I put my shoulder into him and locked myself in. A fist hit the door twice, then went quiet.\n\nAlone in the room under the board lights, I plugged the fire station jack back in."
+          },
+          {
+            "id": "13C",
+            "label": "Show him the notebook.",
+            "tags": [
+              "정직"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 7
+            },
+            "flag": "chief-turned-witness",
+            "outcome_text": "The pages were dense with the hours and numbers of the whole night. On the last page was the chief's name, and the minute he heard me give out the office number.\n\nHe looked at the writing for a long time.\n\n'This. I just go and say this?'\n\nHe got up first and went down the stairs. I followed him and stood at the board."
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "3:10 a.m. · Warehouse Three, Daeyang Textile",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "fire",
+          "warehouse",
+          "crowd",
+          "rescue",
+          "night"
+        ],
+        "visual_prompt": "burning 1971 Korean textile factory warehouse at night, workers gathered on a dirt yard, fire hoses on the ground, locked iron door",
+        "situation": "Two fire trucks came over the wall, and the night shift is gathered in the yard in front of the dormitory. Foreman Yun was counting heads, and waved when she saw me.\n\n'Jiwu! One's missing! Soonhee went in to stack material!'\n\nThe iron door of warehouse three is chained from the outside. Someone is hammering on it from within. Smoke leaks through the seam and the fire crew is still laying hose.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Break the latch and go in with a wet work jacket over my head",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "check": {
+              "stat": "health",
+              "base": 62
+            },
+            "flag": "went-into-smoke",
+            "outcome_text": "The latch broke on the second try. With a wet cloth over my face and my head low, I heard coughing under a stack of material.\n\nMy back was hot the whole way out with Soonhee on it. My knees folded the moment I set her down."
+          },
+          {
+            "id": "14B",
+            "label": "Tell the crew exactly where the person is and keep calling her name from the door",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "guided-rescue",
+            "outcome_text": "'One person inside, right side, under the material! The door is chained from the outside!'\n\nTwo firefighters broke the latch and went in. I stood at the door calling Soonhee's name until a cough answered from inside."
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "7:00 a.m., Nov 19 · Exchange Room",
+        "visual_group": "rest",
+        "visual_tags": [
+          "morning",
+          "ash",
+          "switchboard",
+          "window",
+          "calm"
+        ],
+        "visual_prompt": "morning light in a 1971 Korean telephone exchange room, ash dust in the air, operator cleaning a bakelite switchboard with a cloth",
+        "situation": "At seven in the morning the wind comes through the window smelling of ash. Half of warehouse three is gone and every person in the dormitory is alive. Soonhee has a burn on her palm and is smiling.\n\nChairman Hwang and Secretary Park spent the night at the station. The chief went in on his own before dawn. A newspaper reporter is handing out cards at the front door.\n\nThe dial opening is pushed to next week. And my contract was supposed to be stamped closed with today's date, until somebody tore the paper up this morning.",
+        "visual_category": "event",
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Stand the last shift at the manual exchange and put my name on the trainee list",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 3,
+              "wealth": 3,
+              "luck": 4,
+              "reputation": 6
+            },
+            "flag": "stayed-to-the-end",
+            "outcome_text": "I signed the last night roster. I pulled the six cords one by one and wiped the old receiver down with a cloth.\n\nMy name went on the first line of the trainee list three days later. The first time I turned a dial, I said 'exchange' out loud for no reason. Nobody answered, and I liked that."
+          },
+          {
+            "id": "15B",
+            "label": "Take the compensation and resign, and move quietly to an exchange in another town",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 6,
+              "luck": -1,
+              "reputation": -2
+            },
+            "flag": "moved-away-quietly",
+            "outcome_text": "The compensation envelope and the resignation went into the same envelope. Nobody at the new exchange ever asked about that night.\n\nSometimes after midnight my hand still goes looking for a jack. When it does, I look out of the window once and sit back down."
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "anyang-1971-switchboard",
+      "title": "The Seat That Stayed Connected",
+      "hint": "Refuse the envelope and the promotion both, and keep choosing honestly at least three times on your way to a high reputation.",
+      "condition": {
+        "min_stats": {
+          "reputation": 70
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "hidden_ending": {
+      "title": "The Record of November 18, 1971",
+      "description": "The original call slips and the insurance filing ran in the same paper on the same day. The arson was fixed to the chairman's order and forty night-shift workers stood as witnesses. The manual exchange closed on schedule that winter. On the last night I sat at seat 27 and kept a line with no calls on it until midnight. I still remember how quiet that bell was.",
+      "condition": {
+        "min_stats": {
+          "reputation": 74,
+          "luck": 60
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 3
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Operator Who Kept the Dawn",
+        "description": "One contract number brought down a company chairman and his secretary in a single night. The permanent appointment came with a job teaching on the new dial system, and that winter the local paper wrote the night up again under the headline 'The Last Night of the Manual Exchange.' Twenty-two remains the shortest and longest line on my record.",
+        "condition": {
+          "min_stats": {
+            "reputation": 68,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "A Line That Never Dropped",
+        "description": "One warehouse burned and every person came out. My name wasn't in the paper, but it was on the permanent list. Foreman Yun sent a thank-you to the exchange every November, and every time that call came in I said 'exchange' a little louder than I needed to.",
+        "condition": {
+          "min_stats": {
+            "reputation": 52
+          }
+        }
+      },
+      "bad": {
+        "title": "One Prank Call",
+        "description": "The two o'clock fire started in the warehouse and the record kept it as an operator's mistake. The contract ended on schedule. When the same yard burned again the next year, nobody in that neighborhood believed the operator's word about anything.",
+        "condition": {}
+      }
+    }
+  }
+}

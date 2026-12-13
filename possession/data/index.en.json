@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-12T19:13:34.347Z",
-  "count": 17,
-  "latest": "2026-12-13",
+  "updated_at": "2026-12-13T19:30:54.718Z",
+  "count": 18,
+  "latest": "2026-12-14",
   "games": [
+    {
+      "date": "2026-12-14",
+      "game_id": "2026-12-14",
+      "era_title": "1971, Anyang: The Night Operator",
+      "era_hook": "At two in the morning, the call that came through my switchboard was an order to burn a warehouse.",
+      "era_intro": "November 1971, Anyang, Gyeonggi Province. This is the last autumn the manual exchange is still alive. When the dial system opens at the end of the month the operators disappear, and only two of us keep a job.\n\nI'm Lee Jiwu, twenty-two, three months into a contract at seat 27. Before I passed the exchange exam I ran machines on the night shift at the 3rd Complex textile mill. My mother worked in that room for twenty years, until her hand gave out. Now I answer its bell.\n\nTonight, a little after midnight, one long-distance request will come through. No name, just a code. The rule says a coded call goes to the chief at once. But the moment I put the receiver to my ear, I hear what it is.\n\nBurn the warehouse at two in the morning. The boiler valve is already locked shut. Forty people sleep in the dormitory next door.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1971 Anyang",
+        "manual exchange",
+        "telephone operator",
+        "arson warning",
+        "time travel story"
+      ],
+      "page_title": "1971, Anyang: The Night Operator",
+      "meta_description": "November 1971. The last manual exchange in Anyang, one hour before a fire is set. Fifteen scenes in a single night.",
+      "trending_keywords_used": [
+        "수동 전화 교환대",
+        "1971년 안양",
+        "방화 예고 통화"
+      ],
+      "ending_titles": {
+        "legendary": "The Operator Who Kept the Dawn",
+        "normal": "A Line That Never Dropped",
+        "bad": "One Prank Call"
+      },
+      "secret_title": "The Seat That Stayed Connected",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-14.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w2",
+      "week_label": "December 2026 · Week 2"
+    },
     {
       "date": "2026-12-13",
       "game_id": "2026-12-13",
