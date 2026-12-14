@@ -1,0 +1,1023 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-15",
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T04:27:33+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1965: The Youngest Powder Man at a Colliery",
+    "meta_description": "Winter, 1965. Water is seeping into No. 3 drift, the safety log says no defects, and the names buried behind the wall have waited twenty-one years.",
+    "keywords": [
+      "1965 colliery",
+      "powder man",
+      "No. 3 drift",
+      "buried roster",
+      "time slip story"
+    ],
+    "og_title": "1965: The Youngest Powder Man at a Colliery",
+    "og_description": "Somebody signed off on a leaking drift. Twelve sticks of powder went missing. Then the wall came down and the names came out.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-15"
+  },
+  "sns_promo_post": {
+    "text": "Winter, 1965. A leaking drift, a signature on the safety log, and twelve sticks of powder that were never used. Break the wall and twenty-one-year-old names come out. Fifteen scenes. #AnUnlivedToday #1965Colliery",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#1965Colliery",
+      "#Colliery"
+    ]
+  },
+  "game_data": {
+    "era_title": "1965: The Youngest Powder Man at a Colliery",
+    "era_hook": "Somebody had signed the leaking drift off as safe.",
+    "era_intro": "January 1965, in the mountains of Gangwon. Geumeungol Colliery runs three shifts a day. While briquettes burn Seoul's winter, the people in this valley spend their days under the ground.\n\nI'm Yun Sangu, twenty-two. Until six months ago I was burning charcoal in the hills to keep clear of the draft; now I'm the youngest man on the blasting crew. I carry the powder box, set the charge, and light the fuse. Foreman Park Jeongman brought me in for one reason. I don't listen, and my hands are quick.\n\nNo. 3 has been leaking for three days. The props are bending and the drainage channel has swollen. The note I wrote in the log came back erased, with the foreman's signature over it. No defects found.\n\nBefore the dawn shot was ready, Bongsu came up out of the drift. Seventeen years old, and he was holding one wet rubber shoe. Somebody had been down there wearing it.\n\nThat night, twenty-one years of water under this mine comes up.",
+    "era_visual_style": "1965 Korean coal mine in a mountain valley, winter, carbide lamps, timber pit props, soot and snow, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "탄광 발파반",
+      "1965년 겨울",
+      "묻힌 명부"
+    ],
+    "starting_stats": {
+      "health": 42,
+      "wealth": 35,
+      "luck": 38,
+      "reputation": 36
+    },
+    "game_over_reason": "The pit mouth was sealed, and my name came quietly off that winter's shift roster.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Thu, Jan 12, 3:40 a.m. · No. 3 drift, pit mouth",
+        "situation": "Three forty in the morning. The air coming up the pit mouth carries coal dust and machine oil. Twelve men of the blasting crew are gathered at No. 3, and I'm at the back with the powder box in my arms.\n\nNo. 3 has been seeping water for three days. It runs ankle-deep along the drainage channel and two props on the inside have bent like they're screaming. Yesterday I wrote exactly that in the safety log. This morning the log came back with my handwriting gone and someone else's over it. No defects found. Signed, Foreman Park Jeongman.\n\n'Sangu. What are you doing. Load the charge.'\n\nThe foreman put his lamp in my face. I folded the log and pushed it inside my vest.\n\nThen something moved in the drift. Bongsu. Seventeen. The foreman's only son. He's on night cart duty, he's supposed to be down there until dawn, and here he was coming up before the charges were even set. He was holding one rubber shoe, soaking wet.\n\n'Hyung. This came out of the drain on the No. 4 side. Somebody had it on. Tonight.'\n\nThe foreman's lamp swung to Bongsu's face. Just for a moment. In that moment he said nothing at all.",
+        "visual_prompt": "1965 Korean coal mine entrance at dawn, miners in helmets with carbide lamps, wooden pit props, wet tunnel, coal dust in lamplight",
+        "visual_category": "era",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mine",
+          "dawn",
+          "miners",
+          "tunnel",
+          "1965",
+          "modern_korea"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Open the log in front of him and make him sign it again",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "The smile went off the foreman's face before anything else did.\n\n'The water. The bent props. Write it the way I wrote it yesterday, sir. I'll take your signature after that.'\n\nTwelve men stopped breathing. The foreman looked at me a long time, then switched off his lamp. A match struck in the dark.\n\n'Fine. Write it. But you make the day's tonnage yourself. One cart short and it comes out of your pay.'\n\nThey drew a red line beside my name on the shift roster. But Bongsu stood behind me the whole way down and never let go of the hem of my vest.",
+            "flag": "refused-sign"
+          },
+          {
+            "id": "1B",
+            "label": "Sign the log and load the charge",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "The foreman clapped my back twice. His palm was thick enough to hurt.\n\n'That's it. That's what a blasting crew is. The ones leaking water can leak. We do our job.'\n\nI pushed the charge in. Bongsu hung the wet shoe on a stake by the pit mouth and went back down, waving at me over his shoulder.\n\nThe shot went off, and that shoe was still in my eye afterwards. It wasn't only the shoe that had been in the water.",
+            "flag": "signed-log"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Thu, Jan 12, 4:20 a.m. · No. 3 working face",
+        "situation": "The shot worked. The coal wall came down and the dust fell like snow. The problem came after. The shock blew the whole side of the drainage channel apart. The water changed direction without a sound and poured into the No. 4 face.\n\nSix men of Lee Manseok's crew are in No. 4. Dawn shift, they'd been down less than an hour.\n\n'Block it! Sandbags, now!'\n\nThe foreman shouted it, and where that shout was pointing was the whole question. Turn the water back into No. 3 and No. 4 lives. No. 3 floods instead, and the twenty carts we have to cut today go under.\n\nThe foreman grabbed my shoulder. His eyes were wet. Sweat, not water.\n\n'Sangu. We miss twenty carts today, this whole crew gets cut. You, me, Bongsu. The No. 4 men will get themselves out. They all heard the water.'\n\nAnd from No. 4 there was still no signal at all. The mine telephone has been nothing but static since yesterday.",
+        "visual_prompt": "flooded coal mine tunnel, black water pouring through a broken drainage wall, miners with lamps shouting, wet timber props",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mine",
+          "flood",
+          "water",
+          "tunnel",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Pull the signal line three times and get the No. 4 men out first",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -4,
+              "luck": 7,
+              "reputation": 5
+            },
+            "outcome_text": "I hauled the signal line three times with everything I had. The iron note ran through the whole mine. Evacuate. Twenty minutes later Lee Manseok came up soaked, dragging six men behind him. Water was over the last man's feet.\n\n'Who pulled it? We'd have gone in. We'd all have gone in.'\n\nManseok sat down in front of me and fought for air. The foreman threw him a sandbag without a word. Twenty carts stayed under the water, and the shift report logged our whole crew as work stopped.\n\nThat night the crew's dinner came out of my pay.",
+            "flag": "rang-signal"
+          },
+          {
+            "id": "2B",
+            "label": "Turn the water outside No. 3 and cut the coal",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 5,
+              "luck": -6,
+              "reputation": -4
+            },
+            "outcome_text": "We stacked sandbags and turned the water outward. When it split away toward No. 4 the foreman laughed and picked up his shovel.\n\n'That's it. That's it.'\n\nWe filled all twenty carts inside the hour. The number went up on the shift board, and the foreman wrote my bonus as double.\n\nLee Manseok sat down at the pit mouth and didn't get up. A man wet to the knees looked at us a long while and turned his head away. He didn't say anything. That silence hit my back like a shovel.",
+            "flag": "diverted-water"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Thu, Jan 12, 5:30 a.m. · Powder magazine",
+        "situation": "The magazine is a concrete shed fifty metres from the pit mouth. Three padlocks on the iron door: the foreman keeps one key, the office clerk keeps one, and the last one belongs to whoever is on duty for the blasting crew.\n\nToday that's me.\n\nThe issue ledger caught me before I'd turned the page. Thirty-six sticks went out yesterday for the No. 3 shot. We used twenty-four. Where the other twelve went, the ledger doesn't say. Instead there's an extra line in the foreman's hand, eight o'clock last night. 'No. 7 advance charge — 12.'\n\nNo. 7 is a heading we haven't finished. There's no reason to put a charge in there. Nobody can even stand in it yet.\n\nI opened the door and oil and saltpetre hit my nose. On the shelf inside there are more boxes than the ledger accounts for. The padlock turns slick where the foreman's fingers have been at it since yesterday.",
+        "visual_prompt": "mine explosives magazine interior, wooden crates of dynamite, padlock and chain, carbide lamp light, cold concrete",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "mine",
+          "explosives",
+          "magazine",
+          "padlock",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Write the missing twelve into the ledger and send it up to the office",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I wrote it in the margin, letter by letter. 'Physical count does not match ledger — 12 sticks. Presumed No. 7 advance charge. Requesting verification.'\n\nI signed it and dropped it in the office box. Walking out, the magazine door closed behind me by itself.\n\nThat morning Clerk Choi Duhwan came down to the pit mouth with the ledger in his hand and no expression at all.\n\n'Yun Sangu. You have good handwriting. Around here, a man with good handwriting doesn't last long.'\n\nI still don't know whether that was a joke.",
+            "flag": "reported-shortfall"
+          },
+          {
+            "id": "3B",
+            "label": "Ask the foreman first and leave the ledger alone",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "The foreman was sitting on the magazine step, rolling a cigarette.\n\n'No. 7? Ah, that. Orders from the head office. Put it in ahead and the heading goes faster. You don't need to know.'\n\n'The ledger says twelve sticks went out extra, sir.'\n\n'Then it says what it says.'\n\nHe blew smoke my way. I hung the ledger back on its nail. My fingertips came away oily. That evening an envelope turned up in my drawer. Ten thousand won. Two and a half months of my pay.",
+            "flag": "kept-quiet-shortfall"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Unlock the magazine and check what is actually on the shelf.",
+          "hint": "Fit the key and turn the handle. Of the three locks, only the foreman's is polished.",
+          "data": {
+            "cue": "Three locks. Only the one the foreman turned has grease worn off it."
+          },
+          "win": {
+            "text": "The lock turned heavy. On the shelf inside there are four more boxes than the ledger admits. The dust on the shelf shows where somebody slid sticks out.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "knows-12-sticks"
+          },
+          "lose": {
+            "text": "The lock jammed and wouldn't go all the way round. Something caught inside. The door stopped half open.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the locks alone. The numbers in the ledger are all I know."
+          }
+        }
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Thu, Jan 12, 6:20 a.m. · Mine office",
+        "situation": "The office opens before sunrise. Clerk Choi Duhwan is thirty-three, brought down from Seoul by the director. A typewriter on the desk, three file folders, and a cup of tea that never goes cold.\n\nHe closed a folder as I came in. A little too fast.\n\n'Blasting crew. Yun Sangu. What is it.'\n\n'I'd like to see the closure application for No. 3.'\n\nChoi's eyes went half shut. Then he smiled, very kindly, and slid a folder across to me. On the first page is Director Baek Dongcheol's seal. Reason for application: drift flooded, coal extraction impossible. Application date: today. Approval date: yesterday.\n\nYesterday, No. 3 had water up to the ankle.\n\n'This was approved yesterday.'\n\n'That's how the head office works. The order looks ahead of itself sometimes. That's all.'\n\nHe closed the folder again. Slowly this time. Giving me plenty of time to read.",
+        "visual_prompt": "1965 mine office interior, typewriter, stacked files, clerk in suit and glasses, winter morning light through frosted window",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "office",
+          "documents",
+          "typewriter",
+          "1965",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Fold one page of the approved file into my vest",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 2
+            },
+            "outcome_text": "While Choi turned away to pour his tea I folded the second page and put it inside my vest. The paper was thick, and it cracked when it bent. The tea covered the sound.\n\nOutside I read it. Approval of No. 3 as flooded and closed, and the line under it. 'Closure subsidy of 4,000,000 won to be claimed — mine damage prevention.'\n\nWith that word in front of me, the water rising so suddenly started to look like a different shape entirely.\n\nAnd the single rubber shoe in No. 3 looked like it too.",
+            "flag": "copied-paper"
+          },
+          {
+            "id": "4B",
+            "label": "Sound the clerk out on when the closure was decided",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 1
+            },
+            "outcome_text": "'If the mine closes, what happens to the blasting crew.'\n\nChoi took a sip of tea before answering.\n\n'Men get sent to another pit, or they leave. You're young, Yun Sangu, you'll land somewhere. The foreman's the awkward one.'\n\n'Why is the foreman awkward.'\n\n'He's got years on him.'\n\nChoi smiled. The smile was the answer. I went out and walked toward the pit mouth. He was standing at the office window watching me. The tea was still in his hand, still hot.",
+            "flag": "probed-clerk"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Thu, Jan 12, 7:00 a.m. · No. 7 heading",
+        "situation": "No. 7 runs off No. 3, a new heading the night crew has been driving for three days. The wall is strangely soft. It gives way under a hand, never mind a shovel.\n\nNoh Yeongcheol set his hammer down. Fifty-one, the oldest man in the heading crew.\n\n'This isn't wall. This is the old drift.'\n\n'The old drift?'\n\n'The one they dug before liberation. I was seventeen.'\n\nHe put his palm against it. The wall came apart and dark opened behind it. Wind came out. Air that had been shut in for twenty-one years touched my face. Mould, and something else. Cloth.\n\nI pushed a rod in and stirred. Things came out. Splinters of board, a rusted chain, and paper. A roster wrapped in oiled cloth.\n\nWhen I opened it the writing was faint. Mud had settled over it. Yeongcheol caught my hand. His hand was shaking.\n\n'Rub it. Rub it, Sangu.'",
+        "visual_prompt": "hidden old mine tunnel behind a broken wall, dust in a lantern beam, wet timber, an oilcloth wrapped document in a miner's hand",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mine",
+          "tunnel",
+          "document",
+          "dust",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Show the roster to Yeongcheol first",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 8,
+              "reputation": 4
+            },
+            "outcome_text": "I spread the roster out in front of him. His finger stopped on one line. Noh Yeongbok. March 17, 1944. No. 3.\n\nHe sat down where he stood. His knees went first and the rest of him followed. He didn't cry. He just held the paper against his chest and breathed for a long time.\n\n'My brother was here. We held his memorial at home. He was here.'\n\nFor the next hour Yeongcheol said nothing. He also didn't let go of my hand.",
+            "flag": "took-roster"
+          },
+          {
+            "id": "5B",
+            "label": "Wrap the roster and report to the foreman first",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": -1
+            },
+            "outcome_text": "I wrapped the roster back in the cloth and put it inside my vest. I told Yeongcheol only that the wall had come down.\n\nThe foreman took the roster and barely looked at it. It seemed he knew at a glance.\n\n'This never happened. That drift is closed. If those names get out the whole mine turns over. The subsidy goes, everything goes. You lose your job too.'\n\n'Old Noh's brother's name is on it, sir.'\n\n'I know.'\n\nHe folded the roster into his own jacket pocket and took my shoulder.\n\n'Sangu. Dead men are already dead. Let's keep the living ones alive.'",
+            "flag": "gave-roster-chief"
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub twenty-one years of mud off the roster and read the names.",
+          "hint": "Drag a finger across the covered part. (Keyboard: arrow keys + Enter)",
+          "data": {
+            "text": "Noh Yeongbok · March 17, 1944 · No. 3 drift · eleven men",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "The mud slid away and the name came up. Eleven men. On the last line, instead of a seal, there is a thumbprint. Somebody carried this paper all the way to the end.",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "mk-notebook",
+            "flag": "read-roster"
+          },
+          "lose": {
+            "text": "The paper was wet through and the ink ran. Half the names went with the mud.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "The roster went back into its cloth. I carried the names I hadn't read."
+          }
+        }
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Thu, Jan 12, 2:00 p.m. · Blasting room",
+        "situation": "Two in the afternoon. The water in No. 3 hasn't dropped all day. But from the No. 7 side there's an unfamiliar sound. Running water, and the direction of it as straight as if a man had cut it.\n\nThere's a powder scale in the blasting room. A small two-arm balance for weighing charges. The ledger accounts for twelve sticks at No. 7. The shelf holds twenty-four.\n\nTwelve sticks more. Not the twelve missing from yesterday's ledger — those were somewhere else. These are another twelve.\n\nSo where are they. At the bend of the No. 3 water channel. Wired to a fuse. Who, and when.\n\nYeongcheol stood at my shoulder. His voice was low.\n\n'If that goes off, the channel turns outward. The whole mine doesn't flood. But the old drift... the old drift comes down entirely.'\n\nThe old drift. The one we just broke into. Eleven names still in it.",
+        "visual_prompt": "mine preparation room with a brass balance scale, dynamite sticks on a bench, ledger, single bulb light",
+        "visual_category": "era",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mine",
+          "scale",
+          "explosives",
+          "1965",
+          "interior",
+          "modern_korea"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Soak the remaining powder in a water barrel",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 3
+            },
+            "outcome_text": "I shoved the sticks into the barrel, bag and all. Once the saltpetre dissolves they never go off again. Twelve sticks sank and let up bubbles.\n\nYeongcheol pressed the lid down.\n\n'Now nobody can set it, whoever comes.'\n\nWhich made us the men who touched the powder. At the evening muster the foreman found the barrel. Nobody said anything, but he looked at me once. Whether that was anger or fear in his eyes, I still don't know.",
+            "flag": "soaked-powder"
+          },
+          {
+            "id": "6B",
+            "label": "Find where the charge sits and mark it on the map",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": 2
+            },
+            "outcome_text": "I took out the copy of the mine map and marked it in pencil. The bend of the channel. The place where twelve sticks are buried. The fuse runs up along the mine telephone wire.\n\nKnowing where it is tells you who means to set it. The trouble is that knowing leaves exactly one man able to stop it, and that man is me.\n\nYeongcheol looked at the map and said,\n\n'The director has to see this himself. If we carry it in, we're the ones who stole the powder.'\n\n'Then what do we do, sir.'\n\n'Get witnesses. With enough people they can't bury it.'",
+            "flag": "marked-charge"
+          }
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Weigh the powder against the ledger.",
+          "hint": "Set weights until the arms balance, then confirm.",
+          "data": {
+            "left": 7,
+            "weights": [
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6
+          },
+          "win": {
+            "text": "The scale settled level. The ledger says thirty-six. The shelf says forty-eight. Twelve sticks are already underground.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-extra"
+          },
+          "lose": {
+            "text": "The scale stopped at an angle. The number is off, but by how much I can't say for certain.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the scale alone. All I have is that the ledger and my own eyes disagree."
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Thu, Jan 12, 5:00 p.m. · Cart rails above the pit mouth",
+        "situation": "The sun went down and the shift roster went up on the board at the pit mouth. The paper flapped, and you had to hold it flat with your hand.\n\nNight shift.\n\nSix cart men for No. 3. Fourth line down: Park Bongsu, seventeen. Starting tonight.\n\nBongsu found his own name beside me. And he was glad. Glad like a kid.\n\n'Hyung, I'm on nights now. Double pay. My father put me on the list.'\n\nThe foreman had put his own son into No. 3. Into a drift filling with water. Into the drift where eleven men were buried twenty-one years ago.\n\nOr — had the foreman put his son there as collateral for something the boy doesn't know about. So nobody finds it strange. 'The foreman put his own son in, so what's the problem.'\n\nBongsu was smiling. At a pit mouth with the winter light gone out of it, the brightest face in the whole mine.",
+        "visual_prompt": "coal mine tipple at dusk in winter, ore carts on rails, young miner reading a posted roster, mine buildings in snow",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "mine",
+          "dusk",
+          "roster",
+          "young",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Take Bongsu aside and get his name off the list",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -3,
+              "luck": 7,
+              "reputation": 3
+            },
+            "outcome_text": "'Bongsu. You don't have to go on this list. I'll talk to your father.'\n\n'Why not? It's double pay.'\n\n'No. 3 has water coming in. You saw the drain go this morning.'\n\nThe smile left his face very slowly. Watching it go was the hardest thing I did all day. The foreman said nothing at muster. He just drew a red line through the fourth name, then looked at me.\n\n'You answer for him. My son gets hurt, that's on you.'\n\nThat night the No. 3 roster had five names. Bongsu's wasn't one of them.\n\nAt eleven he was at the pit mouth anyway. A boy who wasn't on the list, saying he was going down to pull the others out.\n\n'I can go down without a name. I know the cart rails better than anyone.'",
+            "flag": "pulled-bongsu"
+          },
+          {
+            "id": "7B",
+            "label": "Confront the foreman about his son",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -5,
+              "reputation": -2
+            },
+            "outcome_text": "'Foreman. Did you put your son's name on No. 3.'\n\nHe didn't put his cigarette out before answering.\n\n'I did. Why.'\n\n'There's water coming in.'\n\n'Then we pump it out. And what do you know about it.'\n\nHe dropped the cigarette and stepped on it. He had big feet.\n\n'Sangu. A mine has always been like this. When I first went down at sixteen, if water came in the older men sent me up first. That's the order of things.'\n\n'Bongsu is your son, sir.'\n\n'That's why I put him on. My son gets out of here first. I'm the foreman.'\n\nWhether that was a lie or the truth, I never worked out.",
+            "flag": "pressured-chief"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Thu, Jan 12, 8:00 p.m. · Yeongcheol's shack",
+        "situation": "Yeongcheol's house is ten minutes from the pit mouth, planks nailed together. Coal smell comes out before the door is open. The floor is warm. He doesn't stint on briquettes.\n\nHe spread the paper out. The roster I'd copied all night. Where the thumbprints were, I'd drawn circles. Thumbprint, thumbprint, thumbprint. Eight of the eleven have no name at all, only a palm. Men who knew their own names and still pressed a hand instead of a seal.\n\n'My brother's here. He was thirty-nine.'\n\nYeongcheol lit a cigarette. His hand shook and the match wouldn't catch.\n\n'When liberation came, the Japanese sealed the drift. Men were still working inside, and they sealed it. My brother was in there. You know who the supervisor was? Our director. A Korean supervisor, twenty-nine years old. Baek Dongcheol.'\n\nA newspaper clipping on the wall moved in the draught. Twenty-one years on, the man hadn't changed his name. Only his position.\n\n'Tomorrow morning I'm putting people in front of that office. Will you stand as a witness?'\n\nHe looked me straight in the eye.",
+        "visual_prompt": "small coal miner's shack interior at night, warm ondol floor, oil lamp, old newspaper clipping on the wall, two men",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "shack",
+          "night",
+          "lamp",
+          "miner",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Promise to stand as a witness",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "'I will.'\n\nYeongcheol nodded. Not much of a nod. Then he took a briquette out of the stove and put it in my hand.\n\n'Take this. If there's a shot tonight, warm your hands on it. You can't hold a fuse with frozen fingers.'\n\nI walked the night road with a briquette in my hand. My palm was warm. Nobody had testified for twenty-one years, and tomorrow morning I would stand in front of that office.\n\nI was afraid. Afraid, and my feet were fast.",
+            "flag": "promised-witness"
+          },
+          {
+            "id": "8B",
+            "label": "Hand over the roster and stay out of it",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -4,
+              "reputation": 0
+            },
+            "outcome_text": "'I'll give you the roster. But standing up in front of people, I—'\n\nYeongcheol nodded. He was trying not to look disappointed.\n\n'Sure. No need for a young man to take that on. The roster's enough. The roster's enough.'\n\nAt the door he spoke from behind me.\n\n'Sangu. Twenty-one years ago the young men all said the same thing. That's why nothing happened.'\n\nThe wind came up. I walked without answering. The door closed behind me. Very quietly.",
+            "flag": "stepped-back"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Thu, Jan 12, 9:30 p.m. · Director's office",
+        "situation": "The director's office is the only room in the mine with a stove. Baek Dongcheol is fifty, more white in his hair than his age accounts for, cropped close. There's paper spread on the desk. My handwriting. It seems the foreman brought the roster I copied last night.\n\n'Sit.'\n\nI didn't sit.\n\n'The No. 3 closure application. You approved it yesterday. The water was at our ankles.'\n\nBaek pushed the roster with one finger.\n\n'That you can read a file at your age. Does every young man know letters these days.'\n\nHe opened the stove door. The fire threw shadows over the names.\n\n'Eleven names here. Now, if you walk out with this, what happens? The mine shuts. A hundred men in the blasting crews are cut. The people in this valley can't buy briquettes this winter. And those eleven? They're still there. Nothing changes.'\n\nHe held out a sheet of paper. A permanent position on the blasting crew. And an envelope.\n\n'Permanent status, and two hundred thousand won. If you're the cleverest man in this room, you'll know that's the best trade going.'\n\n'And the four million won closure subsidy.'\n\nBaek's eyes moved for the first time.",
+        "visual_prompt": "1965 mine director's office at night, coal stove, ledger and appointment letter on a desk, old man in glasses, warm lamp",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "office",
+          "night",
+          "stove",
+          "director",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Put the appointment in the stove and walk out with the roster",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -6,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "I pushed the appointment into the stove. The smell of burning paper filled the room.\n\n'I'll report the subsidy to the office myself. And the roster goes back to Noh Yeongcheol.'\n\nBaek didn't get up. He only said, very quietly,\n\n'Have you thought about where you'll sleep tomorrow morning.'\n\n'In the drift, sir. I'm a man who sleeps there anyway.'\n\nI opened the door and went out. The corridor was dark. Halfway down the stairs I heard the stove door close behind me. Loudly.",
+            "flag": "refused-deal"
+          },
+          {
+            "id": "9B",
+            "label": "Take the appointment and the money and let No. 3 go",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 9,
+              "luck": -8,
+              "reputation": -6
+            },
+            "outcome_text": "I took the envelope. Heavier than I expected. That was the day I learned that a thick stack of notes has a weight.\n\n'A wise choice. You're foreman of the blasting crew from tomorrow. Park goes to another pit.'\n\n'And No. 3, sir.'\n\n'No. 3 is closed. Water comes in, it closes itself. The eleven names can stay where they are.'\n\nI went down the stairs. The pocket was heavy enough to make my walk wrong. Bongsu called to me at the pit mouth.\n\n'Hyung! I'm going on nights!'\n\nI waved. I didn't sleep that night. The envelope was under my pillow and I kept feeling someone looking at it.",
+            "flag": "sold-roster"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "copied-paper",
+            "label": "The approved file in my vest",
+            "line": "The paper in my vest is still stiff against my ribs. Two pages I folded in the office this morning. Closure approval, and the subsidy claim. Lay them on this desk and this conversation starts over from the beginning.",
+            "choice": {
+              "id": "9C",
+              "label": "Take the two approved pages out and lay them on the director's desk",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 8
+              },
+              "outcome_text": "I laid both pages flat on the desk. Closure approval, and the subsidy claim. Baek Dongcheol's seal on both.\n\n'These aren't copies, sir. The clerk showed me the originals.'\n\nBaek stood up for the first time. He stood in front of the stove and looked at the paper a long while.\n\n'I won't ask where you've hidden it. But count how many people will be in this room tomorrow morning. I know the number.'\n\nThat night six people gathered in front of the office. Yeongcheol brought them. Three of them would be out of work by morning."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Thu, Jan 12, 11:40 p.m. · No. 3 pit mouth",
+        "situation": "Eleven forty at night. Water is running over the pit mouth. Not ankle. Knee.\n\nFive of the six men on the No. 3 night shift are still inside. Bongsu is one of them. The mine telephone died in the afternoon and only the signal line is left.\n\nThe foreman is standing at the pit mouth holding people back. His face is wet.\n\n'Don't go in! You go in now and nobody comes out!'\n\n'Your son is in there!'\n\nSomebody behind me shouted it.\n\n'That's why I can't go in! If I go in, who gets the rest out!'\n\nThere's a crowbar by the winch. Follow the cart rails and it's four hundred metres to the No. 3 face. Follow the water and it's faster. The water may also take me first.\n\nThe director is up at the pit head looking down. He says nothing. The clerk is beside him holding files. The files have today's date on them.\n\nEleven forty-five.",
+        "visual_prompt": "flooded coal mine entrance at night, black water rushing out, miners holding back a man, headlamps, rain and snow",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mine",
+          "flood",
+          "night",
+          "rescue",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Take the crowbar and go into the water",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -4,
+              "luck": 8,
+              "reputation": 7
+            },
+            "outcome_text": "The water went past my knees and up to my waist. I couldn't get a breath. The lamp reflected off the water and showed me nothing. I walked with one hand on the wall. The props passed under my fingers one at a time.\n\nAbout a hundred metres in I heard something. A voice. Lee Manseok.\n\n'Sangu! There's a man here!'\n\n'Where's Bongsu! Where's Bongsu!'\n\n'Further in. The face. Three more with him. It's my leg.'\n\nI tied the signal line around the rail and hauled. The foreman turned the winch above us. We walked against the water. Manseok put his arm over my shoulder. I never knew a forty-year-old man could weigh that much.\n\nWhen we came up the foreman grabbed me and asked.\n\n'Bongsu. Where's Bongsu.'\n\nI couldn't answer. Midnight was close.",
+            "flag": "went-in",
+            "check": {
+              "base": 58,
+              "stat": "health"
+            }
+          },
+          {
+            "id": "10B",
+            "label": "Winch the carts up to open the passage and hold the surface",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 4,
+              "luck": -6,
+              "reputation": -2
+            },
+            "outcome_text": "I turned the winch and brought the carts up. The empty cars came up the rails screaming iron. Water dropped a little into the space they left behind. Voices came out of the drift. Living voices.\n\n'Come out! Get out now!'\n\nTen men came up. Four of the five. The last one wasn't Bongsu.\n\nThe foreman stood gripping the pit mouth and said nothing. The sound of men calling him sank under the water noise and went away. I couldn't let go of the winch handle.\n\nBy one in the morning the water covered half the No. 3 pit mouth.",
+            "flag": "stayed-above"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Fri, Jan 13, 1:10 a.m. · Mine telephone",
+        "situation": "Ten past one in the morning. The mine telephone sits on a temporary bench by the pit mouth. The set that died in the afternoon came back to life as the water rose. The water has joined the wires somewhere.\n\nStatic in the receiver. Then the tone. It's Bongsu. Or it's the others.\n\n'Hyung... hyung, can you hear me? We're inside the face. Three of us. The lamps are out. I can't move my arm.'\n\nThe line cut. It rang again. This time the signal panel lights up. Four lamps on the mine signal panel. You have to press them in order or the signal doesn't go. The evacuation signal is fixed. Long, short, long.\n\nMy hands are wet and slipping. Water is over my feet.\n\nSend the signal and the men inside move with whatever they have left. But I have to stay at this bench and hold the set. If the water comes higher, I go under first.",
+        "visual_prompt": "mine communication post at midnight, old field telephone, signal lamps, black water at ankle level",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mine",
+          "telephone",
+          "signal",
+          "night",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Send the signal to the end and stay at the bench",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 7,
+              "reputation": 6
+            },
+            "outcome_text": "The lamps lit one at a time. Went out. Lit again. Every time the signal went, iron knocking came back from inside. Alive.\n\nOn the third signal the water passed my knees. I held the set above my head. My arm went numb.\n\nAt twenty past two a lamp appeared in the drift. Three men walked out. The last was Bongsu. He looked at me and grinned, teeth showing.\n\nI was sick for two days after that. Fever. The price of two hours in the water.",
+            "flag": "held-the-line"
+          },
+          {
+            "id": "11B",
+            "label": "Send the signal, then go up and raise the alarm",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 3
+            },
+            "outcome_text": "I sent the signal three times and put the set down. Then I ran up the stairs.\n\n'Help! Three men in the drift! Get the rescue team!'\n\nLights came on in the office. The director stood at the window. He closed it.\n\nThe rescue team came at two in the morning. Two of the three came out. One didn't. Bongsu came out. He lost two fingers off his right hand.\n\nI was the one who sent the signal, and later I heard that the man who received it waited for the next one until the very end. I didn't sleep the night I heard that.",
+            "flag": "called-from-above"
+          }
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Press the mine signal panel in the order the lamps light and send the evacuation signal.",
+          "hint": "Remember the order the lamps flash, then press it back. (Keyboard: 1-4)",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                2
+              ]
+            ]
+          },
+          "win": {
+            "text": "The last lamp went dark and iron knocked three times from inside the drift. Received. Somebody is alive.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "signal-received"
+          },
+          "lose": {
+            "text": "The order went wrong and the panel went dark all at once. Nothing came back from inside.",
+            "stat_change": {
+              "luck": -3
+            }
+          },
+          "skip": {
+            "text": "The panel stayed dark. I stood there holding the telephone."
+          }
+        }
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Fri, Jan 13, 2:40 a.m. · Channel fork",
+        "situation": "Twenty to three in the morning. If the water rises more it takes No. 4 and No. 5 as well. The foreman spread the map out. His lamp shook and every line came out doubled.\n\n'Here. Where the channel bends. Blow it here and the water runs off into the old west workings. No. 3 lives. No. 4 and 5 live.'\n\n'And the old drift, sir.'\n\nThe foreman didn't answer. The old drift comes down. Eleven names are in it.\n\nThe fuse runs all the way to the fork. Somebody laid it in advance. There's a candle stub at the end of it and matches laid beside. The wind is strong. Air coming up the ventilation shaft keeps putting the matches out.\n\nFour strikes. Four times out.\n\nMy hands are frozen. Yeongcheol is standing behind me. He says nothing. That silence is the heaviest thing here.\n\nLight it and the water drops. Men live. And the names from twenty-one years ago are buried a second time.",
+        "visual_prompt": "mine tunnel fork at night, a fuse cord on wet ground, cupped hands shielding a match, lantern, rushing water",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mine",
+          "fuse",
+          "night",
+          "match",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Cut the fuse and block the channel with my shoulder",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -3,
+              "luck": 7,
+              "reputation": 5
+            },
+            "outcome_text": "I took the fuse in both hands and broke it. Then I wedged my shoulder into the bend where the channel turns.\n\n'Sand! Bring sand!'\n\nYeongcheol hauled bags. The foreman stood still for a moment, looking at me, then picked up a shovel. The three of us held the water back for twenty minutes. My hands froze and my shoulder felt like it would come out of the socket.\n\nThe water dropped. The No. 3 pit mouth came clear. The old drift did not come down.\n\nThe foreman, still fighting for breath, said, 'You're insane. You're actually insane.'\n\nIt was the best thing I heard all day.",
+            "flag": "cut-fuse"
+          },
+          {
+            "id": "12B",
+            "label": "Light the fuse and blow the channel",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 5,
+              "luck": -7,
+              "reputation": -4
+            },
+            "outcome_text": "The fifth match caught. The candle took. The fuse fizzed and went into the water.\n\n'Down!'\n\nThe sound came up out of the ground. The water turned and was sucked away west. The No. 3 pit mouth came clear. No. 4 and No. 5 lived. Men were cheering.\n\nStone kept falling on the old drift side for a long time. Then it went quiet.\n\nYeongcheol was standing at the fork. He had the roster I'd copied in his hand. He looked at me once, then laid the paper down on the wet floor. On the wet floor. And walked out.\n\nThe mine lived. Yeongcheol's brother died twice.",
+            "flag": "blew-diversion"
+          }
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Light the fuse in the wind.",
+          "hint": "Cup your hand against the wind and hold to keep the flame alive. (Keyboard: hold Enter)",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "The wick caught red. The flame runs along the fuse into the water. There is no taking it back now.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "fuse-lit"
+          },
+          "lose": {
+            "text": "The wind took the flame. All that's left on the wick is black soot.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the matches back in my pocket. The fuse lies on the floor, wet."
+          }
+        }
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Fri, Jan 13, 3:10 a.m. · Old drift entrance",
+        "situation": "Ten past three. With the water down, the old drift mouth is showing. It is the first time the door has been open in twenty-one years.\n\nAir comes out of it. And a smell. Yeongcheol took the lamp and went in first.\n\nInside is narrow. Numbers are chalked on the rock. 3-1, 3-2, 3-3. Shovels stand against the wall and a rusted lunch tin hangs from a nail. Further in, above the waterline, boards are stacked. Under the boards are eleven places where a man could lie down.\n\nEight of the eleven are empty. Three are not.\n\nYeongcheol went down on his knees. The lamp shook over the paper I unfolded.\n\nMy notebook has a hundred names from this valley in it, and what each of them owes. Some share a surname with the roster. Men from the same village. Men still living in this valley.\n\nThe witnesses are already here. Nobody knows it yet.",
+        "visual_prompt": "old sealed mine chamber, wooden sleeping platforms, rusted lunch boxes, names chalked on rock, lantern light",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "lantern",
+          "dark",
+          "two",
+          "mine",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Cross-check the roster with my notebook and start with the families still living",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 8,
+              "reputation": 6
+            },
+            "outcome_text": "I opened the notebook and looked for the surnames. Noh, Kim, Lee, Park.\n\n'Yeongcheol. This one. Where does he live now?'\n\nHe peered at the paper and said, very small,\n\n'That's my brother's in-laws. Still in the valley. She's old now.'\n\nFrom four in the morning we went house to house. Five shacks. Knock, show the paper, read the name out loud. One woman cried. One man simply shut the door.\n\nBefore daylight, twenty-three people were standing in front of the office. Twenty-three is too many to bury.",
+            "flag": "found-families",
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            }
+          },
+          {
+            "id": "13B",
+            "label": "Take the roster to the director and bargain over the subsidy",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 7,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "I carried the roster up to the office. Baek was asleep, and the clerk woke him before dawn.\n\n'Eleven names, sir. A four million won subsidy. Give half of it to the families. The mine keeps the rest. I'll burn the roster myself.'\n\nBaek looked at me a long while. Then he laughed.\n\n'That's the kind of man this valley has been missing for twenty-one years.'\n\nAn envelope came in the morning. Two hundred thousand won. My share, unchanged. What reached the families was whatever the director decided, and I did not check the amount. Not checking was the only excuse I had left.\n\nYeongcheol hasn't spoken to me since he came up out of the drift.",
+            "flag": "traded-roster"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Fri, Jan 13, 5:40 a.m. · Yard by the pit mouth",
+        "situation": "Twenty to six in the morning. People have gathered at the pit mouth. The night crews, the blasting crews, and old people who walked down from the shacks. The director is on the office steps getting ready to speak. The clerk is holding his papers.\n\nIt has started to snow. The smell of briquettes is mixed into it.\n\nThe roster is in my hand. Burn it and No. 3 closes, the subsidy comes through, and people scatter to Seoul. Maybe nobody gets hurt. Maybe eleven names are quietly forgotten.\n\nOpen it in front of these people and the mine shuts its gates. A hundred people in this valley lose their work. And those eleven names go into a newspaper. Yeongcheol's brother's name, in front of twenty-three faces.\n\nThe director begins.\n\n'This winter our mine has come through a hard passage. The flooding of a drift, and—'\n\nYeongcheol looked my way. He said nothing. His eyes asked. The eyes of a man who has waited twenty-one years.",
+        "visual_prompt": "mine yard at dawn in snow, crowd of miners and old women, director on office steps, a young man holding a document",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "mine",
+          "crowd",
+          "snow",
+          "dawn",
+          "1965"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Open the roster and read the names aloud",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -6,
+              "luck": 8,
+              "reputation": 9
+            },
+            "outcome_text": "I opened the roster. Snow landed on the paper and whitened the writing. I brushed it away and read.\n\n'Noh Yeongbok. March 17, 1944. No. 3 drift.'\n\nA sound went through the crowd. Yeongcheol raised his hand.\n\n'That's my brother.'\n\nHe came forward. The director's speech stopped there. While the snow fell the yard was completely quiet. Baek stood on the steps and lowered his hand. He denied nothing. That silence felt longer than twenty-one years.\n\nThat morning, for the first time in the history of this valley, miners sat down in front of the office. I sat with them, the roster on my knees.",
+            "flag": "read-aloud"
+          },
+          {
+            "id": "14B",
+            "label": "Hand the roster back to the director and let the mine live",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 5,
+              "luck": -7,
+              "reputation": -5
+            },
+            "outcome_text": "I went up the steps and handed the roster to Baek.\n\n'You have something to say to them, sir.'\n\nBaek took it and folded it. Perfectly naturally, as though it had been his from the beginning.\n\n'This winter we came through a hard passage. We beat the flooding too. From tomorrow we drive No. 3 again.'\n\nPeople applauded. They meant it. Their work had survived. Yeongcheol didn't applaud. He walked across the yard with the snow on his face. He didn't look back.\n\nThat winter the mine carried on as if nothing had happened. As if nothing had happened at all.",
+            "flag": "handed-back"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Mon, Jan 16, 10:00 a.m. · In front of the mine office",
+        "situation": "Three days later. The snow has stopped. The mine is still standing. No. 3 has been pumped out and No. 7 is sealed.\n\nA reporter is in front of the office. From Seoul, he says. There's a camera in his hand and his coat is cleaner than anyone else's in this valley.\n\n'Yun Sangu? They tell me you're the youngest powder man on the blasting crew. Can you tell me about No. 3?'\n\nPeople gather behind him. Yeongcheol is there. The director is at the office window. Everyone is listening to what I say.\n\nThe reporter opens his notebook.\n\n'How should I write your name. Can I use it in full?'\n\nOne word here changes twenty-one years in this valley. My name goes into print with it. The way I make a living here changes with it too.",
+        "visual_prompt": "mine office yard in winter morning, reporter with camera and notebook, miners watching, snow melting, 1965",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "mine",
+          "reporter",
+          "winter",
+          "1965",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Give my full name and hand over the roster",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 9,
+              "reputation": 8
+            },
+            "outcome_text": "'Write Yun Sangu. Blasting crew. Powder man.'\n\nThe reporter bent over his notebook. I handed him the roster. He turned the pages and read the names out one by one. Nobody spoke while he read.\n\nThree days later the paper came out. The headline called it a record from one valley. The mine came under investigation, the subsidy was cancelled, the blasting crew was disbanded.\n\nThat spring I went to another pit. Yeongcheol didn't go. He stayed in the valley and held his brother's memorial. For the first time in twenty-one years, in the proper place.",
+            "flag": "named-himself"
+          },
+          {
+            "id": "15B",
+            "label": "Report it without my name and hand over only a copy",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 3
+            },
+            "outcome_text": "'Leave my name out. But look at this.'\n\nI gave him a copy of the roster and a copy of the approved file. The reporter took photographs. The shutter sounded very loud in the yard.\n\nThree days later a small piece ran. Twenty lines. The mine was named. My name wasn't. The investigation faded out inside six months. Half the subsidy was cancelled.\n\nI stayed on the blasting crew. Nobody knows I was the one who talked. Sometimes, counting powder alone in the drift, I think of the thumbprint on the last line of the roster. The shape of a palm. Somebody's palm still.",
+            "flag": "anonymous"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "refused-sign",
+            "label": "The signature I took at dawn",
+            "line": "The safety log is still stiff inside my vest. The signature I made him write again, on a drift that leaks. With that paper in front of him, what I say stops being a feeling and becomes a record.",
+            "choice": {
+              "id": "15C",
+              "label": "Take out the safety log and lay it beside the roster",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 9
+              },
+              "outcome_text": "I opened the safety log. The leaking channel, the bent props, my handwriting, and over it all, no defects found.\n\n'That's a signature I took a second time, sir. And his approval went through the day before.'\n\nThe camera took the log and the roster in one frame. The photograph ran on the front page. The mine was closed that spring, the subsidy cancelled in full, and eleven households received compensation.\n\nWith that money Yeongcheol held his brother's memorial in the proper place. There was no grave. There was a roster instead. That was the year I learned a paper with names on it outlasts a grave."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1965-black-gol-roster",
+      "title": "The Powder Man Who Gave Names Back",
+      "hint": "Make him sign the log again, rub the roster clean, then read the names aloud. Three honest choices and the record stays.",
+      "condition": {
+        "min_stats": {
+          "reputation": 60
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "A Memorial in the Right Place",
+      "description": "Eleven names went into the paper, the families were compensated, and Noh Yeongcheol held his brother's memorial in the proper place after twenty-one years. The three men who came out of the drift were saved from being buried nameless; the roster matched them to names and they were given funerals. I left the blasting crew, but the winter in that valley was a little different afterwards. A small stone went up beside the pit mouth, and it says only 'No. 3, 1944'. Every year a briquette is laid there. One of them is mine.",
+      "condition": {
+        "min_stats": {
+          "reputation": 66,
+          "luck": 58
+        },
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 4
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Powder Man Who Changed the Valley",
+        "description": "A twenty-two-year-old contract powder man brought eleven names out of twenty-one years of dark. The mine closed, the subsidy was cancelled, and the families were compensated. The director was investigated, the foreman went to another pit. I lost the blasting crew, but there is nobody left in this valley who doesn't know my name. The three men from the drift got funerals with names. Every winter I take a briquette up to the stone by the pit mouth. Standing there I always think the same thing. Water was always going to leak, and a signature was always going to need taking twice.",
+        "condition": {
+          "min_stats": {
+            "reputation": 68,
+            "luck": 60
+          }
+        }
+      },
+      "normal": {
+        "title": "Where the Water Went",
+        "description": "The drift lived and most of the men lived. The roster went into a file folder somewhere and the mine got through that winter with no investigation and no closure. Bongsu lost two fingers but he still grins. Yeongcheol doesn't greet me. That was the best I could choose that winter. Sometimes at dawn at the pit mouth I hear water. The water is gone, and the sound stays.",
+        "condition": {
+          "min_stats": {
+            "reputation": 50
+          }
+        }
+      },
+      "bad": {
+        "title": "Struck Off the Shift Roster",
+        "description": "I survived. The mine survived. Only after that winter I never lasted long at any pit. Not the blasting crews, not the headings, nowhere. People don't know exactly what I did, only that I did something. In this valley that is enough. I packed my bag and went over the mountain. Watching the lamps go out one by one at the pit mouth behind me, I knew they had never been mine.",
+        "condition": {}
+      }
+    }
+  }
+}

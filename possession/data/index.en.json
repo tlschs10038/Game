@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-13T19:30:54.718Z",
-  "count": 18,
-  "latest": "2026-12-14",
+  "updated_at": "2026-12-14T19:27:59.649Z",
+  "count": 19,
+  "latest": "2026-12-15",
   "games": [
+    {
+      "date": "2026-12-15",
+      "game_id": "2026-12-15",
+      "era_title": "1965: The Youngest Powder Man at a Colliery",
+      "era_hook": "Somebody had signed the leaking drift off as safe.",
+      "era_intro": "January 1965, in the mountains of Gangwon. Geumeungol Colliery runs three shifts a day. While briquettes burn Seoul's winter, the people in this valley spend their days under the ground.\n\nI'm Yun Sangu, twenty-two. Until six months ago I was burning charcoal in the hills to keep clear of the draft; now I'm the youngest man on the blasting crew. I carry the powder box, set the charge, and light the fuse. Foreman Park Jeongman brought me in for one reason. I don't listen, and my hands are quick.\n\nNo. 3 has been leaking for three days. The props are bending and the drainage channel has swollen. The note I wrote in the log came back erased, with the foreman's signature over it. No defects found.\n\nBefore the dawn shot was ready, Bongsu came up out of the drift. Seventeen years old, and he was holding one wet rubber shoe. Somebody had been down there wearing it.\n\nThat night, twenty-one years of water under this mine comes up.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1965 colliery",
+        "powder man",
+        "No. 3 drift",
+        "buried roster",
+        "time slip story"
+      ],
+      "page_title": "1965: The Youngest Powder Man at a Colliery",
+      "meta_description": "Winter, 1965. Water is seeping into No. 3 drift, the safety log says no defects, and the names buried behind the wall have waited twenty-one years.",
+      "trending_keywords_used": [
+        "탄광 발파반",
+        "1965년 겨울",
+        "묻힌 명부"
+      ],
+      "ending_titles": {
+        "legendary": "The Powder Man Who Changed the Valley",
+        "normal": "Where the Water Went",
+        "bad": "Struck Off the Shift Roster"
+      },
+      "secret_title": "The Powder Man Who Gave Names Back",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-15.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w3",
+      "week_label": "December 2026 · Week 3"
+    },
     {
       "date": "2026-12-14",
       "game_id": "2026-12-14",
