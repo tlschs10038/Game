@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-14T19:27:59.649Z",
-  "count": 19,
-  "latest": "2026-12-15",
+  "updated_at": "2026-12-15T19:36:46.281Z",
+  "count": 20,
+  "latest": "2026-12-16",
   "games": [
+    {
+      "date": "2026-12-16",
+      "game_id": "2026-12-16",
+      "era_title": "1969: The Youngest Clerk at a Jongno Pawnshop",
+      "era_hook": "The safe held a packet with the gold teeth of the tenant who died that morning.",
+      "era_intro": "December 1969, Jongno 4-ga, Seoul. Where the trams ran this time last year, buses now queue up. At the Cheonggyecheon culvert site they are shifting sand day and night.\n\nI am Kim Dosik, twenty-one, eight months at this counter. The day I came up from Eumseong in Chungbuk with my bag, a notice on the Geumseong Pawnshop door said CLERK WANTED. Baek Manseok looked at my handwriting once, and two days later he had me writing pawn tickets.\n\nA pawnshop holds your belongings and charges you for the privilege. Pocket watches, rings, winter quilts, the robe people wear once a year for the ancestral rite. They leave things here and mostly they never come back. What nobody comes back for goes up to the storeroom after three months, and after a year it belongs to the shop. That is how this shop makes its money.\n\nLast night O Misun, the old woman who rents the back room, brought me this ticket. 017. I went through the file and told her the item had already gone out. In the afternoon a man in a black coat had collected it on the old man's instruction, and I stamped it REDEEMED. She went back to her room without a word.\n\nAnd this morning she was dead in that room. Ticket 017 was clenched in her hand.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1969 Seoul",
+        "Jongno pawnshop",
+        "unnamed ledger",
+        "six gold teeth",
+        "time slip story"
+      ],
+      "page_title": "1969: The Youngest Clerk at a Jongno Pawnshop",
+      "meta_description": "The safe held a packet with six gold teeth. A ten-year-old ledger had the names taken out, and a Jongno winter remembers every one of them.",
+      "trending_keywords_used": [
+        "1969년 겨울",
+        "종로 전당포",
+        "무명 장부"
+      ],
+      "ending_titles": {
+        "legendary": "The Clerk Who Gave the Names Back",
+        "normal": "One Sheet in a File",
+        "bad": "A Name With No Name"
+      },
+      "secret_title": "The Clerk Who Wrote Names",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-16.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w3",
+      "week_label": "December 2026 · Week 3"
+    },
     {
       "date": "2026-12-15",
       "game_id": "2026-12-15",

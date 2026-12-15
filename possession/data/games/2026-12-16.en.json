@@ -1,0 +1,1112 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-16",
+    "date": "2026-12-16",
+    "generated_at": "2026-12-16T04:36:19+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1969: The Youngest Clerk at a Jongno Pawnshop",
+    "meta_description": "The safe held a packet with six gold teeth. A ten-year-old ledger had the names taken out, and a Jongno winter remembers every one of them.",
+    "keywords": [
+      "1969 Seoul",
+      "Jongno pawnshop",
+      "unnamed ledger",
+      "six gold teeth",
+      "time slip story"
+    ],
+    "og_title": "1969: The Youngest Clerk at a Jongno Pawnshop",
+    "og_description": "The tenant who died that morning had ticket 017 in her fist. The safe gave up an unnamed ledger and something that was never silver.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-16"
+  },
+  "sns_promo_post": {
+    "text": "Jongno, winter 1969. The tenant who died that morning had ticket 017 in her fist. The safe held six gold teeth and a ledger with the names scraped out. Fifteen scenes. #AnUnlivedToday #1969Jongno",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#1969Jongno",
+      "#Pawnshop"
+    ]
+  },
+  "game_data": {
+    "era_title": "1969: The Youngest Clerk at a Jongno Pawnshop",
+    "era_hook": "The safe held a packet with the gold teeth of the tenant who died that morning.",
+    "era_intro": "December 1969, Jongno 4-ga, Seoul. Where the trams ran this time last year, buses now queue up. At the Cheonggyecheon culvert site they are shifting sand day and night.\n\nI am Kim Dosik, twenty-one, eight months at this counter. The day I came up from Eumseong in Chungbuk with my bag, a notice on the Geumseong Pawnshop door said CLERK WANTED. Baek Manseok looked at my handwriting once, and two days later he had me writing pawn tickets.\n\nA pawnshop holds your belongings and charges you for the privilege. Pocket watches, rings, winter quilts, the robe people wear once a year for the ancestral rite. They leave things here and mostly they never come back. What nobody comes back for goes up to the storeroom after three months, and after a year it belongs to the shop. That is how this shop makes its money.\n\nLast night O Misun, the old woman who rents the back room, brought me this ticket. 017. I went through the file and told her the item had already gone out. In the afternoon a man in a black coat had collected it on the old man's instruction, and I stamped it REDEEMED. She went back to her room without a word.\n\nAnd this morning she was dead in that room. Ticket 017 was clenched in her hand.",
+    "era_visual_style": "1969 Seoul Jongno pawnshop, winter, poor neon and bare bulbs, iron safe, paper certificates, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1969년 겨울",
+      "종로 전당포",
+      "무명 장부"
+    ],
+    "starting_stats": {
+      "health": 46,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "My name was scratched out of the ledger, and I lost my footing in Jongno.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Fri, Dec 12, 7:00 a.m. · Counter, Geumseong Pawnshop",
+        "situation": "Seven in the morning. I had the shutter half up and was wiping down the counter when I noticed there was no sound of water being drawn from the back room. What she said last night kept catching at me. \"Dosik. Come early tomorrow. I need to find my teeth.\"\n\nI knocked. Nothing. The handle turned by itself when I tried it. The floor was like ice. The briquette had burned out overnight, and she lay there with the blanket half thrown off. Her mouth was open.\n\nThere was paper in her hand. Pawn ticket 017. When she brought that ticket to my counter last night I told her the item had already gone. That was the last thing we said to each other.\n\n\"Mr. Baek. Misun is—\"\n\nBaek Manseok came out from behind the counter. He took off his glasses and looked down at the body for a long time. Then he spoke, very quietly.\n\n\"Don't call the police. Old women freeze in back rooms every winter. Call them and the tax office comes in. They go through the ledger, they go through an unlicensed room, and from tomorrow we can't open the door.\"\n\nHe took ticket 017 out of my hand and put it in his own pocket. His hand was warm. Much warmer than the body.",
+        "visual_prompt": "1969 Seoul pawnshop interior at winter dawn, old counter, abacus, paper stubs, half raised shutter, cold blue light",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "pawnshop",
+          "dawn",
+          "winter",
+          "counter",
+          "1969",
+          "modern_korea"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Call the police and stand right here",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I borrowed the public telephone in the tobacco shop and called Jongno Police Station. When I came back he was standing in the doorway, watching me. He didn't shout. That was worse.\n\n\"Dosik. What did you learn in this shop?\"\n\n\"How to write, sir. How to write people's names.\"\n\nHe laughed. Then he went back to the counter and sat, and did not say one word until the detective arrived. From that month my pay envelope was half. Exactly half. That is the kind of man he was.",
+            "flag": "called-police"
+          },
+          {
+            "id": "1B",
+            "label": "Do as he says and keep it quiet",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": -5,
+              "reputation": -4
+            },
+            "outcome_text": "I pulled the shutter all the way down and pulled the blanket all the way up over her.\n\n\"I'll file the death report myself.\"\n\n\"Good. Our Dosik is a grown man as of today.\"\n\nHe clapped my shoulder twice. His palm was thick. He carried the electric heater out of her room and into the storeroom. Put a briquette in there and it stops being exposure and becomes coal gas, and coal gas is an accident. Accidents are quiet.\n\nThat afternoon I wrote \"exposure to cold\" on the death report. My handwriting came out very neat.",
+            "flag": "hid-body"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Fri, Dec 12, 8:20 a.m. · The back room",
+        "situation": "Jo Bongchul came from Manbok Undertaking. Forty-eight. He doesn't wear a coat even in winter and he always wears gloves. He is the only man in this neighbourhood who washes a body and dresses it.\n\n\"Draw me a bucket of cold water. I'll do the rest.\"\n\nWhile I was fetching it he was crouched beside her doing something. Fingers into her mouth, out, in again. The tips of his gloves were wet.\n\n\"That's strange.\"\n\n\"What is?\"\n\n\"No teeth. Top and bottom, all gone. A woman that age would have had a gold one or two.\"\n\nI thought of her last night. When she laughed, a yellow gleam showed beside her front teeth. I saw it over her shoulder, clearly.\n\nBaek Manseok came in and pulled Jo Bongchul up by the shoulder. \"Outside. Let's talk.\" The door shut. Footsteps crossed the yard, and then the storeroom key turned.",
+        "visual_prompt": "Korean mortician in a narrow courtyard, winter clothes, gloves, cheap coffin, snow on coal briquette ash, 1969 Seoul alley",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mortician",
+          "courtyard",
+          "winter",
+          "alley",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Open Jo Bongchul's bag and look",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "I went out into the yard and opened the bag. A shroud folded inside, and beneath it a cloth pouch. I loosened the drawstring and something small and heavy dropped into my palm.\n\nThree gold teeth. Still warm.\n\n\"Dosik!\"\n\nBaek Manseok came across the yard at me. I closed my right hand around the pouch and pushed the bag shut with my left.\n\n\"What is this, sir?\"\n\n\"When a body loses its teeth, the undertaker keeps them. That is how the world works.\"\n\n\"She was not a patient, sir.\"\n\nHe looked at me a while, then held out his hand. I did not give it to him. That afternoon Jo Bongchul never came back for his fee.",
+            "flag": "grabbed-undertaker"
+          },
+          {
+            "id": "2B",
+            "label": "Pretend you saw nothing and hand the body over",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 2,
+              "luck": -4,
+              "reputation": -1
+            },
+            "outcome_text": "I set the water down in front of Jo Bongchul and left the room. I looked back once as I shut the door. He was wiping his gloves off on his trousers.\n\nThe yard was covered in briquette ash. Something gold had fallen on it and was catching the light. I stepped on it and worked it into the dirt.\n\nThe body went to Manbok at nine. Jo Bongchul asked ten thousand won for the carriage and Baek Manseok beat him down to eight. The bargaining took no time at all. Those two know each other's prices. They have for a very long time.",
+            "flag": "let-corpse-go"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Fri, Dec 12, 9:40 a.m. · The safe",
+        "situation": "Baek Manseok stood me in front of the safe. Cast iron, three-dial lock, sunk into the inside wall so it can't be carried off whole.\n\n\"We need to see whether she left anything with us. If there is property it goes into the death report as an estate. If not, we write that there was nothing.\"\n\n\"What is the combination, sir?\"\n\n\"You would know better than me.\"\n\nAnd I did know. He has a habit of setting the dial to the number of the last ticket he handled that day. Yesterday's last was 017. And 017 was the last number she asked for.\n\nInside there were two boxes and one paper packet. A brass box and a wooden one. But the item behind ticket 017 was a black leather box. That box is not here.\n\nThe packet was yellowed paper with nothing written on the outside. When I picked it up the weight was wrong. A paper packet should not have that kind of weight unless there is metal inside.",
+        "visual_prompt": "old iron safe built into a wooden wall, three dial lock, dim pawnshop back room, bare bulb, 1969 Seoul",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "safe",
+          "pawnshop",
+          "interior",
+          "1969",
+          "modern_korea"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Tear the packet open and put it inside my vest",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I tore the packet. A cloth pouch inside. When I opened it, something poured into my palm. Six gold teeth. Four molars, two canines. Yellow gold, and the cut roots still sharp.\n\nThere was paper wrapped around them too. Two lines in pencil. November 3, 1959. No name. And underneath, very small: these six have to go back.\n\n\"Dosik, what came out?\"\n\n\"...Ledger scraps, sir.\"\n\nThe pouch was already in my vest pocket. The paper was folded and stuck in beside it. The weight kept sinking lower against my heart.",
+            "flag": "took-pouch"
+          },
+          {
+            "id": "3B",
+            "label": "Open the packet and show him first",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I opened the packet and poured it out on the counter. Six gold teeth rang faintly on the wood. Baek Manseok's face moved for the first time. It was not surprise that moved it. It was arithmetic. He counted them, counted them again, and said very slowly:\n\n\"This is not something I took in.\"\n\n\"Who deposited it, sir?\"\n\n\"Nobody. This never existed.\"\n\nHe put the teeth back into the packet and into his own pocket, and put a ten-thousand-won note into my hand instead. \"Today ends today. Understood?\"\n\nWhile he was counting, I had already copied the pencilled line from the wrapper into my notebook. November 3, 1959. No name.",
+            "flag": "showed-pouch"
+          }
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Turn the dial and set the three numbers.",
+          "hint": "He sets it to the last ticket number of the day. Yesterday's last and hers are the same number.",
+          "data": {
+            "answer": "017",
+            "clue": "The last ticket handled yesterday — 017"
+          },
+          "win": {
+            "text": "The dial dropped with a clack. Dust smell came out of the door. The black leather box I handed over yesterday is not here. What is here: one paper packet, two boxes, and two torn halves of a ledger page lying flat on the bottom.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "open-safe"
+          },
+          "lose": {
+            "text": "The dial slipped on the second turn. It opened on the third, but he got his hand in first and took the packet. I only guessed its weight with my eyes.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the safe locked. He opened it himself in the end and the packet went into his pocket. I never once saw the colour of the gold."
+          }
+        }
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Fri, Dec 12, 10:30 a.m. · Under the counter",
+        "situation": "I fitted the two torn halves together under the counter. The tear lined up. Left half and right half of one ledger page.\n\nThe paper was about ten years old. The ink had bled until the writing looked like half-drowned ants. Rubbing it does not erase it. Rubbing brings up the darker strokes outside the blur, and the ink dries again along the grain of the paper.\n\nOne thing he does every December: soak the old ledgers, tear them, and put them in the fire. That way the half-burnt scraps don't blow away. This ledger nearly went that way. Somebody shoved it into the safe in a hurry instead.\n\nThe second page carried twenty-odd lines in the same hand. An address where a name should be, \"gold\" or \"gold teeth\" where the collateral should be. And beside every one of them, no name.",
+        "visual_prompt": "torn old paper ledger halves on a wooden counter, blurred ink, abacus and ink pad nearby, winter morning light",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "paper",
+          "counter",
+          "ink",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Copy the ledger scraps into my notebook and keep them",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 4
+            },
+            "outcome_text": "I took out my notebook and copied the date and the numbers. November 3, 1959. Gold teeth, six. No name. Then the twenty-odd lines on the second page, addresses and all.\n\n\"What are you doing. Tear that up.\"\n\nHe held out his hand. I did not give him the paper; I only closed the notebook.\n\n\"I wrote this myself, sir. Burn the paper.\"\n\n\"...You have got clever. Clever men don't last in this neighbourhood.\"\n\nHe took the page and pushed it into the stove. It smelled. Then he looked at me again. At my notebook, precisely. That was a face that had lasted ten years, and I understood it then.",
+            "flag": "kept-ledger"
+          },
+          {
+            "id": "4B",
+            "label": "Put the ledger scraps in the stove",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 3,
+              "luck": -6,
+              "reputation": -3
+            },
+            "outcome_text": "I pushed the page into the stove. Damp paper does not burn well and the smoke was thick. He fanned it out into the yard with a clipboard.\n\n\"That's my Dosik.\"\n\nI burned the ledger. I kept one name and one year in my head. Memory cannot be burned. It also cannot be used as evidence.\n\nHe gave me a hundred won. Two bowls of soup. I ate one that afternoon and began to understand why this shop had stood on this corner for ten years. The woman at the soup place was one of the people who had left a ring here and never come back for it.",
+            "flag": "burned-ledger"
+          }
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the bled ledger until the name comes up.",
+          "hint": "Rub the covered part with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "O Deoksu · Nov 3, 1959 · gold teeth, six · no name",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The ink pushed aside and the writing came alive. O Deoksu. November 3, 1959. Collateral: six gold teeth. No redemption date. Beside the name, small: no name. It can mean the name was left off. It can mean the name was never known.",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "mk-notebook",
+            "flag": "read-ledger-name"
+          },
+          "lose": {
+            "text": "The paper tore under my thumb. One syllable of a surname and the date survived. O, or maybe five. The rest stayed on my fingers as ink.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I pushed the ledger back under the counter. He will burn it tonight. I will be standing right here to smell it."
+          }
+        }
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Fri, Dec 12, 11:50 a.m. · The laundry next door",
+        "situation": "Next door is a laundry. Lee Sunja, eighteen. Her hands go red on the iron all winter, and there is always one fresh iron mark on her white apron.\n\n\"Did she die?\"\n\n\"Yes.\"\n\n\"She came by last night. Wanted me to write a letter for her. I am no good at writing, and she knew that, and she came anyway. Her hands were shaking and she held the paper still.\"\n\nSunja took a folded sheet out of her apron pocket. Addressed to O Myeonggil, Daecheong-dong, Jung-gu, Busan. A name I had never seen.\n\n\"She asked me to show it to you before I posted it. Strange, isn't it? Before I posted it, show it to you?\"\n\nThe letter said: Your father's six teeth are in the safe at Geumseong Pawnshop. Ticket 017, no name. When I am dead, go and get them. If you can't get them, pull that old man's eyes out.",
+        "visual_prompt": "laundry shop in a Seoul alley, ironing board, white apron, steam on frosted glass, 1969 winter",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "laundry",
+          "interior",
+          "winter",
+          "letter",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Send him a telegram before anything else",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "I folded the letter and gave it back to Sunja, then walked to the telegraph office in Jongno 1-ga. Four hundred won a character. Twenty characters, eight thousand won — ten days of my pay.\n\nGEUMSEONG PAWNSHOP. YOUR FATHER'S MATTER STILL HERE. COME TODAY. — KIM DOSIK\n\nThe wire went out. To come up from Busan he would have to take the night train. When he arrives I will have a great deal to do. The old man will call me in for something I don't know about, and I won't be able to smile through it.\n\nOn the way back I walked two stops instead of taking the bus. I had no money. It was cold. Oddly, I felt good.",
+            "flag": "sent-telegram"
+          },
+          {
+            "id": "5B",
+            "label": "Tell the old man first and take a payment",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "\"Sir. She left a letter for her son. Busan.\"\n\nHe stopped drinking his tea.\n\n\"A son? That woman had a son?\"\n\n\"O Myeonggil. Daecheong-dong, Jung-gu, Busan.\"\n\nHe opened the drawer without a word and pushed an envelope across. Five thousand won. A little more than half my pay.\n\n\"Keep the letter. Don't post it. Three days. If it is settled in three days, nothing ever happened.\"\n\nI took the envelope. Sunja was watching me from the yard. Her eyes were different from before. I left the laundry without saying anything.",
+            "flag": "sold-tip"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Fri, Dec 12, 1:00 p.m. · The owner's room",
+        "situation": "His room is at the back of the shop, two steps up from the counter. The door is thick because money comes in and out of that room.\n\n\"Sit.\"\n\nI sat. When he says sit, sitting is the better move.\n\n\"End of this month I close up. I am old and my back is bad. I'll go down to Sunchang and look at my grandson's face. But I need one man. Someone who knows the ledger. Someone who can read a ticket. I can't use a crooked one.\"\n\nHe pushed a sheet of paper across. A transfer agreement. The fixtures and the goodwill of Geumseong Pawnshop. Two hundred thousand won, twenty thousand down, the rest over three years. Twenty thousand is two months of my pay.\n\nThen he set a blank pawn ticket and his seal on the counter.\n\n\"Do this too. Number 019. Yesterday, the old woman left nothing with us. Stamp it and put it on the file. If the death report shows property the tax office asks questions. Then everything gets tiresome.\"\n\nThe seal was worn smooth with handling. As though it had been set in the same place for ten years.",
+        "visual_prompt": "small back room of a pawnshop in 1969 Seoul, old owner at a low desk, seal stamp and blank certificate, stove, warm lamp",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "office",
+          "seal",
+          "documents",
+          "1969",
+          "interior"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Sign the agreement, stamp the ticket, file it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 7,
+              "luck": -6,
+              "reputation": -4
+            },
+            "outcome_text": "I wrote my name on the agreement and took the deposit envelope. It was heavier than I expected. I learned that day that thick paper money has weight.\n\nOn ticket 019 I wrote \"no collateral\". Which meant she had left nothing with us. I stamped it and put it on the file. There were ten years of paper on that file and most of it said no name.\n\n\"Now it's our shop. You're family.\"\n\nHe laughed. I laughed. Laughing, flicking through the file, I saw the 017 slot was empty. He had put that ticket in his own pocket yesterday.",
+            "flag": "stamped-forgery"
+          },
+          {
+            "id": "6B",
+            "label": "Refuse both the agreement and the ticket, and walk out",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -6,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "I pushed the agreement back across the desk.\n\n\"I can't take the shop, sir. And I can't write that ticket. I know whether she left anything with us or not.\"\n\nHe picked up the seal and set it down. Twice.\n\n\"And what do you think you know.\"\n\n\"There was a packet in the safe. That is enough.\"\n\n\"As of today you are out of this shop.\"\n\n\"I'll go.\"\n\nBehind me the seal hit the wood. Hard. The corridor was dark and I felt my way down the stairs. The twenty-thousand deposit stayed on the counter.",
+            "flag": "refused-shop"
+          },
+          {
+            "id": "6C",
+            "label": "Write my own clause into the agreement",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 5,
+              "reputation": 7
+            },
+            "outcome_text": "I took the agreement, got out my fountain pen, and he put his glasses on. Under the terms I wrote one line in my own hand.\n\nAll gold teeth deposited on November 3, 1959 under the name O Deoksu, together with the accompanying list, are to be returned to the holder of ticket 017.\n\n\"What is this.\"\n\n\"A clause, sir. I waive the deposit. In exchange, put your name to this line, and the shop is mine.\"\n\nHe looked at the line a long time. Behind the glasses I could not see his eyes at all.\n\n\"You want my signature. For what.\"\n\n\"To give them back.\"\n\nHe laughed. Then he took the pen and signed. The signature was perfectly square. His signature is always square. That is how he lasted ten years.",
+            "flag": "wrote-clause",
+            "requires": {
+              "items_all": [
+                "mk-pen"
+              ]
+            }
+          }
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Press the seal onto the blank ticket.",
+          "hint": "Move the stamp to the mark and press with the right force. His seal always lands square.",
+          "data": {
+            "x": 0.62,
+            "y": 0.48,
+            "pressLabel": "Press and hold"
+          },
+          "win": {
+            "text": "The seal came down tilted to the right. In ten years his seal has never once landed crooked. My hand gave way for a moment. This document is not whole as a document. What that will become later, I do not yet know.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "crooked-seal"
+          },
+          "lose": {
+            "text": "The seal landed perfectly square. He nodded. The paper had become a flawless document. A flawless document cannot be corrected.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the seal on top of the agreement. He picked it up himself."
+          }
+        }
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Fri, Dec 12, 3:30 p.m. · A goldsmith in Jongno 2-ga",
+        "situation": "You cannot carry gold teeth around. Six of them have weight, and weight makes people ask. I went round the block to a goldsmith in Jongno 2-ga. Han Manbok is forty and only wears his glasses when he looks at a scale.\n\n\"Where did this come from.\"\n\n\"Family property, sir.\"\n\n\"Family property, gathered up like this?\"\n\nHe spread a cloth on the workbench and set the teeth on it. The brass balance creaked.\n\n\"Fifteen hundred a don. Eighteen don, twenty-seven thousand. But I would have to melt it. It won't bring a price like this.\"\n\nHe rolled the teeth over one at a time with his fingertip. Looked at them a long while over his glasses. Then said, very quietly:\n\n\"Six teeth, and not from one mouth. The gold is all different. Some cut with nickel, some nearly pure. Wear's all different too. One tooth each out of six people.\"\n\nI heard it and kept my face still by keeping my mouth shut. A shut mouth tells nobody anything. I learned that in this shop.",
+        "visual_prompt": "small goldsmith shop in 1969 Seoul, brass balance scale, cloth on a workbench, magnifier, warm bulb light",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "goldsmith",
+          "scale",
+          "interior",
+          "1969",
+          "modern_korea"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Sell them and turn them into cash",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 6,
+              "luck": -5,
+              "reputation": -2
+            },
+            "outcome_text": "He took the teeth off the scale and put them in a paper bag. \"Twenty thousand, then.\"\n\n\"You said twenty-seven.\"\n\n\"Melt loss.\"\n\nHe said that and then rounded it up a little. That is the kind of man he is. I counted the money and put the wrapper and the empty packet in my pocket. I did not throw the paper away. I don't know why.\n\n\"Six teeth don't come out of one mouth. This was collected. There is a man going round pulling gold off the dead. Among the undertakers these days, they say.\"\n\nI nodded and left. My pocket was heavy. Heavy, and my feet were light. I did not like the lightness.",
+            "flag": "sold-gold"
+          },
+          {
+            "id": "7B",
+            "label": "Don't sell. Seal them and keep them",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I put the teeth back in the packet. He looked at me as though I had lost my mind.\n\n\"Why are you taking those away.\"\n\n\"They belong to someone else, sir.\"\n\n\"If the owner is dead, I am the owner. That is what I was taught in this trade.\"\n\n\"I haven't been taught that yet.\"\n\nHe laughed. Then he wrote his name and the date on a slip of paper for me. Gold, 18 don. Appraised only, not purchased. Dec 12, 1969. Han Manbok. He stamped it too. No charge.\n\n\"Carry this. If anyone ever asks where that gold came from, show them this slip. In this trade I am the only one whose name is still worth something.\"\n\nNeither of us knew then what that one slip of paper would be worth.",
+            "flag": "sealed-gold"
+          }
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Weigh the gold teeth on the balance.",
+          "hint": "Add weights until both pans level off, then confirm.",
+          "data": {
+            "left": 7,
+            "weights": [
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6,
+            "leftLabel": "teeth",
+            "rightLabel": "weights"
+          },
+          "win": {
+            "text": "The balance stopped dead level. He read the marks and said, very low, \"Eighteen don. But these are not one man's teeth. One tooth out of six mouths. Somebody was collecting.\"",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-lump"
+          },
+          "lose": {
+            "text": "The balance stopped tilted. He fussed with the weights again. I know the weight now. I do not know what he swallowed before he said anything.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the teeth back in my pocket. I never touched the balance. He shrugged one shoulder."
+          }
+        }
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Fri, Dec 12, 6:30 p.m. · In front of the shop",
+        "situation": "The sun was down and I was pulling the shutter when a man stopped in front of the door. Around thirty, black coat, wet shoes. Shoes from Busan are always wet. Jongno snow is strange to people from Busan.\n\n\"Is this Geumseong Pawnshop?\"\n\n\"Yes. We are closed.\"\n\n\"O Myeonggil. O Misun's son.\"\n\nHe held out a folded letter. The one his mother had asked Sunja to write. Posted two days ago, in his hands yesterday, and he had taken the night train. I did not ask who posted it. In this alley not asking is manners.\n\n\"Where is my mother?\"\n\n\"...She died this morning, sir.\"\n\n\"...\"\n\n\"Manbok took care of her.\"\n\nHe bowed his head. Deep, and for a long time. It was not his eyes that shook; it was his shoulders. Then he lifted his head and said:\n\n\"We should start with my father.\"\n\nI put the shutter back up. All three lamps came on.",
+        "visual_prompt": "Korean man in a black coat standing before a closing pawnshop at dusk, wet shoes, snow on the street, 1969 Seoul",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "street",
+          "dusk",
+          "winter",
+          "stranger",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Take out the packet and show him",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I took the cloth pouch out of my vest and set it on the counter. He opened it. Six gold teeth.\n\nHe did not look at them long. He did not touch them. He said, very quietly:\n\n\"These are not my father's.\"\n\n\"...I'm sorry?\"\n\n\"My father had no teeth. He had them all pulled at thirty. In Busan, during the war. The dentist said they were rotten and took twenty at once.\"\n\nHe wrapped the pouch and pushed it back to me. His hand shook. He pushed it with a shaking hand.\n\n\"Whose are they, then.\"\n\n\"I don't know, sir.\"\n\n\"The old man knows. That old man knows how my father died, too.\"",
+            "flag": "showed-son"
+          },
+          {
+            "id": "8B",
+            "label": "Keep the packet hidden and just listen",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -5,
+              "reputation": 0
+            },
+            "outcome_text": "The pouch stayed inside my vest.\n\n\"What did she tell you to look for?\"\n\n\"Six teeth. That is what the paper said. Ticket 017, no name. And there is writing on the back in my father's hand. Twenty-six names.\"\n\n\"...Twenty-six?\"\n\n\"When the old man brought teeth back, my father wrote them down. Whose, how many, what they sold for. And he wrote the people's names separately. To give back, one day.\"\n\nI looked under the counter without meaning to. The other half of that ledger burned in the stove this morning.\n\n\"Where is that ticket now.\"\n\n\"The old man took it. Out of my mother's hand.\"\n\nHe shut his eyes. Only for a moment. Then he said: \"Then I'll have to get it tonight.\"",
+            "flag": "hid-from-son"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Fri, Dec 12, 8:00 p.m. · Inside the shop",
+        "situation": "Eight at night. Three lamps in the shop: one over the gate, one over the counter, one in the storeroom. When there is a customer he lights all three. When there isn't, only the counter.\n\nTonight all three were lit. Baek Manseok, his nephew Baek Duhwan, and Detective Seo Jangsu of Jongno Station. Seo has dropped in once a month since he caught a thief in this alley last year. He says he comes for tea. He looks at the ledger.\n\n\"This man came because of a letter from his mother.\"\n\nO Myeonggil answered. \"Yes. It said to come and get the teeth.\"\n\nBaek Duhwan laughed. The black coat he wears is the same coat that came for 017 yesterday. Yesterday at three, on a call to the tobacco shop, the old man had me hand the item over. A black leather box. I remember its weight. Light.\n\n\"Uncle, this man is a fraud. It is going around. Dead people's names, and somebody turns up to squeeze money out of you.\"\n\nO Myeonggil stood up. His chair went back. Seo caught his arm.\n\n\"Sit down. You cannot shout in here.\"\n\nO Myeonggil looked at me. Water standing in his eyes. His mouth shut. Looking at that mouth, I remembered the box I handed over yesterday. A light box. An empty box.",
+        "visual_prompt": "three men in a lit 1969 pawnshop at night, plainclothes detective, young man standing, glass lamps, tense faces",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "pawnshop",
+          "night",
+          "confrontation",
+          "lamps",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Take his side and name the man who collected the item",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 7,
+              "reputation": 6
+            },
+            "outcome_text": "I raised my hand.\n\n\"Yesterday around three, the man who came for ticket 017 is the gentleman sitting there. Black coat, ring on his left hand. I checked the ticket and handed the item over myself.\"\n\nBaek Duhwan's face set. Seo opened his notebook.\n\n\"Then this man came because of his mother's letter—\"\n\n\"Not his mother. Her son. His mother was holding that ticket. Until last night.\"\n\nBaek Manseok struck the table. \"This little bastard has lost his mind.\" Seo held him back. I kept talking. My voice shook but the sentences went all the way to the end. When a sentence goes to the end, people listen. I learned that in this shop too.\n\nThat night we closed at eleven. Nobody counted the money.",
+            "flag": "side-son"
+          },
+          {
+            "id": "9B",
+            "label": "Take the old man's side and send him out",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -7,
+              "reputation": -5
+            },
+            "outcome_text": "\"...I couldn't say, sir.\"\n\nMy voice was small. Baek Duhwan shrugged one shoulder. Seo closed his notebook.\n\n\"Tickets come in two copies, don't they. Then we will need to compare the originals.\"\n\nThe old man answered. \"The originals are in the storeroom. I will sort them and bring them up tomorrow.\"\n\nO Myeonggil went out. The shutter came down. The detective left, and Baek Duhwan clapped my shoulder. \"You did well.\" His hand was heavy.\n\nThat night the old man gave me an envelope. Fifty thousand won. The deposit plus thirty thousand on top. I put it in the drawer and opened and closed the drawer three times.",
+            "flag": "side-owner"
+          }
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Flash the shop lamps in a pattern to signal him to the back door.",
+          "hint": "Press the lamps in the order they light. (Keyboard: 1–4)",
+          "data": {
+            "rounds": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0,
+                1
+              ]
+            ]
+          },
+          "win": {
+            "text": "The last lamp went out and came back on. His eyes went to the window. An old pawnshop has only one signal. Come round the back. He nodded, very slightly.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "gave-signal"
+          },
+          "lose": {
+            "text": "I got the order wrong and all three lamps went out at once. Seo looked up. \"Power cut?\" The old man shrugged. O Myeonggil stayed in his chair.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the lamps burning. He never got out of his chair. I heard the door shut from behind the counter."
+          }
+        }
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Fri, Dec 12, 11:00 p.m. · The storeroom",
+        "situation": "Eleven at night. O Myeonggil was standing at the back door. His face was frozen. I took him into the storeroom. Beside the briquette stove it was at least warm.\n\n\"Did you get the box yesterday?\"\n\n\"I did. It was empty. There was only cloth inside. A black leather box with one piece of cloth in it.\"\n\n\"...That can't be.\"\n\n\"Would you like to see?\"\n\nHe took the box out of his bag and opened it. One piece of cloth. Ten years of smell. Somebody had emptied it in advance.\n\n\"My father was the clerk in this shop. Ten years ago. When the old man brought teeth back, my father wrote them in the ledger. Whose, how many, what they sold for. And he wrote the people's names on the back of a ticket. My mother carried that paper in her clothes for ten years.\"\n\nHis voice dropped.\n\n\"My father had no teeth. He had them all pulled at thirty. Then ten years ago, in the alley at Jongno 4-ga, he was found frozen to death. The report says exposure.\"\n\nHe stopped there. The stove burned lower.",
+        "visual_prompt": "pawnshop storeroom at night, coal briquette stove glow, stacked old boxes, two men sitting on crates, 1969 winter",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "storeroom",
+          "night",
+          "stove",
+          "boxes",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Promise to put his father's list in front of the world",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": 7,
+              "reputation": 6
+            },
+            "outcome_text": "\"That list has to be found. Whether it is on the back of the ticket or in the ledger.\"\n\n\"And when it is found?\"\n\n\"It goes back. Six teeth or twenty-six names, the names have to be said out loud. Saying a name does not bring anyone back. But without a name, nothing comes back at all.\"\n\nHe looked at me for a long time.\n\n\"You work in this shop and you can still say that?\"\n\n\"I handed over 017 yesterday. An empty box. With my own hands.\"\n\n\"That was not your doing.\"\n\n\"They were still my hands.\"\n\nA briquette dropped in the stove. He bowed his head. His shoulders shook. He made no sound.",
+            "flag": "promised-list"
+          },
+          {
+            "id": "10B",
+            "label": "Take a settlement and close the whole thing down",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 8,
+              "luck": -7,
+              "reputation": -5
+            },
+            "outcome_text": "\"I will find the list for you. On one condition.\"\n\n\"What condition.\"\n\n\"There is money coming to me from the old man. We split it. I burn the list. I paid for your mother's funeral. This ends here.\"\n\nHe said nothing for a long while. Then:\n\n\"You learned ten years in this shop.\"\n\n\"Eight months.\"\n\n\"That was enough.\"\n\nHe picked up his bag and stood. The first train to Busan leaves at six ten. At the door he turned once. \"My father's name was O Deoksu. Remember it. It must have been on the paper you burned.\"",
+            "flag": "took-settlement"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "read-ledger-name",
+            "label": "The name I read in the ledger",
+            "line": "There is a ledger in my notebook. November 3, 1959. O Deoksu. Gold teeth, six. No name. He has not said his father's name out loud yet. If I say it first, this man will come apart.",
+            "choice": {
+              "id": "10C",
+              "label": "Open the notebook and read him the name O Deoksu",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -2,
+                "luck": 6,
+                "reputation": 6
+              },
+              "outcome_text": "\"O Deoksu. November 3, 1959. Gold teeth, six. No name.\"\n\nI opened the notebook and read the line. He reached out and touched the paper. Followed the pencil strokes with his fingertip, one character at a time.\n\n\"That is my father's name.\"\n\n\"In the ledger it says no name. If a name is not written, nobody can find out whose property it is.\"\n\n\"Then why is my father's name here?\"\n\n\"Because the old man never scratched it out. Not in ten years.\"\n\nA briquette dropped in the stove. He bowed his head. His shoulders shook. He made no sound."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Sat, Dec 13, 1:00 a.m. · The owner's door",
+        "situation": "One in the morning. The shop is quiet. O Myeonggil is asleep in the storeroom; I fell asleep under the counter and woke up. Light is leaking through the gap under his door.\n\nThe door is locked. The key is in his vest pocket and the vest is on the chair inside. Two locks: an iron padlock outside, a wooden bar inside. What he does alone at night nobody knows. Only that nobody has known for ten years.\n\nThere is the smell of burning paper. A packet smells different. Sharp, like oiled paper burning. This afternoon the paper he gave me to stamp was oiled paper too.\n\nTicket 017 was in her hand yesterday. He put it in his pocket. If his clerk's twenty-six names are written on the back of that paper, then that paper is in that stove right now.",
+        "visual_prompt": "locked wooden door of a room at night, light leaking through the gap, iron padlock, smoke smell, 1969 Seoul",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "door",
+          "night",
+          "lock",
+          "smoke",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Push the door open and pull the paper out of the stove",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 5
+            },
+            "outcome_text": "I pushed the door open. He was sitting at the stove with paper on his knee.\n\n\"Give it to me, sir.\"\n\n\"What do you think you are doing.\"\n\nI opened the stove door and put my hand in. No glove. I thought the back of my hand was burning. A sheet came out half burnt. Soot went into the lines of my palm.\n\nHe did not get up. He only looked at me, a long time. The stove burned lower and the room went dark.\n\n\"You paid for this shop tonight, boy.\"\n\nHalf the sheet was ash. Six names left on the other half. The last line was still glowing and could not be read. I held it in both hands and put it out. The skin of my palm came off.",
+            "flag": "saved-paper",
+            "check": {
+              "base": 56,
+              "stat": "health"
+            }
+          },
+          {
+            "id": "11B",
+            "label": "Knock and stop him with words",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": 3
+            },
+            "outcome_text": "\"Sir. I am coming in. Open the door.\"\n\nIt was a while before the door opened. He stood at the stove with a poker in his hand.\n\n\"Come in.\"\n\nI went in and sat on the floor. Paper was burning in the stove. I said it in front of the fire. O Deoksu ten years ago, the ledger, no name, and twenty-six people who still live in Jongno. He heard me out. Then he said:\n\n\"What will you do with those names.\"\n\n\"Give them back, sir.\"\n\n\"And what is left of me when you do.\"\n\n\"My name. That is left.\"\n\nHe set the poker down. And laughed. Not anger this time; he really laughed. That was the most frightening one. He shut the stove door and held out one unburnt sheet. 017. Half scorched.\n\n\"Take it. But if you walk out with this, I will erase you from this alley until I die.\"",
+            "flag": "pleaded"
+          }
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Unlock the iron padlock and get inside.",
+          "hint": "Fit the key and turn the handle. The door has two locks: iron outside, a wooden bar within.",
+          "data": {
+            "cue": "The key is in his vest pocket. Iron padlock and wooden bar, two locks."
+          },
+          "win": {
+            "text": "The padlock turned heavily, and the bar dropped free when I got my hand in and pushed halfway. Smoke and light came out through the gap together. He was sitting at the stove with paper on his knee.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "into-room"
+          },
+          "lose": {
+            "text": "The key turned halfway and jammed. His voice came from inside. \"Who is there.\" The light vanished from the gap. The burning smell got stronger.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I stood at the door and smelled smoke. Paper burned inside. A soft, quiet fall."
+          }
+        }
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Sat, Dec 13, 3:00 a.m. · Manbok Undertaking",
+        "situation": "Three in the morning. Manbok Undertaking is at the end of the alley off Jongno 5-ga. The coffin shed stands in the yard and the snow in the yard has not melted. The gate was half open. Only one undertaker's house in this city is open at this hour.\n\nJo Bongchul was in the yard airing a shroud. Gloves on. A leather bag beside him. The same bag that came into our shop yesterday morning.\n\n\"What brings you here at this hour.\"\n\n\"I came for her teeth.\"\n\nHe set the shroud down. Very slowly.\n\n\"What are you talking about.\"\n\n\"Yesterday morning. From her mouth. Three. I saw them. She wore gold, sir.\"\n\nJo Bongchul laughed. \"An undertaker, taking—\"\n\n\"Open the bag.\"\n\nHis laugh stopped. The yard went quiet. Wind moved over the snow.",
+        "visual_prompt": "mortuary courtyard at night, hanging white shrouds, leather bag, snow, single lamp, 1969 Seoul",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "mortuary",
+          "night",
+          "snow",
+          "bag",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Walk him to the station and make him open the bag in front of Seo",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "I took Jo Bongchul by the sleeve and walked him to Jongno Police Station. It was half shut at that hour and the duty officer was dozing by the stove. Seo Jangsu arrived in twenty minutes. His hair was wet.\n\n\"Open the bag.\"\n\nJo Bongchul opened it. A shroud, gloves, and a cloth pouch. Three gold teeth came out of the pouch. Seo took them on a handkerchief and looked at them a long time.\n\n\"What are these.\"\n\n\"...A patient's.\"\n\n\"Why does a patient's property live in an undertaker's bag.\"\n\nHe did not answer. He looked at me once. There was hate in it. Closer than hate was arithmetic. It was the look of a man who believed his arithmetic was not finished yet.",
+            "flag": "to-police"
+          },
+          {
+            "id": "12B",
+            "label": "Take money and cover it up",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 7,
+              "luck": -8,
+              "reputation": -6
+            },
+            "outcome_text": "\"I won't open the bag. But I have terms.\"\n\n\"Terms?\"\n\n\"I will handle her funeral. I won't take a fee. In exchange, never touch a body out of our shop again.\"\n\nHe looked at me a long time. Then took an envelope out of the bag and pushed it across. Fifty thousand won.\n\n\"Will this do?\"\n\nI took it. Fifty thousand buys half a year in this alley. He did the funeral himself and nobody asked anything. Only after that I washed my hands every time I smelled a body. Washing did not take the smell out. It probably was not a smell.",
+            "flag": "hush-money"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-ledger",
+            "label": "The ledger I copied into my notebook",
+            "line": "I copied the 1959 ledger into my notebook. Twenty-six lines with no name. Open it and his arithmetic shakes. What he did is written on paper. I have rubbed it with my own fingers and read it.",
+            "choice": {
+              "id": "12C",
+              "label": "Open the notebook and read him the ledger out loud",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -2,
+                "luck": 6,
+                "reputation": 8
+              },
+              "outcome_text": "I opened the notebook and read it out in front of his face.\n\n\"November 3, 1959. O Deoksu. Six gold teeth. No name. December 8, 1959. Twelve Gyeongun-dong. Three. No name. February 1960. Four Nakwon-dong. Two. No name.\"\n\nHe reached out to close the notebook. I caught his wrist. His wrist was thin.\n\n\"These are all living people. They still live in Jongno, sir.\"\n\n\"...What do you want from me.\"\n\n\"You pulled them.\"\n\nJo Bongchul sat down in the yard. The snow soaked through his trousers. He said nothing. Then he pushed the bag toward me. I carried it out of the alley. Twenty to four in the morning. It had started to snow again."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Sat, Dec 13, 4:30 a.m. · The storeroom",
+        "situation": "Half past four. The storeroom has one briquette stove and ten years of goods stacked in boxes. O Myeonggil held ticket 017 up to the stove light. Half of it scorched.\n\n\"Six names left.\"\n\n\"Twenty-six minus six, so the rest—\"\n\n\"Burned.\"\n\nI took out my notebook. Twenty-six lines with no name, copied from the 1959 ledger. An address in place of a name, \"gold\" or \"gold teeth\" in place of the collateral. Match the ledger to the names that survived and we would know where people lived.\n\nPlenty of people have not moved in ten years in Jongno. This alley has nowhere to move to, so people stay.\n\nHe looked at me.\n\n\"Why are you helping with this?\"\n\n\"Because I handed over 017 yesterday. An empty box. With my own hands.\"\n\n\"That was not your doing.\"\n\n\"They were still my hands.\"\n\nHe nodded. Not much of one. Instead he took a briquette out of the stove and put it in my hand. It made my palm warm.",
+        "visual_prompt": "storeroom before dawn, coal stove, old ledger and notebook side by side, two men, paper scraps, 1969",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "storeroom",
+          "dawn",
+          "stove",
+          "ledger",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Match the notebook to the surviving names and go find them",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -5,
+              "luck": 8,
+              "reputation": 7
+            },
+            "outcome_text": "Matching took two hours. I looked for the same address and the same surname, and laid the six surviving names over the twenty-six ledger lines. Four overlapped.\n\nFrom six in the morning I knocked on doors. Gyeongun-dong, Nakwon-dong, the end of Pimatgol.\n\n\"Is this the Kim household? Did someone here lose their teeth in the winter of 1959?\"\n\nSome people shut the door. Some people cried. One old woman held my hand for twenty minutes and would not let go. \"I left a quilt with that shop and never got it back. They pulled all my teeth and sold the gold, and I never saw the money.\"\n\nAt nine in the morning four people were standing in front of our shop. Four is too many. Too many cannot be covered up.",
+            "flag": "found-families",
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            }
+          },
+          {
+            "id": "13B",
+            "label": "Burn the rest of it and settle the whole thing",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -5,
+              "reputation": -4
+            },
+            "outcome_text": "I pushed what was left of ticket 017 into the stove. Oiled paper burns well. He reached for it, too late.\n\n\"That is enough. I paid for your mother's funeral. Let us end this here.\"\n\nHe looked at me a long while. Then nodded. Twenty minutes later he packed his bag and left. The first train to Busan goes at six ten. At the door he turned once. He said nothing.\n\nThe old man looked at me that morning and said nothing either. He counted the deposit envelope again and set it down in front of me. I did not count it. I put it in my pocket. Counting it felt as though it would turn into regret.",
+            "flag": "burned-list"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Sun, Dec 14, 9:00 a.m. · Jongno Police Station",
+        "situation": "Next morning. Seo Jangsu sent for me. The room where they take statements has one stove and a high window, so it is dark even in the morning.\n\n\"Let us go through what you told me before dawn. From the beginning.\"\n\n\"Yes, sir.\"\n\n\"What do we do about your name. The statement carries a real name. But this case has twenty-nine people tangled up in this alley. A name will make a lot of noise.\"\n\nHe stood his pencil up. The paper said DEPONENT and the space beside it was empty.\n\n\"What if it is anonymous, sir?\"\n\n\"Anonymous gives me a statement I cannot put in front of a court. A list without a witness is one sheet of paper. But—\"\n\n\"But.\"\n\n\"With a real name I have to write it down, and then everyone in this alley will know it. The old man, Manbok, the whole market. And after that you will not do business here. You are young.\"\n\nHe set the pencil down. \"Five minutes.\"",
+        "visual_prompt": "police station room in 1969 Seoul, high window, single stove, detective with pencil, wooden desk, morning dark",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "police",
+          "interior",
+          "morning",
+          "documents",
+          "1969"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Give my name",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 8,
+              "reputation": 8
+            },
+            "outcome_text": "\"Kim Dosik. Clerk, Geumseong Pawnshop. Twenty-one.\"\n\nHe wrote it down. Five minutes later my name appeared in the statement three times. Three times is enough.\n\nAfter that things moved fast. Gold teeth came out of the Manbok storeroom, ledger scraps came out of the Geumseong safe, and Han Manbok in Jongno 2-ga produced an appraisal. The newspapers gave it four lines. \"Jongno pawnshop gold-teeth case; undertaker and proprietor charged.\"\n\nBaek Manseok was arrested three days later. Getting into the van he looked at me. He said nothing. That silence was his goodbye.",
+            "flag": "named-himself"
+          },
+          {
+            "id": "14B",
+            "label": "Hand over copies without my name",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": 3
+            },
+            "outcome_text": "\"Leave my name out. But take these.\"\n\nI gave him the ledger copy from my notebook, Han Manbok's appraisal, and what was left of the ticket. He turned them over a long while.\n\n\"This is enough. Only — with no name on the statement, if someone denies it later, I have nothing to say.\"\n\n\"I understand.\"\n\n\"Do you.\"\n\n\"I understand.\"\n\nThe statement read \"Deponent A\". The case faded out in six months. Manbok moved to another district. Geumseong closed at the end of the month. The old man went down to Sunchang. I lived in that alley another ten years. Nobody knew what I had done, and that was the price I had picked.",
+            "flag": "anonymous"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "crooked-seal",
+            "label": "The seal I set crooked",
+            "line": "Ticket 019 is in my vest pocket. The seal came down tilted to the right. In ten years his seal has never landed crooked. This is not a whole document. Put it on the table now and the statement changes direction.",
+            "choice": {
+              "id": "14C",
+              "label": "Take out ticket 019 and point at the crooked seal",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 7,
+                "reputation": 9
+              },
+              "outcome_text": "\"Put this in the statement too, sir.\"\n\nI laid ticket 019 flat. He looked at the seal, then up.\n\n\"The seal is crooked.\"\n\n\"I stamped it. He told me to. Yesterday afternoon. Write that she left nothing with us.\"\n\n\"Then why stamp it crooked on purpose?\"\n\n\"His seal always lands square. If I had stamped it square, this would be his document. Crooked, it is mine — and I can say he ordered it.\"\n\nHe looked at me for a very long time. Then opened the notebook again.\n\n\"Let us start over.\""
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Tue, Dec 16, 10:00 a.m. · In front of the laundry",
+        "situation": "Two days later. The snow stopped. Nobody clears snow in this alley, so the only paths are the ones people have walked black.\n\nThe shop is still standing. The shutter is half down and he is inside sorting the ledger. He lasted ten years in this alley, and ten years does not fall in a morning.\n\nSunja was standing in front of the laundry with her iron set down, waiting for me. There was one more iron mark on her apron.\n\n\"Did you bury her?\"\n\n\"Yesterday.\"\n\n\"What are you going to do. Stay on at that shop?\"\n\n\"I don't know.\"\n\n\"If you don't know, sit down here and think. I will hold the iron.\"\n\nInside the laundry it was warm. Water ran down the glass. Outside, the old man raised the shutter a little more. Clack, clack. That sound is this alley's morning. For eight months I started my day with it.",
+        "visual_prompt": "laundry shop doorway in winter morning, girl with an iron, steam on glass, man standing with a bundle, 1969 Seoul",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "laundry",
+          "morning",
+          "winter",
+          "1969",
+          "modern_korea"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Take the shop, but change the rule of the ledger",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "\"Sir. I will take the shop.\"\n\nHe closed the ledger.\n\n\"What are your terms.\"\n\n\"Every ticket gets a name. I don't take a ticket with no name on it. Anything that comes in without a name, this shop does not hold.\"\n\n\"Then customers won't come. In this trade, no name is the business.\"\n\n\"Then those customers won't come.\"\n\nHe laughed for a long time. Then pushed the ledger across. The last page had today's date and his signature. A transfer. No deposit.\n\n\"Forget the three years of instalments. Consider it paid for the funeral you gave that woman.\"\n\nI bowed my head. Across the way Sunja was watching me. Iron still in her hand.",
+            "flag": "kept-shop"
+          },
+          {
+            "id": "15B",
+            "label": "Close the shop and leave this alley",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "\"I am leaving, sir.\"\n\n\"Where.\"\n\n\"I don't know. Busan, maybe, for a look. Myeonggil says he is taking over a laundry. He has kept his mother's room as it was.\"\n\nThe old man nodded. He counted out my wages to the last won. That is him. Exact to the end. A man who lasted ten years on nothing but being exact.\n\nI packed. One quilt, one notebook, one razor. Half of what I brought up three years ago.\n\nBefore I left I said to Sunja, \"I hope the laundry does well.\" She looked at me with the iron in her hand. Then she said, \"Write to me from Busan. Not a scribe's hand. Yours.\"",
+            "flag": "left-shop"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "took-pouch",
+            "label": "The paper still in my vest",
+            "line": "The paper that wrapped the gold teeth is still in my vest pocket. November 3, 1959. No name. These six have to go back. Myeonggil does not know I still have it.",
+            "choice": {
+              "id": "15C",
+              "label": "Take the paper out and give it to him",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 7
+              },
+              "outcome_text": "I took the folded paper out of my vest pocket and gave it to O Myeonggil. Before he left for Busan he saw me once more in the alley at Jongno 4-ga.\n\n\"What is this.\"\n\n\"The paper the teeth were wrapped in. It was in the packet in the safe.\"\n\nHe unfolded it. Two lines in pencil. November 3, 1959. No name. And underneath, very small: these six have to go back.\n\nHe said nothing for a long while. His fingertip followed the writing. A shaking fingertip.\n\n\"Why would my father leave this in a safe—\"\n\n\"Because there was no one to give it to. No — there was someone. The old man just would not let it go.\"\n\nHe folded the paper in half and put it in his coat. Folded it three times. Then he bowed his head to me. That bow was the first greeting I received in this alley."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1969-jongno-unname",
+      "title": "The Clerk Who Wrote Names",
+      "hint": "Rub the bled ledger until the name comes up, call the police, and give your own name at the station. Four honest choices and the record keeps you.",
+      "condition": {
+        "min_stats": {
+          "reputation": 56
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "A Pawnshop That Writes Names",
+      "description": "The ledger that said no name for ten years ended that winter. Four people got their teeth back. The other names were never found, but the paper carrying them stayed in a police file. I took the shop and started writing names on tickets. Customers fell by half. Some months I ran a loss. That winter five people in this alley knew me, and five was enough. Sunja left the laundry and took the chair beside mine. She writes badly but she writes names clearly. O Myeonggil wrote from Busan. All it said was: not a scribe's hand. Yours.",
+      "condition": {
+        "min_stats": {
+          "reputation": 62,
+          "wealth": 40
+        },
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 4
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Clerk Who Gave the Names Back",
+        "description": "A twenty-one-year-old counter clerk pulled a ten-year-old ledger full of unnamed people into the light. Manbok shut. The Geumseong sign came down before spring. Baek Manseok was charged; Jo Bongchul moved to another district and was picked up again. The families got a little money. The names mattered more than the money. I lost my job in that alley and lost nothing else. Now when I pass it in winter there is a tailor's shop where the pawnshop stood, and an old woman stands in front of the laundry next door with an iron in her hand. It is Sunja.",
+        "condition": {
+          "min_stats": {
+            "reputation": 66,
+            "luck": 58
+          }
+        }
+      },
+      "normal": {
+        "title": "One Sheet in a File",
+        "description": "The case faded out in six months. The ledger scraps went into a file, the shop closed on schedule, and I kept another counter in another district. O Myeonggil went back to Busan and opened a laundry. Sunja married. Baek Manseok saw his grandson in Sunchang. What I did that winter is known to one detective, and he has forgotten. That is how this alley lasted ten years.",
+        "condition": {
+          "min_stats": {
+            "reputation": 46
+          }
+        }
+      },
+      "bad": {
+        "title": "A Name With No Name",
+        "description": "I lived. The shop lived. Only after that winter I never sat at any counter for long. People do not know exactly what I did, but they know I did something. In this alley that is enough. I packed and went over the mountain. I never came back up to Seoul. Sometimes I think about the ledger. If a name is not written, nobody can find whose property it is. That was how the shop made its money, and I failed to keep it.",
+        "condition": {}
+      }
+    }
+  }
+}
