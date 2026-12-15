@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-16",
     "date": "2026-12-16",
-    "generated_at": "2026-12-16T04:36:19+09:00",
+    "generated_at": "2026-12-16T05:18:34+09:00",
     "generator": "manual-translation",
     "source": "manual",
     "is_fallback": false,
@@ -767,31 +767,7 @@
             "outcome_text": "\"Sir. I am coming in. Open the door.\"\n\nIt was a while before the door opened. He stood at the stove with a poker in his hand.\n\n\"Come in.\"\n\nI went in and sat on the floor. Paper was burning in the stove. I said it in front of the fire. O Deoksu ten years ago, the ledger, no name, and twenty-six people who still live in Jongno. He heard me out. Then he said:\n\n\"What will you do with those names.\"\n\n\"Give them back, sir.\"\n\n\"And what is left of me when you do.\"\n\n\"My name. That is left.\"\n\nHe set the poker down. And laughed. Not anger this time; he really laughed. That was the most frightening one. He shut the stove door and held out one unburnt sheet. 017. Half scorched.\n\n\"Take it. But if you walk out with this, I will erase you from this alley until I die.\"",
             "flag": "pleaded"
           }
-        ],
-        "interactive": {
-          "type": "key_turn",
-          "prompt": "Unlock the iron padlock and get inside.",
-          "hint": "Fit the key and turn the handle. The door has two locks: iron outside, a wooden bar within.",
-          "data": {
-            "cue": "The key is in his vest pocket. Iron padlock and wooden bar, two locks."
-          },
-          "win": {
-            "text": "The padlock turned heavily, and the bar dropped free when I got my hand in and pushed halfway. Smoke and light came out through the gap together. He was sitting at the stove with paper on his knee.",
-            "stat_change": {
-              "luck": 3
-            },
-            "flag": "into-room"
-          },
-          "lose": {
-            "text": "The key turned halfway and jammed. His voice came from inside. \"Who is there.\" The light vanished from the gap. The burning smell got stronger.",
-            "stat_change": {
-              "luck": -2
-            }
-          },
-          "skip": {
-            "text": "I stood at the door and smelled smoke. Paper burned inside. A soft, quiet fall."
-          }
-        }
+        ]
       },
       {
         "turn": 12,
