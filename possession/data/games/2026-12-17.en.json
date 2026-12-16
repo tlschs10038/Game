@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-17",
     "date": "2026-12-17",
-    "generated_at": "2026-12-16T23:24:35+09:00",
+    "generated_at": "2026-12-16T23:36:35+09:00",
     "generator": "manual-translation",
     "source": "manual",
     "is_fallback": false,
@@ -470,7 +470,7 @@
         "turn": 8,
         "is_issue_event": false,
         "scene": "Dec 14, 11:00 p.m. · The chief's room",
-        "situation": "Eleven at night. The chief had been summoned by the commander and had gone down to Galmojin. His door was not barred. He trusted me as a good little maknae — or he feared nothing at all.\n\nThe desk drawer was empty. But deep in the wall cupboard I found an old iron chest. A brass lock as big as my palm hung on it. Four digits.\n\nThe chief used to say he set the lock to the date of the day that weighed on his mind, so he would never forget the number. He had not changed it in fifteen years. Which night could a man never forget? The same date was written in the beacon log, and on the paper that had come out of the fifth pit — last year, the 9th of the twelfth month.\n\nI turned the lock. There is no guessing a number you don't know.",
+        "situation": "Eleven at night. The chief had been summoned by the commander and had gone down to Galmojin. His door was not barred. He trusted me as a good little maknae — or he feared nothing at all.\n\nThe desk drawer was empty. But deep in the wall cupboard I found an old iron chest. A brass lock as big as my palm hung on it. Three digits.\n\nThe chief used to say he set the lock to the date of the day that weighed on his mind, so he would never forget the number. He had not changed it in fifteen years. Which night could a man never forget? The same date was written in the beacon log, and on the paper that had come out of the fifth pit — last year, the 9th of the twelfth month.\n\nI turned the lock. There is no guessing a number you don't know.",
         "visual_prompt": "old iron chest with a brass four digit dial lock on the floor of a Joseon official's room at night, candle light, wooden wall shelves, tense and secret",
         "visual_category": "event",
         "visual_group": "deal",
@@ -483,10 +483,10 @@
         ],
         "interactive": {
           "type": "cipher_dial",
-          "prompt": "Turn the four brass dials and open the chest.",
-          "hint": "The day the chief can't forget — last year's December date from the log. (Arrow keys to turn, Enter)",
+          "prompt": "Turn the three brass dials and open the chest.",
+          "hint": "The day the chief can't forget — last year, 12th month, 9th day, in three digits. (Arrow keys to turn, Enter)",
           "data": {
-            "answer": "1209",
+            "answer": "129",
             "clue": "That day last year — the date on the scrap from the ash"
           },
           "win": {
