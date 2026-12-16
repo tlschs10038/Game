@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-15T20:19:22.661Z",
-  "count": 20,
-  "latest": "2026-12-16",
+  "updated_at": "2026-12-16T14:25:11.279Z",
+  "count": 21,
+  "latest": "2026-12-17",
   "games": [
+    {
+      "date": "2026-12-17",
+      "game_id": "2026-12-17",
+      "era_title": "1609: The Youngest Beacon Keeper on the Southern Coast",
+      "era_hook": "Past midnight, smoke rose from the fifth pit that had been cold for fifteen years.",
+      "era_intro": "December 1609, the top of Mt. Galmo on the southern coast. The wind comes up off the sea, turns around, and drives back down again — the most hated spot on any winter mountain.\n\nI am Jeongdol, seventeen, the youngest beacon keeper here. I came up in spring to feed the fire pits, keep the log, and wrestle a stick every night to keep the first pit's fire from dying.\n\nA beacon station has five pits. One fire means all is well. Two means an enemy's tracks. Three means the enemy has crossed in. Five means they are coming in force. By night we signal with fire, by day with smoke. A flame raised in one pit is caught by the next beacon ten li away and raised again. In five days it reaches the capital.\n\nA beacon keeper who raises a false five-fire alarm loses his head. So the beacon never lies. Only the men who tend it do.\n\nThis year, the year of Gi-yu, the Japanese house at Busan has been reopened. Word went round that a great ship came up from Busan and slipped in and out of Galmoge harbour by night. Chief Nari let none of it into his ear. I did.\n\nAnd last midnight, smoke rose out of the fifth pit, which had been cold for fifteen years.",
+      "visual_era": "joseon",
+      "keywords": [
+        "1609 beacon tower",
+        "Joseon coast",
+        "fifth fire pit",
+        "five-fire alarm",
+        "time slip story"
+      ],
+      "page_title": "1609: The Youngest Beacon Keeper on the Southern Coast",
+      "meta_description": "Past midnight, smoke rises from the fifth pit that should be cold. The chief orders the gate barred and the fire smothered. A night on the 1609 southern coast.",
+      "trending_keywords_used": [
+        "1609년 봉수대",
+        "남해안 봉수군",
+        "오거 신호"
+      ],
+      "ending_titles": {
+        "legendary": "The Youngest Keeper Who Raised the Five-Fires",
+        "normal": "A Name Left in the Log",
+        "bad": "A Night of Strong Wind"
+      },
+      "secret_title": "The Beacon Keeper Who Wrote Names",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-17.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-12-w3",
+      "week_label": "December 2026 · Week 3"
+    },
     {
       "date": "2026-12-16",
       "game_id": "2026-12-16",

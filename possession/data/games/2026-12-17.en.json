@@ -1,0 +1,1097 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-17",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-16T23:24:35+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1609: The Youngest Beacon Keeper on the Southern Coast",
+    "meta_description": "Past midnight, smoke rises from the fifth pit that should be cold. The chief orders the gate barred and the fire smothered. A night on the 1609 southern coast.",
+    "keywords": [
+      "1609 beacon tower",
+      "Joseon coast",
+      "fifth fire pit",
+      "five-fire alarm",
+      "time slip story"
+    ],
+    "og_title": "1609: The Youngest Beacon Keeper on the Southern Coast",
+    "og_description": "For fifteen years the fifth pit stayed dark. Then at midnight it smoked. The chief bars the door and tells you to put it out — while a ship slides into the harbour.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-17"
+  },
+  "sns_promo_post": {
+    "text": "1609, the southern coast. Past midnight, smoke rises from the fifth pit that should be cold. The chief bars the door and tells you to put it out. Fifteen scenes. #AnUnlivedToday #1609Beacon",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#1609Beacon",
+      "#BeaconKeeper"
+    ]
+  },
+  "game_data": {
+    "era_title": "1609: The Youngest Beacon Keeper on the Southern Coast",
+    "era_hook": "Past midnight, smoke rose from the fifth pit that had been cold for fifteen years.",
+    "era_intro": "December 1609, the top of Mt. Galmo on the southern coast. The wind comes up off the sea, turns around, and drives back down again — the most hated spot on any winter mountain.\n\nI am Jeongdol, seventeen, the youngest beacon keeper here. I came up in spring to feed the fire pits, keep the log, and wrestle a stick every night to keep the first pit's fire from dying.\n\nA beacon station has five pits. One fire means all is well. Two means an enemy's tracks. Three means the enemy has crossed in. Five means they are coming in force. By night we signal with fire, by day with smoke. A flame raised in one pit is caught by the next beacon ten li away and raised again. In five days it reaches the capital.\n\nA beacon keeper who raises a false five-fire alarm loses his head. So the beacon never lies. Only the men who tend it do.\n\nThis year, the year of Gi-yu, the Japanese house at Busan has been reopened. Word went round that a great ship came up from Busan and slipped in and out of Galmoge harbour by night. Chief Nari let none of it into his ear. I did.\n\nAnd last midnight, smoke rose out of the fifth pit, which had been cold for fifteen years.",
+    "era_visual_style": "1609 Joseon southern coast beacon tower at night, five stone fire pits, signal fire and smoke, sea fog, soldier in hemp uniform, fortress wall, cinematic period realism",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "1609년 봉수대",
+      "남해안 봉수군",
+      "오거 신호"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "My name is struck from the log, and I have no place left on this mountain.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Dec 14, just past midnight · Galmo Beacon Station",
+        "situation": "December 14, a little past midnight. On the top of Mt. Galmo the wind bent like an old oak all night long. I was crouched at the first pit, pushing the dying coals together with a stick. The all-well fire we had raised at dusk was drawing its last breath.\n\nThen, behind me, smoke began to rise.\n\nIt was the fifth pit. Fifteen years since a fire had been lit in it — a hole sealed with stone. From its mouth a column of yellow smoke climbed and broke apart into the night sky. The smell of burning pine branches stung my nose on the wind.\n\nMy hands went cold. A five-fire. A flame in the fifth pit means the enemy is coming in force. If the signal runs on, in five days the gates of the capital will slam shut. And a beacon keeper who raises a false five-fire loses his head.\n\nChief Nari came running out barefoot. He looked at the smoke, then at me, and said very quietly:\n\n\"Bar the door. And smother that fire with sand. Tonight the wind was too strong and the fire scattered. Nothing happened.\"",
+        "visual_prompt": "Joseon era beacon tower on a southern coastal mountain at midnight, five stone fire pits, thick yellow smoke rising from the fifth pit, lone soldier in hemp clothes, winter sea wind, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "beacon",
+          "fire",
+          "night",
+          "smoke",
+          "joseon"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Push past the chief and run to the fifth pit",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 3
+            },
+            "outcome_text": "He grabbed my arm, but I shook him off and ran. The stone lid of the fifth pit had been shoved aside, and the hole was stuffed with a sheaf of dry pine branches. Strips of oiled hemp were mixed in. Somebody had lit this fire, all right.\n\nI shoved up my sleeve and pushed my hand into the pit. The coals bit my knuckles. In the ash my fingertips caught on something hard.\n\n\"Jeongdol!\"\n\nThe chief dragged me back by the shoulder. In my hand was a brass tag. The beacon tag every keeper wears at his neck. On it a name was carved, stroke by stroke: 斗守. Dusu.\n\nDusu. The youngest keeper before me, who ran away last winter.",
+            "flag": "ran-to-pit"
+          },
+          {
+            "id": "1B",
+            "label": "Fetch sand and smother the fire",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": -5,
+              "reputation": -2
+            },
+            "outcome_text": "I hauled the sand sack from beside the ash bin and dumped it over the pit. The smoke groaned once under the sand and died.\n\nThe chief crouched at my side and pressed the last coals down with his hand. Then his heel came down on something hard. He did not show me what he had stepped on. He pushed sand over it twice more with his heel and stood up.\n\n\"Nothing happened tonight. You fell asleep, I mended the fire. That is the end of it.\"\n\nAs he turned, a corner of brass winked through the sand. There were characters carved in it. 斗守. Dusu.\n\nThe beacon tag of the youngest keeper before me, who ran away last winter.",
+            "flag": "smothered-pit"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Dec 14, 1:00 a.m. · Before the fifth pit",
+        "situation": "The chief went into his room and barred the door. I stayed where I was and looked down at the sand for a long time.\n\nThe ash was still warm. With the stick I scraped the sand back and dug the tag out again. It was brass, the size of my palm, its edges worn smooth. On the back someone had cut two characters deep with an awl: 斗守.\n\nLast winter there had been one more keeper on Mt. Galmo. Dusu was sixteen, and one morning he was simply gone. The chief wrote in the log that he had beaten a soldier and run off. That is all anyone was told.\n\nA keeper wears his tag on his body. A man who runs away does not leave it behind. Yet here it had come out of the ash. Out of the ash of the fifth pit, which had been cold for fifteen years.\n\nWith the tag came a half-burnt strip of paper. The ink had bled until the writing looked like ants drowned in water. The chief did not so much as glance at it. \"Take it and burn it,\" he said, and went inside.\n\nNow I hold the tag and look toward the chief's room. A little light still shows under the door.",
+        "visual_prompt": "Joseon beacon station yard before dawn, small brass identity tag in a soldier's hand, ash and sand around a stone fire pit, dark wooden hut, cold blue light",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "tag",
+          "ash",
+          "dawn",
+          "joseon",
+          "soldier"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Take the tag to the chief and put it in front of him",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I did not knock or push the door open. I stood outside it and spoke up loudly.\n\n\"Chief. Where did this come from?\"\n\nThe door opened. The chief looked down at the tag on my palm for a long time. What crossed his face I could not read.\n\n\"That belonged to Dusu. Last winter the boy threw himself off the mountain. Nobody pushed him.\"\n\n\"A man who ran away couldn't even take his tag with him? And why did it come out of a pit that has been cold for fifteen years?\"\n\n\"And so?\"\n\n\"It shouldn't be kept here.\"\n\nHe took the tag and put it in his sleeve. He neither smiled nor grew angry. \"Get some sleep. I'll clear this in the morning.\" The door shut. I stood there a while. I had gained nothing. Only that the chief could not simply throw that tag away.",
+            "flag": "showed-tag"
+          },
+          {
+            "id": "2B",
+            "label": "Hide the tag in my clothes and pretend I saw nothing",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": 0
+            },
+            "outcome_text": "I shoved the tag and the burnt paper into my inside pocket, smoothed the sand flat, and trod it down. If the chief asked in the morning, I would say there was only ash.\n\nPeople remember whatever suits them. I had not given the tag back, and I turned over in my head the fact that the chief barred his door every night, and that he had not once asked for the tag back.\n\nIn the morning the chief walked once round the fifth pit. I put on my nothing-happened face and lit the first pit. He looked at me once, and said nothing.\n\nSomehow that silence sounded like: keep it or not, it makes no difference to me.",
+            "flag": "hid-tag"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Dec 14, before dawn · The keepers' room",
+        "situation": "I spread the burnt paper on the floor of the keepers' room. It was the size of two palms, half of it gone to ash and crumbling. Ash and damp had soaked through the half that was left, and the writing was blurred to pulp.\n\nWhere ink has bled, rubbing brings the darker strokes back out. It was an old habit of the chief's from the days he wrote the log himself. Ink ground with flint had pressed into the grain of the paper.\n\nI wet the end of my sleeve and worked the ash away a little at a time. Soot came off black on my fingers.\n\nThis was a page from last winter's beacon log. The log is copied out once every three days and sent down to the office, and a year later the original goes into the fire. So why was last winter's page burning in the fifth pit?",
+        "visual_prompt": "half burnt paper page from an old Korean ledger spread on a wooden floor, blurred ink in ash and damp, a young soldier's soot-stained fingers rubbing the paper, candle light, Joseon",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "paper",
+          "ink",
+          "ash",
+          "joseon",
+          "interior"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the ash and water from the log page until the writing shows.",
+          "hint": "Rub the covered part with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "Twelfth month, 9th day · 大風不擧 · 斗守 fled — that night the sea was like a mirror",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The ash slid away and the writing came back to life. Last year, the 9th of the twelfth month. Strong winds, no fire raised. The youngest keeper, Dusu, ran away. And beside it, small, in a different brush hand, one more line: 'That night the sea was like a mirror.' On a night of strong wind, the sea cannot be like a mirror.",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "jo-ledger",
+            "flag": "read-page"
+          },
+          "lose": {
+            "text": "Ash worked in under my nails. Only the date and the name Dusu survived. The rest tore away between my fingers as I rubbed.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I folded the paper as it was and pushed it under the floor mat. Words I have not read cannot judge me. Not tonight, anyway."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Copy what it says into the log, word for word",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "In the blank pages at the back of the new log I copied the date and the writing exactly. Twelfth month, 9th day, last year. 大風不擧. 斗守 fled. That night the sea was like a mirror.\n\n\"Why write that down? The original is burnt.\"\n\nThe chief was standing in the doorway, watching me. I did not put down the brush.\n\n\"Because the original is burnt. Did you not teach me yourself? The fire may go out, but the log must not.\"\n\nHe looked at me a long time, then turned away. His shoulders seemed to stoop a little more than usual. From that morning he never showed me the first pages of the log again. I copied them into my own notebook instead. Let them keep the paper. The writing stayed in my hand.",
+            "flag": "copied-page"
+          },
+          {
+            "id": "3B",
+            "label": "Put the scrap of log into the pit and burn it",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I pushed the paper into the first pit. Damp paper does not burn well, and it smoked a great deal. The chief fanned the smoke out of the doorway and nodded.\n\n\"That's right. That's how a man lives long on this mountain.\"\n\nI wiped the black soot off my hands on my trousers. All I kept was a date and a name. The 9th of last December. Dusu. Memory cannot be burnt. But it cannot serve as evidence either.\n\nThat morning the chief said his eyes had grown too dim for the log, and handed me a whole month of writing it. Every time I took up the brush, black soot came off on the paper.",
+            "flag": "burned-page"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Dec 14, 5:00 a.m. · The beacon yard",
+        "situation": "Before daylight, Geochil came scraping up the mountain path as if he had climbed it on his knees. He is the senior keeper. Twenty, and I am the bottom of the ladder here.\n\n\"Where have you been?\"\n\n\"The harbour. Had a cup at Gull's House.\"\n\nGeochil talks fast and laughs often. But his trousers were wet. The mountain path was dry enough that not even the puddles had frozen. What was wet was the hem of his trousers, at the bottom — the clothes of a man who has walked in tidal mud.\n\nAs he passed me toward the keepers' room, a smell came off his sleeve. Pine branches burning. The very smell that had come off the fifth pit last night.\n\n\"Brother. Did you see the smoke from the top of the mountain at midnight?\"\n\nGeochil stopped. Exactly one beat. Then he turned back, smiling.\n\n\"Smoke? A beacon smokes. That's what it's for. Write your log properly in the morning, maknae.\"\n\nHis hand kept fidgeting at his waistband. As if hiding something. Or as if remembering something.",
+        "visual_prompt": "two young Joseon beacon soldiers in a cold mountain yard at pre-dawn, one returning with wet muddy trousers, pine smoke in the air, wooden hut, muted blue tone",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "soldier",
+          "dawn",
+          "yard",
+          "suspicion",
+          "joseon"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Grab Geochil's sleeve and press him",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I caught Geochil by the sleeve. The smell of pine smoke came off it strong on my fingers.\n\n\"Brother. This smell. It's the same smell that came off the fifth pit last night.\"\n\nThe smile dropped off his face. He pulled my hand away hard. My wrist stung.\n\n\"Didn't you hear the chief? Nothing happened tonight.\"\n\n\"Then what did you do?\"\n\n\"...The chief said to listen to him.\"\n\nHe shut the door of the keepers' room behind him. I stood in the yard rubbing my wrist. Geochil had not denied it. He had only said, listen to the chief. Geochil knows who orders what on this mountain.",
+            "flag": "pressed-geochil"
+          },
+          {
+            "id": "4B",
+            "label": "Say nothing and follow Geochil",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I asked no more and turned away. Instead, when Geochil went down the mountain that morning, I followed. He did not take the harbour road. He went round the back way to the Galmojin naval post.\n\nAt the rear gate of the commander's office a soldier was waiting for him. The soldier handed him an envelope, and Geochil took a jar of pine oil in exchange. So that was where the smell from the fifth pit came from.\n\nOn the way back he looked over his shoulder twice. I sat behind a rock and held my breath.\n\nWhen he turned the corner I pressed myself to the naval post wall. Inside someone laughed. \"Get through tonight, and the inspection in two days' time is free.\"",
+            "flag": "followed-geochil"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Dec 14, afternoon · Galmoge harbour",
+        "situation": "In the afternoon I went down to the harbour. I had been sent for the beacon's ration of grain. Even with the wind cutting sideways, there was still life at the water's edge.\n\nGull's House is a tavern and a trading post in one. Beside the gate stood three sacks marked 軍糧 — Army Grain. Word was they would go aboard the evening boat. Over on one side of the yard, Okran, the tavern keeper's daughter, was hanging out washing. Dusu's younger sister. She is sixteen, and her sleeves were wet right up to the elbow. Not from spilling the water she drew — the sleeves of someone who rows a boat.\n\n\"Jeongdol. Have you seen those sacks? They say they're army grain, but the weight is wrong.\"\n\nOkran pointed to the iron balance inside the tavern. On one pan lay a handful of weights the size of her little finger. Somebody had weighed an army grain sack a while ago, she said, and what should have come to seven measures of rice was nothing like it.\n\nI set one of the sacks on the balance. A few small weights would tell me what I needed to know.",
+        "visual_prompt": "Joseon fishing harbor on a winter afternoon, sacks marked as military grain stacked by a tavern, iron balance scale with small weights, a girl in hemp clothes watching, fishing boats, muted color",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "harbor",
+          "scale",
+          "sacks",
+          "joseon",
+          "afternoon"
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Weigh the army grain sack on the balance.",
+          "hint": "Add weights until both pans level off, then confirm.",
+          "data": {
+            "left": 7,
+            "weights": [
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6,
+            "leftLabel": "grain sack",
+            "rightLabel": "weights"
+          },
+          "win": {
+            "text": "The balance hung dead level. Seven measures. The army grain sack held exactly its full share. But when I opened it, what was inside was not rice but coarse salt. Under the words 'Army Grain' someone had scratched a character away with a fingernail.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-sack"
+          },
+          "lose": {
+            "text": "The balance stopped at an angle. I set the weights again, but the number slid off my fingertips. One thing I knew for certain: when I lifted the sack, it was far too light for a sack of rice.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hand off the balance. I neither opened the sack nor weighed it. Okran's shoulders drooped."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Ask Okran about Dusu",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "\"Okran. Where did they say Dusu went last year?\"\n\nOkran lowered the washing she had been hanging. The hemp in her hand was heavy with water and dripped steadily.\n\n\"They say he ran away. Would my brother run away? Without even his tag?\"\n\n\"It wasn't that he couldn't take his tag. It came out on the mountain. Last night, out of the ash of the fifth pit.\"\n\nOkran caught her breath. Then she lowered her voice.\n\n\"Last winter my brother kept saying the same thing. 'Somebody piles wood on the fifth pit every night. Does the chief know?' Not long after that he was gone. The soldiers came and said he had run off. They wouldn't even look me in the eye.\"\n\nShe took an old norigae charm from her sleeve and showed it to me. Dusu used to wear it, she said. Pine oil had dried black at its tip.",
+            "flag": "heard-okran"
+          },
+          {
+            "id": "5B",
+            "label": "Leave Okran and look round the naval storehouse",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "I let Okran's words go past me and went round the back of the Galmojin storehouse. The door stood half open, and two soldiers were shifting sacks inside. Sacks marked 軍糧.\n\n\"The boat comes in at night. When the five-fire goes up, that means come in.\"\n\n\"The five-fire? You mean the fifth pit? If that gets raised the inspectors will be on us.\"\n\n\"That's why you pile it on for a moment and stamp it out. The next beacon won't notice. The old chief earns his rice money off that too.\"\n\nI leaned my back to the wall and held my breath. My heart was pounding. One of the soldiers came out of the storehouse and saw me.\n\n\"Who are you?\"\n\n\"Beacon keeper, sir. I came for the grain...\"\n\n\"Grain comes from the office. This is the navy supply store.\" The soldier pressed a coin into my hand on purpose and smiled. \"You didn't see anything, did you?\"",
+            "flag": "saw-storehouse"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Dec 14, evening · The chief's room",
+        "situation": "When the sun went down the chief called me to his room. One brazier and one low desk in a narrow room. The wall was full of shelves packed with fifteen years of beacon logs.\n\n\"Sit.\"\n\nI sat. The chief did not drink. He only turned the cup round in his fingers.\n\n\"The day after tomorrow the naval inspector comes. The commander at Galmojin sent word. Until then, write the log neat and square. Don't breathe a word about five-fires or anything of the sort.\"\n\n\"I wrote what I saw.\"\n\n\"You saw what you wanted to see.\" The chief dropped his voice. \"Get through two days and I'll double your pay. If you're tired of keeping beacons, I can get you a clerk's post at Galmojin. If you don't want to be buried on this mountain, listen to me now.\"\n\nOn the desk lay the new beacon log with my name on it, and a paper for my signature. The signature box was already ruled. I looked down at that paper, and then my eyes caught the shelf of last winter's logs at the end of the wall.",
+        "visual_prompt": "small room of a Joseon beacon chief at night, low desk with brush and ledger, brazier glow, shelves of old ledger books, an old man and a young soldier facing each other, tense",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "interior",
+          "ledger",
+          "night",
+          "oldman",
+          "joseon"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Spread the half-burnt paper on the chief's desk",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "I took the half-burnt scrap from my coat and spread it on the desk. In the brazier light the damp patches on it glowed red.\n\n\"Last year, the 9th of the twelfth month. Strong wind, no fire raised. Dusu ran away. And beside it, in a different hand, it says this: 'That night the sea was like a mirror.'\"\n\nThe chief's hand went slack.\n\n\"...That night the sea really was dead calm. A ship came into Galmoge. The commander sent word to pile wood in the fifth pit. Dusu saw it.\"\n\n\"And then?\"\n\n\"The commander's men dragged him off. And I... sat in my room.\" He set down his cup. His hand shook and a little liquor spilled. \"My eyes can't make out the fire at night any more. If I lose this seat, I starve. That is all there is to it.\"",
+            "flag": "confronted-chief"
+          },
+          {
+            "id": "6B",
+            "label": "Bow my head and leave the room",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I bowed my head. \"...I understand.\"\n\nThe chief clapped my shoulder twice. His palm was thick.\n\n\"Good boy. Hold out two more days.\" And he pressed an envelope into my hand. Two nyang of silver.\n\nAs I went out, a spare sheet from the desk caught on my sleeve and came with me. I folded it and put it in my pocket. It was no crime, I told myself. Just a sheet of paper.\n\nOnly after the door closed did I see that the bottom line of that sheet carried the commander's seal. My signing it was never what would have brought that seal onto the page. The commander had had the paper drawn up from the start.",
+            "flag": "took-silence"
+          },
+          {
+            "id": "6C",
+            "label": "Pull last winter's log off the shelf and read it aloud to him",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 7
+            },
+            "outcome_text": "Instead of answering I pulled last winter's log from the shelf. The chief demanded to know what I thought I was doing. I opened the page and read out loud.\n\n\"Last year, the 9th of the twelfth month. Strong wind, no fire raised. The same day, the youngest keeper Dusu ran away.\" I laid the log open on the desk. \"Chief. Last December there are eight days marked 'strong wind, could not raise the fire'. Only two of them were gales.\"\n\nThe chief's face went white and rigid.\n\n\"...The commander is bringing a ship in tonight. When a fire goes up in the fifth pit, the ship comes in. Whatever you do, this mountain stays as it is.\"\n\n\"The mountain doesn't. If a fire goes up, it reaches the capital in five days.\"\n\nThe chief lifted his cup with a shaking hand and set it down again. \"You're mad,\" he said. He said it twice.",
+            "flag": "nailed-ledger",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Dec 14, 10:00 p.m. · Under the watchtower",
+        "situation": "Ten at night. The wind dropped for a moment, then came driving up the mountainside again. I met Geochil beneath the watchtower. He had a jar of pine oil in his hand.\n\n\"Jeongdol. Just keep quiet tonight.\"\n\n\"You know a ship is coming. You're the one who piles wood in the fifth pit?\"\n\nGeochil said nothing for a long moment in the dark.\n\n\"...Last year I piled it too. The commander told me to. Dusu saw it and caught hold of me. I let go of him. What happened after that was the commander's men's business.\"\n\nHe lowered his voice further.\n\n\"A man at the bottom can't win. Tonight almost everyone down the mountain is with the commander. I just want you to walk off this mountain alive.\"\n\nGeochil's hand was shaking around the jar. He had been standing beside Dusu that night. The hand of a man who had carried that night alone for almost two years.",
+        "visual_prompt": "two Joseon soldiers talking in the dark under a wooden watchtower at night, one holding a jar of pine oil, wind-blown mountain grass, moonlit sea far below",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "night",
+          "watchtower",
+          "soldier",
+          "conversation",
+          "joseon"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Tell Geochil to keep his hands off it for one night",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I took Geochil's hand. \"Brother. Pour that jar out tonight.\"\n\n\"Then the commander sends someone else.\"\n\n\"Then I stop them. You just don't put a flame to anything tonight. Dusu wasn't your doing, brother. You did what you were told — the rest was the commander. So it stops here, tonight.\"\n\nGeochil laughed. It was close to a sob.\n\n\"Kid.\" After a while he said, \"...If the commander sends his own men tonight, I can't stop them. But I won't be the one to pile the wood. I wanted to know one more thing. Whether every man up here is the commander's goods.\"\n\nHe poured the jar of pine oil into the dirt hollow beside the pit. The smell of pine spread wide on the night wind.",
+            "flag": "turned-geochil"
+          },
+          {
+            "id": "7B",
+            "label": "Shut Geochil in the beacon storehouse",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "\"Brother. I'm sorry.\"\n\nI pushed Geochil by the shoulder into the storehouse and snapped the brass padlock shut. He kicked the door.\n\n\"Jeongdol! Open this door! The commander will send men without me! Everyone down the mountain is with him!\"\n\n\"Stay quiet in there, brother.\"\n\nInside, a jar of pine oil smashed. I put the key in my pocket and turned away. Geochil's shouting grew smaller and smaller. I knew. The reason Geochil had not stopped me was that he had already known I would do this.",
+            "flag": "locked-geochil"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Dec 14, 11:00 p.m. · The chief's room",
+        "situation": "Eleven at night. The chief had been summoned by the commander and had gone down to Galmojin. His door was not barred. He trusted me as a good little maknae — or he feared nothing at all.\n\nThe desk drawer was empty. But deep in the wall cupboard I found an old iron chest. A brass lock as big as my palm hung on it. Four digits.\n\nThe chief used to say he set the lock to the date of the day that weighed on his mind, so he would never forget the number. He had not changed it in fifteen years. Which night could a man never forget? The same date was written in the beacon log, and on the paper that had come out of the fifth pit — last year, the 9th of the twelfth month.\n\nI turned the lock. There is no guessing a number you don't know.",
+        "visual_prompt": "old iron chest with a brass four digit dial lock on the floor of a Joseon official's room at night, candle light, wooden wall shelves, tense and secret",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "chest",
+          "lock",
+          "night",
+          "candle",
+          "joseon"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Turn the four brass dials and open the chest.",
+          "hint": "The day the chief can't forget — last year's December date from the log. (Arrow keys to turn, Enter)",
+          "data": {
+            "answer": "1209",
+            "clue": "That day last year — the date on the scrap from the ash"
+          },
+          "win": {
+            "text": "Click. The ring gave. Inside the chest lay a letter stamped with the commander's seal, an envelope holding twenty nyang of silver, and a rusted brass beacon tag. The letter was a single line. 'Keep the beacon dark so that those nights stay quiet.'",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "opened-chest"
+          },
+          "lose": {
+            "text": "The brass ring stuck and I struggled with it a long while. When it finally opened, one letter tore in half coming out. Half the seal was left, and the word 'beacon'. The envelope was whole.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the chest alone. What is locked stays locked. Only a corner of an envelope under it showed the commander's seal."
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Take the letter and the envelope from the chest",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I put the letter and the envelope inside my coat and took the rusted tag in my hand. The name carved on it was not Dusu's. It was the name of the beacon keeper who had left this station fifteen years ago. The chief had kept that tag in a chest and lived with it for fifteen years.\n\nI set the chest back and was about to leave when I heard footsteps. I held my breath and pressed against the wall behind the door. Someone walked past the room. I smelled liquor. One of the commander's soldiers.\n\nThe letter against my chest was as hot as a campfire. Show this at the inspection in two days and I live. Or it all has to be used tonight.",
+            "flag": "kept-evidence"
+          },
+          {
+            "id": "8B",
+            "label": "Take only the silver and burn the letter",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 6,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I put only the envelope, twenty nyang of silver, in my coat. The letter went into the brazier. The oiled paper caught with a sharp sour smell and was gone in a moment.\n\n\"...A man gets quicker at arithmetic as he gets older.\"\n\nI muttered that under my own breath and shut the chest. My hand was shaking. Twenty nyang was money I would have to save three years as a beacon keeper to touch. My inside pocket had suddenly grown heavy.\n\nOn my way out I looked back once at the shelves of logs. The letter was gone. But the envelope with the commander's seal was in my coat. An envelope is evidence too. That did not occur to me then.",
+            "flag": "took-silver"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Dec 14, 11:30 p.m. · The beacon yard",
+        "situation": "As midnight drew near, torches came up the mountain road. Six soldiers from Galmojin. At their head walked the commander's clerk, and behind him came Chief Nari, shoulders hanging.\n\n\"We keep the beacon tonight. You, maknae — into your room.\"\n\nThe clerk shoved me into the keepers' room and locked the door from outside. Through a gap in the boards I could see the yard. One of the soldiers was crouched at the fifth pit, pulling out pine branches. The same pine branches Geochil had got rid of at dusk. It meant there was still another jar down the mountain.\n\nOut toward the sea, a single lantern blinked through the fog. A large ship. It had already come in to the water off Galmoge.\n\nThe window of the keepers' room had only three wooden bars, each the width of my palm. If I took hold of them with both hands, I thought they might give.",
+        "visual_prompt": "armed soldiers with torches entering a Joseon beacon tower yard at night, official in the lead, old chief bowing, a single ship lantern glowing through sea fog below, dramatic",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "soldiers",
+          "torch",
+          "night",
+          "ship",
+          "joseon"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Tear out the bars and crawl out toward the pits",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I wrapped two bars in the hem of my coat and threw my whole weight backward. The wood groaned and came away. I thought my shoulder would split.\n\nI crawled through the gap and climbed along the eaves behind the room to hide among the pits. The soldiers were watching the lantern out at sea and never looked behind them. Chief Nari stood frozen in the middle of the yard, a stick in his hand. He knows I am gone. No — he would rather not know.\n\nOnly the fifth pit gave off a thin thread of smoke. The other four were still cold. Nothing was over yet.",
+            "flag": "escaped-room"
+          },
+          {
+            "id": "9B",
+            "label": "Wait in the room for the door to open",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I did not knock. I waited for someone outside to open the door, and for myself to become a man who had seen nothing.\n\nAfter a while one of the soldiers opened the door and pushed an envelope into my hand with a sly smile. \"Stay in your room tonight and this is yours.\"\n\nI took the envelope. Three nyang of silver. In my palm it was money enough to last a month on this mountain. Outside, someone was lighting the fifth pit. The smell of burning crept in through the cracks of the boards.\n\nI put the envelope under my pillow. Midnight passed, and a boat song came up from the sea. Nothing had happened. That was the price I had been paid.",
+            "flag": "stayed-room"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Dec 15, midnight · The beacon yard",
+        "situation": "Midnight. A thin flame was burning in the fifth pit under a soldier's hand. That fire is a message to a ship. 'Come in.' The other four pits were still out.\n\nThe commander's clerk set his soldiers to guard the yard and dragged Chief Nari out in front of them.\n\n\"Old man. I told you, get through tonight and your son's debt is gone as if it never was. So why do I keep finding complaints in the log you promised to write my way?\"\n\nThe chief knelt in front of the clerk. Unlike before, this time he said nothing at all. A soldier raised his torch high. The clerk's face flushed red in the light.\n\nNow. What I say in this yard decides tonight.",
+        "visual_prompt": "Joseon beacon yard at midnight, soldiers with torches, an official berating a kneeling old chief, thin flame in one stone pit, dark sea with a ship lantern, tense scene",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "torch",
+          "soldiers",
+          "midnight",
+          "confrontation",
+          "joseon"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Open the commander's letter and thrust it in the clerk's face",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "I took the commander's letter from my coat and spread it in front of the clerk's face. \"This is the commander's own letter. He tells you not to raise the beacon. The same letter went out last year, on the 9th of the twelfth month.\"\n\nThe clerk's eyes wavered. A murmur ran through the soldiers.\n\n\"...Where did you get that? The old man's chest?\"\n\n\"Yes. In the chief's chest, with fifteen years of beacon tags.\"\n\nThe chief, standing beside us, lowered his head. One of the soldiers dropped his torch a little and muttered, \"That's the real commander's seal.\" The clerk spun round shouting, \"Don't you dare! This is a beacon matter, not an office matter!\" But his voice was already shaking.",
+            "flag": "accused-chief"
+          },
+          {
+            "id": "10B",
+            "label": "Press silver into the soldiers' hands and make them clear out",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "I took a few pieces of silver from my coat and pressed them into a soldier's hand. \"Brothers. With the wind like this at this hour, shouldn't we all be somewhere out of it?\"\n\nThe soldier looked at the silver, then at the clerk. The clerk was not looking at me. He was looking out to sea, where a lantern was coming closer and closer. Two of the soldiers drifted off the yard and down under the watchtower.\n\nThe clerk clicked his tongue. \"Clever boy. Tonight we'll simply say nobody saw anything.\"\n\nThe yard emptied. Putting the rest of the silver in my pocket, I looked once at the fire in the fifth pit. That fire is not mine. Whatever I do, people will remember me tonight as the boy who took money and shut his eyes.",
+            "flag": "bribed-guards"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "heard-okran",
+            "label": "Dusu's charm from Okran",
+            "line": "In my sleeve pocket is the charm Okran gave me. Pine oil dried black on it — the thing Dusu used to carry. His sister may not be standing in this yard, but the charm is here. Hold it up in front of the soldiers and they will remember the beacon tag that came out of the ash last night.",
+            "choice": {
+              "id": "10C",
+              "label": "Hold up Dusu's charm in front of the soldiers",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": -2,
+                "luck": 7,
+                "reputation": 7
+              },
+              "outcome_text": "I took the charm from my sleeve pocket and held it up to the torchlight. The hemp, stiff with dried pine oil, shone yellow.\n\n\"This was Dusu's. The maknae who 'ran away' last year. Last night his beacon tag came out of the ash of the fifth pit. Does a man who runs away leave his tag behind?\"\n\nA stir went through the soldiers. One young soldier frowned. \"Dusu? I knew that kid. He's Okran's brother — the one who rows at Galmoge.\"\n\nThe clerk's face stiffened. \"Silence! All of you back to your posts!\"\n\nBut one torch wavered. The soldiers no longer listened to the clerk. I put the charm back in my sleeve and looked toward the pits. Four of them were still waiting for me."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Dec 15, just after midnight · Before the pits",
+        "situation": "In the moment the soldiers' eyes wavered, I ran for the pits. A thin fire still burned in the fifth pit, and the other four were cold.\n\nThe five-fire alarm is complete only when all five pits are burning. There is an order to it. You lay the fire in the first pit through to the fifth, in turn, and the next beacon takes up the beat and raises it again. Get the order wrong and the next beacon reads something else. One small flame, one shadow of an enemy.\n\nMoving the fire in haste, I fixed in my mind the order in which the four pits flared and died. The torch in my hand is shaking. Miss it once and there is no second chance.",
+        "visual_prompt": "four cold stone beacon pits on a Joseon mountain top at midnight, a soldier with a torch lighting them one by one, each pit flaring in turn, orange fire against black sky",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "beacon",
+          "fire",
+          "night",
+          "torch",
+          "joseon"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Press the four pits in the order they flared and carry the five-fire alarm on.",
+          "hint": "Remember the order the pits light up, then press it back. (Keyboard: 1-4)",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                2
+              ]
+            ]
+          },
+          "win": {
+            "text": "Fire caught in the last pit. Flames shot up from all four places at once. Smoke tore the sky open on the wind. A little later, lights began to climb, one and then another, on the ridge ten li away. Received. The next beacon had received it.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "sequence-done"
+          },
+          "lose": {
+            "text": "On the second round the order tangled. One pit stayed dark. I lit it again with the torch, but I could not know whether the next beacon had seen it. With one missing, it is not a five-fire.",
+            "stat_change": {
+              "luck": -3
+            }
+          },
+          "skip": {
+            "text": "I lowered the torch. The four pits stayed cold. Only the thin flame in the fifth pit trembled in the wind."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Call Geochil and Okran, hold the soldiers back, and keep the fires alive",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "As I dropped into the yard I shouted. \"Geochil! Okran! The fires can't go out!\"\n\nThe storehouse door opened and Geochil came running out to my side. Below, Okran was coming up the mountain road with two soldiers at her back. The three fishermen from the harbour were with her.\n\n\"If the fires go out it won't reach the capital! People have to see them kept burning!\"\n\nThe commander's soldiers, outnumbered, let their hands drop. Only the clerk backed off, sneering. \"It'll all be turned over at the inspection. We only had to get through tonight.\"\n\nAll night I tended the five pits. I did not let a single fire go out. Until dawn, there were people beside me.",
+            "flag": "guarded-fire"
+          },
+          {
+            "id": "11B",
+            "label": "Leave the fires burning, hide behind the eaves, and wait for the next beacon to answer",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I pushed the torch into the pit and slipped into the shadow of the eaves. The clerk ran about the yard shouting to put the fires out, but the soldiers were not men to roll up their sleeves for work nobody ordered even at dusk.\n\nAfter a while I looked out at the sea through a gap in the eaves. A single lantern off Galmoge was turning away. The ship was leaving.\n\nThen I looked back at the ridge. Ten li out, a light was climbing, very slowly, but unmistakably. The next beacon had received it. Behind me someone gasped. It was the clerk. Looking at the light on the ridge, his face went white and he sat straight down on the ground.",
+            "flag": "waited-reply"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Dec 15, half past midnight · Before the fifth pit",
+        "situation": "Only when midnight was almost gone did Commander Choe Duryeong himself climb the mountain. Armour under an official's robe, a sword at his waist. With two soldiers behind him he stood before the pits and looked up at the five flames.\n\n\"Who raised these?\"\n\nThe clerk pointed at me. The commander looked down at me. His eyes were cold.\n\n\"So you are the beacon keeper. A false five-fire means the sword. It is not your one neck that matters — because of the fire you raised, every naval post on the southern coast is stirring. Say 'it was false' here, and I can still let you walk down alive.\"\n\nChief Nari dropped to his knees in front of me. \"Commander. The boy only wrote what he was told. The one who raised the five-fire...\"\n\n\"Silence, old man.\"\n\nThe commander drew his sword.",
+        "visual_prompt": "Joseon naval commander in armor and robe drawing his sword before a beacon pit at midnight, five burning fires behind a young soldier, kneeling old chief, soldiers with torches, dramatic",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sword",
+          "commander",
+          "night",
+          "confrontation",
+          "joseon"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Stand my ground before the commander and read the log",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 6,
+              "reputation": 8
+            },
+            "outcome_text": "I did not step back. I took the beacon log from my coat and opened it.\n\n\"It is not false. A ship came into Galmoge. You yourself have been putting out the beacon at night to bring ships in. Last year, on the 9th of the twelfth month, and every time since. Those nights are written in this log.\"\n\n\"Paper you made up.\"\n\n\"Then where did the commander's seal in the chest come from?\"\n\nThe commander's sword stopped in mid-air. He looked down at me a long while, then lowered the blade. His face said that something had gone badly wrong. If he cut me down here, there would be nobody left to take his head instead when the inspector came down. He gave the clerk a short order. \"Bind this one. He can make his statement at the inspection.\"\n\nAs they dragged me away I looked back at the five pits. They were still burning.",
+            "flag": "read-to-manho"
+          },
+          {
+            "id": "12B",
+            "label": "Take the commander's silver and keep my mouth shut",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 8,
+              "luck": -7,
+              "reputation": -6
+            },
+            "outcome_text": "The blade came to rest on my shoulder. My knees gave. The commander jerked his chin at the clerk, and the clerk pressed something into my hand. A heavy envelope.\n\n\"...It seems the wind was strong and the fire spread, Commander.\"\n\nThe words came out of my throat. The commander sheathed his sword. \"A man who knows his place.\"\n\nThe soldiers poured sand over the pits. The five fires went out one after another. I put the envelope inside my coat and let them walk me down the mountain. Behind me, the chief said nothing at all.\n\nOut at sea the lantern drew close again. The mountain with its fires out said nothing.",
+            "flag": "took-manho-bribe"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "turned-geochil",
+            "label": "Geochil and the jar he threw away",
+            "line": "Geochil poured out the jar of pine oil. He said he would not lay wood on the fire tonight. Even if the commander sends his own men, Geochil is no longer the commander's man on this mountain. Now that the commander has drawn his sword, where Geochil stands decides everything.",
+            "choice": {
+              "id": "12C",
+              "label": "Call Geochil. Stand beside him in front of the commander's sword",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 7,
+                "reputation": 8
+              },
+              "outcome_text": "\"Geochil!\"\n\nMy voice split the yard. The storehouse door banged open. Geochil came running out of the dark and stood beside me. In his hand was a torch instead of a broken lock.\n\n\"What Dusu saw — I'll tell you, Commander.\"\n\nGeochil's voice shook. But the sentences went all the way to the end. \"Last year I was the one who piled wood in the fifth pit. You ordered it. Dusu caught hold of me and I let him go, and after that your men dragged him off.\"\n\nThe blood drained from the commander's face. The soldiers looked away from one another. Geochil raised his torch high. \"I did not lay a fire tonight. There is not one man on this mountain who is yours.\"\n\nThe commander drew his sword, but he could not strike. So long as the fires burned, there were too many witnesses on this mountain."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Dec 15, 1:00 a.m. · The fifth pit",
+        "situation": "An hour after midnight the wind swung round. A hard wind driving straight up from the sea against the mountain. The flame in the fifth pit flattened under it, and without a sound one side of the fire went out.\n\nThe soldiers are coming to stamp out what is left. If they reach this pit, the five-fire will never be complete. The next beacon will lose count halfway.\n\nI lay down in front of the pit with a sheaf of pine branches in my arms. I have to block the wind with my hand, push the ember in deep, and hold it alive. With hands that couldn't keep a candle lit, I have to hold a fire with five lives riding on it.\n\nThe wind tears at my shoulder. The back of my hand is burning. Still — take my hand away and it is over.",
+        "visual_prompt": "Joseon soldier lying before a stone beacon pit at night, shielding a dying fire with his body against a sea wind, sparks and smoke blowing sideways, burning hand, intense close scene",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fire",
+          "wind",
+          "night",
+          "beacon",
+          "joseon"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Keep the fifth pit's fire alive in the wind.",
+          "hint": "Push the pine branches into the pit and hold to keep the flame alive. (Keyboard: hold Enter)",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "The flame licked across the back of my hand and then, at last, shot up. It met the flames in the other four pits and became five columns of fire. The wind could not beat it down. I looked at the blisters on my hand, and heard footsteps turning behind me.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "fifth-fire-held"
+          },
+          "lose": {
+            "text": "The wind swallowed the ember whole. I held the torch to it again, but the pine branches only spat smoke, as if they had gone damp. The fifth pit blinked and went out.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hands away. The wind had won. The fifth pit went dark, leaving nothing but black ash."
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Shield the fire with my body and hold it alive",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I lay down with my chest against the pit. I took the wind on my back and pushed the pine branches in with both hands. My spine went cold as ice, and my palms burned.\n\n\"Get off, you mad bastard!\"\n\nA soldier kicked my back. I kept my arms round the pit and did not let go. Every time he hauled at my shoulder the flame shuddered, and I pushed the branches in again.\n\nAfter a long while he let go of my hand. It was the soldier who stepped back. \"He's out of his mind...\" he muttered, retreating. Behind him, people were already standing there. Geochil and Okran, and a few men from the harbour.\n\nWhen morning came, all five pits were burning.",
+            "flag": "kept-fire"
+          },
+          {
+            "id": "13B",
+            "label": "Only pretend to raise the fire and go down the mountain",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -4
+            },
+            "outcome_text": "I made as if to set pine branches in the pit, then stepped back. I watched the soldiers stamp it out behind me, and then I went down the mountain road.\n\nHalfway down I looked up once. A thin thread of smoke was falling away from the fifth pit. Seen like that, the next beacon would read it not as five fires but as three. The enemy has come in, but not in force.\n\nMy neck is still on my shoulders, though. Going down below Galmojin, I took an envelope from the clerk. Five nyang of silver this time.\n\nI knew who had bought my neck. I pretended not to.",
+            "flag": "left-fire"
+          },
+          {
+            "id": "13C",
+            "label": "Cut the wet bark off the pine branches with my silver knife to make a dry core",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 6
+            },
+            "outcome_text": "I took the silver knife from inside my coat. On the spring day I came up to this station, my mother had put it in my hand, saying it was the one thing my late father left. I had thought I would never need to use it.\n\nI picked out the pine branches whose outer bark was wet and cut it away. The wood inside was still dry and fine. The smoke from the wet bark had kept pressing back down into the pit — that was why the fire could not catch.\n\nThe blade nicked my palm. I paid no attention to the blood. I wrapped the ember in the dry core I had cut. The moment the core took the fire, the whole pit went bright at once.\n\nBy the time the soldiers came running it was too late. The flame stood two lengths high on the wind. The silver knife fell to the dirt and rang once. Every time a knife breaks, a man lives through another day.",
+            "flag": "split-wood",
+            "requires": {
+              "items_all": [
+                "jo-sword"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Dec 16, morning · The beacon yard",
+        "situation": "The next morning, the inspection party reached Galmojin. The naval officers of the inspector came up the mountain road. The inspector himself was a man of forty-odd, and he looked up at the beacon without even getting down from his horse.\n\n\"When a five-fire goes up, half the southern fleet moves. Within five days even Jeolla is stirring. Yet Galmojin reported nothing happened. Who raised them?\"\n\nAn officer opened the statement book.\n\n\"Give your name. A real name goes into the record. If it was a false five-fire, you lose your head. If not, the commander's head goes. Either way, from today your name will go round this mountain. You may as well give up doing business in Galmoge.\"\n\nChief Nari said nothing behind me. Geochil stood at my side and did not avoid the inspector's eyes.\n\nThe inspector picked up his brush. \"Five minutes.\"",
+        "visual_prompt": "Joseon naval inspector in official robes on a mountain beacon station in winter morning, clerk with brush and statement paper, young soldier standing before him, soldiers and old chief behind, cold light",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "official",
+          "morning",
+          "statement",
+          "joseon",
+          "soldiers"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Give my name",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -5,
+              "luck": 8,
+              "reputation": 8
+            },
+            "outcome_text": "\"Jeongdol. Youngest beacon keeper at Mt. Galmo station.\"\n\nI told it from beginning to end. The smoke rising from the fifth pit at midnight, the beacon tag that came out of the ash, the false record of the 9th of last December, the ships that slipped into Galmoge every night, and the commander who had ordered the beacon put out.\n\nThe inspector did not interrupt. When I had finished he nodded to his officer.\n\n\"Open the Galmojin storehouse. Arrest Commander Choe Duryeong at once.\"\n\nThat afternoon salt sacks marked 'Army Grain' came pouring out of the Galmojin storehouse. As they dragged the commander away he looked at me once. There was hate in the look. I did not turn my eyes from his.\n\nBefore he left the inspector asked me, \"What will you do now?\" I could not yet answer.",
+            "flag": "named-himself"
+          },
+          {
+            "id": "14B",
+            "label": "Hand over the papers without my name",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 3
+            },
+            "outcome_text": "\"Leave my name out, sir. But take these.\"\n\nI took the beacon log and the papers I had gathered from my coat and gave them to the officer. The inspector turned them over for a long time, then nodded.\n\n\"This alone is enough to open the storehouse. But since you have not given your name, if the commander holds out I will have to come back here again.\"\n\n\"Then I will tell you again when you do.\"\n\n\"Suit yourself.\"\n\nThe statement read 'Beacon keeper A'. The commander held out for three days and was finally driven out of Galmojin. That was the end of it. Nobody in Galmoge ever knew what I did that night. That was the price I had chosen.",
+            "flag": "anonymous"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-evidence",
+            "label": "The commander's letter in my coat",
+            "line": "In my coat is the letter from the chest. 'Keep the beacon dark so that those nights stay quiet.' The seal is clear. The moment my name goes into the record, this one sheet will drag the commander's neck into the noose instead of mine.",
+            "choice": {
+              "id": "14C",
+              "label": "Take out the commander's letter and spread it before the inspector",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": -2,
+                "luck": 7,
+                "reputation": 9
+              },
+              "outcome_text": "\"Put this in the record too, sir.\"\n\nI spread the letter from the chest in front of the inspector. The officer read it aloud.\n\n\"'Keep the beacon dark so that those nights stay quiet.' ...It is the commander's seal.\"\n\nThe inspector took the letter and looked at it for a long while. Then he looked at me.\n\n\"Where did you get this?\"\n\n\"From the chest in Chief Nari's room. It was there with a beacon tag fifteen years old.\"\n\n\"You are telling me you went into his room without his knowing.\"\n\n\"Yes. The commander told me a ship was coming in tonight. He told me to put out the fire.\"\n\nThe inspector laughed. Still laughing, he handed the letter to his officer. \"This inspection will not take long.\""
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Dec 17, morning · Galmo Beacon Station",
+        "situation": "The next day, it snowed. There was nowhere on the top of Mt. Galmo for snow to pile up, so the wind carried it straight out to sea. A new commander came down to Galmojin, and in the Galmoge storehouse the sacks marked 'Army Grain' were filled with rice again.\n\nChief Nari left the station. All his luggage was one cloth bundle. Before he went he called me over and said:\n\n\"Jeongdol. From now on the only man writing the log on this mountain is you.\"\n\nGeochil said he would stay on the mountain after the inspector went back. Okran has not stopped singing to her oars at Galmoge.\n\nThe five pits of the beacon are cold again. Tonight I must raise a fire in the first of them. How I live from here is mine to decide.",
+        "visual_prompt": "Joseon beacon tower on a snowy southern coastal mountain in winter morning, snow blowing out to sea, young soldier standing alone before five cold stone pits, pale gold sunlight, quiet hopeful tone",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "snow",
+          "morning",
+          "beacon",
+          "joseon",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Become the new beacon chief, and keep a log that writes names",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "\"Inspector. I will stay on this mountain.\"\n\nThe inspector tilted his head. \"A boy like you, a beacon chief?\"\n\n\"I need not be chief. But I will be the one who writes the log. Any day that is written false, I will mark the date and note it apart. Whoever reads it should be able to tell whether a night was lost to the wind or to a man.\"\n\nThe inspector looked at me a long while and gave in. \"Put your name at the end of the log. As the one responsible.\"\n\nOn the first line of the first page of the new log I wrote this: 'Gi-yu year, 12th month, 17th day. Jeongdol. Beacon log begins.'\n\nThat evening I raised a fire in the first pit. Ten li away the next beacon caught the light and raised it again. A fire that would reach the capital in five days.",
+            "flag": "took-ledger"
+          },
+          {
+            "id": "15B",
+            "label": "Leave the beacon service and go down to my home village",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "\"Inspector. I will go down.\"\n\nThe inspector asked no more. The new commander pressed ten nyang of silver on me and said I had worked hard. I took it. I knew that not taking it would only make them uneasy.\n\nI packed. My bundle was smaller than the one my mother had tied for me. All that was left in it was a knife, an old notebook, and the stick I had used on the beacon.\n\nBefore I left I said goodbye to Geochil and Okran. Geochil said, \"Eat before you go,\" and did not stint the chili. Okran walked out with me to the gate. \"My brother's beacon tag. I'll find it, I promise.\"\n\nGoing down the mountain I looked back once. A single thread of smoke was rising from the top. I could not tell who had lit it, but somehow I was glad to see it.",
+            "flag": "left-beacon"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "hid-tag",
+            "label": "Dusu's beacon tag hidden in my coat",
+            "line": "Dusu's beacon tag is still in my inside pocket. 斗守. The brass tag he wore at his neck. Okran does not know where her brother's tag went. Give this to her and at least she will know he was never a man who ran away.",
+            "choice": {
+              "id": "15C",
+              "label": "Give Dusu's beacon tag to Okran",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 7
+              },
+              "outcome_text": "I took the beacon tag from my inside pocket and put it in Okran's hand. She took it, laid it on her palm, and looked at the two characters 斗守 for a long time.\n\n\"My brother... he slept with this round his neck. He wouldn't even undo it to wash.\"\n\n\"He didn't run away. This tag is proof.\"\n\nOkran nodded. What had been standing in her eyes fell. She closed both hands round the tag and stood there a long while.\n\n\"Jeongdol. Thank you. I'll keep it safe.\"\n\nI bowed my head. That day the sound of rowing came up from Galmoge. I listened to it and began the day."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1609-beacon-name",
+      "title": "The Beacon Keeper Who Wrote Names",
+      "hint": "Read the ash-blurred log, copy what it says, and give your name at the inspection. Four honest choices and the record keeps you.",
+      "condition": {
+        "min_stats": {
+          "reputation": 60
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "Master of the Fifth Pit",
+      "description": "After that winter, the Galmosan beacon kept a log that wrote names. Jeongdol became chief and tended the five pits every night, and Geochil laid the fires beside him. Okran grew into the fastest rower at Galmoge and brought fish up the mountain to the beacon. The new commander kept the storehouse doors wide open, and the sacks marked 'Army Grain' held nothing but rice. Now and then a keeper from the next beacon, ten li out, came down to ask, 'Why is your mountain's log so long?' Jeongdol always gave the same answer. 'So we don't forget.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 64,
+          "luck": 56
+        },
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 4
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Youngest Keeper Who Raised the Five-Fires",
+        "description": "Five fires split the night sky, and five days later the court sent a Censorate officer down to Galmojin. Commander Choe Duryeong laid down his rank and went to prison, and the ships that used to slip into Galmoge could no longer show their sails off that harbour. The people of Galmoge called that winter 'the winter of the five-fires'. Jeongdol wrote the beacon log to the last page, and every name he set down had a date beside it. Years later, anyone who opens that log will find on the last page: 'Gi-yu year, 12th month, 15th day. The one who raised the five-fires, beacon keeper Jeongdol.'",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "A Name Left in the Log",
+        "description": "The inspector drove the commander out of Galmojin, and the salt sacks from the storehouse were carted off to the office. A new chief came down to the beacon, and Jeongdol kept his place as the youngest keeper. What happened that night stayed in the record without a name, and the people of Galmoge remembered it only as a winter of hard winds. Even after that winter passed, Jeongdol sometimes looked into the fifth pit. It was cold, and the log was as it had been. Still, every night the fire in the first pit went out to the next mountain without dying.",
+        "condition": {
+          "min_stats": {
+            "reputation": 46
+          }
+        }
+      },
+      "bad": {
+        "title": "A Night of Strong Wind",
+        "description": "I came down the mountain alive. The commander pressed an envelope of silver on me and said I had worked hard, and in Galmoge they called me the maknae who had caught the commander's eye. After that the beacon log filled with more and more days marked 'strong wind, no fire raised'. Before winter came I went down the mountain so I would not have to write that log. On the road home I looked back and saw a single thread of smoke rising from Mt. Galmo. I knew whose fire it was calling. I pretended I did not, and walked on.",
+        "condition": {}
+      }
+    }
+  }
+}
