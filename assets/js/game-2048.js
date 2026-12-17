@@ -35,6 +35,39 @@
   var maxEl = DA.qs('[data-max]');
   var movesEl = DA.qs('[data-moves]');
   var dailyEl = DA.qs('[data-daily-record]');
+  var goalEl = DA.qs('[data-goal]');
+  var goalFillEl = DA.qs('[data-goal-fill]');
+  var goalLabelEl = DA.qs('[data-goal-label]');
+
+  /* 목표 타일 — 다음에 노릴 숫자를 항상 화면에 띄워 둔다. */
+  var GOALS = [128, 256, 512, 1024, 2048, 4096];
+
+  function nextGoal(tile) {
+    for (var g = 0; g < GOALS.length; g++) {
+      if (tile < GOALS[g]) return GOALS[g];
+    }
+    return null;
+  }
+
+  function renderGoal(tile) {
+    if (!goalEl) return;
+    var goal = nextGoal(tile || 0);
+    if (!goal) {
+      goalEl.classList.add('is-max');
+      if (goalLabelEl) goalLabelEl.textContent = '최고 단계';
+      if (goalFillEl) goalFillEl.style.width = '100%';
+      return;
+    }
+    goalEl.classList.remove('is-max');
+    var prev = 0;
+    for (var g = 0; g < GOALS.length; g++) {
+      if (GOALS[g] < goal) prev = GOALS[g];
+    }
+    var span = goal - prev;
+    var pct = span > 0 ? Math.max(0, Math.min(1, (tile - prev) / span)) : 0;
+    if (goalFillEl) goalFillEl.style.width = Math.round(pct * 100) + '%';
+    if (goalLabelEl) goalLabelEl.textContent = String(goal);
+  }
 
   function lineIndices(dir, line) {
     var out = [];
@@ -100,25 +133,27 @@
   }
 
   function render(newIndex, merged) {
+    var flags = merged || [];
     for (var i = 0; i < cells.length; i++) {
       var v = state.board[i];
       var cell = cells[i];
-      cell.classList.remove('is-new', 'is-merged');
-      if (cell.getAttribute('data-v') !== String(v)) {
-        cell.setAttribute('data-v', String(v));
-      }
-      cell.textContent = v ? String(v) : '';
-      cell.setAttribute('aria-label', v ? String(v) : '빈 칸');
-      if (i === newIndex) {
-        void cell.offsetWidth;
-        cell.classList.add('is-new');
-      }
-      if (merged && merged.indexOf(i) !== -1) {
-        void cell.offsetWidth;
-        cell.classList.add('is-merged');
-      }
+      var next = String(v);
+      var text = v ? next : '';
+      var label = v ? next : '빈 칸';
+      if (cell.getAttribute('data-v') !== next) cell.setAttribute('data-v', next);
+      if (cell.textContent !== text) cell.textContent = text;
+      if (cell.getAttribute('aria-label') !== label) cell.setAttribute('aria-label', label);
     }
     updateStats();
+
+    /* 애니메이션 클래스는 한 번만 리플로우를 강제해 붙인다.
+       (칸마다 offsetWidth 를 읽으면 한 수에 32번 재배치가 일어나 모바일에서 끊긴다) */
+    for (var j = 0; j < cells.length; j++) cells[j].classList.remove('is-new', 'is-merged');
+    void boardEl.offsetWidth;
+    if (newIndex >= 0 && cells[newIndex]) cells[newIndex].classList.add('is-new');
+    for (var k = 0; k < flags.length; k++) {
+      if (cells[flags[k]]) cells[flags[k]].classList.add('is-merged');
+    }
   }
 
   function updateStats() {
@@ -134,6 +169,7 @@
       var rec = DA.daily.get('2048');
       dailyEl.textContent = rec && rec.score ? DA.fmtInt(rec.score) + '점' : '—';
     }
+    renderGoal(tile);
   }
 
   function isGameOver() {
@@ -228,7 +264,7 @@
     }
 
     if (!moved) {
-      if (DA.arcade) { DA.arcade.shake(boardEl, 0.5); DA.arcade.sfx.bad(); }
+      if (DA.arcade) { DA.arcade.shake(boardEl, 0.5); DA.arcade.sfx.bad(); DA.arcade.buzz(6); }
       return;
     }
 
@@ -237,20 +273,36 @@
     state.moves += 1;
     var newIndex = spawn();
 
-    if (!state.reached2048 && maxTile() >= 2048) {
-      state.reached2048 = true;
-      DA.toast('2048 달성! 계속해서 더 높은 타일에 도전해 보세요.');
-    }
-
+    var tileNow = maxTile();
     render(newIndex, merged);
     if (DA.arcade) {
       if (gained > 0) {
-        DA.arcade.sfx.merge(maxTile());
-        DA.arcade.float('+' + DA.fmtInt(gained));
+        DA.arcade.sfx.merge(tileNow);
+        DA.arcade.float('+' + DA.fmtInt(gained), {
+          at: merged.length ? cells[merged[0]] : null,
+          kind: gained >= 128 ? 'great' : ''
+        });
         DA.arcade.combo.hit();
         if (merged.length >= 2) DA.arcade.confetti(8, ['#ffd166', '#4cc9f0']);
+        if (merged.length >= 3) DA.arcade.badge('연쇄 병합 ×' + merged.length, { kind: 'hot' });
+        DA.arcade.buzz(8);
       } else {
         DA.arcade.combo.miss();
+      }
+      /* 새 타일 값이 오를 때마다 한 번씩 축하한다. */
+      if (tileNow !== state.lastTile) {
+        state.lastTile = tileNow;
+        if (tileNow >= 128) {
+          DA.arcade.milestone('tile-' + tileNow, tileNow + ' 타일 달성!', {
+            icon: '◆',
+            level: Math.min(10, Math.round(Math.log(tileNow) / Math.log(2)) - 4),
+            confetti: tileNow >= 512 ? 44 : 26
+          });
+        }
+      }
+      if (!state.reached2048 && tileNow >= 2048) {
+        state.reached2048 = true;
+        DA.toast('2048 달성! 계속해서 4096에 도전해 보세요.');
       }
     }
     saveDaily();
@@ -268,6 +320,7 @@
     state.moves = 0;
     state.over = false;
     state.reached2048 = false;
+    state.lastTile = 0;
     state.rng = state.mode === 'daily' ? DA.dailyRng('2048') : Math.random;
 
     spawn();

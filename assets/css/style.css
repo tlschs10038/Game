@@ -195,7 +195,7 @@ kbd {
   top: 0;
   z-index: 40;
   background: var(--bg);
-  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  background: color-mix(in srgb, var(--bg) 94%, transparent);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -1686,3 +1686,166 @@ td { color: var(--text); }
 .legal p:last-child { margin-bottom: 0; }
 .legal a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .legal strong { font-weight: 650; }
+
+/* ==========================================================================
+   재미 요소 · 터치 편의 (2026-12-17 점검 보강)
+   ========================================================================== */
+
+/* ---------- 터치 타깃: 손가락으로 누르는 화면에서는 최소 44px ---------- */
+.icon-btn { width: 44px; height: 44px; }
+.btn--sm { min-height: 44px; padding: 9px 16px; }
+.segmented { padding: 3px; }
+.segmented button { min-height: 44px; padding: 10px 16px; }
+.faq summary { min-height: 44px; padding: 2px 0; }
+.modal__share-wrap summary { min-height: 44px; display: flex; align-items: center; }
+
+@media (pointer: coarse) {
+  .game-card__go { display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; }
+  .stamp__slot { min-height: 56px; }
+  .round-list li { min-height: 28px; }
+}
+
+/* ---------- 판정 배지 (arcade.js badge) ---------- */
+#da-badge {
+  position: fixed;
+  left: 50%;
+  top: 13.5%;
+  z-index: 57;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: min(92vw, 460px);
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, .18);
+  background: rgba(12, 16, 24, .82);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .45), 0 0 0 1px rgba(0, 0, 0, .2) inset;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #eef2f8;
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -10px) scale(.94);
+  transition: opacity .16s ease, transform .2s cubic-bezier(.2, 1.5, .4, 1);
+}
+#da-badge.is-on { opacity: 1; transform: translate(-50%, 0) scale(1); }
+#da-badge i { font-style: normal; font-size: 15px; line-height: 1; color: var(--accent-2); }
+#da-badge.is-gold { border-color: rgba(255, 209, 102, .55); color: #ffe9b0; }
+#da-badge.is-gold i { color: #ffd166; }
+#da-badge.is-hot { border-color: rgba(255, 145, 77, .6); color: #ffd6b8; }
+#da-badge.is-hot i { color: #ff9150; }
+#da-badge.is-good { border-color: rgba(124, 247, 196, .5); color: #c8ffe6; }
+#da-badge.is-good i { color: var(--accent); }
+#da-badge.is-cold { border-color: rgba(140, 160, 190, .45); color: #cfdaea; }
+#da-badge.is-cold i { color: #9fb2ca; }
+html[data-theme="light"] #da-badge { background: rgba(255, 255, 255, .92); color: #16202c; }
+
+/* ---------- 2048 목표 타일 게이지 ---------- */
+.goal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px auto 0;
+  max-width: 460px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.goal__label { font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
+.goal__track {
+  position: relative;
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+.goal__track i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  transition: width .22s ease;
+}
+.goal__value { font-family: var(--mono); font-weight: 800; color: var(--text); font-variant-numeric: tabular-nums; }
+.goal.is-max .goal__value { color: var(--accent-2); }
+
+/* ---------- 반응속도 진행 점 ---------- */
+.rdots { display: flex; justify-content: center; gap: 8px; margin: 14px 0 2px; }
+.rdots__dot {
+  width: 26px; height: 8px; border-radius: 999px;
+  background: var(--surface-3);
+  transition: background .18s ease, transform .18s ease;
+}
+.rdots__dot.is-next { box-shadow: 0 0 0 2px var(--accent-soft); }
+.rdots__dot.is-done.is-fast { background: var(--accent-2); }
+.rdots__dot.is-done.is-ok { background: var(--accent); }
+.rdots__dot.is-done.is-slow { background: var(--faint); }
+.rdots__dot.is-done { transform: scaleY(1.25); }
+
+/* ---------- 숫자야구 기회 점 ---------- */
+.bb-dots { display: flex; justify-content: center; gap: 6px; margin: -4px 0 14px; }
+.bb-dots__dot {
+  width: 18px; height: 6px; border-radius: 999px;
+  background: var(--surface-3);
+  transition: background .18s ease;
+}
+.bb-dots__dot.is-next { box-shadow: 0 0 0 2px var(--accent-soft); }
+.bb-dots__dot.is-done.is-hit { background: var(--accent-2); }
+.bb-dots__dot.is-done.is-out { background: var(--faint); }
+.bb-dots__dot.is-done.is-win { background: var(--accent); }
+
+/* ---------- 기억력: 외우는 시간 막대 ---------- */
+.m-timer {
+  max-width: 420px;
+  height: 6px;
+  margin: 10px auto 0;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+.m-timer[hidden] { display: none; }
+.m-timer i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  border-radius: inherit;
+  transform-origin: left center;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+.m-timer.is-on i { animation: mTimer var(--dur, 1800ms) linear forwards; }
+@keyframes mTimer { from { transform: scaleX(1); } to { transform: scaleX(0); } }
+
+/* 기억력: 칸이 차례로 켜지는 연출 */
+.memory-cell.is-lit { animation: cellLit .3s ease-out both; }
+@keyframes cellLit {
+  0% { transform: scale(.86); box-shadow: 0 0 0 0 rgba(124, 247, 196, .55); }
+  60% { transform: scale(1.02); }
+  100% { transform: scale(1); box-shadow: 0 0 18px rgba(124, 247, 196, .4); }
+}
+
+/* ---------- 홈 카드: 오늘 랭크 칩 ---------- */
+.chip[data-rank] { font-family: var(--mono); }
+.chip[data-rank="S"] { background: rgba(255, 209, 102, .18); border-color: transparent; color: #d99a00; }
+.chip[data-rank="A"] { background: rgba(6, 214, 160, .16); border-color: transparent; color: #059a72; }
+.chip[data-rank="B"] { background: rgba(76, 201, 240, .16); border-color: transparent; color: #1b8fb0; }
+.chip[data-rank="C"] { background: var(--surface-3); border-color: transparent; color: var(--muted); }
+html[data-theme="dark"] .chip[data-rank="S"] { color: #ffd166; }
+html[data-theme="dark"] .chip[data-rank="A"] { color: #6ff0c4; }
+html[data-theme="dark"] .chip[data-rank="B"] { color: #7fdcff; }
+
+@media (prefers-reduced-motion: reduce) {
+  #da-badge { transition: none; }
+  .m-timer.is-on i, .memory-cell.is-lit { animation: none !important; }
+  .rdots__dot.is-done, .goal__track i { transition: none; }
+}

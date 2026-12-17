@@ -18,15 +18,46 @@
   var bestAvgEl = DA.qs('[data-best-avg]');
   var listEl = DA.qs('[data-rounds]');
   var startBtn = DA.qs('[data-start]');
+  var dotsEl = DA.qs('[data-dots]');
 
   var TOTAL_ROUNDS = 5;
   var state = 'idle';        /* idle | wait | go | early | result | done */
   var mode = 'daily';
   var rounds = [];
   var earlyCount = 0;
+  var fastStreak = 0;
   var timer = null;
   var goTime = 0;
   var rng = Math.random;
+
+  /* 5회 진행을 점으로 보여 준다 — 지금 몇 번째인지 세지 않아도 되도록. */
+  var dots = [];
+  if (dotsEl) {
+    for (var d = 0; d < TOTAL_ROUNDS; d++) {
+      var dot = document.createElement('span');
+      dot.className = 'rdots__dot';
+      dotsEl.appendChild(dot);
+      dots.push(dot);
+    }
+  }
+
+  function paintDots() {
+    for (var i = 0; i < dots.length; i++) {
+      var done = i < rounds.length;
+      var shape = '';
+      if (done) shape = rounds[i] <= 220 ? 'is-fast' : rounds[i] <= 320 ? 'is-ok' : 'is-slow';
+      dots[i].className = 'rdots__dot' + (done ? ' is-done ' + shape : '') + (!done && i === rounds.length ? ' is-next' : '');
+    }
+  }
+
+  /* 한 회 결과에 붙는 판정 — 숫자만 보여 주면 감이 안 와서 한 단어를 붙인다. */
+  function verdictOf(ms) {
+    if (ms <= 200) return { label: '번개!', kind: 'hot' };
+    if (ms <= 250) return { label: '빠름', kind: 'good' };
+    if (ms <= 320) return { label: '좋음', kind: '' };
+    if (ms <= 400) return { label: '느긋함', kind: '' };
+    return { label: '천천히', kind: '' };
+  }
 
   function now() {
     if (window.performance && typeof window.performance.now === 'function') return window.performance.now();
@@ -107,7 +138,7 @@
     if (state === 'wait') {
       clearTimeout(timer);
       earlyCount += 1;
-      if (DA.arcade) { DA.arcade.sfx.bad(); DA.arcade.combo.miss(); DA.arcade.shake(stage, 0.6); }
+      if (DA.arcade) { DA.arcade.sfx.bad(); DA.arcade.combo.miss(); DA.arcade.shake(stage, 0.6); DA.arcade.buzz([30, 60, 30]); }
       setStage('early', '너무 빨라요!', '초록색이 된 뒤에 눌러야 기록됩니다. 이번 판은 다시 합니다.', '!');
       timer = setTimeout(function () { beginRound(); }, 950);
       return;
@@ -115,14 +146,29 @@
     if (state === 'go') {
       var ms = now() - goTime;
       rounds.push(ms);
+      var verdict = verdictOf(ms);
       if (DA.arcade) {
         DA.arcade.sfx.good(rounds.length);
         DA.arcade.float(Math.round(ms) + 'ms', { kind: ms <= 250 ? 'great' : 'plain' });
-        if (ms <= 280) DA.arcade.combo.hit(); else DA.arcade.combo.miss();
-        if (ms <= 200) { DA.arcade.flash('gold'); DA.arcade.confetti(14); }
+        DA.arcade.buzz(ms <= 250 ? [10, 26, 10] : 8);
+        if (ms <= 280) {
+          fastStreak += 1;
+          DA.arcade.combo.hit();
+        } else {
+          fastStreak = 0;
+          DA.arcade.combo.miss();
+        }
+        if (ms <= 200) {
+          /* 첫 '번개'는 크게 한 번, 그 뒤로는 한 줄 배지만 */
+          var first = DA.arcade.milestone('sub200', '번개 반응 ' + Math.round(ms) + 'ms!', { icon: '⚡', confetti: 16 });
+          if (!first) DA.arcade.badge('번개 ' + Math.round(ms) + 'ms', { kind: 'hot', icon: '⚡' });
+        }
+        if (fastStreak === 3) DA.arcade.badge('3연속 250ms 이내!', { kind: 'hot', icon: '🔥' });
+        if (fastStreak >= 5) DA.arcade.milestone('streak5', fastStreak + '연속 250ms 이내!', { icon: '🔥', confetti: 30 });
       }
-      setStage('result', Math.round(ms) + 'ms', '잘했어요! 다음 판을 준비합니다…', '✓');
+      setStage('result', Math.round(ms) + 'ms', verdict.label + ' · 다음 판을 준비합니다…', '✓');
       renderRounds();
+      paintDots();
       updateStats();
       timer = setTimeout(function () {
         if (rounds.length >= TOTAL_ROUNDS) finish();
@@ -197,9 +243,11 @@
     clearTimeout(timer);
     rounds = [];
     earlyCount = 0;
+    fastStreak = 0;
     if (DA.arcade) { DA.arcade.combo.reset(); DA.arcade.sfx.select(); }
     rng = mode === 'daily' ? DA.dailyRng('reaction') : Math.random;
     if (listEl) listEl.innerHTML = '';
+    paintDots();
     updateStats();
     beginRound();
   }
@@ -237,12 +285,15 @@
       clearTimeout(timer);
       rounds = [];
       earlyCount = 0;
+      fastStreak = 0;
       setStage('idle', '준비되면 시작하세요', '아래 시작 버튼을 누르면 5회 측정이 시작됩니다.', '⚡');
       if (listEl) listEl.innerHTML = '';
+      paintDots();
       updateStats();
     });
   });
 
   updateStats();
   renderRounds();
+  paintDots();
 })();

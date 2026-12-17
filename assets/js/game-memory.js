@@ -30,6 +30,8 @@
   var statusEl = DA.qs('[data-status]');
   var startBtn = DA.qs('[data-start]');
   var dailyEl = DA.qs('[data-daily-record]');
+  var timerBar = DA.qs('[data-mtimer]');
+  var timerFill = timerBar ? timerBar.querySelector('i') : null;
 
   var mode = 'daily';
   var level = 1;
@@ -65,9 +67,28 @@
   function clearBoard() {
     for (var i = 0; i < cells.length; i++) {
       cells[i].classList.remove('is-lit', 'is-picked', 'is-wrong', 'is-hint');
+      cells[i].style.animationDelay = '';
       cells[i].setAttribute('disabled', 'disabled');
       cells[i].setAttribute('aria-pressed', 'false');
     }
+    hideTimerBar();
+  }
+
+  /* 외우는 시간이 얼마나 남았는지 막대로 보여 준다 — 숫자만 읽는 것보다 급한 느낌이 산다. */
+  function showTimerBar(total) {
+    if (!timerBar) return;
+    timerBar.hidden = false;
+    timerBar.classList.remove('is-on');
+    void timerBar.offsetWidth;
+    timerBar.style.setProperty('--dur', total + 'ms');
+    timerBar.classList.add('is-on');
+  }
+
+  function hideTimerBar() {
+    if (!timerBar) return;
+    timerBar.classList.remove('is-on');
+    timerBar.hidden = true;
+    if (timerFill) timerFill.style.transform = '';
   }
 
   function cellCount(lv) {
@@ -91,12 +112,16 @@
     pattern = nextPattern();
     phase = 'show';
 
+    /* 칸이 하나씩 차례로 켜지면 눈이 따라가기 쉬워진다(규칙은 그대로, 연출만 순차). */
+    var step = pattern.length > 1 ? Math.min(110, Math.round((showMs(level) * 0.55) / pattern.length)) : 0;
     for (var i = 0; i < pattern.length; i++) {
+      cells[pattern[i]].style.animationDelay = (i * step) + 'ms';
       cells[pattern[i]].classList.add('is-lit');
     }
 
     var total = showMs(level);
     var endsAt = Date.now() + total;
+    showTimerBar(total);
 
     setStatus('패턴을 외우세요 · ' + pattern.length + '칸');
 
@@ -128,8 +153,15 @@
     if (DA.arcade) {
       DA.arcade.sfx.level(level);
       DA.arcade.combo.hit();
+      DA.arcade.buzz([8, 22, 8]);
       DA.arcade.float('+' + DA.fmtInt(bonus), { kind: 'great' });
-      if (level === 5 || level === 10) DA.arcade.confetti(level === 10 ? 60 : 24);
+      if (level === 5 || level === 10 || level === 15) {
+        DA.arcade.milestone('lv-' + level, 'Lv.' + level + ' 돌파!', {
+          icon: '★',
+          level: Math.min(10, level),
+          confetti: level >= 10 ? 60 : 26
+        });
+      }
     }
     updateStats();
     setStatus('정답! +' + DA.fmtInt(bonus) + '점 · 다음 레벨 준비 중…');
@@ -140,6 +172,7 @@
     phase = 'over';
     clearTimeout(timer);
     clearInterval(countTimer);
+    hideTimerBar();
     for (var i = 0; i < cells.length; i++) cells[i].setAttribute('disabled', 'disabled');
 
     var cleared = level - 1;
@@ -195,7 +228,7 @@
     if (picked.indexOf(index) !== -1) return;
     if (pattern.indexOf(index) === -1) {
       cells[index].classList.add('is-wrong');
-      if (DA.arcade) { DA.arcade.sfx.bad(); DA.arcade.combo.miss(); DA.arcade.shake(gridEl, 1); }
+      if (DA.arcade) { DA.arcade.sfx.bad(); DA.arcade.combo.miss(); DA.arcade.shake(gridEl, 1); DA.arcade.buzz([40, 70, 40]); }
       phase = 'show';
       for (var i = 0; i < cells.length; i++) cells[i].setAttribute('disabled', 'disabled');
       /* 정답을 잠깐 보여 준다 */

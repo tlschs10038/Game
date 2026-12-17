@@ -118,10 +118,39 @@
         else if (count < DA.GAMES.length) msg.textContent = '좋아요! ' + (DA.GAMES.length - count) + '개만 더 하면 오늘의 스탬프가 완성됩니다.';
         else msg.textContent = '오늘의 스탬프 완성! 내일 자정에 새 판이 열립니다.';
       }
+      /* 네 판을 모두 채운 날, 홈에 들어오면 한 번만 축하한다(하루 한 번). */
+      if (count === DA.GAMES.length) celebrateStamp();
     };
     render();
     DA.on(document, 'da:played', render);
   }
+
+  function celebrateStamp() {
+    var key = 'celebrated.stamp.' + DA.kstDateKey();
+    if (DA.store.get(key, null)) return;
+    DA.store.set(key, Date.now());
+    setTimeout(function () {
+      if (DA.arcade) DA.arcade.milestone('stamp-' + DA.kstDateKey(), '오늘의 스탬프 완성!', { icon: '✹', confetti: 54 });
+      DA.toast('오늘의 스탬프 ' + DA.GAMES.length + '종을 모두 채웠어요. 내일 자정에 새 판이 열립니다.');
+    }, 700);
+  }
+
+  /* ---------- 연속 플레이 마일스톤 ---------- */
+  /* 3·7·14·30일처럼 눈에 띄는 고비에만 한 번씩 알린다(하루 한 번). */
+  (function celebrateStreak() {
+    if (!DA.streak) return;
+    var info = DA.streak.info();
+    if (!info || !info.todayMarked || !info.count) return;
+    var TIERS = [3, 7, 14, 30, 60];
+    if (TIERS.indexOf(info.count) === -1) return;
+    var key = 'celebrated.' + info.count + '.' + DA.kstDateKey();
+    if (DA.store.get(key, null)) return;
+    DA.store.set(key, Date.now());
+    setTimeout(function () {
+      if (DA.arcade) DA.arcade.milestone('streak-' + info.count, info.count + '일 연속 기록!', { icon: '🔥', confetti: 40 });
+      DA.toast(info.count + '일 연속 플레이' + (info.title ? ' · ' + info.title : '') + ' 기록 중이에요.');
+    }, 900);
+  })();
 
   /* ---------- 연속 플레이 (타인의 오늘과 같은 기록) ---------- */
 
@@ -166,7 +195,15 @@
     if (rec) {
       card.classList.add('is-played');
       var badge = card.querySelector('[data-played-badge]');
-      if (badge) badge.hidden = false;
+      if (badge) {
+        /* 오늘 받은 랭크가 있으면 카드에서 바로 보이게 한다(arcade.js가 저장). */
+        var rank = DA.store.get('dailyrank.' + game + '.' + DA.kstDateKey(), null);
+        badge.hidden = false;
+        if (rank) {
+          badge.textContent = '오늘 완료 · ' + rank;
+          badge.setAttribute('data-rank', rank);
+        }
+      }
     }
   });
 })();

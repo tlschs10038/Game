@@ -11,6 +11,16 @@
   var DA = global.DA;
   if (!DA) return;
 
+  /* --------------------------- 접근성 설정 --------------------------- */
+  var reduced = false;
+  try {
+    var motionQuery = global.matchMedia && global.matchMedia('(prefers-reduced-motion: reduce)');
+    reduced = !!(motionQuery && motionQuery.matches);
+    if (motionQuery && motionQuery.addEventListener) {
+      motionQuery.addEventListener('change', function (e) { reduced = !!e.matches; });
+    }
+  } catch (e) { /* noop */ }
+
   /* ------------------------------ 효과음 ------------------------------ */
   var AC = null;
   var MASTER = null;
@@ -154,6 +164,44 @@
     }
   };
 
+  /* --------------------------- 판정 배지 --------------------------- */
+  /* 콤보와 달리 "무엇을 해냈는지"를 짧게 알려 주는 한 줄 배지.
+     예) 512 타일 달성, 3연속 번개, 후보 12개, 오늘의 스탬프 완성 */
+  var milestonesSeen = {};
+
+  function badge(text, opts) {
+    opts = opts || {};
+    var el = ensureEl('da-badge');
+    if (!el) return;
+    el.className = 'da-badge' + (opts.kind ? ' is-' + opts.kind : '');
+    el.innerHTML = (opts.icon ? '<i aria-hidden="true">' + opts.icon + '</i>' : '') + '<span>' + text + '</span>';
+    el.setAttribute('role', 'status');
+    clearTimeout(el._t);
+    el.classList.add('is-on');
+    el._t = setTimeout(function () { el.classList.remove('is-on'); }, opts.ms || 1700);
+  }
+
+  /* 한 판(페이지)에 한 번만 축하한다 — 같은 업적이 반복되어 시끄러워지지 않도록. */
+  function milestone(key, text, opts) {
+    opts = opts || {};
+    if (milestonesSeen[key]) return false;
+    milestonesSeen[key] = true;
+    badge(text, { kind: opts.kind || 'gold', icon: opts.icon, ms: opts.ms });
+    flash('gold');
+    sfx.level(opts.level || 4);
+    buzz([14, 38, 14]);
+    if (!reduced) confetti(opts.confetti || 30);
+    return true;
+  }
+
+  /* 짧은 진동 — 손가락으로 하는 게임에서 타격감을 준다(지원 기기에서만). */
+  function buzz(pattern) {
+    if (!enabled) return;
+    try {
+      if (global.navigator && typeof navigator.vibrate === 'function') navigator.vibrate(pattern || 8);
+    } catch (e) { /* noop */ }
+  }
+
   function showCombo(n) {
     var el = ensureEl('da-combo');
     if (!el) return;
@@ -186,8 +234,15 @@
     var span = document.createElement('span');
     span.className = 'da-float' + (opts.kind ? ' is-' + opts.kind : '');
     span.textContent = text;
-    span.style.left = (opts.x != null ? opts.x : 50 + (Math.random() * 20 - 10)) + '%';
-    span.style.top = (opts.y != null ? opts.y : 42 + Math.random() * 12) + '%';
+    if (opts.at && opts.at.getBoundingClientRect) {
+      // 점수가 난 칸 위에서 뜨도록 — 레이어가 fixed 이므로 화면 좌표를 그대로 쓴다.
+      var r = opts.at.getBoundingClientRect();
+      span.style.left = (r.left + r.width / 2) + 'px';
+      span.style.top = (r.top + r.height / 2) + 'px';
+    } else {
+      span.style.left = (opts.x != null ? opts.x : 50 + (Math.random() * 20 - 10)) + '%';
+      span.style.top = (opts.y != null ? opts.y : 42 + Math.random() * 12) + '%';
+    }
     layer.appendChild(span);
     setTimeout(function () { span.remove(); }, 1100);
   }
@@ -209,6 +264,7 @@
   }
 
   function confetti(n, palette) {
+    if (reduced) return; /* 움직임 최소화 설정에서는 색종이를 만들지 않는다 */
     var box = ensureEl('da-confetti');
     var colors = palette || ['#ffd166', '#06d6a0', '#ef476f', '#118ab2', '#f8f9fa'];
     var count = n || 36;
@@ -512,6 +568,9 @@
       combo: combo.best,
       streak: streak && streak.count ? streak.count : 0
     };
+    // 오늘 받은 랭크를 저장 — 홈 카드에 표시된다(site.js).
+    try { DA.store.set('dailyrank.' + opts.game + '.' + DA.kstDateKey(), r.letter); } catch (e) { /* noop */ }
+
     sfx.fanfare(r.letter);
     if (r.letter === 'S' || r.letter === 'A') confetti(r.letter === 'S' ? 60 : 34);
     else flash('blue');
@@ -572,6 +631,10 @@
     confetti: confetti,
     float: floatText,
     flash: flash,
-    shake: shake
+    shake: shake,
+    badge: badge,
+    milestone: milestone,
+    buzz: buzz,
+    get reduced() { return reduced; }
   };
 })(typeof window !== 'undefined' ? window : this);

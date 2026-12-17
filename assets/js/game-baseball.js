@@ -17,6 +17,7 @@
   var finished = false;
   var slots = [];
   var candidates = null;
+  var candCount = null;   /* 후보 수 캐시 — 숫자를 누를 때마다 5,040조합을 다시 세지 않는다 */
 
   var triesEl = DA.qs('[data-tries]');
   var leftEl = DA.qs('[data-left]');
@@ -25,6 +26,7 @@
   var historyEl = DA.qs('[data-history]');
   var submitBtn = DA.qs('[data-submit]');
   var dailyEl = DA.qs('[data-daily-record]');
+  var dotsEl = DA.qs('[data-bb-dots]');
 
   for (var i = 0; i < 4; i++) {
     var s = document.createElement('div');
@@ -32,6 +34,26 @@
     s.setAttribute('data-slot', String(i));
     displayEl.appendChild(s);
     slots.push(s);
+  }
+
+  /* 남은 기회를 점으로 — 10칸이 줄어드는 걸 눈으로 본다. */
+  var dots = [];
+  if (dotsEl) {
+    for (var d = 0; d < MAX_TRIES; d++) {
+      var dot = document.createElement('span');
+      dot.className = 'bb-dots__dot';
+      dotsEl.appendChild(dot);
+      dots.push(dot);
+    }
+  }
+
+  function paintDots() {
+    for (var i = 0; i < dots.length; i++) {
+      var h = history[i];
+      var shape = '';
+      if (h) shape = h.s === 4 ? ' is-win' : h.s > 0 ? ' is-hit' : ' is-out';
+      dots[i].className = 'bb-dots__dot' + (h ? ' is-done ' + shape : '') + (!h && i === history.length ? ' is-next' : '');
+    }
   }
 
   function allCandidates() {
@@ -89,7 +111,7 @@
   function updateStats() {
     if (triesEl) triesEl.textContent = String(history.length);
     if (leftEl) leftEl.textContent = String(Math.max(0, MAX_TRIES - history.length));
-    if (candEl) candEl.textContent = DA.fmtInt(countCandidates());
+    if (candEl) candEl.textContent = DA.fmtInt(candCount == null ? countCandidates() : candCount);
     if (bestEl) {
       var b = DA.store.get('best.baseball', null);
       bestEl.textContent = b ? b + '회' : '—';
@@ -172,8 +194,10 @@
         secret.push(pool.splice(at, 1)[0]);
       }
     }
+    candCount = allCandidates().length;
     renderSlots();
     renderHistory();
+    paintDots();
     updateStats();
     if (DA.arcade) { DA.arcade.combo.reset(); DA.arcade.sfx.select(); }
     DA.qsa('[data-mode-btn]').forEach(function (btn) {
@@ -261,18 +285,35 @@
     var res = judge(secret, guess);
     history.push({ digits: guess.slice(), s: res.s, b: res.b });
     guess = [];
+    var before = candCount == null ? countCandidates() : candCount;
+    candCount = countCandidates();
     renderSlots();
     renderHistory();
+    paintDots();
     updateStats();
     if (DA.arcade) {
       if (res.s > 0) {
         DA.arcade.sfx.good(res.s);
         DA.arcade.combo.hit();
         DA.arcade.float(res.s + 'S ' + res.b + 'B', { kind: res.s >= 2 ? 'great' : 'plain' });
+        DA.arcade.buzz(8);
         if (res.s >= 2) DA.arcade.flash('gold');
       } else {
         DA.arcade.sfx.bad();
         DA.arcade.combo.miss();
+        DA.arcade.buzz(20);
+      }
+      /* 판정 배지 — 남은 후보가 얼마나 줄었는지가 이 게임의 가장 큰 힌트다. */
+      if (res.s === 4) {
+        /* 정답은 finish()가 축하한다 */
+      } else if (res.s === 0 && res.b === 0) {
+        DA.arcade.badge('OUT — 이 네 숫자는 없어요', { kind: 'cold', icon: '✕' });
+      } else if (res.s >= 3) {
+        DA.arcade.badge(res.s + 'S! 한 끗 차이', { kind: 'hot', icon: '🔥' });
+      } else if (candCount <= 40 && candCount < before) {
+        DA.arcade.badge('후보 ' + DA.fmtInt(candCount) + '개로 좁혔어요', { kind: 'good', icon: '◎' });
+      } else if (candCount < before && before - candCount >= 500) {
+        DA.arcade.badge('후보 ' + DA.fmtInt(candCount) + '개', { kind: '', icon: '◎' });
       }
     }
 
