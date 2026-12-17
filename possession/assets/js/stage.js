@@ -972,7 +972,7 @@ export class Stage {
 
   pulse() {
     this.clearCritical();
-    if (!this.critical) return;
+    if (!this.critical || this.reduce) return;
     const beat = () => {
       if (!this.critical) return;
       document.body.classList.add('is-beat');

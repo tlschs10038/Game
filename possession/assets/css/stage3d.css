@@ -284,13 +284,15 @@
   border: 1px solid rgba(246, 240, 226, .18);
   background: rgba(10, 11, 14, .5);
   color: rgba(244, 236, 220, .78);
-  height: 30px;
-  padding: 0 10px;
+  height: 44px;
+  min-width: 44px;
+  padding: 0 12px;
   border-radius: 999px;
   font: inherit;
   font-size: 11px;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 5px;
   cursor: pointer;
   backdrop-filter: blur(8px);
@@ -302,7 +304,7 @@
 /* 모바일 — 상단 HUD를 낮게 눌러 3D 시야를 가리지 않는다 */
 @media (max-width: 767px) {
   .stage__hud { padding-top: calc(6px + env(safe-area-inset-top)); }
-  .stage__hud .hud__row { min-height: 30px; }
+  .stage__hud .hud__row { min-height: 44px; }
   .stage__hud .hud__count { display: none; }
   .stage__hud .stats { gap: 4px; margin-top: 6px; }
   .stage__hud .stat { padding: 3px 6px; }
@@ -438,12 +440,17 @@
 .scan__count { font-size: 11px; letter-spacing: .1em; color: rgba(255, 233, 182, .9); font-variant-numeric: tabular-nums; }
 .scan__skip {
   appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
   border: 1px solid rgba(246, 240, 226, .2);
   background: rgba(246, 240, 226, .08);
   color: rgba(244, 236, 220, .8);
   font: inherit;
   font-size: 11px;
-  padding: 3px 10px;
+  padding: 0 12px;
   border-radius: 999px;
   cursor: pointer;
 }
@@ -511,12 +518,17 @@
 }
 .cluecard__close {
   appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
   border: 1px solid rgba(246, 240, 226, .22);
   background: rgba(246, 240, 226, .08);
   color: #f4ecdc;
   font: inherit;
   font-size: 12px;
-  padding: 6px 14px;
+  padding: 0 16px;
   border-radius: 999px;
   cursor: pointer;
 }
@@ -526,6 +538,7 @@
 .evidence-btn {
   display: block;
   width: 100%;
+  min-height: 44px;
   margin: 0 0 8px;
   padding: 9px 12px;
   border-radius: 12px;
@@ -672,13 +685,18 @@ button.inv__row:hover { border-color: rgba(217, 176, 106, .45); background: rgba
 .endmap__alt { font-size: 11px; color: rgba(244, 236, 220, .4); margin-top: 2px; }
 .endmap__resume {
   appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
   margin-top: 5px;
   border: 1px solid rgba(217, 176, 106, .4);
   background: rgba(217, 176, 106, .1);
   color: #f3d9a4;
   font: inherit;
   font-size: 10.5px;
-  padding: 3px 9px;
+  padding: 0 12px;
   border-radius: 999px;
   cursor: pointer;
 }

@@ -72,7 +72,7 @@
 .act__skip {
   margin-left: auto;
   padding: 9px 14px;
-  min-height: 40px;
+  min-height: 44px;
   border-radius: 999px;
   border: 1px solid rgba(246, 240, 226, .24);
   background: rgba(255, 255, 255, .04);
@@ -151,6 +151,7 @@
   flex-direction: column;
   gap: 1px;
   width: 100%;
+  min-height: 44px;
   padding: 9px 12px;
   border-radius: 10px;
   border: 1px solid rgba(246, 240, 226, .16);
@@ -339,7 +340,7 @@
 .act__timing { display: flex; flex-direction: column; justify-content: center; gap: 16px; width: 100%; padding: 8px 2px; }
 .act__track {
   position: relative;
-  height: 26px;
+  height: 44px;
   border-radius: 999px;
   background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .02));
   border: 1px solid rgba(246, 240, 226, .16);
@@ -419,7 +420,7 @@
 }
 .wheel__btn {
   width: 52px;
-  min-height: 36px;
+  min-height: 44px;
   border-radius: 8px;
   border: 1px solid rgba(246, 240, 226, .16);
   background: rgba(255, 255, 255, .04);
@@ -511,7 +512,7 @@
 .act__press {
   position: static;
   flex: 0 0 auto;
-  min-height: 42px;
+  min-height: 44px;
   padding: 0 16px;
   border-radius: 999px;
   border: 1px solid rgba(217, 176, 106, .55);
@@ -677,5 +678,5 @@
 @media (prefers-reduced-motion: reduce) {
   .activity, .act, .acard, .act__flash, .act__lamp.is-lit { animation: none !important; }
   .act__flame.is-on { animation: none; }
-  .act__gust { animation-duration: .3s; }
+  .act__gust { animation: none !important; opacity: 0; }
 }

@@ -597,12 +597,18 @@ body.is-critical .stage__scene::before {
 .dialog__tag[data-kind="result"] { color: var(--st-teal); }
 .dialog__tag[data-kind="npc"] { color: #c9a6ff; }
 .dialog__skip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  margin: -12px -6px -12px 0;
   border: 0;
   background: none;
   color: rgba(255, 255, 255, .4);
   font-size: 10.5px;
   letter-spacing: .04em;
-  padding: 2px 2px;
+  padding: 0 8px;
   cursor: pointer;
 }
 .dialog__skip:hover { color: #fff; }

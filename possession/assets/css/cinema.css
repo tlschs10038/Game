@@ -200,9 +200,11 @@
   top: 47%;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
-  height: 32px;
-  padding: 0 11px 0 9px;
+  height: 44px;
+  min-width: 44px;
+  padding: 0 12px 0 10px;
   border-radius: 999px;
   border: 1px solid rgba(246, 240, 226, .16);
   background: rgba(10, 12, 16, .5);
@@ -498,4 +500,15 @@ body.is-quiet .stage__drift {
 /* 좁은 화면의 로비는 글이 빽빽하다 — 둘러보기 힌트는 플레이 무대에서만 띄운다. */
 @media (max-width: 640px) {
   .look-hint--title { display: none; }
+}
+
+/* 모바일 타이틀 — 44px 터치 타깃(상단 버튼·모드·보조 링크)을 켜도 390×844 한 화면에 들어오게 여백을 다듬는다 */
+@media (max-width: 767px) {
+  .title__kicker { margin-bottom: 7px; }
+  .title__latin { margin-top: 7px; }
+  .title__era { margin-top: 9px; }
+  .title__era::after { margin-top: 9px; }
+  .title__hook { margin-top: 9px; }
+  #screen-start .title__stats { margin-top: 10px; }
+  .title__dock { margin-top: 12px; }
 }

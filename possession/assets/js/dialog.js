@@ -134,6 +134,11 @@ export class Dialog {
     if (this.skipEl) this.skipEl.hidden = this.beats.length <= 1 && this.chars < 24;
 
     this._last = performance.now();
+    // 동작 줄이기 설정이면 타이핑 연출 없이 문단을 바로 보여 준다.
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      this.paint(this.chars);
+      return;
+    }
     this._timer = setInterval(() => this.tick(), 16);
     // 첫 글자는 즉시 — 빈 대화창이 깜빡이지 않게.
     this.paint(1);

@@ -370,7 +370,7 @@ main { padding: 22px 0 40px; }
 .btn--primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn--ghost { background: transparent; border-color: transparent; color: var(--muted); padding: 0 6px; }
 .btn--ghost:hover { color: var(--ink); border-color: transparent; }
-.btn--sm { min-height: 40px; padding: 0 14px; font-size: 13.5px; }
+.btn--sm { min-height: 44px; min-width: 44px; padding: 0 14px; font-size: 13.5px; }
 .btn:disabled { opacity: .4; cursor: default; transform: none; }
 
 .tiny {
@@ -808,6 +808,8 @@ details.faq summary {
   font-weight: 600;
   list-style: none;
 }
+/* 타이틀 아래 FAQ: 모바일에서 44px 터치 타깃 확보 */
+body.is-title details.faq summary { display: flex; align-items: center; min-height: 44px; }
 details.faq summary::-webkit-details-marker { display: none; }
 details.faq summary::before { content: "＋ "; color: var(--muted); }
 details.faq[open] summary::before { content: "－ "; }
@@ -867,7 +869,7 @@ details.faq p { margin: 8px 0 0; font-size: 14.5px; color: var(--ink-2); }
   gap: 8px 16px;
   margin-bottom: 10px;
 }
-.site-foot__links a { border-bottom: 1px solid transparent; }
+.site-foot__links a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 2px; border-bottom: 1px solid transparent; }
 .site-foot__links a:hover { border-bottom-color: currentColor; }
 .site-foot p { margin: 0; line-height: 1.7; }
 
@@ -1287,9 +1289,21 @@ body.is-modal { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
     transition-duration: .001ms !important;
+    transition-delay: 0s !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* 본문 인라인 링크는 줄 배치를 해치지 않게 보이지 않는 48px 히트 영역을 덧댄다 */
+.below .prose a:not(.btn),
+body.sub .prose a:not(.btn) { position: relative; }
+.below .prose a:not(.btn)::after,
+body.sub .prose a:not(.btn)::after {
+  content: ""; position: absolute; left: -14px; right: -14px; top: 50%;
+  height: 46px; transform: translateY(-50%);
 }
 
 /* ===================== v3: 도감 수집률 · 모드 · 야사 평 · NPC ===================== */
