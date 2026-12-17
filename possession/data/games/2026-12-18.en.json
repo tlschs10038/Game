@@ -1,0 +1,1089 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-18",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-18T04:46:55+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1250, Goryeo: The Youngest Carver of the Great Scripture",
+    "meta_description": "A wooden scripture block lies on the storehouse floor with my name cut into its edge. I never carved it. One winter night on Ganghwa Island, 1250.",
+    "keywords": [
+      "1250 Goryeo",
+      "woodblock scripture",
+      "Ganghwa Island",
+      "block carver",
+      "time slip story"
+    ],
+    "og_title": "1250, Goryeo: The Youngest Carver of the Great Scripture",
+    "og_description": "刻手 漢伊 — my name, in someone else's knife strokes. The block will not hum. The clerk is smiling. The inspection is in three days.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-18"
+  },
+  "sns_promo_post": {
+    "text": "Ganghwa Island, 1250. A scripture block lies on the storehouse floor with my name cut into it. I never carved it. Fifteen scenes. #AnUnlivedToday #GoryeoCarver",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#GoryeoCarver",
+      "#Woodblock"
+    ]
+  },
+  "game_data": {
+    "era_title": "1250, Goryeo: The Youngest Carver of the Great Scripture",
+    "era_hook": "A block I never carved was lying there with my name cut into its edge.",
+    "era_intro": "Winter, 1250, the western shore of Ganghwa Island. The sea is a breath away from freezing, and every night the smell of brine covers the village. A little inland from the shore, in a valley, stands the carving house.\n\nThis is the winter the Mongol horsemen are said to have reached the water off Ganghwa. Court and commoner alike have raised temples and cast Buddhas and it is still not enough, so they are carving the great scripture as the nation's prayer. Cut the Buddha's words into block after block of wood, and those letters will hold the country up — that is what people believe.\n\nI am Han-i, nineteen, a carver here. I boil the wood, dry it, and cut letters with a knife the size of a fingernail. One block a day. Six hundred and forty-four characters to a block. Breathe at the wrong moment and the stroke wavers; let the stroke waver and you carve the block again. My mother has been lying down since the flight to Ganghwa; my sister Yeon-i boils the wood and keeps us fed.\n\nThe carver's name goes on the end of the block. 刻手 漢伊 — carver Han-i. Whoever cut it gets written down; that is the rule of the office. So in this house my name lives only at my fingertips.\n\nThey do not use whatever wood comes along. Blocks are boiled in salt water to kill the worm and the damp, then stood in the shade for three years. Wood like that pushes your fingernail back, and when you tap it, it hums low.\n\nAnd last night a block was lying on the storehouse floor with my name cut into its edge. It did not hum.",
+    "era_visual_style": "1250 Goryeo dynasty woodblock scripture workshop on Ganghwa island, wooden printing blocks, carvers with small knives, salt-boiling vats, winter sea fog, mountain valley, cinematic period realism",
+    "visual_era": "goryeo",
+    "trending_keywords_used": [
+      "1250년 고려",
+      "대장경 각성소",
+      "각수"
+    ],
+    "starting_stats": {
+      "health": 50,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "My name stays on the block, and there is no place left for me here.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Dec 3, around midnight · The block storehouse",
+        "situation": "A scripture block lay on the storehouse floor. Soaked through, carved face down. I turned it over. There was writing on the end of the block. 刻手 漢伊.\n\nMy name.\n\nExcept the knife strokes were not mine. My strokes lean a little to the right. After my left forefinger broke, my wrist turned and the knife always pulls that way. The letters on this block stood straight. Even, not a tremor in them.\n\nSo did the name. 漢伊, two characters cut shallow enough to catch a fingernail, and not one stroke out of place. A carver's name goes on last, when the block is finished. It is cut by a tired hand. This name was not a tired hand's work.\n\nThen there were footsteps behind me. Clerk Kim Eon, standing in the doorway with a lamp still in his hand. Every time the flame moved, his face went bright and then dark.\n\n\"Han-i. What are you doing there?\"\n\nHe smiled. He looked down at the block with that smile on his face. \"That one's gone rusty. Cut it again tomorrow. Forget what you saw.\"\n\nBlocks do not rust. Wood does not rust.",
+        "visual_prompt": "Goryeo era woodblock printing storage room at midnight, a single wet wooden scripture block on the dirt floor, oil lamp in an old clerk's hand, tall shelves of blocks, cold blue shadows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "interior",
+          "closeup",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Carry the block to him and hold it out",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I held the block against my chest and took one step forward. \"Sir. This block has my name on it. I never carved it.\"\n\nHis eyes went to the block. His hand came up toward it and stopped. He did not take it.\n\n\"If you didn't cut it, who did?\"\n\n\"That is what I'm asking, sir.\"\n\n\"Han-i.\" His voice dropped. \"That block is in your arms. That is how it looks to me.\" He turned and shut the door.\n\nI stood there holding it. Only then did I understand. Refusing to take the block was the most frightening answer he could have given me. Now the block was mine.",
+            "flag": "held-plate"
+          },
+          {
+            "id": "1B",
+            "label": "Shove the block under a shelf and pretend you saw nothing",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -4,
+              "reputation": -1
+            },
+            "outcome_text": "I shoved the block under the shelf and dragged dirt over it with my foot. My knees shook so badly I stumbled twice.\n\n\"What were you doing in here?\"\n\n\"Sorting the loose blocks, sir.\" I prayed my voice sounded ordinary.\n\nHe walked once around the shelf. Then, turning away, he said, \"I heard breathing. It's frightening, breathing in a storehouse at night.\"\n\nThe door closed. I sat there a long while getting my breath back. Then I pulled the block out from under the shelf and put it inside my coat. The dirt I had covered it with went black under my nails.\n\nHe had not taken it. Not because he hadn't seen. Because he had chosen not to look. That difference was worse.",
+            "flag": "hid-plate"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Dec 4, before dawn · The carving house yard",
+        "situation": "I was up before dawn, the block spread open in a corner of the yard. Frost lay on the ground. Every step I took sounded far too loud. I wiped off the water and pressed a fingernail into the grain. The nail sank in.\n\nBlock wood here stands for three years. Boiled in salt water to kill the worm and the damp, then left in the shade to dry, three years of waiting. Wood like that pushes your fingernail back and hums low when you tap it. This block took my nail. The water in it was still alive.\n\nThere was a water stain across the back. A yellow line around the edge. Exactly the stain on the planks that wash up on the shore.\n\nThen my sister went past with a water jar on her head. There was a red mark on the back of her hand. A burn. She turned her eyes away from mine and walked faster.",
+        "visual_prompt": "Goryeo workshop yard before dawn, a young carver kneeling to inspect a water-stained wooden printing block, a woman carrying a water jar hurrying past with a burned hand, frost on the ground, muted blue light",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "closeup",
+          "hands",
+          "dawn",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Stop your sister and tell her the grain is wrong",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I took the jar off her head and set it down and caught her hand. The burn was swelling.\n\n\"When did you do this?\"\n\n\"...Last night.\" She didn't pull her hand away. \"Someone came out in front of the storehouse. Had iron tongs in his hand. We met and that was that.\"\n\n\"Who.\"\n\n\"If I say it, you get hurt.\" She looked at me. Her eyes were red. \"Han-i. The planks that came this time — the water goes red when you boil them. The brine keeps clouding up black. I told Clerk Kim and he said I was seeing things.\"\n\nThen she took the jar back and went. Her back looked thin. I stood there with the block inside my coat a long time. My sister had known before I did.",
+            "flag": "heard-sister"
+          },
+          {
+            "id": "2B",
+            "label": "Open the storehouse ledger and find your own name",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I opened the issue ledger lying on the shelf. Clerk Kim Eon's brushwork ran down the page in straight lines.\n\n'Carver 漢伊. 天 chest, block 23. 地 chest, block 12. 玄 chest, block 8. 天 chest, block 23. 地 chest, block 13.'\n\nFive blocks. I have cut two blocks this winter.\n\nA ledger does not count hands. It records whose brush was holding it. So if my name appears five times here, then in this house my hand is the hand that cut five blocks.\n\nI closed it. My fingers shook enough that the paper creaked. Five blocks would take ten days. Where the three I never cut had gone, the ledger did not say.",
+            "flag": "read-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Dec 4, before dawn · The carvers' room",
+        "situation": "Back in the room I held the back of the block up to the lamp. The room was like ice and the lamp oil was half gone. I had lived three years in this room. Soot and dirt lay over the water stain. Storehouse floor ash. Someone had buried this block in the ash.\n\nIn this house the issue mark is inked on the back of a block. Water wipes it away, so the habit is to cover it with ash. I wet the end of my sleeve and began to rub. Black water came out under my nails.\n\nIf the mark comes up, I will know where this block came from. The planks come from five places. Only one of them gives wood with water still alive in it like this.",
+        "visual_prompt": "Goryeo printed block lying face down by an oil lamp, soot and ash over inked writing on the back, a young carver's fingers rubbing the surface, small room, warm candle glow, closeup detail",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "ink",
+          "lantern",
+          "closeup",
+          "hands",
+          "interior"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the ash off the back until the issue mark shows.",
+          "hint": "Rub the covered part with your finger. (Keyboard: arrow keys + Enter)",
+          "data": {
+            "text": "Plank issue No. 三十七 · Overseer 金彦 · Carver 漢伊 · Delivery 三日",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The ash slid away and the ink came alive. Issue thirty-seven. Overseer Kim Eon. Carver Han-i. And at the end, a note to send it to the southern branch within three days. Thirty-seven is a number I know. It is the number on the pile of planks that washed up on the shore last autumn and was left to rot because nobody could use it.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "read-mark"
+          },
+          "lose": {
+            "text": "The ash went under my nails. The ink came away with the wet patch and was gone. All that was left was a blurred stain and two characters: 金彦.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I turned the block face down and pushed it under the floor mat. A mark I have not read proves nothing. At least until dawn."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Leave the mark and take the block to the monk Hye-an",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "The proofing room was still dark. Monk Hye-an was checking characters by a single lamp, his nose almost on the paper.\n\n\"Master. Would you look at this block?\"\n\nHe took it and ran his hand over it. His fingertips found the characters one by one. Then they stopped at the end of the block.\n\n\"刻手 漢伊. Your name. A waste.\" He shook his head. \"This block won't last.\"\n\n\"Why not?\"\n\n\"Because it doesn't hum.\" He tapped it. A dull sound. \"Good block wood makes a sound. This one is wood that drank water.\" He looked at me. \"Han-i. Where did this come from?\"\n\nInstead of answering, I turned the block over. Hye-an read the ink and then said nothing for a long time.",
+            "flag": "monk-saw"
+          },
+          {
+            "id": "3B",
+            "label": "Scratch the mark off and file the block back on the shelf",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -4,
+              "reputation": -1
+            },
+            "outcome_text": "I scraped the ink off with my nail. Wet ink scrapes easily. The two characters 金彦 smeared and stuck black under my nail.\n\nScrape the mark off and the block becomes mine. No — it becomes the only thing it can be. Mine.\n\nI set it in the 天 chest and brushed the dirt off my hands. Someone coughed behind me. Kim Eon was in the doorway. I don't know how long he had been there.\n\n\"You scraped the mark off.\"\n\n\"...It came off. It was wet.\"\n\n\"I see.\" He nodded. \"Now nobody can tell what that block is. Only you can.\"\n\nHe said that and went. I stood with my hand on the shelf a long time. I could not tell whether I had erased a mark or my own neck.",
+            "flag": "erased-mark"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Dec 4, midday · The clerk's room",
+        "situation": "At midday Kim Eon sent for me. The clerk's room was the only room in the house with paper on the walls. The walls were crowded with sheets listing plank prices and boat fares, and the brazier was well stocked. Wine and dried food were laid out. Nobody gives a carver wine. I could guess what was coming.\n\n\"Sit.\" He pushed a cup toward me. \"You know there are five blocks up under your name.\"\n\n\"I didn't cut three of them.\"\n\n\"No.\" He admitted it far too easily. \"The inspection is the day after tomorrow. If a single block splits, the carver pays for it. Nine nyang. More than three years of your wages.\"\n\nHe pushed a pouch across the table. Silver flashed in the lamplight.\n\n\"Keep quiet. Then this inspection passes. I'll cover your mother's medicine, and next year the head carver's seat. There's never been a head carver your age.\"\n\nOutside, someone was hammering a chest shut. Kim Eon listened to it and smiled.",
+        "visual_prompt": "Goryeo era clerk's room in daylight, a small table with wine and dried food, a heavy silver pouch pushed across the wood, an old clerk smiling, a young carver's hands on his knees, tense interior",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "deal",
+          "seal",
+          "desk",
+          "interior",
+          "closeup"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Take the pouch and bow your head",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 6,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I took the pouch. It was heavy in my palm. Is this how heavy nine nyang is?\n\n\"Good lad.\" He clapped my shoulder twice. \"Stand behind me on inspection day. Say nothing.\"\n\nI came out into the yard and it looked unfamiliar. The sun was bright and it didn't make my eyes sting. The pouch inside my coat kept getting heavier. I couldn't tell whether the weight was the money or my neck, but either way, today I was alive.\n\nThat evening my sister held my hand close and sniffed it. \"What's that smell?\" I didn't answer. Money doesn't smell of anything. It never did.",
+            "flag": "took-money"
+          },
+          {
+            "id": "4B",
+            "label": "Push the pouch back and recite the five block numbers",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I pushed the pouch away. The smile came off his face. When a smiling man stops smiling, he looks that old.\n\n\"Sir. I have the five block numbers by heart. 天 chest twenty-three, 地 chest twelve, 玄 chest eight, 天 chest twenty-four, 地 chest thirteen.\"\n\n\"And?\"\n\n\"On inspection day I will read those numbers out loud.\"\n\nHe set his cup down. A little wine spilled. He did not wipe it.\n\n\"Your sister boils the planks.\" Very low. \"Neat hands on her. Food tastes better when she cooks it.\"\n\nI left without answering. Only after the door closed did I find my hands were shaking. He was good at threats. A man who is bad at threats does not say it like that.",
+            "flag": "refused-money"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Dec 4, evening · The block storehouse",
+        "situation": "In the evening I was put on storehouse duty. Every chest I opened smelled of wood. Dry wood, wet wood. Today the two were mixed inside one chest. Shelving the newly cut blocks into their chests. The chests follow the Thousand Character Classic: 天, 地, 玄. A hundred blocks standing in each.\n\nBefore a block goes in, I look at its end. The carver's name is there. Senior carver Seok-dol has thick fingertips and his strokes come out blunt; mine lean right. I know who cut a block without reading the name.\n\nBut today there were blocks in the storehouse I did not know. My name, and a knife that stood straight. Given years, the name stays and the hand is forgotten. These blocks still had the warmth of a hand on them.",
+        "visual_prompt": "Goryeo era block storage hall at dusk, tall wooden shelves with labeled chests, a young carver shelving scripture blocks one by one, warm hanging lantern, dust in the air, period detail",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "lantern",
+          "quiet",
+          "hands",
+          "shadow"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Read the carver's name on each block and shelve it. Blocks that aren't your hand go to hold.",
+          "hint": "Pick a block and press a chest. Anything that isn't your knife goes to 'hold'. (Keyboard: Enter to pick, arrows to move)",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "cheon",
+                "label": "天 chest · heaven",
+                "icon": "天"
+              },
+              {
+                "id": "ji",
+                "label": "地 chest · earth",
+                "icon": "地"
+              },
+              {
+                "id": "hyeon",
+                "label": "玄 chest · dark",
+                "icon": "玄"
+              },
+              {
+                "id": "hold",
+                "label": "hold · not my hand",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "p1",
+                "label": "天 chest, block 22",
+                "note": "carver 石乭 · thick strokes",
+                "bin": "cheon"
+              },
+              {
+                "id": "p2",
+                "label": "地 chest, block 12",
+                "note": "carver 漢伊 · my own knife",
+                "bin": "ji"
+              },
+              {
+                "id": "p3",
+                "label": "玄 chest, block 8",
+                "note": "carver 漢伊 · the knife stands straight",
+                "bin": "hold"
+              },
+              {
+                "id": "p4",
+                "label": "天 chest, block 23",
+                "note": "carver 漢伊 · the knife stands straight",
+                "bin": "hold"
+              },
+              {
+                "id": "p5",
+                "label": "地 chest, block 13",
+                "note": "carver 石乭 · thick strokes",
+                "bin": "ji"
+              }
+            ]
+          },
+          "win": {
+            "text": "I stood the last block up and shut the chest. Two blocks with my name on them and not my hand. I stood those two in the hold rack and set a blank block in front of them to hide them. All I could hear was my own heart knocking against the chest.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "fenced-plates"
+          },
+          "lose": {
+            "text": "I put a block in the wrong chest and had to pull it back out. My hands were shaking and the blocks kept sliding. Seok-dol came in while I was at it and looked at me. \"Han-i. What's wrong with your face?\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I stopped halfway through the shelving and stood up. The hold rack was empty. Today I had decided not to hold anything back."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Hide the two held blocks in the monk's room",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "That night I wrapped two blocks and took them to the proofing room. Hye-an was sitting up, not asleep.\n\n\"Master. Keep these for me.\"\n\nHe ran his hand over them. He took a long time over it.\n\n\"My name is on them and they are not my hand. If these come up on inspection day, I pay the fine or I lose my hand.\"\n\nHye-an set the blocks down. Then, very slowly, he said, \"Han-i. My eyes can't read characters anymore. I read with my hand.\" He tapped a block again. The dull sound. \"If I keep these in my room, your neck is at stake. Keep them yourself. But on inspection day, I will remember this sound.\"\n\nHe pushed them back to me. I put them in my coat and bowed. He already had his nose back down on the paper.",
+            "flag": "monk-keeps"
+          },
+          {
+            "id": "5B",
+            "label": "Push the held blocks back to the bottom of a chest",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "I pushed the blocks from the hold rack down to the bottom of a chest, shut it, and put my hand on the lock.\n\nSeok-dol was waiting outside.\n\n\"All done?\"\n\n\"Yes.\"\n\n\"Nothing strange in there today?\" He looked at me. His eyes were not smiling. \"I found one. A block with my name on it, and it wasn't my hand.\"\n\nI said nothing. Seok-dol shrugged and went. Inside the chest, the block I had pushed down made a sound. Wood sounds when it dries. Only that was not a drying sound.",
+            "flag": "buried-plates"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Dec 4, night · The boiling shed",
+        "situation": "There was a light in the boiling shed, so I went. Steam from the vat stuck to my face. The salt stung my throat. The brine vat was boiling and my sister was stirring the wood. Her hand was steamed red. The burn looked wider than before.\n\n\"Sister. Your hand.\"\n\n\"It's fine.\" She pulled her sleeve down. \"They say they're loading wood tonight.\"\n\nThere was a cart behind the shed. Two men were unloading seasoned planks and stacking them — thirty or so. New plank is heavy; their shoulders bent under it. And in its place they set down wood that was soaked through. Fresh-cut wood.\n\n\"Where does that come from?\" I asked.\n\nOne of them turned his head. \"Not your business.\"\n\nMy sister pulled at my sleeve. I could not shake her hand off. The cart went out into the dark. The wheels faded.\n\nVery quietly she said, \"Don't tell anyone what you saw tonight. I saw my Han-i with two hands, that's all.\"",
+        "visual_prompt": "Goryeo era salt water boiling shed at night, steaming vats and stacked wood planks, two workers loading a cart with seasoned blocks, a young woman with a burned hand, firelight and fog, tense scene",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "cart",
+          "lantern",
+          "hands",
+          "wind"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Send your sister to the temple kitchen",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "Before dawn I sent her to the temple. Seonwon Temple is on the inner side of the island and the kitchen is always short of hands.\n\n\"I'm staying here.\"\n\n\"If you stay here, they'll use you.\" I took her hand. The burned hand was hot. \"To get at me.\"\n\nShe looked at me a long while. Then she packed. Her whole bundle was one handkerchief.\n\n\"Han-i.\" Before she left she said, \"Win or lose, eat your meals.\"\n\nShe went up the hill path. Seen from behind, her back was small. Today was the first time I knew it was small.",
+            "flag": "sent-sister"
+          },
+          {
+            "id": "6B",
+            "label": "Take your sister and go back out to face the men",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I took my sister's arm and walked out to the cart. The two men stopped.\n\n\"You can't use this wood. There's water living in it.\"\n\n\"So?\"\n\n\"Load it for inspection and the blocks split. If they split, the carvers pay. Not thirty pieces of wood. Thirty men.\"\n\nOne of them laughed. Then he pulled a plank off the cart and put it in my hand.\n\n\"Then you tap it.\"\n\nI tapped it with my finger. Dead. I tapped another. Clear. The man's laugh went away.\n\n\"...The clerk told us to mix that wood in and haul it,\" he said, very quietly. \"Where the bad wood goes, I don't know either.\"\n\nThe cart went. Its wet wheel tracks ran long across the ground, and the dirt was black only where it had passed. My sister stood holding my arm. Her hand was shaking. But our steps into the house landed better than yesterday's.",
+            "flag": "stood-firm"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Dec 5, before dawn · The proofing room",
+        "situation": "I went to the proofing room before dawn. The room smelled of blocks and lamp oil. The monk's hands were covered in small knife scars. They were a carver's hands from long ago. Hye-an had blocks standing in a row and was tapping them one at a time. Three lamps, and the room was dark anyway.\n\n\"Sit. Give me your hand.\"\n\nHe laid a block on my palm.\n\n\"Tap it.\"\n\nI tapped. A clear note. I tapped the next. A dead sound.\n\n\"So you learned the difference with your hand, not your eyes.\" He smiled. \"Thirty years ago I did the same. Held the block backwards and was rubbing the handle.\"\n\nThe smile did not last.\n\n\"Han-i. I saw blocks like this three years ago too.\" He said. \"The same sound. Blocks that split. One split at the inspection, and the carver who cut it paid for it. Lost his hand. He never came back into this house.\"",
+        "visual_prompt": "Goryeo monk's small study before dawn, three oil lamps, rows of wooden printing blocks, an old monk tapping a block with his finger, a young carver listening with eyes closed, warm dim light",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "lantern",
+          "interior",
+          "quiet",
+          "hands",
+          "warm"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Show him both blocks and ask him to stand at the inspection",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I took out two blocks and set them on the table. Hye-an tapped each one. Both dead.\n\n\"There are names on these. 刻手 漢伊.\"\n\n\"I did not cut them.\"\n\nHye-an said nothing for a long time. Then he said, \"Clerk Kim came to see me yesterday. Told me I was old and should give up the inspection. Said an old man with dim eyes should not be looking at blocks.\"\n\n\"Master.\"\n\n\"So if I stand at that inspection tomorrow, they will know I came to look at a man, not at wood.\" He pushed the blocks back to me. \"I'll stand anyway. If I heard this sound, somebody has to change what they say.\"",
+            "flag": "monk-will-come"
+          },
+          {
+            "id": "7B",
+            "label": "Say nothing about the blocks and carry it alone",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": 0
+            },
+            "outcome_text": "I did not bring up the blocks. The monk is already standing his inspection with dim eyes. Put the storehouse on top of that and he is the one who gets hurt first.\n\n\"Master. Just teach me how to tap a block.\"\n\n\"All right.\" He nodded. \"Good. A hand, once taught, stays taught. Only a hand taught by itself never knows what it learned.\"\n\nI left and the words followed me out. In the yard I tapped a block. Dead. Tapped again. Clear. Now I know. Whether knowing was enough, that I did not know.",
+            "flag": "alone"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Dec 5, night · The block storehouse",
+        "situation": "I went to the storehouse at night. The iron bit my fingers the moment I touched it. On a winter night, iron bites. Kim Eon had been called down to the garrison by the magistrate. An iron padlock hung on the storehouse door.\n\nThe issue ledger is inside. The ledger he keeps in his room is the outer one; the true one is in the iron chest inside. Where planks come from and where they go is not written in the outer book.\n\nThere are twelve keys on the clerk's desk. The padlock has 板 cut into it. Each key has a different character cut at its end. Find the match, fit it, turn it. The night is not long.",
+        "visual_prompt": "Goryeo era storehouse door at night with a heavy iron padlock, a ring of twelve iron keys in a young man's hand, oil lamp on the ground, wooden shelves inside, cold dark tones",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "hands",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the storehouse padlock and get the issue ledger.",
+          "hint": "Choose a key, fit it in the hole, and turn the handle. (Keyboard: Enter to fit, left/right to turn)",
+          "data": {
+            "cue": "Twelve keys, and 板 cut into the lock. Find the key with the same character on its end.",
+            "keyLabel": "key"
+          },
+          "win": {
+            "text": "The iron gave. Inside the chest were the issue ledger and a bundle of papers tied with cord. The ledger was dense with plank issues. On the last page: 'Seasoned planks, main island, one hundred twenty, to the southern branch. In their place, one hundred twenty shore planks received.' I put the ledger in my coat. My hands shook enough to crease its corner.",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "gr-ledger",
+            "flag": "opened-safe"
+          },
+          "lose": {
+            "text": "One key snapped off. The iron jammed and would not turn. I tried the rest, but the lock would not move. Something made a sound inside. A rat, or a man — I could not tell.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hand off the lock and left the door shut. A locked door does not judge me. It also does not open for me."
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Take the ledger and the bundle of papers both",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I put the ledger and the bundle both inside my coat. The bundle was the names of men who had taken silver for plank wood. Carvers' names were in it too. Seok-dol, and mine.\n\nI shut the door and hung the lock. I set the ring of keys back on the desk where it belonged and wiped the place with my palm.\n\nCrossing the yard, someone knocked on the door behind me. I did not turn around. My steps sped up on their own.\n\nThe paper inside my coat was heavy. This paper could save me, or it could end my hand on this mountain. Either way, tonight I am the one holding it.",
+            "flag": "took-evidence"
+          },
+          {
+            "id": "8B",
+            "label": "Tear out only the last page and leave the ledger in place",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I tore out only the last page, carefully. The paper was old and would not part, so I twisted it twice.\n\nI put the ledger back in the iron chest and left the bundle alone. Take the bundle and they notice the loss first thing. With one page gone, they may walk right past it.\n\nI put the torn page against my chest and shut the door. Hanging the lock, my hand slipped twice.\n\nOne page is worth one page. That is what I was taught. Only tonight I could not tell what one page was worth.",
+            "flag": "tore-page"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Dec 6, midnight · The carving house dock",
+        "situation": "The boat came at midnight. There were three lanterns on the dock, and beyond their light everything was black water. A government boat bound for the southern branch, lanterns on its poles, pushing in through the fog.\n\nThe magistrate's order came down: load five hundred blocks tonight. It leaves on the dawn tide.\n\nThe storehouse opened. Men carried whole chests out on their backs. I counted and read the numbers as they went. 天 chest twenty-three, 地 chest twelve. The blocks with my name went aboard one at a time.\n\nKim Eon stood behind me.\n\n\"Han-i. You go too.\"\n\n\"I have to stay here, sir.\"\n\n\"The southern branch is short of carvers.\" His hand came down on my shoulder. Heavy. \"Your blocks are on that boat. You should be there to see them.\"\n\nGet on the boat and the witness sails out to sea. Three days to the southern branch, and I live there under a new name. Do as he says and I live, the blocks split, and nobody's name is left anywhere.",
+        "visual_prompt": "Goryeo era harbor at midnight, a government boat with torches at its poles emerging from sea fog, wooden chests of printing blocks loaded on deck, a young carver counting under lantern light, dark water",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "harbor",
+          "night",
+          "torch",
+          "water",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Board the boat with your own blocks in your arms",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I went aboard. I chose two blocks and put them inside my coat. My name on them, and not my hand. They were heavy. Not because the wood was wet. Because this was my neck.\n\nSeok-dol was coiling the anchor line. He looked up and started.\n\n\"You're coming too?\"\n\n\"The clerk told me to.\"\n\nHe looked at me a while, then said very quietly, \"...I came too. Last year.\"\n\nThe boat pushed off. The dock lanterns fell away behind us. I stood at the rail with the blocks in my arms and looked back at the carving house. Not one light was burning.",
+            "flag": "boarded"
+          },
+          {
+            "id": "9B",
+            "label": "Refuse the boat and stay on the dock",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"I can't, sir.\"\n\nHis hand came off my shoulder. \"Why.\"\n\n\"My sister is still at the carving house.\"\n\n\"Your sister went to the temple.\" He said it, and I had never told him. She left before dawn yesterday. He knows.\n\nHe said nothing more and went aboard. The anchor came up and the poles pushed the water. I stood on the dock and watched the boat. Chests were piled on the deck. My name was inside them.\n\nWhen the boat was half swallowed by the fog, I rolled up my trousers and walked to the end of the dock. I could swim that far. I had to get those blocks off the water.",
+            "flag": "stayed-dock"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Dec 6, before dawn · The boat south",
+        "situation": "I found Seok-dol on deck. The sea was flat. A flat sea was worse. On a day like this you can see everything under the water. He had the tiller; I was leaning on the rail with my clothes soaked through and my back cold. The fog was lifting. Ganghwa was falling away behind us.\n\n\"Han-i. Last year I lent my name to five blocks.\" He spoke with his hands on the tiller. \"Clerk Kim gave me three nyang of silver. Cut my name into blocks I never touched. I needed money. Money for my mother's funeral.\"\n\n\"Seok-dol.\"\n\n\"If it splits at the inspection, the carver who lent his name pays. That's the rule.\" He looked at me. \"Let's go south. The branch doesn't ask names. We both go in under new names and nobody finds us.\"\n\nThe boat was going south. Ganghwa was half sunk in the fog. If we turn back it has to be now.",
+        "visual_prompt": "Goryeo era boat deck at dawn, fog lifting over a grey sea, a steersman at the tiller and a soaked young carver leaning on the rail, distant island silhouette, pale gold light, quiet wide shot",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "light",
+          "water",
+          "quiet",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Talk Seok-dol into turning the boat around",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "\"Let's go back. Together.\"\n\n\"Are you insane? Go back and I lose my hand.\"\n\n\"If you don't speak, I will. Five blocks, five with your name on them. I'll read them all out.\"\n\nSeok-dol's hands shook on the tiller. He stared forward a long time. Then he turned it.\n\n\"...You little bastard.\" He laughed. It sounded like crying. \"I knew you'd do that. If I'd done it last year, Du-su wouldn't have been hurt.\"\n\nThe boat groaned and came around. The boatman shouted. Seok-dol shouted back. \"The tide's turned! We're going back to Ganghwa!\"\n\nI stood holding the rail. Through the fog the mountains of Ganghwa had begun to show.",
+            "flag": "turned-boat"
+          },
+          {
+            "id": "10B",
+            "label": "Go south with Seok-dol",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -4
+            },
+            "outcome_text": "I let go of the rail.\n\n\"...Let's go. South.\"\n\nSeok-dol nodded. After that we said nothing. The fog lifted and the sea opened up blue. The carving house, its fires, Ganghwa — all left behind.\n\nThree days later we reached the southern branch. Nobody asked my name. Carvers were always short, and a hand was a hand.\n\nI cut blocks under a new name. The hand was the same. The strokes still leaned right. Only the name on the end of the block was different. I lived three more years under it. The news that my mother had died came the following spring.",
+            "flag": "went-south"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "fenced-plates",
+            "label": "The two blocks I stood in the hold rack",
+            "line": "Two blocks with my name cut into them are standing in the hold rack of the storehouse. If I sail away on this boat, nobody will ever find them. Kim Eon will bury the whole thing with them. The water is cold. It is a swim's distance.",
+            "choice": {
+              "id": "10C",
+              "label": "Go over the rail and swim back to Ganghwa",
+              "tags": [
+                "과감"
+              ],
+              "stat_change": {
+                "health": -7,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 5
+              },
+              "outcome_text": "I went over the rail. The water cut off my breath. A winter sea.\n\nI thought Ganghwa wasn't far. It was far. My arms went numb, my legs got heavy, and the dock lights kept getting smaller. I put a block between my teeth. That way I don't drop it.\n\nMy hand finally hit shore. I grabbed sand and lay there heaving. Black water ran out from between my fingers.\n\nAt dawn I opened the storehouse door. The two blocks were still standing in the hold rack. I sat down with them in my arms and laughed for a long time. Then I cried. I suppose not all the water had drained out."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Dec 6, night · The carving house",
+        "situation": "The night we got back to Ganghwa the carving house was quiet. Half-empty chests hummed low in the wind. Half the storehouse was empty now that the boat had gone. In the morning the magistrate comes to inspect.\n\nKim Eon knew the boat had come back and said nothing about it. Instead, that evening he looked at me and said, \"I'll run tomorrow's inspection. You stand beside me. You stamp the seal. They're your blocks, so it's right that you stamp them.\"\n\nHe smiled. The hand that gave me the seal was warm. This man means to make me his own creature down to the last moment.\n\nThere was a light in Hye-an's room. The sound of a block being tapped carried low through the night.",
+        "visual_prompt": "Goryeo era workshop at night, nearly empty block storehouse with a few chests, an old clerk handing a red seal to a young carver, lantern light on a wooden floor, ominous quiet",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "seal",
+          "interior",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Spend the night tapping blocks with Hye-an and making a list",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I spent the night in the monk's room. Set a block down, tap it, listen, write. Set another down, tap it.\n\nHye-an's eyes were dim but his hands were quick. Run a finger over a block and the character count came out. Thirty lines, twenty-three lines, fourteen characters.\n\n\"Han-i. This block is short of characters.\" He said. \"Straight and even, but short. Nobody stopped halfway. It was cut this way from the start.\"\n\nBy the time the list reached twenty-one blocks, dawn had come. Name, sound, character count, dense on the paper. What it proved I did not know. Only that this morning, without this paper, my words would make no sound at all.",
+            "flag": "made-list"
+          },
+          {
+            "id": "11B",
+            "label": "Pull every block with your name on it and bury them at the shore",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 1,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "I took every block with my name on it out of the storehouse. Five. Heavy. I crossed the yard to the shore twice.\n\nI dug with my hands instead of a spade. Frozen dirt went under my nails. I put the blocks in, covered them, set one stone on top.\n\nNo blocks, no name. Nothing can split at the inspection. Kim Eon can hound me all he likes — without proof he cannot take my neck. That is what I thought.\n\nWalking back, my feet got wet. Water came up over my ankles. The tide was coming in. The place I had buried them was going under.",
+            "flag": "buried"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Dec 7, morning · The inspection yard",
+        "situation": "The magistrate came in the morning. Frost from before dawn still lay in the yard. Steam rose every time a chest was opened. Five chests stood in a row in the yard. A hundred blocks in each. Hye-an stood before them, and Kim Eon beside him.\n\nInspection means opening a chest, lifting the blocks one by one, checking the characters, and stamping the ones that pass. The seal reads 校勘 — proofed.\n\nHye-an picked up a block. Ran his hand over it. Then he lifted the seal and set it down. His hand was shaking.\n\nKim Eon picked up the seal and put it in my hand. \"You stamp it.\"\n\nMy name was cut into the block. 刻手 漢伊. And the block did not hum. I did not need to tap it to know. Hold it in your hand and you know. This is dead wood.",
+        "visual_prompt": "Goryeo era inspection yard in morning light, five open chests of wooden printing blocks, an old monk and a clerk before them, a young carver holding a red seal over a block, officials watching, tense crowd",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "seal",
+          "people",
+          "morning",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp the proof seal onto the block's mark, exactly and with the right pressure.",
+          "hint": "Drag the seal to the mark, then press and hold with the right force.",
+          "data": {
+            "x": 0.62,
+            "y": 0.48,
+            "pressLabel": "Press and hold",
+            "targetLabel": "校勘 mark",
+            "stampLabel": "proof seal"
+          },
+          "win": {
+            "text": "The seal landed square. Red characters bled across the end of the block. And in that instant the block made a sound. A dry crack. The yard went silent. Hye-an lifted his head.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "stamped"
+          },
+          "lose": {
+            "text": "My hand shook and the seal went crooked. Red characters landed off the block and onto the ground. Kim Eon took the seal back like he was snatching it. \"Han-i's hands are shaking. I'll do it.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I set the seal down. Kim Eon clicked his tongue. The seal never touched anything at all."
+          }
+        },
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Carry the stamped block straight to the magistrate",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I lifted the block in both hands and set it before the magistrate. It was not light. Dead wood should be light, and this was heavy. The water had not all gone out of it.\n\n\"Sir. Tap this block, please.\"\n\nThe magistrate narrowed his eyes. Kim Eon stepped forward. \"Sir, the carver is making excuses for his own block.\"\n\n\"I'll hear the excuses later.\" The magistrate picked it up. Tapped it. The dull sound spread across the yard. Beside him, a chest keeper tapped another block without thinking. Clear.\n\nThe yard went quiet. The magistrate set the block down. \"Who cut this?\"\n\n\"My name is on it,\" I said. \"But I did not cut it.\"",
+            "flag": "showed-plate"
+          },
+          {
+            "id": "12B",
+            "label": "Don't stamp it — put the block quietly back in the chest",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "I put the seal in my sleeve and stood the block back in the chest. I shut the chest and ran my hand along it once. Nothing had happened.\n\nKim Eon looked at me. For a moment his eyes smiled. He did not praise me. Praise makes a man remember.\n\nThe inspection ran until afternoon. Kim Eon stamped them himself. He did not look closely at a single block.\n\nThat evening there was a pouch in my pocket. I don't know who put it there. Three nyang of silver. I sat a long time with it in my hand. The blocks in the chest kept coming back to me. Behind the shut door it sounded like wood drying.",
+            "flag": "hid-stamp"
+          },
+          {
+            "id": "12C",
+            "label": "Take out the counting board and match each chest against the ledger",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "I took the counting board out of my coat. I had borrowed it from Seok-dol. Counting blocks was what these hands were for.\n\n\"Sir. There should be a hundred blocks in each chest. Let me count them.\"\n\nKim Eon's face set. \"What counting is there at an inspection?\"\n\n\"If the count is wrong, the inspection is wrong.\"\n\nI counted the chests one at a time. First chest, ninety-eight. Second, ninety-nine. Third, ninety-six. All five, and forty-one blocks were missing.\n\nThe magistrate called for the clerk with the record. \"Write it. The count is short.\"\n\nKim Eon shouted. \"They went on the boat! To the south!\"\n\n\"Who ordered it?\" the magistrate asked. Kim Eon could not answer. I set the counting board down and stood before the chests. My fingers were still shaking.",
+            "flag": "counted",
+            "requires": {
+              "items_all": [
+                "gr-abacus"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "Dec 7, midday · The inspection yard",
+        "situation": "It was past noon. The shard the man had dropped lay on the frost. The split face was dark red. The colour of water not yet dry. They opened the fifth chest. A man lifted a block and stopped. The block was in two pieces. The half in his hand slid down and hit the yard. It did not make much noise. Dead wood noise.\n\nThe yard went quiet. The magistrate stood up.\n\nKim Eon shouted first. \"It's carver Han-i's block! His name is on the end of it!\"\n\nThe magistrate looked at the block. Then at me.\n\n\"Carver Han-i. Is this your block?\"\n\nBefore I answered I looked at Hye-an. He was holding a block, running his hand over it. Very slowly. Then he shook his head.\n\n\"...I cannot tell.\" He said. \"My eyes can't read anymore.\"\n\nThe yard went quiet again. Kim Eon laughed, quietly. This man had counted the old monk's eyes into his plans when he set this up.",
+        "visual_prompt": "Goryeo inspection yard at noon, a cracked wooden printing block in two pieces on the ground, an official standing, a clerk shouting, an old monk holding a block with trembling hands, soldiers stepping closer",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "crowd",
+          "people",
+          "closeup",
+          "hands",
+          "ruin"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Hold up the split grain and match its sound against a good block",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I knelt before the magistrate and lifted the block. The split face caught the light. The grain was dark red and still wet.\n\n\"Sir. I cut this block. I cut my name into it. But I never touched this wood.\"\n\n\"What are you saying?\"\n\n\"There is water living in this wood. It was never stood for three years.\" I pulled a sound block from the next chest and tapped them together. Clear and dead, side by side in the yard.\n\nA chest keeper tapped one without thinking. Then another. Sound spread across the yard. Kim Eon tried to pull me back, but the magistrate raised his hand.\n\n\"Enough.\" He took the two blocks and turned them over for a long time. \"This is not a matter of a carver's skill.\"",
+            "flag": "broke-open"
+          },
+          {
+            "id": "13B",
+            "label": "Bow your head and say you will pay the fine",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -6,
+              "luck": -4,
+              "reputation": -3
+            },
+            "outcome_text": "\"...I'll pay for it.\"\n\nThe words came out of my throat. The yard was silent. Someone let out a small breath.\n\nThe magistrate nodded and glanced at the clerk. \"Carver Han-i, fine of nine nyang. Removed from the carving house.\"\n\nKim Eon clapped my shoulder once. His hand was lighter than before. Now he does not have to worry about me.\n\nI picked up the two halves of the block. The split face was still damp. Touch it and the water came off. With this alone I might have said something. But the price had already been decided.\n\nBack in the room I packed. There was little to pack. A knife, a notebook.",
+            "flag": "paid-fine"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "took-money",
+            "label": "Kim Eon's pouch inside my coat",
+            "line": "The pouch Kim Eon gave me is still inside my coat. Nine nyang of silver. I took this money and agreed to keep quiet. And now he is saying my name aloud in this yard. Take the pouch out and everyone will see I took it.",
+            "choice": {
+              "id": "13C",
+              "label": "Pull the pouch out and throw it down in the yard",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 8
+              },
+              "outcome_text": "I pulled the pouch from my coat and threw it on the dirt in front of the magistrate. Silver scattered. The yard stopped breathing.\n\n\"Carver Han-i. What is this?\"\n\n\"The clerk gave it to me yesterday. To keep quiet.\" My voice shook. It shook, and I said it to the end. \"I took it then. I was afraid. I'm still afraid, and I won't take it now.\"\n\nKim Eon's face went white. He had not taken a bribe. He had given one, in front of everyone.\n\nThe magistrate looked down at the silver in the dirt for a long time. The clerk lifted his brush. \"The man who gave the pouch: clerk Kim Eon.\" Somebody in the yard muttered, \"Nine nyang? I'd have kept quiet for that.\""
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Dec 7, evening · The office hall",
+        "situation": "That evening they brought me to the hall. The rules of the office were brushed on the wall: 'He who cuts a block leaves his name. He who leaves his name pays the price.' The ink shone in the lamplight. The magistrate spread out the record. A clerk with a brush sat beside him.\n\n\"A block split today. If carver Han-i pays the fine, this matter is finished.\" The magistrate said. \"If not, you are a man who falsely accused clerk Kim Eon. False accusation is heavier than the fine.\"\n\nKim Eon stood beside me, not smiling. Today the not-smiling was worse.\n\nHye-an stood in the doorway. His eyes must have failed him, because he missed the threshold twice. He came in anyway and sat down.\n\nThe clerk wet his brush. \"Give your name.\"",
+        "visual_prompt": "Goryeo official hall in the evening, a statement paper and brush before a magistrate, an old clerk standing stiffly, a blind monk sitting down, a young carver kneeling, candlelight, heavy atmosphere",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "people",
+          "seal",
+          "desk",
+          "lantern",
+          "interior"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Give your real name and recite all five block numbers",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 8,
+              "reputation": 8
+            },
+            "outcome_text": "\"Han-i. Youngest carver of the carving house.\"\n\nI told it start to finish. The block on the storehouse floor, the wood that would not hum, my name cut into the end, issue number thirty-seven, the pile of planks left at the shore, and one hundred twenty seasoned planks gone south with wet wood brought in to take their place.\n\nThe clerk's brush moved. Every time I read out a number, Kim Eon's shoulders dropped a little.\n\n\"You had all five numbers by heart?\" the magistrate asked.\n\n\"I learned them to read out on inspection day.\"\n\n\"Why didn't you read them out today?\"\n\n\"I was afraid.\" I said. The magistrate smiled, just for a moment. It was a tired smile.\n\nHye-an raised his hand. \"Sir. I heard the sound of those blocks. I am a witness.\"",
+            "flag": "named-himself"
+          },
+          {
+            "id": "14B",
+            "label": "Say nothing and offer to pay the fine",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "\"...I won't give a name. I'll pay the fine.\"\n\nThe clerk's brush stopped. The magistrate looked at me a long time. Kim Eon was still not smiling. That expression was a relief. It was the face of a man who knew I would do this.\n\nThe record says 'one carver'. A record with no name hurts no one. It saves no one either.\n\nThe fine was nine nyang. I paid everything I had saved in three years. And I left the carving house.\n\nGoing out of the hall, Hye-an followed me. He said nothing. That silence was the only verdict I received.",
+            "flag": "kept-silent"
+          },
+          {
+            "id": "14C",
+            "label": "Take out the issue ledger and spread it over the record",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 7,
+              "reputation": 9
+            },
+            "outcome_text": "I took the ledger out and spread it over the record. The clerk reached over and read the last page.\n\n\"'Seasoned planks, main island, one hundred twenty, to the southern branch. In their place, one hundred twenty shore planks received.' ...Sir. This is a record of swapping out government property.\"\n\nThe magistrate stood. Kim Eon took a step back.\n\n\"Where did this come from?\"\n\n\"The ledger the clerk keeps in the iron chest in the storehouse. I opened it last night.\"\n\n\"You opened it without permission.\"\n\n\"Yes.\" I did not bow my head. \"If I must pay the fine, I'll pay. But if you don't look at this ledger, sir, one day you will be paying too.\"\n\nThe magistrate looked at me for a very long time. Then he said to the clerk, \"Hold Kim Eon.\"",
+            "flag": "showed-ledger",
+            "requires": {
+              "items_all": [
+                "gr-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Dec 8, morning · The carving house",
+        "situation": "Three days later new planks were stacked in the yard. Steam from the boiled wood lay low over everything. New plank smelled like something I had never smelled before. The wood left at the shore had all been cleared away, and only three-year stock was brought in. The magistrate sent men to empty the clerk's room. The clerk's seat was empty.\n\nHye-an gave up the inspection and took on listening to the blocks instead. His eyes were dim; his hands were left. He had taken on a new carver and was teaching him to tap a block. Sixteen years old. Holding the block backwards.\n\nI turned the boy's hand the right way and stood in the yard. The magistrate asked me,\n\n\"Carver Han-i. What will you do?\"",
+        "visual_prompt": "Goryeo workshop yard in winter morning, fresh stacks of seasoned wood planks, an old monk teaching a teenage apprentice to hold a carving knife, a young carver standing in the yard, pale gold sunlight",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "morning",
+          "quiet",
+          "hands",
+          "field",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Stay as a carver and keep cutting your name on every block",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 3,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "\"I'll stay. As a carver.\"\n\nThe magistrate cocked his head. \"Use a man again who has just paid a fine?\"\n\n\"The fine is paid. But I have only cut two blocks.\" I picked up a new plank. \"Change one thing for me, sir. Let me cut the date beside the carver's name. If we know who cut it and when, then if a block splits later, we'll know whose hand it was.\"\n\nThe magistrate looked at me a while and allowed it. \"Cut your name. As the one responsible.\"\n\nThat evening I stood a new block up and made the first stroke. What I cut at the end was this: 刻手 漢伊. 庚戌 十二月. My hand still shook. The strokes still leaned a little right.",
+            "flag": "stayed-carver"
+          },
+          {
+            "id": "15B",
+            "label": "Leave the carving house and live by the shore",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "\"I'll go, sir.\"\n\nThe magistrate asked nothing more. The new clerk put three nyang of silver in my hand and told me I had worked hard. I took it. I knew that if I didn't, they would be uneasy.\n\nI packed. A knife, a notebook, and one block. The last one I cut. I had stopped before finishing the name, so its end was blank.\n\nBefore I left I bowed to Hye-an. He took my hand and made me tap a block once. Clear.\n\n\"Don't forget this sound,\" he said.\n\nI got a small boat at the shore. I can't dive, but I can cast a net. The winter sea was cold. If I looked back, smoke was rising from the carving house chimney. Smoke from boiling planks.",
+            "flag": "left-workshop"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "sent-sister",
+            "label": "My sister at the temple",
+            "line": "My sister is at the kitchen of Seonwon Temple. The news that the inspection is over won't have reached her. The only person who can tell her about the planks stacked in the yard this morning is me.",
+            "choice": {
+              "id": "15C",
+              "label": "Go to the temple and bring your sister home",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 7
+              },
+              "outcome_text": "Around midday I went to Seonwon Temple. Smoke was rising from the kitchen. My sister was crouched at the cooking fire. The burn on her hand was hardening black.\n\n\"Sister.\"\n\nShe looked up. Then for a long while she just looked at me, saying nothing.\n\n\"It's over. The clerk isn't at the carving house anymore.\"\n\nShe rested her hand over the fire for a moment. Then she stood and shook out her skirt.\n\n\"Eat before you go.\" That was all. I sat down and ate. The soup was salty. I think she had put the salt in twice.\n\nOn the way back she said, \"Han-i. This time you learn to boil the planks.\" I laughed. Eighty li went by fast."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1250-carver-name",
+      "title": "The Carver Who Wrote Names",
+      "hint": "Don't carry a block that won't hum alone — show it to someone who knows the sound. Four or more honest choices and a name stays behind.",
+      "condition": {
+        "min_stats": {
+          "reputation": 60
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The Man Who Knew the Sound",
+      "description": "After that winter, the carving house began tapping every block once before it went into a chest. Hye-an listened with his eyes shut, and Han-i cut the date beside his name. The wet planks left at the shore were boiled again and stood for three years. Seok-dol came back from the south and became head carver, and to every new youngest he said the same thing: 'A block doesn't lie. Hands lie.' Every time Han-i heard it, he tapped a block. The sound was clear.",
+      "condition": {
+        "min_stats": {
+          "reputation": 64,
+          "luck": 56
+        },
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 4
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Carver Who Held a Silent Block",
+        "description": "The block that split at the inspection went into the record. The magistrate dismissed Kim Eon and had all one hundred twenty shore planks cleared away. The blocks sent south came back on the boat, and the five with Han-i's name on them went into the fire. That winter the carving house fell half a year behind. Behind, and not one block split. If anyone turns over the blocks of those years, they will find this cut at the end: 刻手 漢伊. 庚戌 十二月. 監役 無.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "A Name at the End of the Block",
+        "description": "Clerk Kim Eon was driven out of the carving house, and the shore planks were taken away. Han-i kept his place as the youngest. The night's work went into the record in a few short lines, and people remembered it only as the winter the planks were wet. After that Han-i tapped a block once every time he lifted one. Any block that wouldn't hum stayed out of the chest. That habit alone cost the carving house twenty-three blocks that winter. Nobody asked why, and Han-i never said.",
+        "condition": {
+          "min_stats": {
+            "reputation": 46
+          }
+        }
+      },
+      "bad": {
+        "title": "Wood with Water in It",
+        "description": "I paid the fine and left the carving house. Nine nyang was three years. After that blocks still split now and then, and every time, somebody's name was called. That is what cutting a name means. The one who cut it gets called first. I cast nets at the shore. One day a block came up in my net. It had fallen off the boat going south. I pushed it back into the water. My hand still leaned right.",
+        "condition": {}
+      }
+    }
+  }
+}
