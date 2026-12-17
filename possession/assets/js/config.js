@@ -11,16 +11,16 @@ export const SITE = {
 };
 
 /**
- * 애드센스. 승인 전에는 enabled=false 로 두면 자리만 잡아 둔다.
- * 승인 뒤 client 와 slot ID 를 채우고 enabled: true, ads.txt 주석 해제.
+ * 애드센스. 승인 전에는 enabled=false, 슬롯 ID는 빈 문자열로 두면 광고 자리가 화면에 나오지 않는다.
+ * 승인 뒤 client 와 광고 단위 ID(slots)를 채우고 enabled: true 로 바꾸면 그때부터 표시된다.
  */
 export const ADS = {
-  enabled: false, // 슬롯 ID가 없으므로 수동 광고 유닛은 아직 켜지 않는다
+  enabled: false, // 광고 단위 ID가 아직 없다(2026-12-17 정리)
   client: 'ca-pub-3579535751257390',
   slots: {
-    top: '0000000000',
-    mid: '0000000000',
-    end: '0000000000',
+    top: '',
+    mid: '',
+    end: '',
   },
 };
 
