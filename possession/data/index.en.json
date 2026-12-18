@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-17T19:48:22.802Z",
-  "count": 22,
-  "latest": "2026-12-18",
+  "updated_at": "2026-12-18T19:33:27.924Z",
+  "count": 23,
+  "latest": "2026-12-19",
   "games": [
+    {
+      "date": "2026-12-19",
+      "game_id": "2026-12-19",
+      "era_title": "1769, Jeju: The Youngest Herder of Seongsan Ranch",
+      "era_hook": "By morning the tribute horse had been swapped for another. The brand was the one I had burned myself.",
+      "era_intro": "Winter, 1769, Seongsan Ranch on Jeju. Wind off the sea climbs the dry-stone walls and gets all the way into the horse pens. Below the cliffs of Seongsan lies a stretch of pasture with horses standing on it. A good horse on this island ends up as a tribute horse for the king, or boards a ship for the mainland, or grows old and dies right here on the ranch.\n\nI am Yang-dol, eighteen, the youngest herder here. I pen the horses, water them, and count their years by their teeth. A horse's teeth wear down a little more every year, so once I have its mouth open and have looked at the front teeth, I know how old it is. Old Man Go, who has spent forty years at this ranch looking at nothing but horses, calls me 'the tooth crow.'\n\nThe ranch has one rule that matters. You heat an iron and burn a brand into a horse's rump. The character 山 means the horse belongs to this ranch; pick one as a tribute horse and you add 貢 beside it. The only hand that holds the branding iron is the youngest herder's, which is mine. 貢 七 is the number of the best horse of the year. Wolla.\n\nWolla is eleven, with a patch of white hair like a star in the middle of her forehead. She whinnies at the moon at night, and that is how she got her name. Every time Overseer Moon looks at her, he chews on a strip of dried tangerine peel and says, \"My, my. Would you look at the horse our ranch has got.\"\n\nMy mother and father went in the famine years. All that is left is me and my sister Sun-i. My sister is a haenyeo, a sea woman. She puts on her diving goggles at night, goes down into the water, and comes back with abalone and sea urchins to feed me.\n\nAnd then on the morning of November 20 I opened the stable door, and a strange black horse was standing in Wolla's stall. The brand on its rump was the 貢 七 I had burned there with my own hand the evening before.",
+      "visual_era": "joseon",
+      "keywords": [
+        "1769 Jeju",
+        "Seongsan Ranch",
+        "tribute horse",
+        "horse herder",
+        "time slip story"
+      ],
+      "page_title": "1769, Jeju: The Youngest Herder of Seongsan Ranch",
+      "meta_description": "The tribute horse I branded last night came back as a different horse this morning. Same brand — only the white star on its forehead was gone. Dawn at Seongsan Ranch, Jeju, 1769.",
+      "trending_keywords_used": [
+        "1769년 제주 목장",
+        "성산목장 목자",
+        "진상마 바꿔치기"
+      ],
+      "ending_titles": {
+        "legendary": "The Youngest Herder Who Won Wolla Back",
+        "normal": "The Herder Who Read Teeth",
+        "bad": "The Owner of 貢 七"
+      },
+      "secret_title": "The Tooth Crow",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-19.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-12-w3",
+      "week_label": "December 2026 · Week 3"
+    },
     {
       "date": "2026-12-18",
       "game_id": "2026-12-18",

@@ -1,0 +1,1143 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-19",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T04:32:38+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1769, Jeju: The Youngest Herder of Seongsan Ranch",
+    "meta_description": "The tribute horse I branded last night came back as a different horse this morning. Same brand — only the white star on its forehead was gone. Dawn at Seongsan Ranch, Jeju, 1769.",
+    "keywords": [
+      "1769 Jeju",
+      "Seongsan Ranch",
+      "tribute horse",
+      "horse herder",
+      "time slip story"
+    ],
+    "og_title": "1769, Jeju: The Youngest Herder of Seongsan Ranch",
+    "og_description": "貢 七 — the brand I burned into Wolla's flank myself. But the horse is not Wolla. The overseer just smiles and says: 'From today, that horse is Wolla.' The magistrate arrives in two days.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-19"
+  },
+  "sns_promo_post": {
+    "text": "Seongsan Ranch, Jeju, 1769. By morning the tribute horse Wolla had been swapped for another. The brand was still the one I burned. Fifteen scenes. #AnUnlivedToday #Jeju1769 #SeongsanRanch",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Jeju1769",
+      "#SeongsanRanch"
+    ]
+  },
+  "game_data": {
+    "era_title": "1769, Jeju: The Youngest Herder of Seongsan Ranch",
+    "era_hook": "By morning the tribute horse had been swapped for another. The brand was the one I had burned myself.",
+    "era_intro": "Winter, 1769, Seongsan Ranch on Jeju. Wind off the sea climbs the dry-stone walls and gets all the way into the horse pens. Below the cliffs of Seongsan lies a stretch of pasture with horses standing on it. A good horse on this island ends up as a tribute horse for the king, or boards a ship for the mainland, or grows old and dies right here on the ranch.\n\nI am Yang-dol, eighteen, the youngest herder here. I pen the horses, water them, and count their years by their teeth. A horse's teeth wear down a little more every year, so once I have its mouth open and have looked at the front teeth, I know how old it is. Old Man Go, who has spent forty years at this ranch looking at nothing but horses, calls me 'the tooth crow.'\n\nThe ranch has one rule that matters. You heat an iron and burn a brand into a horse's rump. The character 山 means the horse belongs to this ranch; pick one as a tribute horse and you add 貢 beside it. The only hand that holds the branding iron is the youngest herder's, which is mine. 貢 七 is the number of the best horse of the year. Wolla.\n\nWolla is eleven, with a patch of white hair like a star in the middle of her forehead. She whinnies at the moon at night, and that is how she got her name. Every time Overseer Moon looks at her, he chews on a strip of dried tangerine peel and says, \"My, my. Would you look at the horse our ranch has got.\"\n\nMy mother and father went in the famine years. All that is left is me and my sister Sun-i. My sister is a haenyeo, a sea woman. She puts on her diving goggles at night, goes down into the water, and comes back with abalone and sea urchins to feed me.\n\nAnd then on the morning of November 20 I opened the stable door, and a strange black horse was standing in Wolla's stall. The brand on its rump was the 貢 七 I had burned there with my own hand the evening before.",
+    "era_visual_style": "1769 Joseon dynasty royal horse ranch on Jeju Island, dry stone walls, thatched shelters, branded horses, black volcanic shore, winter sea fog, cinematic period realism",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "1769년 제주 목장",
+      "성산목장 목자",
+      "진상마 바꿔치기"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "The word horse thief gets written beside my name, and Wolla is carried off to the mainland.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Nov 20, before dawn · The stable",
+        "situation": "Last night I burned 貢 七 into Wolla's left haunch with my own hand. The smell of scorched hair still sits in my nose. She whinnied a few times and then stood still. Wolla is eleven; that is the kind of horse she is.\n\nBefore dawn I opened the stable door. The lamp flame swayed. A black horse was standing in Wolla's stall. I looked at its flank, and there was 貢 七, cut dark and clean into the hide. The very strokes I burned last night. But the horse was not Wolla.\n\nWolla has white hair on her forehead in the shape of a star. This horse's forehead is solid black. Wolla is eleven, and her right front tooth is worn halfway down; this horse's teeth are eight years old. My eyes are not playing tricks on me.\n\n\"Yang-dol.\"\n\nOverseer Moon was standing behind me. He was holding up a lamp and smiling. \"Wolla jumped the wall in the night and broke her leg. From today, that horse is Wolla. The magistrate comes the day after tomorrow. If you say you were drunk last night and saw it wrong, I will smooth it over for you. Well? Can you do that?\"",
+        "visual_prompt": "Joseon era horse stable on Jeju before dawn, a black horse standing in a thatched stall, a young herder holding an oil lamp, branded flank, cold blue winter light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "interior",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Pull the horse's mouth open, show him the teeth, and tell him it is not Wolla",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I caught the black horse's jaw and pulled its mouth open. I pressed a fingertip to its front teeth. \"Sir. This horse is eight years old. Wolla is eleven, and she has a white star on her forehead.\"\n\nThe lamp in his hand tilted a little. Oil ran down the back of his hand, and he did not wipe it away.\n\n\"How much did you drink last night that a horse looks eleven to you?\" He took one step closer. \"The stable key hangs at your belt, doesn't it. So who opened the door in the night?\"\n\n\"Why would I swap a horse I branded with my own hand?\"\n\n\"Well.\" He smiled. \"You never know what a man will do.\"\n\nHe said that and walked off. That was when I understood. He does not want me to keep my mouth shut. He wants me to look at that horse and say the word 'Wolla.' Once I say it, this swap becomes something that happened by my hand.",
+            "flag": "pushed-back"
+          },
+          {
+            "id": "1B",
+            "label": "Lower my head, agree with him, and examine the horse's brand first",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I lowered my head. \"...I drank too much.\"\n\nOverseer Moon patted my shoulder twice. \"There. That is the way to answer.\" As he turned away I heard him chewing tangerine peel. This is a man who chews orange peel from first light. I remembered how he had come out to the stable with a lamp at dawn with a strip of peel caught at the corner of his mouth. That was the face of a man who had been here last night.\n\nThe door closed. I put my face right up to the black horse's rump. The edge of the 貢 七 brand stands out swollen and thick. A brand burned once does not sit that thick and proud.\n\nI rubbed the strokes with my fingertip. Pine resin clung to my skin. Somebody has put something over this brand.",
+            "flag": "played-along"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Nov 20, morning · The horse yard",
+        "situation": "Old Man Go has spent forty years at this ranch looking at nothing but horses. The men here call him Old Teeth. He cannot tell your age to look at you, but he has never missed a horse's age.\n\n\"Eighteen, eh.\" The old man pulled the black horse's mouth open and tapped its front teeth twice with a fingernail. \"Eight years old. You read it right. Wolla is eleven, and her right front tooth is worn down this far. I can tell with my eyes shut, just by feel.\"\n\n\"Then that horse is not Wolla.\"\n\nHis eyes narrowed to slits. \"No. But listen, Yang-dol. On this ranch, the boy who says that horse is not Wolla becomes a horse thief, and the boy who says it is Wolla becomes the next overseer. Which would you rather be?\"\n\nJust then my sister came in over the stone wall. Her diving clothes were still wet. She tugged at my sleeve. \"Yang-dol. I saw something while I was diving last night. A mainland ship was in Seongsan harbor. Men were loading horses onto it. One of them had a white star on its forehead.\"",
+        "visual_prompt": "Joseon era horse ranch yard on Jeju in morning light, an old weathered herder inspecting a black horse's teeth, a young woman sea diver with wet hair and diving gear by the stone wall, thatched sheds, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "field",
+          "afternoon",
+          "calm",
+          "path",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Show Old Man Go the teeth and the double brand, and tell him everything",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "\"Grandfather. I think Wolla was loaded onto a ship last night. This horse is from another ranch.\"\n\nOld Man Go looked at me for a long moment. Then he pressed a fingernail into the black horse's brand.\n\n\"Burned twice. Somebody added it in the night.\" He cleared his throat. \"Yang-dol. Here is a thing I know. Every time a horse has gone missing from this ranch, it was the night before the magistrate came. And for three days now the overseer has been sending issue reports up to Jeju Office. He is getting ready to take on a new man.\"\n\nMy sister let out a slow breath behind me. The old man put a hand on my shoulder. \"Let an old man say one more thing. When you stand before the magistrate, this horse has to open its mouth and speak. You have the eyes for teeth, and I have the hands for tapping a brand.\"",
+            "flag": "told-oldman"
+          },
+          {
+            "id": "2B",
+            "label": "Say nothing to my sister or the old man, and shadow the overseer instead",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I said nothing. My sister peered at my face and rolled her eyes. \"It's all written right there on your face.\" The old man did not press me either.\n\nThat morning I watched the back of the overseer's quarters. He called two of his men over and gave them some order. They nodded and went down toward Seongsan harbor. After they had gone, he muttered to himself.\n\n\"It has to be done before the magistrate comes.\"\n\nHe went in and put his hand on the door ring. From inside came the sound of an iron chest opening. I pressed myself against the wall and listened to it for a long time. The eight-year-old black horse was becoming the heaviest horse on the ranch.",
+            "flag": "watched-keeper"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Nov 20, evening · The stable",
+        "situation": "When evening came I took a lamp into the stable. The horses were at their hay; only the black one had its ears turned toward me.\n\nI held the lamp close to the brand. A pale coat of pine resin had been smeared over the strokes of 貢, and under it black soot had settled thick. Someone had painted something on to hide something else.\n\nA brand burned once sinks into the hide and stays. Burn it twice and the old strokes and the new strokes miss each other, and the mark stands thick. That is what this horse's 貢 looks like.\n\nI wet the end of my sleeve and began to rub. Resin gathered under my nail. Rub too hard and the whole brand comes away with it, so I held my breath and worked slowly.",
+        "visual_prompt": "Joseon era stable at night, a young herder rubbing the flank brand of a black horse by lantern light, pine resin and soot on the brand, close-up, warm lantern against cold dark, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "lantern",
+          "warm",
+          "night",
+          "closeup",
+          "interior"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the pine resin and soot off the black horse's brand.",
+          "hint": "Rub the covered part with your finger. (Keyboard: arrow keys + Enter)",
+          "data": {
+            "text": "Old brand 別方 三十七 · new brand 貢 七",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The resin slid away and the brand opened into two layers. Pressed underneath, half filled in, was 別方 三十七 — the mark of Byeolbang Ranch. The fresh 貢 七 has been stamped over it in a hurry. This horse was not bred on our ranch.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "read-oldbrand"
+          },
+          "lose": {
+            "text": "Halfway through the resin my hand slipped, and lamp oil poured over the brand. The strokes blurred and nothing could be read. The black horse reared up in fright.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I let my sleeve fall. A brand I have not cleaned is only a brand. But all that night the smell of pine resin stayed under my nail."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Push the double brand right under the overseer's nose and call it a Byeolbang horse",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I opened the door of the overseer's quarters and walked in. He was peeling a tangerine by the brazier.\n\n\"Sir. That horse is from Byeolbang Ranch. 別方 三十七 is pressed under its brand.\"\n\nHis hands stopped on the tangerine. The half-peeled fruit dropped and rolled across the floor.\n\n\"Where did you learn that?\"\n\n\"With eyes that read teeth, sir.\"\n\nHe smiled a little. He is a man whose eyes do not smile when his mouth does. \"Yang-dol. Byeolbang or anywhere else, a horse that walks onto this ranch is a horse of this ranch. I wonder whether the magistrate can read a Byeolbang brand.\" He picked up a segment and held it out to me. \"Eat.\"\n\nI did not take it. He put it in his own mouth as if it made no difference. \"I will call for you again tomorrow morning.\"",
+            "flag": "brand-shown"
+          },
+          {
+            "id": "3B",
+            "label": "Cover the double brand with dirt and pretend I saw nothing",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I scraped dirt over the brand with my foot. The place I had cleaned so carefully was a mess again.\n\nAs I reached to put out the lamp, someone was standing in the doorway. Dong-i, the boy just above me. He is sixteen and came to the ranch after I did.\n\n\"Hyung, what were you doing?\" His eyes went to the black horse's rump.\n\n\"Chasing flies.\"\n\n\"Liar. Your nails are black, hyung.\"\n\nI did not answer. I blew out the lamp. In the dark Dong-i's footsteps went away. What he would tell the overseer tonight — one look at the boy's face and I thought I knew. I had few friends on this ranch.",
+            "flag": "brand-hidden"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Nov 20, night · The overseer's quarters",
+        "situation": "The moment you step into the overseer's quarters, it smells of tangerine. He burns dried peel in the brazier, it seems. On the low table were wine, a plate of dried snacks, and a single envelope.\n\n\"Sit.\" The overseer pointed at the envelope with his chin. \"Ten nyang in silver. Three years of your wages will not put that together.\"\n\n\"What is it for?\"\n\n\"For standing in front of the magistrate the day after tomorrow and saying 'That is Wolla.'\" He tipped his cup. \"The horse is all arranged on my side. If you say one word out of line, then it is the boy with the stable key at his belt who opened the door in the night and swapped the horses. I don't need to say whose belt that is.\"\n\n\"Why would I do that?\"\n\n\"Why.\" He tilted his head. \"A sea woman goes diving at night, and a wave catches her ankle just once. Then there is nothing left to find. I am talking about your sister.\"\n\nThe tangerine peel crackled in the brazier. The overseer smiled and pushed the envelope a little closer.",
+        "visual_prompt": "Joseon era small official's room at night, a silver pouch pushed across a low table, dried tangerine peels burning in a brazier, an official in his fifties smiling, a young herder standing stiffly, warm lamp, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "deal",
+          "lantern",
+          "night",
+          "desk",
+          "closeup"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Take the envelope, tuck it away, and bow my head",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 6,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I picked up the envelope. It was heavy in my palm. Ten nyang in silver, and I wondered that it could weigh so much.\n\n\"There. That is the way to answer.\" With the envelope the overseer held out one more thing: a wooden tag. 'Office pass' was carved into it. \"Don't bury yourself in the stable every night. Tonight, keep an eye on the Seongsan harbor side. Show this pass and the gatekeepers will step aside for you.\"\n\nOut in the yard the moon was bright. The envelope in my clothes grew heavier with every step. Twenty years of my sister feeding me and clothing me — if that came to ten nyang of silver, then of course it was heavy.\n\nThat night my sister found the envelope while she was washing my clothes. She said nothing. She put it back in the pocket exactly as it had been. That silence hurt more than a slap.",
+            "flag": "took-pouch"
+          },
+          {
+            "id": "4B",
+            "label": "Throw the envelope into the brazier and glare at the overseer",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I picked up the envelope and threw it into the fire. Before the paper caught, the silver coins clinked. It was louder than burning peel.\n\nThe smile was wiped off the overseer's face. \"...Your sister.\"\n\n\"My sister is not going night diving any more. Starting tonight.\" My voice came out harder than I expected. \"Sir. I do not intend to sell anything for the price of that envelope.\"\n\n\"You puppy.\" His voice dropped. \"If that is how you answer, you had better answer the magistrate the same way.\"\n\n\"That is my plan, sir.\"\n\nAs I left I gripped the old silver-plated knife inside my clothes. It was the only thing my father left behind. The blade is short, but closing my hand around it put my heart at rest. From behind the brazier the overseer was watching me. The look in his eye was different from before. Not a smiling one.",
+            "flag": "refused-pouch"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Nov 21, before dawn · The horse pens",
+        "situation": "It was still dark, but torches were burning at the horse pens. The overseer had come with three of his men.\n\n\"The magistrate arrives tomorrow morning. Before then, get the horses into their proper pens.\" The overseer jerked his chin. \"Tribute pen, relay-station pen, farm-horse pen. Look at the brand and the teeth, then put each one in. Any horse whose brand looks wrong goes in the hold pen at the far end.\"\n\nWhy me, of all people. On this ranch I am the one who reads a horse's teeth, and I am the one who burns the brands. The overseer knew that, and he was making me pen the horses myself.\n\nFive horses stand in a row at the gate. I have to get them in quickly. There is not much of the morning left before the magistrate comes.",
+        "visual_prompt": "Joseon era Jeju horse ranch corral before dawn, horses with brand marks being led into separate timber pens, a young herder checking teeth, handlers with torches, low mist, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "people",
+          "gate",
+          "noise",
+          "day"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Read the brand and the teeth, and send each horse to its pen. A horse not from this ranch goes in the hold pen.",
+          "hint": "Pick a horse and press a pen. A horse with a double brand goes to 'Hold.' (Keyboard: Enter to pick, arrow keys to move between pens)",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "tribute",
+                "label": "Tribute pen · 貢",
+                "icon": "貢"
+              },
+              {
+                "id": "post",
+                "label": "Relay pen · 驛",
+                "icon": "驛"
+              },
+              {
+                "id": "farm",
+                "label": "Farm pen · 農",
+                "icon": "農"
+              },
+              {
+                "id": "hold",
+                "label": "Hold · Suspect",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "h1",
+                "label": "Garang",
+                "note": "貢 三 · white spot on forehead",
+                "bin": "tribute"
+              },
+              {
+                "id": "h2",
+                "label": "Geombul",
+                "note": "貢 七 · brand burned over twice",
+                "bin": "hold"
+              },
+              {
+                "id": "h3",
+                "label": "Chorok",
+                "note": "農 · cart horse",
+                "bin": "farm"
+              },
+              {
+                "id": "h4",
+                "label": "Bichwi",
+                "note": "驛 二 · bell at the neck",
+                "bin": "post"
+              },
+              {
+                "id": "h5",
+                "label": "Nureongi",
+                "note": "貢 九 · white patch on the back",
+                "bin": "tribute"
+              }
+            ]
+          },
+          "win": {
+            "text": "I latched the last gate. Two in the tribute pen, one in the relay pen, one in the farm pen. And one in the hold pen: Geombul. The overseer was watching from a long way off. Smiling.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "penned"
+          },
+          "lose": {
+            "text": "I pushed Geombul into the tribute pen, and one of the men tilted his head. I grabbed the halter at once and dragged the horse over to the hold pen. My hands shook, and the gate latch kept slipping.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I hung the halters on the gatepost and walked out of the pens. They were still half empty. Whoever put the horses where, I decided that today I would simply not be the one who did it."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Leave Geombul in the hold pen and ask Old Man Go to keep an eye on him",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "\"Grandfather. Please look after that black horse. Don't let anyone lay a hand on him.\"\n\nOld Man Go peered into the hold pen. \"This one hasn't been fed already. Somebody is starving him on purpose.\" He shrugged. \"I will sit by the gate. An old man can sleep anywhere.\"\n\n\"If the overseer hears, you will be hurt too, grandfather.\"\n\n\"I came onto this ranch at forty and lived to this day. You think I am not willing to pay for it?\" The old man laughed, deep and dry. \"Yang-dol. An old tooth can still chew what needs chewing. Tomorrow, before the magistrate, I will be the one to read those teeth. You just go brush your own and get some sleep.\"\n\nThe old man set a rock in front of the hold pen and sat down on it. His back was bent, but sitting there he looked like a wall.",
+            "flag": "oldman-guards"
+          },
+          {
+            "id": "5B",
+            "label": "Leave Geombul in the tribute pen and watch the overseer's face",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I put Geombul in the tribute pen and latched the gate. Garang was beside him, and Nureongi. Three horses of the tribute line standing side by side.\n\nThe overseer walked over and looked into the pen. He looked at Geombul, and looked again. Then he looked at me.\n\n\"The hold pen is empty.\"\n\n\"Yes. There was nothing like a double brand.\"\n\n\"I see.\" The overseer nodded. \"If that is what you say, then that is what it is.\"\n\nAfter he had gone I stood looking at the pen gate for a while. He had not been angry. What is scarier than anger is that he had taken down exactly what I said. He will read it back the same way in front of the magistrate.",
+            "flag": "left-impostor"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Nov 21, noon · The overseer's storehouse",
+        "situation": "At noon the overseer went down to Jeju Office to fetch the magistrate. Two of his men went with him. On the ranch there were only me, Old Man Go, and Dong-i.\n\nBehind the overseer's quarters is a small storehouse. I had thought it was where the grain went, but the grass by the door is flattened underfoot. Someone comes and goes here often.\n\nInside, on top of a straw sack, sat an iron chest. Three spans across, easily more. The lock has 貢 carved into it. On the wall hung a ring of keys — seven keys, each with a different character cut into its end.\n\nThe branding iron will be in there. And the ledger. The overseer has been in and out of this storehouse, no question about it.",
+        "visual_prompt": "Joseon era cluttered storehouse at midday, an iron chest on a low shelf with a character carved on its lock, a ring of old keys, a branding iron, a young herder kneeling to unlock, dusty light shafts, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "table",
+          "desk",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the overseer's iron chest and take out the branding iron and the issue ledger.",
+          "hint": "Choose a key, fit it in the hole, and turn the handle. (Keyboard: Enter to fit, ←→ to turn)",
+          "data": {
+            "cue": "Seven keys. Find the one whose end matches the 貢 carved on the lock.",
+            "keyLabel": "Key"
+          },
+          "win": {
+            "text": "Clack. The lid swung open. Inside were a branding iron with 貢 cut into it and an old ledger. I opened the ledger, and the overseer's brushwork crowded every line. '別方 三十七, bought in for six nyang. Night of the 21st: Wolla 貢七, Garang 貢三, Nureongi 貢九, Solgae 貢五, onto Im's merchant ship, for eighty nyang.'",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "jo-ledger",
+            "flag": "opened-cabinet"
+          },
+          "lose": {
+            "text": "One of the keys snapped off in the hole. The chest did not budge. Through the crack came the smell of heated iron. I hung the key ring back where it had been and left the storehouse.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the chest alone and backed out. A locked chest does not denounce me. Then again, what is inside it is not mine either."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Carry the brand iron and the ledger straight to Old Man Go",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I took the iron and the ledger over to the hold pen. Old Man Go took the ledger and screwed up his eyes. He is a man who never learned letters, but he can read numbers.\n\n\"Bought for six nyang and sold for eighty. My word. One horse is worth twenty men.\"\n\n\"Grandfather. We have to show this to the magistrate.\"\n\n\"We do.\" The old man picked up the branding iron. The iron cut with 貢 was still warm. \"Somebody heated this here last night. Iron doesn't lie. The heat won't leave it overnight.\"\n\nThe old man put the iron inside his clothes and pressed the ledger back into my hands. \"I will carry the iron. You keep the ledger on you and bring it out before the magistrate. If I carry it, the old man is the thief. If you carry it, you are the thief. Better you carry it, and I keep an eye on it from the side.\"",
+            "flag": "oldman-saw"
+          },
+          {
+            "id": "6B",
+            "label": "Put the ledger back and carry out only the numbers and names in my head",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I read the ledger through and put it back where it was. '別方 三十七, six nyang. Im's merchant house, eighty nyang.' I said the two lines over to myself ten times.\n\nTestimony without a ledger is weak. But if I carry a ledger around and the overseer catches me with it, my neck goes that instant. I closed the lid and hung the lock back where it had been.\n\nWhen I came out of the storehouse the evening wind was cold. In my head I carried twenty men's worth of horse and two lines of numbers. Numbers you have memorized are not like paper — once you are caught out with them, you cannot take them back.",
+            "flag": "memorized-account"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Nov 21, evening · The divers' hut",
+        "situation": "My sister's hut stands against a low stone wall by the shore. When I ducked inside, the fire was dying down and she was wiping her diving goggles with a rag.\n\n\"One of the overseer's men came by.\" She did not look up. \"He asked where you go every night. I said you don't go anywhere.\"\n\n\"Sister. Don't say anything to them.\"\n\n\"They already know.\" She set the goggles down. \"Yang-dol. Did you steal something? If you did, throw it in the sea and come back. The sea swallows men easily enough.\"\n\nI did not answer. My sister jerked her chin at the tide table on the wall. \"Tonight the water draws all the way out at haesi. Past midnight it turns and comes back in. And the big ship at Seongsan harbor has its lines loosened already. Looks like it sails tonight.\"",
+        "visual_prompt": "Joseon era Jeju shore at dusk, a low stone diver's hut with a dying fire, a young woman sea diver drying her goggles, the young herder sitting by the fire, dark sea and a distant ship silhouette, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "harbor",
+          "water",
+          "still",
+          "dawn",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Tell my sister Wolla is in the harbor warehouse, and plan it together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I told her all of it from the beginning. The black horse, the double brand, the Seongsan harbor warehouse, the mainland ship. She listened with the goggles in her hands.\n\n\"So you are going to the harbor warehouse tonight.\"\n\n\"Yes.\"\n\n\"You are out of your mind.\" She let out a breath. \"When the tide draws out at haesi, the rock path takes half an hour. Coming back the water will be on the rise, so be quick.\"\n\nShe took a coil of rope down from the wall. \"You will need this to tie a halter to. Wrap it under your chest and go. And Yang-dol.\" She pressed my forehead with her hand. \"If you bring that horse back, there is something I can tell the magistrate. I saw something diving at night.\"",
+            "flag": "sister-told"
+          },
+          {
+            "id": "7B",
+            "label": "Say nothing to my sister; borrow only her goggles and a coil of rope",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": -1
+            },
+            "outcome_text": "\"I'm going out for a night dive. Lend me the goggles.\"\n\n\"Since when are there two sea women here? You, diving?\" She grumbled and pulled the goggles and a rope down from the wall. \"The water is out, but step in the wrong place and the mud pulls you under. Look at the tide table properly before you go.\"\n\nI nodded and went out. My sister did not know what I was going to do. Not knowing keeps her safe. If the overseer's men grab her and ask questions, she will have nothing to tell.\n\nOut past the hut, standing face to face with the waves, my legs shook. I wanted to hug my sister. But if I was going to pretend to be a night diver, I could not stand there hugging her like a child.",
+            "flag": "sister-kept-dark"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Nov 21, night · The shore rock path",
+        "situation": "There are two ways to Seongsan harbor. Around by the village road takes a full hour. Along the rocks at the shore takes half of that. The rock path can only be crossed when the water has drawn out.\n\nI took off my straw sandals, hung them around my neck, and climbed up onto the rocks. Black rock, slick with moonlight. The soles of my feet stung with cold. Ahead the rock splits into a gap. The bottom shows through where the water has pulled back, then a wave comes in and covers it again.\n\nMy sister said the water draws out farthest at haesi. This is the moment. I have to jump across the strip that shows between one wave and the next. One slip, and the water has my ankle.",
+        "visual_prompt": "Joseon era Jeju black volcanic rock shore at night, a young herder crossing between dark tide pools barefoot, a bright moon, waves rising behind, distant torchlight of a harbor, tense, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "path",
+          "storm",
+          "wind",
+          "dusk",
+          "shadow"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Step across the safe strip between the rocks before the wave rolls in.",
+          "hint": "Stop when the moving mark reaches the green zone. (Keyboard: Enter · Space)",
+          "data": {
+            "target": 0.55,
+            "span": 0.14,
+            "period": 2100,
+            "tapLabel": "Step"
+          },
+          "win": {
+            "text": "One step, and another. My foot came down on wet rock, and water brushed past my ankle. Behind me the wave broke with a crash. I looked back: the place I had just stood was white and scattering. The lamps of the Seongsan harbor warehouse were right in front of me.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "crossed-tide"
+          },
+          "lose": {
+            "text": "Water covered my knee. I slammed my belly against the rock and barely crawled out through the gap. My clothes were soaked. The harbor lamps were still far, and in this state I would be spotted by the overseer's men first.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I gave up the rock path and went back around by the village road. I walked another full hour, and by the time I reached the warehouse the mast was already pointed at the sky."
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Wring out my wet clothes and go straight over the warehouse wall",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I wrung out my clothes and stood before the warehouse wall. The stone wall was taller than a man. I dug my nails into a gap and climbed.\n\nFrom the top I looked down. Four horses were tied to posts in the yard. The first one raised its head. In the moonlight the white star on its forehead gleamed.\n\nWolla.\n\nI dropped into the yard without a sound. The smell of dry hay and horse dung stung my nose. No guard was in sight. But on the deck of the ship tied up beside the warehouse, a lantern was lit. I heard voices.",
+            "flag": "went-over-wall"
+          },
+          {
+            "id": "8B",
+            "label": "Hide behind the straw sacks at the back of the warehouse and watch",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I pressed myself against a pile of straw sacks behind the warehouse and held my breath. The wet clothes stuck to my back and smelled. The sacks must have held dried seafood, because I caught the stink of fish.\n\nTwo torches moved across the yard. Two men walked around the posts, looking over the horses. One of them spoke. \"Who is supposed to be coming tonight?\"\n\n\"The overseer is coming himself. With that youngest boy of his, the tooth crow.\"\n\nThey already knew I was coming. I dug my hands into the gap between the sacks and steadied my breath. Whether to be chased out of here, or to walk in through the front, I had to decide.",
+            "flag": "hid-in-piles"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Nov 21, night · Seongsan harbor warehouse",
+        "situation": "Inside the warehouse, four horses were tied to posts. Wolla, Garang, Nureongi, Solgae. Every tribute horse we were to send to the king this year was here. Wolla caught my scent and stretched out her neck.\n\n\"Well, here you are.\"\n\nOverseer Moon came in through the door with a lamp. Two of Im's men stood behind him.\n\n\"So Wolla caught your eye already.\" He stroked her neck. \"Those four are going to the mainland for eighty nyang of silver. In their place Geombul will go before the magistrate with 貢 七 on his rump. He is fixed up well, that one. Looks like Wolla in every way but the teeth.\"\n\n\"The teeth are what I look at.\"\n\n\"That is why I need you, isn't it.\" He smiled. \"Tonight you take Wolla and come aboard this ship with me. When we reach the mainland I will give you a new name and twenty nyang of silver. Or else.\" He shook the lamp. \"Tonight there will be one more youngest herder who drowned in the sea.\"\n\nIm's men made ready to untie the halters. From the ship came the sound of the anchor line being loosened.",
+        "visual_prompt": "Joseon era harbor warehouse at night, four branded horses tethered inside, a fifty-year-old ranch official with a lantern facing a young herder, two ship men behind, moonlight through the door, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "meeting",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Shove the overseer's man aside and storm out of the warehouse with Wolla",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I knocked the lamp out of the overseer's hand and untied Wolla's halter.\n\n\"Out of my way!\" One of the men blocked me with his shoulder. I kept hold of the halter and drove my head into his side. He tumbled into the straw sacks. Wolla reared, came down on the muddy yard, and bolted through the door.\n\n\"Stop him! Shut that boy's mouth!\" the overseer shouted behind me. I could not even get on her back. I ran holding the halter, and Wolla kept pace at my side as if she had matched her speed to mine.\n\nThe dark stretch of sand opened ahead. Behind me, the ship's mast swayed. The overseer's voice scattered on the wind.",
+            "flag": "ran-wolla"
+          },
+          {
+            "id": "9B",
+            "label": "Pretend to board, then jump from the deck into the sea with Wolla",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "\"All right. I will board.\"\n\nThe overseer's shoulders dropped. I took Wolla's halter and stepped onto the plank. The ship rocked heavily. Three horses were already on deck. Garang, Nureongi, Solgae.\n\nThe anchor line was let go and the ship began to slip out. I went to the rail. The overseer looked up at the deck. \"Yang-dol. Sit down over there.\"\n\n\"Sir.\" I said. \"I am the little brother of a sea woman who is learning to dive.\"\n\nAnd I pulled Wolla over the rail. The water was cold enough to stop my breath. I did not let go of her halter. I kicked off the bottom and vanished into the dark sea.",
+            "flag": "dove-sea"
+          },
+          {
+            "id": "9C",
+            "label": "Pull a ledger from my clothes and spread it open before the overseer",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 4
+            },
+            "outcome_text": "I pulled the old ledger from inside my clothes and spread it open in front of the overseer.\n\n\"So you were the one who stole it!\" he shouted. But I put a finger on one line. \"別方 三十七, bought in for six nyang. Night of the 21st, onto Im's merchant ship, for eighty nyang. That is your handwriting, sir.\"\n\nThe two of Im's men looked at each other. \"Overseer. If that ledger gets in front of the magistrate, we are tied up in it with you.\"\n\n\"Th-that...\" His voice split.\n\nI tucked the ledger back inside my clothes and untied Wolla's halter. While the men hesitated I drove Wolla out through the warehouse door.\n\nBehind me the overseer ground his teeth and shouted. \"After him! If we don't get that ledger back, it is all over!\"",
+            "flag": "cut-rope",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Nov 21, late night · The shore behind the warehouse",
+        "situation": "I got out of the warehouse and ran along the shore. The sand caught my ankles and weighed them down. Wolla followed behind me, panting.\n\nBehind us came the sound of hooves. Two of Im's men were standing in their stirrups and coming after me.\n\n\"Stop right there! Give the horse back and you can keep your life!\"\n\nIf I went up this road to the front gate of the ranch, the men who had heard the news first would be waiting there — that was certain. If I turned toward the sea, the tide was already coming in. Wolla was spent; her legs were stumbling already.",
+        "visual_prompt": "Joseon era Jeju sandy shore at midnight, a young herder running beside a white-starred horse, two pursuers on horseback in the distance, torchlight, sea foam, motion, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "storm",
+          "wind",
+          "path",
+          "dusk",
+          "shadow"
+        ],
+        "echoes": [
+          {
+            "flag": "oldman-guards",
+            "label": "Old Man Go, who was minding the hold pen",
+            "line": "Old Man Go, the one I had asked to keep an eye on Geombul in the hold pen. Out of the dark across the sand he was coming toward me, dragging Geombul behind him. The old herder was gasping for breath and shouting. \"You fool! Take the horse alone and you are a horse thief! The fake has to go with you, or the magistrate won't believe a word!\"",
+            "choice": {
+              "id": "10C",
+              "label": "Take Geombul from Old Man Go and drive both horses side by side",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": -2,
+                "luck": 7,
+                "reputation": 5
+              },
+              "outcome_text": "I ran to him and caught Geombul's halter. Geombul, being a Byeolbang horse, had a short little stride, but he pressed right up beside Wolla and walked quietly enough.\n\n\"Grandfather, why did you come all this way...\"\n\n\"Didn't you call us? To mind the hold pen.\" The old man laughed between gasps. \"Before the magistrate you need both sets of teeth laid side by side to read, or the score doesn't hold. Bring only one, and the overseer will swear that horse was stolen.\"\n\nHooves came closer behind us. The old man scooped up a handful of wet sand and flung it in the faces of the horses chasing us. While they staggered we drove the two horses side by side into the dark."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Send Wolla behind a rock and stand alone in front of the two pursuers",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I shoved Wolla's rump into the shadow behind a rock and stood in the middle of the sand with my arms spread wide.\n\nThe two riders halted. \"Are you crazy? Give the horse back and we let you live.\"\n\n\"This horse is a tribute horse. It is bound for the king. Whatever your price is, a king's horse costs a man his neck.\"\n\nOne of them touched his sword hilt and stopped. Behind me Wolla poked her head out from behind the rock. Their eyes went to her forehead. The white star flashed in the moonlight.\n\n\"That's... that's a horse I have never seen.\" One of them tugged his partner's sleeve. \"What did the overseer say? Don't touch a tiger cub, he said. Didn't he?\"\n\nThey turned their horses. My knees gave, and I dropped onto the sand.",
+            "flag": "stood-chase"
+          },
+          {
+            "id": "10B",
+            "label": "Scatter the coins at my belt on the sand to slow the chase and drive Wolla on",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": -4,
+              "luck": 3,
+              "reputation": -1
+            },
+            "outcome_text": "I took five silver coins from my belt and flung them out behind me. With the moon shining on them, the hooves coming after me could not very well just walk past.\n\n\"Money!\"\n\nThe two riders hauled on the reins. Their horses reared and staggered. In that gap I pulled Wolla's halter and cut behind the rock into the fork.\n\n\"Run! How much is this money even worth!\"\n\nShouts came from behind, but the hoofbeats fell away. I touched my belt as I ran. Empty. Twenty years of savings were gone in one night. Still, the halter in my hand was not empty.",
+            "flag": "scattered-silver"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Nov 22, before dawn · The ranch gate",
+        "situation": "I reached the ranch before daybreak. Two torches moved at the front gate. The overseer had got back first and turned his men loose. He would have told them that the youngest herder had stolen Wolla and run off.\n\nThe ranch fence has four gates. One, the front gate. Two, the shore gate. Three, the feed gate. Four, the back gate. If Old Man Go is by one of them, he will know the signal. I cannot tell which one he is hiding at, so there is nothing for it but to send it in light.\n\nA lamp begins to blink above the fence. I hold my breath and memorize the order. I have to go in by the gate that was lit.",
+        "visual_prompt": "Joseon era ranch gate before dawn on Jeju, wooden fence gates lit by torches, a young herder with a horse hidden behind black rocks, four gate posts, mist, tense, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "gate",
+          "people",
+          "silhouette",
+          "evening",
+          "crowd"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Follow the light signal Old Man Go sends: press the gates that light up, in order.",
+          "hint": "Gate numbers: 1 front, 2 shore, 3 feed, 4 back. Press them in the order they light up. (Keyboard: keys 1–4)",
+          "data": {
+            "rounds": [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                1,
+                3
+              ]
+            ]
+          },
+          "win": {
+            "text": "Shore gate, back gate. As if in answer, chains came loose. A moment later the front gate, the feed gate, the shore gate, the back gate opened in turn. Old Man Go's face showed through the fence. \"Get in, quick. The magistrate's party is just coming up the hill road.\"",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "gate-opened"
+          },
+          "lose": {
+            "text": "I pressed the wrong order, and a man's voice called out from beyond the fence. \"Who is there!\" I ducked behind a rock. A long while later one gate opened quietly. Old Man Go had figured it out first.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I did not send a signal. I stood in front of the fence for a while, and decided that when day broke I would walk in through the front gate with my head high."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Leave Wolla behind a rock and walk alone up to the front gate",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I hid Wolla's halter behind a rock and walked up to the front gate. Two men came out with spears.\n\n\"The youngest herder. The overseer knows all about what you have got with you.\"\n\n\"Then let us settle it in front of the magistrate.\" I said. \"Whether Wolla is the real one, let the magistrate see with his own eyes, not me.\"\n\nThe men exchanged a look. At the word magistrate their hands stopped. In that gap came the sound of a chain loosening from the shore gate. Old Man Go's signal had got through.\n\n\"...He said one horse went missing last night. Wait in the yard for the magistrate, then.\" The gatekeeper stepped aside.",
+            "flag": "walked-to-gate"
+          },
+          {
+            "id": "11B",
+            "label": "Circle around to the shore gate in the shadows and slip in with Wolla",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I went round to the shore gate and pushed it without a sound. The chain that had been loosened by the signal was open a hand's width. I sent Wolla through first and twisted my body in after her.\n\nNobody in the yard had seen me yet. I hid Wolla behind the shadow of a pine and got my breath back. My heart was pounding in my throat. The lamp was still lit in the overseer's quarters.\n\nThe magistrate's party was coming down the hill road. One torch, two, three. I pressed the thing inside my clothes and waited for that light.",
+            "flag": "slipped-in"
+          },
+          {
+            "id": "11C",
+            "label": "Take out the office pass and hold it up to the front gatekeeper",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I took the office pass from my clothes and held it right up to the gatekeeper's nose. It was the pass the overseer had put in my hand along with the envelope last night.\n\n\"This isn't a night pass, sir.\" The gatekeeper's eyes went wide.\n\n\"It is the overseer's pass. I have something to say to the magistrate myself. Will you step aside?\"\n\nThe gatekeeper stared at the pass a long while, then took one step back. The youngest herder holding the overseer's pass meant, if nothing else, that he was one of the overseer's people.\n\nI led Wolla in through the front gate. In the yard the men looked at me and shrank back. Not one of them stretched out a hand. One pass had become a small shield.",
+            "flag": "showed-pass",
+            "requires": {
+              "items_all": [
+                "jo-pass"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Nov 22, before dawn · The ranch yard",
+        "situation": "Six torches were burning in the yard. The magistrate's party had come down the hill road all night and was already in place. The old magistrate sat on a wooden bench in front of the overseer's quarters. Beside him sat a clerk with a brush.\n\nOverseer Moon shouted first. \"Magistrate! It is him! The one who stole Wolla to sell her to a mainland ship, back on his own two feet!\"\n\nTwo of the men chimed in. \"I saw him. He was dragging her down toward the harbor warehouse last night.\"\n\nThe magistrate looked at me. Old eyes, but not clouded. \"So you are Yang-dol, the youngest herder. You have come back leading two horses. Where have you been?\"\n\nOverseer Moon planted himself in front of me. \"This is the one who was drunk last night. The one going on about a horse looking eleven years old.\"",
+        "visual_prompt": "Joseon era ranch yard before sunrise, a district official in a dark robe standing by torchlight with a clerk, the ranch official accusing a young herder holding a horse, a small crowd of handlers, tension, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "gate",
+          "people",
+          "silhouette",
+          "evening"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Point at the overseer and shout that he sold the tribute horses",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "\"Magistrate! That man sold the tribute horses to a mainland merchant!\"\n\nThe yard went quiet. The overseer's face stiffened. He turned slowly toward me, and smiled very gently.\n\n\"Magistrate. You see. What did I tell you? The boy is frightened, so he bites whoever is near.\"\n\nThe magistrate did not answer him. He looked at me. \"Do you have witnesses? On your word alone I cannot seize a man.\"\n\nI drew a sharp breath. There were witnesses. Only I could not say that those witnesses were standing in this yard right now.\n\n\"...I do.\" I said. \"But there is something I must tell you first, sir.\"\n\nThe overseer's eyes narrowed. I looked into them and gathered my breath. The magistrate glanced at the clerk and signaled for the ledger to be brought.",
+            "flag": "accused-aloud"
+          },
+          {
+            "id": "12B",
+            "label": "Kneel before the magistrate and tell him plainly what I saw at the warehouse",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I knelt in front of the magistrate and told him. That the black horse's teeth were eight years old, that pine resin had been smeared over the brand, that four tribute horses were tied in the harbor warehouse, that the ship was waiting on the tide.\n\nThe magistrate did not blink once the whole time he listened. The overseer cut in. \"Magistrate, there are men who say the boy was drunk last night.\"\n\nThe magistrate raised a hand. \"Overseer, be silent.\" Then he looked at me. \"If your word is true, where would that ship be this morning?\"\n\n\"In front of the Seongsan harbor warehouse. Though I do not know how many horses are left aboard.\"\n\nThe magistrate rose and turned to the clerk. \"Bring me the ranch ledger. And line up the horses put down as tribute in this yard.\"",
+            "flag": "told-panjik"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "Nov 22, morning · The inspection yard",
+        "situation": "The clerk spread the ledger and read out a line.\n\n\"'Night of the 21st: Yang-dol, youngest herder, took Wolla out and handed her to the Im merchant house. Twenty nyang in silver.'\"\n\nThe overseer nodded. \"I wrote that line myself. Last night I saw the boy dragging Wolla down to the harbor warehouse.\"\n\nThe magistrate looked at me. \"You sold Wolla. And this morning you come back leading two horses. Which one is the horse you speak of?\"\n\nIn the yard two horses stood side by side. One was Wolla, with a white star on her forehead. The other was Geombul, black all over. Both rumps bore the same mark: 貢 七.",
+        "visual_prompt": "Joseon era ranch inspection yard in morning sun, an old magistrate reading a ledger on a low platform, a ranch official smirking, the young herder standing between two horses with brand marks, handlers whispering in a crowd, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "market",
+          "people",
+          "day",
+          "noise"
+        ],
+        "echoes": [
+          {
+            "flag": "brand-shown",
+            "label": "The double brand I pushed in front of the overseer",
+            "line": "Last evening I had pushed Geombul's double brand right in front of the overseer and asked him, 'This is a Byeolbang Ranch horse.' Instead of answering, he had put a segment of tangerine in his mouth. Now I ask again, in front of the magistrate. This time I need an answer.",
+            "choice": {
+              "id": "13C",
+              "label": "Point out Geombul's double brand before the magistrate and put the question to the overseer again",
+              "tags": [
+                "대담"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 6
+              },
+              "outcome_text": "\"Magistrate. Look at the brand on the black horse. 貢 七 has been burned twice.\"\n\nThe overseer's face stiffened. \"Twice? The rule is one burn and no more — why would I!\"\n\n\"I said the same thing to the overseer yesterday. That 別方 三十七 lies under the brand.\" I turned toward the magistrate. \"That is Byeolbang Ranch. Yesterday, when the overseer heard this, he answered with a tangerine.\"\n\nThe magistrate stepped down from the bench. \"Overseer. Step back from that spot.\"\n\nThe yard went very quiet. The overseer tried to smile and failed. Then he looked at the clerk standing behind the magistrate. The clerk had stopped his brush and lifted his head.\n\nThe overseer tipped his head toward me. His voice was very small. \"Yang-dol. Do you know what it is you have just done?\""
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Ask the magistrate to examine the teeth of both horses",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "\"Magistrate. Look at both horses' teeth, please.\"\n\n\"Teeth?\"\n\n\"Eleven years old and eight years old are not the same. Wolla's right front tooth is worn halfway down. The black horse is not even full-grown.\"\n\nThe overseer came forward smiling. \"Teeth wear down every day, don't they? One could wear down in a year, surely.\"\n\nThe magistrate stood with his arms folded, looking from one of us to the other. \"It could be so.\" He raised a hand. \"No one speaks yet. Now let each of you say his piece.\"\n\nI watched the overseer's face. Teeth alone are not enough. This man already knew what teeth could prove. So did the magistrate.",
+            "flag": "asked-teeth"
+          },
+          {
+            "id": "13B",
+            "label": "Bow my head and say I will go by the line the overseer wrote",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "\"...It is as the ledger says.\"\n\nThe words came out of my throat. The yard was silent. The magistrate looked at me a long time. \"You mean you sold her.\"\n\nThe overseer answered for me. \"The boy knows his fault. He has nothing to say to you, Magistrate.\" He patted my shoulder. \"It is a first offense. Let it end with driving him off the ranch.\"\n\nThe magistrate looked like a man who had not yet made up his mind. But I said no more. The more I spoke, the more my throat closed. The envelope that had been so heavy last night felt lighter this morning, if anything.\n\nIn the yard Wolla and Geombul stood side by side. Wolla turned her head and looked at me. To avoid her eyes I kept my head down.",
+            "flag": "bent-head"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Nov 22, noon · The magistrate's temporary office",
+        "situation": "The magistrate took over the overseer's quarters for his office. The brazier was still simmering with tangerine peel. The magistrate gave it one glance and told the clerk to clear it out.\n\nHe spread the ledger and pushed it across. \"The official ranch ledger has your name beside 'twenty nyang in silver.' The overseer wrote that line himself last evening, and the men say you dragged the horse off.\"\n\nThe overseer stood against the wall. He was not smiling as he had earlier.\n\n\"You get one more word, and it is your last.\" The magistrate said. \"If I cannot believe you here, you are a horse thief and you never leave Jeju. And I send the wrong horse to the king. If we both lose, then I lose too. So I ask again. What happened?\"\n\nThe clerk dipped his brush.",
+        "visual_prompt": "Joseon era ranch office at midday, an old magistrate at a low desk with an official ledger and brush, the ranch official standing stiffly in the corner, the young herder kneeling, dust in sunbeams, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "seal",
+          "desk",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Testify from the very beginning to everything I saw since dawn",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 8,
+              "reputation": 7
+            },
+            "outcome_text": "I started with the branding last evening. That another horse was standing in the stall at dawn, that its teeth were eight years old, the resin over the brand, Byeolbang 三十七, the Im merchant ship, the four horses I saw in the warehouse.\n\nThe clerk's brush flew across the paper. When I said 'Byeolbang 三十七' the overseer pushed himself off the wall.\n\n\"A lie!\" he cried. \"The boy has arranged it so it looks as if I burned the brand!\"\n\n\"Overseer, be silent.\" The magistrate looked at me. \"Where is the branding iron? By your account there should be fresh burn marks on the black horse from last night.\"\n\nI nodded. I had been waiting for this. \"Last evening the edge of the 貢 七 I burned on Wolla with my own hand was even and clean. But Geombul's 貢 七 has strokes doubled on top of each other. A brand burned once cannot come out like that.\"",
+            "flag": "testified"
+          },
+          {
+            "id": "14B",
+            "label": "Keep my mouth shut and say what the overseer points me to say",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -6,
+              "reputation": -4
+            },
+            "outcome_text": "\"...I don't remember it well.\"\n\n\"You don't remember?\" The magistrate's eyebrows went up. \"A moment ago in the yard you were the boy who said the two horses had different teeth.\"\n\n\"I saw it wrong.\"\n\nThe clerk's brush stopped on the paper. The room was quiet. The overseer still was not smiling. That unsmiling face was somehow a comfort. It was the face of a man who had known this was how I would answer.\n\nThe magistrate looked at me for a long time, then closed the ledger. \"Each of you will bring your testimony. The youngest herder is entered as a horse thief.\"\n\nOnly then did the overseer smile. When he smiled at me, his eyes did not move. It was not a look he gave to a man but to a thing.",
+            "flag": "kept-quiet"
+          },
+          {
+            "id": "14C",
+            "label": "Take the issue ledger from my clothes and spread it before the magistrate",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 7,
+              "reputation": 8
+            },
+            "outcome_text": "I took the old ledger from my clothes and spread it open before the magistrate. It was so old that the corners had furred up.\n\nThe clerk reached out and read the line. \"'別方 三十七, bought in for six nyang. Night of the 21st: Wolla, Garang, Nureongi, Solgae, onto Im's merchant ship, for eighty nyang.' ...Magistrate, this is the ranch issue ledger.\"\n\nThe overseer's face went white. \"Where, where did that come from!\"\n\n\"It was in your iron chest, sir.\" I said. \"Yesterday noon, while you were down at Jeju Office.\"\n\n\"So you went through my things.\" The magistrate took the ledger and read for a long while. \"A horse bought for six nyang sold for eighty. Tribute horses gathered by royal order.\"\n\nThe magistrate called the clerk. \"Take the overseer into custody.\"",
+            "flag": "showed-ledger",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Nov 22, evening · The Seongsan Ranch yard",
+        "situation": "That evening the sea wind blew into the yard. The magistrate had the overseer put in a cart and taken up to Jeju Office. Riding with him went his iron chest, the issue ledger, the branding iron, and Geombul, who had been starving.\n\nOut in the waters off Seongsan the patrol boat had caught up with Im's merchant ship. But only Im and his men came off the ship. Where the three tribute horses had been loaded, they kept their mouths shut. The magistrate said this:\n\n\"Will you stay on at this ranch for me? The new overseer comes down from the office tomorrow. Until then, take charge of the ranch.\"\n\nOld Man Go cleared his throat behind me. Wolla came over and nuzzled her neck against me. The white star on her forehead had turned gold in the evening light.",
+        "visual_prompt": "Joseon era Jeju horse ranch at sunset, the young herder standing by a white-starred horse, an old herder with a branding iron, a young sea-diver woman walking up from the shore, long shadows, warm gold light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "light",
+          "hills",
+          "hope",
+          "evening"
+        ],
+        "echoes": [
+          {
+            "flag": "sister-told",
+            "label": "My sister, who saw the ship while diving at night",
+            "line": "Last night my sister told me she had something to say to the magistrate. She had seen the Seongsan ship while diving at night. I am not the only one who needs to hear it. Now the magistrate is here.",
+            "choice": {
+              "id": "15C",
+              "label": "Bring my sister before the magistrate and let her tell what she saw at night",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 6
+              },
+              "outcome_text": "I ran to the divers' hut and brought my sister back. She put a skirt over her wet diving clothes, and before the magistrate she did not bow her head.\n\n\"I was diving that night and I saw Seongsan harbor. A big ship was in. Men were loading horses onto it. The one with the white star on its forehead went on last. The boatman called out 'Im's merchant house' as they worked.\"\n\nThe magistrate nodded. \"They say a sea woman's eyes see to the bottom of the water. It seems they see the night sea as well. With two witnesses there will be no argument.\" He called the clerk. \"Search the ship where it lies. Find the three horses and bring them back.\"\n\nWhen she heard that, my sister came and stood behind my back and said very quietly, \"Yang-dol. Let's go eat.\" I laughed. I had not known a day like this would come when I could laugh in front of a magistrate."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Stay at the ranch and become the head herder who reads the teeth",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "\"I will stay. If it is reading horses' teeth at this ranch, I will do it.\"\n\nThe magistrate nodded. \"Before that, I add one rule. From today no one burns a brand twice. A new horse's teeth get read first, and the brand gets burned once.\"\n\nOld Man Go clapped my shoulder. \"That is my seat. You are the old tooth now.\"\n\nI stood Wolla in the yard and tapped her brand once with my finger. The 貢 七 sitting in her hide was even and clean. Wolla, apparently pleased, only swished her tail.\n\nThat winter not one horse on Seongsan Ranch was swapped. When someone asked after a horse's teeth, the herders all smiled and said the same thing. \"There is a tooth crow on this ranch.\"",
+            "flag": "stayed-herder"
+          },
+          {
+            "id": "15B",
+            "label": "Leave the ranch and live by the shore with my sister",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "\"I won't take it.\"\n\nThe magistrate did not ask further. He gave me three nyang of silver instead and thanked me for my trouble. I took it. I knew that if I did not, it would make them uneasy.\n\nI tied up my bundle. One pair of straw sandals, one pair of diving goggles, and my father's knife. I bowed to Old Man Go and walked out the ranch gate.\n\nGoing down the shore road, I heard hooves behind me. Wolla had jumped the fence and followed. My sister saw her from in front of the divers' hut and laughed. \"She is like me. She catches the scent of a runaway.\"\n\nFrom that day on, Seongsan harbor had a sea woman's little brother who went about with a horse. Wolla hated the water, and still, whenever I went diving, she stood at the shore and waited.",
+            "flag": "left-ranch"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1769-herder-teeth",
+      "title": "The Tooth Crow",
+      "hint": "Don't lend your voice to the overseer's story; say everything you saw to the end. Four or more honest choices and a name stays behind.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The Brand Burned Only Once",
+      "description": "After that winter, every time Seongsan Ranch took on a new horse it read the teeth first and burned the brand only once. Yang-dol became head herder and said the same thing to every new youngest. 'A horse tells its age in its teeth and its home in its brand. Neither one knows how to lie.' Old Man Go came out every day and sat in the same place in front of the hold pen. Sun-i gave up night diving and dived in daylight. Laughter came back to the shore near Seongsan harbor. Wolla, as if she had forgotten that winter, foaled the next spring. On the foal's forehead there was a small white star too.",
+      "condition": {
+        "min_stats": {
+          "reputation": 62,
+          "luck": 54
+        },
+        "tags_all": [
+          "의리"
+        ],
+        "tags_min": 4
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Youngest Herder Who Won Wolla Back",
+        "description": "The overseer was stripped of his post and locked in the Jeju Office jail, and the Im merchant house had its eighty nyang in silver confiscated. All four tribute horses boarded the ship safely that winter and went to the mainland. The magistrate had a first line entered in the official ranch ledger: 'Burn the brand once; read the teeth with both eyes.' Yang-dol became head herder. After that, no tangerine peel was ever burned in the overseer's quarters at night.",
+        "condition": {
+          "min_stats": {
+            "reputation": 60,
+            "luck": 54
+          }
+        }
+      },
+      "normal": {
+        "title": "The Herder Who Read Teeth",
+        "description": "The overseer was driven off the ranch, and Wolla went up to the king as a tribute horse. Yang-dol kept his place as the youngest. The magistrate had the 'twenty nyang in silver' line erased, but set no new branding rule. Yang-dol went on reading teeth first every time he looked at a horse. A horse someone bought him for a gift, if its teeth said eight, he shook his head. By that one habit Seongsan Ranch did not buy three cheap horses that winter. No one asked why, and Yang-dol did not tell.",
+        "condition": {
+          "min_stats": {
+            "reputation": 46
+          }
+        }
+      },
+      "bad": {
+        "title": "The Owner of 貢 七",
+        "description": "Yang-dol was entered as a horse thief and driven off the ranch. That winter the overseer sold all four tribute horses to the mainland and sent four starved horses to the king in their place. The magistrate noticed nothing. Yang-dol worked the Seongsan shore guarding other men's boats. One night a horse floated in on the tide. It was black, with no white star on its forehead. Yang-dol scraped the 貢 七 off its rump with his fingernail. The brand can be scraped away; the hand that burned it cannot.",
+        "condition": {}
+      }
+    }
+  }
+}
