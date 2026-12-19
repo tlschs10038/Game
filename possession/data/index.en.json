@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-18T19:33:27.924Z",
-  "count": 23,
-  "latest": "2026-12-19",
+  "updated_at": "2026-12-19T19:29:59.996Z",
+  "count": 24,
+  "latest": "2026-12-20",
   "games": [
+    {
+      "date": "2026-12-20",
+      "game_id": "2026-12-20",
+      "era_title": "1450, Hanseong: The Youngest Water Clock Keeper",
+      "era_hook": "Last night Hanseong's curfew bell rang three gak late. At that hour, the one measuring the water jar was me.",
+      "era_intro": "Twelfth month of 1450, Hanseong, the west corner of Gyeongbok Palace: the Bongnu Pavilion. The hours kept by the water clock in this tower set the rhythm of the whole city. When the twenty-eight strokes of the evening bell, Injeong, roll out at dusk, curfew falls on every alley. When the thirty-three strokes of the dawn bell, Paru, sound before daybreak, the city gates open.\n\nI am Makdong, seventeen, the youngest clock keeper here. I fill the upper jar, the Suho, count the iron balls that drop each time the float rod rises past a mark in the lower jar, and send the hour tablets to the Bell Tower. Three years now.\n\nThe water clock is simple. If the water falls at a steady pace, the float rises at a steady pace. So the moment anyone lays a hand on the water channel, the clock starts to lie.\n\nOld Park, who has kept the clock for thirty years, says the same thing every day. \"A water clock does not lie. Only people do.\"\n\nA keeper who misses the hour gets a hundred strokes of the rod. And yet last night, while I was measuring the level in the jar, the Injeong bell rang three gak late. Hanseong's night had been stretched by three gak by someone's hand.\n\nAnd three days from now, at dawn on the winter solstice, the chief of the Bureau of Astronomy comes to inspect the pavilion himself.",
+      "visual_era": "joseon",
+      "keywords": [
+        "1450 Hanseong",
+        "water clock",
+        "Bongnu Pavilion",
+        "Jagyeongnu",
+        "time slip"
+      ],
+      "page_title": "1450, Hanseong: The Youngest Water Clock Keeper",
+      "meta_description": "Last night Hanseong's curfew bell rang three gak late. At that hour, the one measuring the water jar was me. Three days at the Bongnu Pavilion, winter 1450.",
+      "trending_keywords_used": [
+        "1450년 한성 보루각",
+        "물시계지기",
+        "인정 종 세 각 늦게"
+      ],
+      "ending_titles": {
+        "legendary": "The Youngest Keeper Who Won Back the Bell",
+        "normal": "The Keeper Who Kept the Hour",
+        "bad": "The Name Written on the Record"
+      },
+      "secret_title": "A Water Clock Does Not Lie",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-20.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-12-w3",
+      "week_label": "December 2026 · Week 3"
+    },
     {
       "date": "2026-12-19",
       "game_id": "2026-12-19",

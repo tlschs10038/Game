@@ -1,0 +1,1155 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-20",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T04:29:03+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1450, Hanseong: The Youngest Water Clock Keeper",
+    "meta_description": "Last night Hanseong's curfew bell rang three gak late. At that hour, the one measuring the water jar was me. Three days at the Bongnu Pavilion, winter 1450.",
+    "keywords": [
+      "1450 Hanseong",
+      "water clock",
+      "Bongnu Pavilion",
+      "Jagyeongnu",
+      "time slip"
+    ],
+    "og_title": "1450, Hanseong: The Youngest Water Clock Keeper",
+    "og_description": "Someone drilled a hole in the water jar and sealed it with beeswax. If the evening bell rings three gak late, Hanseong's night grows three gak longer. At dawn on the solstice, the chief inspector arrives.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-20"
+  },
+  "sns_promo_post": {
+    "text": "Hanseong, 1450. The curfew bell rang three gak late. A fresh hole in the water jar, yellow beeswax under a thumbnail. Fifteen scenes. #AnUnlivedToday #Hanseong1450 #WaterClock",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Hanseong1450",
+      "#WaterClock"
+    ]
+  },
+  "game_data": {
+    "era_title": "1450, Hanseong: The Youngest Water Clock Keeper",
+    "era_hook": "Last night Hanseong's curfew bell rang three gak late. At that hour, the one measuring the water jar was me.",
+    "era_intro": "Twelfth month of 1450, Hanseong, the west corner of Gyeongbok Palace: the Bongnu Pavilion. The hours kept by the water clock in this tower set the rhythm of the whole city. When the twenty-eight strokes of the evening bell, Injeong, roll out at dusk, curfew falls on every alley. When the thirty-three strokes of the dawn bell, Paru, sound before daybreak, the city gates open.\n\nI am Makdong, seventeen, the youngest clock keeper here. I fill the upper jar, the Suho, count the iron balls that drop each time the float rod rises past a mark in the lower jar, and send the hour tablets to the Bell Tower. Three years now.\n\nThe water clock is simple. If the water falls at a steady pace, the float rises at a steady pace. So the moment anyone lays a hand on the water channel, the clock starts to lie.\n\nOld Park, who has kept the clock for thirty years, says the same thing every day. \"A water clock does not lie. Only people do.\"\n\nA keeper who misses the hour gets a hundred strokes of the rod. And yet last night, while I was measuring the level in the jar, the Injeong bell rang three gak late. Hanseong's night had been stretched by three gak by someone's hand.\n\nAnd three days from now, at dawn on the winter solstice, the chief of the Bureau of Astronomy comes to inspect the pavilion himself.",
+    "era_visual_style": "1450 Joseon Korea water clock pavilion at night, wooden water jars and bronze bells, young timekeeper in linen winter clothes, candlelight, frost, palace eaves, cinematic period realism",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "1450년 한성 보루각",
+      "물시계지기",
+      "인정 종 세 각 늦게"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "The blame for the hole in the water jar lands on me, and the solstice dawn bell rings three gak late.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Dec 18, midnight · Upper floor of the Bongnu Pavilion",
+        "situation": "Midnight had just passed. The lamp on the upper floor of the Bongnu Pavilion was out, and I was reading the marks on the float rod by fingertip in the dark.\n\nLast night at the hour of the Pig, the Injeong bell at the Bell Tower had rung long past its time. By the time the twenty-eighth stroke ended, the sky over the tower was already deep blue. That meant the night patrols started their rounds that much later. Hanseong's night had grown by three gak, long enough to boil a pot of rice.\n\nThe strange thing was not the bell. It was the jar. The iron ball dropped before the water in the lower jar reached its mark. The water was filling slower than it should.\n\nAs I turned to relight the lamp, footsteps sounded on the stone steps below. A slow, dragging step, like someone pulling a sled. Then a smell drifted up on the wind. Not river water, but the yellow smell of a blown-out candle. Beeswax.\n\nOld Park's mat was empty. The old keeper has been leaving his post every night lately. He comes back at dawn and does not even wipe the lamp. Yellow wax stays under his nails.\n\nI leaned out the window. A lamp was moving down the stone steps. Only three people hold keys to this pavilion. Old Park, Clerk Jeong… and me.",
+        "visual_prompt": "Joseon era water clock pavilion upper floor at midnight, a young timekeeper in linen clothes touching the float rod of a wooden water jar by moonlight, a retreating lantern on stone steps below, frost, dark blue winter night, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "interior",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Light the lamp and measure the water level in the jar again",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I lit the lamp and opened the water channel. I dipped a finger in. Cold. The water stood half a span lower than on any ordinary night. Less water in the upper jar means a weaker stream below. The clock slows. Three gak, exactly as much as the bell was late last night.\n\nAs I wiped the rim of the jar with my sleeve, something smeared on my wet fingertip. Slippery and yellowish. Candle tallow. No, harder than tallow. Beeswax.\n\nThere is no candlestick in this pavilion that drips wax. We burn lamp oil here. So who came and rubbed something onto this jar?\n\nAt the foot of the steps, a lamp wavered once and vanished.",
+            "flag": "checked-jar"
+          },
+          {
+            "id": "1B",
+            "label": "Put out the lamp and replay last night in silence",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I put out the lamp and pressed my back to the wall. What had I heard around midnight last night? An iron ball rolling. Then a scraping of stone below the tower. And a door closing.\n\nThe lower door of the pavilion is heavy. When it shuts, the iron ring rings twice. It never makes that sound by day. Last night I was the only one who opened or shut that door. Or so it should have been. But I never opened it at midnight. I had hooked the ring when I came up, and there is only one way to open that door from inside the pavilion. With a key.\n\nI looked at my thumbnail in the dark. Clean. Which meant that anyone in this tower with dirt under their nails was someone else.\n\nThe footsteps had already reached the bottom of the steps and gone.",
+            "flag": "recalled-night"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Dec 18, morning · Bureau of Astronomy",
+        "situation": "In the morning Clerk Jeong called me in. His office was warm. The charcoal burned well in the brazier, and a daily record sheet lay neatly spread on the desk.\n\n\"Makdong. Last night's Injeong bell rang at the hour of the Pig, on the stroke. So says the record.\"\n\nHe took up his brush and tapped a line on the sheet. The handwriting was not mine. The line I had written at midnight said 'water in the jar short by three pun'. The paper now lying open said the jar had been full to the mark.\n\n\"The old bell keeper at the tower is howling that the hour was late. Yet there is nothing wrong in the pavilion record. Which one is lying?\"\n\n\"The record is wrong,\" I said. \"The line I wrote at midnight is gone.\"\n\nClerk Jeong did not smile. \"Then someone corrected your record. You held the brush here. You were the last to look at the jar. And the only ones with keys to open that door at night are you and Old Park.\"\n\nHe pushed a sheet of paper toward me. The brushwork was large and clean. 'Keeper Makdong fell asleep on watch and missed the hour.'\n\n\"Put your name on it. You will lose your post here, but you will not be dragged to the State Tribunal for a hundred strokes. The winter solstice is three days off. Better than causing a scandal in front of the chief inspector.\"\n\nI looked down at the paper. One line, 'he slept', and the three gak of that night would be buried under my own sleep. Somebody was spending those three gak.",
+        "visual_prompt": "Joseon era government astronomy office room in winter morning, a cold young official with a brush pointing at a paper ledger on a desk, a teenage timekeeper standing before him, charcoal brazier, pale daylight through paper windows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "table",
+          "desk",
+          "interior"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Refuse, and offer to write out the line I wrote myself",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I pushed the paper back. \"The line I wrote at midnight was 'water in the jar short by three pun'. It does not match this record. Let me write it out again and compare them with my own hand.\"\n\nThe smile left Clerk Jeong's face. \"Not one inch of you bends.\" He set down the brush and studied me for a long moment. \"Very well. Write it again. But you write it before my eyes. And so that you cannot touch the jar, from now until the chief arrives you will write down everything you saw each night, every last thing.\"\n\nHe tilted his chin toward the brazier. A scrap of paper was curling and burning on the coals. What had been written on it, I would never know. I spread a fresh sheet and copied the numbers I had seen at midnight, one by one.\n\nWhen I finished, my hand was shaking. From today my nights would be not labor but evidence.",
+            "flag": "refused-paper"
+          },
+          {
+            "id": "2B",
+            "label": "Write my name on the paper that says I slept",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I took up the brush. My hand shook a little, but the writing came out neat.\n\n\"A wise decision.\" Clerk Jeong held the paper up to the light. \"Now you are the keeper who slept on watch. A man who sleeps on watch is hard to believe, whatever he says he saw at night. Put it badly and it sounds like a threat; put it kindly, and it is mercy. You have escaped exile.\"\n\nHe turned the lamp a little higher and closed the record. \"But from now on, every night before the jar you will write me a vow and bring it to me. 'I slept.' That goes into my ledger, not yours, for anyone to see.\"\n\nAs I left, I heard him laugh behind the door. He had my name on paper now. From this night on, the whole affair would sit beside my name. Ink can be scraped off a name, but it stays on the paper. That much I had learned.",
+            "flag": "signed-paper"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Dec 18, afternoon · Jar room of the Bongnu Pavilion",
+        "situation": "By afternoon I was alone on the upper floor. Sunlight came slanting through the clock slots and lit the inside of the upper jar.\n\nOld Park had gone off somewhere since morning. Lately the old man is not only missing at night. He vanishes by day too. My mother had said on my way out, \"If the old man is not there, you are alone in that pavilion, aren't you. Look closely at the jar. Something strange shows first to the one who lives in the house.\"\n\nThe inner wall of the jar was bluish. Water scale and green algae form a different pattern on every jar each year. This jar came in last autumn. It should be clean down to the bottom.\n\nBut on the part that stays under water, black scale lay thick. I put my hand in and touched; the more I rubbed, the more came off on my fingers. I rolled up my sleeve, knelt down, put my hand in the cold water, and began to scrub.\n\nUnder the scale, something pressed against my fingertips. A hole smaller than a fingernail.",
+        "visual_prompt": "Joseon era water clock water jar room in winter afternoon, a teenage timekeeper kneeling with his arm deep inside a large wooden water jar, green water scale and algae on the inner wall, a diagonal shaft of pale sunlight, cold interior, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "calm",
+          "afternoon",
+          "water"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub away the black water scale at the bottom of the lower jar.",
+          "hint": "Rub the covered part with your finger. (Keyboard: arrow keys + Enter)",
+          "data": {
+            "text": "A new hole at the bottom of the lower jar — half a pun wide, yellow beeswax at its edge",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "As the scale came away, the hole showed itself. It is not even half a pun across. But yellow beeswax is pressed hard around its rim. Someone plugged this. Wax seals water; tear it away and the water leaks. The moment the wax is pulled, the clock slows.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-hole"
+          },
+          "lose": {
+            "text": "The scale was so slippery my hand kept sliding. The scale on the inside had not cleared yet. The back of my hand felt frozen.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I pulled my hand out of the water. The longer I rubbed, the more it felt like my fingers would fester. I put the lid back on and decided the thick scale was the fault of summer."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Scrape the beeswax from the rim of the hole and wrap it in a handkerchief",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I scraped the rim of the hole carefully with my nail. A long yellow curl of beeswax came away under it. Still damp. Someone had been handling this wax until just before dawn.\n\nI wrapped it in a handkerchief and tucked it into the inside of my robe. Looking at the yellow dirt left under my nail, something came back to me. Old Park's nails.\n\nA cane tapped below the tower. The old man was coming back. I got the lid on and opened the water channel in a hurry. My breath quickened for no good reason.\n\n\"Makdong, what are you up to?\" The old man's voice rose from below. It was his usual voice, but today it sounded a little locked.",
+            "flag": "kept-wax"
+          },
+          {
+            "id": "3B",
+            "label": "Leave the hole as it is and watch for whoever comes back",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I did not touch the wax. I only felt around it with my fingertips and put the lid back as it had been.\n\nPlug the hole and the clock would agree with itself again, but whoever made the hole would come tonight, feel something wrong, and drill again. I should catch him then.\n\nI cut a tiny notch into the wall beside the jar with the tip of my knife. One groove. Tomorrow morning I would see whether the notch had moved or the wax was new.\n\nStill, I felt uneasy. Tonight the clock would slow again. Those three gak, I would have to count under my own name.",
+            "flag": "watched-hole"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Dec 18, deep night · Jar room below the pavilion",
+        "situation": "The night grew deep. I came down from the upper floor and crouched behind the jar room door. There was no cloud in the sky, and the moonlight on the stone floor tilted hour by hour. Midnight was close.\n\nThe iron ring sounded twice. The door opened, and a cane tapped once, twice. The steps on the stone stairs stopped at the door.\n\nThe man did not carry a lamp. By moonlight alone he opened the lid of the jar, took something from his pocket, and put his arm deep inside. An easy, practiced movement. A hand that had touched this jar for thirty years.\n\n\"I know you are there. Old Park.\"\n\nHis hand stopped inside the jar.\n\n\"Makdong.\" The old man rose slowly. There was no anger on his face. Rather, he was quiet in a way that was frightening. \"There is nobody here. Go up and sleep.\"\n\n\"Did you drill the hole in the jar, too, sir?\"\n\n\"I did not drill the hole.\" The old man said it flatly. \"I came to plug it.\"\n\nHe held out his hand. A lump of yellow beeswax sat in his palm. \"Look. If I seal it with this now, tonight it will sound on the hour. If I do not, it runs three gak slow. Which one will you choose?\"",
+        "visual_prompt": "Joseon era water jar cellar at deep night, an old gatekeeper in a dark robe with a cane holding yellow beeswax over a wooden water jar by moonlight, a teenage timekeeper crouching in the doorway shadow, cold blue light, tense, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "meeting",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Back off as the old man says, as if I saw nothing",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 6,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I took one step back. \"…I came to the wrong door.\"\n\nThe old man looked at my face for a long while, then nodded. \"Good. Let it be the wrong door.\" He clapped my shoulder once. His palm was cold.\n\nI went up and lay down on my mat. I shut my eyes, but sleep would not come. Below, the lid settled onto the jar, and the water channel began to run again.\n\nAt midnight the iron ball dropped from its place. The bell sounded from the Bell Tower. It was not late tonight.\n\nThe old man had not pulled a blanket over me. He had put a rope around his own neck instead. I shut my eyes, knowing exactly what that meant. Pretending not to know is a poor way to fall asleep.",
+            "flag": "played-blind"
+          },
+          {
+            "id": "4B",
+            "label": "Catch Old Park by the sleeve and ask why he comes here every night",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I caught the old man's sleeve. \"Sir. What do I do to help?\"\n\nHe looked at me sharply. Then his shoulders sank slowly. \"…You are a water clock of a boy. One look at a hole and you know where the wrong part is.\"\n\nHe pointed a finger deep inside the jar. \"That hole appeared eleven months ago. At first I thought I had made it. But every night it is plugged with fresh wax. Someone comes after me and pulls it out. I seal it, and by morning it is open again. And if I report it… you and I will both be torn apart. Only the two of us can open that door at night.\"\n\n\"Who does it?\"\n\n\"Who knows.\" The old man gestured at the jar. \"I met him here once. He was quicker than I am. If I plug it again, he comes back the next night. Every night I am playing hide and seek with this jar.\"\n\nHe took the wax from my hand. \"Tonight we seal it together. Then tomorrow, you find out who he is. My eyes are too dim.\"",
+            "flag": "trusted-oldman"
+          },
+          {
+            "id": "4C",
+            "label": "Stand Old Park before the jar and challenge him over his wax-stained nails",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I stepped right up to the jar. \"Sir. What is that yellow under your nails? Isn't that beeswax? The water that vanishes every night, the line that vanishes from the record, is it all your doing?\"\n\nThe old man's eyes glinted in the moonlight. \"Yes, I have wax under my nails. I come here every night and touch it, so of course I do.\"\n\n\"Then you drilled it as well—\"\n\n\"If I had drilled it, would I be plugging it with this right now?\" The old man opened his hand in front of me. A lump of yellow wax lay wrapped in his palm. \"This hole was cut from outside. I came to seal it. You went to catch a bug and stepped on the bait the bug left behind.\"\n\nHe let out a breath. \"Now shout and call someone. When the chief arrives, whoever stood in front of the jar is whoever has wax on his nails. An old man's nails will show first. Or, if I see it before you do, yours.\"",
+            "flag": "confronted-oldman"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Dec 19, before dawn · Foot of the Bell Tower",
+        "situation": "Before daybreak I ran to the Bell Tower. Every hour the pavilion sends an hour tablet here, and handing it to the bell keeper is my job. The Injeong bell had rung on time last night. Even so, the face of old Choi, the bell keeper, was dark.\n\n\"Makdong. Last night's twenty-eight strokes of the Injeong bell sounded a breath later than the night before. If my ears have not gone old.\"\n\nHe pointed at the wooden board where the hour tablets are slotted. It had four columns. Injeong. Paru. Bongnu hour tablet. And a column he had tacked on with his own hand: 'Suspect'. Tablets that had come to the tower lately were piled up unsorted, fitting nowhere.\n\n\"Now sort out where these stray tablets came from. I have been sitting with them all night. This is the first time this city has ever received a tablet asking for curfew at the third gak of the hour of the Pig.\"\n\nAs I read the writing on each tablet, my chest turned cold.",
+        "visual_prompt": "Joseon era bell tower base before winter dawn, an old bell keeper and a teenage timekeeper sorting wooden hour tablets into a wooden board with four slots, frost on stone steps, cold grey predawn light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "gate",
+          "crowd",
+          "people",
+          "dawn",
+          "silhouette"
+        ],
+        "interactive": {
+          "type": "drop_slot",
+          "prompt": "Put the hour tablets that came to the Bell Tower into the right columns.",
+          "hint": "Drag a tablet (or tap it) into the right column. A tablet with no date and a broken seal goes to 'Suspect'.",
+          "data": {
+            "variant": "slot",
+            "bins": [
+              {
+                "id": "injeong",
+                "label": "Injeong · 28 strokes",
+                "icon": "28"
+              },
+              {
+                "id": "paru",
+                "label": "Paru · 33 strokes",
+                "icon": "33"
+              },
+              {
+                "id": "borugak",
+                "label": "Bongnu hour tablet",
+                "icon": "漏"
+              },
+              {
+                "id": "suspect",
+                "label": "Suspect tablet",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "Hour of the Pig, on the stroke",
+                "note": "Announces curfew in every alley",
+                "bin": "injeong"
+              },
+              {
+                "id": "c2",
+                "label": "Hour of the Tiger, on the stroke",
+                "note": "First dawn bell to open the gates",
+                "bin": "paru"
+              },
+              {
+                "id": "c3",
+                "label": "Hour of the Rabbit, first gak",
+                "note": "An ordinary tablet giving the water clock mark",
+                "bin": "borugak"
+              },
+              {
+                "id": "c4",
+                "label": "Hour of the Pig, third gak",
+                "note": "No date, seal broken open",
+                "bin": "suspect"
+              }
+            ]
+          },
+          "win": {
+            "text": "The tablets went into their columns. When I slotted the last one, 'Hour of the Pig, third gak', into Suspect, old Choi swallowed. \"Third gak means… the Injeong bell three gak late. But last night the bell rang on time. Who sent this tablet ahead, and why?\" I turned the tablet over. Scratched into the back with a nail were two characters. 'Solstice'.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-tablet"
+          },
+          "lose": {
+            "text": "I pushed the third-gak tablet into the Injeong column, and old Choi shook his head. \"That is not on the stroke. A tablet from who-knows-where goes in Suspect.\" My hands shook as I pulled it back out.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the board alone. I am not the one who rings the bell anyway. Old Choi turned the tablets over and over by himself and sighed."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Press old Choi on when and where this tablet arrived",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I caught old Choi's sleeve. \"When did this tablet come?\"\n\n\"It was mixed in with the hour tablets the day before yesterday evening. The seal was already broken, so I thought it had just slipped out of the pavilion board. But—\" He took the tablet from my hand and held it to the light. \"This is not the wood we use in the pavilion. This is seasoned pine from a shop in Jongno. Somebody cut a new tablet and slipped it in.\"\n\n\"And who scratched 'Solstice' into it?\"\n\n\"Who knows. Whoever is buying this city's night on solstice eve.\" The old man pressed the tablet back into my hand. \"Keep it. You will have more use for it than I will.\"\n\nUnder the tower, the ice creaked beneath my feet.",
+            "flag": "asked-bellman"
+          },
+          {
+            "id": "5B",
+            "label": "Read off ten days of tablets on the board, memorize them, and leave them in place",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I slotted the tablet back where it had been. In that brief moment, though, I scanned the dates and hours of the last ten days of tablets. For three days there had been an extra Pig-hour tablet every night. Some nights the bell rang on time; some nights it rang three gak late.\n\nThe late nights were three days ago, two days ago, and the night before. But last night it was on time. The tablet said third gak, yet the bell rang on the stroke. Someone had put the clock back in its place in between.\n\nI bowed to old Choi with an innocent face. \"I will go and check again.\"\n\nMy back stayed cold all the way out. Someone is sending these tablets ahead every night and slowing the clock only when he needs it. He may be watching for the moment I step forward.",
+            "flag": "took-tablet"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Dec 19, midday · Room below the Bongnu Pavilion",
+        "situation": "At midday Old Park was lying down. The old man takes long naps these days. He cannot sleep at night, I suppose.\n\nI pulled a brass-bound chest out from under his desk. The dust was thick. A small brass padlock held it shut. Carved in relief on the lock was the character 漏, for 'leak'.\n\nThe keys hang in a bunch at the old man's belt. Nine of them. He shifted in his sleep and turned over. I held my breath and carefully worked the key ring loose.\n\nI do not know which key fits. The old man said once, \"Every lock in this pavilion has its own character. The right key has the same shape at its tip as the character.\"\n\nI examined the nine keys one by one.",
+        "visual_prompt": "Joseon era small room under a water clock pavilion at midday, a teenage timekeeper kneeling by a dusty brass-bound wooden chest with a small brass padlock, a ring of nine old keys in his hand, sleeping old man in background, dusty light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "desk",
+          "closeup",
+          "interior",
+          "day"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open Old Park's chest and take out what is inside.",
+          "hint": "Choose a key, fit it in the hole, and turn the handle. (Keyboard: Enter to fit, ←→ to turn)",
+          "data": {
+            "cue": "Nine keys. Find the one whose end matches the 漏 carved on the lock.",
+            "keyLabel": "Key"
+          },
+          "win": {
+            "text": "Clack. The lid swung open. Inside lay a thin ledger, a lump of beeswax, and a small awl. I opened the ledger, and Old Park's brushwork crowded every date. 'Dec 12, Pig hour, hole cut again. Sealed. Dec 13, he came. Sealed. Dec 14, sealed. Dec 15, sealed…' On the last page there was one more line. 'Makdong, if it was you who found this, then I have told you a lie. I am sorry.'",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "jo-ledger",
+            "flag": "got-ledger"
+          },
+          "lose": {
+            "text": "One of the keys jammed inside the lock. I must have turned it wrong; rusty iron dust rubbed onto my fingers. The chest would not open. I folded the key ring back the way it had been and put it beside the old man's belt, my head bowed.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the key ring back down. Another man's chest is best behaved when it is locked. Whatever was inside, I had no right to see it yet."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take the ledger to Old Park and ask him to his face",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I carried the ledger to the old man's mat and stood over him. \"Sir. Wake up.\"\n\nThe moment his eyes opened he saw the ledger in my hand. He did not look surprised. \"You found it.\"\n\n\"What is this? It says you sealed a hole every night for eleven months. Why did you tell no one?\"\n\n\"And if I told, who would be caught?\" The old man sat up slowly. \"If I speak, the only ones with keys at night are me and you. One word from the clerk and he pushes you in. A child alone every night in a tower, and an old man is made the thief. I am old. That is all right for me. Not for you.\"\n\nHe took the ledger from my hand and held it out again. \"Now you have found it, you choose. What to do with this.\"",
+            "flag": "asked-oldman-ledger"
+          },
+          {
+            "id": "6B",
+            "label": "Hide the ledger inside my robe and keep watching Old Park from behind",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I tucked the ledger into my robe and shut the chest as it had been. The wax and awl inside I left untouched.\n\nThe old man was still asleep. He hid this ledger so that I would not see it. Or perhaps he meant for me to find it someday.\n\nI stood by his mat for a moment and looked down at his face. Asleep, he looked far older than he had in the jar room. Only the yellow dirt under his nails was the same.\n\nCarrying the ledger around is dangerous. But I could not throw it away. I tucked it into a crack inside the jar lid, and left the room before the old man woke.",
+            "flag": "hid-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Dec 19, evening · Back gate of An's Shop",
+        "situation": "When the sun set I went to the back of An's Shop, the big merchant house on Jongno. My sister Oki works in its sewing room. In winter she leaves at dusk, comes out by the back gate, and meets me there. It is on the way to buy our mother's medicine.\n\nToday my sister looked pale. Her shoulders were hunched as if she had a blanket thrown over them, and she pressed something into my hand. A scrap of paper the size of a walnut.\n\n\"Makdong. I saw this in that house today… I was too frightened to tell you.\"\n\nI unfolded it. It was a piece torn from An's Shop's trade ledger. 'Night of the winter solstice, hour of the Pig, third gak. Twenty geun of ginseng, Mapo Ferry.' Beside it was a stamped seal. 'Bureau of Astronomy.'\n\n\"The servants in that house were saying they are getting a ginseng cart out on solstice night… but isn't that strange? The ginseng is scheduled for the third gak of the Pig hour. After the Injeong bell nobody can walk the streets. Where could it go in three gak?\"\n\nThat was strange to me too. The Injeong bell is supposed to ring on the stroke of the Pig hour. If that bell rang three gak late, then the third gak would fall before the bell. Someone meant to buy those three gak and slip the cart out.\n\n\"Sister. Did you show this to anyone else?\"\n\nShe shook her head. \"How could I. I took it out trusting only you.\"\n\nJust then voices sounded inside the back gate.",
+        "visual_prompt": "Joseon era large merchant house back gate in winter dusk, a young woman in patched winter clothes handing a torn paper scrap to a teenage boy, snow on the stone wall, dim lantern light from the kitchen, tense whispers, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "meeting",
+          "quiet",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Hold my sister's hand and ask her to tell me everything she saw and heard",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I held my sister's hand and asked again. \"Oki. Which room, who was talking, what did you hear? Not one word left out.\"\n\nShe caught her breath and spoke. \"Master An was meeting someone in the big hall. The other one had a pale face… and wore the robe of the Bureau of Astronomy. I heard it from outside the door. 'On solstice night, when the bell rings three gak late, the carts go to Mapo in that gap. Before the dawn bell the boat crosses the river. The rest I will do at the pavilion.'\"\n\n\"At the Bureau, at the pavilion?\"\n\n\"Yes. I did not hear a name. The servants called the pale-faced one 'Clerk Jeong'.\"\n\nI took the scrap, tucked it into my robe, and walked my sister to the end of the alley. She looked back the whole way. I knew it was not me she was afraid of. It was that pale face.",
+            "flag": "sister-told"
+          },
+          {
+            "id": "7B",
+            "label": "Ask nothing more, so I do not put my sister in more danger, and send her home",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": -1
+            },
+            "outcome_text": "I smiled at my sister. \"It's nothing. You must have misheard. I'll throw this scrap away.\"\n\nShe looked at my face for a long time, then nodded. \"…All right. Be careful.\"\n\nI tucked the scrap inside my robe and sent her off first. Every ten steps she looked back. I waved as if I could not see her looking.\n\nWhen I turned away I read the scrap again. 'Night of the winter solstice, hour of the Pig, third gak. Twenty geun of ginseng, Mapo Ferry. Bureau of Astronomy.' The third gak of the Pig hour is three gak before the Injeong bell. Someone meant to move carts in that gap, and to make that gap they would have to slow the clock. The figures came together. Only while I was turning them over, my sister's frightened face kept getting in the way.",
+            "flag": "sister-kept"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Dec 19, night · Upper floor of the Bongnu Pavilion",
+        "situation": "At night I climbed the pavilion with Old Park. The old man knew I had taken out the ledger and said nothing about it. He only asked me to open the water channel.\n\n\"He will come again tonight. If I plug the hole, he will have to come and pull it out. That is when you see him.\"\n\n\"Sir. To plug the hole and set the clock on time, how much water do I need?\"\n\n\"What you do every day. Only tonight your hands will shake.\" The old man held out the water bucket. \"If the float sits even one pun off its place, three gak go wrong. You close the channel exactly once. If you miss it, tonight we lose.\"\n\nI took the bucket and opened the channel of the jar. Water light rippled above the passage where the iron balls roll. It is clear water, but in the dark it looked black.",
+        "visual_prompt": "Joseon era water clock pavilion upper floor at night, a teenage timekeeper pouring water from a wooden bucket into a large jar, an old keeper holding a lantern beside him, floating indicator rod and brass gauge in candlelight, tense quiet, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "interior",
+          "shadow",
+          "dusk"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Close the water channel at the right level and set the float back on its mark.",
+          "hint": "Stop when the moving mark reaches the green zone. (Keyboard: Enter · Space)",
+          "data": {
+            "target": 0.55,
+            "span": 0.14,
+            "period": 2100,
+            "tapLabel": "Seal the channel"
+          },
+          "win": {
+            "text": "As I closed the channel the float slowed and came to rest exactly on its mark. I let out my breath. Tonight the iron ball would fall on the hour. In the dark the old man laughed low.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "water-set"
+          },
+          "lose": {
+            "text": "I closed the channel too late. The float went past its mark. I scooped water out with a bowl and bit down on my teeth. If he tears the wax away anyway, the night will run slow again.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the bucket down. He will pull the wax out tonight anyway. Where is the sense in playing hide and seek with him?"
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "After setting the water, slip out to the alley by An's Shop and watch the carts",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I closed the channel, left the jar to the old man, and came down from the tower. Jongno before midnight was still as ice. Curfew was on and every alley was dark. I pressed against the corner of An's Shop wall and looked down into the yard by the storehouse.\n\nThree carts stood in the yard. Their loads were covered in hemp cloth. From under the cloth came the smell of earth, no, something sweet. Ginseng. Dried ginseng smells sweet as honey.\n\nThree cart men leaned against the wall with their heads bowed. One of them said, \"The old master says he has bought three gak this time. We have to reach Mapo before the dawn bell.\"\n\nI pressed my back to the wall and held my breath. There was still a full hour of night left.",
+            "flag": "go-warehouse"
+          },
+          {
+            "id": "8B",
+            "label": "Stay in the pavilion and wait with Old Park for him to come",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I stayed on the upper floor. The old man and I put our lamps side by side and waited for the door to open.\n\n\"Sir. Why didn't you report it?\"\n\nHe answered only after a long while. \"At first I thought the hole was meant to catch me. Cut a hole and lay it on the old man. But the reason I could not report it is… if I am caught, everyone knows there is someone behind me. If that man loses his master, next he will go after you. A boy alone every night.\"\n\n\"So you sealed it every night.\"\n\n\"Seal it and at least that night the clock is right. I wanted the city the grown men use to sleep on time.\"\n\nThen the iron ring sounded twice below. The old man pressed my shoulder. \"He is here.\"\n\nI held my breath and looked over the railing. One lamp was coming down the stone steps. The steps were not slow. They sounded like a man who had sat in this pavilion all evening, a man who knows this is his own place.",
+            "flag": "stay-with-oldman"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Dec 20, before dawn · Back yard of An's Shop",
+        "situation": "Before dawn. I climbed the wall into the back yard of An's Shop. Three carts stood across the yard, and the cart men were tying up the reins. On one side of the yard lay a pile of coarse salt sacks.\n\nThe man with the lantern saw me first. He was the head servant of An's Shop, Big Lee.\n\n\"Aren't you the youngest from the pavilion? What are you doing here?\"\n\n\"I came to stop those carts.\"\n\nHe laughed as if I were absurd. \"A child has grown a big heart.\" He nodded, and two of the cart men closed in around me. One twisted my arm behind my back. It did not hurt. I was too frightened to feel pain.\n\n\"This ginseng is Master An's goods. And what are you going to do about it? Go wipe the water jar.\"\n\nJust then the corner of the ledger dug into my belly from inside my robe. Old Park's ledger. It records the dates the hole in the jar was cut and sealed. I know what a merchant's ledger looks like too. Every trade carries a date and a number, and the same dates have to match. If I opened it before these men, the dates would line up exactly with tonight's carts.",
+        "visual_prompt": "Joseon era merchant courtyard before winter dawn, three wooden carts loaded with hemp-covered sacks, rough cart men grabbing a teenage boy by the arm, a lantern carrier smirking, frost on straw mats, cold blue predawn light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "meeting",
+          "market"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Plant myself in front of the carts and shout for my sister",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I shouted. \"Sister! Oki!\"\n\nA window of the sewing room opened. My sister looked down with a lamp in her hand. The men hesitated for a moment. My sister called out, \"You men in the yard! If I scream now, the night patrol comes. Who doesn't know these carts are here?\"\n\nBig Lee clicked his tongue. \"Get out. But this boy, I will deal with him later.\"\n\nI was thrown into the alley with my arm still twisted behind me. My knee split open. Still, the carts had not left. My sister was leaning out of the window looking my way. Her eyes said: go and do what you have to do, quickly.",
+            "flag": "blocked-cart"
+          },
+          {
+            "id": "9B",
+            "label": "Hide in the shadow of the wall corner and count the loads and men",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I lowered myself into the dark at the wall corner. Holding my breath, I counted the carts. Three. Four cart men. Four sacks on each cart, twelve sacks. If one sack is worth twenty nyang of ginseng… my mouth fell open. Not the amount written in the ledger. A quantity that could never come out even if they offered it to the throne every year.\n\nOne of the cart men called into the yard. \"Sir, we are ready.\"\n\nAt that word the lantern light swayed inside the storehouse door. I saw the shadow. A long, thin shadow, the hem of a robe. I could not see his face in the dark, but the walk alone I had seen before. It was the walk that had gone down the stone steps of this pavilion.\n\nThe carts creaked and began to move toward the gate.",
+            "flag": "counted-cart"
+          },
+          {
+            "id": "9C",
+            "label": "Open Old Park's ledger and ask the cart men who really owns this ginseng",
+            "tags": [
+              "정직"
+            ],
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            },
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 7,
+              "reputation": 4
+            },
+            "outcome_text": "I took out the ledger and opened it. Old Park's handwriting showed in the lantern light. The cart men turned their heads. It was not the merchant ledger they had expected, but a ledger crowded with numbers and dates made their faces stiffen.\n\n\"I don't know what this is, but a paper this careful is not something you should be holding.\" Big Lee grabbed my hand. \"Where did you steal it?\"\n\n\"It is the ledger of the pavilion water clock. That carts went out of this yard on the same dates and the same hours is something the hour tablets at the Bell Tower and the bell keeper will testify to. They match exactly the days the hole in the jar was sealed. If these carts leave now, the dates line up with the ledger.\"\n\nBig Lee's grip went slack. He turned and called into the storehouse. \"Sir! You had better hear this one out.\"\n\nInside the storehouse, the hem of a robe stopped moving.",
+            "flag": "showed-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Dec 20, midday · Bureau of Astronomy",
+        "situation": "At midday the Bureau of Astronomy was in an uproar. Word had come down that the chief would come himself at dawn tomorrow, ahead of the solstice rites.\n\nClerk Jeong stood me before the main hall and said quietly, \"Tell me, in my presence, what happened in the pavilion last night. Whoever you caught, he will come to see me before the day is out. And if you do not come to me…\"\n\nHe let the sentence stop. I understood the end of it. Clerk Jeong does not like talking to me alone. He means to pull someone in and create several witnesses.\n\nTwo palanquins from An's Shop had stood in the courtyard since morning. The servants craned their necks to see what gift Master An had brought for Chief Jo.\n\nClerk Jeong asked, low in his throat, \"Makdong. Who exactly do you trust? The old man of the pavilion, or the bells of this city.\"\n\nBefore answering I touched the ledger inside my robe and the beeswax wrapped in its handkerchief.",
+        "visual_prompt": "Joseon era astronomy office courtyard at winter noon, a cold young official interrogating a teenage timekeeper in front of the main hall, gift boxes carried in from a merchant house, clerks and servants watching, pale sunlight on frost, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "gate",
+          "crowd",
+          "people",
+          "day",
+          "silhouette"
+        ],
+        "echoes": [
+          {
+            "flag": "trusted-oldman",
+            "label": "The old man who took my hand before the jar",
+            "line": "In the jar room last night I caught Old Park's sleeve and asked him why. At those words his hard face had loosened, and this morning he had followed behind me to the Bureau. Now he stood in a corner of the courtyard with his cane planted before him. When Clerk Jeong beckoned him over, the old man drew a lump of beeswax from his robe and held it up. \"I did not cut that hole. I came to plug it.\"",
+            "choice": {
+              "id": "10C",
+              "label": "Call Old Park in as well and ask that our two accounts be compared",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": -2,
+                "luck": 7,
+                "reputation": 5
+              },
+              "outcome_text": "I called Old Park over. The old man came up to the hall on his cane. Before I spoke, he laid a lump of beeswax on the table.\n\n\"Clerk Jeong. That hole appeared eleven months ago. I sealed it every night. And every morning it had been pulled open again. The reason I could not report it… is that this boy keeps the jar alone every night.\"\n\nClerk Jeong's eyes rested on the wax. \"Eleven months ago, you say…\"\n\n\"Last twelfth month. That is when you were newly posted to the pavilion, Clerk.\"\n\nThe hall went quiet. The creak of An's Shop's palanquin poles crossed the courtyard. Clerk Jeong said nothing. He rolled the wax once under his fingertip."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Tell all, including the long shadow in the robe I saw in the yard last night",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I caught my breath and began. Three carts in the yard last night. Twelve sacks of ginseng. And the tall, lean shadow standing inside the storehouse door.\n\n\"The man wore a robe with a trailing hem. He had the same narrow build as you, Clerk. The walk, I thought, was like the walk that came down the stone steps of the pavilion.\"\n\nClerk Jeong did not blink. \"You think that shadow was me?\"\n\n\"I have told you what I saw.\"\n\n\"Then one last question.\" He rested a hand on the table. \"Where did you see that shadow? Last night, in the hours you were away from the pavilion and standing in the yard of An's Shop.\"\n\nThen he smiled, very slightly. \"Now I know you suspect me. And I suspect you. On the solstice dawn an elderly gentleman will settle which of us is right, before the very eyes of the highest.\"",
+            "flag": "told-all"
+          },
+          {
+            "id": "10B",
+            "label": "Say only what I saw and leave the ledger out",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": -2
+            },
+            "outcome_text": "I spoke, leaving out the ledger. Three carts, the smell of ginseng, the salt sacks stacked in the yard. And the cart man saying they had bought three gak.\n\n\"Three gak means the Injeong bell at the third gak of the Pig hour.\" Clerk Jeong paged through the record. \"So they are aiming at tonight. But how does one keeper stop that?\"\n\n\"I can only stop it if you help me, Clerk.\"\n\nHe watched me for a long time. \"Why do you not take out the ledger?\"\n\n\"I do not know what you mean.\"\n\nClerk Jeong laughed. \"Enough. For a child to know when to hide something from an adult, you have grown in one respect at least. I only wondered for a moment what you carry in your robe. Go. I will see you at the solstice dawn.\"",
+            "flag": "told-half"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Dec 20, night · Forecourt of the Bongnu Pavilion",
+        "situation": "Solstice eve. The night was deep, and I had come back to the pavilion. As I tried to pass the west gate of Gyeongbok Palace, a guard crossed his spear before me.\n\n\"Who walks at this hour?\"\n\n\"Makdong, keeper of the pavilion. I must look after the water clock tonight.\"\n\n\"Orders from Clerk Jeong. Nobody is to enter the pavilion tonight.\" The lamp wavered on the guard's face. \"Turn back.\"\n\nFootsteps came from behind. Big Lee of An's Shop stood there with two cart men. Clerk Jeong had gone into the pavilion a while ago. He and Old Park must be on the upper floor now. The old man is holding him off alone.\n\nBeyond the pavilion wall came the sound of an iron ball rolling. And the splash of water, thicker than usual. Someone had opened the channel wide.\n\nIn my hand I still held the wooden pass with the Bureau's name on it. Showing it would prove I belonged to the Bureau and make the guard open the gate, but the moment I showed it, it would also show that I was the man standing against the Clerk.",
+        "visual_prompt": "Joseon era palace side gate at winter midnight, a guard with a spear blocking a teenage timekeeper holding a small wooden pass, a merchant's servant and two cart men waiting in the shadows behind, lantern light on frost, tense, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "interior",
+          "shadow",
+          "dusk"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Strike the four instruments of the jade puppet (bell, drum, gong, iron) in the blinking order to signal Old Park.",
+          "hint": "Instrument numbers: 1 bell, 2 drum, 3 gong, 4 iron. Press them in the order they light up. (Keyboard: keys 1–4)",
+          "data": {
+            "rounds": [
+              [
+                0,
+                3
+              ],
+              [
+                2,
+                1,
+                0,
+                3
+              ]
+            ]
+          },
+          "win": {
+            "text": "Bell, iron. Then, after a beat, gong, drum, bell, iron. Bright metal rang through the pavilion. On the upper floor Clerk Jeong's hand stopped. Below, someone pushed the door open. A cane, and several pairs of footsteps.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "sent-signal"
+          },
+          "lose": {
+            "text": "I struck the gong first. At the clumsy sound Clerk Jeong turned his head. \"Who is there?\" The lamplight tilted up the stairs. I dropped low into the shadow.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I did not touch the instruments. If I sent a signal, I did not know what this man would do. The rush of water above only grew louder."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Push past the guard, run up, and grab Clerk Jeong's arm",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I shoved the guard's spear aside and ran. \"Out of my way!\" Shouts followed behind me, but it did not matter.\n\nWater thundered in my ears as I took the ladder two rungs at a time. On the upper floor Clerk Jeong was working a chain loose. I caught his arm. It was thin. The Clerk of the Bureau had only ever held a brush.\n\n\"Let go!\" He shoved me. My ribs hit the railing, but I did not let go.\n\n\"Leave it like this and the dawn bell rings three gak late. And in that gap the boat leaves Mapo. Is that what you wanted?\"\n\nHis hand stopped for a moment. In that moment the lower door opened and a cane sounded up the stairs.",
+            "flag": "grabbed-chain"
+          },
+          {
+            "id": "11B",
+            "label": "Back away from the gate, slip over the wall without the guard seeing, and go in",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I bowed to the guard and made to turn back. At the mouth of the alley I killed my footsteps, rounded the corner of the wall, and climbed the low wall beside the pavilion.\n\nMy knee hit the frozen ground as I dropped. I landed on the balls of my feet to soften it. Holding my breath, I crawled to the foot of the ladder.\n\nAbove, Clerk Jeong's voice came down. \"…so tonight it only needs to run slow.\" He was talking to himself. The sound of a chain coming loose came right over my head.\n\nI began to climb the ladder quietly. One rung, two. I prayed the wood would not creak under my feet.",
+            "flag": "slipped-in"
+          },
+          {
+            "id": "11C",
+            "label": "Take out the Bureau pass and demand that the guard come in with me",
+            "tags": [
+              "순응"
+            ],
+            "requires": {
+              "items_all": [
+                "jo-pass"
+              ]
+            },
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 4
+            },
+            "outcome_text": "I drew the pass from my robe and held it up to the guard. \"Makdong, keeper of the pavilion, Bureau of Astronomy. Did the Clerk order that nobody enter tonight? Then know this: someone upstairs is taking the clock apart. Come up with me.\"\n\nThe guard took the pass and his face stiffened. \"But the Clerk locked the door behind him…\"\n\n\"Then the lock is open. A pass has the right to summon a man. If I shout here, who does this gate answer to?\"\n\nThe guard hesitated, then lowered his spear. \"…Let us go and see.\" As he opened the gate, Big Lee of An's Shop stepped back. Together we ran for the ladder.",
+            "flag": "called-guard"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Dec 20, late night · Upper floor of the Bongnu Pavilion",
+        "situation": "Clerk Jeong did not step back. He laughed instead, the tired laugh of a man who had sat in this pavilion all evening.\n\n\"Makdong. If you take me here tonight, what happens? The Clerk of the Bureau sabotaged the water clock; the bells of Hanseong ran three gak late. So at dawn before the chief inspector, who gets the hundred strokes? The youngest with a key to the tower every night? Or the Clerk who directs the business of the Bureau?\" He spread both hands. \"Who would you believe? I have fed this city its hours for ten years. You turned seventeen only this year.\"\n\n\"So if I keep my mouth shut, you let me live.\"\n\n\"Not let you live. Put you back where you belong. After the solstice nothing happened at all. I seal the hole in the jar, you stay the youngest, and all winter I pay for your mother's medicine.\"\n\nHe took a sheet of paper from his robe and shook it out. A record sheet. Not the one on which I had written 'I slept'. On the fresh sheet was a line in an imitation of my hand. 'Keeper Makdong opened the water channel at night on the Clerk's orders.'\n\n\"I asked you a while ago, didn't I. Who exactly do you trust. One sheet of paper like this, and the master of tonight's story becomes you.\"",
+        "visual_prompt": "Joseon era water clock pavilion upper floor late at night, a cold official in a dark official robe holding up a paper slip toward a teenage timekeeper, brass puppet and four bronze instruments between them, flickering candle, sharp shadows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "interior",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Snatch the chain and shout at the top of my voice for help",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I reached out and snatched the chain. Clerk Jeong twisted my wrist. The veins stood out on the back of his hand.\n\n\"Help! Thieves in the pavilion! The water channel is open!\"\n\nMy voice filled the tower. Clerk Jeong reached to cover my mouth, then let his hand drop. Below, people came clattering up. Among the footsteps was the tap of a cane. Old Park.\n\n\"Too late, Clerk,\" I said, my arm still twisted. \"That sound carried past the pavilion wall.\"\n\nClerk Jeong released me and stepped back. In the lamplight his face wavered for the first time. He knew this was no longer something a single sheet of paper could cover.",
+            "flag": "yelled"
+          },
+          {
+            "id": "12B",
+            "label": "Point out, piece by piece, that the handwriting on his paper is not mine",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I held the paper close to the lamp. \"Clerk. When I write the character 水 I flick the end of the last stroke. Here it comes straight down. And the ink is still wet. You wrote it just now.\"\n\nClerk Jeong's eyes narrowed. \"What would a child know.\"\n\n\"Three years I have written water levels in the record every day. I know my own hand better than anyone.\" I folded the paper and put it in my robe. \"This paper has two witnesses. My handwriting, and your touch. Let us compare them tomorrow before the Inspector.\"\n\nHe took a step toward me. But then the iron ring sounded twice below. Someone had opened the door. Clerk Jeong's face went rigid.",
+            "flag": "pointed-forgery"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "Dec 21, before dawn · Courtyard of the Bongnu Pavilion",
+        "situation": "Before dawn on the solstice, the courtyard of the pavilion blazed with light. Chief Jo of the Bureau of Astronomy walked in with his retinue. Behind him came an inspector of the Censorate and old Choi of the Bell Tower. Old Choi gave me the smallest wink. It was he who had reported to the Censorate from the tower.\n\n\"We inspect the pavilion before the solstice rites.\" Chief Jo stroked his beard. \"So you are the Clerk. Tell me what happened here in the night.\"\n\nClerk Jeong stepped forward. \"Chief. This youngest keeper has been meddling with the jar every night. This dawn I caught him at it.\" He held up the paper I had supposedly written.\n\nThe courtyard went still. Old Park planted himself close beside me. The old man's hand was trembling. Chief Jo's eyes turned to me.\n\n\"So you are Makdong. Have you anything to say?\"\n\nI felt inside my robe. The thing wrapped in my handkerchief was still there.",
+        "visual_prompt": "Joseon era palace courtyard before winter solstice dawn, a high official in a dark robe inspecting with an inspector and a small crowd of clerks, a young timekeeper standing beside an old keeper, torchlight on frost, tense crowd, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "gate",
+          "people",
+          "evening",
+          "silhouette"
+        ],
+        "echoes": [
+          {
+            "flag": "kept-wax",
+            "label": "The lump of yellow wax wrapped in my handkerchief",
+            "line": "The beeswax I had scraped out from under the hole with my nail was wrapped in a handkerchief inside my robe. That yellow lump, still damp that day, I now spread out before the Chief. \"This is the wax that was plugging the hole in the lower jar. I scraped it out myself.\" For the first time Clerk Jeong's eyes wavered.",
+            "choice": {
+              "id": "13C",
+              "label": "Take out the wax from my handkerchief and lay it beside the cuff of Clerk Jeong's sleeve",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 6
+              },
+              "outcome_text": "I spread the handkerchief and laid the wax on a stone in the courtyard. The yellow lump still glistened with moisture.\n\n\"Chief. This is what I scraped out of the hole at the bottom of the lower jar myself. Somebody was plugging it until dawn yesterday.\"\n\n\"And what is that proof of?\" Clerk Jeong said.\n\n\"Beeswax is not used in this pavilion. Which means it was brought in from outside this house.\" I turned my head. \"Clerk. Would you show us the cuff of your sleeve?\"\n\nClerk Jeong unconsciously hid his sleeve behind his back. But it was already too late. In the lamplight, yellow wax was smeared on the end of his cuff. On Old Park's nails, and on the sleeve I had seen that dawn, the same stain sat in the same place.\n\nThe smile vanished from Chief Jo's face. The courtyard froze like ice."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Show the Chief the hole in the jar and the marks of the float with my own hands",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 5
+            },
+            "outcome_text": "I went down to the jar room and lifted the lid. \"Chief. Look at the bottom of this jar.\"\n\nThe lamp came close and a small hole showed in the scale-covered bottom. It was the place I had rubbed clear yesterday. Chief Jo bent and looked for a long while. \"A hole. Who made it?\"\n\n\"It is plugged now. But what plugs it is beeswax. There is no beeswax in this pavilion.\"\n\nClerk Jeong stepped in. \"Chief. The boy could have cut it and plugged it himself. He is the one who lays hands on the jar.\"\n\n\"Then why, Clerk, did you say nothing when you saw me standing before this hole last night?\"\n\nChief Jo turned his head. Clerk Jeong swallowed his answer. The torches in the courtyard wavered in the wind.",
+            "flag": "showed-hole"
+          },
+          {
+            "id": "13B",
+            "label": "Watch the Chief's mood and bow my head as if the Clerk were right",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -5,
+              "reputation": -3
+            },
+            "outcome_text": "I bowed my head. \"…I fell asleep on watch.\"\n\nClerk Jeong nodded in satisfaction. \"A child. I will see him properly instructed.\"\n\nChief Jo stroked his beard and looked from one of us to the other. \"Hm. We cannot have this on the solstice dawn. Makdong, from tonight the Clerk himself will write the record.\"\n\n\"…Understood.\"\n\nOne by one the people in the courtyard dispersed. Old Park let out a very small sigh beside me. I kept my head up. As the Chief turned away, Clerk Jeong looked at me once and smiled. It was not the smile of a man who had won. It meant that I now sat on top of his paper.\n\nThe handkerchief inside my robe felt as heavy as stone.",
+            "flag": "bowed-head"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Dec 21, before dawn · Jar room of the Bongnu Pavilion",
+        "situation": "The Chief came down to the jar room with the others. The lamp followed him in and lit the wet rim of the jar.\n\n\"Where is the hole?\"\n\n\"At the bottom of the lower jar. It is under the scale and hard to see.\"\n\nClerk Jeong stretched out an arm. \"Chief, will you believe every word this child says? A hole can be scratched anywhere. The one who laid hands on the jar is the boy who held the key every night. I only came to catch him at it.\"\n\nChief Jo looked down at me. \"That also makes sense. From your words alone no one can tell who is right. Do you have other evidence?\"\n\nClerk Jeong looked at me with contempt. He thinks I am a boy who writes only numbers on the record every night. But inside my robe I carried Old Park's ledger. Dates and hours. The days the hole was sealed and the days it was cut open again. A ledger whose dates matched exactly the days Clerk Jeong entered the pavilion.\n\n\"I do,\" I said, and reached into my robe.",
+        "visual_prompt": "Joseon era water jar cellar before winter dawn, an official and an inspector examining a wooden water jar with a lantern, a young timekeeper reaching into his robe for a ledger, a cold clerk standing stiffly, wet stone floor, tense, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "seal",
+          "table",
+          "desk"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Testify before the Censorate inspector from beginning to end as I saw it",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 8,
+              "reputation": 7
+            },
+            "outcome_text": "I drew a breath and began at the start. The Injeong bell ringing three gak late the night before last. The water standing half a span low at midnight. The smell of wax on my nail. The hole in the bottom of the jar. And the carts on solstice night and Mapo Ferry.\n\n\"Clerk Jeong meant to ring the Injeong bell at the third gak of the Pig hour. In those three gak the ginseng carts of An's Shop would slip out to Mapo. If I had not stopped it, this city's night would have been three gak longer at dawn today.\"\n\n\"A story he made up,\" Clerk Jeong said.\n\n\"Then why, Clerk, did you order the guard to keep me out of the pavilion last night? Why did you write this dawn, in my name, that I opened the water channel?\"\n\nClerk Jeong could not answer. Chief Jo stood with his arms folded, looking down at him.",
+            "flag": "testified"
+          },
+          {
+            "id": "14B",
+            "label": "Have Old Park tell everything and stand behind him myself",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "I gave Old Park's back one push. The old man came forward a step on his cane. Everyone gathered in the courtyard held their breath.\n\n\"Chief. I am Park, the old clock keeper.\" The old man's voice did not tremble. \"That hole appeared eleven months ago. I sealed it every night. Even sealed, it was opened again by morning. This dawn I finally saw the hand that did it.\"\n\n\"Whose hand?\"\n\nThe old man turned. The lamplight lit Clerk Jeong's face. \"That man's. Last night, while I was below, he worked the chain loose upstairs. When I got up, the water channel was already open.\"\n\nClerk Jeong laughed. \"An old man's fancy. Did I come at midnight last night? The pavilion lock is not even mine.\"\n\n\"The lock was changed ten years ago by you, Clerk. The new keys are held only by you, by me, and by this youngest.\"\n\nThe Chief's eyes narrowed.",
+            "flag": "oldman-spoke"
+          },
+          {
+            "id": "14C",
+            "label": "Open Old Park's ledger and match the dates with the days the hole was cut",
+            "tags": [
+              "정직"
+            ],
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            },
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 7,
+              "reputation": 8
+            },
+            "outcome_text": "I opened the ledger. Old Park's writing crowded the lamplight. \"Chief. This ledger is what Old Park wrote every night. The day he sealed the hole in the jar, the day it was cut again, the hour he sealed it.\"\n\n\"What does that prove?\"\n\n\"You told me yesterday, Clerk, that you first discovered the hole last night.\" I opened the first page. \"But the ledger says it was sealed from eleven months ago. And the day after every seal it was cut open once more. From the month you were posted here, Clerk.\"\n\nClerk Jeong opened his mouth and stopped. Chief Jo took the ledger and turned the pages slowly from the first. His hand stopped halfway.\n\n\"Clerk Jeong. Last twelfth month. The month you took office.\"",
+            "flag": "showed-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Dec 21, dawn · Courtyard of the Bongnu Pavilion",
+        "situation": "Day was breaking. The first light of the solstice climbed over the courtyard wall. Clerk Jeong was handed over to the Censorate inspector. As he was led away he looked back at me once. In that look there was no anger. Strangely, there was something like relief. Perhaps because after ten years he could stop playing hide and seek.\n\nChief Jo stood before the jar room stroking his beard. The carts of An's Shop had been stopped at the mouth of Jongno by the Censorate, and the ginseng sacks seized where they stood. Master An had not yet been caught. He had gone somewhere last night, and no one seemed to know where.\n\n\"Makdong.\" Old Park tapped my shoulder with his cane. \"Now go to the Bell Tower and ring the dawn bell. Today you ring it.\"\n\n\"Me?\"\n\n\"You set the clock.\" The old man laughed. \"The city strikes twenty-three strokes, and the remaining ten you strike. From tomorrow you are going to be keeping this pavilion anyway.\"\n\nI stopped on the way to the Bell Tower. The pavilion key was still in my hand. Behind me the men of the Bureau were mumbling among themselves. The Chief said to me, \"In return for setting today's hour, I will raise you to full keeper.\"\n\nIn that moment I thought of something I had never once thought before. Leaving the pavilion.",
+        "visual_prompt": "Joseon era water clock pavilion courtyard at winter solstice sunrise, a teenage timekeeper holding a brass key at dawn light, an old keeper with a cane smiling beside him, palace eaves and frost in gold light, a crowd dispersing in background, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "light",
+          "hills",
+          "hope",
+          "evening"
+        ],
+        "echoes": [
+          {
+            "flag": "sister-told",
+            "label": "My sister Oki, who brought the word from An's Shop",
+            "line": "The thing my sister told me last evening stayed in my head. 'On solstice night, when the bell rings three gak late, the carts go to Mapo in that gap.' Without that one sentence, which she carried out of An's Shop at the risk of her life, I would not have known where the carts were going. My sister was standing at one side of the courtyard, looking toward me. She had run over from the sewing room. \"Makdong. That man is the Master. I saw him hide behind the storehouse just now.\"",
+            "choice": {
+              "id": "15C",
+              "label": "Point to the back of the storehouse where my sister pointed and shout to seize Master An",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -3,
+                "luck": 7,
+                "reputation": 6
+              },
+              "outcome_text": "I pointed where my sister was pointing. \"There! Master An is hiding behind the wall of the storehouse!\"\n\nThree Censorate soldiers ran. A moment later shouts broke out by the wall corner, and a man in a silk robe smelling of ginseng was dragged out. It was Master An. He was smiling to the end.\n\n\"Never having had to silence a child's mouth, I am out of practice.\"\n\n\"My mother taught me,\" I said. \"Don't lay hands on what belongs to someone else.\"\n\nMy sister came and stood beside me. Her hand was cold. I held it. Fresh dawn air poured in from the Bell Tower."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Accept the post of full keeper and strike the last ten strokes of today's dawn bell",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 6,
+              "reputation": 6
+            },
+            "outcome_text": "I bowed my head. \"…Understood.\"\n\nI took hold of the bell rope, and the iron handle was cold as ice. Old Choi counted beside me. \"Twenty-one, twenty-two, twenty-three…\" Then I took up the strokes. Twenty-four, twenty-five… thirty-three.\n\nThe bell rolled over the frozen palace walls and settled into every alley of Hanseong. The gates opened, and people carrying water jars poured out through them. Today is three gak shorter than yesterday. Exact instead.\n\nThat evening I sat before the jar in the pavilion. I took the brush Old Park handed me and wrote the first line of the record. 'Solstice. Water on the stroke.' Then I pressed my fee into my sister's hand as she left to buy our mother's medicine.",
+            "flag": "stayed-keeper"
+          },
+          {
+            "id": "15B",
+            "label": "Set the key down and leave the pavilion to walk a new road",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "I set the key down on a stone in the courtyard.\n\n\"Chief. I will not stay here.\"\n\n\"Why not? You know this pavilion better than anyone.\"\n\n\"For eleven months I kept this tower with a lie. Now I have learned how to blame a clock, and how to lie.\" I bowed my head. \"The hours will ring again, but I want to keep them from somewhere else.\"\n\nThe Chief looked at me for a long time, then nodded. \"Wherever you go, do not forget this story.\"\n\nPassing the Bell Tower I heard the bell at my back. Twenty-six, twenty-seven… thirty-three. And the dawn of Hanseong woke. My sister was waiting at the back gate. \"Where are you going?\" \"I don't know. Our mother's medicine first.\"",
+            "flag": "left-pavilion"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1450-clock-truth",
+      "title": "A Water Clock Does Not Lie",
+      "hint": "Write down the hole in the jar, the wax, and the numbers in the record exactly as they are. Four or more honest choices and a name that stands high, and the title stays behind.",
+      "condition": {
+        "min_stats": {
+          "reputation": 56
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The Ten Strokes After Twenty-Three",
+      "description": "Clerk Jeong and Master An were both locked in the Censorate, and the water clock was rebuilt that spring. Makdong became full keeper, and from then on he rang the Bell Tower himself every dawn. At the head of the record he wrote the same words: 'The water did not lie.' Old Park gave him his lifelong brush one day and went home to his village. With it Makdong wrote yesterday's hour every morning, and it took three years to wash the wax from under his nails. Of the thirty-three dawn strokes, people said, twenty-three belong to the bell keeper and the last ten to whoever kept the city's hour true.",
+      "condition": {
+        "min_stats": {
+          "reputation": 66,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "jo-ledger"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Youngest Keeper Who Won Back the Bell",
+        "description": "Clerk Jeong was stripped of his post and handed to the State Tribunal, and Master An was locked in the Censorate with his ginseng. Old Park kept his place as head keeper, and Makdong became full keeper. After that, the bottom of the pavilion jar was marked each morning with the float's sign and with whoever had opened the water channel that night. The bells of Hanseong never missed their hour again. People said that winter that a hand had tried to steal three gak of the city's night. No one spoke its owner aloud, but the new keeper wiped the jar every night and looked under his nails every time.",
+        "condition": {
+          "min_stats": {
+            "reputation": 60,
+            "luck": 54
+          }
+        }
+      },
+      "normal": {
+        "title": "The Keeper Who Kept the Hour",
+        "description": "Clerk Jeong was driven out of the Bureau and the ginseng carts were seized. Makdong kept his place as the youngest. But the Chief called the affair a misunderstanding by the Clerk and did not let it grow, and Master An was never caught. The hole in the pavilion jar came back again, tapping every night. Each time Makdong sealed it with beeswax and wrote the numbers in the record before dawn. Some nights ran three gak late; some were on time. Makdong came to know the difference by his fingertips. A water clock does not lie. Only people do.",
+        "condition": {
+          "min_stats": {
+            "reputation": 46
+          }
+        }
+      },
+      "bad": {
+        "title": "The Name Written on the Record",
+        "description": "Makdong was entered in the books as 'the keeper who slept on watch and missed the hour' and thrown out of the pavilion. By morning someone had sealed the hole in the jar. The Injeong bell rang on time all that winter, and no one in Hanseong noticed anything. Only there had been a boat that left Mapo Ferry by night with twenty geun of ginseng aboard. Makdong began sweeping the courtyard of a big shop on Jongno. One evening, when the bell sounded unusually late, he stopped his broom for a moment. Then he began to sweep again.",
+        "condition": {}
+      }
+    }
+  }
+}
