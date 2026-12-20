@@ -1,0 +1,1149 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-21",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-20T23:20:32+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1899, Hanseong: The Fireman Who Kept the First Lights",
+    "meta_description": "Hanseong's first street lamps go dark for ten minutes every night. The spare meter needle jumps to 7, and beyond the wall someone is selling ice. Three days of Myeongsu, night stoker, winter 1899.",
+    "keywords": [
+      "1899 Hanseong",
+      "power station",
+      "night stoker",
+      "first electric lamps",
+      "time travel"
+    ],
+    "og_title": "1899, Hanseong: The Fireman Who Kept the First Lights",
+    "og_description": "Someone tapped the spare circuit. A copper wire through the chimney wall crosses two walls to the ice machine of the very man who petitions against electric light.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-21"
+  },
+  "sns_promo_post": {
+    "text": "Hanseong, 1899. The first electric lamps on Jongno went dark for ten minutes every night. A strange wire on the spare circuit, ice sold across the wall. Fifteen scenes. #AnUnlivedToday #Hanseong1899 #FirstLights",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Hanseong1899",
+      "#FirstLights"
+    ]
+  },
+  "game_data": {
+    "era_title": "1899, Hanseong: The Fireman Who Kept the First Lights",
+    "era_hook": "Each night Jongno's first lamps go dark for ten minutes. In that dark, across the wall, someone sells ice.",
+    "era_intro": "Twelfth month of 1899, the power station outside the East Gate of Hanseong.\n\nElectric light has only just come to the city. Twenty-eight street lamps stand along the Jongno main road, and a wire reaches only a few government offices and a few wealthy houses. People call that light 'ghost fire' and bow their heads on the night road; children call it 'a star come down to earth.'\n\nI am Myeongsu, nineteen, the night stoker of this power station. Every night I shovel coal into the boiler mouth, watch that the steam boiler's needle does not cross the red line, and raise and lower the three brass knife switches on the machine-room switchboard. Jongno, Government, and Spare. My monthly wage is eight won; my mother's medicine costs three.\n\nSix months ago Old Cheon, who had spent his life tending engines on Incheon steamships, brought me to this workplace. He always says the same thing. \"Steam does not lie. What lies is the hand laid on top of it.\"\n\nBut ten days ago, every night when the second watch passes, the Jongno lights go out for about ten minutes. People call it 'the hour the stars hide.' The power station says the dynamo is old. But the boiler pressure was fine, and the dynamo turned without a sound.\n\nFour days ago, in that darkness, the rice-cake granny crossing the corner by the pharmacy was hit by a cart. She is Bongpal the newsboy's grandmother.\n\nAnd three days from now at dawn, the inspector sent down from the government comes to examine the power station.",
+    "era_visual_style": "1899 Joseon Korea steam power plant at night, coal-fired boiler, humming dynamo, young Korean stoker in padded work clothes, amber street lamps over tiled roofs, copper wires, frost, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1899년 한성 전등소",
+      "첫 전등",
+      "밤마다 꺼지는 전등"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "A single seal stamped on the statement makes the ten minutes of night my own sleep, and I am driven from the power station.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Night of Dec 18 · Machine room of the power station",
+        "situation": "The drum that marks the second watch sounded from the Jongno side. I opened the furnace door and shoved in a full shovel of coal. Sparks flared, and behind me the dynamo hummed low.\n\nThen it happened. On the switchboard fixed to the machine-room wall, a tick, tick. Not the brass knife switch of the Jongno circuit, but the meter beside it. The needle of the little meter marked 'Spare' jumped from zero to seven in one leap. The Jongno meter dropped to zero in turn.\n\nI looked out the window. Beyond the wall, the sky over Jongno flushed red for a heartbeat, then died to ash gray. Twenty-eight stars had closed their eyes at once.\n\nOld Cheon's stool was empty. He had gone off to 'check the coal shed' quite a while ago. Behind the coal heap something scraped like dirt being dug, and somewhere there was a burning smell. Not tallow. The fishy smell that hung in the yard on the day lightning struck.\n\nThe spare circuit is the empty slot the president always boasts about. 'A line we have not laid yet.' Right now, someone is pushing current into that empty slot.",
+        "visual_prompt": "1899 late Joseon power plant machine room at night, teenage stoker before a glowing coal furnace, slate switchboard with brass knife switches and gauges, lantern receding beyond the window, amber street lights dying over tiled roofs, frost, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "interior",
+          "window"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Dig through the coal heap to see what the spare circuit really is",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I put down the shovel and went around behind the coal heap. When I pushed the coal aside with my hands, a heavy brass handle caught in my fingers.\n\nIt was the knife switch of the spare circuit. This was not where it belonged. A fresh hole had been cut in the stone wall, a thick copper wire pulled through it, and the wire was climbing up beside the chimney. I touched the blade. Still warm. A hand had lifted it only moments ago.\n\nCopper filings glittered on the boiler-room floor. Someone had cut this wall today, in broad daylight.\n\nA cough came from behind me. Old Cheon. \"What are you doing back there, Myeongsu?\"\n\nHis face was covered in coal soot, and only his eyes were strangely bright.",
+            "flag": "saw-switch"
+          },
+          {
+            "id": "1B",
+            "label": "Hold your post and write the meter reading and the hour in the ash",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I kept my grip on the shovel and did not leave my place. With the poker I wrote the hour and the numbers in the ash. Second watch, three marks. Spare, seven. Jongno, zero. Ten minutes later the Jongno meter climbed back to where it belonged.\n\nWhat had never happened twice was now repeating ten nights running, at the same hour. The dynamo was fine. The steam needle did not waver. Where the current went is known not by the boiler but by the switchboard.\n\nFootsteps. Old Cheon came back from the coal shed and looked over my shoulder at the numbers in the ash.\n\n\"Writing what?\"\n\n\"Boiler pressure.\"\n\nThe old man stared at the figures for a while, then went back to his stool without a word.",
+            "flag": "logged-meter"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning of Dec 19 · Office of the power station",
+        "situation": "In the morning Clerk Lee called me into the office. A kettle mumbled on the brazier, and on the desk lay two sheets crowded with brush writing.\n\n\"Where were you at the second watch last night?\"\n\n\"At the boiler, sir.\"\n\n\"And Engineer Cheon?\"\n\n\"…He said he was going to the coal shed.\"\n\nClerk Lee straightened his glasses and slid a sheet toward me. 'Engineer Cheon Dusik, night duty, tapped the spare circuit without leave and drained off electric current.' Below, in smaller hand: 'By the engineer's error the dynamo stopped and the street lamps went out for ten minutes.'\n\n\"The inspector comes in three days. By then the company needs someone to apologize for. You have been here three months. That old man has been here ten years.\"\n\nJust then a child's voice burst from the yard. Bongpal, the newsboy, was hanging on the gatekeeper. \"Who's paying for my grandmother's leg! Because your lights went out!\"",
+        "visual_prompt": "1899 Joseon electrical company office in winter morning, stern clerk in round glasses and black frock coat pushing a brush-written statement across a wooden desk, teenage stoker standing before him, charcoal brazier and kettle, pale light through paper windows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "interior",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Tell it exactly as it was: the spare meter needle jumped last night",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "I did not push the paper back. I opened my mouth. \"At the second watch last night, three marks, the spare meter needle jumped from zero to seven, sir. The Jongno meter fell to zero. It came back ten minutes later.\"\n\nClerk Lee's brush stopped.\n\n\"Spare? Spare is an empty slot. A line we have not laid.\"\n\n\"That may be what the board says, sir. But the needle moved.\"\n\nHe looked at me for a long time. I could almost hear the eyes behind his glasses doing sums. Then he pressed his brush down and wrote. 'Spare circuit — verify.'\n\n\"Understood. Go. But tomorrow, before the inspector, I will hear those words again.\"\n\nAs I shut the door, he had already turned his head back to the brazier.",
+            "flag": "told-spare"
+          },
+          {
+            "id": "2B",
+            "label": "Bow your head as if you saw nothing",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "I bowed my head. \"I only watched the boiler, sir. I don't know about anything else.\"\n\nClerk Lee nodded in satisfaction and pushed a few coins across the desk. \"Sensible. Buy charcoal on your way home. And say nothing in front of the inspector. A young stoker stepping forward will only hurt the company.\"\n\nThe coins in my hand were cold. Out in the yard Bongpal was still shouting at the gatekeeper. I went inside with that sound in my ears.\n\nThat evening the spare meter needle jumped to seven again. This time I pretended not to see.",
+            "flag": "kept-mum"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Afternoon of Dec 19 · Behind the chimney",
+        "situation": "By afternoon the machine room was quiet. Old Cheon had gone off somewhere, and Clerk Lee had gone to inspect the fires in the main building.\n\nI walked to the wall beside the chimney. The very spot from last night. Between the bricks and the chimney, black soot lay as thick as a finger. Only where someone had cut a hole and wiped the wall down by hand was the soot piled especially deep.\n\nI rolled up my sleeve. One pass with a wet rag, one pass with my nails.\n\nSomething caught under the soot.",
+        "visual_prompt": "1899 late Joseon power plant, teenage Korean stoker kneeling behind a brick chimney in winter afternoon, wiping thick black soot from the brick wall, a copper wire disappearing into a fresh hole, coal dust in pale daylight, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "afternoon",
+          "window",
+          "shadow"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the black soot off the chimney wall and uncover what is hidden beneath.",
+          "hint": "Rub the covered area with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "A fresh hole cut through the chimney wall — one thick copper wire and one thin wire slipping out past the wall",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "As the soot came away, a newly cut hole showed in the brick. Two finger-widths across. A thick copper wire ran out toward the wall, and beside it a thinner wire had been spliced on separately. Yellow grease was smeared on the wire's skin. Someone joined this line today.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-hole"
+          },
+          "lose": {
+            "text": "Soot got in my eyes and I could not see. Tears ran as I rubbed with the back of my hand, but the hole was still half buried in the dark.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the rag down. If I poke around in the soot and someone sees me, I will have no excuse. I turned my back on the wall and walked away."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Climb the wall along the copper wire and see where it goes",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I climbed onto the coal crate and hooked my hand over the wall. The thick copper wire crossed the top of the wall and dropped into the alley behind. Neobi-gol. The poor alley where children fall into puddles at night.\n\nBut something was wrong. Beside the thick wire dropping into Neobi-gol, one more wire showed, thicker and blacker, wrapped in rubber. At the end of the alley that wire crossed one more wall. Beyond that wall is Magistrate Min's house. The largest tiled-roof house in the quarter, the home of the man who taught the neighbors that 'western fire is a ghost light.'\n\nMy hands went cold. Something stirred below the wall. I scrambled down and held my breath. My heart pounded up into my skull.",
+            "flag": "traced-wire"
+          },
+          {
+            "id": "3B",
+            "label": "Leave the hole and the wire as they are and watch who comes",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I turned the brick back into place and wiped my handprints off with the rag. Then I spread the soot back over it and made the wall look as if nothing had ever happened.\n\nSeal the hole and the Jongno lamps would shine again. But the moment I did, whoever pulled that wire would notice. They would cut it again. I should catch them then.\n\nI let a little dirt fall between the wall and the chimney as a marker. Tomorrow morning I would see if it had been stepped on, or if the wire had been swapped for a new one.\n\nStill, tonight Jongno would go dark for ten minutes again. And while I watched those ten minutes, someone would come back to this spot.",
+            "flag": "watched-hole"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Evening of Dec 19 · Machine room",
+        "situation": "Eight in the evening. I was squatting before the furnace mouth, feeding in coal. Old Cheon came and squatted down beside me. A trace of liquor on his breath.\n\n\"Myeongsu. When you can't see the road at night, what do you light your way with?\"\n\nAn odd question. \"…A glass lantern, sir.\"\n\n\"A lantern. One drop of oil, one star.\" He stared into the furnace a while, then laughed. \"But that electric lamp doesn't eat oil. It just sits there and shines. It's not that a man makes it bright. It stays bright as long as a man doesn't turn it off. A strange thing, really.\"\n\nHe took roasted chestnuts from his pocket and put two in my hand. The gaps under his nails were pitch black. In the black soot, on one little finger only, a powder shone strangely blue. Copper verdigris.\n\n\"Touch that switchboard up there and your fingers sting, don't they. That thing has burned me three times already. It means the wire is alive.\"\n\n\"Sir.\" I said. \"Someone lifted the spare switch last night and left it up.\"\n\nThe hand peeling a chestnut stopped.",
+        "visual_prompt": "1899 late Joseon power plant boiler room in evening, bearded older Korean engineer in sooty work clothes squatting beside a teenage stoker by the glowing furnace mouth, roasted chestnuts in rough hands, warm firelight on worn faces, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "interior",
+          "lantern",
+          "warm",
+          "night",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Look Old Cheon in the eye and ask who lifts the spare switch every night",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "The chestnut I had not eaten went cold in my hand. Old Cheon sat still for a long while, then tossed the shell into the furnace.\n\n\"Come out to the back yard at ten tonight. There's something you need to see.\"\n\nThat was all he said before he stood. He turned his back and walked off before I could ask anything. The back of a man who had spent his life tending engines on Incheon steamships looked a little more bent tonight.\n\n\"Sir, where are you going?\"\n\n\"Boiler. Bank the fire high. Tonight will be a bit dark.\"\n\nWind blew in past the door. Out toward Jongno, the lights of the pharmacy were going out one by one.",
+            "flag": "asked-master"
+          },
+          {
+            "id": "4B",
+            "label": "Say nothing, feed more coal, and fix the copper verdigris on his nails in your mind",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I nodded and turned my eyes back to the furnace. I loaded the shovel with more coal. Old Cheon sat beside me a while, then rose and went back to his stool.\n\nThe chestnuts went into my pocket, shells and all. The blue powder left on his nail smeared across my palm. Copper verdigris like that comes from handling copper wire. Only a man who had been handling that hole in the wall long before today would have it.\n\nSir, whatever you are doing, you told me tonight at ten you would show me something. I did not miss a single word of that.\n\nOnly, it crossed my mind that you might already know what I saw. Whoever piled the soot so thick on the wall this afternoon, that is.",
+            "flag": "noted-hand"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Nine at night, Dec 19 · Office of the power station",
+        "situation": "At nine in the evening Clerk Lee hurried out somewhere, leaving a bundle of envelopes on the desk.\n\n\"These go up for the inspector, so file them in the right slots. The Jongno main street goes to 'Jongno'; anything requested by official document from a government office goes to 'Government'; a house the line doesn't reach or a family that can't pay dues goes to 'Hold.'\"\n\nThe door shut, and I was alone in the office. Each envelope was marked in red ink: 'Petition for installation.' Requests to bring in the electric light.\n\nBeside the desk three wooden pigeonholes were nailed in a row. I picked up the envelopes one by one. My fingertips trembled. Somewhere in here, I felt, was a name that had been circling in my head for days.",
+        "visual_prompt": "1899 Joseon electrical company office at night, teenage stoker standing alone at a wooden desk sorting petition envelopes into three wooden pigeonhole slots by candlelight, stacks of brush-written Korean papers, brass inkstone, dark quiet room, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "office",
+          "night",
+          "window",
+          "quiet",
+          "interior"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "File the installation petitions stacked on the desk into the right slots.",
+          "hint": "Drag a petition (or tap it) into the right slot. Three mistakes allowed.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "street",
+                "label": "Jongno main street",
+                "icon": "燈"
+              },
+              {
+                "id": "office",
+                "label": "Government office",
+                "icon": "官"
+              },
+              {
+                "id": "hold",
+                "label": "Hold · cannot install",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "One street lamp before the Jongno pharmacy",
+                "note": "4th post on the main road · paid by the city",
+                "bin": "street"
+              },
+              {
+                "id": "c2",
+                "label": "Two lamps before the Gyeongmucheong police office",
+                "note": "Requested by official document",
+                "bin": "office"
+              },
+              {
+                "id": "c3",
+                "label": "Ongnyeon of Neobi-gol — one bulb for the night school",
+                "note": "No dues · the line does not reach",
+                "bin": "hold"
+              },
+              {
+                "id": "c4",
+                "label": "Magistrate Min's house — one line to the main quarters",
+                "note": "Double fee · beyond the wall",
+                "bin": "hold"
+              },
+              {
+                "id": "c5",
+                "label": "One street lamp before the prison",
+                "note": "Requested by official document",
+                "bin": "office"
+              },
+              {
+                "id": "c6",
+                "label": "One street lamp beside the Jongno barbershop",
+                "note": "6th post on the main road · paid by the city",
+                "bin": "street"
+              }
+            ]
+          },
+          "win": {
+            "text": "The petitions were all filed. But at the bottom two slipped into my hand. The petition for a night-school bulb in Neobi-gol, and the petition for a line to Magistrate Min's main quarters. Both had 'Refused' written on them in Clerk Lee's red brush.",
+            "stat_change": {
+              "luck": 2
+            },
+            "flag": "sorted-apps"
+          },
+          "lose": {
+            "text": "I filed one petition wrong. If Clerk Lee comes back and even one envelope sits in the wrong slot, he will know at once that I went through these papers tonight.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the bundle on the desk and backed out. Poking through another man's papers and getting caught leaves you with no excuse."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Slip Ongnyeon's and Magistrate Min's petitions out and tuck them inside your robe",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I drew out two sheets, folded them, and put them inside my robe. The paper was cold.\n\nOn Magistrate Min's petition it said: 'One line to the main quarters. Electric fee to be paid double.' And beside it, in Clerk Lee's hand: 'The house that called the electric light a ghost fire in public. Refuse and return.'\n\nThe Neobi-gol petition had one line ruled out in red: 'No dues.' I filed the rest and put the desk back the way it was.\n\nThe petition of the wealthy man across the wall who would pay double for electricity. And the alley turned away because the line couldn't reach. What Old Cheon meant to show me at ten tonight — I thought I was beginning to understand.",
+            "flag": "kept-petitions"
+          },
+          {
+            "id": "5B",
+            "label": "File the petitions as they are and memorize only what they say",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I closed the pigeonholes and set the desk back the way it was. The papers stay. If a paper goes missing, Clerk Lee looks for me first.\n\nBut I burned the contents into my mind. Magistrate Min's house — one line to the main quarters, double the fee. Reason for refusal: the house that called the electric light a ghost fire in public. Neobi-gol — no dues, line not laid.\n\nA curious thing. The man who hated electric light most in the world wanted electricity most in the world.\n\nThe office clock struck ten. Time to go out to the back yard.",
+            "flag": "remembered-petitions"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Ten at night, Dec 19 · Back yard of the power station",
+        "situation": "At ten I went out to the back yard. There was no moon. The shadow of the chimney lay long across the wall.\n\nOld Cheon was not there. But the coal shed door stood half open, and from inside came a low sound. Like someone breathing. No — like wind scraping through the gap of the door.\n\nOn a nail beside the boiler hung twelve bronze keys. The shed key is one of them. Worn smooth by handling, the brass of the shed key is the most polished of all. The spot Old Cheon touched every night.\n\nI took the key and held it. Open this door and inside would be whatever he had meant to show me. Or whatever he had meant to hide.",
+        "visual_prompt": "1899 late Joseon power plant back yard at moonless night, teenage stoker holding a ring of twelve bronze keys before a padlocked coal shed, chimney shadow stretching over a low wall, frost on the ground, dim lantern light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "quiet",
+          "interior"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the old padlock on the coal shed.",
+          "hint": "Choose a key, fit it in the hole, and turn the handle. (Keyboard: Enter to fit, ←→ to turn)",
+          "data": {
+            "cue": "Twelve keys hang on the nail beside the boiler. Find the polished brass key worn smooth by a hand.",
+            "keyLabel": "Key"
+          },
+          "win": {
+            "text": "The padlock went 'clack.' Inside the shed, instead of sacks of coal, stood one old wooden chest. I raised the lid and out came a cheap ruled notebook and a bundle of slips in children's handwriting.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "opened-shed"
+          },
+          "lose": {
+            "text": "The old key would not turn in the padlock. I twisted too hard and only rust flakes rubbed off in my hand. The shed door did not budge.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I hung the key back in its place and walked out of the back yard. If he did not mean to show me whatever it is, I have no reason to be the first to open that door."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take the notebook and the slips from the chest and ask Old Cheon straight to his face",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "The notebook in the chest was a cheap one with ruled lines. One line for each date. 'Dec 8, second watch, on. Dec 9, second watch, on…' Ten days of entries, neat and exact.\n\nThe slips were in children's handwriting. 'Uncle Cheon, thank you for turning on the light again yesterday. I read my book.' 'Mister, I learned to write my name.'\n\nOld Cheon stood alone at the corner of the back-yard wall. Seeing the notebook in my hand, he was not even surprised. \"So you found it.\"\n\n\"Sir, what is this?\"\n\n\"Neobi-gol has no street lamp. The petition we sent to the company came back stamped 'No dues.' The stone bridge at the alley mouth has collapsed, and last month a child fell into a puddle at night. So I spliced one line onto the spare wire. One wire would light one bulb.\"\n\n\"Then why does Jongno go out?\"\n\nThe old man could not answer. \"…It's only one bulb. I thought the dynamo was just old.\"",
+            "flag": "asked-master-shed"
+          },
+          {
+            "id": "6B",
+            "label": "Put the notebook back where it was and slip out as if you never came",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I put the notebook and the slips back in the chest and lowered the lid. I turned the key, locked it, and hung the key on the nail pressed in the same way as before.\n\nBut the last page stayed in my eyes. 'Dec 14, second watch, on. Today the rice-cake granny was hit by a cart before the pharmacy. Did the light I turned on cause it. Should I stop from tomorrow. But those children…' The ink had bled.\n\nAs I left, footsteps. Old Cheon was on his way back. I pressed myself into the shadow of the wall and held my breath. The old man glanced once at the shed door and went inside as if he knew nothing.\n\nI will say nothing to him today. But tomorrow I will go and see Neobi-gol with my own eyes.",
+            "flag": "hid-notebook"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Daytime, Dec 20 · Neobi-gol night school",
+        "situation": "Neobi-gol was one alley in from the wall behind the power station. Low thatched shacks pressed in on both sides, and in the middle of the alley lay a frozen puddle. When children ran past it and slipped, someone had to take their hand and pull them up.\n\nAt the end of the alley stood a shed leaning on board props. Over the door hung a sign written on hanji paper. 'Neobi-gol Night School.'\n\nInside, two children and one laborer back from the night shift sat on improvised stools. Above them hung a single bulb from the ceiling, dark in the daytime. The bulb was new, and the wire leading from it climbed the wall toward the power station beyond.\n\n\"Did you come from the power station?\"\n\nA woman's voice. Someone who looked about twenty stood watching me, chalk in hand. Ongnyeon. Old Cheon's niece, the one he was always boasting about.\n\n\"You could put a light in here on your way out. We were told there were no dues. We've asked twice already.\"",
+        "visual_prompt": "1899 Korea poor alley at frozen winter midday, young woman teacher holding chalk in a lean-to night school shed, children and a laborer on low benches, a single bare hanging bulb, frozen puddle outside, laundry and patched roofs, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "street",
+          "people",
+          "day",
+          "market",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Ask Ongnyeon whether Old Cheon lights the lamp here every night",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "I nodded, then shook my head. \"I came about Old Cheon.\"\n\nOngnyeon laid down her chalk. The children all looked at me at once.\n\n\"Uncle Cheon? He comes every night at the second watch. The grown-ups finish work then, and the kids are scared of getting hurt once it's dark, so they can't come out. We asked him to light it for just one hour. But…\" She lowered her voice. \"Lately, the moment he lights it, the lamps all the way out on Jongno flicker too. He said, 'This is going to make real trouble.' But if we don't light it, it's just dark.\"\n\n\"Did he light it yesterday too?\"\n\n\"Of course. Last night too.\" Ongnyeon looked down at the children. \"But he's had a bad look on his face since. Even with the light on, he keeps glancing behind him.\"",
+            "flag": "alley-ally"
+          },
+          {
+            "id": "7B",
+            "label": "First walk to the end of Neobi-gol and look over the wall at Magistrate Min's house",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I walked past the shed to the end of the alley. One wall beyond was the back yard of Magistrate Min's house.\n\nThe ground at the foot of the wall was foul with melted snow. In the middle of winter the dirt was soaked through. From the corner of the wall two children came pushing a small cart. On the cart lay a lump wrapped in rice straw. Meltwater dripped from it, drop by drop.\n\n\"Western ice! One block for a single coin!\" the child cried. A man in front of a shop toward Jongno turned and bought one block.\n\nBeyond the wall came a low humming. The sound of turning machinery. But that sound was exactly the sound that had come from the copper wire last night just before the Jongno lamps went out.",
+            "flag": "checked-villa"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Night of Dec 20 · Machine room of the power station",
+        "situation": "That night, as the second watch drew near again, I sat in the machine room. Old Cheon had said he was 'going to look behind for a bit' and had not come back.\n\nThe dynamo whined higher than usual. The voltmeter on the wall began to swing, and the needle pointing at Jongno's voltage tried to cross the red line, then dropped with a thud.\n\nIt lasted only a moment. Over the switchboard, with the smell of coal, spread the 'lightning smell.' The spare meter needle hit seven, and the Jongno meter dropped to zero. Outside someone yelled. 'Dark again!'\n\nI had to push steam in and catch the needle. If it came back inside the middle band, the dynamo could just barely hold. In that instant, from beyond the wall, came a humming far louder than in the daytime.",
+        "visual_prompt": "1899 late Joseon power plant machine room at winter night, teenage stoker gripping a brass steam valve before a gauge board, the voltage needle sinking past a red line, a big flywheel and dynamo humming, dim orange glow through frozen window, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "interior",
+          "window",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Turn the steam valve to hold the gauge needle inside the middle band.",
+          "hint": "Stop when the moving mark reaches the green zone. (Keyboard: Enter · Space)",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2000,
+            "tapLabel": "Lock the valve"
+          },
+          "win": {
+            "text": "As I seated the needle in the middle band, the dynamo let out a low breath. All the lights of Jongno held on in an orange glow instead of going fully dark. In that gap I looked out the window. Only beyond the wall, on Magistrate Min's side, a white light flashed.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "held-needle"
+          },
+          "lose": {
+            "text": "I caught the valve too late. The needle crossed the red line and broke, and every light on the Jongno side went out. Ten minutes. From beyond the wall only, the humming cut the night in two.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hand off the valve. If the lights are going out anyway, who will notice if I hold them? The machine room sank into darkness."
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Burst out of the machine room, climb the wall, and go toward the sound",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I kicked the door open and ran. The back-yard wall was low. Standing on the coal crate and swinging up to sit on the wall, I could see all of Neobi-gol spread out below.\n\nThe night school shed bulb had been blazing for a while. Beside it, beyond the wall of Magistrate Min's house, a white light leaked out. The owner of that humming sound was in the back yard of that house.\n\nI bent low over the wall. In the back yard stood a great brass cylinder with a thick rubber cable fitted to it. In the yard, ice blocks wrapped in rice straw were piled high.\n\nThen the door on the main-house side opened. An old man in a long robe came out into the yard and, wiping the brass cylinder with his hand, muttered under his breath.\n\n\"This cursed line is weak again. Those power company fellows — can't they lay a decent wire.\"\n\nIt was Magistrate Min. I lay flat on the wall and held my breath.",
+            "flag": "crossed-wall"
+          },
+          {
+            "id": "8B",
+            "label": "Hold your post and wait for Old Cheon to come back",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I kept the machine room. My hand picked up coal from the floor and fed it in; my ear was fixed on the door.\n\nA long while later the door opened and Old Cheon came in. Soot on his face, breath short. In his hand he was carrying something wrapped in a bit of rice straw.\n\n\"Sir, where have you been?\"\n\n\"Looked behind.\" He glanced toward the coal shed. \"You. Have you been to the shed?\"\n\nI did not answer. The old man took my silence for an answer and threw the straw in his hand into the furnace. As it burned, a white wetness steamed off it like sweat. Ice.\n\n\"…It's not that a man is stealing from his own.\" He spoke low. \"There's someone else stealing besides.\"",
+            "flag": "waited-master"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Late night, Dec 20 · Office of the power station",
+        "situation": "Just past midnight Clerk Lee came down to the machine room. In the lamplight his face was white as lead.\n\n\"The president wants to see you.\"\n\nPresident Baek sat in the office. On the desk lay one sheet of paper and one envelope. He slid the paper toward me with a finger.\n\n'Statement of Myeongsu, night stoker. Engineer Cheon Dusik tapped the spare circuit every night and drained off electric current, and by this the dynamo stopped and the street lamps went out.'\n\n\"Fifty won. And the engineer's post is yours.\" President Baek tapped the envelope. \"The inspector comes at dawn tomorrow. If the company falls, you fall, that old man falls, and your mother's medicine money falls with it.\"\n\n\"Did Engineer Cheon… really drain it off?\"\n\n\"Drained or not, if the company says such a thing happened, then it happened.\"\n\nClerk Lee added, low. \"Yesterday you said the spare meter moved. That one sentence is enough.\"\n\nThe paper on the desk already bore the company's red seal. All that was left was my own seal beside the name.",
+        "visual_prompt": "1899 Joseon company office late at night, old company president in a long coat pushing a sealed statement and money envelope across a desk by lamplight, weary clerk in round glasses beside him, teenage stoker standing in the dark doorway, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "deal",
+          "ledger",
+          "ink",
+          "seal",
+          "desk"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Stamp the paper and take the fifty won and the engineer's post",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 9,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "I picked up the seal. My hand shook a little, but I did not dip it in the ink. The red seal pressed down beside the name.\n\n\"Well thought.\" President Baek slid the envelope over. Inside, thick white notes lay in layers. Fifty won. Enough to pay my mother's medicine for three years and have plenty left.\n\n\"Tomorrow before the inspector, do nothing but nod at what I tell you. Then from tomorrow you are the engineer.\"\n\nClerk Lee clapped me on the shoulder as he saw me out. \"Engineer Cheon gave ten years to this company. Those ten years made your three days. That is how the world turns.\"\n\nAs I went out the door, Old Cheon's cough came from the machine room. I pressed the envelope hard against my chest.",
+            "flag": "signed-paper"
+          },
+          {
+            "id": "9B",
+            "label": "Tear up the statement and stand your ground",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I picked up the paper. The corner of President Baek's mouth rose. In that instant I tore the paper down the middle. Once, twice. Four pieces scattered across the desk.\n\n\"This is a lie. Engineer Cheon did not drain anything off, he…\"\n\n\"Silence!\" President Baek slammed the desk. \"What does a young stoker know. Tearing it is your right. But tomorrow before the inspector, try saying 'I don't know' with your own mouth. The moment you do, you are out of the company, and you will pay for the old woman the cart hit, too.\"\n\nClerk Lee pointed at the door. \"Go. Think it over until dawn tomorrow. A torn paper only needs to be written again.\"\n\nOut in the corridor my legs shook. Fifty won, the engineer's post, my mother's medicine — behind me the door shut on all of it. But in my hand one torn scrap remained. A scrap with half the company's red seal still on it.",
+            "flag": "tore-statement"
+          },
+          {
+            "id": "9C",
+            "label": "Open your notebook of meter readings and the story beyond the wall, and flip the table",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I took the worn notebook from my robe and spread it on the desk. The pages where I had copied the numbers I'd written in the ash with the poker. 'Dec 9, second watch, three marks — spare seven, Jongno zero. Dec 10, same hour. Dec 11. Dec 12…'\n\n\"Ten nights straight, the same hour, the same numbers,\" I said. \"The spare meter needle jumps to seven every night at the second watch. And beyond the wall, in Magistrate Min's back yard, there is a machine that hums, and ice stacked in the yard.\"\n\nSlowly the blood drained from President Baek's face. \"…Magistrate Min? The gentleman who petitions against electric light?\"\n\nClerk Lee's glasses flashed. \"President, who was on the wall last night is a question for later. Right now…\"\n\nPresident Baek took a long time to open his mouth. \"Do not speak that gentleman's name in front of the inspector. If the inspector reports it up, the company is finished first.\"",
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "flag": "stated-meter"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Around midnight, Dec 21 · Neobi-gol night school",
+        "situation": "I left the office and my feet carried me to Neobi-gol. The alley was pitch black. The night-school shed light was out too. At some point Old Cheon had lowered the spare switch.\n\nCandlelight leaked from inside the shed. When I pushed the door, Old Cheon sat on one of the children's stools. A notebook was in his hands. Ongnyeon stood beside him.\n\n\"Myeongsu. What brings you here at this hour?\"\n\n\"Sir, the president means to make you the culprit before the inspector tomorrow. He said he'd give me fifty won if I stamped the statement.\"\n\nOld Cheon said nothing for a long while. Ongnyeon bit her lip.\n\n\"Did you stamp it?\"\n\nInstead of answering I dug in my pocket. And I told him everything I had seen. The brass cylinder in Magistrate Min's back yard, the ice blocks, the humming.\n\nOld Cheon slowly raised his head. \"…That house? The house that petitioned against electric light?\"",
+        "visual_prompt": "1899 Korea lean-to night school shed in a poor alley at midnight, candle stub on a low bench, sooty older engineer holding a cheap ruled notebook, young woman teacher standing beside him, teenage stoker speaking urgently, cold dark shack, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "lantern",
+          "night",
+          "quiet",
+          "interior",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Tell Old Cheon about Bongpal's grandmother and propose catching the proof together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Sir. The old woman the cart hit before the pharmacy four days ago is Bongpal's grandmother. The boy who sells papers. Her leg broke and the medicine costs three won, and that family eats what it earns that day.\"\n\nOld Cheon's face came apart. He covered the notebook with both hands.\n\n\"It was the light I turned on.\"\n\n\"It wasn't only your light, sir. Beyond the wall, something bigger was drinking it. You lit one bulb, and that house made ice.\" I said. \"We need proof. The ice ledger, the machine's nameplate, the splice. We have to go before dawn.\"\n\nOngnyeon picked up her chalk. \"I'll go too. I've been to that house to buy ice from the children, so I know where the back door is. There's a door at the end of the wall no bigger than a mouse hole.\"\n\nOld Cheon sat still for a long time, then nodded. \"…Let's go. But if it goes wrong, I take all of it on me.\"",
+            "flag": "ally-master"
+          },
+          {
+            "id": "10B",
+            "label": "Without a word to Old Cheon, go alone to Magistrate Min's back yard",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I said nothing to Old Cheon. If I heard his answer my feet might turn heavy. \"I was just passing,\" I said, and left the shed.\n\nAt the corner of the wall at the end of the alley was the low door Ongnyeon had spoken of. A wooden door no bigger than a mouse hole, barred across — but meltwater from the ice ran out under it and soaked the ground. Swollen by the ice water, the door was loose.\n\nI put my shoulder to the door. The bar inside snapped with a crack.\n\nThe back yard smelled like something that stopped your breath. Ice smell in a winter yard, and oil, and iron. A great brass cylinder hummed low.\n\nA long while later the door on the main-house side opened. An old man with a candlestick in his hand walked out into the yard. Magistrate Min. He did not even look surprised to see my face.\n\n\"A power station rat. Well… did the child come alone?\"",
+            "flag": "solo-run"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Deep night, Dec 21 · Machine room of the power station",
+        "situation": "I came back to the power station. Standing before the switchboard in the machine room, my fingertips were cold as ice.\n\nFour brass knife switches stood on the board. Jongno, Government, Spare, and Dynamo. Only the spare switch had been handled till its brass shone.\n\nWhich circuit that sound beyond the wall is tied to, the inspector will not believe on my word alone. I have to show him. Whether the sound stops beyond the wall when I drop the spare, and rises again when I raise it.\n\nI put my hand over the switches. Get the order wrong and Jongno goes out again. And if Jongno goes out, someone else may be hurt in the dark.",
+        "visual_prompt": "1899 late Joseon power plant machine room deep at night, teenage stoker facing a slate switchboard with four brass knife switches and round gauges, hand hovering over the switches, one deep blue winter night, dynamo humming, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "interior",
+          "shadow",
+          "quiet",
+          "window"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Raise and lower the four switches of the switchboard in the order they light, and find the circuit the machine beyond the wall is on.",
+          "hint": "Switch numbers: 1 Jongno, 2 Government, 3 Spare, 4 Dynamo. Press them in the order they light up. (Keyboard: keys 1–4)",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                2
+              ]
+            ]
+          },
+          "win": {
+            "text": "The moment I dropped the spare switch, the humming beyond the wall cut off dead. After a beat, someone kicked a door over there and a shout went up. When I raised it again, the sound came back to life. There was no doubt. The machine beyond the wall is tied to our spare circuit.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "proved-circuit"
+          },
+          "lose": {
+            "text": "My hand slipped and the Jongno switch dropped. Outside the window the street lamps went out with a snap. I bit down and threw it back up at once. In the dark someone cried out.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hand off the switches. One wrong touch and every light on Jongno goes out at once. I need another way."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Leave the spare circuit down and climb the wall into Magistrate Min's back yard",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I went out of the machine room with the spare switch down. Beyond the wall, as the humming stopped, I could feel the yard over there stir.\n\nSitting on the wall, I looked down into the back yard. The brass cylinder stood silent, and beside it Magistrate Min waved a candlestick and shouted at two servants. \"Gone weak again! Go and look at the power station wall!\"\n\nThe servants ran off toward the main house and the yard emptied. I dropped down from the wall and walked over to the brass cylinder. A metal plate was fixed to it in unfamiliar letters. 'Made by Daechang Trading Co., Incheon — Ice Machine No. 1.' The ice shed door stood half open, and on the shelves inside ice blocks lay in rows.",
+            "flag": "cut-power"
+          },
+          {
+            "id": "11B",
+            "label": "Seal the switch with the company's seal paper and get ready to meet the inspector",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "I pasted company seal paper over the spare switch where I had dropped it, and wrote today's date and hour on it. 'Dec 21. When this switch was lowered, the machine sound in Magistrate Min's yard beyond the wall stopped.' And I tucked into my robe a copy of the installation petition I had found on Clerk Lee's desk.\n\nI left the Jongno lights on. I dropped only the spare, so Jongno should be fine. A moment later a shout came from beyond the wall. Someone was yelling that the machine had stopped.\n\nThe inspector is coming. At dawn today everything will come out in this yard. I pressed my palm once over the seal paper. Copper verdigris rubbed onto my palm.",
+            "flag": "sealed-switch"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Before dawn, Dec 21 · Back yard of Magistrate Min's house",
+        "situation": "In the end I stood in Magistrate Min's back yard. He stood before the brass cylinder with both hands clasped behind him. A servant held the candlestick. In the winter dawn air the brass cylinder was cooling, but cold breathed out through the crack of the ice shed door.\n\n\"A stoker from the power station, I hear.\" Magistrate Min looked down at me. His voice was calm. \"This machine was carried in by ship from Incheon. More than a hundred silver pieces. Ice goes for one coin a block, forty blocks a night. Drinking cold water and eating raw fish even in winter is the fashion of the upper class nowadays.\"\n\n\"I hear Your Honor petitions against electric light.\"\n\n\"I do.\" He did not tremble in the least. \"Set precious fire on every street and collect a tax for it — will the people not be led astray? That is for the people's sake. I turn this machine with my own money and my own wire.\"\n\n\"That wire came from the spare circuit of the power station.\"\n\n\"Do I know where the wire came from?\" Magistrate Min spread his hands. \"Last year I petitioned for an installation. The company refused me, saying 'the line does not reach.' Then a wire turned out to pass over my wall. If I splice my wire onto a leftover wire, what great crime is that? A fire left over under heaven.\"\n\nHe laid a hand on my shoulder. Orchid scent rose from his sleeve.\n\n\"You. What does a child gain by being stamped by the company? I will give you ten won a month for three years. My name need not be on the ice ledger.\"",
+        "visual_prompt": "1899 Joseon wealthy courtyard behind a tile-roofed house before dawn, old nobleman in a fine winter robe resting a hand on a teenage stoker's shoulder beside a humming brass ice machine, straw-wrapped ice blocks stacked on the ground, candlelight, frost, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "shadow",
+          "dusk",
+          "night",
+          "lantern",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Shake off Magistrate Min's sleeve, snatch up the ice ledger, and run",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I shook off Magistrate Min's arm and ran into the ice shed. On the table beside the door a ledger lay open. I snatched it into my robe and ran for the back-yard door.\n\n\"Stop him! Stop that boy!\"\n\nA servant lunged from behind. I shoved his shoulder, kicked the low door open, and burst out into the alley. My knee cracked onto the frozen puddle and burned with cold. I still did not let go of the ledger.\n\nI stood in the alley and opened it. Dates and numbers crowded the pages. 'Dec 20 — forty blocks of ice, one coin each. Mr. Lee of the upper shop, Jongno Third Street tavern. Total twelve won.' At the very end was Magistrate Min's red seal.",
+            "flag": "grabbed-ledger"
+          },
+          {
+            "id": "12B",
+            "label": "Pretend to listen to the offer while fixing the machine's nameplate and the splice in your memory",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I nodded as if listening, my eyes fixed on the brass cylinder. The metal plate on it read 'Made by Daechang Trading Co., Incheon — Ice Machine No. 1,' and beneath it in small letters, the voltage and horsepower. If Magistrate Min spoke true, it cost more than a hundred silver pieces. Forty blocks a day, forty coins. Half a year would pay back its price.\n\nThe thick rubber cable ran behind the cylinder, up the wall, and over the top. Its splice was wrapped in cloth. \"I don't know where the wire came from,\" he had said. But the spot where the wire was joined lay under fresh-turned dirt. Dirt that a man has dug up and buried a wire in smells different.\n\n\"Think it over.\" Magistrate Min pointed at the main house. \"Have a cup of tea before you go.\"\n\n\"I will ask the inspector himself whether a leftover fire may be used.\"\n\nFor the first time Magistrate Min's eyes narrowed.",
+            "flag": "memorized-machine"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "Before dawn, Dec 21 · Courtyard of the power station",
+        "situation": "Before dawn, the courtyard of the power station filled with people.\n\nThe inspector sent down from the government was gathering up the front hem of his black robe. Behind him followed two constables from the Gyeongmucheong police office. President Baek and Clerk Lee bowed low before him. Old Cheon stood beside the furnace in dusty work clothes, and behind him Ongnyeon and Bongpal pressed against the corner of the wall with several children.\n\nOn one side of the courtyard stood Magistrate Min, neatly dressed in a long robe. He had come 'as an elder of the neighborhood to encourage the company,' and just now he had been telling the crowd he would submit one more anti-electric petition that very morning.\n\nThe inspector spread out his notebook.\n\n\"They say the street lamps went out for ten minutes again last night. Whether the power station was careless, or someone laid hands on it, I will settle all of it before this dawn.\"\n\nPresident Baek turned to look at me. Clerk Lee drew out a sheet and showed it to the inspector. \"A statement, sir. Confirmed by Myeongsu, the night stoker, with his own hand.\"\n\nMagistrate Min folded his arms and looked down at me. His face said nothing would happen.\n\n\"Young stoker. What did you see last night at the second watch?\" the inspector asked.",
+        "visual_prompt": "1899 Joseon power plant courtyard before winter dawn, government inspector in black robe with two constables, company president bowing, young stoker standing straight, nobleman in fine coat with folded arms, children by the wall, frost and lantern light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "people",
+          "gate",
+          "street",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Before the inspector, tell it all from the spare circuit to the ice machine beyond the wall",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "\"There is a wire tied to the spare circuit, sir. A copper wire that comes out through a hole in the chimney wall crosses the wall into Neobi-gol, and crosses one more wall on Magistrate Min's house. Last night when I dropped that circuit, the humming machine sound beyond the wall stopped. There is an ice machine in that back yard, and ice stacked in the yard.\"\n\nThe courtyard went quiet. Magistrate Min let out a hollow laugh. \"What could a young stoker have seen in one night. I am the man who petitioned against electric light as a ghost fire. And you would have me steal electricity? Boy, dragging an elder in on a fit of temper will not stand.\"\n\nThe inspector's eyes moved from Magistrate Min to me, then back to Old Cheon. \"Engineer of the power station. What have you to say?\"\n\nOld Cheon took one step forward. I caught his sleeve. \"Sir, not yet.\"",
+            "flag": "told-all"
+          },
+          {
+            "id": "13B",
+            "label": "Read President Baek's face and nod at the prepared statement",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "I nodded. \"…Engineer Cheon had raised the spare circuit, sir. I don't know anything else.\"\n\nPresident Baek let out a breath of relief. Clerk Lee folded the paper quickly and handed it to the inspector. Old Cheon looked at me. In the old man's eyes there was neither anger nor reproach. It was just an old face.\n\n\"You see.\" Magistrate Min unfolded his arms. \"A world where a child tries to cage an elder who got under his skin.\"\n\nThe inspector wrote something in his notebook. \"The engineer will be dismissed from his post and the power company fined. The inspection ends here.\"\n\nAs Magistrate Min passed my shoulder he spoke very low. \"Come by this evening and buy some ice. I will serve it cold.\"",
+            "flag": "bowed-head"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-petitions",
+            "label": "Two refused petitions for installation",
+            "line": "Inside my robe two sheets of paper lay folded. The petition for a bulb at the Neobi-gol night school, and the petition for a line to Magistrate Min's main quarters. Both bore the same red brush: 'Refused.'",
+            "choice": {
+              "id": "13C",
+              "label": "Take the two refused petitions from my robe and spread them before the inspector",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I pulled two folded sheets from my robe and spread them before the inspector.\n\n\"This is a petition to hang one lamp at the Neobi-gol night school. It was returned stamped 'No dues, line not laid.' And this—\" I turned the second sheet toward Magistrate Min. \"is Magistrate Min's petition for an electric installation. It states that he will pay double the electric fee.\"\n\nA low stir ran through the courtyard. Magistrate Min's smile froze.\n\n\"The house refused because the line did not reach — three months later draws current over its wall to make ice?\"\n\nThe inspector took both sheets and studied them a long while. \"…Is this red brush the hand of the company clerk?\"\n\nClerk Lee's face went white."
+            }
+          },
+          {
+            "flag": "grabbed-ledger",
+            "label": "Magistrate Min's ice ledger",
+            "line": "Inside my robe the ice ledger tapped against my thigh. Bearing Magistrate Min's red seal: the record of forty blocks of ice sold a night up to last night.",
+            "choice": {
+              "id": "13D",
+              "label": "Take the ice ledger from my sleeve and read out Magistrate Min's seal and the sales record",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I drew out the ledger and opened it before the inspector.\n\n\"'Dec 20, forty blocks of ice, one coin each. Mr. Lee of the upper shop, Jongno Third Street tavern. Total twelve won.' At the end is Magistrate Min's own seal.\"\n\n\"That ledger is mine! Stolen goods in your hand—\"\n\n\"If the ledger is stolen, then where did the ice written in it come from?\" I said. \"From the ice machine in Your Honor's own back yard.\"\n\nThe inspector took the ledger and began turning the pages one by one where he stood. Red ink smudged his finger. Magistrate Min stepped back. Every eye in the courtyard turned on him at once."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Dawn, Dec 21 · Office of the power station",
+        "situation": "The inspector told us to move into the office of the power station. On the desk a freshly written statement lay open. What I had said before the inspector was set down cleanly in brush writing, and at the bottom, beside 'Deponent,' there was a blank.\n\n\"Stamp it, or put your thumbprint. This paper is the beginning and the end of this dawn.\"\n\nBeside it lay an ink pad. The inspector tapped the pad and looked down at my hand. In the room stood President Baek, Clerk Lee, and Old Cheon.\n\nThen the door opened and Magistrate Min came in. A moment ago his color had been different; now he was composed again.\n\n\"Inspector. There seems to be some misunderstanding between us, so let me ask again. That machine runs on my own wire, and I do not know where the wire came from. Will you put an elder to guilt on this child's word alone?\"",
+        "visual_prompt": "1899 Joseon office at gray dawn, a freshly brush-written statement spread on a wooden desk with a red ink pad and a brass seal, teenage stoker's hand poised above it, inspector standing with folded arms, nobleman in the doorway, tense frozen breath, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "seal",
+          "table"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Move the seal onto the blank beside the name on the statement and stamp it with the right force.",
+          "hint": "Drag the seal onto the blank, then press and hold when the marker is centered.",
+          "data": {
+            "x": 0.68,
+            "y": 0.74,
+            "pressLabel": "Stamp it"
+          },
+          "win": {
+            "text": "The seal landed squarely on the blank. The red letters were crisp. The inspector looked at the paper. 'Myeongsu, night stoker of the power station.' That one line became the record of this dawn.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-statement"
+          },
+          "lose": {
+            "text": "The seal missed the blank and smeared. The inspector clicked his tongue. \"Does your hand shake? Stamp it again.\" I took a fresh sheet.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I did not take up the seal. The moment it is stamped, this paper becomes true. My fingertips were cold as ice."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Read the statement line by line and confirm again what I saw with my own eyes",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I picked up the paper and read it line by line. The spare circuit, the hole in the chimney wall, the copper wire over two walls, the ice machine, the ice ledger, the refused petition. The sentences were stiff, but not one thing was wrong.\n\n\"It is correct.\"\n\n\"Of course it is.\" Magistrate Min said. \"If a child stamps one seal—\"\n\n\"Magistrate Min.\" I turned to him. \"Last night you told me, 'ten won a month for three years.' You also said my name need not be on the ice ledger. Am I deaf?\"\n\nMagistrate Min's mouth opened and did not close. The inspector shut his notebook.\n\n\"The witness and the evidence are all here. Magistrate Min Dujin, come along to the police office.\"",
+            "flag": "testified"
+          },
+          {
+            "id": "14B",
+            "label": "Let Old Cheon tell all of it, and stand behind him",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "I stepped back one pace. Old Cheon stepped forward. He rolled up the sleeve of his work jacket. Under his nails it was still pitch black.\n\n\"I spliced one line onto the spare wire. To light one bulb at the Neobi-gol night school. The company refused. That is my crime, so punish it.\" The old man squared his chest. \"But I was not the one who tied another line onto mine beyond the wall. Look inside that cylinder — there is fresh dirt on the skin of the rubber cable. A spot where dirt was dug and buried is known to the one who dug it.\"\n\nThe inspector took down Old Cheon's words. \"…We will dig where the wire was buried.\"\n\nFor the first time Magistrate Min's face twisted. From behind I watched it quietly. The fifty won I had not taken — what I had earned most this day was this.",
+            "flag": "master-spoke"
+          },
+          {
+            "id": "14C",
+            "label": "Spread before the inspector the ten nights of meter readings written in my notebook",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 7
+            },
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "outcome_text": "I took the worn notebook from my robe and spread it before the inspector. The page where I had copied what I'd written in the ash with the poker.\n\n\"Dec 9, second watch, three marks — spare seven, Jongno zero, recovered in ten minutes. Dec 10, same hour, same numbers. Dec 11, Dec 12… to Dec 20, ten nights. Every night at the same hour, the current ran out through the spare circuit.\"\n\n\"Where did these numbers come from?\" the inspector asked.\n\n\"I wrote them in front of the switchboard every night. The boiler pressure was steady and the dynamo was normal. The current did not vanish — it went somewhere else. The numbers in this notebook match the wire beyond the wall.\"\n\nThe inspector took the notebook and compared it with his own a long while. \"…Ten nights. Exactly ten nights.\" He raised his head. \"The young stoker does sums better than his elders.\"",
+            "flag": "showed-notebook"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Dawn, Dec 21 · Courtyard of the power station",
+        "situation": "Before sunrise, the eastern sky turned from deep indigo to pale gray. The coldest hour of a winter morning.\n\nPeople still stood in the courtyard. The inspector handed Magistrate Min over to the police constables, and said to President Baek,\n\n\"The power company is fined. And lay a line to Neobi-gol. Even a back alley without houses — if a child falls into a puddle at night because there is no light at the night school, that is the company's fault.\"\n\nPresident Baek bowed his head. Clerk Lee was staring down at the bundle of papers in his hands. On Old Cheon's face, with the soot, hung an expression I had never seen before.\n\n\"Stoker Myeongsu.\" The inspector called me. \"This dawn's business came to light because you were there. The engineer's post at the power station is empty. What do you think?\"\n\nOld Cheon looked toward me. His eyes were saying, 'Take it.'\n\nA rooster crowed from the Jongno side. The street lamps were still burning. Twenty-eight stars held on in the dawn air, orange.",
+        "visual_prompt": "1899 Hanseong dawn before sunrise, courtyard of the electrical plant, glowing amber street lamps still burning along a tiled-roof street, young stoker standing before the inspector and old engineer, breath visible in frozen air, first gray light on the eastern sky, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "morning",
+          "street",
+          "light",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Accept the full engineer's post and go to put out the Jongno lamps this morning",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I bowed. \"I will take it.\"\n\nThe inspector smiled faintly. President Baek tapped my shoulder, and Old Cheon, without a word, pointed at the switchboard. That hand said everything. 'Go and shut down the board.'\n\nI went up to the machine room and laid my hand on the brass knife switch of the Jongno circuit. The metal was cold. When I dropped the switch, the twenty-eight stars of Jongno main street closed their eyes one by one, then two by two. The lamps that had kept the night now slept.\n\nFrom the alley Bongpal came running. \"Mister! They really are laying a line to Neobi-gol?\"\n\n\"Come on.\" I said. \"We light it tonight.\"\n\nThe sun rose over the gate tower. Jongno's night ended as my first night.",
+            "flag": "stayed-engineer"
+          },
+          {
+            "id": "15B",
+            "label": "Decline the engineer's post and say you will start again from stoker",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "I bowed, then lifted my head. \"The engineer's post is still for you to keep, sir. I will stay a stoker and learn more.\"\n\nOld Cheon's eyes went round. \"You rascal.\"\n\n\"I still haven't worked out why the spare circuit puts out all of Jongno.\" I said. \"Next time I may not be able to stop it, but at least I can know first.\"\n\nPresident Baek snorted, and the inspector wrote something in his notebook and nodded. That night Old Cheon brought two paper bags of roasted chestnuts to the boiler. One bag was mine, and the other went to Bongpal's grandmother.\n\nBefore sunup I sat before the switchboard and opened my notebook. I wrote the hour. 'Dec 21, spare zero. Jongno fine.'",
+            "flag": "stayed-humble"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "alley-ally",
+            "label": "Ongnyeon of the Neobi-gol night school",
+            "line": "Ongnyeon came out from the corner of the wall leading the children. The girl I had met at the Neobi-gol night school yesterday came forward step by step, holding the children's hands.",
+            "choice": {
+              "id": "15C",
+              "label": "Hold out a hand to Ongnyeon and have her and the children stand before the inspector",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "Ongnyeon brought the children before the inspector. Bongpal was at the very front.\n\n\"Inspector, sir. I teach letters in Neobi-gol.\" Ongnyeon's voice did not tremble. \"Uncle Cheon lit the lamp for us every night. Because we begged him to. Is lighting one bulb on a leftover wire such a great crime?\"\n\nThe inspector looked down at the children for a long while, then wrote one more line in his notebook. \"How many study at the night school?\"\n\n\"Eight children, three grown-ups.\"\n\n\"When the company lays the line, include one bulb for the night school as well.\"\n\nBongpal bowed deeply to the inspector. Ongnyeon looked at me and smiled, very small. As the sun rose, the last star over the Neobi-gol alley disappeared."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1899-spare-circuit",
+      "title": "The Petition of the Ice Seller Min",
+      "hint": "Uncover the spare meter readings, the ice store beyond the wall, and the refused installation petitions, and stack four or more honest choices.",
+      "condition": {
+        "min_stats": {
+          "reputation": 56
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The First Lamp of Neobi-gol",
+      "description": "Magistrate Min paid a fine for the ice machine and the ice ledger and withdrew his anti-electric petition. President Baek bowed before the inspector, and the company laid a proper street lamp at the mouth of Neobi-gol and one bulb for the night school. Old Cheon kept his post as engineer, and Myeongsu became full engineer that winter. The company paid for Bongpal's grandmother's medicine. Looking at the new lamp at the mouth of the alley, the children said a star had come to sit in the alley. Every night Myeongsu wrote the day's meter reading on the last line of his notebook.",
+      "condition": {
+        "min_stats": {
+          "reputation": 66,
+          "luck": 60
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Fireman Who Won Back Jongno's Stars",
+        "description": "Magistrate Min paid a fine for the ice ledger and the ice machine and withdrew his anti-electric petition. President Baek bowed before the inspector, and the power company laid a line to Neobi-gol. Old Cheon kept his post as engineer, and Myeongsu became the full engineer who turned twenty-eight stars off and on. That winter a single star sat in the Neobi-gol alley every night too. Bongpal's grandmother's leg healed. People said the young stoker of the power station had broken an elder.",
+        "condition": {
+          "min_stats": {
+            "reputation": 60,
+            "luck": 54
+          }
+        }
+      },
+      "normal": {
+        "title": "The Stoker Who Knows When the Stars Hide",
+        "description": "Magistrate Min paid a fine at the police office and walked free, and President Baek bowed and paid the company's fine. Old Cheon kept his post but laid down the engineer's chair. The promise to lay a line to Neobi-gol was pushed to 'next spring.' Myeongsu still sits before the boiler every night and watches the meter needle. The spare circuit is gone now. Still, when the second watch comes he glances once at that spot on the wall. The lights do not go out. Only the Neobi-gol alley stayed dark all that winter.",
+        "condition": {
+          "min_stats": {
+            "reputation": 46
+          }
+        }
+      },
+      "bad": {
+        "title": "The Seal on the Statement",
+        "description": "Myeongsu stamped the statement, and Old Cheon took off his work jacket on the spot. The inspector fined the company and went back. Jongno's lights never went out again. Magistrate Min's ice sold all that winter, and Bongpal's grandmother lay in her alley room without the money for medicine. Myeongsu took three months' wages and walked out of the power station. What he could not forget was the switchboard he saw on his last night. The spare meter needle still pointed at zero, and only the brass handle beside it shone unnaturally smooth.",
+        "condition": {}
+      }
+    }
+  }
+}

@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-19T19:29:59.996Z",
-  "count": 24,
-  "latest": "2026-12-20",
+  "updated_at": "2026-12-20T14:21:28.136Z",
+  "count": 25,
+  "latest": "2026-12-21",
   "games": [
+    {
+      "date": "2026-12-21",
+      "game_id": "2026-12-21",
+      "era_title": "1899, Hanseong: The Fireman Who Kept the First Lights",
+      "era_hook": "Each night Jongno's first lamps go dark for ten minutes. In that dark, across the wall, someone sells ice.",
+      "era_intro": "Twelfth month of 1899, the power station outside the East Gate of Hanseong.\n\nElectric light has only just come to the city. Twenty-eight street lamps stand along the Jongno main road, and a wire reaches only a few government offices and a few wealthy houses. People call that light 'ghost fire' and bow their heads on the night road; children call it 'a star come down to earth.'\n\nI am Myeongsu, nineteen, the night stoker of this power station. Every night I shovel coal into the boiler mouth, watch that the steam boiler's needle does not cross the red line, and raise and lower the three brass knife switches on the machine-room switchboard. Jongno, Government, and Spare. My monthly wage is eight won; my mother's medicine costs three.\n\nSix months ago Old Cheon, who had spent his life tending engines on Incheon steamships, brought me to this workplace. He always says the same thing. \"Steam does not lie. What lies is the hand laid on top of it.\"\n\nBut ten days ago, every night when the second watch passes, the Jongno lights go out for about ten minutes. People call it 'the hour the stars hide.' The power station says the dynamo is old. But the boiler pressure was fine, and the dynamo turned without a sound.\n\nFour days ago, in that darkness, the rice-cake granny crossing the corner by the pharmacy was hit by a cart. She is Bongpal the newsboy's grandmother.\n\nAnd three days from now at dawn, the inspector sent down from the government comes to examine the power station.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1899 Hanseong",
+        "power station",
+        "night stoker",
+        "first electric lamps",
+        "time travel"
+      ],
+      "page_title": "1899, Hanseong: The Fireman Who Kept the First Lights",
+      "meta_description": "Hanseong's first street lamps go dark for ten minutes every night. The spare meter needle jumps to 7, and beyond the wall someone is selling ice. Three days of Myeongsu, night stoker, winter 1899.",
+      "trending_keywords_used": [
+        "1899년 한성 전등소",
+        "첫 전등",
+        "밤마다 꺼지는 전등"
+      ],
+      "ending_titles": {
+        "legendary": "The Fireman Who Won Back Jongno's Stars",
+        "normal": "The Stoker Who Knows When the Stars Hide",
+        "bad": "The Seal on the Statement"
+      },
+      "secret_title": "The Petition of the Ice Seller Min",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-21.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w3",
+      "week_label": "December 2026 · Week 3"
+    },
     {
       "date": "2026-12-20",
       "game_id": "2026-12-20",

@@ -19,6 +19,8 @@ export const ART_KEYS = [
 export function artKeyFor(game) {
   const t = `${game?.era_title || ''} ${game?.era_visual_style || ''}`;
   if (/부두|항구|하역|검수|컨테이너|밀항|선원/.test(t)) return 'modern-port';
+  // 2026-12-21 전등소 편 — 따뜻한 전구와 기와 골목이 보이는 키 아트가 분위기에 가장 맞는다.
+  if (/전등|전기|발전|화부|electric|power station|power plant|stoker|fireman/i.test(t)) return 'modern-print';
   if (/우체국|편지|집배원/.test(t)) return 'modern-post';
   if (/인쇄|활판|활자/.test(t)) return 'modern-print';
   if (/공장|야간 반장|수출/.test(t)) return 'modern-factory';

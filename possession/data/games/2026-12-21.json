@@ -1,0 +1,1149 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-21",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-21T04:20:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1899년 한성, 첫 전등을 지키는 화부",
+    "meta_description": "종로의 첫 전등이 밤마다 십 분씩 꺼진다. 그 시각 여분 계기는 7로 튀고, 담장 너머에선 얼음이 팔려 나간다. 1899년 겨울, 전등소 야간 화부 명수의 사흘.",
+    "keywords": [
+      "1899년 한성",
+      "전등소",
+      "야간 화부",
+      "첫 전등",
+      "시대 빙의"
+    ],
+    "og_title": "1899년 한성, 첫 전등을 지키는 화부",
+    "og_description": "여분 회로에 남의 전선이 물려 있었다. 굴뚝 벽을 뚫고 나온 구리선은 담장을 두 번 넘어, 전등 반대 상소를 올린 민 진사 댁의 얼음 기계로 이어졌다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-21"
+  },
+  "sns_promo_post": {
+    "text": "1899년 한성 전등소. 종로의 첫 전등이 밤마다 십 분씩 꺼졌다. 여분 회로에 물린 낯선 전선, 담장 너머에선 얼음이 팔려 나간다. 열다섯 장면. #살아본적없는오늘 #1899년한성 #전등소",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#1899년한성",
+      "#전등소"
+    ]
+  },
+  "game_data": {
+    "era_title": "1899년 한성, 첫 전등을 지키는 화부",
+    "era_hook": "종로의 첫 전등이 밤마다 십 분씩 꺼진다. 그 어둠 속에서 담장 너머는 얼음을 팔아 돈을 번다.",
+    "era_intro": "1899년 섣달, 한성 동대문 밖 전등소.\n\n이제 막 도시에 전등이 들어왔다. 종로 큰길에 스물여덟 개의 가로등이 서고, 관청 몇 곳과 부잣집 몇 집에만 선이 닿았다. 사람들은 그 불을 '귀신 불'이라 부르며 밤길에 고개를 숙였고, 아이들은 '땅에 내려온 별'이라 불렀다.\n\n나는 이 전등소의 야간 화부, 열아홉 명수다. 밤마다 보일러 화구에 석탄을 넣고, 증기 솥의 바늘이 붉은 선을 넘지 않는지 보고, 기계실 배전판의 쇠칼 스위치 세 개를 올렸다 내린다. 종로, 관청, 그리고 여분. 한 달 월급은 팔 원, 어머니의 약값이 삼 원이다.\n\n육 개월 전, 인천 기선에서 기관을 만지던 천 서방이 나를 이 일터에 데려왔다. 그는 늘 같은 말을 한다. \"증기는 거짓말을 안 한다. 거짓말을 하는 건 그 위에 손 얹는 사람이지.\"\n\n그런데 열흘 전부터, 밤이 이경(二更)을 지나면 종로의 전등이 십 분쯤 꺼진다. 사람들은 '별이 숨는 시간'이라 불렀다. 전등소는 발전기가 늙어서 그렇다고 말한다. 하지만 보일러 압력은 멀쩡했고, 발전기는 아무 소리 없이 돌았다.\n\n나흘 전 그 어둠 속에서 약국 앞 모퉁이를 건너던 떡장수 노파가 마차에 치였다. 신문 팔이 봉팔이의 할머니였다.\n\n그리고 사흘 뒤 새벽, 정부에서 내려온 감관이 전등소를 점검하러 온다.",
+    "era_visual_style": "1899 Joseon Korea steam power plant at night, coal-fired boiler, humming dynamo, young Korean stoker in padded work clothes, amber street lamps over tiled roofs, copper wires, frost, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1899년 한성 전등소",
+      "첫 전등",
+      "밤마다 꺼지는 전등"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "진술서에 찍힌 도장 하나로 밤의 십 분은 내 잠 탓이 되고, 나는 전등소에서 쫓겨난다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "12월 18일 밤 · 전등소 기계실",
+        "situation": "이경을 알리는 북소리가 종로 쪽에서 울렸다. 나는 화구 문을 열고 삽 가득 석탄을 밀어 넣었다. 불꽃이 스쳤고, 등 뒤에서는 발전기가 낮게 웅웅거렸다.\n\n그때였다. 기계실 벽에 걸린 배전판에서 톡, 톡, 하는 소리가 났다. 종로 회로의 쇠칼 스위치가 아니라, 그 옆의 계기였다. '여분'이라고 적힌 작은 계기의 바늘이 영에서 칠까지 한 번에 튀어 올랐다. 종로 계기는 반대로 영에 떨어졌다.\n\n창밖을 봤다. 담장 너머 종로 방향 하늘이 붉게 번쩍이더니 곧 잿빛으로 죽었다. 스물여덟 개의 별이 한꺼번에 눈을 감은 것이다.\n\n천 서방 자리는 비어 있었다. '석탄 창고에 다녀온다'며 나간 지가 한참이다. 석탄 더미 뒤에서 흙을 긁는 소리가 나고, 어디선가 타는 냄새가 났다. 촛농 냄새가 아니라, 번개 맞은 날 마당에서 나던 그 비린내였다.\n\n여분 회로는 '아직 선을 놓지 않은 빈칸'이라고 사장이 늘 자랑하던 자리다. 그 빈칸에 지금 누가 전기를 밀어 넣고 있다.",
+        "visual_prompt": "1899 late Joseon power plant machine room at night, teenage stoker before a glowing coal furnace, slate switchboard with brass knife switches and gauges, lantern receding beyond the window, amber street lights dying over tiled roofs, frost, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "interior",
+          "window"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "석탄 더미를 헤집어 여분 회로의 정체를 본다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 삽을 놓고 석탄 더미 뒤로 돌아갔다. 손으로 석탄을 밀어내자 묵직한 놋쇠 손잡이가 손끝에 걸렸다.\n\n여분 회로의 쇠칼 스위치였다. 원래 있던 자리가 아니다. 돌벽에 새로 구멍을 뚫어 굵은 구리선을 빼냈고, 그 선은 굴뚝 옆을 타고 위로 올라가 있었다. 칼날에 손을 대 보니 아직 따뜻했다. 방금 누가 올려 둔 손이다.\n\n보일러실 바닥에 구리 부스러기가 반짝였다. 오늘 낮에 누가 이 벽을 뚫었다.\n\n뒤에서 기침 소리가 났다. 천 서방이었다. \"거기서 뭘 하나, 명수야.\"\n\n석탄 그을음이 덮인 얼굴인데, 눈만 유난히 반짝였다.",
+            "flag": "saw-switch"
+          },
+          {
+            "id": "1B",
+            "label": "자리를 지키며 계기 눈금과 시각을 재 위에 적는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 삽을 쥔 채 자리를 떠나지 않았다. 부지깽이로 재 위에 시각과 숫자를 적었다. 이경 삼 점. 여분 칠. 종로 영. 십 분 뒤 종로 계기가 제자리로 돌아왔다.\n\n두 번 다시 없던 일이 열흘째 같은 시각에 반복되고 있다. 발전기는 멀쩡하다. 증기 바늘도 흔들리지 않았다. 전류가 어디로 갔는지는 보일러가 아니라 배전판이 안다.\n\n발소리가 들렸다. 천 서방이 석탄 창고 쪽에서 돌아와 내 어깨 너머로 재 위의 숫자를 내려다봤다.\n\n\"뭘 적나?\"\n\n\"보일러 압력을요.\"\n\n늙은이는 한동안 그 숫자를 보다가, 아무 말 없이 자기 자리로 갔다.",
+            "flag": "logged-meter"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "12월 19일 아침 · 전등소 사무실",
+        "situation": "아침이 되자 이 주사가 나를 사무실로 불렀다. 벽난로 위에는 주전자가 지글거렸고, 책상 위에는 붓글씨가 빽빽한 종이 두 장이 놓여 있었다.\n\n\"어젯밤 이경에 어디 있었나.\"\n\n\"보일러 앞에 있었습니다.\"\n\n\"천 기공장은.\"\n\n\"…석탄 창고에 다녀온다고 하셨습니다.\"\n\n이 주사는 안경을 고쳐 쓰고 종이를 밀어 왔다. '전등 기공 천두식, 야간 근무 중 여분 회로를 무단으로 끌어 전기를 유출하다.' 아래에는 작은 글씨로 '기공장의 실수로 발전기가 정지, 거리 전등 십 분간 소등'이라고 적혀 있었다.\n\n\"사흘 뒤 감관이 온다. 그때까지 회사가 사과할 수 있는 사람이 하나 필요하다. 너는 석 달째고, 저 늙은이는 십 년째다.\"\n\n그때 마당에서 아이 목소리가 터졌다. 신문을 팔던 봉팔이가 문지기에게 매달려 있었다. \"우리 할머니 다리값은 누가 내요! 전등소가 꺼 주는 바람에요!\"",
+        "visual_prompt": "1899 Joseon electrical company office in winter morning, stern clerk in round glasses and black frock coat pushing a brush-written statement across a wooden desk, teenage stoker standing before him, charcoal brazier and kettle, pale light through paper windows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "interior",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "어젯밤 여분 계기에 바늘이 튀었다는 것을 그대로 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "나는 종이를 밀어내지 않고 입을 열었다. \"어젯밤 이경 삼 점에 여분 계기 바늘이 영에서 칠로 튀었습니다. 종로 계기는 영으로 떨어졌고요. 십 분 뒤에 돌아왔습니다.\"\n\n이 주사의 붓이 멈췄다.\n\n\"여분? 여분은 빈칸이야. 선을 놓지 않은 자리지.\"\n\n\"계기는 그랬는데, 바늘은 움직였습니다.\"\n\n그는 오랫동안 나를 쳐다봤다. 안경 너머의 눈이 셈하는 소리가 들리는 것 같았다. 그러더니 종이에 꾹 눌러 적었다. '여분 회로 — 확인 요망.'\n\n\"알았다. 나가 봐라. 대신 오늘 말은 내일 감관 앞에서 다시 들어야 한다.\"\n\n문을 닫을 때, 그는 벌써 벽난로 쪽으로 고개를 돌리고 있었다.",
+            "flag": "told-spare"
+          },
+          {
+            "id": "2B",
+            "label": "아무것도 못 본 척 고개를 숙인다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "나는 고개를 숙였다. \"보일러만 봤습니다. 다른 건 잘 모르겠습니다.\"\n\n이 주사는 만족한 듯 고개를 끄덕이고 동전 몇 닢을 책상 위에 밀어 주었다. \"현명하군. 오늘 쓸 숯이나 사 먹어라. 감관 앞에서는 아무 말도 하지 마. 어린 화부가 나서 봤자 회사에 폐만 끼친다.\"\n\n내 손에 쥔 동전은 차가웠다. 마당에서는 봉팔이가 아직 문지기에게 소리를 지르고 있었다. 나는 그 소리를 들으면서 안으로 들어갔다.\n\n그날 저녁, 여분 계기의 바늘은 또 칠로 튀었다. 이번에는 아무도 모르는 척했다.",
+            "flag": "kept-mum"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "12월 19일 오후 · 전등소 굴뚝 뒤",
+        "situation": "오후가 되자 기계실은 한산했다. 천 서방은 어디론가 나가고 없었고, 이 주사는 본당 쪽 화재 점검을 나갔다.\n\n나는 굴뚝 옆 벽으로 갔다. 어젯밤에 본 바로 그 자리다. 벽돌과 굴뚝 사이에 검은 그을음이 손가락만큼 두껍게 앉아 있었다. 누가 구멍을 뚫고 손으로 쓸어 내린 자리만, 그을음이 유난히 두툼하게 덮여 있었다.\n\n소매를 걷었다. 물에 적신 걸레로 한 번, 손톱으로 한 번.\n\n그을음 밑에서 무언가가 걸렸다.",
+        "visual_prompt": "1899 late Joseon power plant, teenage Korean stoker kneeling behind a brick chimney in winter afternoon, wiping thick black soot from the brick wall, a copper wire disappearing into a fresh hole, coal dust in pale daylight, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "afternoon",
+          "window",
+          "shadow"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "굴뚝 벽의 검은 그을음을 문질러 그 밑에 숨은 것을 드러내라.",
+          "hint": "덮인 곳을 손가락으로 문지른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "text": "굴뚝 벽을 뚫은 새 구멍 — 굵은 구리선 한 가닥과 가는 선 한 가닥이 담장 밖으로 빠져나간다",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "그을음이 걷히자 벽돌에 새로 뚫린 구멍이 드러났다. 지름은 손가락 두 마디. 굵은 구리선이 담장 쪽으로 빠져나가고, 그 옆에 더 가는 선 한 가닥이 따로 이어져 있었다. 선 껍질에 노란 기름이 묻어 있었다. 누가 오늘 새로 이어 놓은 선이다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-hole"
+          },
+          "lose": {
+            "text": "그을음이 눈에 들어가 앞이 안 보였다. 눈물을 흘리며 손등으로 문질렀지만, 구멍은 아직 반쯤 어둠 속에 묻혀 있었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 걸레를 내려놓았다. 그을음 속을 함부로 뒤지다가 누가 보면 변명할 꺼리가 없다. 벽을 등지고 돌아섰다."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "구리선을 따라 담장 위로 올라가 어디로 가는지 본다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 석탄 상자 위로 올라가 담장에 손을 걸쳤다. 굵은 구리선은 담장 꼭대기를 넘어 뒤쪽 골목으로 떨어지고 있었다. 너비골이다. 밤이면 아이들이 물웅덩이에 빠지는 가난한 골목.\n\n그런데 이상했다. 너비골로 떨어지는 굵은 선 옆에 더 굵고 시커먼 고무선 한 가닥이 따로 보였다. 그 선은 골목 끝에서 다시 담장 하나를 넘어갔다. 그 담장 너머는 민 진사 댁이다. 마을에서 가장 큰 기와집, 동네 사람들에게 '서양 불은 귀신 불'이라 가르치던 어른의 집.\n\n손이 얼어붙었다. 담장 아래에서 인기척이 났다. 나는 서둘러 내려와 베를 썼다. 심장이 머리통까지 울렸다.",
+            "flag": "traced-wire"
+          },
+          {
+            "id": "3B",
+            "label": "구멍과 구리선을 그대로 두고 누가 오는지 지켜본다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 벽돌을 제자리로 돌려놓고 손자국을 걸레로 지웠다. 그을음을 다시 덮어 아무 일 없던 벽으로 만들어 놓았다.\n\n구멍을 막아 버리면 종로 전등은 다시 밝아지겠지. 하지만 그 순간 선을 끌어간 사람은 내일 밤에 눈치챌 거다. 다시 뚫겠지. 그때 잡아야 한다.\n\n나는 담장과 굴뚝 사이에 흙을 조금 떨어뜨려 표시를 해 두었다. 내일 아침에 이 흙이 밟혔는지, 선이 새것으로 바뀌었는지 보면 된다.\n\n다만 오늘 밤도 종로는 십 분쯤 어두워질 거다. 그 십 분을 내가 지켜보는 동안, 누군가는 이 자리에 다시 온다.",
+            "flag": "watched-hole"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "12월 19일 저녁 · 전등소 기계실",
+        "situation": "저녁 여덟 시, 나는 화구 앞에 쪼그려 앉아 석탄을 넣고 있었다. 천 서방이 어깨 옆에 와서 같이 쪼그려 앉았다. 술 냄새가 살짝 났다.\n\n\"명수야, 밤에 길이 안 보이면 뭘로 가로등을 켜나?\"\n\n이상한 질문이었다. \"…유리 호롱이요.\"\n\n\"호롱. 기름 한 방울에 별 하나지.\" 그는 화구 속 불을 멍하니 보다가 웃었다. \"근데 저 전등은 기름을 안 먹어. 그냥 그 자리에 있으면 밝아. 사람이 밝게 하는 게 아니라, 사람이 안 끄면 밝은 거야. 참 이상한 물건이지.\"\n\n그는 주머니에서 군밤을 꺼내 내 손에 두 개 쥐여 줬다. 손톱 틈이 새까맸다. 검은 그을음 속에, 유난히 푸르스름하게 빛나는 가루가 한쪽 새끼손가락에만 묻어 있었다. 구리 녹이다.\n\n\"너는 저 위 배전판을 만지면 손이 따갑지. 그거, 벌써 세 번 타 봤다. 선이 살아 있는 거야.\"\n\n\"서방님.\" 내가 말했다. \"어젯밤 여분 스위치를 누가 올려 두고 갔습니다.\"\n\n군밤을 까던 손이 멈췄다.",
+        "visual_prompt": "1899 late Joseon power plant boiler room in evening, bearded older Korean engineer in sooty work clothes squatting beside a teenage stoker by the glowing furnace mouth, roasted chestnuts in rough hands, warm firelight on worn faces, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "interior",
+          "lantern",
+          "warm",
+          "night",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "천 서방의 눈을 보고 밤마다 여분 스위치를 누가 올리는지 묻는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "먹지도 못한 군밤이 손안에서 식었다. 천 서방은 한참 있다가 껍질을 탁, 화구에 던졌다.\n\n\"오늘 밤 열 시에 뒤뜰로 나와라. 네가 봐야 하는 게 있다.\"\n\n그는 그 말만 하고 일어섰다. 내가 뭐라고 묻기도 전에 등 돌리고 걸어갔다. 인천 기선에서 평생 기관을 만지던 사람의 뒷모습은 오늘따라 조금 굽어 보였다.\n\n\"서방님, 어디 가요?\"\n\n\"보일러, 불 세게 때 놓아라. 오늘 밤은 좀 어두울 거야.\"\n\n문 밖에서 바람이 불었다. 종로 쪽에서 약국 불빛이 하나하나 꺼지고 있었다.",
+            "flag": "asked-master"
+          },
+          {
+            "id": "4B",
+            "label": "아무 말 없이 석탄만 더 넣으며 손톱 밑 구리 녹을 눈에 새긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 고개를 끄덕이고 화구로 눈을 돌렸다. 삽에 석탄을 더 실었다. 천 서방은 내 옆에서 한참 있다가 일어나 자기 자리로 갔다.\n\n군밤은 껍질째 주머니에 넣었다. 손톱에 남은 푸른 가루가 손바닥에 묻었다. 구리선을 만지면 손에 저런 녹이 낀다는 건, 오늘 낮에 뚫린 구멍을 벌써 오래전부터 만져 온 사람만 가진 자국이다.\n\n서방님, 당신이 무엇을 하고 있든 오늘 밤 열 시에 뭘 보여 주겠다고 했지. 그 말을 나는 한 글자도 놓치지 않았다.\n\n다만, 내가 본 것을 당신이 먼저 알고 있을지도 모른다는 생각이 들었다. 오늘 낮 벽의 그을음을 누가 그렇게 두껍게 덮어 두었는지 말이다.",
+            "flag": "noted-hand"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "12월 19일 밤 아홉 시 · 전등소 사무실",
+        "situation": "저녁 아홉 시, 이 주사가 급히 어디론가 나가면서 책상 위에 봉투 뭉치 한 다발을 남겼다.\n\n\"감관 앞에 올릴 거니까 칸에 맞게 꽂아 놔. 종로 큰길은 '종로', 관청에서 공문으로 청한 건 '관청', 선로가 닿지 않거나 회비가 없는 집은 '보류'다.\"\n\n문이 닫히자 사무실에는 나 혼자였다. 봉투마다 붉은 먹으로 '가설 청원'이라고 적혀 있었다. 전기를 끌어 달라는 청원서다.\n\n책상 옆에는 나무 칸 세 개가 나란히 못 박혀 있었다. 나는 봉투를 한 장씩 집어 들었다. 손끝이 떨렸다. 여기 안에, 어젠가부터 내 머릿속을 맴돌던 이름이 있을 것 같았다.",
+        "visual_prompt": "1899 Joseon electrical company office at night, teenage stoker standing alone at a wooden desk sorting petition envelopes into three wooden pigeonhole slots by candlelight, stacks of brush-written Korean papers, brass inkstone, dark quiet room, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "office",
+          "night",
+          "window",
+          "quiet",
+          "interior"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "책상에 쌓인 가설 청원서를 알맞은 칸에 꽂아라.",
+          "hint": "봉투를 끌어(또는 탭해) 알맞은 칸에 넣는다. 틀리면 세 번까지.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "street",
+                "label": "종로 큰길",
+                "icon": "燈"
+              },
+              {
+                "id": "office",
+                "label": "관청",
+                "icon": "官"
+              },
+              {
+                "id": "hold",
+                "label": "보류 · 가설 불가",
+                "icon": "?"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "종로 약국 앞 가로등 한 등",
+                "note": "큰길 4번 자리 · 시비로 달 것",
+                "bin": "street"
+              },
+              {
+                "id": "c2",
+                "label": "경무청 청사 앞 전등 두 등",
+                "note": "관청 공문으로 청한 건",
+                "bin": "office"
+              },
+              {
+                "id": "c3",
+                "label": "너비골 옥련 — 야학 전구 하나",
+                "note": "회비 없음 · 선로가 닿지 않음",
+                "bin": "hold"
+              },
+              {
+                "id": "c4",
+                "label": "민 진사 댁 안채 전등 한 줄",
+                "note": "전기료 두 배 · 담장 너머",
+                "bin": "hold"
+              },
+              {
+                "id": "c5",
+                "label": "감옥 앞 가로등 한 등",
+                "note": "관청 공문으로 청한 건",
+                "bin": "office"
+              },
+              {
+                "id": "c6",
+                "label": "종로 이발소 옆 가로등 한 등",
+                "note": "큰길 6번 자리 · 시비로 달 것",
+                "bin": "street"
+              }
+            ]
+          },
+          "win": {
+            "text": "청원서를 다 꽂았다. 그런데 맨 밑에서 두 장이 손에 걸렸다. 너비골 아이들의 야학 전구 청원서, 그리고 민 진사 댁의 안채 전등 청원서. 둘 다 이 주사의 붉은 글씨로 '거절'이라고 적혀 있었다.",
+            "stat_change": {
+              "luck": 2
+            },
+            "flag": "sorted-apps"
+          },
+          "lose": {
+            "text": "청원서 한 장을 잘못 꽂았다. 이 주사가 돌아왔을 때 거꾸로 꽂힌 봉투 하나만 눈에 띄어도, 오늘 밤 내가 이 서류를 들춰본 것이 탄로 난다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 뭉치를 책상 위에 그대로 두고 물러났다. 남의 서류를 함부로 만지다 걸리면 변명이 안 된다."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "옥련과 민 진사의 청원서 두 장을 몰래 빼내 품에 넣는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "두 장을 뽑아 접어 품 안쪽에 넣었다. 종이가 차가웠다.\n\n민 진사 댁 청원서에는 이렇게 적혀 있었다. '안채 전등 한 줄. 전기료는 두 배로 내겠음.' 그리고 그 옆에 이 주사의 글씨로, '공개 석상에서 전등을 귀신 불이라 하던 집. 거절하고 돌려보낼 것.'\n\n너비골 청원서에는 '회비 없음'이라는 한 줄이 붉게 그어져 있었다. 나는 나머지 청원서를 칸에 꽂고 책상을 원래대로 맞췄다.\n\n담장 밖 큰집 주인이 전기를 두 배로 내겠다고 적은 청원서. 그리고 선로가 닿지 않는다는 이유로 거절당한 골목. 오늘 밤 열 시에 천 서방이 보여 주겠다는 것이 무엇인지, 조금은 알 것 같았다.",
+            "flag": "kept-petitions"
+          },
+          {
+            "id": "5B",
+            "label": "청원서를 그대로 꽂아 두고 내용만 외운다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 칸을 닫고 책상 위를 원래대로 맞췄다. 종이는 남긴다. 종이가 사라지면 이 주사가 제일 먼저 나를 찾을 테니까.\n\n대신 내용은 눈에 새겼다. 민 진사 댁 — 안채 전등 한 줄, 전기료 두 배. 거절 사유, 공개 석상에서 전등을 귀신 불이라 하던 집. 너비골 — 회비 없음, 선로 미개설.\n\n신기한 일이었다. 세상에서 전등을 제일 싫어하는 사람이, 전기를 세상에서 제일 갖고 싶어 하고 있었다.\n\n사무실 벽시계가 열 시를 쳤다. 뒤뜰로 나가야 한다.",
+            "flag": "remembered-petitions"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "12월 19일 밤 열 시 · 전등소 뒤뜰",
+        "situation": "열 시가 되자 나는 뒤뜰로 나갔다. 달이 없었다. 굴뚝 그림자가 담장 위로 길게 누워 있었다.\n\n천 서방은 없었다. 대신 석탄 창고 문이 반쯤 열려 있었고, 안쪽에서 낮게 무슨 소리가 났다. 사람 숨소리 같은 것. 아니, 바람이 문틈을 스치는 소리였다.\n\n보일러 옆 못에는 청동 열쇠가 열두 자루 걸려 있었다. 창고 열쇠는 그중 하나. 눌러 달아서 놋쇠가 유난히 반들반들한 것이 창고 열쇠다. 천 서방이 매일 밤 손때를 묻히던 자리.\n\n열쇠를 꺼내 손에 쥐었다. 이 문을 열면, 서방님이 나에게 일부러 보여 주려던 것이 있을 거다. 아니면 숨기려던 것이 있을 거다.",
+        "visual_prompt": "1899 late Joseon power plant back yard at moonless night, teenage stoker holding a ring of twelve bronze keys before a padlocked coal shed, chimney shadow stretching over a low wall, frost on the ground, dim lantern light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "quiet",
+          "interior"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "석탄 창고의 낡은 자물쇠를 열어라.",
+          "hint": "열쇠를 골라 구멍에 끼우고 손잡이를 돌린다. (키보드: Enter로 끼우고 ←→로 돌린다)",
+          "data": {
+            "cue": "열쇠는 보일러 옆 못에 걸린 열두 자루. 손때 묻어 반들반들한 놋쇠 열쇠를 찾는다.",
+            "keyLabel": "열쇠"
+          },
+          "win": {
+            "text": "자물쇠가 '철컥' 소리를 냈다. 창고 안에는 석탄 자루 대신 낡은 나무 궤짝 하나가 놓여 있었다. 뚜껑을 열자 괘선 공책 한 권과, 아이들 글씨가 적힌 쪽지 뭉치가 나왔다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "opened-shed"
+          },
+          "lose": {
+            "text": "낡은 열쇠가 자물쇠 속에서 돌지 않았다. 억지로 비틀다 녹슨 부스러기만 손에 묻었다. 창고 문은 꿈쩍도 안 했다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 열쇠를 제자리에 걸어 두고 뒤뜰을 돌아 나왔다. 서방님이 보여 주겠다고 한 게 아니라면, 이 문을 내가 먼저 열 이유는 없다."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "궤짝에서 나온 공책과 쪽지를 들고 천 서방에게 직접 묻는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "궤짝 안의 공책은 괘선이 그어진 값싼 공책이었다. 날짜마다 한 줄씩 적혀 있었다. '12월 8일 이경, 켬. 9일 이경, 켬…' 열흘치가 꼬박꼬박 있었다.\n\n쪽지들은 아이들 글씨였다. '천 아저씨, 어제도 불 켜 주셔서 고맙습니다. 책 읽었어요.' '아저씨, 내 이름 쓸 줄 알게 됐어요.'\n\n천 서방은 뒤뜰 담 모퉁이에 혼자 서 있었다. 내 손에 든 공책을 보더니 놀라지도 않았다. \"찾았구나.\"\n\n\"서방님, 이게 뭡니까.\"\n\n\"너비골에는 가로등이 없다. 회사에 넣은 청원서는 '회비 없음'으로 찍혀 돌아왔다. 골목 어귀 돌다리가 무너지고, 지난달엔 아이가 밤에 웅덩이에 빠졌다. 그래서 여분 선에 한 줄 이었다. 선 하나면 등 하나 켜지겠지.\"\n\n\"그럼 왜 종로가 꺼집니까?\"\n\n늙은이는 대답하지 못했다. \"…한 등뿐인데. 발전기가 늙어서 그런 줄 알았다.\"",
+            "flag": "asked-master-shed"
+          },
+          {
+            "id": "6B",
+            "label": "공책을 제자리에 돌려놓고 아무도 모르게 나온다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 공책과 쪽지를 궤짝에 그대로 넣고 뚜껑을 덮었다. 열쇠를 돌려 잠그고, 못에 걸었던 자리와 똑같이 눌러 달았다.\n\n하지만 마지막 장은 눈에 남았다. '12월 14일 이경, 켬. 오늘 약국 앞에서 떡장수 노파가 마차에 치였다. 내가 켠 불 때문인가. 내일부터 끌까. 그러나 저 아이들은…' 글씨가 번져 있었다.\n\n문을 나서는데 발소리가 들렸다. 천 서방이 돌아오는 중이었다. 나는 담 그림자에 몸을 붙여 숨을 죽였다. 늙은이는 창고 문을 한 번 쓱 쳐다보고, 아무것도 모른 채 안으로 들어갔다.\n\n오늘은 서방님에게 아무 말도 하지 않겠다. 대신 내일, 내 눈으로 너비골을 보러 갈 거다.",
+            "flag": "hid-notebook"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "12월 20일 낮 · 너비골 야학",
+        "situation": "너비골은 전등소 뒤 담장에서 골목 하나를 걸어 들어간 곳에 있었다. 양쪽으로 낮은 초가가 붙어 있고, 골목 한가운데 얼음이 언 웅덩이가 있었다. 아이들이 그 옆을 뛰어다니다 미끄러지면, 누군가 손을 잡아 일으켜야 했다.\n\n골목 끝에 판자로 기운 헛간이 하나 있었다. 문 위에는 한지로 쓴 팻말이 붙어 있었다. '너비골 야학'.\n\n안에는 아이 둘과 밤일 나간 장정 하나가 걸상을 만들고 앉아 있었다. 그들 위 천장에 전구 하나가 매달려 있었는데, 낮이라 불이 꺼져 있었다. 전구는 새것이었고, 거기서 이어진 선이 담장 너머 전등소 쪽으로 올라가 있었다.\n\n\"전등소에서 왔어요?\"\n\n여자 목소리였다. 스무 살쯤 되어 보이는 사람이 손에 분필을 쥔 채 나를 보고 있었다. 옥련이었다. 천 서방이 늘 자랑하던 조카딸.\n\n\"여기 불 좀 놓아 주고 가시죠. 회비는 없다고 했잖아요. 우리는 벌써 두 번이나 사정했어요.\"",
+        "visual_prompt": "1899 Korea poor alley at frozen winter midday, young woman teacher holding chalk in a lean-to night school shed, children and a laborer on low benches, a single bare hanging bulb, frozen puddle outside, laundry and patched roofs, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "street",
+          "people",
+          "day",
+          "market",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "옥련에게 천 서방이 밤마다 여기 불을 켜 주는지 묻는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "나는 고개를 끄덕였다가 다시 흔들었다. \"천 서방님 일로 왔습니다.\"\n\n옥련이 분필을 놓았다. 아이들이 일제히 나를 쳐다봤다.\n\n\"천 아저씨요? 매일 이경에 오세요. 어른들은 일 끝나고, 아이들은 해 지면 다치는 게 무서워서 못 나오니까 그때쯤 불을 켜 주시는 거예요. 한 시간만 켜 달라고 했어요. 근데…\" 그녀가 목소리를 낮췄다. \"요즘은 불을 켜자마자 종로 큰길까지 같이 깜빡인대요. 아저씨가 '이러다 큰일 난다'고 하셨어요. 그래도 우리가 켜지 않으면 그냥 어두운 거예요.\"\n\n\"어제도 켜셨습니까?\"\n\n\"켰죠. 어젯밤에도요.\" 옥련이 아이들을 내려다봤다. \"근데 아저씨가 그 뒤로 얼굴이 안 좋으세요. 불을 켜 놓고도 자꾸 뒤를 돌아보고.\"",
+            "flag": "alley-ally"
+          },
+          {
+            "id": "7B",
+            "label": "너비골 끝 담장 너머 민 진사 댁 쪽을 먼저 살핀다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 헛간을 지나 골목 끝으로 걸어갔다. 담장 하나 너머가 민 진사 댁 뒤뜰이었다.\n\n담 밑은 눈이 녹아 질척했다. 겨울인데 흙이 흠뻑 젖어 있었다. 담 모퉁이에서 아이 둘이 조그만 수레를 밀고 나왔다. 수레에는 보릿짚에 싸인 덩이가 얹혀 있었다. 덩이에서 녹은 물이 방울방울 떨어졌다.\n\n\"서양 얼음이요! 한 덩이에 전 한 닢!\" 아이가 소리쳤다. 종로 쪽 상점 문 앞에서 사내 하나가 돌아보더니 한 덩이를 샀다.\n\n담장 너머에서 낮게 윙윙거리는 소리가 들렸다. 돌아가는 기계 소리였다. 그런데 그 소리가 어제 밤 종로 전등이 꺼지기 직전에 구리선에서 들리던 소리와 똑같았다.",
+            "flag": "checked-villa"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "12월 20일 밤 · 전등소 기계실",
+        "situation": "그날 밤도 이경이 가까워지자 나는 기계실에 앉아 있었다. 천 서방은 '뒤를 좀 보고 오겠다'며 나간 뒤 돌아오지 않았다.\n\n발전기 소리가 평소보다 높게 울렸다. 벽에 걸린 전압계의 바늘이 오르내리기 시작하더니, 종로 쪽 전압을 가리키는 바늘이 붉은 선을 넘어가려다 툭 떨어졌다.\n\n짧은 순간이었다. 배전판 위에서 석탄 냄새와 함께 '번개 냄새'가 풍겼다. 여분 계기의 바늘이 영에서 칠을 찍고, 종로 계기가 영으로 꺼졌다. 밖에서 누군가 소리를 질렀다. '또 꺼졌다!'\n\n증기를 밀어 넣어 바늘을 붙잡아야 한다. 바늘이 가운데 띠 안으로 넘어오면 발전기는 간신히 버틴다. 그 순간 담장 너머에서 낮보다 훨씬 큰 윙윙거리는 소리가 났다.",
+        "visual_prompt": "1899 late Joseon power plant machine room at winter night, teenage stoker gripping a brass steam valve before a gauge board, the voltage needle sinking past a red line, a big flywheel and dynamo humming, dim orange glow through frozen window, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "interior",
+          "window",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "증기 밸브를 돌려 계기 바늘을 가운데 띠에 붙잡아 두라.",
+          "hint": "움직이는 표시가 초록 구역에 왔을 때 멈춘다. (키보드: Enter · Space)",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2000,
+            "tapLabel": "밸브 고정"
+          },
+          "win": {
+            "text": "바늘을 가운데 띠에 앉히자 발전기가 낮게 숨을 내쉬었다. 종로의 모든 불이 완전히 꺼지지 않고 주황빛으로 버텼다. 그 틈에 나는 창밖을 봤다. 담장 너머 민 진사 댁 쪽에서만 하얀 빛이 번쩍였다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "held-needle"
+          },
+          "lose": {
+            "text": "밸브를 늦게 붙잡았다. 바늘이 붉은 선을 넘어 꺾이더니, 종로 쪽 불이 전부 꺼졌다. 십 분이었다. 담장 너머에서만 윙윙거리는 소리가 밤을 갈랐다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 밸브에서 손을 뗐다. 어차피 꺼질 불이라면, 내가 붙잡아 봤자 누가 알아보지도 않는다. 기계실이 곧 어둠에 잠겼다."
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "기계실을 뛰쳐나가 담장을 넘어 소리가 나는 쪽으로 간다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 문을 차고 뛰쳐나갔다. 뒤뜰 담장은 낮았다. 석탄 상자를 밟고 올라가 담 위에 걸터앉자, 너비골 전체가 내려다보였다.\n\n야학 헛간의 전구는 진작부터 환하게 켜져 있었다. 그 옆, 민 진사 댁 담장 너머에서 하얀 빛이 새어 나왔다. 윙윙거리는 소리의 주인은 그 집 뒤뜰에 있었다.\n\n나는 담 위로 몸을 숙였다. 뒤뜰에는 커다란 놋쇠 통이 놓여 있고, 그 통에 굵은 고무선이 물려 있었다. 마당에는 보릿짚에 싸인 얼음 덩이가 수북이 쌓여 있었다.\n\n그때 안채 쪽 문이 열렸다. 두루마기를 걸친 늙은 사내가 마당으로 나와, 놋쇠 통을 손으로 쓸어내리며 중얼거렸다.\n\n\"이놈의 선이 또 약해졌군. 전등 회사 작자들, 좋은 선 좀 놓으면 안 되나.\"\n\n민 진사였다. 나는 담 위에 엎드린 채 숨을 죽였다.",
+            "flag": "crossed-wall"
+          },
+          {
+            "id": "8B",
+            "label": "자리를 지키며 천 서방이 돌아오길 기다린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 기계실을 지켰다. 손은 바닥에 떨어진 석탄을 집어 넣고, 귀는 문 쪽에 세웠다.\n\n한참 뒤 문이 열리고 천 서방이 들어왔다. 얼굴에 그을음이 묻었고, 숨이 차 있었다. 손에는 무언가를 싼 보릿짚 조각이 들려 있었다.\n\n\"서방님, 어디 다녀오셨습니까.\"\n\n\"뒤를 봤다.\" 그가 석탄 창고 쪽을 흘끗 봤다. \"너, 창고에 가 봤나?\"\n\n나는 대답하지 않았다. 늙은이는 내 침묵을 대답으로 받아들이고, 손에 든 보릿짚을 화구에 던졌다. 짚이 타면서 새하얀 물기가 땀처럼 피어올랐다. 얼음이다.\n\n\"…사람이 제 것을 훔쳐 간 게 아니다.\" 그가 낮게 말했다. \"훔쳐 간 놈이 따로 있어.\"",
+            "flag": "waited-master"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "12월 20일 밤 늦게 · 전등소 사무실",
+        "situation": "자정이 막 지나서 이 주사가 기계실로 내려왔다. 등잔불 아래에서 이 주사의 얼굴이 납처럼 창백했다.\n\n\"사장님이 너를 부르신다.\"\n\n사무실에는 백 사장이 앉아 있었다. 책상 위에는 한 장의 종이와 봉투 하나가 놓여 있었다. 백 사장이 손가락으로 종이를 밀었다.\n\n'야간 화부 명수 진술. 기공장 천두식이 밤마다 여분 회로를 끌어 전기를 빼돌렸으며, 이로 인해 발전기가 정지하여 거리 전등이 소등되었다.'\n\n\"오십 원이다. 기공장 자리도 네 거다.\" 백 사장이 봉투를 톡톡 쳤다. \"감관은 내일 새벽에 온다. 회사가 망하면 너도, 저 늙은이도, 어머니 약값도 다 끝이다.\"\n\n\"천 서방님은… 정말 빼돌렸습니까?\"\n\n\"빼돌렸든 아니든, 그런 일이 있었다고 회사가 말하면 있는 거다.\"\n\n이 주사가 낮게 덧붙였다. \"너는 어제 여분 계기가 움직였다고 했다. 그 한 마디면 충분해.\"\n\n책상 위 종이에는 이미 붉은 회사 도장이 찍혀 있었다. 이름 옆에 내 도장만 놓으면 된다.",
+        "visual_prompt": "1899 Joseon company office late at night, old company president in a long coat pushing a sealed statement and money envelope across a desk by lamplight, weary clerk in round glasses beside him, teenage stoker standing in the dark doorway, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "deal",
+          "ledger",
+          "ink",
+          "seal",
+          "desk"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "종이에 도장을 찍고 오십 원과 기공장 자리를 받는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 9,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "나는 도장을 들었다. 손이 조금 떨렸지만 인주는 묻지 않았다. 붉은 도장이 이름 옆에 눌렸다.\n\n\"잘 생각했다.\" 백 사장이 봉투를 밀어 주었다. 안에는 희고 두꺼운 지폐가 겹겹이 들어 있었다. 오십 원. 어머니 약값을 삼 년 치 내고도 남는 돈이다.\n\n\"내일 감관 앞에서는 내가 시키는 대로만 고개를 끄덕여라. 그러면 내일부터 너는 기공장이다.\"\n\n이 주사가 나를 배웅하며 어깨를 톡 쳤다. \"천 기공장은 십 년을 이 회사에 바쳤지. 그 십 년이 너의 사흘을 만든 거다. 세상은 원래 그렇게 돌아가.\"\n\n문을 나서는데 기계실 쪽에서 천 서방의 기침 소리가 들렸다. 나는 봉투를 품에 꾹 눌렀다.",
+            "flag": "signed-paper"
+          },
+          {
+            "id": "9B",
+            "label": "진술서를 찢고 나가겠다고 버틴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "나는 종이를 집어 들었다. 백 사장의 입꼬리가 올라갔다. 그 순간 나는 종이를 가운데부터 찢었다. 한 번, 두 번. 네 조각이 난 종이가 책상 위에 흩어졌다.\n\n\"이건 거짓입니다. 천 서방님은 빼돌린 게 아니라…\"\n\n\"닥쳐라!\" 백 사장이 상을 내리쳤다. \"어린 화부가 뭘 안다고. 찢는 건 네 자유다. 대신 내일 감관 앞에서 네 입으로 '모르겠습니다'라고 해 봐라. 그 순간 너는 회사에서 쫓겨나고, 마차에 치인 노파 약값까지 물게 된다.\"\n\n이 주사가 문을 가리켰다. \"나가 봐라. 내일 새벽까지 생각해 둬. 찢은 종이는 다시 찍으면 그만이니까.\"\n\n복도로 나오자 다리가 후들거렸다. 오십 원, 기공장 자리, 어머니 약값이 등 뒤에서 문을 닫았다. 그런데 손 안에는 찢은 종이 한 조각이 남아 있었다. 붉은 회사 도장이 반쯤 찍힌 조각이었다.",
+            "flag": "tore-statement"
+          },
+          {
+            "id": "9C",
+            "label": "수첩에 적어 둔 계기 눈금과 담장 너머 이야기를 꺼내 판을 바꾼다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 품에서 낡은 수첩을 꺼내 책상 위에 펼쳤다. 재 위에 부지깽이로 적었던 숫자들을 옮겨 적은 페이지다. '12월 9일 이경 삼 점 — 여분 칠, 종로 영. 10일 같은 시각. 11일. 12일…'\n\n\"열흘 내내 같은 시각, 같은 숫자입니다.\" 내가 말했다. \"여분 계기의 바늘이 칠로 튀는 건 매일 밤 이경입니다. 그리고 담장 너머 민 진사 댁 뒤뜰에 윙윙거리는 기계가 있고, 마당에 얼음이 쌓여 있습니다.\"\n\n백 사장의 얼굴에서 천천히 피가 빠졌다. \"…민 진사? 척사 상소를 올린 그 어른 말이냐?\"\n\n이 주사의 안경이 번쩍였다. \"사장님, 담장 위에 누가 있었는지는 나중에 묻자고요. 지금은…\"\n\n백 사장은 한참 만에 입을 열었다. \"그 어른 이름은 감관 앞에서 입에 올리지 마라. 감관이 상부로 보고하면 회사가 먼저 끝난다.\"",
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "flag": "stated-meter"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "12월 21일 자정 무렵 · 너비골 야학",
+        "situation": "사무실을 나와 나는 발이 이끄는 대로 너비골로 갔다. 골목은 깜깜했다. 야학 헛간 불도 꺼져 있었다. 어느새 천 서방이 여분 스위치를 내려 둔 것이다.\n\n헛간 안에서 촛불이 새어 나왔다. 문을 밀자 천 서방이 아이들 걸상 하나에 앉아 있었다. 손에는 공책이 들려 있었다. 옆에 옥련이 서 있었다.\n\n\"명수야, 이 시간에 웬일이냐.\"\n\n\"서방님, 사장님이 내일 감관 앞에서 서방님을 범인으로 만들래요. 내가 진술서에 도장만 찍으면 오십 원을 준다고 했어요.\"\n\n천 서방은 한참 동안 아무 말도 하지 않았다. 옥련이 입술을 깨물었다.\n\n\"찍었나?\"\n\n나는 대답 대신 주머니를 뒤졌다. 그리고 내가 본 것을 다 말했다. 담장 너머 민 진사 댁의 놋쇠 통, 얼음 덩이, 윙윙거리는 소리.\n\n천 서방이 천천히 고개를 들었다. \"…그 집? 척사 상소를 올린 그 집이?\"",
+        "visual_prompt": "1899 Korea lean-to night school shed in a poor alley at midnight, candle stub on a low bench, sooty older engineer holding a cheap ruled notebook, young woman teacher standing beside him, teenage stoker speaking urgently, cold dark shack, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "lantern",
+          "night",
+          "quiet",
+          "interior",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "천 서방에게 봉팔 할머니 이야기를 꺼내고 함께 증거를 잡자고 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"서방님. 나흘 전 약국 앞에서 마차에 치인 노파가 봉팔이 할머니입니다. 신문 팔이 아이요. 다리가 부러져서 약값이 삼 원인데, 그 집은 하루 벌어 하루 먹습니다.\"\n\n천 서방의 얼굴이 무너졌다. 그는 공책을 두 손으로 덮었다.\n\n\"내가 켠 불이다.\"\n\n\"서방님 혼자 켠 불이 아닙니다. 담장 너머가 더 크게 빨아먹었어요. 서방님은 한 등 켰고, 그 집은 얼음을 만들었어요.\" 내가 말했다. \"증거가 필요합니다. 얼음 장부, 기계 이름표, 선 이음새. 동트기 전에 가야 해요.\"\n\n옥련이 분필을 집어 들었다. \"저도 갈게요. 그 집 아이들한테 얼음을 사러 가 봤으니까 뒷문이 어디인지 알아요. 담 끝에 쥐구멍만 한 문이 있어요.\"\n\n천 서방은 한참을 있다가 고개를 끄덕였다. \"…가자. 대신 잘못되면 내가 다 뒤집어쓴다.\"",
+            "flag": "ally-master"
+          },
+          {
+            "id": "10B",
+            "label": "천 서방 몰래 혼자 민 진사 댁 뒤 마당으로 간다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 천 서방에게 아무 말도 하지 않았다. 대답을 들으면 발이 무거워질 것 같았다. \"그냥 온 길이에요\"라고 말하고 헛간을 나왔다.\n\n골목 끝 담 모퉁이, 옥련이 말하던 낮은 문이 있었다. 쥐구멍만 한 나무문에는 빗장이 걸려 있었지만, 얼음이 녹은 물이 문틈으로 흘러나와 바닥이 젖어 있었다. 문은 얼음물에 불어 헐거웠다.\n\n어깨로 문을 밀치자 안쪽 빗장이 뚝, 부러졌다.\n\n뒤뜰에는 숨이 멎을 냄새가 났다. 겨울 마당에 얼음 냄새, 그리고 기름과 쇠 냄새. 커다란 놋쇠 통이 낮게 윙윙거리고 있었다.\n\n한참 뒤 안채 쪽 문이 열렸다. 손에 촛대를 든 늙은 사내가 마당으로 걸어 나왔다. 민 진사였다. 그는 내 얼굴을 보고도 놀라지 않았다.\n\n\"전등소 놈이구나. 어디… 어린애 혼자 왔나?\"",
+            "flag": "solo-run"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "12월 21일 깊은 밤 · 전등소 기계실",
+        "situation": "나는 전등소로 돌아왔다. 기계실의 배전판 앞에 서자 손끝이 얼음처럼 차가웠다.\n\n배전판에는 쇠칼 스위치가 네 개 있었다. 종로, 관청, 여분, 그리고 발전기. 여분 스위치만 누가 손때를 묻혀 놓아 놋쇠가 반들거렸다.\n\n담장 너머의 그 소리가 어느 회로에 물렸는지, 말로만 해서는 감관이 믿지 않을 것이다. 직접 보여 줘야 한다. 여분을 내렸을 때 담장 너머 소리가 멎는지, 다시 올렸을 때 우는지.\n\n나는 스위치 앞에 손을 올렸다. 순서를 틀리면 종로가 또 꺼진다. 종로가 꺼지면 어둠 속에서 또 누가 다칠지 모른다.",
+        "visual_prompt": "1899 late Joseon power plant machine room deep at night, teenage stoker facing a slate switchboard with four brass knife switches and round gauges, hand hovering over the switches, one deep blue winter night, dynamo humming, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "interior",
+          "shadow",
+          "quiet",
+          "window"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "배전판의 네 스위치를 켜진 순서대로 올렸다 내려 담장 너머 기계의 회로를 확인하라.",
+          "hint": "스위치는 1 종로, 2 관청, 3 여분, 4 발전기. 불이 켜진 순서대로 누른다. (키보드: 1~4 키)",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                2
+              ]
+            ]
+          },
+          "win": {
+            "text": "여분 스위치를 내리자 담장 너머의 윙윙거리는 소리가 뚝, 멎었다. 잠시 뒤 그쪽에서 누군가 문을 차는 소리와 고함이 들렸다. 다시 올리자 소리가 살아났다. 틀림없다. 담장 너머의 기계는 우리 집 여분 회로에 물려 있다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "proved-circuit"
+          },
+          "lose": {
+            "text": "손이 잘못 돌아 종로 스위치가 내려갔다. 창밖의 가로등이 탁, 꺼졌다. 나는 이를 물고 얼른 다시 올렸다. 어둠 속에서 누가 소리를 질렀다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 스위치에서 손을 뗐다. 한 번 잘못 만지면 종로의 불이 통째로 꺼진다. 방법을 바꿔야 한다."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "여분 회로를 내려 둔 채 담장을 넘어 민 진사 댁 뒤뜰로 들어간다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 여분 스위치를 내린 채로 기계실을 나왔다. 담장 너머에서 윙윙 소리가 멎자 그쪽 마당이 부산해지는 기척이 느껴졌다.\n\n담 위에 걸터앉아 뒤뜰을 내려다봤다. 놋쇠 통이 조용히 서 있고, 그 옆에서 민 진사가 촛대를 흔들며 하인 둘에게 고함을 치고 있었다. \"또 선이 나갔나! 가서 전등소 담이나 살펴봐라!\"\n\n하인들이 안채 쪽으로 뛰어가자 마당이 비었다. 나는 담에서 내려와 놋쇠 통 옆으로 다가갔다. 통에는 낯선 글씨의 쇠패가 붙어 있었다. '인천 대창상회 제조 — 냉동기 一號'. 얼음 창고 문이 반쯤 열려 있었고, 안쪽 선반에는 얼음 덩이가 줄지어 놓여 있었다.",
+            "flag": "cut-power"
+          },
+          {
+            "id": "11B",
+            "label": "스위치에 회사 봉인을 붙이고 감관을 맞을 준비를 한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "나는 여분 스위치를 내린 자리에 회사 봉인 종이를 붙이고, 그 위에 오늘 날짜와 시각을 적었다. '12월 21일. 이 스위치를 내리자 담장 너머 민 진사 댁의 기계 소리가 멎음.' 그리고 이 주사의 책상에서 찾아낸 가설 청원서 사본 한 장을 함께 품에 넣었다.\n\n종로의 불은 그대로 켜 두었다. 여분만 내렸으니 종로는 멀쩡할 것이다. 잠시 뒤 담장 너머에서 고함이 들렸다. 누군가 기계가 멈췄다고 소리치고 있었다.\n\n감관이 온다. 오늘 새벽, 이 마당에서 모든 것이 밝혀질 것이다. 나는 봉인 위에 손바닥을 한 번 눌렀다. 손금에 구리 녹이 묻었다.",
+            "flag": "sealed-switch"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "12월 21일 동트기 전 · 민 진사 댁 뒤뜰",
+        "situation": "나는 결국 민 진사 댁 뒤뜰에 서 있었다. 민 진사는 놋쇠 통 앞에 두 손을 뒤로 잡고 서 있었다. 촛대는 하인이 들고 있었다. 겨울 새벽 공기에 놋쇠 통은 식어 가고 있었지만, 얼음 창고 문틈으로 냉기가 스며 나왔다.\n\n\"전등소 화부라고 했나.\" 민 진사가 나를 내려다봤다. 목소리는 차분했다. \"이 기계는 인천에서 배로 실어 왔다. 은화 백 원이 넘었다. 얼음은 한 덩이에 전 한 닢, 하룻밤에 마흔 덩이가 나온다. 겨울에도 냉수를 마시고 생선회를 먹는 게 요즘 상류의 풍속이야.\"\n\n\"진사님께서 전등 반대 상소를 올리신 줄로 압니다.\"\n\n\"올렸지.\" 그는 조금도 떨리지 않았다. \"거리마다 귀한 불을 세워 놓고 세금을 걷으니, 그러니 백성이 미혹되지 않겠나. 그건 백성을 위한 말이다. 나는 내 돈과 내 선으로 이 기계를 돌린다.\"\n\n\"그 선은 전등소 여분 회로에서 나왔습니다.\"\n\n\"그 선이 어디서 왔는지 내가 아나?\" 민 진사가 손을 펴 보였다. \"작년에 가설을 청원했지. 회사가 '선로가 닿지 않는다'며 거절하더군. 그런데 내 담 위로 선이 지나가더라. 남는 선에 내 선을 이은 게 무에 그리 죄가 되나. 하늘 아래 남는 불을 쓴 게.\"\n\n그가 내 어깨에 손을 얹었다. 소매에서 난초 향이 났다.\n\n\"너, 어린애가 회사에 찍혀 봤자 뭐가 남나. 한 달에 십 원씩, 삼 년 치를 주마. 얼음 장부에는 내 이름이 없어도 되네.\"",
+        "visual_prompt": "1899 Joseon wealthy courtyard behind a tile-roofed house before dawn, old nobleman in a fine winter robe resting a hand on a teenage stoker's shoulder beside a humming brass ice machine, straw-wrapped ice blocks stacked on the ground, candlelight, frost, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "shadow",
+          "dusk",
+          "night",
+          "lantern",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "민 진사의 소매를 뿌리치고 얼음 장부를 낚아채 달아난다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 민 진사의 팔을 뿌리치고 얼음 창고 안으로 뛰어들었다. 문 옆 탁자 위에 장부가 펼쳐져 있었다. 나는 장부를 낚아채 품에 넣고 뒤뜰 문 쪽으로 달렸다.\n\n\"잡아라! 저 놈 잡아라!\"\n\n하인이 뒤에서 달려들었다. 나는 그 놈의 어깨를 밀치고 낮은 문을 박차고 골목으로 뛰어나왔다. 무릎이 얼음 웅덩이에 박혀 시렸다. 그래도 장부는 놓지 않았다.\n\n골목에 서서 펼쳐 봤다. 장부에는 날짜와 숫자가 빽빽했다. '12월 20일 — 얼음 마흔 덩이, 전 한 닢. 상옥 이 군, 종로 삼정목 주점. 계 열두 원.' 맨 뒤에는 민 진사의 붉은 도장이 찍혀 있었다.",
+            "flag": "grabbed-ledger"
+          },
+          {
+            "id": "12B",
+            "label": "제안을 듣는 척하며 기계 이름표와 선 이음새를 눈에 새긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "나는 고개를 끄덕이는 척하며 시선을 놋쇠 통에 붙였다. 통에 붙은 쇠패에는 '인천 대창상회 제조 — 냉동기 一號', 그 밑에 작은 글씨로 전압과 마력이 적혀 있었다. 민 진사의 말이 맞다면 은화 백 원이 넘는 물건이다. 하루 마흔 덩이면 사십 닢. 반 년이면 산 값이 나온다.\n\n굵은 고무선은 통 뒤로 들어가 벽을 타고 담 위로 올라가 있었다. 이음새를 천으로 감싸 놓았다. \"선이 어디서 왔는지 모른다\"고 했지. 하지만 선을 이은 자리는 새 흙으로 덮여 있었다. 사람이 흙을 파헤쳐 선을 묻은 자리는 냄새가 다르다.\n\n\"생각해 보게.\" 민 진사가 안채를 가리켰다. \"차 한 잔 마시고 가도 좋네.\"\n\n\"감관 어른께 직접 여쭤 보겠습니다. 남는 불을 써도 되는지.\"\n\n민 진사의 눈이 처음으로 가늘어졌다.",
+            "flag": "memorized-machine"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "12월 21일 동트기 전 · 전등소 마당",
+        "situation": "동트기 전, 전등소 마당에 사람들이 모였다.\n\n정부에서 내려온 감관은 검은 도포 앞자락을 걷어 올리고 있었다. 뒤에는 경무청 순검 둘이 따라섰다. 백 사장과 이 주사가 그 앞에 허리를 굽혔다. 천 서방은 화구 옆에 먼지 묻은 작업복 차림으로 서 있었고, 그 뒤에는 옥련과 봉팔이가 아이들 여럿을 데리고 담 모퉁이에 붙어 있었다.\n\n마당 한쪽에는 두루마기를 단정히 입은 민 진사가 서 있었다. '동네 어른으로서 회사를 격려하러 왔다'며, 오늘 아침에도 척사 상소를 한 장 더 올리겠다고 사람들 앞에서 말하던 참이었다.\n\n감관이 수첩을 펴 들었다.\n\n\"어젯밤에도 거리 전등이 십 분간 꺼졌다더군. 전등소가 소홀한 것인지, 누가 손을 댄 것인지 오늘 새벽에 다 밝히겠다.\"\n\n백 사장이 내 쪽을 돌아봤다. 이 주사가 종이 한 장을 꺼내 감관에게 보이며 말했다. \"진술서입니다. 야간 화부 명수가 직접 확인한 것이옵니다.\"\n\n민 진사가 팔짱을 끼고 나를 내려다봤다. 아무 일도 없을 것이라는 얼굴이었다.\n\n\"어린 화부. 어젯밤 이경에 무엇을 보았는가.\" 감관이 물었다.",
+        "visual_prompt": "1899 Joseon power plant courtyard before winter dawn, government inspector in black robe with two constables, company president bowing, young stoker standing straight, nobleman in fine coat with folded arms, children by the wall, frost and lantern light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "people",
+          "gate",
+          "street",
+          "morning"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "감관 앞에서 여분 회로에서 시작해 담장 너머 얼음 기계까지 처음부터 끝까지 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "\"여분 회로에 전선이 물려 있습니다. 굴뚝 벽을 뚫고 나온 구리선이 담장을 넘어 너비골로 가고, 다시 민 진사 댁 담장을 넘습니다. 어젯밤 그 회로를 내리자 담장 너머에서 윙윙거리던 기계 소리가 멎었습니다. 그 집 뒤뜰에 냉동기가 있고, 마당에 얼음이 쌓여 있습니다.\"\n\n마당이 조용해졌다. 민 진사가 헛웃음을 터뜨렸다. \"어린 화부가 밤새 무엇을 봤기에. 나는 전등을 귀신 불이라 하여 상소를 올린 사람이오. 그런 내가 전기를 훔친다? 아이야, 홧김에 어른을 끌어들이면 못 쓴다.\"\n\n감관의 눈이 민 진사에게서 나에게로, 다시 천 서방에게로 옮겨 갔다. \"전등소 기공장, 무어라 변명이 있나.\"\n\n천 서방이 앞으로 한 걸음 나섰다. 나는 그 소매를 붙잡았다. \"서방님, 아직 아닙니다.\"",
+            "flag": "told-all"
+          },
+          {
+            "id": "13B",
+            "label": "백 사장의 눈치를 보며 준비된 진술서에 고개를 끄덕인다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "나는 고개를 끄덕였다. \"…천 기공장님이 여분 회로를 올려 두셨습니다. 그 밖에는 잘 모르겠습니다.\"\n\n백 사장이 안도의 숨을 내쉬었다. 이 주사가 재빨리 종이를 접어 감관에게 건넸다. 천 서방이 나를 봤다. 늙은이의 눈에는 노여움도, 원망도 없었다. 그냥 늙은 얼굴이었을 뿐이다.\n\n\"보았나.\" 민 진사가 팔짱을 풀며 말했다. \"어린애가 아니꼬운 어른 하나를 잡아넣으려 드는 세상이야.\"\n\n감관이 수첩에 무언가를 적었다. \"기공장은 직책을 파면하고, 전등 회사에 벌금을 매기겠다. 점검은 이것으로 끝내지.\"\n\n민 진사는 내 어깨를 지나가면서 아주 낮게 말했다. \"오늘 저녁에 얼음이나 사 먹으러 오게. 시원한 걸로 주지.\"",
+            "flag": "bowed-head"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-petitions",
+            "label": "거절당한 가설 청원서 두 장",
+            "line": "품 안쪽에 두 장의 종이가 접혀 있었다. 너비골 야학의 등잔 청원서, 그리고 민 진사 댁의 안채 전등 청원서. 둘 다 같은 붉은 글씨로 '거절'이라고 적혀 있었다.",
+            "choice": {
+              "id": "13C",
+              "label": "품에서 거절당한 가설 청원서 두 장을 꺼내 감관에게 펼쳐 보인다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 품에서 접힌 종이 두 장을 꺼내 감관 앞에 펼쳤다.\n\n\"이건 너비골 야학의 등잔을 달아 달라는 청원서입니다. '회비 없음, 선로 미개설'이라며 돌려보냈습니다. 그리고 이건—\" 나는 두 번째 종이를 민 진사 쪽으로 돌렸다. \"민 진사 댁의 전등 가설 청원서입니다. 전기료를 두 배로 내겠다고 적혀 있습니다.\"\n\n마당에 작은 웅성거림이 번졌다. 민 진사의 얼굴에서 웃음이 굳었다.\n\n\"선로가 닿지 않는다며 거절당한 집이, 석 달 만에 담장 너머로 전기를 끌어 얼음을 만든 겁니까?\"\n\n감관이 두 종이를 받아 들고 한참 들여다봤다. \"…이 붉은 글씨는 회사 서기의 것인가?\"\n\n이 주사의 얼굴이 하얗게 질렸다."
+            }
+          },
+          {
+            "flag": "grabbed-ledger",
+            "label": "민 진사 댁의 얼음 장부",
+            "line": "품속에서 얼음 장부가 허벅지를 툭툭 쳤다. 민 진사의 붉은 도장이 찍힌, 어젯밤까지 얼음 마흔 덩이가 팔린 기록이다.",
+            "choice": {
+              "id": "13D",
+              "label": "소매에서 얼음 장부를 꺼내 민 진사의 도장과 판매 기록을 읽어 준다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 장부를 꺼내 감관 앞에서 펼쳤다.\n\n\"'12월 20일, 얼음 마흔 덩이, 전 한 닢. 상옥 이 군, 종로 삼정목 주점. 계 열두 원.' 맨 뒤에는 민 진사님의 도장이 찍혀 있습니다.\"\n\n\"그건 내가 산 장부요! 훔친 걸 가지고—\"\n\n\"장부가 훔친 물건이면, 그 장부에 적힌 얼음은 어디서 났습니까?\" 내가 말했다. \"진사님 댁 뒤뜰의 냉동기에서요.\"\n\n감관이 장부를 받아 제자리에서 한 장 한 장 넘기기 시작했다. 손가락에 붉은 인주가 묻었다. 민 진사가 한 걸음 물러섰다. 마당의 눈들이 한꺼번에 그를 향했다."
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "12월 21일 새벽 · 전등소 사무실",
+        "situation": "감관은 전등소 사무실로 자리를 옮기라고 했다. 책상 위에는 새로 쓴 진술서가 펼쳐져 있었다. 내가 감관 앞에서 말한 것이 붓글씨로 정갈하게 적혀 있었고, 맨 아래 '진술인' 옆에 빈칸이 있었다.\n\n\"도장이나 손도장을 찍게. 이 문서가 오늘 새벽 일의 처음이자 끝이야.\"\n\n옆에는 인주 접시가 놓여 있었다. 감관은 인주 접시를 톡톡 치며 내 손을 내려다봤다. 방 안에는 백 사장, 이 주사, 그리고 천 서방이 서 있었다.\n\n그때 문이 열리고 민 진사가 들어왔다. 그는 조금 전까지 얼굴빛이 달랐는데, 이제는 다시 태연했다.\n\n\"감관 어른. 서로 오해가 있은 것 같아 다시 여쭙니다. 그 기계는 내 선으로 돌린 것이고, 선이 어디서 왔는지는 모릅니다. 이 아이 말만으로 어른을 죄에 넣으시겠습니까?\"",
+        "visual_prompt": "1899 Joseon office at gray dawn, a freshly brush-written statement spread on a wooden desk with a red ink pad and a brass seal, teenage stoker's hand poised above it, inspector standing with folded arms, nobleman in the doorway, tense frozen breath, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "seal",
+          "table"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "진술서의 이름 옆 빈칸에 도장을 옮겨 놓고 알맞은 힘으로 찍어라.",
+          "hint": "도장을 끌어 빈칸에 맞춘 뒤, 표시가 가운데에 왔을 때 누르고 있다가 뗀다.",
+          "data": {
+            "x": 0.68,
+            "y": 0.74,
+            "pressLabel": "도장 찍기"
+          },
+          "win": {
+            "text": "도장이 빈칸에 꼭 맞게 찍혔다. 붉은 글씨가 또렷했다. 감관이 종이를 들여다봤다. '명수, 전등소 야간 화부.' 이 한 줄이 오늘 새벽의 기록이 되었다.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-statement"
+          },
+          "lose": {
+            "text": "도장이 빈칸을 벗어나 번졌다. 감관이 혀를 찼다. \"손이 떨리나. 다시 찍게.\" 나는 새 종이를 받아 들었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 도장을 들지 않았다. 찍는 순간 이 종이가 사실이 된다. 손끝이 얼음처럼 차가웠다."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "진술서의 내용을 한 줄씩 읽으며 내가 본 대로를 다시 확인해 준다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 종이를 집어 들고 한 줄씩 읽었다. 여분 회로, 굴뚝 벽의 구멍, 담장 두 개를 넘은 구리선, 냉동기, 얼음 장부, 거절된 청원서. 문장은 딱딱했지만 하나도 틀리지 않았다.\n\n\"맞습니다.\"\n\n\"당연히 맞겠지.\" 민 진사가 말했다. \"어린애가 도장 하나 찍으면—\"\n\n\"민 진사님.\" 내가 그를 돌아봤다. \"어제 밤 제게 '한 달에 십 원씩, 삼 년 치를 주마'라고 하셨습니다. 얼음 장부에 이름이 없어도 된다고도 하셨어요. 제가 귀머거리입니까?\"\n\n민 진사의 입이 열린 채 닫히지 않았다. 감관이 수첩을 덮었다.\n\n\"증인과 물증이 다 모였다. 민두진 씨는 경무청으로 함께 가시지요.\"",
+            "flag": "testified"
+          },
+          {
+            "id": "14B",
+            "label": "천 서방에게 모든 것을 말하게 하고 나는 뒤에 선다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "나는 한 걸음 뒤로 물러섰다. 천 서방이 앞으로 나섰다. 작업복 소매를 걷어 올렸다. 손톱 밑은 아직 새까맸다.\n\n\"내가 여분 선에 한 줄 이었습니다. 너비골 야학 불 하나 켜려고요. 회사가 거절해서요. 그건 제 죄이니 벌하십시오.\" 늙은이는 가슴을 폈다. \"하지만 그 선에 담장 너머가 또 줄을 이어 붙인 건 내가 아닙니다. 저 통 안에 고무선 껍질에 흙이 새로 묻어 있습니다. 흙을 파묻은 자리면, 파 본 사람이 압니다.\"\n\n감관이 천 서방의 말을 받아 적었다. \"…선을 묻은 자리를 파 보겠다.\"\n\n민 진사의 얼굴이 처음으로 일그러졌다. 나는 뒤에서 가만히 그 얼굴을 봤다. 오십 원을 받지 않은 내가 오늘 가장 크게 번 것은 이것이었다.",
+            "flag": "master-spoke"
+          },
+          {
+            "id": "14C",
+            "label": "수첩에 적어 둔 열흘치 계기 눈금을 감관에게 그대로 펼쳐 보인다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 7
+            },
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "outcome_text": "나는 품에서 낡은 수첩을 꺼내 감관 앞에 펼쳤다. 재 위에 부지깽이로 적었던 것을 옮겨 적은 페이지였다.\n\n\"12월 9일 이경 삼 점 — 여분 칠, 종로 영, 십 분 뒤 회복. 10일 같은 시각, 같은 숫자. 11일, 12일… 20일까지 열흘입니다. 매일 밤 같은 시각 전류가 여분 회로로 빠져나갔습니다.\"\n\n\"이 숫자들은 어디서 났나?\" 감관이 물었다.\n\n\"제가 매일 밤 배전판 앞에서 적었습니다. 보일러 압력은 안정되어 있었고 발전기는 정상이었습니다. 전류가 사라진 게 아니라 다른 데로 간 것입니다. 이 수첩의 숫자와 담장 너머의 선이 맞아떨어집니다.\"\n\n감관은 수첩을 받아 자기 수첩과 한참 대조했다. \"…열흘. 정확히 열흘째다.\" 그가 고개를 들었다. \"어린 화부가 어른보다 셈이 밝군.\"",
+            "flag": "showed-notebook"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "12월 21일 새벽 · 전등소 마당",
+        "situation": "해가 뜨기 전, 동쪽 하늘이 짙은 남색에서 옅은 회색으로 물들었다. 겨울 아침의 가장 추운 시각이다.\n\n마당에는 아직 사람들이 남아 있었다. 감관은 경무청 순검에게 민 진사를 맡기고, 백 사장에게 말했다.\n\n\"전등 회사에 벌금을 매긴다. 그리고 너비골에 선을 놓아라. 집이 없는 골목이라도, 야학에 불이 없다고 아이가 밤에 웅덩이에 빠진다면 그건 회사의 잘못이지.\"\n\n백 사장이 고개를 숙였다. 이 주사는 들고 있던 종이 뭉치를 내려다보고 있었다. 천 서방의 얼굴에는 그을음과 함께 처음 보는 표정이 걸려 있었다.\n\n\"화부 명수.\" 감관이 나를 불렀다. \"오늘 새벽의 일은 네가 있었기에 밝혀졌다. 전등소 기공장 자리가 비었는데, 어찌 생각하나?\"\n\n천 서방이 내 쪽을 봤다. 그 눈은 '받으라'고 말하고 있었다.\n\n종로 쪽에서 닭이 울었다. 아직 거리의 전등은 켜져 있었다. 스물여덟 개의 별이 새벽 공기 속에서 주황빛으로 버티고 있었다.",
+        "visual_prompt": "1899 Hanseong dawn before sunrise, courtyard of the electrical plant, glowing amber street lamps still burning along a tiled-roof street, young stoker standing before the inspector and old engineer, breath visible in frozen air, first gray light on the eastern sky, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "morning",
+          "street",
+          "light",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "정식 기공의 자리를 받아 오늘 아침 종로 전등을 끄러 간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 고개를 숙였다. \"받겠습니다.\"\n\n감관이 옅게 웃었다. 백 사장이 내 어깨를 두드렸고, 천 서방은 아무 말 없이 배전판을 가리켰다. 그 손짓이 모든 것을 말했다. '가서 배전판을 꺼라.'\n\n나는 기계실에 올라가 종로 회로의 쇠칼 스위치에 손을 얹었다. 쇠가 차가웠다. 스위치를 내리자 종로 큰길의 스물여덟 개 별이 하나, 둘, 차례로 눈을 감았다. 밤을 지키던 불이 이제 잠든다.\n\n골목 쪽에서 봉팔이가 뛰어왔다. \"아저씨! 너비골에도 불 놓는다며요?\"\n\n\"어서.\" 내가 말했다. \"오늘 밤부터 켤 거야.\"\n\n해가 문루 위로 떠올랐다. 종로의 밤이 나의 첫 밤으로 끝났다.",
+            "flag": "stayed-engineer"
+          },
+          {
+            "id": "15B",
+            "label": "기공장 자리를 사양하고 화부 자리부터 다시 시작하겠다고 말한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "나는 고개를 숙였다가 다시 들었다. \"기공장 자리는 아직 서방님께서 지키셔야 합니다. 저는 화부로 더 배우겠습니다.\"\n\n천 서방이 눈을 동그랗게 떴다. \"이 놈아.\"\n\n\"제가 아직 여분 회로가 왜 종로 전체를 꺼뜨리는지 셈을 다 못 했습니다.\" 내가 말했다. \"다음에는 못 막아도, 적어도 먼저 알 수 있게요.\"\n\n백 사장이 코웃음을 쳤고, 감관은 수첩에 무어라 적더니 고개를 끄덕였다. 천 서방은 그날 밤 보일러 앞에 군밤을 두 봉지 가져왔다. 한 봉지는 내 것이었고, 다른 한 봉지는 봉팔이 할머니에게 갔다.\n\n해가 뜨기 전, 나는 배전판 앞에 앉아 수첩을 폈다. 오늘의 시각을 적었다. '12월 21일, 여분 영. 종로 멀쩡.'",
+            "flag": "stayed-humble"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "alley-ally",
+            "label": "너비골 야학의 옥련",
+            "line": "옥련이 담 모퉁이에서 아이들을 이끌고 나왔다. 어제 너비골 야학에서 만난 그녀가 아이들의 손을 잡고 한 걸음씩 앞으로 왔다.",
+            "choice": {
+              "id": "15C",
+              "label": "옥련에게 손을 내밀어 아이들과 함께 감관 앞에 서게 한다",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "옥련이 아이들을 데리고 감관 앞에 섰다. 봉팔이가 맨 앞에 있었다.\n\n\"감관 어른. 저는 너비골에서 글을 가릅니다.\" 옥련의 목소리는 떨리지 않았다. \"천 아저씨가 매일 밤 불을 켜 주셨습니다. 우리가 켜 달라고 사정해서요. 남은 선에 불 하나 켠 게 그렇게 큰 죄입니까?\"\n\n감관은 아이들을 한참 내려다보다가 수첩에 한 줄을 더 적었다. \"야학은 몇 명이나 배우나?\"\n\n\"아이 여덟, 어른 셋입니다.\"\n\n\"회사에서 선을 놓을 때 야학 전구 한 개도 함께 세지.\"\n\n봉팔이가 감관에게 허리를 꾸벅 숙였다. 옥련이 나를 보고 아주 작게 웃었다. 해가 뜨면서 너비골 골목 위로 마지막 별 하나가 사라졌다."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1899-spare-circuit",
+      "title": "얼음장수 진사의 상소",
+      "hint": "여분 계기의 눈금, 담장 너머 얼음 창고, 거절된 가설 청원서까지 밝혀내고 정직한 선택을 네 번 이상 쌓으면 남습니다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 56
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "너비골의 첫 전등",
+      "description": "민 진사는 냉동기와 얼음 장부 때문에 벌금을 물고, 척사 상소를 거두어 들였다. 백 사장은 감관 앞에서 고개를 숙였고, 회사는 너비골 어귀에 가로등 한 등과 야학의 전구 하나를 정식으로 놓았다. 천 서방은 기공장 자리를 지켰고, 명수는 그해 겨울 정식 기공이 되었다. 봉팔이 할머니의 약값은 회사가 냈다. 아이들은 너비골 입구의 새 전등을 보며 '별이 골목에 앉았다'고 말했다. 명수는 매일 밤 수첩의 마지막 줄에 오늘의 계기 눈금을 적었다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 66,
+          "luck": 60
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "종로의 별을 되찾은 화부",
+        "description": "민 진사는 얼음 장부와 냉동기 때문에 벌금을 물고 척사 상소를 거두었다. 백 사장은 감관 앞에서 고개를 숙였고, 전등 회사는 너비골에 선을 놓았다. 천 서방은 기공장 자리를 지켰고, 명수는 스물여덟 개의 별을 끄고 켜는 정식 기공이 되었다. 그 겨울, 너비골 골목에도 밤마다 별 하나가 앉았다. 봉팔이 할머니의 다리도 나았다. 사람들은 말했다. 전등소의 어린 화부가 어른 하나를 꺾었다고.",
+        "condition": {
+          "min_stats": {
+            "reputation": 60,
+            "luck": 54
+          }
+        }
+      },
+      "normal": {
+        "title": "별이 숨는 시간을 아는 화부",
+        "description": "민 진사는 경무청에서 벌금을 내고 풀려났고, 백 사장은 고개를 숙여 벌금을 냈다. 천 서방은 파면을 면했지만 기공장 자리는 내려놓았다. 너비골에 선을 놓는다는 약속은 '내년 봄'으로 미뤄졌다. 명수는 여전히 밤마다 보일러 앞에 앉아 계기 바늘을 본다. 여분 회로는 이제 없다. 그래도 이경이 되면 그는 벽의 그 자리를 한 번씩 쳐다본다. 불은 꺼지지 않는다. 다만 너비골 골목은 그 겨울 내내 어두웠다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 46
+          }
+        }
+      },
+      "bad": {
+        "title": "진술서에 찍힌 도장",
+        "description": "명수는 진술서에 도장을 찍었고, 천 서방은 그 자리에서 작업복을 벗었다. 감관은 회사에 벌금을 매기고 돌아갔다. 종로의 불은 다시 꺼지지 않았다. 민 진사의 얼음은 그 겨울 내내 팔렸고, 봉팔이 할머니는 약값을 치르지 못한 채 골목방에 누워 있었다. 명수는 석 달 치 월급을 받고 전등소 문을 나섰다. 잊을 수 없는 것은 마지막 날 밤에 본 배전판이었다. 여분 계기의 바늘은 여전히 영을 가리키고 있었고, 그 옆의 놋쇠 손잡이만 유난히 반들반들했다.",
+        "condition": {}
+      }
+    }
+  }
+}
