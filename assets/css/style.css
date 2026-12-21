@@ -730,7 +730,7 @@ html[data-theme="light"] .theme-moon { display: block; }
 .game-head p { color: var(--muted); margin-bottom: 0; max-width: 62ch; }
 
 .crumbs { display: flex; gap: 6px; flex-wrap: wrap; }
-.crumbs a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); text-decoration: none; }
+.crumbs a { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 44px; color: var(--muted); text-decoration: none; }
 .crumbs a:hover { color: var(--accent); }
 
 .game-layout {
