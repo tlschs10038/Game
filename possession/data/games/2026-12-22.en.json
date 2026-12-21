@@ -1,0 +1,1060 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-22",
+    "date": "2026-12-22",
+    "generated_at": "2026-12-21T23:14:02+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1974, Seoul Station: The Youngest Surveyor on the Subway Line",
+    "meta_description": "Every night the benchmark nail moves 18 millimeters. Under the rain-soaked Seoul Station site, a 1937 culvert is about to burst. Three nights of surveying begin.",
+    "keywords": [
+      "1974 Seoul Station",
+      "subway line 1",
+      "surveyor",
+      "benchmark",
+      "time slip"
+    ],
+    "og_title": "1974, Seoul Station: The Youngest Surveyor on the Subway Line",
+    "og_description": "Someone moved the benchmark nail eighteen millimeters to save the opening date. The ground doesn't listen to orders, and a 1937 sewer culvert is about to burst in the rain.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-22"
+  },
+  "sns_promo_post": {
+    "text": "Seoul Station, 1974. Every night the benchmark nail is moved 18 millimeters. The ground is sinking and a 1937 culvert is about to burst. Fifteen scenes. #AnUnlivedToday #SeoulStation1974 #SubwaySite",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#SeoulStation1974",
+      "#SubwaySite"
+    ]
+  },
+  "game_data": {
+    "era_title": "1974, Seoul Station: The Youngest Surveyor on the Subway Line",
+    "era_hook": "Every night the benchmark nail is moved 18 millimeters. While nobody will admit it, the ground keeps sinking.",
+    "era_intro": "June 1974, the Line 1 subway construction site in front of Seoul Station.\n\nNews that the first subway south of the Han River was coming set the city buzzing. The papers ran 'August 15 Opening' in huge type, and the excavators dug all night with their lights on. I am the night survey assistant on this site — Myeongho, nineteen. Setting the leveling staff and reading the level is my job. My monthly pay is twenty-three thousand won; a pair of leather shoes costs three thousand.\n\nThe engineer on our crew is Engineer Gu. Every time the old surveyor sets up his level, he says the same thing. \"A tape doesn't stretch. What stretches is a man's greed.\"\n\nThe benchmark is a single steel nail driven into the wall of the soup house across from the site. Elevation thirty-eight point four-two-oh meters. Every night my job is to check, from that nail, whether the tunnel floor has come to its proper height. A benchmark does not move. That is what makes it a benchmark.\n\nThen came the night of June 10. White mortar had been spread around the nail, and a finger's width below it, an old hole showed through. Someone had moved the nail eighteen millimeters.\n\nThe rainy season has begun. A crack is opening in the soup-house wall, and water sounds come from underground. And in three days, the inspector from City Hall arrives.",
+    "era_visual_style": "1974 Seoul subway construction site, young Korean surveyor with leveling staff, floodlights, steam shovel, rain-soaked mud, old Seoul Station, hand-painted signs, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1974년 서울역",
+      "지하철 1호선 공사",
+      "기준점이 움직였다"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "If your pay runs dry and your body gives out, or your hands are left empty, you are thrown off the Seoul Station site before dawn.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Night of June 10 · Construction site in front of Seoul Station",
+        "situation": "Steam rose from the excavation pit, where the evening rain still stood ankle-deep. I set the leveling staff and looked past the level instrument at Engineer Gu. Every time a work lamp swayed twelve meters below, my shadow swayed with it.\n\n\"Thirty-eight point four-two-oh.\" Engineer Gu read the figure and wrote it in his notebook. His voice never changes. Two hundred readings a night, and always the same height.\n\nWalking back toward the wall with the staff over my shoulder, I stepped on something strange. When a bus passes, the road hums, and the hum leaves my soles numb. Tonight the ground sounded different. Not water sloshing — sand trickling down somewhere.\n\nThe benchmark is a steel nail driven into the wall of a soup house across from the site. I shone my flashlight on it.\n\nThe mortar around the nail was unnaturally white. I scraped it with a fingernail. Not the ground — the mortar was still damp. A finger's width below the nail, an old round hole showed through the plaster. Someone had pulled the nail and driven it back in eighteen millimeters higher.\n\nA benchmark does not move. That is what makes it a benchmark.\n\n\"Myeongho. What are you doing back there?\" Engineer Gu said behind me.",
+        "visual_prompt": "1974 Seoul subway construction site at night, young Korean surveyor with leveling staff shining a flashlight on a rusty benchmark nail in a noodle shop wall, white fresh plaster, floodlights and steam shovel over a deep muddy pit, old Seoul Station, humid summer night, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "street",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Measure the old hole and the new one with your flashlight and write it down",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I took out my tape and measured from the new nail to the old hole. Eighteen millimeters, exactly. A rusted stub of the old nail was still lodged inside.\n\n\"Engineer Gu. The benchmark nail has been moved. By eighteen millimeters.\"\n\nEngineer Gu's hand stopped halfway to his cigarettes. He pushed his notebook out of the way and stared at the numbers with old eyes for a long time.\n\n\"…Measure it again from the start.\"\n\nThe second reading was the same. He lowered his voice.\n\n\"Let's say you saw this with your own eyes. But not a word about tonight to anyone. Tomorrow morning I'll go through the office myself.\"\n\nHe rubbed the plaster with his palm and covered the old hole over.",
+            "flag": "saw-moved-nail"
+          },
+          {
+            "id": "1B",
+            "label": "Act as if nothing happened, pick up the staff, and go back to your post",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I switched off the flashlight and set the staff again. My heart was pounding, but Engineer Gu did not seem to notice.\n\nThat night he set up the level three separate times. When a bus rumbled past, he would glare at the bubble a long while before reading the figure. At last he called me over.\n\n\"Myeongho. Have you been hearing water at night lately?\"\n\n\"…No, sir.\"\n\nEngineer Gu nodded, but the way he looked down at the nail in the wall was not the same as before.",
+            "flag": "logged-meter"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning of June 11 · Site office",
+        "situation": "Inside the temporary office, the smell of machine oil mixed with wet shoes. Manager Park set his hard hat on the table and slid an envelope across to me.\n\n\"Myeongho. What was the benchmark elevation last night?\"\n\n\"Thirty-eight point four-two-oh, sir.\"\n\n\"Right. Same yesterday, same last month.\" He pointed at the clerk standing beside him. \"Show him the record sheet.\"\n\nThe survey log Clerk Moon spread open had the elevation '38.420' written without a single gap from last month to last night. Same blue pen, same hand. A record that should have been smudged and stained by turns was as neat as a textbook.\n\n\"Opening day is the fifteenth next month. The papers are coming, important men are coming. I know there are young men like you sweating all night on this site. I'll add a bonus this month.\"\n\nManager Park smiled. His eyes did not.\n\n\"In exchange, what you saw last night never happened. Don't mention the benchmark. Understand?\"",
+        "visual_prompt": "1974 Korean construction site office in summer morning, middle-aged site manager in short-sleeved shirt pushing a pay envelope across a wooden table, young surveyor standing, clerk holding a neat blue-ink survey ledger, electric fan on a cabinet, pale light through windows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "interior",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Tell him straight that the nail was newly driven in last night",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "I did not push the envelope back. I opened my mouth.\n\n\"Sir, that steel nail in the wall last night — it had been newly driven in. The mortar was still wet. And the old hole was eighteen millimeters below it.\"\n\nFor a moment the office went quiet. Clerk Moon laid a hand over the log sheet.\n\n\"Is that so? Someone must have hammered it in good and tight.\" Manager Park slid the envelope toward me once more. \"Take the bonus. But don't repeat that story outside this office either.\"\n\nClerk Moon glanced at me with his head lowered. I thought I saw anger in his eyes. Later I realized it had not been anger at all.",
+            "flag": "told-nail"
+          },
+          {
+            "id": "2B",
+            "label": "Take the bonus envelope and bow your head",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "I put the envelope in my jacket pocket. It was not thin paper; it was fairly thick.\n\n\"Thank you, sir. I didn't see anything last night.\"\n\nManager Park laughed and clapped my shoulder. \"Sensible. That's how a man eats.\"\n\nAs I left the office, Clerk Moon followed me out. Without a word, he tilted his chin toward the wall. There, the mortar someone had smoothed over the new nail was still drying, shining white.",
+            "flag": "took-bonus"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Afternoon of June 11 · Scrap shed behind the site",
+        "situation": "The rain had paused for the afternoon, and I went to the scrap shed behind the site. Doors and pipes torn from demolished buildings lay in a mountain, and in its corner old man Jang was opening a rusted iron door.\n\n\"What does a young man want here?\"\n\n\"Mister, do you have old drawings? From the Japanese days.\"\n\nOld Jang looked at me for a while, then went inside and brought out a bundle of yellowed plans. The paper had rotted brown, and black mud handprints covered the outside.\n\n\"Blueprints from when they laid the sewer in front of Seoul Station in 1937. I was sixteen and swinging a shovel in that ditch.\" He laughed low. \"You can't just stare at fresh drawings these days. You have to know what's buried under here before you dig.\"\n\nI spread the plan on the table and pushed the mud off with my palm.",
+        "visual_prompt": "1974 Seoul scrapyard shed in humid afternoon, old Korean junk dealer opening a stack of yellowed 1937 blueprints covered in black mud, young surveyor wiping the paper on a wooden table, rusted pipes and old doors piled around, rain clouds outside, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "afternoon",
+          "shadow",
+          "table"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the mud off the 1937 blueprint in the scrap shed and read the line beneath.",
+          "hint": "Rub the covered area with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "1937 sewer completion plan — an underground culvert (1.8 meters wide) runs diagonally 0.8 meters above the new tunnel ceiling in front of Seoul Station.",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "As the mud came away, a red line appeared. An underground culvert cutting diagonally across the front of Seoul Station, nearly a full fathom wide. The line passed eighty centimeters above our tunnel excavation line. The line is not on the design drawings.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-culvert"
+          },
+          "lose": {
+            "text": "My hand slipped and the wet paper tore. Only the right half was left, and the end of the culvert was still buried in the mud.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I stopped touching the mud. Old Jang looked on and stood up. When I folded the plan and handed it back, he let out a sigh."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Ask old Jang where the culvert mouth is",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "Old Jang pointed through the shed door toward the railway tracks.\n\n\"There's an iron grate under those tracks. A drain they put in back in the Japanese days. When it rains hard, water comes pouring out of it. I've watched it for thirty years.\"\n\n\"Does water still flow through it?\"\n\n\"In the rainy season like now? Like it's gone mad.\"\n\nJust then something moaned deep in the shed. Not the wind. The sound of water being sucked down into the ground. A chill crawled up my spine.",
+            "flag": "traced-culvert"
+          },
+          {
+            "id": "3B",
+            "label": "Fold the corner of the plan into your pocket and leave the shed",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "The moment old Jang turned his head, I folded the corner of the plan and slipped it into my inner pocket. The paper was damp and cold.\n\n\"Thank you. I think I've seen enough.\"\n\n\"Be careful. When the ground soaks through, it stops listening to people.\"\n\nAs I left the shed he added from behind, \"That drawing — don't show it to the company men. It's a paper we ought to have kept in the first place.\"\n\nI nodded once instead of answering.",
+            "flag": "kept-blueprint"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Evening of June 11 · The soup house",
+        "situation": "The little soup house was full of steam from the radish broth. The old woman sat by the stove mending her rubber shoes, and Suni was wiping bowls.\n\nI stole a look at the wall with the benchmark nail. A crack a finger-joint long ran along its lower part. It had not been there yesterday. Wind came through the crack and made the candle flame shiver.\n\n\"Mister, do you know our wall cries at night?\" Suni set down a bowl. \"Last night it went gurrr, and before dawn it went pfft. Grandma says a ghost came.\"\n\n\"The door's just old.\" The old woman glared at me. \"Young man, if you're going to eat, sit. Standing and staring costs double.\"\n\nI took a bowl and sat down by the wall. Two spoonfuls into the broth, the door opened and Clerk Moon came in. Water dripped from his wet umbrella.\n\n\"Myeongho. You were here?\"\n\nHe sat down beside me, took out a cigarette, sniffed the soup broth, and put it back.",
+        "visual_prompt": "1974 Seoul small gukbap eatery in rainy evening, teenage girl wiping bowls, old grandmother by the stove, cracked plaster wall with a rusted benchmark nail, young surveyor eating soup, drenched clerk entering with umbrella, warm lamp and steam, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "lantern",
+          "warm",
+          "quiet",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Tell Clerk Moon about the crack in the wall and the benchmark nail",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "I set down my bowl and pointed at the wall.\n\n\"Sir. That crack wasn't there yesterday. And the benchmark nail was newly driven in. Isn't the ground sinking?\"\n\nClerk Moon stopped with his spoon halfway up and looked at me. After a while he lowered his voice.\n\n\"…You've got good eyes, you.\"\n\nHe folded the bill and said, \"It's Manager Park's order. I said no at first too. But if we miss the opening date, a hundred men on this site lose their pay. I have to eat too.\"\n\n\"And what about Suni's house?\"\n\nClerk Moon did not answer. Suni was secretly listening to every word.",
+            "flag": "asked-moon"
+          },
+          {
+            "id": "4B",
+            "label": "Just eat, and store away the crack and Clerk Moon's reaction",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I lowered my head and finished my soup quickly. When I said nothing, Clerk Moon looked almost relieved.\n\nHe took the bill and headed for the door, then turned back on the threshold and spoke as if to himself.\n\n\"The benchmark is always where everyone can see it. If something's wrong, someone will spot it first.\"\n\nThe door closed and Suni stood looking after him. \"Mister, that man looked at our wall before he left.\"\n\nI set down the empty bowl and looked at the crack again. It was a little longer than before.",
+            "flag": "noted-crack"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "11 p.m., June 11 · Construction site in front of Seoul Station",
+        "situation": "At eleven at night, the raindrops started again. Engineer Gu did not use the new nail at the office; he stuck a pin back into the old hole I had found the night before.\n\n\"This is where the nail used to sit.\" He pointed at a fixed point they had set inside the Seoul Station yard. \"We run the level from there. Every time a bus passes the road hums, and the bubble will dance. You'll have to hold still.\"\n\nEach bus that passed sent the bubble jumping left and right. I could read the figure only when the bubble settled between the two center lines. Engineer Gu held his breath.\n\n\"Myeongho. Read it.\"",
+        "visual_prompt": "1974 Seoul street at rainy night, young surveyor peering through a surveyor's level on a tripod while traffic rumbles past, bubble level faintly lit, old engineer beside him, flooded excavation pit and floodlights in background, wet asphalt reflections, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "rain",
+          "industry",
+          "street",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Catch the moment the bubble settles between the center lines, between the passing buses.",
+          "hint": "Press or hit Enter when the marker is in the center zone.",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2200
+          },
+          "win": {
+            "text": "The bubble stopped dead between the two lines. Holding my breath, I read the figure. 'Thirty-eight point four-oh-two.' Engineer Gu's lips went tight. Eighteen millimeters below the original benchmark. It meant the ground had sunk that much.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "bubble-leveled"
+          },
+          "lose": {
+            "text": "The bus roof shook past and the bubble jumped out of the lines. Engineer Gu clicked his tongue. 'Again. This time time it to the bus's tail.'",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I closed my eyes. The moment I read the number, I would know what kind of night this was."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "\"The ground has sunk eighteen millimeters. It has to be the culvert,\" you say",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "Engineer Gu took out a cigarette and crushed it unlit.\n\n\"Right. Eighteen millimeters. It sank that much in a single day.\" He took off his wet cap and shook it. \"Tomorrow morning we tell the manager. This isn't something we can cover up alone.\"\n\nBut the next morning, when I opened the office door, Engineer Gu's desk was empty. Clerk Moon stood there with a stack of papers and looked at me.\n\n\"Engineer Gu was called to headquarters. Starting today, I'm running the survey on this site.\"",
+            "flag": "proved-subsidence"
+          },
+          {
+            "id": "5B",
+            "label": "Write down only the number and ask the engineer how far to report",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "I wrote '38.402' in my notebook and looked at Engineer Gu.\n\n\"Sir, if I tell the manager about this, do I get fired tomorrow?\"\n\n\"You do.\" Engineer Gu answered at once. \"At least from this site.\"\n\nHe laid a hand on my shoulder and lowered his voice. \"Can you get into the office alone before dawn? There's an iron box under my desk. The original notebook from up to last month is inside. The key is in the inner pocket of the level bag.\"\n\n\"Isn't the office locked?\"\n\n\"The back window's broken and won't latch from inside. A door where no one knows who came in or went out.\"",
+            "flag": "asked-master"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "1 a.m., June 12 · Site office",
+        "situation": "Past midnight, the back window of the office truly was unlocked. I covered my flashlight with my palm to smother the beam and went in.\n\nEngineer Gu's desk had been cleared of every paper since yesterday morning. Only a single paper cup, and beneath it a level bag. Digging in the inner pocket, I found a small rusty key.\n\nUnder the desk, an iron box. The padlock was old and worn smooth by years of hands.\n\nSomewhere a door creaked. I froze. It was the wind.",
+        "visual_prompt": "1974 Korean site office at 1 a.m., young surveyor kneeling under a desk in the dark, flashlight glow muffled by his palm, small rusty key in hand before an old iron strongbox with a padlock, empty desk and paper cup, moonlight through a rear window, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "interior",
+          "shadow",
+          "quiet",
+          "window"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Put the key into Engineer Gu's iron box and turn the handle.",
+          "hint": "Drag the key to the keyhole and turn it. (Keyboard: Enter)",
+          "data": {
+            "cue": "The key is in the inner pocket of the level bag; the survey box is under Engineer Gu's desk."
+          },
+          "win": {
+            "text": "The padlock turned with a clean click. Inside were two worn survey notebooks. The original up to last month showed the elevation varying slightly night by night, and on the final page, in Engineer Gu's hand: 'June 10. Nail moved 18mm. Order: Manager.'",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "mk-notebook",
+            "flag": "got-original-book"
+          },
+          "lose": {
+            "text": "The key jammed crooked in the lock. When I forced it, the metal ground. I let go. I had to slide it in slowly, carefully.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I touched the padlock, then took my hand away. My heart thumped at every sound outside. Never mind the notebook — if anyone caught me with this box open, my neck was gone."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Put the notebook in your coat and run straight to the soup house to check the wall",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I tucked the notebook inside my coat and slipped out the back door.\n\nThe crack in the soup-house wall had widened from a finger-joint to a full moon. When I shone the flashlight on it, muddy water was seeping through.\n\n\"Mister?\" Suni peeked out from the doorway. \"Grandma said she heard water in the wall while she was sleeping.\"\n\nI pressed my palm to the crack. The wall was slicker than yesterday, and it was definitely leaning a little.",
+            "flag": "took-book"
+          },
+          {
+            "id": "6B",
+            "label": "Tear out only the June 10 page, pocket it, and put the box back where it was",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I carefully tore out the June 10 page and slipped it into my inner pocket. 'Nail moved 18mm. Order: Manager.' Engineer Gu's hand was unmistakable.\n\nI set the box back where it belonged and locked the padlock again. The key went back into the pocket of the level bag.\n\nThe dawn air was cold outside. One page is not enough. But with this one page, my story is no longer a hallucination.",
+            "flag": "took-page"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Morning of June 12 · Site office",
+        "situation": "Early in the morning a stranger walked into the office. Mr. Ha, the inspector from City Hall. He had come two days ahead of schedule. Manager Park spread the log sheet before him with a smile.\n\n\"You got a lot of rain. How about one re-survey of the benchmark?\" The inspector rolled up his sleeve.\n\nClerk Moon took the staff and stood before the wall. In daylight instead of a flashlight, the benchmark nail looked even clearer. White plaster, and beneath it the shadow of the old hole.\n\nThe inspector squinted past the level. \"Hm. Thirty-eight point four-two-oh. Nothing wrong.\"\n\nClerk Moon turned to look at me. His eyes were saying, 'Are you going to talk now?'\n\nManager Park was looking at me too. A step closer than before.",
+        "visual_prompt": "1974 Seoul construction site office yard in bright morning after rain, city inspector in short-sleeved shirt looking through a surveyor's level, clerk holding a leveling staff by a cracked wall, site manager watching a young surveyor closely, mud and floodlights, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "day",
+          "people",
+          "quiet",
+          "shadow",
+          "desk"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Tell the inspector about the new nail and the old hole",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I stepped forward.\n\n\"Inspector. That nail was newly driven in. It was moved eighteen millimeters up, and the old hole is still below it.\"\n\nInspector Ha took his eye from the level. Manager Park cut in with a laugh.\n\n\"This boy worked the night shift and he's tired. He's seeing things.\"\n\nThe inspector did not answer. He walked to the wall, bent his knee, and scraped the plaster with a fingernail. Then he stood. His face held nothing at all.\n\n\"I'll come back after lunch.\"\n\nManager Park's eyes went cold.",
+            "flag": "warned-inspector"
+          },
+          {
+            "id": "7B",
+            "label": "Bow your head and let the inspector take his survey",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I bowed my head. I bit my lip.\n\nThe inspector signed the log and left. \"All fine. Make sure you keep the opening date.\"\n\nThe moment the inspector was gone, Manager Park clapped my shoulder. \"Good job, Myeongho. You did well today.\"\n\nClerk Moon set down the staff and whispered to me, barely audible. \"…That man touched the plaster before he left.\"\n\nI just stared at the wall. I could not tell what the inspector had seen.",
+            "flag": "kept-quiet"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Afternoon of June 12 · Mouth of the culvert under the tracks",
+        "situation": "Just as old Jang said, searching under the railway turned up a rusted iron grate. Muddy water was pouring out past the grate with frightening force, and it looked fifty years older than that.\n\nBeneath the grate, the bricks had broken away. My flashlight showed a long gap of broken brick inside the grate, bending at its end toward our excavation pit.\n\nRight then something stirred in the weeds beside the grate. Yongshik, the excavator's signalman. He had been pulling out a cigarette; when he saw me, he lowered his hand.\n\n\"Myeongho. What are you doing here?\"\n\n\"Got a question. You came by here earlier, didn't you?\"\n\n\"Earlier? I came to get out of the rain and nearly jumped out of my skin.\" Yongshik pointed at the grate. \"The water's a hand higher than it was an hour ago. It's pouring out like it's gone mad.\"\n\nThe rain was getting heavier again.",
+        "visual_prompt": "1974 Seoul railway embankment, young surveyor and a signalman crouching before a rusted iron grate where muddy water gushes from an old brick culvert, broken bricks, tall weeds, railway tracks above, heavy rain clouds, floodlight in the distance, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "rain",
+          "water",
+          "dark",
+          "industrial",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Take Yongshik and pry off the grate to look inside the culvert",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "We found a crowbar and twisted the grate open. The rusted bars snapped with a light pop.\n\nInside was a cave. An underground channel arching in brick, water up to our knees. Further in, the outer wall of our tunnel had been half eaten away, and muddy water swirled through the breach.\n\n\"If this… if this bursts, we're all buried.\" Yongshik's face went white.\n\n\"It won't be just us buried.\" I looked up at the tracks. A train rumbled past overhead.",
+            "flag": "saw-culvert-inside"
+          },
+          {
+            "id": "8B",
+            "label": "Send Yongshik back and mark the waterline on the brick at the culvert mouth",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I sent Yongshik back to the site first and stayed alone. With my fingernail I scratched the present waterline into the brick.\n\nThe rain fell harder. Water crept a little higher below the line I had just drawn.\n\nInside the grate, bricks knocked together. Not someone knocking — loose stones rolling in the water.\n\nTonight is the peak of the rainy season.",
+            "flag": "marked-waterline"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Evening of June 12 · Alley in front of the soup house",
+        "situation": "The rain came down as if poured from buckets. The crack in the soup-house wall stood open as wide as a palm and showed over people's shoulders. Suni was bailing water with a basin, and the old woman knelt before the wall.\n\nThen Manager Park walked into the alley with a black umbrella.\n\n\"Myeongho. Step out a moment.\"\n\nWith his back to the rain, he held the umbrella over me. Close enough that our breath met.\n\n\"What you said to the inspector this morning — luckily it didn't go through. Let's settle it as you seeing things.\" He lowered his voice. \"I'll make you a full surveyor. Triple your pay. And if water gets into the tunnel tonight, it's the rain's fault. If the culvert gets out, the company is finished. I'm risking my neck keeping a hundred men fed here too.\"\n\nRain pounded on the umbrella. His eyes looked sincere. That was what frightened me most.",
+        "visual_prompt": "1974 Seoul rainy alley at night, site manager in a raincoat holding a black umbrella over a teenage surveyor, heavy downpour, cracked plaster wall of a small eatery with water seeping through, warm doorway light and a girl bailing water, tense face to face, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "rain",
+          "deal",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Shake hands and take the surveyor's post",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 9,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "I took his hand. His palm was hot and thick with callus.\n\n\"…I'm counting on you, sir.\"\n\nManager Park laughed broadly and clapped my shoulder. \"Good, good. Report to the office tomorrow.\"\n\nThe moment he turned, a crash came from behind. The soup house. Suni had dropped her basin and run out.\n\n\"Mister! The crack's gotten bigger! Grandma's inside!\"\n\nManager Park did not look back.",
+            "flag": "took-promise"
+          },
+          {
+            "id": "9B",
+            "label": "\"You moved the nail on orders, but the ground doesn't hear orders,\" you refuse",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I stepped out from under the umbrella. Rain poured over the crown of my head.\n\n\"Sir. A man can move a nail. The ground doesn't listen to men. Right now Suni's wall is sinking.\"\n\nThe smile vanished from Manager Park's face. His grip on the umbrella tightened.\n\n\"…You're off night survey starting tomorrow.\"\n\n\"Even so, I've said what I had to say.\"\n\nHe turned without another word. At the end of the alley the black umbrella shook once.",
+            "flag": "refused-promise"
+          },
+          {
+            "id": "9C",
+            "label": "Take out the notebook and open it before the manager at 'June 10, 18mm, order: Manager'",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "outcome_text": "I drew the notebook from inside my coat and opened it away from the rain. Under the flashlight, Engineer Gu's hand stood clear: 'June 10. Nail moved 18mm. Order: Manager.'\n\n\"This is the original Engineer Gu kept in the box. I didn't steal it — he decided the world ought to know.\"\n\nManager Park stared down at the notebook. The fingers on the umbrella trembled.\n\n\"…So the old man finally threw me over.\"\n\n\"He didn't throw you over. You threw the ground over first.\"\n\nBehind us the wall groaned. Suni ran out. \"Mister! The wall's going to come down!\"",
+            "flag": "showed-notebook"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Night of June 12 · Behind the site office",
+        "situation": "Ten at night. The rain would not stop, and water streamed from the office eaves. I met Clerk Moon behind the office. He stood without an umbrella.\n\n\"Engineer Gu was fired from headquarters.\" Clerk Moon pushed his wet hair back. \"After the inspector came yesterday, the manager went through the old man's records. I don't know when I'll be cut either.\"\n\n\"Who moved the nail in the first place?\"\n\n\"Me.\" He said it without smiling. \"On the manager's orders. The original design report mentioned a culvert. The manager told me to tear out that page, and I moved the nail too. …What would you do?\"\n\n\"What do you want to do, sir?\"\n\n\"There's one torn-out drawing still in my bag. If I hand it over, the manager goes to jail and I lose my license.\"\n\nThe rain split the space between us.",
+        "visual_prompt": "1974 Korean construction office at rainy night, young surveyor and a drenched young engineer talking under the eaves, water streaming from the roof, wet hair and harsh shadows, dim yellow window light behind them, tense quiet, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "rain",
+          "whisper",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "\"Let's stand before the inspector together. I won't let you carry it alone,\" you say",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I looked Clerk Moon straight in the eye.\n\n\"Sir, let's stand before the inspector together. I won't let you take it all alone. All I need is the record that the nail was moved.\"\n\nClerk Moon stood in the rain for a long time. Water ran down past his eyes.\n\n\"…Are you really nineteen?\"\n\n\"Yes, sir.\"\n\nHe nodded. \"I'll bring the drawing. …Tomorrow, we stand together.\"\n\nHis voice shook. It did not seem to be from the cold.\n\nTurning to go, he added, \"The manager always sets his lock numbers to the last digits of the benchmark elevation. The office cabinet too. Three-eight-four-two.\"",
+            "flag": "ally-moon"
+          },
+          {
+            "id": "10B",
+            "label": "\"Bring that drawing now. I need your record,\" you press him",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I held out my hand.\n\n\"Sir. Bring that drawing now. There's no time. They say more rain before dawn.\"\n\nClerk Moon smiled bitterly, took a folded sheet from the bag inside, and handed it to me. The 1937 completion plan — the very page torn from the original design report.\n\n\"…I won't be able to stay on this site anymore.\"\n\nHe staggered off toward the office. From the dark his voice remained. \"The manager's lock numbers are always the last digits of the benchmark elevation. Three-eight-four-two.\"\n\nI put the drawing inside my coat.",
+            "flag": "pressed-moon"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "11 p.m., June 12 · Site office",
+        "situation": "I thought the office lights were off. But inside, a flashlight beam tilted and went dark. Manager Park. He had hurried out while taking a phone call and had not even locked the office door.\n\nBeside the desk, a gray steel cabinet. A combination lock hung on it. I remembered what Clerk Moon had just told me.\n\n'The manager always sets his lock numbers to the last digits of the benchmark elevation. Three-eight-four-two.'\n\nInside the cabinet would be the original design report. The report from which the 1937 drawing had been torn.",
+        "visual_prompt": "1974 Korean site office at night, young surveyor kneeling before a gray steel cabinet with a four-digit combination lock, faint flashlight beam, open door behind him, wet footprints on the floor, blueprints scattered on desk, tense atmosphere, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "interior",
+          "desk",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Turn the combination lock on the manager's steel cabinet and take out the original design report.",
+          "hint": "The four digits of the benchmark elevation, 38.42 meters. (Keyboard: arrows for digits, Enter)",
+          "data": {
+            "answer": "3842",
+            "clue": "The manager always uses the digits of benchmark elevation 38.42 for his lock numbers."
+          },
+          "win": {
+            "text": "The last wheel dropped with a click. Inside the cabinet, blue-bound original design reports stood in a row. A twelve-page drawing list had been pulled clean out, and in its place was tucked the manager's business card. Even the erased trace of the word 'culvert' showed in the table of contents.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "opened-cabinet"
+          },
+          "lose": {
+            "text": "The wheels rattled halfway and would not open. I had to reset the digits one at a time. Footsteps seemed to come and go.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hand off the lock. Someone might walk in. I would open the report next."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Put the report in your coat and run to the soup house to evacuate Suni and her grandmother",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I tucked the report into my coat and ran into the rain.\n\n\"Suni! Grandma! Come out now! The wall's dangerous!\"\n\nI pounded on the door and Suni opened it in alarm. But the old woman would not budge from the stove. \"I've lived in this house thirty years. It won't fall for a little rain.\"\n\n\"Grandma, the crack is this wide!\"\n\n\"I'm not going.\"\n\nSuni held her grandmother and looked at me. \"Mister, let me try again.\"\n\nI went right up to the wall and shone my flashlight. Muddy water was running through the crack. The night grew deeper.",
+            "flag": "moved-shop"
+          },
+          {
+            "id": "11B",
+            "label": "Put the report in your bag and wait for dawn outside the office",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "I put the report in my bag, left the office, and stood under the eaves.\n\nThe rain grew heavier. Suni ran out from the soup house and saw me. \"Mister, water's pouring out of our wall!\"\n\n\"Get your grandmother and come out now!\"\n\n\"Grandma won't come out! She says she's lived there thirty years!\"\n\nI ran toward the alley. Through the crack of the door I could see the old woman sitting before the wall, watching the stove fire. Suni stood behind me, her voice breaking. \"What do we do?\"",
+            "flag": "waited-dawn"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "1 a.m., June 13 · Construction site in front of Seoul Station",
+        "situation": "Past midnight, the sky tore open. Muddy water poured into the tunnel mouth like a waterfall.\n\n\"The culvert's burst! Water!\" Beside the excavator Yongshik was waving his signal baton like a madman. One by one the work lamps twelve meters below went out. The excavator tilted with a scream of scraping metal.\n\nOver by the office people were grabbing raincoats and pulling back. Then a scream came from the alley.\n\n\"Wall! The wall's going over!\"\n\nThe soup-house wall was leaning — slowly, very slowly. Inside, a light was still burning.",
+        "visual_prompt": "1974 Seoul subway construction site at 1 a.m. in torrential rain, muddy water cascading into a collapsed excavation, floodlights tipping over, signalman waving a glowing baton, tilted excavator, dark storm sky over old Seoul Station, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "storm",
+          "rain",
+          "night",
+          "dark",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Run into the alley and pull the grandmother and Suni out of the soup house",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I threw down the baton and ran for the alley.\n\n\"Grandma! Suni!\"\n\nInside, Suni was holding her grandmother up. I took the old woman on my back. She threw her arms around my neck. \"Oh my, I must be heavy.\"\n\nThe moment I kicked the door open and came out, one side of the wall came down like thunder. Dust burst through the rain.\n\nSuni stood barefoot beside me looking at her fallen home. \"…We're alive.\" That was all she said.",
+            "flag": "saved-shop"
+          },
+          {
+            "id": "12B",
+            "label": "Run to the tunnel mouth, pull Yongshik out, and stop the excavator",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I ran toward the tunnel.\n\n\"Yongshik! Over here!\"\n\nBeside the excavator Yongshik was clinging on with his boots lost in the water. I grabbed his collar and hauled him up out of the pit. The operator had already leapt clear and rolled aside.\n\nA heartbeat after we got three handspans from the pit, a line of tunnel ceiling collapsed. Muddy water shot into the air.\n\n\"We're alive…\" Yongshik gasped for breath. \"Myeongho, you're crazy. Really.\"\n\nFrom the alley another scream went up. The soup-house wall was tilting.",
+            "flag": "saved-crew"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "Before dawn, June 13 · Site yard",
+        "situation": "Before dawn, with the rain easing, people gathered in the site yard. Inspector Ha closed his umbrella and stood in front. Behind him stood Manager Park, Clerk Moon, and Engineer Gu, shoulder to shoulder. Engineer Gu was there in his work clothes even though he had been fired. The old woman from the soup house sat wrapped in a blanket, Suni pressed against her side.\n\nThe inspector opened his notebook.\n\n\"What happened last night, why the benchmark was moved — I'll have all of it settled here and now.\"\n\nManager Park laid a hand on my shoulder.\n\n\"Inspector, this boy is young and worked all night. Let me speak for him.\"\n\nEvery eye in the yard turned to me.",
+        "visual_prompt": "1974 Seoul construction yard before dawn after rain, city inspector with a notebook facing a gathered group of workers, site manager with a hand on a young surveyor's shoulder, old engineer in work clothes, grandmother wrapped in a blanket beside a girl, gray first light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "people",
+          "morning",
+          "street",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Step before the inspector and tell it all, from the moved benchmark to the burst culvert",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I took Manager Park's hand off my shoulder and stepped forward.\n\n\"Inspector. On the night of June 10 I saw the benchmark nail moved eighteen millimeters. A 1937 sewer culvert runs above our tunnel ceiling, and when I measured last night the ground had sunk by that much. The culvert burst last night and that's why the water came in.\"\n\nThe yard went silent. Manager Park let out a hollow laugh.\n\n\"A boy who's been up all night talking nonsense—\"\n\n\"Sir.\" I turned to him. \"Last night you offered me triple pay. You also told me to blame the rain if water got into the tunnel.\"\n\nThe inspector's pen stopped. Manager Park's mouth opened and would not close.",
+            "flag": "told-all"
+          },
+          {
+            "id": "13B",
+            "label": "Let Manager Park speak and bow your head",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "I bowed my head. Manager Park's hand patted my shoulder once more.\n\n\"Last night's rain burst the culvert. The company will repair it. The benchmark — the assistant read it wrong because he's young.\"\n\nThe inspector looked at me for a while, then wrote in his notebook.\n\n\"If the assistant misread it, who wrote the record?\"\n\nClerk Moon opened his mouth and closed it. Engineer Gu watched me from the side of the yard. There was no reproach in the old man's eyes. That hurt more.",
+            "flag": "bowed-head"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-blueprint",
+            "label": "The 1937 completion plan folded in your pocket",
+            "line": "The plan in my inner pocket was damp through. Where the mud had been wiped away, the red line stood sharp.",
+            "choice": {
+              "id": "13C",
+              "label": "Take the 1937 completion plan from your pocket and spread it before the inspector",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I took the folded plan from my inner pocket and spread it before the inspector.\n\n\"This is the 1937 sewer completion plan. An underground culvert runs eighty centimeters above our tunnel ceiling in front of Seoul Station. That line has been erased from the design drawings.\"\n\nThe inspector studied the plan for a long time. His finger followed the red line.\n\n\"Where did you get this?\"\n\n\"From the old scrap shed that was torn down. Nobody hid it. It was under the ground all along and nobody ever looked.\"\n\nManager Park stepped back two paces. The inspector folded the plan and put it in his coat. \"I'm taking this as evidence.\""
+            }
+          },
+          {
+            "flag": "took-page",
+            "label": "The June 10 survey notebook page",
+            "line": "A single page pressed into my inner pocket. 'Nail moved 18mm. Order: Manager.'",
+            "choice": {
+              "id": "13D",
+              "label": "Hand the torn June 10 notebook page to the inspector",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I took the folded page from my inner pocket and handed it to the inspector.\n\n\"Page from the original survey notebook for June 10. In Engineer Gu's hand: 'Nail moved 18mm. Order: Manager.'\"\n\nThe inspector looked at the page and called Engineer Gu over. \"Engineer Gu, is this your hand?\"\n\nEngineer Gu stepped forward and nodded. \"It is my hand. I wrote it myself.\"\n\nManager Park's face went white for an instant. A small stir ran through the yard. The old woman, wrapped in her blanket, said quietly, \"Good heavens. He moved a nail to bury a man.\""
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Morning of June 13 · Site office",
+        "situation": "The rain had cleared. In the temporary office the inspector spread out a fresh document. Its title: 'Order to Suspend Excavation and Conduct Detailed Survey of the Seoul Station Section.'\n\n\"The survey officer signs here in person. Whoever brought the truth out, the name that stays in the record is the one who confirms it.\"\n\nBeside it lay a small dish of red ink paste and a brass seal. Manager Park stood behind me with his arms folded.\n\n\"…Stamp that once and your name is finished in this trade. Are you ready?\"\n\nClerk Moon and Engineer Gu stood by the door watching me. My hand trembled.",
+        "visual_prompt": "1974 Korean temporary office in clear morning, a brush-written suspension order on a desk beside a red ink pad and a brass seal, young surveyor's hand hovering above the document, inspector standing with folded arms, site manager behind him, tense quiet room, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "seal",
+          "table"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Move the seal onto the blank beside 'Confirmed by' on the order and stamp with the right force.",
+          "hint": "Drag the seal onto the blank, then press and hold when the marker is centered.",
+          "data": {
+            "x": 0.66,
+            "y": 0.72,
+            "pressLabel": "Stamp the confirmation"
+          },
+          "win": {
+            "text": "The seal landed squarely in the blank. The red letters were crisp. The inspector lifted the sheet and read one line. 'Confirmed by — Myeongho, survey assistant.' That one line became the record of this morning.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-order"
+          },
+          "lose": {
+            "text": "The seal missed the blank and smeared. The inspector clicked his tongue. 'Hand shaking? I'll give you a fresh sheet, stamp it again.'",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I did not pick up the seal. The moment it is stamped this paper becomes true, and my name stays in the record. My fingertips were cold as ice."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Stamp your own name as the confirmer and attach the survey records from those days",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I picked up the seal and pressed it once into the red ink.\n\n\"Confirmed by Myeongho, survey assistant.\"\n\nThe inspector added my signature to the order and handed a copy to Manager Park. Manager Park held the paper for a long while before turning away.\n\n\"…I misjudged you.\" He said it at the door. \"I came into this trade at twenty with a shovel and made manager at forty. This isn't the first nail I've moved. So I suppose it ends like this.\"\n\nHe walked out without picking up his umbrella.",
+            "flag": "stamped-true"
+          },
+          {
+            "id": "14B",
+            "label": "Give up the confirmer's place to Engineer Gu",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "I pushed the seal toward Engineer Gu.\n\n\"You stamp it, sir. I'm still only an assistant.\"\n\nEngineer Gu looked at me for a long time, then nodded. He took the seal and stamped it without hesitation.\n\n\"Confirmed by Gu Dusik, surveyor.\"\n\nThe inspector gathered the papers. Manager Park looked relieved, but Engineer Gu did not look his way at all.\n\n\"Myeongho.\" Engineer Gu said to me. \"Next time, you stamp it. Your eyes are sharper now.\"\n\nWith my hands clasped behind my back, I looked at the red seal for a long time.",
+            "flag": "master-signed"
+          },
+          {
+            "id": "14C",
+            "label": "Attach the three days of elevations from your notebook, 38.420 and 38.402, and stamp with your own hand",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 7
+            },
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "outcome_text": "I spread the notebook before the inspector.\n\n\"Night of June 10, new nail elevation thirty-eight point four-two-oh. Night of June 11, elevation read at the old hole thirty-eight point four-oh-two. The difference is eighteen millimeters. And here, Engineer Gu's record reading 'Order: Manager.'\"\n\nThe inspector turned the pages one by one. The room was quiet.\n\n\"This notebook — may I take it?\"\n\n\"Yes. Just give me one copy, sir.\"\n\nFor the first time the inspector smiled faintly. \"…The young man does his sums better than his elders.\"",
+            "flag": "attached-notebook"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Morning of June 13 · In front of Seoul Station · Sky after the rain",
+        "situation": "The sun pried its way between the clouds. The excavator was shut down, and a white tent had gone up beside the pit. The inspector handed the order to the acting site chief standing in for Manager Park.\n\n\"Detailed survey of the section, forty days. Turn the culvert aside and replace the grate first. Keep the opening date — but don't bore through without knowing what's under people's feet.\"\n\nThe workers on site murmured. Forty days meant the temporary day laborers would lose their daily pay. Yongshik stood beside me, not even able to light a cigarette.\n\nEngineer Gu tapped my shoulder. \"Myeongho. We're shorthanded for the diversion drainage survey.\"\n\nSuni came running with two bowls of soup. \"Mister! They say we're moving! Grandma's been cooking since morning and nobody came, so there's leftovers!\"",
+        "visual_prompt": "1974 Seoul in clear morning light after rain, old station and construction site drying out, young surveyor with a leveling staff over his shoulder before a white tent, workers murmuring, a girl carrying two bowls of soup, sun breaking through clouds, hopeful mood, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "morning",
+          "street",
+          "light",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "\"I'll stay and survey the diversion channel myself,\" you say",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I bowed to the inspector.\n\n\"Inspector, I'll stay on the site and take on the diversion channel survey. Nobody knows where the culvert runs better than I do.\"\n\nThe inspector nodded. \"A temporary contract. For forty days your daily wage comes from the city, not the company.\"\n\nThe acting site chief filled out the papers without a word. Yongshik slapped my back. \"All right! I'm staying too!\"\n\nEngineer Gu put the level bag into my hands. \"This is yours from now on. A tape doesn't stretch. What stretches is a man's greed.\"\n\nThe sun rose over the roof of Seoul Station. I slung the staff over my shoulder and walked toward the tent.",
+            "flag": "stayed-site"
+          },
+          {
+            "id": "15B",
+            "label": "\"I still have a lot to learn,\" you say, and start again under Engineer Gu",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "I bowed, then lifted my head.\n\n\"Inspector, I still have a lot to learn. Let Engineer Gu lead this one. I'll start again from the bottom.\"\n\nEngineer Gu's eyes went round. \"You rascal.\"\n\n\"What I caught this time — the eighteen millimeters I missed — was Engineer Gu's staff. Next time I'll see it first.\"\n\nThe inspector wrote something in his notebook and nodded. That evening Engineer Gu set out a plate of boiled pork at the soup house and poured me cider instead of soju.\n\nBefore the sun climbed high, I squatted before the new benchmark pin at the site entrance. I read the elevation. 'Thirty-eight point four-two-oh.' This was a number nobody would need to move.",
+            "flag": "stayed-humble"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "ally-moon",
+            "label": "The promise you and Clerk Moon made last night",
+            "line": "Clerk Moon stood beside Engineer Gu and looked at me. The face that had nodded in the rain the night before.",
+            "choice": {
+              "id": "15C",
+              "label": "Hold out a hand to Clerk Moon and draw the diversion channel plan together",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I held out my hand to Clerk Moon.\n\n\"Let's do it together. You know the drawings best, sir.\"\n\nClerk Moon took my hand. His fingers were cold. \"…You'd just let someone like me off?\"\n\n\"They'd take your license.\"\n\n\"Then I can't do it twice. This time we draw the plan properly from the start.\"\n\nThe inspector watched us and picked up his pen again. 'Diversion channel design — Moon Jaehyuk, Myeongho.' Engineer Gu grinned from behind.\n\nThat afternoon a new survey plan was pinned to the wall of the site tent. Beside the 1937 culvert, a thick red line was drawn at a new angle."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1974-benchmark",
+      "title": "Testimony of 18 Millimeters",
+      "hint": "Uncover the moved benchmark, the 1937 culvert plan, and the original survey notebook, and stack four or more honest choices.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The 1937 Beneath Seoul Station",
+      "description": "The inspector filed the 1937 plan and the original survey notebook in the city archive. A culvert on no drawing for thirty years was finally entered in the record. He set a new benchmark in the office wall and had Myeongho read it first. 'Thirty-eight point four-two-oh.' Manager Park resigned, and the company paid for the whole diversion channel. Forty days later the section was bored again, and on opening morning crowds poured into Seoul Station. Myeongho thought of the culvert now drawn on paper, flowing under their feet. Beneath Seoul, that waterway, recorded for the first time, still runs.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Surveyor Who Kept 38.420",
+        "description": "Inspector Ha ordered a forty-day detailed survey and the culvert was turned into a new diversion channel. Manager Park was removed, and an audit team from headquarters set the benchmark back in place. The opening slipped twenty days, but no subway was bored blind to the water running under people's feet. Engineer Gu returned to the site, and Myeongho became a full surveyor at nineteen, checking elevation 38.420 every night for forty days. Suni's grandmother served the first bowl at the new soup house, and a family photo hung where the benchmark used to be.",
+        "condition": {
+          "min_stats": {
+            "reputation": 63,
+            "luck": 62
+          }
+        }
+      },
+      "normal": {
+        "title": "The Youngest One Who Knows the Benchmark",
+        "description": "Inspector Ha had the culvert sealed anew and ordered a forty-day detailed survey. Manager Park paid a fine, and Clerk Moon left the site. Engineer Gu came back to the survey crew. Myeongho stayed an assistant at nineteen, carrying the survey notebook and checking the benchmark every morning. The soup house near Seoul Station was torn down, and Suni and her grandmother moved to a market alley two stops away. When rain falls over the grate, there are days the sound of water reaches that alley too. Still, every day Myeongho shines his flashlight on the nail.",
+        "condition": {
+          "min_stats": {
+            "reputation": 48
+          }
+        }
+      },
+      "bad": {
+        "title": "The Moved Nail",
+        "description": "Myeongho let Manager Park speak and bowed his head. The accident was blamed on the rainy season, and the company paid for rework and quietly moved on. Suni's wall came down, and the old woman barely escaped with her life. Myeongho took his bonus and left the site three months later. What he cannot forget is the benchmark nail he saw on his last night. The nail shone smooth and bright, and eighteen millimeters below it, muddy water seeped through the plaster.",
+        "condition": {}
+      }
+    }
+  }
+}

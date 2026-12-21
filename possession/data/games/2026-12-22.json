@@ -1,0 +1,1060 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-22",
+    "date": "2026-12-22",
+    "generated_at": "2026-12-22T04:10:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1974년 서울역, 지하철 공사장의 막내 측량수",
+    "meta_description": "밤마다 기준점 못이 18밀리미터씩 옮겨진다. 장마가 시작된 서울역 공사장 밑, 1937년 암거가 터지려 한다. 사흘 밤의 측량이 시작된다.",
+    "keywords": [
+      "1974년 서울역",
+      "지하철 1호선",
+      "측량수",
+      "기준점",
+      "시대 빙의"
+    ],
+    "og_title": "1974년 서울역, 지하철 공사장의 막내 측량수",
+    "og_description": "개통일을 지키려고 누군가 기준점 못을 십팔 밀리미터 옮겼다. 땅은 사람 말을 듣지 않고, 1937년의 하수 암거가 비를 맞아 터지려 한다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-22"
+  },
+  "sns_promo_post": {
+    "text": "1974년 서울역 지하철 공사장. 밤마다 기준점 못이 18밀리미터씩 옮겨져 있다. 땅이 가라앉고, 1937년 암거가 터지려 한다. 열다섯 장면. #살아본적없는오늘 #1974서울역 #지하철공사장",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#1974서울역",
+      "#지하철공사장"
+    ]
+  },
+  "game_data": {
+    "era_title": "1974년 서울역, 지하철 공사장의 막내 측량수",
+    "era_hook": "밤마다 기준점 못이 18밀리미터씩 옮겨져 있다. 아무도 못 본 척하는 사이, 땅이 가라앉는다.",
+    "era_intro": "1974년 6월, 서울역 앞 지하철 1호선 공사 현장.\n\n한강 이남에 처음으로 지하철이 들어온다는 소식에 도시가 들떠 있었다. 신문에는 '8월 15일 개통'이라는 큰 활자가 실렸고, 굴착기는 밤새 불을 켜 놓고 흙을 파냈다. 나는 이 현장의 야간 측량 보조, 열아홉 명호다. 표척을 세우고 레벨기 눈금을 읽는 게 내 일이다. 한 달 월급은 이만 삼천 원, 구두 한 켤레가 삼천 원이다.\n\n우리 반의 기사는 구 기사다. 늙은 측량기사는 레벨기를 세울 때마다 같은 말을 한다. \"줄자는 안 늘어나. 늘어나는 건 사람 욕심이야.\"\n\n기준점은 공사장 건너 국밥집 담벼락에 박힌 쇠못 하나다. 표고 삼십팔 점 사백이영 미터. 그 못을 기준으로 터널 바닥이 제 높이에 왔는지 매일 밤 재는 게 내 일이다. 기준점은 움직이지 않는다. 그게 기준점이다.\n\n그런데 6월 10일 밤. 못 주위에 하얀 회반죽이 발려 있었고, 손톱 한 마디 아래에서 옛 구멍 자국이 나왔다. 누가 못을 십팔 밀리미터 옮겨 박은 것이다.\n\n장마가 시작됐다. 국밥집 담벽에 금이 가고, 지하에서 물소리가 난다. 그리고 사흘 뒤, 시청에서 내려온 감독관이 온다.",
+    "era_visual_style": "1974 Seoul subway construction site, young Korean surveyor with leveling staff, floodlights, steam shovel, rain-soaked mud, old Seoul Station, hand-painted signs, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1974년 서울역",
+      "지하철 1호선 공사",
+      "기준점이 움직였다"
+    ],
+    "starting_stats": {
+      "health": 48,
+      "wealth": 36,
+      "luck": 40,
+      "reputation": 36
+    },
+    "game_over_reason": "월급을 잃고 지친 몸이 쓰러지거나, 손이 텅 비면 나는 서울역 현장에서 동이 트기 전에 쫓겨난다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "6월 10일 밤 · 서울역 앞 공사장",
+        "situation": "초저녁에 내린 비가 턱밑까지 고인 굴착 구덩이에서 김이 올랐다. 나는 표척을 세우고 레벨기 너머의 구 기사를 쳐다봤다. 열두 미터 아래에서 작업등이 흔들릴 때마다 내 그림자도 같이 흔들렸다.\n\n\"삼십팔 점 사백이영.\" 구 기사가 눈금을 읽고 수첩에 적었다. 그 목소리는 늘 같다. 밤새 이백 번을 읽어도 같은 높이.\n\n표척을 빼 들고 담벼락 쪽으로 걸어가는 길에, 나는 뭔가 이상한 걸 밟았다. 버스가 지나가면 도로가 울린다. 그 울림에 발바닥이 멍해진다. 그런데 오늘은 땅이 우는 소리가 달랐다. 물이 고여서 나는 소리가 아니라, 어디선가 모래가 흘러내리는 소리였다.\n\n기준점은 공사장 건너 국밥집 담벼락에 박힌 쇠못이다. 그 못 위에 손전등을 비췄다.\n\n못 주위 회반죽이 유난히 하얗다. 손톱으로 밑을 긁었다. 발밑이 아니라 회반죽이 젖어 있었다. 못에서 손가락 한 마디쯤 아래, 회반죽 밑에 옛 구멍 자국이 동그랗게 보였다. 누가 며칠 사이에 못을 뽑아서 십팔 밀리미터쯤 위로 다시 박았다.\n\n기준점은 움직이지 않는다. 그게 기준점이다.\n\n\"명호야. 거기서 뭐 하나.\" 등 뒤에서 구 기사가 말했다.",
+        "visual_prompt": "1974 Seoul subway construction site at night, young Korean surveyor with leveling staff shining a flashlight on a rusty benchmark nail in a noodle shop wall, white fresh plaster, floodlights and steam shovel over a deep muddy pit, old Seoul Station, humid summer night, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "street",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "손전등으로 옛 구멍과 새 구멍을 재어 수첩에 적는다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 줄자를 꺼내 새 못에서 옛 구멍까지 폈다. 정확히 십팔 밀리미터. 옛 구멍 안쪽에는 녹슨 못 조각이 아직 박혀 있었다.\n\n\"구 기사님. 기준점 못이 옮겨졌습니다. 십팔 밀리미터나요.\"\n\n담배를 꺼내던 구 기사의 손이 멈췄다. 그는 수첩을 걷어 내고 낡은 눈으로 숫자를 오래 들여다봤다.\n\n\"…줄자부터 다시 대 봐라.\"\n\n다시 재도 똑같았다. 구 기사가 목소리를 낮췄다.\n\n\"이건 네 눈으로 본 걸로 하자. 하지만 오늘 밤 일은 아무한테도 말하지 마라. 내일 아침 내가 사무실을 뒤져볼 테니까.\"\n\n그는 회반죽을 손바닥으로 문질러 옛 구멍 자국을 덮어 버렸다.",
+            "flag": "saw-moved-nail"
+          },
+          {
+            "id": "1B",
+            "label": "아무 일 없던 척 표척을 들고 자리로 돌아간다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 손전등을 끄고 표척을 다시 세웠다. 가슴이 빨리 뛰었지만 구 기사는 눈치채지 못했다.\n\n그날 밤 구 기사는 레벨기를 세 번이나 다시 잡았다. 어쩌다 버스가 지나가면 그는 기포를 한참 노려보고서야 눈금을 읽었다. 마지막에는 나를 불러 세웠다.\n\n\"명호야. 요즘 밤에 물소리 나는 거 듣나?\"\n\n\"…못 들었습니다.\"\n\n구 기사는 고개를 끄덕였지만, 담벼락에 박힌 못을 내려다보는 눈빛은 아까와 달랐다.",
+            "flag": "logged-meter"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "6월 11일 아침 · 현장 사무실",
+        "situation": "가건물 사무실 안에는 기름 냄새와 젖은 신발 냄새가 뒤섞여 있었다. 박 소장은 안전모를 식탁에 놓고 내 앞에 봉투 하나를 밀어 왔다.\n\n\"명호야, 어젯밤 기준점 표고 몇이었지?\"\n\n\"삼십팔 점 사백이영이었습니다.\"\n\n\"그렇지. 어제도 그랬고, 지난달도 그랬고.\" 그는 옆에 서 있는 문 기사를 손가락으로 가리켰다. \"기록지 보여 줘.\"\n\n문 기사가 펼친 측량 기록지에는 지난달부터 어제까지 표고가 한 줄도 빠짐없이 '38.420'으로 적혀 있었다. 같은 파란 펜, 같은 필적. 날마다 조금씩 번지고 얼룩져야 할 기록지가 교과서처럼 가지런했다.\n\n\"다음 달 보름에 개통이야. 신문사도 오고, 큰어른들도 오셔. 이 현장에 밤새 고생하는 자네 같은 친구가 있다는 거 나도 알아. 이달 상여 붙여 줄게.\"\n\n박 소장이 웃었다. 눈은 웃지 않았다.\n\n\"대신 어젯밤에 자네가 본 건, 없었던 걸로 해. 기준점 이야기 하지 말라는 거야. 알겠나?\"",
+        "visual_prompt": "1974 Korean construction site office in summer morning, middle-aged site manager in short-sleeved shirt pushing a pay envelope across a wooden table, young surveyor standing, clerk holding a neat blue-ink survey ledger, electric fan on a cabinet, pale light through windows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "interior",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "어젯밤 못이 새로 박혀 있었다고 그대로 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "나는 봉투를 밀어내지 않고 입을 열었다.\n\n\"소장님, 어젯밤 담벼락에 간 쇠못, 새로 박혀 있었습니다. 회반죽이 아직 젖어 있었어요. 옛 구멍은 십팔 밀리미터 아래에 있었고요.\"\n\n잠깐 사무실이 조용해졌다. 문 기사가 기록지 위로 손을 얹었다.\n\n\"그래? 누가 못을 단단히 박아 놨나 보지.\" 박 소장은 봉투를 내 쪽으로 한 번 더 밀었다. \"상여는 받아. 하지만 그 얘기는 사무실 밖에서도 꺼내지 마.\"\n\n문 기사가 고개를 숙인 채 나를 힐끗 봤다. 그 눈에 화가 있는 줄 알았는데, 나중에 생각해 보니 그건 화가 아니었다.",
+            "flag": "told-nail"
+          },
+          {
+            "id": "2B",
+            "label": "상여금 봉투를 받고 고개를 숙인다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "나는 봉투를 양복 안주머니에 넣었다. 얇은 종이가 아니라 꽤 두툼했다.\n\n\"고맙습니다, 소장님. 어젯밤엔 아무것도 못 봤습니다.\"\n\n박 소장이 웃으며 내 어깨를 쳤다. \"현명하군. 그래야 밥을 먹지.\"\n\n사무실을 나서는데 문 기사가 뒤따라 나왔다. 그는 아무 말 없이 담벼락 쪽을 턱으로 가리켰다. 그쪽에는 새로 박은 못 위에 누가 손으로 쓸어 발라 놓은 회반죽이, 아직 말라 가며 하얗게 빛나고 있었다.",
+            "flag": "took-bonus"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "6월 11일 오후 · 공사장 뒤 폐품 창고",
+        "situation": "비가 잠시 그친 오후, 나는 공사장 뒤 폐품 창고로 갔다. 철거된 건물에서 나온 문짝과 배관이 산처럼 쌓여 있고, 그 구석에서 장 사장이 녹슨 쇠문을 열고 있었다.\n\n\"젊은이가 무슨 일로 와?\"\n\n\"아저씨, 예전 도면 있어요? 일제 때 거.\"\n\n장 사장은 나를 한참 보더니 안쪽에서 낡은 도면 뭉치를 꺼냈다. 종이는 누렇게 삭았고, 겉에는 검은 진흙 손자국이 덮여 있었다.\n\n\"1937년에 서울역 앞 하수도 놓을 때 도면이야. 내가 열여섯 적에 삽 들고 팠지.\" 그는 낮게 웃었다. \"요즘 신선한 도면만 쳐다보면 안 돼. 이 밑에 뭐가 묻혀 있는지 알아야 땅을 파지.\"\n\n나는 도면을 탁자에 펼치고 손바닥으로 진흙을 밀어 냈다.",
+        "visual_prompt": "1974 Seoul scrapyard shed in humid afternoon, old Korean junk dealer opening a stack of yellowed 1937 blueprints covered in black mud, young surveyor wiping the paper on a wooden table, rusted pipes and old doors piled around, rain clouds outside, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "afternoon",
+          "shadow",
+          "table"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "폐품 창고의 1937년 도면을 문질러 진흙 밑의 선을 읽어라.",
+          "hint": "덮인 곳을 손가락으로 문지른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "text": "1937년 하수도 준공도면 — 서울역 앞 지하 암거(폭 1.8미터)가 새 터널 천장 위 0.8미터를 비스듬히 지난다.",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "진흙이 걷히자 붉은 선이 드러났다. 서울역 앞을 비스듬히 가로지르는 지하 암거, 폭은 한 길 가까이 된다. 그 선이 우리 터널 굴착선 위로 팔십 센티미터를 지나가고 있었다. 설계 도면에는 그 선이 없다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-culvert"
+          },
+          "lose": {
+            "text": "손이 미끄러져 젖은 종이가 찢어졌다. 오른쪽 절반만 남았고, 암거의 끝부분은 아직 진흙 속에 묻혀 있었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 진흙을 더 만지지 않았다. 장 사장이 눈치를 보고 섰다. 도면을 접어 돌려주자 그가 한숨을 쉬었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "장 사장에게 암거 입구가 어디 있는지 캐묻는다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "장 사장은 창고 밖 철길 쪽을 손가락으로 가리켰다.\n\n\"저 철길 밑에 철창 하나가 있어. 일제 때 놔 둔 배수구지. 비가 많이 오면 물이 거기서 쏟아져 나와. 삼십 년째 내가 봐 왔어.\"\n\n\"지금도 물이 흘러요?\"\n\n\"요즘처럼 장마엔 미친 놈처럼.\"\n\n그때 창고 안쪽에서 무언가 우는 소리가 났다. 바람이 아니라, 땅 밑에서 물이 빨려 들어가는 소리였다. 나는 등골이 오싹해졌다.",
+            "flag": "traced-culvert"
+          },
+          {
+            "id": "3B",
+            "label": "도면 모서리를 접어 품에 넣고 창고를 나온다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 장 사장이 고개를 돌린 틈에 도면 모서리를 접어 안주머니에 넣었다. 종이는 축축하고 차가웠다.\n\n\"고맙습니다. 다 본 것 같아요.\"\n\n\"조심해라. 땅이 물에 불면 사람 말 안 들어.\"\n\n창고를 나서는데 뒤에서 그가 덧붙였다. \"그 도면, 회사 놈들한테 보여 주면 안 되는 거야. 원래는 우리가 꼭 챙겨야 할 종이야.\"\n\n나는 대답 대신 고개를 한 번 끄덕였다.",
+            "flag": "kept-blueprint"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "6월 11일 저녁 · 국밥집",
+        "situation": "국밥집 안은 무 내용물이 끓는 김이 가득했다. 할머니는 아궁이 앞에 앉아 고무신을 고쳐 신고 있었고, 순이는 국그릇을 닦고 있었다.\n\n기준점 쇠못이 박힌 담벼락을 슬쩍 봤다. 벽 아래쪽에 손가락 한 마디만 한 금이 가 있었다. 어제는 없던 금이다. 금 사이로 바람이 나와 촛불이 흔들렸다.\n\n\"아저씨, 우리 집 벽이 밤에 우는 거 알아요?\" 순이가 그릇을 놓고 말했다. \"어제 밤에는 꼬르륵, 오늘 새벽에는 꽥. 할머니가 귀신이 왔다고 하시는데.\"\n\n\"문이 오래돼서 그렇지.\" 할머니가 나를 흘겨봤다. \"젊은이, 국밥 먹을 거면 앉아라. 서서 보면 값 두 배다.\"\n\n나는 국밥 한 그릇을 받아 들고 벽 앞에 앉았다. 국물을 두 숟갈 떴을 때, 문이 열리며 문 기사가 들어왔다. 젖은 우산에서 물이 뚝뚝 떨어졌다.\n\n\"명호군, 여기 있었나?\"\n\n그는 내 옆자리에 앉아 담배를 꺼내 들었다가 국밥 냄새를 맡고 도로 집어넣었다.",
+        "visual_prompt": "1974 Seoul small gukbap eatery in rainy evening, teenage girl wiping bowls, old grandmother by the stove, cracked plaster wall with a rusted benchmark nail, young surveyor eating soup, drenched clerk entering with umbrella, warm lamp and steam, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "lantern",
+          "warm",
+          "quiet",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "문 기사에게 벽의 금과 기준점 못 이야기를 꺼낸다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "나는 국그릇을 내려놓고 담벼락을 가리켰다.\n\n\"문 기사님. 저 금, 어제는 없었어요. 기준점 못도 새로 박혔고요. 땅이 가라앉는 거 아닙니까?\"\n\n문 기사는 국밥 숟가락을 들다 말고 나를 봤다. 한참 있다가 목소리를 낮췄다.\n\n\"…눈이 좋구나, 너는.\"\n\n그는 계산서를 접으며 말했다. \"소장님 지시야. 나도 처음엔 안 된다고 했어. 하지만 개통일 못 맞추면 이 현장 사람 백 명 월급이 끊긴다. 나도 밥 먹고 살아야지.\"\n\n\"그러면 순이네 집은요?\"\n\n문 기사는 대답하지 않았다. 순이가 우리 쪽을 몰래 듣고 있었다.",
+            "flag": "asked-moon"
+          },
+          {
+            "id": "4B",
+            "label": "국밥만 먹고 벽의 금과 문 기사의 반응을 눈에 담는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 고개를 숙이고 국밥을 빨리 먹었다. 문 기사는 내가 아무 말도 안 하자 오히려 안도한 눈치였다.\n\n그가 계산서를 내밀고 나가려는데, 문 앞에서 뒤돌아보며 혼잣말처럼 말했다.\n\n\"기준점은 잘 보이는 곳에 있지. 잘못된 게 있으면 누가 먼저 보겠어.\"\n\n문이 닫히자 순이가 문 쪽을 보고 섰다. \"아저씨, 저 사람 우리 집 벽을 보고 갔어요.\"\n\n나는 빈 그릇을 내려놓고 벽의 금을 다시 봤다. 금은 아까보다 조금 더 길어져 있었다.",
+            "flag": "noted-crack"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "6월 11일 밤 · 서울역 앞 공사장",
+        "situation": "밤 열한 시, 빗방울이 다시 떨어지기 시작했다. 구 기사는 사무실에 있는 새 못이 아니라, 내가 어젯밤에 찾아낸 옛 구멍 자리에 핀을 다시 꽂았다.\n\n\"이 자리가 원래 못 있던 자리지.\" 그는 서울역 구내 쪽에 세워 둔 고정점을 가리켰다. \"저기서부터 레벨기를 돌린다. 버스가 지나갈 때마다 도로가 울어서 기포가 춤추겠지만, 참아야 해.\"\n\n버스 한 대가 지날 때마다 기포가 좌우로 튀었다. 기포가 가운데 두 줄 사이에 들어왔을 때 눈금을 읽어야 한다. 구 기사가 숨을 죽였다.\n\n\"명호야, 읽어라.\"",
+        "visual_prompt": "1974 Seoul street at rainy night, young surveyor peering through a surveyor's level on a tripod while traffic rumbles past, bubble level faintly lit, old engineer beside him, flooded excavation pit and floodlights in background, wet asphalt reflections, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "rain",
+          "industry",
+          "street",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "버스가 지나가는 틈에 기포가 가운데 줄에 들어오는 순간을 잡아라.",
+          "hint": "표시가 가운데 구역에 왔을 때 누르거나 Enter를 누른다.",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2200
+          },
+          "win": {
+            "text": "기포가 두 줄 사이에 딱 멈췄다. 나는 숨을 참고 눈금을 읽었다. '삼십팔 점 사백영이.' 구 기사의 입술이 굳었다. 원래 기준점보다 십팔 밀리미터 낮다. 땅이 그만큼 가라앉았다는 뜻이다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "bubble-leveled"
+          },
+          "lose": {
+            "text": "버스 지붕이 흔들리자 기포가 두 줄을 벗어났다. 구 기사가 혀를 찼다. '다시. 이번엔 버스 꼬리가 지나갈 때 맞춰라.'",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 눈을 감았다. 숫자를 읽는 순간 이 밤이 무슨 밤인지 알게 될 것 같았다."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "\"땅이 십팔 밀리미터 내려앉았습니다. 암거 쪽이 틀림없습니다\"라고 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "구 기사는 담배를 꺼내다 접어 버렸다.\n\n\"그래. 십팔 밀리미터. 꼬박 하루 만에 가라앉은 거야.\" 그는 젖은 모자를 벗어 털었다. \"내일 아침 소장한테 말하자. 이건 우리가 혼자 덮을 일이 아니야.\"\n\n하지만 다음 날 아침, 사무실 문을 열었을 때 구 기사의 책상은 비어 있었다. 대신 문 기사가 서류 뭉치를 안고 나를 쳐다봤다.\n\n\"구 기사님은 본사로 불려 갔어. 오늘부터 이 현장 측량은 내가 맡는다.\"",
+            "flag": "proved-subsidence"
+          },
+          {
+            "id": "5B",
+            "label": "숫자만 수첩에 적고 구 기사에게 어디까지 보고할지 묻는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "나는 수첩에 '38.402'를 적고 구 기사를 봤다.\n\n\"기사님, 이거 소장님께 말하면 저는 내일부터 잘리나요?\"\n\n\"잘리지.\" 구 기사가 바로 대답했다. \"적어도 이 현장에서는.\"\n\n그는 내 어깨에 손을 얹고 목소리를 낮췄다. \"오늘 새벽 사무실에 혼자 들어갈 수 있나? 내 책상 밑에 철제 상자가 있어. 안에 지난달까지의 원본 수첩이 들어 있어. 열쇠는 레벨 가방 안쪽 주머니고.\"\n\n\"사무실이 잠겨 있지 않나요?\"\n\n\"뒷창문이 고장 나서 안에서 안 잠겨. 누가 들어가도 누가 나간 줄 모르는 문이지.\"",
+            "flag": "asked-master"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "6월 12일 새벽 1시 · 현장 사무실",
+        "situation": "자정을 넘기자 사무실 뒤 창문은 정말 잠겨 있지 않았다. 나는 손전등을 손바닥으로 가려 불빛을 죽이고 안으로 들어갔다.\n\n구 기사의 책상은 어제 아침과 달리 서류가 전부 치워져 있었다. 달랑 종이컵 하나, 그 밑에 레벨 가방이 놓여 있다. 안쪽 주머니를 뒤지자 작고 녹슨 열쇠가 나왔다.\n\n책상 아래 철제 상자. 자물쇠는 오래돼 손때가 반질반질했다.\n\n어디선가 문이 삐걱거렸다. 나는 숨을 멈췄다. 바람이었다.",
+        "visual_prompt": "1974 Korean site office at 1 a.m., young surveyor kneeling under a desk in the dark, flashlight glow muffled by his palm, small rusty key in hand before an old iron strongbox with a padlock, empty desk and paper cup, moonlight through a rear window, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "interior",
+          "shadow",
+          "quiet",
+          "window"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "구 기사의 철제 상자에 열쇠를 끼우고 손잡이를 돌려라.",
+          "hint": "열쇠를 끌어 구멍에 맞춘 뒤 돌린다. (키보드: Enter)",
+          "data": {
+            "cue": "열쇠는 레벨 가방 안쪽 주머니, 측량 상자는 구 기사 책상 밑."
+          },
+          "win": {
+            "text": "자물쇠가 텅 빙 돌았다. 상자 안에는 손때 묻은 측량 수첩 두 권. 지난달까지의 원본에는 매일 밤 표고가 조금씩 다르게 적혀 있었고, 맨 끝장에는 구 기사의 필적으로 '6월 10일. 못 이동 18mm. 지시: 소장'이라고 적혀 있었다.",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "mk-notebook",
+            "flag": "got-original-book"
+          },
+          "lose": {
+            "text": "열쇠가 자물쇠 안에서 비스듬히 걸렸다. 억지로 돌리자 쇠가 뻑뻑한 소리를 냈다. 나는 손을 땠다. 다시 천천히 넣어야 한다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 자물쇠를 만지다 손을 뗐다. 누가 들어올까 봐 가슴이 콩닥거렸다. 수첩은 고사하고, 이 상자만 열려 있어도 내 목이 날아간다."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "수첩을 품에 넣고 바로 국밥집으로 달려가 담벽을 살핀다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 수첩을 겉옷 안쪽에 넣고 뒷문으로 빠져나왔다.\n\n국밥집 담벽의 금은 어제의 손가락 한 마디에서 보름달만큼 벌어져 있었다. 손전등을 대자 금 틈으로 흙탕물이 배어 나왔다.\n\n\"아저씨?\" 순이가 문틈으로 얼굴을 내밀었다. \"할머니가 자다가 벽에서 물소리 난다고 하셨어요.\"\n\n나는 금에 손바닥을 대 봤다. 벽이 어제보다 미끄럽고, 확실히 조금 기울어 있었다.",
+            "flag": "took-book"
+          },
+          {
+            "id": "6B",
+            "label": "수첩에서 6월 10일 자 한 장만 뜯어 품에 넣고 상자를 제자리에 돌려놓는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 수첩에서 6월 10일 자 한 장을 조심스레 뜯어 안주머니에 넣었다. '못 이동 18mm. 지시: 소장.' 구 기사의 필적이 또렷했다.\n\n상자를 원래 자리에 돌려놓고 자물쇠까지 잠갔다. 열쇠는 레벨 가방 주머니에 그대로 꽂아 두었다.\n\n밖으로 나오자 새벽 공기가 차가웠다. 한 장만으로는 부족하다. 하지만 이 한 장이면 내 말이 헛것이 아니라는 건 증명된다.",
+            "flag": "took-page"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "6월 12일 아침 · 현장 사무실",
+        "situation": "아침 일찍 사무실에 낯선 얼굴이 들어왔다. 시청에서 나온 하 감독관이다. 예정보다 이틀 이르게 왔다. 박 소장이 웃으며 기록지를 펼쳐 보였다.\n\n\"비가 많이 와서요. 기준점 재측량 한 번 하시죠.\" 감독관이 소매를 걷었다.\n\n문 기사가 표척을 들고 담벽 앞에 섰다. 손전등 대신 대낮 햇빛 아래에서 본 기준점 못은 더 또렷했다. 하얀 회반죽, 그 밑에 옛 구멍의 그림자.\n\n감독관이 레벨기 너머로 눈을 가늘게 떴다. \"음, 삼십팔 점 사백이영. 이상 없군.\"\n\n문 기사가 나를 돌아봤다. 그의 눈이 말하고 있었다. '지금 말할 거야?'\n\n박 소장도 나를 보고 있었다. 아까보다 한 걸음 가까이.",
+        "visual_prompt": "1974 Seoul construction site office yard in bright morning after rain, city inspector in short-sleeved shirt looking through a surveyor's level, clerk holding a leveling staff by a cracked wall, site manager watching a young surveyor closely, mud and floodlights, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "day",
+          "people",
+          "quiet",
+          "shadow",
+          "desk"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "감독관 앞에서 새 못과 옛 구멍 이야기를 꺼낸다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "나는 한 걸음 앞으로 나섰다.\n\n\"감독관님. 그 못, 새로 박힌 겁니다. 십팔 밀리미터 위로 옮겨졌고, 옛 구멍이 아래에 남아 있습니다.\"\n\n하 감독관이 레벨기에서 눈을 뗐다. 박 소장이 웃음으로 끼어들었다.\n\n\"이 친구가 어젯밤 야간 작업을 해서 피곤합니다. 헛것을 봤지요.\"\n\n감독관은 대답 대신 담벽에 다가가 무릎을 굽혔다. 손톱으로 회반죽을 긁어 보더니 일어났다. 얼굴은 아무 표정도 없었다.\n\n\"점심 먹고 다시 오지.\"\n\n박 소장의 눈빛이 싸늘하게 식었다.",
+            "flag": "warned-inspector"
+          },
+          {
+            "id": "7B",
+            "label": "고개를 숙이고 감독관의 측량을 거든다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 고개를 숙였다. 입술을 깨물었다.\n\n감독관은 기록지에 사인하고 돌아갔다. \"이상 없음. 개통일 잘 지키세요.\"\n\n박 소장은 감독관이 나가자 내 어깨를 쳤다. \"잘했어, 명호야. 오늘 일 잘했어.\"\n\n문 기사가 표척을 내려놓으며 내게 아주 작게 속삭였다. \"…그 사람, 회반죽 만져 보고 갔어.\"\n\n나는 담벽만 쳐다봤다. 돌아간 감독관이 뭘 봤는지 알 수 없었다.",
+            "flag": "kept-quiet"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "6월 12일 오후 · 철길 밑 암거 입구",
+        "situation": "장 사장의 말대로 철길 밑을 뒤지자 녹슨 철창이 나왔다. 오십 년은 넘어 보이는 철창 너머로 흙탕물이 무섭게 흘러 나오고 있었다.\n\n철창 아래 벽돌이 부서져 있었다. 손전등을 비추자 철창 안쪽으로 벽돌 깨진 틈이 길게 이어지고, 그 끝이 우리 굴착 구덩이 방향으로 꺾여 있었다.\n\n바로 그때 철창 옆 풀숲에서 인기척이 났다. 굴착기 신호수 용식이었다. 그는 담배를 꺼내 들고 있다가 나를 보고 손을 내렸다.\n\n\"명호야, 거기서 뭐 하냐?\"\n\n\"물어볼 게 있어서. 너 아까 여기 와 봤지?\"\n\n\"아까? 비 맞으러 왔다가 기겁했지.\" 용식이 철창을 가리켰다. \"수위가 아까보다 한 뼘 넘게 올라왔어. 안에서 물이 미친 것처럼 쏟아져.\"\n\n비가 다시 굵어지고 있었다.",
+        "visual_prompt": "1974 Seoul railway embankment, young surveyor and a signalman crouching before a rusted iron grate where muddy water gushes from an old brick culvert, broken bricks, tall weeds, railway tracks above, heavy rain clouds, floodlight in the distance, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "rain",
+          "water",
+          "dark",
+          "industrial",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "용식을 데리고 철창을 뜯어 암거 안을 직접 들여다본다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "우리는 쇠지렛대를 구해다 철창을 비틀었다. 녹슨 살이 툭 끊어졌다.\n\n안은 동굴 같았다. 벽돌로 아치를 쌓은 지하 수로, 물이 무릎까지 차올랐다. 그 안쪽에서 우리 터널 외벽 벽돌이 반쯤 깎여 나가 있고, 그 틈으로 흙탕물이 소용돌이치고 있었다.\n\n\"이거… 터지면 우리 다 묻힌다.\" 용식의 얼굴이 하얘졌다.\n\n\"묻히는 건 우리뿐이 아니야.\" 나는 철길 위를 올려다봤다. 기차가 지나가는 소리가 우르릉 울렸다.",
+            "flag": "saw-culvert-inside"
+          },
+          {
+            "id": "8B",
+            "label": "용식을 돌려보내고 암거 입구의 수위를 벽돌에 표시해 둔다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 용식을 먼저 현장으로 돌려보냈다. 혼자 남아 손톱으로 지금 물이 닿은 높이를 벽돌에 그었다.\n\n빗줄기가 더 굵어졌다. 새로 그은 선 아래로 물이 조금씩 더 차올랐다.\n\n철창 안쪽에서 벽돌이 부딪히는 소리가 났다. 누가 안에서 두드리는 게 아니라, 물에 씻긴 돌이 굴러가는 소리였다.\n\n장마는 오늘 밤이 고비다.",
+            "flag": "marked-waterline"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "6월 12일 저녁 · 국밥집 앞 골목",
+        "situation": "비가 양동이로 퍼붓듯 내렸다. 국밥집 담벽의 금은 손바닥만큼 벌어져 어깨 너머로도 보였다. 순이가 양동이로 새는 물을 받고, 할머니는 벽 앞에 무릎을 꿇고 있었다.\n\n그때 박 소장이 검은 우산을 들고 골목으로 들어왔다.\n\n\"명호야, 잠깐 나와.\"\n\n빗소리를 등지고 그는 내게 우산을 씌워 줬다. 숨이 닿을 정도로 가까웠다.\n\n\"아침에 감독관한테 한 말, 다행히 안 넘어갔어. 자네가 헛것 본 걸로 정리하자.\" 그가 목소리를 낮췄다. \"자네를 정식 측량기사로 올려 줄게. 월급은 세 배. 오늘 밤 터널에 물이 들어와도 비 탓으로 하자. 세상에 암거 얘기가 나오면 회사가 끝나. 나도 회사에서 사람 백 명 먹여 살리느라 목숨 걸고 있어.\"\n\n우산 위로 빗물이 요란하게 튀었다. 그의 눈은 진심으로 보였다. 그게 더 무서웠다.",
+        "visual_prompt": "1974 Seoul rainy alley at night, site manager in a raincoat holding a black umbrella over a teenage surveyor, heavy downpour, cracked plaster wall of a small eatery with water seeping through, warm doorway light and a girl bailing water, tense face to face, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "rain",
+          "deal",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "악수하고 정식 기사 자리를 받는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 9,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "나는 그의 손을 잡았다. 손바닥이 뜨겁고 굳은살이 두껍았다.\n\n\"…잘 부탁드립니다, 소장님.\"\n\n박 소장이 활짝 웃으며 내 어깨를 두드렸다. \"그래, 그래야지. 내일부터 사무실로 나와.\"\n\n그가 돌아서자마자 뒤에서 '쾅' 소리가 났다. 국밥집 쪽이다. 순이가 물통을 떨어뜨리고 뛰어나왔다.\n\n\"아저씨! 벽에 금이 더 갔어요! 할머니가 안에 계세요!\"\n\n박 소장은 뒤도 안 돌아봤다.",
+            "flag": "took-promise"
+          },
+          {
+            "id": "9B",
+            "label": "\"못은 지시대로 옮기셨겠지만 땅은 사람 말 안 듣습니다\"라며 거절한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "나는 우산에서 한 걸음 빠져나왔다. 빗물이 정수리에 쏟아졌다.\n\n\"소장님. 못은 사람이 옮깁니다. 땅은 사람 말 안 들어요. 지금 순이네 담벽이 내려앉고 있습니다.\"\n\n박 소장의 얼굴에서 웃음이 사라졌다. 우산을 쥔 손에 힘이 들어갔다.\n\n\"…자네, 내일부터 야간 측량 빠져.\"\n\n\"그래도 할 말은 했습니다.\"\n\n그는 아무 말 없이 돌아섰다. 골목 끝에서 우산이 한 번 흔들렸다.",
+            "flag": "refused-promise"
+          },
+          {
+            "id": "9C",
+            "label": "수첩을 꺼내 '6월 10일, 18mm, 지시: 소장' 구절을 소장 앞에 펼친다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "outcome_text": "나는 겉옷 안쪽에서 수첩을 꺼내 빗물을 피해 펼쳤다. 손전등 불빛 아래 '6월 10일. 못 이동 18mm. 지시: 소장'이라는 구 기사의 필적이 또렷했다.\n\n\"구 기사님이 상자에 보관하시던 원본입니다. 제가 훔친 게 아니라, 이 사실을 세상이 알아야 한다고 판단하신 겁니다.\"\n\n박 소장이 수첩을 내려다봤다. 우산 쥔 손가락이 떨렸다.\n\n\"…그 양반이 결국 나를 버렸군.\"\n\n\"버린 게 아닙니다. 소장님이 먼저 땅을 버린 거예요.\"\n\n그때 뒤에서 담벽이 '우르릉' 울었다. 순이가 뛰어나왔다. \"아저씨! 벽이 무너질 것 같아요!\"",
+            "flag": "showed-notebook"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "6월 12일 밤 · 현장 사무실 뒤편",
+        "situation": "밤 열 시. 비는 그칠 줄을 모르고 사무실 처마에서 물이 줄줄 흘렀다. 나는 사무실 뒤편에서 문 기사를 만났다. 그가 우산도 없이 서 있었다.\n\n\"구 기사님, 본사에서 파면됐어.\" 문 기사가 젖은 머리카락을 쓸어 넘겼다. \"어제 감독관이 다녀간 뒤로 소장이 구 기사님 기록을 뒤졌거든. 나도 언제 잘릴지 몰라.\"\n\n\"애초에 못은 누가 옮긴 겁니까?\"\n\n\"나지.\" 그가 웃지도 않고 말했다. \"소장 지시로. 처음 설계 보고서에 암거 얘기가 있었어. 소장이 그 장을 뜯어내라고 했고, 나는 못도 옮겼고. …너라면 어쩌겠어?\"\n\n\"문 기사님은 어쩌고 싶으세요?\"\n\n\"뜯어낸 도면 한 장이 아직 내 가방에 있어. 이거 내면 소장은 감방, 나는 자격증 박탈이야.\"\n\n빗소리가 둘 사이를 갈랐다.",
+        "visual_prompt": "1974 Korean construction office at rainy night, young surveyor and a drenched young engineer talking under the eaves, water streaming from the roof, wet hair and harsh shadows, dim yellow window light behind them, tense quiet, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "rain",
+          "whisper",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "\"감독관 앞에 같이 서자. 혼자 다 뒤집어쓰지 않게 해 줄게\"라고 말한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 문 기사를 똑바로 봤다.\n\n\"문 기사님, 감독관 앞에 같이 서요. 혼자 다 뒤집어쓰지 않게 해 줄게요. 저는 못 옮겼다는 기록만 있으면 됩니다.\"\n\n문 기사가 한참 비를 맞았다. 물이 눈가를 타고 흘러내렸다.\n\n\"…너, 열아홉 살 맞아?\"\n\n\"맞습니다.\"\n\n그가 고개를 끄덕였다. \"도면은 내가 챙겨 둘게. …내일, 같이 서자.\"\n\n그의 목소리가 떨렸다. 추위 때문만은 아닌 것 같았다.\n\n그가 돌아서다 말고 덧붙였다. \"소장은 자물쇠 번호를 늘 기준점 표고 끝자리로 써. 사무실 캐비닛이든 뭐든. 삼팔사이야.\"",
+            "flag": "ally-moon"
+          },
+          {
+            "id": "10B",
+            "label": "\"그 도면 지금 당장 가져와. 네 기록이 필요해\"라고 다그친다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 손을 내밀었다.\n\n\"문 기사님. 그 도면 지금 가져와요. 시간 없어요. 새벽에 비가 더 온다고 했어요.\"\n\n문 기사가 씁쓸하게 웃으며 안쪽 가방에서 접힌 도면 한 장을 꺼내 건넸다. 1937년 준공도면, 원 설계 보고서에서 뜯겨 나온 바로 그 장이었다.\n\n\"…나는 이 현장에 더 못 있겠네.\"\n\n그가 비틀거리며 사무실 쪽으로 사라졌다. 어둠 속에서 목소리만 남겼다. \"소장 자물쇠 번호는 늘 기준점 표고 끝자리야. 삼팔사이.\"\n\n나는 품에 도면을 넣었다.",
+            "flag": "pressed-moon"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "6월 12일 밤 11시 · 현장 사무실",
+        "situation": "사무실에 불이 꺼진 줄 알았다. 그런데 안쪽에서 손전등 불빛이 기울었다가 꺼졌다. 박 소장이다. 그는 전화를 받으며 급히 나왔고, 사무실 문도 잠그지 않고 갔다.\n\n책상 옆 철제 캐비닛. 번호 자물쇠가 달려 있었다. 문 기사가 저녁에 말해 준 게 생각났다.\n\n'소장은 모든 자물쇠 번호를 기준점 표고 끝자리로 써. 삼팔사이.'\n\n캐비닛 안에는 원 설계 보고서가 들어 있을 것이다. 1937년 도면이 뜯겨 나간 그 보고서가.",
+        "visual_prompt": "1974 Korean site office at night, young surveyor kneeling before a gray steel cabinet with a four-digit combination lock, faint flashlight beam, open door behind him, wet footprints on the floor, blueprints scattered on desk, tense atmosphere, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "interior",
+          "desk",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "소장의 철제 캐비닛 번호 자물쇠를 돌려 원 설계 보고서를 꺼내라.",
+          "hint": "기준점 표고 38.42미터의 숫자 네 개. (키보드: 방향키로 숫자, Enter)",
+          "data": {
+            "answer": "3842",
+            "clue": "소장은 자물쇠 번호에 늘 기준점 표고 38.42의 숫자를 쓴다."
+          },
+          "win": {
+            "text": "마지막 숫자 바퀴가 텅 하고 걸렸다. 캐비닛 안에는 파란 표지의 원 설계 보고서가 가지런히 꽂혀 있었다. 도면 목록 12쪽이 있던 자리가 쏙 비어 있고, 그 자리에는 소장 명함이 끼워져 있었다. 목차에서 '암거'라는 글씨가 지워진 자국까지 보였다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "opened-cabinet"
+          },
+          "lose": {
+            "text": "바퀴가 중간에서 덜컹거릴 뿐 열리지 않았다. 숫자를 하나씩 다시 맞춰야 한다. 발소리가 들릴 듯 말 듯하다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 자물쇠에서 손을 뗐다. 누가 들어올 수도 있다. 보고서를 꺼내는 건 그 다음이다."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "보고서를 품에 넣고 국밥집으로 달려가 순이와 할머니를 대피시킨다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 보고서를 겉옷에 넣고 빗속으로 달렸다.\n\n\"순이야! 할머니! 당장 나와요! 벽이 위험해요!\"\n\n문을 두드리자 순이가 놀라 얼굴을 내밀었다. 하지만 할머니는 아궁이 앞에서 꼼짝도 안 하셨다. \"삼십 년 산 집인데 이깟 비에 넘어가나.\"\n\n\"할머니, 금이 이만큼 벌어졌어요!\"\n\n\"그래도 안 나가.\"\n\n순이가 할머니를 붙들고 나를 봤다. \"아저씨, 제가 다시 설득해 볼게요.\"\n\n나는 벽 앞까지 가서 손전등을 비췄다. 금 틈으로 흙탕물이 줄줄 흐르고 있었다. 밤이 깊어졌다.",
+            "flag": "moved-shop"
+          },
+          {
+            "id": "11B",
+            "label": "보고서를 가방에 넣고 사무실 밖에서 새벽을 기다린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "나는 보고서를 가방에 넣고 사무실을 나와 처마 밑에 섰다.\n\n비는 더 세졌다. 국밥집 쪽에서 순이가 뛰어나와 나를 봤다. \"아저씨, 우리 집 벽에서 물이 막 나와요!\"\n\n\"지금 나오자! 할머니 모시고!\"\n\n\"할머니가 안 나오세요! 삼십 년 산 집이라면서요!\"\n\n나는 골목 쪽으로 뛰었다. 문틈으로 보니 할머니는 벽 앞에 앉아 아궁이 불을 들여다보고 있었다. 순이가 내 뒤에 서서 울먹였다. \"어떡하죠?\"",
+            "flag": "waited-dawn"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "6월 13일 새벽 1시 · 서울역 앞 공사장",
+        "situation": "자정을 넘기자 하늘이 찢어졌다. 터널 입구로 흙탕물이 폭포처럼 쏟아져 들어왔다.\n\n\"암거 터졌다! 물이다!\" 굴착기 옆에서 용식이가 신호봉을 미친 듯이 흔들고 있었다. 열두 미터 아래 작업등이 하나씩 꺼졌다. 굴착기가 기울어지며 쇠가 긁히는 소리가 났다.\n\n사무실 쪽에서는 사람들이 비옷을 챙겨 대피하고 있었다. 그런데 골목 쪽에서 비명이 들렸다.\n\n\"벽! 벽이 넘어가!\"\n\n국밥집 담벽이 천천히, 아주 천천히 기울어지고 있었다. 그 안에 아직 불빛이 켜져 있었다.",
+        "visual_prompt": "1974 Seoul subway construction site at 1 a.m. in torrential rain, muddy water cascading into a collapsed excavation, floodlights tipping over, signalman waving a glowing baton, tilted excavator, dark storm sky over old Seoul Station, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "storm",
+          "rain",
+          "night",
+          "dark",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "골목으로 달려가 국밥집 안의 할머니와 순이를 끌어낸다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 신호봉도 던지고 골목으로 달렸다.\n\n\"할머니! 순이야!\"\n\n안에는 순이가 할머니를 부축하고 있었다. 나는 할머니를 등에 업었다. 할머니는 내 목을 꽉 끌어안고 \"아이고, 무거울 텐데\" 하셨다.\n\n문을 박차고 나온 순간, 담벽 한쪽이 천둥처럼 무너져 내렸다. 흙먼지가 빗줄기를 뚫고 양동이째 쏟아졌다.\n\n순이가 맨발로 내 옆에 서서 무너진 자기 집을 봤다. \"…살았어요.\" 그 말만 했다.",
+            "flag": "saved-shop"
+          },
+          {
+            "id": "12B",
+            "label": "터널 입구로 달려가 용식이를 끌어내고 굴착기를 멈춘다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 터널 쪽으로 달렸다.\n\n\"용식아! 이리 와!\"\n\n굴착기 옆에서 용식이가 장화가 물에 빠진 채 붙어 있었다. 나는 그의 멱살을 끌어당겨 구덩이 밖으로 넘겼다. 굴착기 기사는 이미 뛰어내려 옆으로 굴렀다.\n\n우리가 구덩이에서 손 세 뼘쯤 떨어진 순간, 터널 천장 한 줄이 무너졌다. 흙탕물이 솟구쳐 올랐다.\n\n\"살았다…\" 용식이가 숨을 몰아쉬었다. \"명호야, 니가 미쳤어. 진짜.\"\n\n골목 쪽에서도 비명이 들렸다. 국밥집 담벽이 기울고 있었다.",
+            "flag": "saved-crew"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "6월 13일 동트기 전 · 공사장 마당",
+        "situation": "비가 잠시 잦아든 동트기 전, 공사장 마당에 사람들이 모였다. 하 감독관이 우산을 접고 앞에 섰다. 뒤에는 박 소장, 문 기사, 구 기사가 나란히 서 있었다. 구 기사는 파면 통지를 받고도 작업복 차림으로 현장에 나와 있었다. 국밥집 할머니는 담요를 두르고 의자에 앉아 있었고, 순이가 옆에 붙어 있었다.\n\n감독관이 수첩을 폈다.\n\n\"간밤에 무슨 일이 있었는지, 기준점은 왜 옮겨져 있었는지, 지금 여기서 다 밝히겠습니다.\"\n\n박 소장이 내 어깨에 손을 얹었다.\n\n\"감독관님, 이 친구는 어리고 밤새 일했습니다. 제가 말씀드리죠.\"\n\n마당의 눈이 전부 나에게로 쏠렸다.",
+        "visual_prompt": "1974 Seoul construction yard before dawn after rain, city inspector with a notebook facing a gathered group of workers, site manager with a hand on a young surveyor's shoulder, old engineer in work clothes, grandmother wrapped in a blanket beside a girl, gray first light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "people",
+          "morning",
+          "street",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "감독관 앞에 나서 기준점을 옮긴 일부터 암거가 터진 일까지 처음부터 끝까지 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 박 소장의 손을 떼고 앞으로 나섰다.\n\n\"감독관님. 6월 10일 밤에 기준점 못이 십팔 밀리미터 옮겨진 걸 봤습니다. 1937년 하수 암거가 터널 천장 위로 지나가고 있고, 어제 재 보니 땅이 그만큼 가라앉았습니다. 간밤에 암거가 터져서 물이 들어온 겁니다.\"\n\n마당이 조용해졌다. 박 소장이 헛웃음을 터뜨렸다.\n\n\"어린 친구가 밤새 무슨 소리를—\"\n\n\"소장님.\" 내가 그를 돌아봤다. \"어제 저녁에 제게 월급 세 배 주겠다고 하셨죠. 터널에 물이 들어와도 비 탓으로 하자고도 하셨습니다.\"\n\n감독관의 펜이 멈췄다. 박 소장의 입이 열린 채 닫히지 않았다.",
+            "flag": "told-all"
+          },
+          {
+            "id": "13B",
+            "label": "박 소장이 말하게 두고 고개를 숙인다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "나는 고개를 숙였다. 박 소장의 손이 내 어깨를 한 번 더 두드렸다.\n\n\"어젯밤 장마로 암거가 터졌습니다. 회사가 복구하겠습니다. 기준점은… 측량 보조가 어려서 잘못 읽은 겁니다.\"\n\n감독관은 나를 한참 보다가 수첩에 적었다.\n\n\"보조가 잘못 읽었으면 기록은 누가 썼습니까?\"\n\n문 기사가 입을 열려다 닫았다. 구 기사가 마당 한쪽에서 나를 봤다. 노인의 눈에 원망은 없었다. 그게 더 아팠다.",
+            "flag": "bowed-head"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-blueprint",
+            "label": "품에 넣어 둔 1937년 준공도면",
+            "line": "안주머니의 도면이 축축하게 배어 있었다. 진흙이 걷힌 자리마다 붉은 선이 또렷했다.",
+            "choice": {
+              "id": "13C",
+              "label": "품에서 1937년 준공도면을 꺼내 감독관 앞에 펼친다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 안주머니에서 접힌 도면을 꺼내 감독관 앞에서 펼쳤다.\n\n\"1937년 하수도 준공도면입니다. 서울역 앞 지하 암거가 우리 터널 천장 위로 팔십 센티미터를 지나갑니다. 설계 도면에는 이 선이 지워져 있습니다.\"\n\n감독관이 도면을 한참 들여다봤다. 손가락이 붉은 선을 따라갔다.\n\n\"이 도면은 어디서 났소?\"\n\n\"철거된 옛 창고에 남아 있던 겁니다. 누가 숨긴 게 아니라, 원래 땅 밑에 있던 것을 아무도 안 본 거죠.\"\n\n박 소장이 두 걸음 물러섰다. 감독관이 도면을 접어 품에 넣었다. \"조사 자료로 압수하겠소.\""
+            }
+          },
+          {
+            "flag": "took-page",
+            "label": "6월 10일 자 측량 수첩 한 장",
+            "line": "안주머니의 종이 한 장이 손에 감겼다. '못 이동 18mm. 지시: 소장.'",
+            "choice": {
+              "id": "13D",
+              "label": "뜯어 온 6월 10일 자 수첩 페이지를 감독관에게 건넨다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 안주머니에서 접힌 종이 한 장을 꺼내 감독관에게 건넸다.\n\n\"6월 10일 자 원본 측량 수첩입니다. 구 기사님 필적으로 '못 이동 18mm, 지시: 소장'이라고 적혀 있습니다.\"\n\n감독관이 종이를 들여다보더니 구 기사를 불렀다. \"구 기사, 이 필적 본인 것이오?\"\n\n구 기사가 앞으로 나서서 고개를 끄덕였다. \"제 필적입니다. 제가 직접 적었습니다.\"\n\n박 소장의 얼굴이 한 순간 하얗게 질렸다. 마당에 작은 술렁임이 퍼졌다. 할머니가 담요를 두르고 나지막이 말했다. \"세상에, 사람 잡으려고 못을 옮겼어.\""
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "6월 13일 아침 · 현장 사무실",
+        "situation": "비가 개었다. 임시 사무실에 감독관이 새 문서를 펼쳤다. 제목은 '서울역 앞 구간 굴착 공사 일시중지 및 정밀조사 명령서'였다.\n\n\"측량 담당자가 직접 확인하고 도장을 찍으세요. 누가 사실을 밝혔든, 기록에 이름이 남는 건 확인한 사람입니다.\"\n\n옆에는 인주가 담긴 작은 접시와 놋쇠 도장이 놓여 있었다. 박 소장이 뒤에 서서 팔짱을 끼고 있었다.\n\n\"…그 도장 한 번 찍으면 자네 이름은 이 업계에서 끝나. 각오했나?\"\n\n문 기사와 구 기사가 문쪽에 서서 나를 보고 있었다. 손이 떨렸다.",
+        "visual_prompt": "1974 Korean temporary office in clear morning, a brush-written suspension order on a desk beside a red ink pad and a brass seal, young surveyor's hand hovering above the document, inspector standing with folded arms, site manager behind him, tense quiet room, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "seal",
+          "table"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "명령서의 '확인자' 빈칸에 도장을 옮겨 놓고 알맞은 힘으로 찍어라.",
+          "hint": "도장을 끌어 빈칸에 맞춘 뒤, 표시가 가운데에 왔을 때 누르고 있다가 뗀다.",
+          "data": {
+            "x": 0.66,
+            "y": 0.72,
+            "pressLabel": "확인 도장 찍기"
+          },
+          "win": {
+            "text": "도장이 빈칸에 꼭 맞게 찍혔다. 붉은 글씨가 또렷했다. 감독관이 종이를 들어 한 줄 읽었다. '확인자 — 측량 보조 명호.' 이 한 줄이 오늘 아침의 기록이 되었다.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-order"
+          },
+          "lose": {
+            "text": "도장이 빈칸을 벗어나 번졌다. 감독관이 혀를 찼다. '손이 떨리나요? 새 종이를 드릴 테니 다시 찍으세요.'",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 도장을 들지 않았다. 찍는 순간 이 종이는 사실이 되고, 내 이름은 기록에 남는다. 손끝이 얼음처럼 차가웠다."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "내 이름으로 확인 도장을 찍고 그동안의 측량 기록을 첨부한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 도장을 집어 들었다. 인주를 한 번 눌렀다.\n\n\"확인자 명호, 측량 보조.\"\n\n감독관이 명령서에 내 서명을 덧붙이고 박 소장에게 사본을 건넸다. 박 소장은 그 종이를 받아 들고 한참 서 있다가 돌아섰다.\n\n\"…내가 사람을 잘못 봤어.\" 그가 문 앞에서 말했다. \"스무 살에 삽 들고 이 바닥에 들어와 마흔에 소장이 됐다. 내가 옮긴 게 처음 있는 못은 아니야. 그러니까, 결국 이렇게 되는 거지.\"\n\n그는 우산을 챙기지 않고 밖으로 걸어 나갔다.",
+            "flag": "stamped-true"
+          },
+          {
+            "id": "14B",
+            "label": "구 기사에게 확인자의 자리를 양보한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "나는 도장을 구 기사 쪽으로 밀었다.\n\n\"기사님이 찍으세요. 저는 아직 보조입니다.\"\n\n구 기사는 나를 한참 보다가 고개를 끄덕였다. 그가 도장을 들고 단호하게 찍었다.\n\n\"확인자, 측량기사 구두식.\"\n\n감독관이 서류를 챙겼다. 박 소장은 안도한 기색이었지만, 구 기사는 그쪽을 아예 보지 않았다.\n\n\"명호야.\" 구 기사가 내게 말했다. \"다음엔 네가 찍어라. 이젠 네 눈이 더 정확해.\"\n\n나는 뒷짐을 진 채, 붉은 도장 자리를 오래 쳐다봤다.",
+            "flag": "master-signed"
+          },
+          {
+            "id": "14C",
+            "label": "수첩에 적어 둔 사흘 치 표고 38.420과 38.402를 첨부해 내 손으로 도장을 찍는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 7
+            },
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "outcome_text": "나는 수첩을 펼쳐 감독관 앞에 놓았다.\n\n\"6월 10일 밤, 새 못 표고 삼십팔 점 사백이영. 11일 밤, 옛 구멍 자리에서 잰 표고 삼십팔 점 사백영이. 차이는 십팔 밀리미터입니다. 그리고 여기, '지시: 소장'이라고 적힌 구 기사의 기록도 있습니다.\"\n\n감독관이 수첩을 한 장씩 넘겼다. 방 안이 조용했다.\n\n\"이 수첩, 내가 가져가도 되겠소?\"\n\n\"네. 대신 사본 한 장만 주십시오.\"\n\n감독관이 처음으로 옅게 웃었다. \"…어린 친구가 어른보다 셈이 밝군.\"",
+            "flag": "attached-notebook"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "6월 13일 오전 · 서울역 앞 · 비 갠 하늘",
+        "situation": "해가 구름 사이로 비집고 나왔다. 굴착기는 꺼져 있었고, 굴착 구덩이 옆에 하얀 천막이 쳐졌다. 감독관이 박 소장 대신 서 있는 현장 대리인에게 명령서를 건넸다.\n\n\"구간 정밀조사 사십 일. 암거는 옆으로 돌려 놓고 철창부터 새로 막으세요. 개통일은 지키되, 사람 밑에 뭐가 있는지 모르는 채로 뚫지는 마시고.\"\n\n현장 인부들이 웅성거렸다. 사십 일이면 임시 일용직은 일당을 못 받는다. 용식이가 내 옆에 서서 담배를 꺼내지도 못하고 있었다.\n\n구 기사가 내 어깨를 두드렸다. \"명호야. 우회 배수로 측량은 아직 사람이 모자란다.\"\n\n순이가 국밥 그릇 두 개를 들고 달려왔다. \"아저씨! 우리 집 이사한대요! 할머니가 아침부터 국밥 끓이라는데, 아무도 안 와서 남았어요.\"",
+        "visual_prompt": "1974 Seoul in clear morning light after rain, old station and construction site drying out, young surveyor with a leveling staff over his shoulder before a white tent, workers murmuring, a girl carrying two bowls of soup, sun breaking through clouds, hopeful mood, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "morning",
+          "street",
+          "light",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "\"제가 남아서 우회 배수로를 직접 측량하겠습니다\"라고 말한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 감독관에게 고개를 숙였다.\n\n\"감독관님. 저 현장에 남아서 우회 배수로 측량 맡겠습니다. 암거 위치는 제가 제일 잘 압니다.\"\n\n감독관이 고개를 끄덕였다. \"임시 계약이오. 사십 일간 일당은 회사가 아니라 시에서 지급하겠소.\"\n\n현장 대리인이 말없이 서류를 써 줬다. 용식이가 내 등짝을 쳤다. \"좋았어! 나도 남아야지.\"\n\n구 기사가 레벨 가방을 내 손에 쥐여 줬다. \"이거, 이제부터 네 거다. 줄자는 안 늘어난다. 늘어나는 건 사람 욕심이야.\"\n\n해가 서울역 지붕 위로 올라왔다. 나는 표척을 어깨에 걸고 천막 쪽으로 걸어갔다.",
+            "flag": "stayed-site"
+          },
+          {
+            "id": "15B",
+            "label": "\"아직 배울 게 많습니다\"라며 구 기사 밑에서 다시 시작하겠다고 말한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "나는 고개를 숙였다가 다시 들었다.\n\n\"감독관님, 저는 아직 배울 게 많습니다. 이번 일은 구 기사님이 이끌어 주십시오. 저는 밑에서 다시 배우겠습니다.\"\n\n구 기사가 눈을 동그랗게 떴다. \"이 녀석아.\"\n\n\"이번에 제가 십팔 밀리미터를 못 본 걸 붙잡은 게 구 기사님 표척이었습니다. 다음엔 제가 먼저 보겠습니다.\"\n\n감독관이 수첩에 무어라 적고 고개를 끄덕였다. 구 기사는 그날 저녁 국밥집에서 수육을 한 접시 내고, 나에게 소주 대신 사이다를 따랐다.\n\n해가 높이 오르기 전, 나는 현장 입구에 세워진 새 기준점 핀 앞에 쪼그려 앉았다. 표고를 읽었다. '삼십팔 점 사백이영.' 이번에는 누가 옮기지 않아도 될 숫자다.",
+            "flag": "stayed-humble"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "ally-moon",
+            "label": "문 기사와 나눈 어젯밤 약속",
+            "line": "문 기사가 구 기사 옆에 서서 나를 봤다. 어젯밤 빗속에서 고개를 끄덕이던 얼굴이었다.",
+            "choice": {
+              "id": "15C",
+              "label": "문 기사에게 손을 내밀어 둘이 함께 우회 배수로 도면을 잡는다",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 문 기사에게 손을 내밀었다.\n\n\"같이 해요. 문 기사님은 도면을 제일 잘 아시잖아요.\"\n\n문 기사가 내 손을 잡았다. 손이 차가웠다. \"…나 같은 사람을 그냥 넘겨?\"\n\n\"자격증 박탈당하실 텐데요.\"\n\n\"두 번 하면 안 되니까, 이번엔 도면부터 제대로 그리자.\"\n\n감독관이 그런 우리를 보고 다시 명령서 펜을 들었다. '우회 배수로 설계 — 문재혁, 명호.' 구 기사가 뒤에서 빙그레 웃었다.\n\n그날 오후, 새 측량 도면이 현장 천막 벽에 붙었다. 1937년 암거 옆으로 굵은 붉은 선이 비스듬히 새로 그어졌다."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1974-benchmark",
+      "title": "18밀리미터의 증언",
+      "hint": "옮겨진 기준점과 1937년 암거 도면, 원본 측량 수첩까지 밝혀내고 정직한 선택을 네 번 이상 쌓으면 남습니다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "서울역 밑의 1937년",
+      "description": "감독관은 1937년 준공도면과 원본 측량 수첩을 받아 들고 서울시 도면고로 갔다. 삼십 년 동안 아무 도면에도 없던 암거가 그제야 공식 기록에 올라갔다. 감독관은 현장 사무실 벽에 새 기준점을 박고 명호에게 첫 번째로 그 표고를 읽게 했다. '삼십팔 점 사백이영.' 박 소장은 사직서를 썼고, 회사는 우회 배수로 공사비를 전액 댔다. 사십 일 뒤 서울역 앞 구간은 다시 뚫렸고, 개통일 아침 서울역 승강장에 사람들이 몰려들었다. 명호는 그 시민들 발밑에서, 이제는 도면에 그려진 암거를 생각했다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "38.420을 지킨 측량수",
+        "description": "하 감독관은 구간 정밀조사 사십 일을 명령했고, 암거는 우회 배수로로 돌려 새로 놓였다. 박 소장은 물러났고, 본사에서 온 감사팀이 기준점을 원래 자리로 되돌렸다. 개통일은 이십 일 늦춰졌지만, 서울역 앞 지하철은 사람 밑에 물이 흐르는 줄 모르는 채로 뚫리지 않았다. 구 기사는 현장으로 복귀했고, 명호는 열아홉에 정식 측량기사가 되어 사십 일 동안 매일 밤 표고 38.420을 확인했다. 순이네 할머니는 새 국밥집에서 첫 그릇을 내왔고, 벽에는 기준점 대신 가족사진 한 장이 걸렸다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 63,
+            "luck": 62
+          }
+        }
+      },
+      "normal": {
+        "title": "기준점을 아는 막내",
+        "description": "하 감독관은 암거를 새로 막고 사십 일 정밀조사를 명령했다. 박 소장은 벌금을 냈고 문 기사는 현장을 떠났다. 구 기사는 다시 측량반에 돌아왔다. 명호는 열아홉 그대로 보조로 남아 측량 수첩을 메고 매일 아침 기준점을 확인한다. 서울역 부근의 국밥집은 허물어졌고, 순이와 할머니는 두 정거장 떨어진 시장 골목으로 옮겼다. 철창 위로 비가 오면 그 골목까지 물소리가 들리는 날이 있다. 그래도 명호는 매일 못 위에 손전등을 비춘다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 48
+          }
+        }
+      },
+      "bad": {
+        "title": "옮겨진 못",
+        "description": "명호는 박 소장이 말하게 두고 고개를 숙였다. 사고는 장마 탓이 되었고, 회사는 재시공 비용을 대고 조용히 넘겼다. 순이네 담벽은 무너져 내렸고, 할머니는 겨우 목숨을 건졌다. 명호는 상여금을 받고 석 달 뒤 이 현장을 나왔다. 그가 잊지 못하는 것은 마지막 날 밤에 본 기준점 못이다. 못은 반들반들하게 빛났고, 그 아래 십팔 밀리미터에서 회반죽 틈으로 흙탕물이 배어 나오고 있었다.",
+        "condition": {}
+      }
+    }
+  }
+}
