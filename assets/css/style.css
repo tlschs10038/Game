@@ -212,6 +212,7 @@ kbd {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+  min-height: 44px;
   color: var(--text);
   text-decoration: none;
   font-family: var(--display);
@@ -729,7 +730,7 @@ html[data-theme="light"] .theme-moon { display: block; }
 .game-head p { color: var(--muted); margin-bottom: 0; max-width: 62ch; }
 
 .crumbs { display: flex; gap: 6px; flex-wrap: wrap; }
-.crumbs a { color: var(--muted); text-decoration: none; }
+.crumbs a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); text-decoration: none; }
 .crumbs a:hover { color: var(--accent); }
 
 .game-layout {
@@ -1326,6 +1327,7 @@ html[data-theme="light"] .cell[data-v="4"] { background: #b9cee3; }
 }
 
 .note-box strong { color: var(--text); }
+nav.note-box a { display: inline-block; padding: 4px 2px; }
 
 .table-wrap { overflow-x: auto; margin: 16px 0; }
 
