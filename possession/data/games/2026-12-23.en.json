@@ -1,0 +1,1060 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-23",
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T04:33:30+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1936, Gaeseong: The Youngest Appraiser at Songdo Ginseng House",
+    "meta_description": "A hundred roots of cheonsam, three thousand won on the line. Sifting soil at night, seventeen-year-old Dushik finds a thin scar on a root's neck — one that reeks of grass when steamed.",
+    "keywords": [
+      "1936 Gaeseong",
+      "Songdo ginseng house",
+      "ginseng appraisal",
+      "cheonsam",
+      "time slip"
+    ],
+    "og_title": "1936, Gaeseong: The Youngest Appraiser at Songdo Ginseng House",
+    "og_description": "A hundred roots of top-grade ginseng, a three-thousand-won contract. Ten grafted roots are hidden in the crate. With one faint scar on a root's neck, the youngest appraiser must turn the tables on the grown men.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-23"
+  },
+  "sns_promo_post": {
+    "text": "Gaeseong, 1936. A hundred roots of cheonsam, three thousand won on the line. One thin scar on a root's neck, found while brushing off soil. Fifteen scenes. #AnUnlivedToday #Gaeseong1936 #SongdoGinsengHouse",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Gaeseong1936",
+      "#SongdoGinsengHouse"
+    ]
+  },
+  "game_data": {
+    "era_title": "1936, Gaeseong: The Youngest Appraiser at Songdo Ginseng House",
+    "era_hook": "A hundred roots of cheonsam, three thousand won down. On the root's neck he touched was a thin healed scar.",
+    "era_intro": "November 1936, Gaeseong.\n\nBefore the first snow, the Gaeseong market is thick with the smell of steaming red ginseng. Every year around this time, Songdo Ginseng House picks the cheonsam it will send up to Gyeongseong. Here they call me the youngest appraiser. What's an appraiser? I brush the dirt off roots, feel them with my fingers, and when the old man says his eyes are dim, I do his looking for him. My name is Kang Dushik. I'm seventeen this year.\n\nThree years ago my father died, and ever since I've eaten my meals at this house. My father was a ginseng-field keeper. I remember the cracks on the back of his hand. A six-year root takes six years. You plow the earth six times, take six snows, and survive six winters.\n\nThen on the night of November 8, as I brushed the soil off the last crate, my fingernail caught on something. Right in the middle of the body of a thick, fine root — a thin mark no wider than a layer of nail. A place where someone had cut and reattached, and the flesh had healed.\n\nThe down payment was already six hundred won. A hundred roots of cheonsam, a three-thousand-won deal. My monthly pay is eighteen won.",
+    "era_visual_style": "1936 Gaeseong Korea ginseng trading house, teenage apprentice inspecting ginseng roots, red ginseng steaming cauldron, wooden ledger room, cloth coats and paper lanterns, early winter snow, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1936년 개성 인삼",
+      "접붙인 천삼",
+      "삼천 원 계약"
+    ],
+    "starting_stats": {
+      "health": 46,
+      "wealth": 36,
+      "luck": 42,
+      "reputation": 38
+    },
+    "game_over_reason": "If your body gives out or you're thrown off the trading house with not one root in hand, you don't survive the Gaeseong market.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Night of November 8 · Songdo Ginseng House yard",
+        "situation": "Eleven at night. Steam curled up from the ginseng cauldron at one end of the yard, and my hands were blocks of ice.\n\nThe crate held a hundred fresh roots that had come in that afternoon, lying in wet soil. As I brushed off the last crate, my fingernail caught on something. It was a fine root. Thick body, a neck a span long. But halfway down the body, a thin scar stood out. When I scraped it with my nail, a layer of skin lifted. A well-healed cut. Someone had taken the head off and put it back on.\n\n\"Dushik.\"\n\nA voice dropped behind me. Old Man Choe Eungchil. The only man in this house who holds the seal — seventy years old, with dark spots across the back of his hand. He looked down at my hand, stubbed out his cigarette, and spoke.\n\n\"That root. Where did it come from?\"\n\nMy hand went stiff. The old man's eyes look cloudy, but somehow there was force behind that voice.",
+        "visual_prompt": "1936 Gaeseong Korean ginseng trading house yard at night, a teenage apprentice in a cloth jacket holding a fresh ginseng root with a thin healed graft scar, an old white-haired appraiser with a cigarette behind him, steaming cauldron in the corner, paper lantern light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "quiet",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Slide the root up into your sleeve",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I turned my hand behind my back and slid the root up my sleeve. The wet soil stung my wrist.\n\n\"Nothing, sir. The dirt's just a little stiff.\"\n\nInstead of answering, Old Man Choe stared at my sleeve for a long while. The lamp flame shivered in the wind, and then he gave a low laugh.\n\n\"Scrape it good and the flesh catches under your nail. A young man's hands figure things out first.\"\n\nHe laid a hand on my shoulder and lowered his voice further.\n\n\"Don't throw it away. Don't stick it back in the crate either. When that crate leaves before dawn, what's in your hand is the only one that'll be left in this world.\"\n\n\"Sir, what do you mean...\"\n\n\"I said nothing. Tonight you saw nothing.\"",
+            "flag": "kept-root"
+          },
+          {
+            "id": "1B",
+            "label": "Bury it in the soil and push it back into the crate",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 0
+            },
+            "outcome_text": "I pushed the root upside down into the soil and patted the dirt flat with my palm. My heart was pounding so hard it hurt.\n\n\"The dirt was a little stiff, that's all. I'm done brushing them.\"\n\nIt was a long while before Old Man Choe nodded. Then he tapped the spot I had covered with one finger.\n\n\"Well covered. You've got a gift for covering.\" I couldn't tell whether that was praise.\n\nTurning out of the yard, he tossed it over his shoulder. \"This crate goes up to Gyeongseong before dawn. Take one more look before then. With your own eyes.\"\n\nI looked at my muddy hands. My fingertips were shaking.",
+            "flag": "covered-root"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning of November 9 · The main hall",
+        "situation": "The next morning, the hall was thick with the smell of the stove and old ginseng. Boss Song Manseop had pushed his glasses up and buried his eyes in a ledger. Across from him sat a man who laughed with a gray fedora balanced on his knee.\n\n\"Hwang Deoksu. Came down from Gyeongseong, you might say.\"\n\nMerchant Hwang slid a thick envelope across the table. The bundle of paper inside made a sound.\n\n\"Six hundred won down. If the inspection tonight comes out fine, the remaining two thousand four hundred goes to you the day it reaches Gyeongseong.\"\n\nBoss Song's mustache twitched. \"Old man, take another look at that crate.\"\n\nUntil then Old Man Choe had been sitting by the stove. He rubbed his eyes slowly.\n\n\"Boss. My eyes are dim these days. Can't tell a one-span neck from a two-span neck. The boy will have to look.\"\n\nFor the first time, Merchant Hwang looked at me. His eyes smiled pleasantly, but behind that they were reading me like a price tag.",
+        "visual_prompt": "1936 Gaeseong ginseng trading house wooden reception room in morning, middle-aged merchant in a suit pushing a thick envelope of banknotes across a low table, a much older appraiser rubbing his eyes by a stove, teenage apprentice standing, gray fedora on a knee, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Open the crate and say, \"The necks aren't the same as yesterday\"",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I opened the lid. The spot where I had patted the soil down the night before showed plain as day.\n\n\"Boss. Sir. This crate isn't the same one that came in yesterday. Only ten-odd roots have a thick neck. The rest have heads that don't sit right on their bodies.\"\n\nThe hall went quiet. Merchant Hwang's smile stopped dead. Boss Song lowered his glasses.\n\n\"...And what makes you think you know?\"\n\n\"My nail caught on it while I was brushing the dirt. Anyone who didn't know would just have covered it with soil.\"\n\nOld Man Choe coughed by the stove. Merchant Hwang took his watch out of his pocket, checked it, and pulled his smile back on for me.\n\n\"Sharp eyes for a young man. But a man can't keep sharp eyes without eating, can he?\"",
+            "flag": "spoke-up"
+          },
+          {
+            "id": "2B",
+            "label": "Lower your head and start sorting the ledger",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "Instead of answering, I pulled the ledger closer to the crate. My hand shook so badly the numbers doubled.\n\n\"I can't look at the whole crate myself. The old man needs to see it last—\"\n\n\"No. You look.\" Old Man Choe's words were sharp. Every eye in the hall swung to me.\n\nSmiling, Boss Song nudged my knee with his left foot. \"Look at it like he said. I'm the one stamping today, so you just get the numbers right.\"\n\nMerchant Hwang put the envelope back inside his coat. \"Young men who handle ledgers too much tend to have hard luck.\"\n\nThe corner of the ledger grew damp under my fingers.",
+            "flag": "stalled"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Noon of November 9 · Keeper Park's shed",
+        "situation": "At noon I ran to the back of the market, to the shed kept by Park, the ginseng-field keeper. When the door opened, the smell of rice straw and sour earth hit me in the face.\n\n\"Dushik? What brings you...\"\n\n\"Sir. Look at this.\"\n\nI held out the root I had hidden the night before side by side with another I had slipped out of the crate. Keeper Park's face crumpled like a wrung rag. He shut the door and dropped the bar.\n\n\"...Merchant Hwang put me up to it. Put a six-year neck on a four-year body, and to an eye that doesn't know, it looks like cheonsam. Ten roots is a month's worth of meals. So I...\"\n\nHe couldn't finish. His head dropped. The dirt on his hand smeared across his eyes.",
+        "visual_prompt": "1936 Gaeseong market back shed at midday, a weathered Korean ginseng farmer in a straw vest and a teenage apprentice crouching over ginseng roots on a wooden board, damp earth and straw bundles, small shuttered window, tense quiet, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "afternoon",
+          "shadow",
+          "table"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the soil off the root and check the scar.",
+          "hint": "Rub the covered spot with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "A graft scar halfway down the body — a six-year neck joined to a four-year root.",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "As the soil came away, a thin line showed halfway down the body. The trunk met the neck not just under the head but far below it. A six-year head cut and joined to a four-year body. I rubbed it with my fingertip; the grain ran against itself.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "saw-graft"
+          },
+          "lose": {
+            "text": "I rubbed too hard, and a fine root snapped off. Even so, the joined place was still there. It felt like my hand had known before my head did.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I stopped rubbing the soil. Even with my eyes alone, that spot looked wrong."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Ask Keeper Park, \"Is there a mark that'll tell them apart later?\"",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "Keeper Park stared a while at the dying hearth, then said quietly, \"There is. On every one I joined, I twisted a strand of root hair around it and braided it in. Glued over, so you can't see it from outside. Soak it in water and the thread loosens and shows.\"\n\n\"In water?\"\n\n\"Yes. Soak it just before steaming. Then you'll know whether it's my handiwork or not.\"\n\nSuddenly he caught my hand. His rough palm was as hot as a pot off the fire.\n\n\"Dushik. I've got ten stripes due from your father. Even so... please, all ninety roots besides those ten are real. Three years of work is riding on them.\"",
+            "flag": "asked-mark"
+          },
+          {
+            "id": "3B",
+            "label": "Wrap two of the grafted roots in straw and pocket them",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "I wrapped two roots in straw and put them in my inside pocket.\n\n\"Sir. I'm taking these.\"\n\nKeeper Park started. \"No! If even one goes missing, Merchant Hwang will count the crate!\"\n\n\"Let him count. When a spot turns up empty, a tooth goes out for it.\"\n\nHe looked at me like I'd lost my mind. But he didn't reach for them in the end.\n\n\"...Be careful. Merchant Hwang doesn't just throw away what sticks to his hands. He hands it to every paper and every man he knows.\"\n\nAs I left the shed, Keeper Park called after me. \"That joined spot — soak it in water and the thread comes loose. The mark's braided into the root hair.\"",
+            "flag": "took-graft-root"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Dusk of November 9 · The steaming room",
+        "situation": "The steaming room behind the house. Steam swelled up from the great iron pot, and Gyehwa fanned the hearth. Gyehwa is two years older than me and has tended this pot for three years. Sunburn marks sit on her face, and one front tooth leans a little.\n\n\"Something's off today. The smell keeps cutting into a raw-grass stink.\"\n\nGyehwa tilted her head and glanced at me. I was afraid of the hand that had to light the fire. Ten roots or ten bundles, put them over the fire and the smell would give them up.\n\n\"Dushik, what are you doing? The fire's dying.\"\n\nHalf the wet firewood in the hearth was propped up wrong. Every gust laid the candle flame flat.",
+        "visual_prompt": "1936 Gaeseong ginseng house back kitchen at dusk, a young woman in a padded jacket fanning a smoky hearth under a huge steaming iron cauldron, a teenage apprentice kneeling beside her, firelight and steam, drying racks of ginseng, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "fire",
+          "interior",
+          "warm",
+          "evening",
+          "industry"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Light the wet firewood and hold the spark until it takes.",
+          "hint": "Hold the ember and wait for the gusts to pass. (Keyboard: Enter)",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "The ember caught between the logs and orange light came alive. Steam rose thick from the pot lid. Right then Gyehwa wrinkled her nose. \"That smell. Huh? That's rotting grass. Where's that coming from?\"",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "steamed-fire"
+          },
+          "lose": {
+            "text": "The spark went out on a single gust. Gyehwa clicked her tongue and picked up the matches again. \"A boy who can't even light a fire, appraising ginseng.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "Gyehwa snatched the matches from my hand and lit the fire herself. I stood with my back to the flame, my nose twitching."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Tell Gyehwa everything about the ten grafted roots",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I leaned close to the pot and lowered my voice.\n\n\"Gyehwa. There are ten grafted roots mixed into this crate. Merchant Hwang put them up to it. They smell of raw grass when steamed.\"\n\nGyehwa stopped fanning. It wasn't a startled look. More like 'finally, you say it.'\n\n\"I knew yesterday. When we were moving them, that one bundle sat apart, and the smell was different.\"\n\n\"Then why...\"\n\n\"If I talked, I'd get stamped along with you. My mother's eye medicine comes out of this very pot.\" Gyehwa picked up the fan again and looked at me. \"But you told me. So I'll be on your side.\"",
+            "flag": "told-gyehwa"
+          },
+          {
+            "id": "4B",
+            "label": "Send Gyehwa on an errand and check the smell alone",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I told Gyehwa to go fetch more firewood and sent her out of the steaming room.\n\nLeft alone, I lifted the pot lid halfway. Hsss — the steam that leaked out stung my nose. Not the sweet smell. The sour smell of wet grass on a rainy day.\n\n\"...That's it.\"\n\nSomeone moved behind me. Gyehwa stood in the doorway, watching me, firewood still hugged in her arms.\n\n\"You sent me off so you could keep it from me.\"\n\n\"Gyehwa, it's not like that...\"\n\n\"Forget it. If you're doing it alone, do it alone.\" She dumped the firewood on the floor and turned away. Somehow her back looked farther off than yesterday.",
+            "flag": "sniffed-steam"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Night of November 9 · Old Man Choe's room",
+        "situation": "Nine at night. Old Man Choe's room was a small nook beside the main hall. A single oil lantern pushed a huge shadow up the wall.\n\n\"Come in.\" He didn't turn his head even as he saw me.\n\nOn the floor sat the appraisal chest — a small wooden box with a brass clasp polished smooth from years of handling. A magnifying glass lay tossed beside it.\n\n\"Sir. Why did you have me do the appraising today?\"\n\n\"Because my eyes are dim.\"\n\n\"That's a lie, isn't it.\"\n\nFor the first time, Old Man Choe turned to me. The lantern light fell flat on his eyes.\n\n\"Open the chest. The key's stuck inside the magnifier. Your father left it in my keeping three years ago.\"",
+        "visual_prompt": "1936 Gaeseong small back room at night, an old Korean appraiser sitting by a single oil lantern, a small brass-clasped wooden chest and magnifying glass on the floor, a teenage apprentice kneeling at the threshold, deep warm shadows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "interior",
+          "lantern",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the lock on Old Man Choe's appraisal chest.",
+          "hint": "Drag the key into the keyhole and turn it. (Keyboard: Enter)",
+          "data": {
+            "cue": "The key is tucked inside the magnifying glass. The chest is on the floor."
+          },
+          "win": {
+            "text": "The lock turned with a click. Inside lay a bundle of appraisal sheets twenty years old and an old oil lantern, half a fill of oil still in it. Old Man Choe took the lantern out and put it in my hands. \"That lamp is the one I lit the night I stamped a false seal in this house, twenty years ago. There's no electric light in the steaming room. Take it.\"",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "mk-lantern",
+            "flag": "got-lantern"
+          },
+          "lose": {
+            "text": "The key stuck crooked in the clasp. Old Man Choe bent and steadied my hand. \"Take your time. A three-year lock won't open for a man in a hurry.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't touch the chest. Old Man Choe gave a dry laugh and pulled it back into his arms. \"A timid boy. Your father was the same.\""
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Ask him, \"Speak first at tomorrow's inspection, sir\"",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Sir. At tomorrow's inspection, you speak first. Tell them you stamped the same seal twenty years ago.\"\n\nOld Man Choe turned the key over in his fingers.\n\n\"Twenty years ago a man like this one came too. I stamped, and that winter a ginseng keeper was found lying on the tracks at Gaeseong Station. People called it an accident. After that, having eyes in this house made me ashamed.\"\n\nHe gripped my shoulder. His hand tightened.\n\n\"Tomorrow. I'll speak. If the seal went down under my name, the blame goes down under my name too.\"",
+            "flag": "asked-master"
+          },
+          {
+            "id": "5B",
+            "label": "Say, \"Pretend you never knew, sir. I'll carry all of it\"",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Pretend you heard nothing tonight, sir. The seal stays under your name. I'll carry all of it.\"\n\nOld Man Choe stared right through me.\n\n\"Seventeen years old, saying a thing like that...\"\n\n\"It's something you can only say at seventeen. It's the thing you couldn't say twenty years ago.\"\n\nSomething in the old man's face slowly came apart. He trimmed the lantern wick once with his nail and said quietly,\n\n\"...Take that lamp to the steaming room. See it with your own eyes. Your father left you in my keeping, so you judge.\"",
+            "flag": "took-burden"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "11 p.m., November 9 · The trading house yard",
+        "situation": "Eleven at night. A handcart stood waiting in the yard. The shipment was supposed to go out tomorrow evening, but someone had already come to move crates.\n\n\"Dushik. You've got quick hands — give me a hand with this.\"\n\nIt was Merchant Hwang Deoksu. As we carried crates side by side, he caught my sleeve in the dark middle of the yard.\n\n\"I know what you saw last night.\" He took an envelope from his inside pocket. \"Two hundred won. Ten years of your wages. Your mother's medicine gets paid, and you get new shoes too.\"\n\nThe envelope touched the back of my hand, warm as a coal.\n\n\"One thing I want. Tonight, put that root in your sleeve into my hand. And keep your mouth shut at the inspection.\" He lowered his voice. \"If you don't, I'll make it so you're the boy who stole ginseng out of the crate.\"\n\nAcross the yard, the cart wheels creaked under their load.",
+        "visual_prompt": "1936 Gaeseong ginseng house dark yard at night, a smooth-talking merchant in a gray coat pressing a thick envelope into a teenage apprentice's hand beside a loaded wooden handcart, lantern glow from a doorway, tense confrontation, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "quiet",
+          "street"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Push the envelope away and say, \"I won't take it\"",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I pushed the envelope aside. It fell on the wet dirt with a soft slap.\n\n\"I'll take neither your money nor your offer.\"\n\nMerchant Hwang picked the envelope up and shook the dirt off it. He didn't get angry. That was worse.\n\n\"Is that so? Then from tomorrow morning, your name in this market is the boy who stole ginseng. Let's see how long you last.\"\n\nHe tucked the envelope back and pushed the cart away. A man standing at the cart's head for him glanced at me once. One of Merchant Hwang's hired muscle.\n\nI clenched the root inside my sleeve. My palm was slippery.",
+            "flag": "refused-bribe"
+          },
+          {
+            "id": "6B",
+            "label": "Take the envelope, but don't hand over the root",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 6,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "I put the envelope in my inside pocket. It was heavy. The heaviest paper I'd ever touched in my life.\n\n\"I'll take the money. The root... I buried it in the soil last night.\"\n\nMerchant Hwang watched me for a while, then clapped my shoulder warmly.\n\n\"A good liar too. That's a skill, I'll grant you.\"\n\nWalking back to the cart, he added, \"A man who's taken an envelope keeps his mouth shut. That's how the whole world turns.\"\n\nIn the dark I touched my inside pocket. The money was going damp with sweat. The root in my sleeve was colder than that.",
+            "flag": "took-bribe"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Morning of November 10 · The main hall",
+        "situation": "The inspection office man came down in the morning. A day earlier than expected. Inspector Seo, in a short coat with a leather bag, didn't even take a drink of water when he walked into the hall.\n\n\"The shipping inspection will be at Gaeseong Station tonight. Before that, the grades must be written in the house's appraisal sheet. A three-thousand-won lot — a mistake is a heavy thing.\"\n\nThe gaze pinned me. Boss Song laughed quickly. \"Our youngest appraiser looks at the crate. The old man's eyes have gone dim.\"\n\nInspector Seo picked a root at random from the crate and set it in front of me.\n\n\"Then you tell me. This root — is it cheonsam?\"\n\nThe air in the hall turned thick. Merchant Hwang stood by the yard door wiping his glasses, and Old Man Choe sat by the stove with his eyes closed.",
+        "visual_prompt": "1936 Gaeseong ginseng trading house reception room in morning, a stern government inspector in a short coat holding a fresh ginseng root out to a teenage apprentice, merchant and old appraiser watching, pale winter light through paper doors, suspenseful stillness, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "day",
+          "people",
+          "quiet",
+          "desk",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Say, \"It's not cheonsam. There's a graft scar under the neck\"",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I picked up the root. It was a fine one, with a thick neck. But as my fingers ran down the body, my nail caught once more.\n\n\"Not cheonsam. Under the neck, halfway down the body, there's a graft scar.\"\n\nThe hall stirred. Inspector Seo came over, took the root, and held it close to his eye.\n\n\"...What is this.\"\n\nBoss Song shoved his chair back and stood. \"Inspector, the boy's been up all night seeing things—\"\n\n\"Let's look.\" Inspector Seo rubbed the spot with his finger. Then he lifted his head and looked at Merchant Hwang. \"Merchant Hwang. Where did this crate come from?\"\n\nMerchant Hwang's hand stopped polishing his glasses. A rooster crowed in the yard.",
+            "flag": "warned-inspector"
+          },
+          {
+            "id": "7B",
+            "label": "Answer, \"It's cheonsam. There's no problem with the grade\"",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "I lowered my head. My neck felt like it wouldn't turn.\n\n\"...It's cheonsam. There's no problem with the grade.\"\n\nInspector Seo looked at me for a long moment, then set the root back in its place. \"A capable young appraiser. Then write it that way on the sheet.\"\n\nBoss Song smiled in satisfaction and clapped my shoulder. Merchant Hwang put his glasses back on by the door.\n\nJust then Old Man Choe coughed once by the stove. He muttered something very low. What reached me was: \"...Eyes and still can't see.\"\n\nI seemed to be the only one who heard it.",
+            "flag": "said-fine"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Midday of November 10 · The trading house yard",
+        "situation": "By noon the yard began to buzz. Market people gathered around the cart, and in the middle of them stood Merchant Hwang.\n\n\"Everyone listen. This house's youngest boy slipped ginseng out of the crate last night. I saw it with my own two eyes.\"\n\nAn uproar went up. Boss Song folded his arms and pretended not to hear. Old Man Choe didn't even come out of his room.\n\n\"Seventeen years old, three years of brushing dirt, and he's picked up light fingers.\"\n\nMerchant Hwang came right up to me and eyed my inside pocket, then my sleeve. The root I had hidden last night had vanished from my sleeve at some point. I couldn't tell whose hand had been in there.\n\n\"Go on, search him. Let's see what happens when it turns up.\"\n\nGyehwa stood in the doorway of the steaming room, watching me. Her lips had gone white.",
+        "visual_prompt": "1936 Gaeseong ginseng trading house yard at midday, a crowd of market people gathered around a loaded handcart, a merchant pointing accusingly at a teenage apprentice, a young woman watching pale from a doorway, winter sunlight, tension, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "day",
+          "street",
+          "people",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Catch Gyehwa's eye and ask her to tell what was strange by the pot",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Gyehwa. Something was strange by the pot yesterday, wasn't it? Tell them.\"\n\nGyehwa glared at me for a moment. She looked like someone swallowing something precious. Then she took a step forward.\n\n\"When we moved the crates yesterday, there was one bundle that smelled different. Rotting grass. I smelled it while I was putting wood in the hearth.\"\n\nThe yard went quiet. Merchant Hwang frowned. \"What's a girl minding a stove talking about—\"\n\n\"I'm not a girl minding a stove. I'm the pot keeper.\" Gyehwa cut him off flat. \"Three years I've done nothing but feed that fire. A smell I know for certain.\"\n\nLaughter burst out of the crowd. Merchant Hwang's cheeks went red.",
+            "flag": "called-gyehwa"
+          },
+          {
+            "id": "8B",
+            "label": "Run to Keeper Park's shed",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I pulled free and ran to the back of the market. Behind me Merchant Hwang shouted, \"He's running! Get him!\"\n\nI shoved the shed door open and found it empty. Park was gone. Only a straw-wrapped bundle lay on the dirt floor. Unwrapped, it was ten grafted roots. The mark he had told me about — thread braided into the root hair that swells up in water — was still faintly swollen from the damp. He had left them there himself.\n\nFeet sounded behind me. Two of Merchant Hwang's men. I tucked the straw bundle into my coat and went out the back window.\n\nMy heart climbed into my throat. Where had Keeper Park gone?",
+            "flag": "ran-park"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Afternoon of November 10 · The main hall",
+        "situation": "Two in the afternoon. Boss Song called me to the back of the hall. When the door shut, the noise of the yard cut off clean.\n\n\"Dushik. Sit here.\"\n\nBoss Song poured tea in front of me, then put the cup back down without setting it out.\n\n\"You know what I'll give you if you just get us through the inspection? From next month, a proper appraiser. Triple wages. Gyehwa's mother's eye medicine — I'll cover it. Keeper Park, I'll send up to Gyeongseong and get him a new field.\"\n\nHe leaned in. His voice was sweet.\n\n\"In return, tonight, you keep that mouth shut. How much Hwang Deoksu knows about me — I'd like to know myself. But right now we all have to live. Do you know how many people eat out of this house? Thirty-two.\"\n\nOutside the door the cart wheels creaked. The men were already loading the crates.\n\n\"And if you make a fuss, you won't be the only one leaving this house.\"\n\nBoss Song smiled. His eyes didn't.",
+        "visual_prompt": "1936 Gaeseong ginseng trading house back room in afternoon, a stout Korean merchant in a vest leaning across a low table offering a cup of tea to a teenage apprentice, closed paper door, dust motes in a shaft of light, hushed coercion, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "interior",
+          "desk",
+          "table",
+          "quiet",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Bow your head and say, \"I'm in your debt, boss\"",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 9,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "I lifted the cup and took one sip. My throat burned.\n\n\"...I'm in your debt, boss.\"\n\nBoss Song's face lit up. \"There we go! I've got an eye for people, I have.\"\n\nHe clapped my shoulder and pulled a fresh card from the drawer. 'Songdo Ginseng House Appraiser Kang Dushik.' It was already printed.\n\nThe door opened and Gyehwa stuck her head in. When our eyes met, her face hardened.\n\n\"...Dushik. The fire's about to go out.\"\n\nBefore I could answer, she shut the door.",
+            "flag": "took-deal"
+          },
+          {
+            "id": "9B",
+            "label": "Raise your head and say, \"I can't stamp it. This crate isn't cheonsam\"",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I set the cup down.\n\n\"I can't stamp it. This crate isn't cheonsam. Ten roots are grafted, and the inspector saw the scar himself.\"\n\nBoss Song's smile cooled slowly. He stared down at the table for a long while.\n\n\"...Do you know where your meals come from, boy?\"\n\n\"From this house. Which is why I don't want to watch its sign come down.\"\n\nBoss Song rose slowly and opened the door. Loud enough for the men in the yard to hear, he said, \"Listen, all of you. Starting today, this boy is out of this house. Pack his things.\"\n\nThe men murmured. I turned my back on the sound and went down the steps. I'd be lying if I said I wasn't afraid. My legs shook a little.",
+            "flag": "refused-deal"
+          },
+          {
+            "id": "9C",
+            "label": "Shine the oil lantern on Boss Song's desk drawer and pull out what's inside",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "requires": {
+              "items_all": [
+                "mk-lantern"
+              ]
+            },
+            "outcome_text": "Instead of answering, I took the oil lantern from my coat and lit it. Boss Song knitted his brows.\n\n\"What are you doing, in broad daylight...\"\n\nI played the light over the drawer beside the desk. He lunged to push it shut, but my hand got to the clasp first.\n\nOn the drawer's bottom lay one crumpled slip of paper. In Boss Song's fine hand it read: 'Hwang Deoksu — grafted roots 10, one won per root, Park. Inspection Gyeongseong-bound Nov 10.'\n\nWhen I straightened with the slip in my hand, Boss Song's face went white as blank paper.\n\n\"...Where did you get that. That's just my scribble.\"\n\n\"If it's a scribble, I'll go do some talking about it. Tonight at Gaeseong Station.\"\n\nHis hand caught my sleeve, then dropped away without strength.",
+            "flag": "found-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Evening of November 10 · The steaming room",
+        "situation": "After sunset the steaming room filled with steam rising from the pot. Gyehwa sat crouched by the hearth with her fan. Her nose was redder than it had been when I'd said I was leaving.\n\n\"...What are you doing here.\"\n\n\"Opening the lid. I need to pull out the ten roots.\"\n\nGyehwa glared at me a moment, then set the fan down.\n\n\"Open it when the steam rises in one even line from under the lid. Too early and the smell blows off. Too late and it sticks.\"\n\nThe hearth fire drew a breath. Each time the steam wavered, Gyehwa's eyes narrowed.\n\n\"Dushik. Now.\"",
+        "visual_prompt": "1936 Gaeseong ginseng house back kitchen at night, a young woman and a teenage apprentice lifting the lid of a huge steaming cauldron, thick white steam rolling out, firelight on their faces, ginseng roots in a straw mat, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fire",
+          "interior",
+          "night",
+          "warm",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Open the lid the moment the steam from the pot's seam runs even.",
+          "hint": "Press or hit Enter when the marker is in the center zone.",
+          "data": {
+            "target": 0.55,
+            "span": 0.12,
+            "period": 2000
+          },
+          "win": {
+            "text": "When I lifted the lid, steam slapped me in the face. Under the sweet smell, a gray raw-grass stink cut in. It was from the ten roots. Even the thread twisted around their curling root hair had swollen in the water and shown itself. Gyehwa looked at me and said quietly, \"...They were real. Uncle Park even braided the thread like that.\"",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-thread"
+          },
+          "lose": {
+            "text": "The steam leaned to one side. I had opened the lid too soon. The smell rushed out, and everything mixed together. Gyehwa clicked her tongue. \"See, you missed it.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I set my hand on the lid and took it off. Gyehwa clicked her tongue and lifted the lid herself. The raw-grass smell spread, but the hand that would take the proof wasn't mine."
+          }
+        },
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Pull out the ten marked roots and wrap them in a thin hemp cloth",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I pulled out the ten roots one by one and wrapped them in the steaming cloth.\n\n\"Gyehwa. You keep them as they are. If I can't get there, bring them to Gaeseong Station tonight.\"\n\nGyehwa nodded once. She took the cloth bundle and put it inside her skirt, then said, far more bravely than I expected,\n\n\"If you can't make it, I'll put them in front of the inspector myself.\"\n\n\"...Aren't you afraid?\"\n\n\"I am. But I hate pretending not to know the smell that came off my hearth every day.\"",
+            "flag": "took-ten"
+          },
+          {
+            "id": "10B",
+            "label": "Have Gyehwa confirm the smell from the lid and make her a witness",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "\"Gyehwa. Smell it properly. What's that?\"\n\nGyehwa put her nose to the seam of the lid and pulled a face.\n\n\"Raw grass. It really is there. Ten roots?\"\n\n\"Yes. Merchant Hwang had Keeper Park join them.\"\n\nShe stared at the pot a long time, then picked up her fan. \"I'll pull out the ten roots and hide them separately. If you can't stand in front of the inspector, I'll carry them out.\"\n\n\"You? In front of everyone?\"\n\n\"Three years by this pot, taking the switch, and I never sold my shoes. Talking's less frightening than that.\"",
+            "flag": "gyehwa-witness"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "8 p.m., November 10 · Outside Gaeseong Station",
+        "situation": "It took twenty minutes to Gaeseong Station. The evening train had just come in, and the forecourt was crowded with rickshaw men and porters.\n\nI found Old Man Choe in the middle of them, standing against the station wall with the appraisal chest in his arms.\n\n\"Sir. You were here already?\"\n\n\"Trams won't take an old man. But I made the time I said I would.\"\n\nHe caught his breath and drew a draft of the appraisal sheet from his pocket to show me.\n\n\"Twenty years ago. The first roots I ever wrote down as cheonsam in this house were grafted. That winter a ginseng keeper was found lying on the tracks at Gaeseong Station. People called it an accident. After that my hand shook whenever I picked up the seal.\"\n\nThe old man's eyes weren't looking at the lantern. They were on some dark place twenty years back.\n\n\"Today I was supposed to speak first. Come. Before Hwang Deoksu starts pushing.\"",
+        "visual_prompt": "1936 Gaeseong railway station forecourt at night, an old Korean appraiser holding a wooden chest beside a brick station wall, bare winter trees, rickshaw pullers and porters crowding under gas lamps, steam from a just-arrived train, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "night",
+          "street",
+          "crowd",
+          "lights",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Take the chest in front and walk into the waiting room",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I carried the chest into the waiting room. On the bench toward the platform sat Merchant Hwang and Boss Song side by side. Inspector Seo, dressed in a formal robe for receiving guests, stood by the white inspection table.\n\n\"Inspector Seo. Just a moment — about this crate...\"\n\nAs I set the chest on the table, Boss Song stood. \"Inspector, as of today this boy is no longer one of ours.\"\n\n\"I'll hear that later. First I'll hear what he's trying to say.\"\n\nInspector Seo pulled out a chair and sat. Merchant Hwang's face hardened.",
+            "flag": "opened-box"
+          },
+          {
+            "id": "11B",
+            "label": "Ask loudly, \"Where is Keeper Park?\"",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Merchant Hwang! Where is Keeper Park?\"\n\nMy voice carried between the pillars of the waiting room. Merchant Hwang whipped his head around.\n\n\"What are you talking about? How would I know where some country man went—\"\n\n\"You called?\"\n\nKeeper Park came out from behind a pillar in the corner. His lip was split and marked red. He had been dragged in between two of Merchant Hwang's men.\n\n\"Keeper Park.\"\n\n\"Dushik. I'm sorry. I... I was going to keep my mouth shut here, I was...\"\n\nMerchant Hwang clicked his tongue. \"Enough noise! Inspector, get on with the inspection.\"\n\nInspector Seo walked quietly up to the table.",
+            "flag": "pressed-hwang"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "8:30 p.m., November 10 · Gaeseong Station waiting room",
+        "situation": "Inspector Seo sat down at the white table. He took ten roots out of the crate and stood them in a row.\n\n\"I've heard about this. Grafted roots, is it?\"\n\nMerchant Hwang stepped forward. \"Inspector, I know nothing about that. Country men making up stories. I bought those roots cheap at the market.\"\n\n\"You bought them without knowing they were grafted?\"\n\n\"Because they were cheap!\" Merchant Hwang raised his voice. \"Is buying cheap a crime? You've done business, Inspector, you know it — when the market price is half, a man who doesn't buy is a fool!\"\n\nTravelers passing through stopped and began to watch. Boss Song clicked his tongue and turned his face from Merchant Hwang.\n\nInspector Seo rested a hand on the table and said quietly,\n\n\"Merchant Hwang. There are some twenty people in this waiting room who've been up three nights straight, and they're all listening.\"",
+        "visual_prompt": "1936 Gaeseong railway waiting room at night, a government inspector at a white table with ten ginseng roots lined up, a flustered merchant shouting and gesturing, travelers stopping to watch, wooden benches and warm hanging lamps, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "night",
+          "interior",
+          "people",
+          "lantern"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Lay out the soaked roots and show the thread braided into the root hair",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I tipped the ten roots out of the cloth onto the table.\n\n\"Inspector. When you soak the roots, besides the graft scar, there's one more sign.\"\n\nAs my finger swept the root hair, a nail-sized bit of thread showed, swollen and knotted in the hair. All ten roots had it.\n\nInspector Seo picked them up one by one and looked with eyes like a microscope. \"...One hand joined all of these. Even the way the thread is twisted is the same.\"\n\nKeeper Park dropped to his knees at the table. \"I did it. Merchant Hwang made me, one won a root...\"\n\nMerchant Hwang's eyes bulged and he shouted, \"See! The country fool did it all! I didn't know!\"",
+            "flag": "showed-thread"
+          },
+          {
+            "id": "12B",
+            "label": "Propose to Inspector Seo, \"Steam the crate again and let the smell tell us\"",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Inspector, can we steam this crate again, just as it is? A six-year root gives off a sweet smell when steamed. A four-year root gives off raw grass.\"\n\nInspector Seo raised an eyebrow. \"Now?\"\n\n\"We can borrow the stove in the station's back yard. With my oil lantern, twenty minutes...\"\n\n\"Inspector, if we steam the crate now, the shipment's ruined!\" Boss Song spread his arms.\n\n\"It's ruined when a seal is stamped wrong, isn't it?\" Inspector Seo stood. \"Stationmaster. Lend us your stove.\"\n\nThe old stationmaster smiled awkwardly and led the way. \"I'd like to smell it myself.\"\n\nSweat began to shine on Merchant Hwang's forehead.",
+            "flag": "suggested-resteam"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "9 p.m., November 10 · Gaeseong Station waiting room",
+        "situation": "The pot they set back on the stove boiled hard for thirty minutes. When the lid came off, the smell rolled through the waiting room.\n\n\"There's a sweet smell here. The ninety roots are sweet.\" The stationmaster spoke first. Inspector Seo drew in the scent, then put the lid back.\n\n\"Twenty roots give off raw grass.\"\n\nHe turned his head. In the platform lights only half his face showed.\n\n\"When this house first brought me in, the youngest appraiser told me there were grafted roots in this crate. Merchant Hwang said the boy had swapped the roots. I'd like the truth of it settled in this room, right now.\"\n\nBoss Song opened his mouth and closed it. Merchant Hwang shot a glare sideways, and Old Man Choe stood watching me with both hands tucked in his sleeves.\n\n\"Dushik, was it. You speak.\"",
+        "visual_prompt": "1936 Gaeseong railway waiting room at night, an open steaming cauldron on a brazier in the center, an inspector looking down at a teenage apprentice, a merchant and a middle-aged boss flanking, old appraiser in shadow, warm lamplight and cold blue windows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "night",
+          "interior",
+          "people",
+          "lantern",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Tell it all from the start — the graft scar, Keeper Park's confession, Boss Song's offer",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I let out the breath I'd been holding since the night before.\n\n\"Last night, while brushing the roots, I saw a scar under the neck. Yesterday at noon I asked Keeper Park and learned they were grafted. Merchant Hwang offered me an envelope to hand over the root and keep my mouth shut.\"\n\n\"A lie—\"\n\n\"And this afternoon Boss Song called me in and offered me the appraiser's seat. If I just got the inspection through.\"\n\nThe waiting room went dead quiet. Boss Song's mouth hung open and would not shut.\n\n\"...You little, you little...\"\n\nInspector Seo wrote something in his notebook, then looked up. \"Merchant Hwang. Did he offer you an envelope? Is it true?\"\n\nMerchant Hwang could not answer that question.",
+            "flag": "told-all"
+          },
+          {
+            "id": "13B",
+            "label": "Bow your head and let Boss Song do the talking",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "I bowed my head. The back of my neck burned.\n\n\"...Maybe I saw wrong.\"\n\nBoss Song didn't miss the opening. \"Inspector, the boy's been up all night and saw things. The grafting was ordered on Merchant Hwang's side. This house had nothing to do with it.\"\n\n\"And the ninety roots are genuine, you said.\" Inspector Seo looked from one man to the other. \"Then who answers for the ten?\"\n\nMerchant Hwang stamped his foot. \"That Park fellow!\"\n\nKeeper Park said nothing at all. Old Man Choe leaned back against a pillar and looked at me. There was no reproach in his eyes. That hurt more.\n\nInspector Seo lifted his pen over the appraisal sheet.",
+            "flag": "bowed-head"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-root",
+            "label": "The scarred root hidden in your sleeve",
+            "line": "The root clenched in my sleeve pressed into my palm. The mark halfway down its body is still in my fingertips.",
+            "choice": {
+              "id": "13C",
+              "label": "Take the root from your sleeve and lay it before the inspector",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I took the root from my sleeve and laid it on the white table.\n\n\"Inspector, this is the one that caught my nail last night. Look at the old place, first.\"\n\nInspector Seo took out his magnifying glass and picked the root up. \"...There's a healed scar under the neck. A six-year head cut off and joined to a four-year body.\"\n\nHe set the root down and called Merchant Hwang. \"Merchant Hwang. That scar won't be explained by buying cheap.\"\n\nMerchant Hwang's mouth twitched. He took a step back and caught his coat on a bench."
+            }
+          },
+          {
+            "flag": "took-graft-root",
+            "label": "The grafted roots taken from Keeper Park's shed",
+            "line": "The straw bundle in my inside pocket hung heavy and damp.",
+            "choice": {
+              "id": "13D",
+              "label": "Produce the grafted roots from the shed along with Keeper Park's word",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I took the two roots from the shed out of my pocket and laid them on the table.\n\n\"Inspector. These came from Keeper Park's shed yesterday at noon. He said Merchant Hwang ordered it, and that he twisted a thread into the root hair of every one of the ten.\"\n\nKeeper Park heard me and raised his head. \"...I knew you'd taken them. If I'd tried to hide them, the count wouldn't have matched.\"\n\nMerchant Hwang waved his hands. \"No, I know nothing about any of this! The boy—\"\n\nInspector Seo counted the roots one by one, then slapped his palm on the table. \"Ten roots. The number's exact.\""
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "10 p.m., November 10 · Station office",
+        "situation": "We moved into the station office. Inspector Seo spread out a fresh appraisal sheet and wrote line by line in brush.\n\n'Out of 100 fresh roots shipped by Songdo Ginseng House: 10 below grade, 90 cheonsam. Grafted roots confiscated at once.'\n\nHe set a red ink dish and a brass seal at the end of the paper.\n\n\"I need confirmation under the name of the house's appraiser. Who stamps?\"\n\nOld Man Choe reached for the seal and stopped. Then he pushed it over beside me.\n\n\"Today this one stamps.\"\n\nBoss Song leaned against the wall with his arms folded. \"...You stamp that, and your name is carved into the Gaeseong ginseng market for good. Think it over.\"",
+        "visual_prompt": "1936 Gaeseong railway office at night, a blank appraisal certificate on a wooden desk beside a red ink pad and brass seal, a teenage apprentice's hand reaching for the seal, an old appraiser watching, a merchant leaning against the wall, lamplight, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "interior",
+          "table"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp the seal in the 'appraiser' blank on the new appraisal sheet.",
+          "hint": "Drag the seal to the blank, then press and release when the marker is centered.",
+          "data": {
+            "x": 0.68,
+            "y": 0.7,
+            "pressLabel": "Stamp the appraiser seal"
+          },
+          "win": {
+            "text": "The seal landed square in the blank. The red letters were clear. 'Appraiser Kang Dushik.' Inspector Seo lifted the sheet and blew on it once. \"That one line is Gaeseong Station's record for tonight.\" Old Man Choe looked over my shoulder at the seal for a long time. The old man's eyes went red.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-order"
+          },
+          "lose": {
+            "text": "The seal slipped outside the blank and smeared. Inspector Seo looked at the sheet and held out a fresh one. \"Is your hand shaking? Stamp it again.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't pick up the seal. Old Man Choe quietly took it from my hand and stamped it with his own name."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Take the seal and say, \"I'll stamp it with my own name\"",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I took the seal. I pressed it once into the red ink, held my breath, and stamped.\n\n'Appraiser Kang Dushik.'\n\nInspector Seo lifted the paper and added his signature. \"The ninety roots pass inspection. I'll confiscate the ten and hand them to the association.\"\n\nBoss Song pushed off from the wall. \"...Twenty years ago, Old Man Choe did the same. Then it was my father. Today it's a child who throws me away.\"\n\n\"Nobody threw you away. You threw the sign down first.\"\n\nHe had no answer. He left the station office without even picking up his umbrella. Outside, it had begun to snow.",
+            "flag": "stamped-true"
+          },
+          {
+            "id": "14B",
+            "label": "Push the seal toward Old Man Choe and say, \"You stamp it, sir\"",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "I pushed the seal toward Old Man Choe.\n\n\"You stamp it, sir. I'm still the youngest here.\"\n\nOld Man Choe looked at the seal for a long while. He smiled wide for the first time in twenty years.\n\n\"You rascal. You just can't stand me looking at you.\"\n\nHe pressed it into the ink and stamped firmly. 'Appraiser Choe Eungchil.' Inspector Seo took the papers and nodded.\n\n\"Today the old man saved his name.\"\n\nLooking at me, Old Man Choe said low, \"Next time, you stamp. Your eyes are sharper than mine now.\"\n\nI looked at the red seal mark for a long time.",
+            "flag": "master-signed"
+          },
+          {
+            "id": "14C",
+            "label": "Light the oil lantern and stamp under its flame",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 7
+            },
+            "requires": {
+              "items_all": [
+                "mk-lantern"
+              ]
+            },
+            "outcome_text": "I took the oil lantern from my coat, set it on the station office table, and lit it.\n\n\"What...\" Inspector Seo tilted his head.\n\n\"Twenty years ago, a false seal was stamped in this house by this lamp. By you, sir. Today I'll stamp what's true under that same flame, with my own hand.\"\n\nOld Man Choe looked at me without a word. The lantern light stained his old face red.\n\nI pressed the seal into the ink and stamped. 'Appraiser Kang Dushik.'\n\nOld Man Choe murmured, very small, \"...Now at last I can put out the light.\"\n\nWaiting for the ink to dry, Inspector Seo said, \"I'll enter that lamp into the investigation record as well.\"",
+            "flag": "lantern-sealed"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "11 p.m., November 10 · Gaeseong Station platform",
+        "situation": "Eleven at night. The last train for Gyeongseong pulled into the platform — a steam engine breathing out cloud.\n\nOnly the ninety roots of cheonsam were loaded into the baggage car. The ten roots were confiscated and locked in the station office safe. Inspector Seo called to me from the foot of the stairs.\n\n\"Dushik, was it. I'm going up on this train. Come to the inspection office tomorrow morning. At year's end we take one assistant. Come and sit the test.\"\n\nIn the corner of the platform Hwang Deoksu rounded on Song Manseop. \"Boss! I only did what I was told!\"\n\n\"You were the one who brought up money first!\"\n\nThe two were dragged off the platform by station staff with their arms pinned. Keeper Park sat on a bench, face in both hands.\n\nGyehwa came from somewhere with a cup of hot barley tea and set it in front of me. \"You'll freeze. Drink.\"\n\nThe whistle sounded. Old Man Choe tapped my shoulder.",
+        "visual_prompt": "1936 Gaeseong railway platform at night, a steam locomotive waiting under platform lamps, a teenage apprentice holding a wrapped wooden chest and a cup of hot barley tea, a young woman beside him, an old appraiser patting his shoulder, scattered snowflakes, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "night",
+          "lights",
+          "people",
+          "street",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Say you'll go sit the inspection office test",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "At the whistle, I bowed my head to Inspector Seo.\n\n\"I'll come and sit the test. I want to see Gaeseong ginseng with my own eyes.\"\n\n\"Good. Not a bad answer.\"\n\nOld Man Choe shoved me in the back. \"Go on! Let an old man have his train.\"\n\nHe pressed the appraisal chest into my hands. A chest twenty years old. \"This is yours from now on. Ginseng comes up after enduring the earth six times. A man can't stand the wait, so he joins them.\"\n\nSnow began to fall on the Gaeseong Station platform. I watched the train with the ninety roots of cheonsam in its baggage car leave, my ticket for tomorrow morning in my hand.",
+            "flag": "sat-exam"
+          },
+          {
+            "id": "15B",
+            "label": "Say, \"I'll learn from you three more years, sir\"",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "\"Sir. There's still a lot I need to learn. I'll stay under you three more years.\"\n\nOld Man Choe's eyes went round. \"You rascal. Didn't you hear my eyes are dim?\"\n\n\"Which is why there's more to learn. I'll be your eyes.\"\n\nThe old man wiped his eyes with the back of his hand instead of answering. \"...Ha. The son turns out better than the father.\"\n\nGyehwa took a sip of barley tea and looked at us. \"Are those two pretending to be moved?\"\n\n\"Yes.\"\n\n\"The tea's getting cold. Drink it.\"\n\nThat night I stayed on the Gaeseong Station platform and watched the train out of sight. Only ninety roots of Gaeseong ginseng went up to Gyeongseong.",
+            "flag": "stayed-humble"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "told-gyehwa",
+            "label": "The promise made in the steaming room",
+            "line": "Gyehwa stood beside me holding her tea cup in both hands. The face that had set down her fan the evening before.",
+            "choice": {
+              "id": "15C",
+              "label": "Tell Gyehwa, \"Next spring, I'll light the first fire under the pot\"",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "\"Gyehwa. Next spring, I'll light the first fire under the pot.\"\n\n\"You? A boy who can't even light a fire?\"\n\n\"You can teach me.\"\n\nGyehwa held her empty cup and grinned. The sun marks on her face folded under her eyes.\n\n\"Fine. But then smelling the pot is my job. You just look with your eyes.\"\n\nOld Man Choe couldn't quite hold back his laugh and coughed to cover it.\n\nA snowflake fell on my hand and melted."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1936-samjang",
+      "title": "The Scar on the Neck",
+      "hint": "Follow the graft scar to the end, stack four or more honest choices, and carry Old Man Choe's oil lantern all the way.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The Fire of Twenty Years Ago",
+      "description": "The inspector passed the new sheet to the association with Old Man Choe's twenty-year-old appraisal sheets and the slip Dushik found under the lantern in Boss Song's desk. The inquiry climbed back to the accident on the tracks at Gaeseong Station twenty years before. Boss Song gave up the house; Keeper Park got his back wages and plowed his field again that spring. Old Man Choe put out the hall's oil lantern for the first time. Dushik became an assistant at the inspection office, walked the fields around Gaeseong counting necks, and wherever he passed, the seal of 'cheonsam' went down without a lie.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-lantern"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "Ninety Roots of Cheonsam",
+        "description": "Inspector Seo sent only the ninety roots of cheonsam to Gyeongseong and handed the ten over to the association. Boss Song gave up the house that winter, and Old Man Choe took the appraiser's seat again. The next year Kang Dushik entered the inspection office as its youngest assistant, walking the fields around Gaeseong counting necks. Gyehwa's pot got a name for the best smell in Gaeseong. Keeper Park was paid his back wages and plowed his field again that spring. That winter the snow on the Gaeseong Station platform came unusually thick.",
+        "condition": {
+          "min_stats": {
+            "reputation": 63,
+            "luck": 62
+          }
+        }
+      },
+      "normal": {
+        "title": "An Eye for the Neck",
+        "description": "The ten roots were confiscated and the ninety passed. Boss Song paid his fine and kept the house running; Hwang Deoksu never showed his face in Gaeseong again. Kang Dushik stayed on as the youngest appraiser. Old Man Choe still said his eyes were dim, but only when Dushik wrote out an appraisal sheet did he lift his head from the chair by the stove. Half of Keeper Park's field was left. With that half, he began again.",
+        "condition": {
+          "min_stats": {
+            "reputation": 48
+          }
+        }
+      },
+      "bad": {
+        "title": "A Hundred Roots",
+        "description": "Dushik bowed his head, and the appraisal sheet read a hundred roots of cheonsam. A month later the crate came back from Gyeongseong whole. The smell of grafted roots never hid, even as red ginseng. The house forfeited the down payment and took down its sign, and Boss Song laid the blame on the youngest boy. Dushik lost his name in the Gaeseong market and became a porter. One night passing the yard he saw the crate full of a hundred roots. Only ten of them carried a scar nobody knew about.",
+        "condition": {}
+      }
+    }
+  }
+}

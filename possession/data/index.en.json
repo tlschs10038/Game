@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-21T14:14:28.889Z",
-  "count": 26,
-  "latest": "2026-12-22",
+  "updated_at": "2026-12-22T19:34:00.986Z",
+  "count": 27,
+  "latest": "2026-12-23",
   "games": [
+    {
+      "date": "2026-12-23",
+      "game_id": "2026-12-23",
+      "era_title": "1936, Gaeseong: The Youngest Appraiser at Songdo Ginseng House",
+      "era_hook": "A hundred roots of cheonsam, three thousand won down. On the root's neck he touched was a thin healed scar.",
+      "era_intro": "November 1936, Gaeseong.\n\nBefore the first snow, the Gaeseong market is thick with the smell of steaming red ginseng. Every year around this time, Songdo Ginseng House picks the cheonsam it will send up to Gyeongseong. Here they call me the youngest appraiser. What's an appraiser? I brush the dirt off roots, feel them with my fingers, and when the old man says his eyes are dim, I do his looking for him. My name is Kang Dushik. I'm seventeen this year.\n\nThree years ago my father died, and ever since I've eaten my meals at this house. My father was a ginseng-field keeper. I remember the cracks on the back of his hand. A six-year root takes six years. You plow the earth six times, take six snows, and survive six winters.\n\nThen on the night of November 8, as I brushed the soil off the last crate, my fingernail caught on something. Right in the middle of the body of a thick, fine root — a thin mark no wider than a layer of nail. A place where someone had cut and reattached, and the flesh had healed.\n\nThe down payment was already six hundred won. A hundred roots of cheonsam, a three-thousand-won deal. My monthly pay is eighteen won.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1936 Gaeseong",
+        "Songdo ginseng house",
+        "ginseng appraisal",
+        "cheonsam",
+        "time slip"
+      ],
+      "page_title": "1936, Gaeseong: The Youngest Appraiser at Songdo Ginseng House",
+      "meta_description": "A hundred roots of cheonsam, three thousand won on the line. Sifting soil at night, seventeen-year-old Dushik finds a thin scar on a root's neck — one that reeks of grass when steamed.",
+      "trending_keywords_used": [
+        "1936년 개성 인삼",
+        "접붙인 천삼",
+        "삼천 원 계약"
+      ],
+      "ending_titles": {
+        "legendary": "Ninety Roots of Cheonsam",
+        "normal": "An Eye for the Neck",
+        "bad": "A Hundred Roots"
+      },
+      "secret_title": "The Scar on the Neck",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-23.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w4",
+      "week_label": "December 2026 · Week 4"
+    },
     {
       "date": "2026-12-22",
       "game_id": "2026-12-22",

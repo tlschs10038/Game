@@ -1,0 +1,1060 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-23",
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T04:20:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1936년 개성, 송도삼매장의 막내 감정수",
+    "meta_description": "천삼 백 뿌리 계약금 삼천 원. 밤마다 흙을 털다 열일곱 감정 보조 두식은 노두에 난 가는 자국을 봤다. 찌면 풀 비린내가 나는 삼이었다.",
+    "keywords": [
+      "1936년 개성",
+      "송도삼매장",
+      "인삼 감정",
+      "천삼",
+      "시대 빙의"
+    ],
+    "og_title": "1936년 개성, 송도삼매장의 막내 감정수",
+    "og_description": "천삼 백 뿌리, 삼천 원 계약. 접붙인 열 뿌리가 상자에 섞였다. 열일곱 막내 감정수는 노두의 가는 자국 하나로 어른들의 판을 뒤집어야 한다.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-23"
+  },
+  "sns_promo_post": {
+    "text": "1936년 개성 삼매장. 천삼 백 뿌리 계약금 삼천 원. 흙을 털다 발견한 노두의 가는 자국 하나. 열다섯 장면. #살아본적없는오늘 #1936개성 #송도삼매장",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#1936개성",
+      "#송도삼매장"
+    ]
+  },
+  "game_data": {
+    "era_title": "1936년 개성, 송도삼매장의 막내 감정수",
+    "era_hook": "천삼 백 뿌리 계약금 삼천 원. 흙을 털다 만진 노두에, 누가 붙이고 아문 가는 자국이 남아 있었다.",
+    "era_intro": "1936년 11월, 개성.\n\n첫눈이 오기 전 개성 시장은 홍삼 찌는 냄새로 가득하다. 송도삼매장은 해마다 이맘때 경성으로 보낼 천삼을 고른다. 나는 여기서 막내 감정수로 불린다. 감정수가 뭐냐고? 상자에서 흙을 털고, 뿌리를 만져 보고, 노인이 눈이 어둡다는 핑계를 대면 그 몫까지 대신 본다. 이름은 강두식, 올해 열일곱이다.\n\n삼 년 전 아버지가 돌아가신 뒤 나는 이 매장에서 밥을 얻어먹는다. 아버지는 삼밭 지기였고, 나는 아버지 손등에 갈라진 틈을 기억한다. 6년근 인삼은 뿌리 하나에 육 년이 걸린다. 땅을 여섯 번 갈고, 눈을 여섯 번 맞고, 여섯 번 겨울을 견뎌야 한다.\n\n그런데 11월 8일 밤, 마지막 상자의 흙을 털다가 내 손톱에 뭔가 걸렸다. 굵고 좋은 뿌리의 가락 중간, 손톱 한 겹도 안 되는 가는 자국. 누가 붙이고 아문 자리가 손끝에 걸린 것이다.\n\n계약금은 이미 육백 원이 오갔다. 천삼 백 뿌리, 삼천 원짜리 거래다. 내 월급은 십팔 원이다.",
+    "era_visual_style": "1936 Gaeseong Korea ginseng trading house, teenage apprentice inspecting ginseng roots, red ginseng steaming cauldron, wooden ledger room, cloth coats and paper lanterns, early winter snow, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1936년 개성 인삼",
+      "접붙인 천삼",
+      "삼천 원 계약"
+    ],
+    "starting_stats": {
+      "health": 46,
+      "wealth": 36,
+      "luck": 42,
+      "reputation": 38
+    },
+    "game_over_reason": "몸이 쓰러지거나, 손에 한 뿌리도 못 쥔 채 매장에서 쫓겨나면 개성 시장에서 살아남지 못한다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "11월 8일 밤 · 송도삼매장 마당",
+        "situation": "밤 열한 시. 마당 한쪽 증삼 가마에서 김이 모락모락 오르는데, 내 손은 얼음장이었다.\n\n상자 안에는 낮에 들어온 수삼 백 뿌리가 젖은 흙을 이고 누워 있었다. 마지막 상자를 털다가 손톱이 뭔가에 걸렸다. 좋은 뿌리였다. 가락이 굵고, 노두가 한 자라만 했다. 그런데 가락 중간에 가는 자국이 도드라졌다. 손톱으로 그 자리를 긁자 살결이 한 겹 일어났다. 잘 아문 상처. 누가 뗐다가 다시 붙인 자리였다.\n\n\"두식아.\"\n\n등 뒤에서 목소리가 떨어졌다. 최 응칠 영감이다. 매장에서 도장을 쥔 유일한 사람, 손등에 검버섯이 앉은 일흔의 노인이다. 그는 내 손을 내려다보다가 담배를 끄고 말했다.\n\n\"그 뿌리, 어디서 났나.\"\n\n내 손이 굳었다. 영감의 눈은 흐려 보이는데, 이상하게 그 말에는 힘이 실려 있었다.",
+        "visual_prompt": "1936 Gaeseong Korean ginseng trading house yard at night, a teenage apprentice in a cloth jacket holding a fresh ginseng root with a thin healed graft scar, an old white-haired appraiser with a cigarette behind him, steaming cauldron in the corner, paper lantern light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "quiet",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "소매 안쪽에 그 뿌리를 밀어 넣는다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 손을 등 뒤로 돌려 뿌리를 소매에 밀어 넣었다. 젖은 흙이 손목에 닿아 따가웠다.\n\n\"아무것도 아닙니다. 흙이 좀 굳어서요.\"\n\n최 영감은 대답 대신 내 소매를 한참 내려다봤다. 바람에 등잔 불이 흔들리더니, 그가 낮게 웃었다.\n\n\"싹싹 긁어 보면 손톱 밑에 살이 걸리지. 젊은 놈은 손이 먼저 아나.\"\n\n그는 내 어깨에 손을 얹고 목소리를 더 낮췄다.\n\n\"버리지 마라. 상자에 도로 꽂지도 말고. 새벽에 이 상자가 나가면, 네 손에 쥔 그놈만 세상에 남는다.\"\n\n\"영감님, 그게 무슨…\"\n\n\"나는 아무 말 안 했다. 오늘 밤은 아무것도 못 본 게 돼야 해.\"",
+            "flag": "kept-root"
+          },
+          {
+            "id": "1B",
+            "label": "흙으로 덮어 상자에 도로 꽂는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 0
+            },
+            "outcome_text": "나는 뿌리를 흙 속에 거꾸로 꽂고 손바닥으로 흙을 다졌다. 심장이 지게 박혀서 쿵쾅거렸다.\n\n\"흙이 좀 굳어서요. 다 털었습니다.\"\n\n최 영감은 한참 뒤에야 고개를 끄덕였다. 그리고 내가 덮은 자리를 손가락으로 한 번 톡 건드렸다.\n\n\"잘 덮었어. 덮는 재주가 있군.\" 그 말이 칭찬인지 아닌지 나는 알 수 없었다.\n\n그는 마당을 돌아 나가면서 등 뒤로 던졌다. \"새벽에 이 상자가 경성으로 간다. 그 전에 한 번 더 들여다봐라. 네 눈으로.\"\n\n나는 흙 묻은 손을 보았다. 손끝이 떨렸다.",
+            "flag": "covered-root"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "11월 9일 아침 · 매장 대청",
+        "situation": "이튿날 아침, 대청에는 벽난로 냄새와 묵은 삼 냄새가 진하게 깔렸다. 송만섭 사장은 안경을 밀어 올리고 서류에 눈을 박고 있었고, 마주 앉은 남자는 회색 중절모를 무릎에 올려놓고 웃고 있었다.\n\n\"황덕수입니다. 경성에서 오다시피 했지요.\"\n\n황 사장은 꽤 두툼한 봉투를 식탁 위로 밀었다. 봉투 안의 종이 뭉치가 소리를 냈다.\n\n\"계약금 육백 원. 오늘 밤 검품만 좋게 나면 남은 이천사백 원은 경성 도착과 동시에 드립니다.\"\n\n송 사장의 콧수염이 씰룩였다. \"영감, 저 상자 다시 봐 주시오.\"\n\n그때까지 벽난로 앞 의자에 앉아 있던 최 영감이 천천히 눈을 비볐다.\n\n\"사장님, 요즘은 눈이 어두워서 당최 노두가 한 자라인지 두 자라인지 구별이 안 됩니다. 막내가 봐야겠습니다.\"\n\n황 사장이 처음으로 나를 봤다. 인상 좋게 웃는 눈과 달리, 그 눈은 나를 돈으로 바꿔 읽고 있었다.",
+        "visual_prompt": "1936 Gaeseong ginseng trading house wooden reception room in morning, middle-aged merchant in a suit pushing a thick envelope of banknotes across a low table, a much older appraiser rubbing his eyes by a stove, teenage apprentice standing, gray fedora on a knee, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "상자 뚜껑을 열고 \"어제와 노두가 다릅니다\"라고 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 상자 뚜껑을 열었다. 어젯밤 내가 흙을 다진 자리가 그대로 드러났다.\n\n\"사장님, 영감님. 이 상자, 어제 들어온 그대로가 아닙니다. 노두가 굵은 뿌리는 십여 뿌리뿐이고, 나머지는 머리와 몸통이 따로 놉니다.\"\n\n대청이 조용해졌다. 황 사장의 웃음이 딱 멈췄다. 송 사장이 안경을 내렸다.\n\n\"…자네가 뭘 안다고.\"\n\n\"흙 털다가 손톱에 걸렸습니다. 모르는 사람은 그냥 흙으로 덮었을 자국입니다.\"\n\n최 영감이 벽난로 쪽에서 기침을 했다. 황 사장은 주머니 속 시계를 꺼내 본 다음, 다시 나에게 웃음을 씌웠다.\n\n\"젊은이 눈이 밝군. 그런데 사람이 눈이 밝으려면 밥도 먹어야 하지 않겠소?\"",
+            "flag": "spoke-up"
+          },
+          {
+            "id": "2B",
+            "label": "고개를 숙이고 장부부터 정리한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 대답 대신 상자 옆의 장부를 끌어왔다. 손이 떨려 숫자가 두 개로 보였다.\n\n\"제가 상자 전체를 다 볼 수는 없습니다. 영감님께서 마지막으로 보셔야…\"\n\n\"아니, 자네가 봐.\" 최 영감의 말이 날카로웠다. 대청의 눈이 다 내 쪽으로 쏠렸다.\n\n송 사장은 웃으면서 왼쪽 발로 내 무릎을 툭 찼다. \"영감님 말씀대로 봐라. 오늘 도장은 내가 찍으니 네가 숫자만 맞게 적으라.\"\n\n황 사장은 봉투를 다시 품에 넣으며 말했다. \"보통 젊은이가 장부를 잘 만지면 팔자가 세지요.\"\n\n장부 귀퉁이를 만지작거리던 내 손끝에 땀이 배었다.",
+            "flag": "stalled"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "11월 9일 점심 · 박 서방의 곳간",
+        "situation": "점심때 나는 시장 뒤편으로 뛰었다. 삼밭 지기 박 서방이 쓰는 곳간이다. 문을 열자 볏짚 냄새와 삭은 흙 냄새가 확 끼쳤다.\n\n\"두식이? 무슨 일로…\"\n\n\"서방님. 이거 보세요.\"\n\n내가 어젯밤 감춰 둔 뿌리와, 상자에서 몰래 챙겨 온 또 한 뿌리를 나란히 내밀자 박 서방의 얼굴이 헝겊처럼 구겼다. 그는 문을 닫고 빗장을 걸었다.\n\n\"…황 사장이 시켰어. 4년근 몸통에 6년근 노두를 붙이면, 모르는 눈에는 천삼으로 보인다. 열 뿌리면 한 달 치 밥값이 나와. 나도 그래서…\"\n\n그가 말을 잇지 못하고 고개를 떨궜다. 손등의 흙이 눈가에 문질러졌다.",
+        "visual_prompt": "1936 Gaeseong market back shed at midday, a weathered Korean ginseng farmer in a straw vest and a teenage apprentice crouching over ginseng roots on a wooden board, damp earth and straw bundles, small shuttered window, tense quiet, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "afternoon",
+          "shadow",
+          "table"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "뿌리에 묻은 흙을 문질러 자국을 확인하라.",
+          "hint": "덮인 곳을 손가락으로 문지른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "text": "가락 중간의 접붙임 자국 — 4년근 몸통에 6년근 노두를 붙였다.",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "흙을 털자 가락 중간에 가는 선이 드러났다. 노두 아래가 아니라 한참 밑에서 몸통이 이어져 있었다. 6년근 머리를 잘라 4년근 몸통에 붙인 자리다. 손끝으로 문지르니 결이 서로 어긋났다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "saw-graft"
+          },
+          "lose": {
+            "text": "문지르다 힘을 너무 줬는지 가는 뿌리가 뚝 끊어졌다. 그런데도 붙인 자리는 남아 있었다. 뿌리보다 내 손이 먼저 알아본 것 같았다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 흙을 더 문지르지 않았다. 눈으로만 봐도 그 자리는 이상했다."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "박 서방에게 \"나중에 가려낼 표시가 있습니까\" 묻는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "박 서방은 꺼져 가는 아궁이 쪽을 한참 보다가, 낮게 말했다.\n\n\"있지. 붙인 놈마다 뿌리카락 한 가닥을 둘러 꼬아 놨어. 풀로 감춰서 겉으로는 안 보여. 물에 담가 불리면 실밥이 풀리면서 드러나.\"\n\n\"물에 담그면요.\"\n\n\"응. 찌기 직전에 물에 부쳐 봐라. 그럼 내 손이 맞는지 아닌지 알게 될 거야.\"\n\n그는 갑자기 내 손을 잡았다. 거친 손바닥이 불을 뗀 솥처럼 뜨거웠다.\n\n\"두식아. 나는 네 아버지한테 칠 벌 받아. 그래도… 제발 그 열 뿌리만 빼고 나머지 아흔 뿌리는 진짜다. 삼 년 농사가 거기 있어.\"",
+            "flag": "asked-mark"
+          },
+          {
+            "id": "3B",
+            "label": "접붙인 뿌리 두 자루를 짚에 싸서 챙긴다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "나는 뿌리 두 자루를 짚에 싸서 안주머니에 넣었다.\n\n\"서방님. 이건 제가 챙깁니다.\"\n\n박 서방이 화들짝했다. \"안 돼! 그거 하나만 없어도 황 사장이 상자 수를 세겠다!\"\n\n\"세면 세라죠. 사라진 자리에 대신 이빨이 빠질 거고요.\"\n\n그는 내가 미친 놈인지 보듯 했다. 하지만 끝내 손을 대지는 않았다.\n\n\"…조심해라. 황 사장은 손에 묻은 걸 그냥 안 버려. 아는 사람 다 신문에 쥐어 줘.\"\n\n곳간을 나오는데, 뒤에서 박 서방이 덧붙였다. \"그 삼 붙인 자국, 물에 불리면 실밥이 풀려. 뿌리카락에 꼬아 둔 표가 나와.\"",
+            "flag": "took-graft-root"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "11월 9일 해 질 녘 · 증삼 가마",
+        "situation": "매장 뒤 가마실. 큰 솥에서 김이 부풀어 오르자, 계화가 부채로 아궁이를 부쳤다. 나보다 두 살 위인 계화는 삼 년째 이 솥을 맡았다. 얼굴엔 볕에 탄 자국이 앉고, 앞니 하나가 살짝 비뚤다.\n\n\"오늘은 이상해. 찌는 냄새가 자꾸 풀 비린내로 섞여.\"\n\n계화가 고개를 갸웃하며 나를 흘낏 봤다. 나는 불 붙이는 손이 겁났다. 열 뿌리든 열 자루든, 불 앞에 올리면 냄새로 드러날 것이다.\n\n\"두식아, 뭐 하니? 불이 꺼져 가는데.\"\n\n아궁이 안에는 축축한 장작이 반쯤 걸려 있었다. 바람이 불 때마다 촛불이 눕는다.",
+        "visual_prompt": "1936 Gaeseong ginseng house back kitchen at dusk, a young woman in a padded jacket fanning a smoky hearth under a huge steaming iron cauldron, a teenage apprentice kneeling beside her, firelight and steam, drying racks of ginseng, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "fire",
+          "interior",
+          "warm",
+          "evening",
+          "industry"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "축축한 장작 사이에 불을 붙이고 꾹 눌러 살려라.",
+          "hint": "불씨를 꾹 누르고 바람이 지나갈 때를 기다린다. (키보드: Enter)",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "장작 틈에서 불씨가 한 번 퍼붓더니 주황빛이 살아났다. 솥 뚜껑 틈으로 김이 굵게 솟았다. 그 순간 계화가 코를 찡그렸다. \"저 냄새. 응? 저거 풀 썩는 냄새야. 어디서 나지?\"",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "steamed-fire"
+          },
+          "lose": {
+            "text": "불씨가 바람 한 번에 꺼졌다. 계화가 혀를 차며 성냥을 다시 집었다. \"불을 못 붙이는 놈이 삼을 어떻게 보겠어.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "계화가 내 손에서 성냥을 빼앗아 불을 붙였다. 나는 불길을 등지고 서서 코만 씰룩거렸다."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "계화에게 접붙인 삼 열 뿌리 이야기를 다 털어놓는다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 솥 앞까지 바짝 붙어 목소리를 낮췄다.\n\n\"계화야. 이 상자에 접붙인 삼이 열 뿌리 섞여 있어. 황 사장이 시켰대. 찌면 풀 비린내가 나.\"\n\n계화는 부채질을 멈췄다. 놀란 눈도 아니었다. 오히려 '이제야 말하냐'는 얼굴이었다.\n\n\"나 어제 알았어. 옮길 때 그 뭉치만 따로 놓여 있는데, 냄새가 달라서.\"\n\n\"그럼 왜…\"\n\n\"말하면 나도 같이 찍히잖아. 우리 엄마 눈약도 이 가마에서 나오는데.\" 계화는 다시 부채를 들고 나를 봤다. \"근데 네가 말했으니, 네 편은 들어 줄게.\"",
+            "flag": "told-gyehwa"
+          },
+          {
+            "id": "4B",
+            "label": "계화를 심부름 보내고 혼자 냄새를 맡아 둔다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 계화에게 장작을 더 가져오라고 해서 가마실에서 내쫓았다.\n\n혼자 남아 솥 뚜껑을 반쯤 열었다. 쉭—하고 김에 섞인 냄새가 코를 찔렀다. 단내가 아니라, 비 오는 날 풀밭에서 나는 시큼한 냄새.\n\n\"…맞네.\"\n\n뒤에서 인기척이 났다. 계화가 문가에 서서 나를 보고 있었다. 장작은 품에 그대로 안고 있었다.\n\n\"나만 빼려고 심부름 보낸 거지.\"\n\n\"계화야, 그게 아니라…\"\n\n\"됐어. 네가 혼자 하겠다면 혼자 해.\" 그녀는 장작을 바닥에 툭 내려놓고 돌아섰다. 뒷모습이 어째 어제보다 멀어 보였다.",
+            "flag": "sniffed-steam"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "11월 9일 밤 · 최 영감의 방",
+        "situation": "밤 아홉 시. 최 영감의 방은 대청 옆에 붙어 있는 작은 칸이었다. 단지 호롱불 하나가 벽에 커다란 그림자를 밀어 놓고 있었다.\n\n\"들어와.\" 그가 나를 보고도 고개를 안 돌렸다.\n\n방바닥에 감정 상자가 놓여 있었다. 오래 닦아 반질거리는 놋쇠 걸쇠가 달린 작은 나무 상자. 그 옆에 돋보기가 던져져 있었다.\n\n\"영감님. 낮에 왜 저를 보게 하셨습니까.\"\n\n\"눈이 어둡다니까.\"\n\n\"거짓말하시는 거죠.\"\n\n최 영감이 처음으로 나를 돌아봤다. 호롱불이 그의 눈가를 무덤덤하게 비췄다.\n\n\"상자 열어라. 열쇠는 돋보기 안쪽에 꽂아 뒀다. 삼 년 전 네 아버지가 맡긴 거다.\"",
+        "visual_prompt": "1936 Gaeseong small back room at night, an old Korean appraiser sitting by a single oil lantern, a small brass-clasped wooden chest and magnifying glass on the floor, a teenage apprentice kneeling at the threshold, deep warm shadows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "interior",
+          "lantern",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "최 영감의 감정 상자 자물쇠를 열어라.",
+          "hint": "열쇠를 끌어 구멍에 맞춘 뒤 돌린다. (키보드: Enter)",
+          "data": {
+            "cue": "열쇠는 돋보기 안쪽에 꽂혀 있다. 상자는 방바닥 위."
+          },
+          "win": {
+            "text": "자물쇠가 텅 빙 돌았다. 상자 안에는 스무 해 전 감정서 한 묶음과, 기름이 절반 남은 낡은 호롱불이 들어 있었다. 최 영감이 그 호롱불을 꺼내 내 손에 쥐여 줬다. \"그 등잔은 스무 해 전, 이 매장에서 내가 거짓 도장을 찍던 밤에 켜 둔 불이다. 가마실엔 전등이 없다. 들고 가라.\"",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "mk-lantern",
+            "flag": "got-lantern"
+          },
+          "lose": {
+            "text": "열쇠가 걸쇠 안에서 비스듬히 멈췄다. 최 영감이 허리를 굽혀 내 손을 잡아 주었다. \"느긋하게. 삼 년 묵은 자물쇠는 급하면 안 열려.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 상자를 들지 않았다. 최 영감이 헛웃음을 지으며 상자를 제 품으로 끌어당겼다. \"겁이 많은 놈. 네 아버지도 그랬지.\""
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "\"내일 검품 때 영감님이 먼저 말해 주십시오\"라고 청한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"영감님. 내일 검품 때, 영감님이 말해 주십시오. 스무 해 전에 같은 도장을 찍으셨다며.\"\n\n최 영감은 자물쇠 열쇠를 만지작거렸다.\n\n\"스무 해 전에도 이런 놈이 왔어. 나는 도장을 찍었고, 그 겨울 삼밭 지기 한 사람이 개성역 선로에 누운 채로 발견됐지. 사람들이 그걸 사고라고 했어. 나는 그 뒤로 이 매장에서 눈이 있는 게 부끄러워졌다.\"\n\n그가 내 어깨를 잡았다. 손에 힘이 들어갔다.\n\n\"내일. 내가 말하겠다. 도장을 내 이름으로 찍었으면, 책임도 내 이름으로 져야지.\"",
+            "flag": "asked-master"
+          },
+          {
+            "id": "5B",
+            "label": "\"영감님은 모르는 걸로 해 주세요. 내가 다 감당하겠습니다\"라고 말한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"영감님은 오늘 밤 아무 말도 못 들으신 걸로 해 주세요. 도장 이름은 영감님 그대로 두고, 내가 다 감당하겠습니다.\"\n\n최 영감이 나를 뚫어져라 쳐다봤다.\n\n\"열일곱 살이 무슨 소리를…\"\n\n\"열일곱 살이라서 할 수 있는 말입니다. 스무 해 전에 못 하신 말이잖아요.\"\n\n노인의 얼굴에서 무언가가 천천히 무너졌다. 그는 호롱불 심지를 손톱으로 한 번 다듬고, 낮게 말했다.\n\n\"…그 등잔 들고 가마실 다녀와라. 거기서 네 눈으로 봐. 네 아버지가 나한테 맡긴 놈이니, 네가 판단해라.\"",
+            "flag": "took-burden"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "11월 9일 밤 11시 · 매장 마당",
+        "situation": "밤 열한 시. 마당에 짐수레가 대기하고 있었다. 내일 저녁 출하라고 했는데, 벌써 상자를 추릴 사람이 와 있었다.\n\n\"두식이, 자네 손이 빠르니 좀 거들어.\"\n\n황덕수 사장이었다. 그는 나란히 상자를 옮기다가, 어두운 마당 한가운데서 내 소매를 붙들었다.\n\n\"자네, 어젯밤에 뭘 봤는지 안다.\" 그가 안주머니에서 봉투를 꺼냈다. \"이백 원이다. 네 월급 십 년 치지. 어머니 약값도 풀리고, 새 신발도 사고.\"\n\n봉투가 내 손등에 닿아 훈훈했다.\n\n\"하고 싶은 일은 하나뿐이야. 오늘 밤, 자네 소매 속의 그 뿌리를 나한테 넘겨라. 검품 때는 입을 다물고.\" 그가 목소리를 낮췄다. \"안 그러면 자네가 상자에서 삼을 훔친 걸로 내가 만들어 주지.\"\n\n마당 저편에서 짐수레 바퀴가 짐을 실려 삐걱거렸다.",
+        "visual_prompt": "1936 Gaeseong ginseng house dark yard at night, a smooth-talking merchant in a gray coat pressing a thick envelope into a teenage apprentice's hand beside a loaded wooden handcart, lantern glow from a doorway, tense confrontation, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "quiet",
+          "street"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "봉투를 뿌리째 밀어내고 \"못 받습니다\"라고 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 봉투를 밀어냈다. 종이가 젖은 흙 위에 떨어져 소리가 났다.\n\n\"돈도 뿌리도 못 드립니다.\"\n\n황 사장은 떨어진 봉투를 주워 들고 흙을 털었다. 화내지 않았다. 그게 더 무서웠다.\n\n\"그래? 그럼 내일 아침부터 자네 이름은 이 시장에서 삼 훔친 놈이야. 어디 한번 버텨 보지.\"\n\n그는 봉투를 도로 안주머니에 넣고 짐수레를 밀어 갔다. 마당 구석에서 짐수레를 잡고 있던 사내가 나를 한 번 흘끔봤다. 황 사장의 종년 놈이다.\n\n나는 소매 안의 뿌리를 꽉 쥐었다. 손바닥이 미끄러웠다.",
+            "flag": "refused-bribe"
+          },
+          {
+            "id": "6B",
+            "label": "봉투는 받고 뿌리는 넘기지 않는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 6,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "나는 봉투를 양복 안주머니에 넣었다. 두툼했다. 태어나서 만져 본 가장 묵직한 종이였다.\n\n\"돈은 받겠습니다. 뿌리는… 흙에 묻혀 버렸습니다. 어젯밤에.\"\n\n황 사장이 나를 한참 보더니 어깨를 다정하게 쳤다.\n\n\"거짓말도 잘하는군. 그래, 그것도 재주야.\"\n\n그가 짐수레 쪽으로 돌아가면서 덧붙였다. \"봉투 받은 사람은 입을 다물게 돼 있어. 세상이 다 그렇게 굴러가.\"\n\n나는 어둠 속에서 안주머니를 만졌다. 돈이 주머니 안에서 땀으로 축축해지고 있었다. 소매 안의 뿌리는 그보다 차가웠다.",
+            "flag": "took-bribe"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "11월 10일 아침 · 매장 대청",
+        "situation": "아침에 검품소 사람이 내려왔다. 예정보다 하루 빨랐다. 서 검품관은 짧은 코트에 가죽 가방을 들고, 대청에 들어오자마자 마실 물도 안 마시고 말했다.\n\n\"출하 검품은 오늘 밤 개성역에서 하겠소. 그 전에 매장 감정서에 등급이 적혀 있어야 하오. 삼천 원짜리 물건이니 틀리면 책임이 크오.\"\n\n그 시선이 나에게 꽂혔다. 송 사장이 얼른 웃었다. \"저희 막내 감정수가 상자를 봅니다. 영감님은 눈이 어두워지셔서.\"\n\n서 검품관이 상자에서 뿌리 하나를 아무렇게나 집어 내 앞에 놓았다.\n\n\"그럼 자네가 말해 보시오. 이 삼, 천삼인가?\"\n\n대청의 공기가 뻑뻑해졌다. 황 사장은 마당 쪽 문가에 서서 안경을 닦고 있었고, 최 영감은 벽난로 앞에서 눈을 감고 있었다.",
+        "visual_prompt": "1936 Gaeseong ginseng trading house reception room in morning, a stern government inspector in a short coat holding a fresh ginseng root out to a teenage apprentice, merchant and old appraiser watching, pale winter light through paper doors, suspenseful stillness, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "day",
+          "people",
+          "quiet",
+          "desk",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "\"천삼 아닙니다. 노두 밑에 접붙인 자국이 있습니다\"라고 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "나는 뿌리를 집어 들었다. 노두가 굵고 좋은 삼이었다. 그런데 손가락으로 가락을 쓸어 내리자, 그 자리에서 손톱이 한 번 걸렸다.\n\n\"천삼 아닙니다. 노두 밑, 가락 중간에 접붙인 자국이 있습니다.\"\n\n대청이 술렁였다. 서 검품관이 다가와 뿌리를 받아 들고 눈에 바짝 댔다.\n\n\"…뭐야. 이게.\"\n\n송 사장이 의자를 밀고 일어섰다. \"검품관님, 어린애가 밤새 무슨 헛것을…\"\n\n\"봅시다.\" 서 검품관은 손가락으로 그 자리를 비볐다. 이윽고 고개를 들어 황 사장을 봤다. \"황 사장. 이 상자, 어디서 받았소?\"\n\n황 사장의 안경 닦는 손이 멈췄다. 마당의 닭이 울었다.",
+            "flag": "warned-inspector"
+          },
+          {
+            "id": "7B",
+            "label": "\"천삼입니다. 등급에 문제없습니다\"라고 답한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "나는 고개를 숙였다. 목이 돌아가지 않는 것 같았다.\n\n\"…천삼입니다. 등급에 문제없습니다.\"\n\n서 검품관은 나를 한참 보더니 뿌리를 제자리에 내려놓았다. \"어린 감정수가 제법이군. 그럼 감정서에 그렇게 적으시오.\"\n\n송 사장이 흡족하게 웃으며 내 어깨를 쳤다. 황 사장은 문가에서 안경을 집어 썼다.\n\n그때 벽난로 앞에서 최 영감이 기침을 한 번 했다. 아주 낮게, 뭐라고 중얼거리는 소리가 났다. \"…눈이 있어도 안 보이는 놈.\"\n\n다 알아들은 사람은 나뿐인 것 같았다.",
+            "flag": "said-fine"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "11월 10일 낮 · 매장 마당",
+        "situation": "낮이 되자 마당이 웅성거리기 시작했다. 짐수레 주변에 시장 사람들이 둘러섰고, 그 한가운데 황 사장이 서 있었다.\n\n\"다들 들어 보쇼. 이 매장 막내가 어젯밤 상자에서 삼을 빼돌렸습니다. 내가 두 눈으로 봤지요.\"\n\n한바탕 소란이 났다. 송 사장은 팔짱을 끼고 못 들은 척했고, 최 영감은 방에서 나오지도 않았다.\n\n\"열일곱 먹은 놈이 삼 년 동안 흙만 털었다고 손버릇이 들었나 보지.\"\n\n황 사장이 내 앞까지 와서 내 안주머니와 소매를 번갈아 봤다. 어젯밤 내가 숨긴 뿌리가 어느새 소매에서 사라져 있었다. 누가 제 손을 댄 건지 알 수 없었다.\n\n\"자, 몸을 뒤져 봅시다. 나오면 어떻게 되는지 보자고.\"\n\n계화가 가마실 문가에 서서 나를 보고 있었다. 입술이 하얗게 질려 있었다.",
+        "visual_prompt": "1936 Gaeseong ginseng trading house yard at midday, a crowd of market people gathered around a loaded handcart, a merchant pointing accusingly at a teenage apprentice, a young woman watching pale from a doorway, winter sunlight, tension, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "day",
+          "street",
+          "people",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "계화에게 \"어제 솥가에서 뭐가 이상했는지 말해 달라\"고 부탁한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"계화야, 어제 솥가에서 이상했던 거 있지? 말해 줘.\"\n\n계화는 잠깐 나를 노려봤다. 아까운 걸 참는 얼굴이었다. 그러다 한 걸음 앞으로 나왔다.\n\n\"어제 상자 옮길 때요, 유난히 냄새나는 뭉치가 따로 있었어요. 풀 썩는 냄새. 제가 아궁이에 장작 넣다 맡았어요.\"\n\n마당이 조용해졌다. 황 사장이 얼굴을 찌푸렸다. \"가마 지키는 계집애가 무슨 소리를…\"\n\n\"계집애가 아니라 가마지기입니다.\" 계화가 통명스럽게 받았다. \"삼 년 동안 이 솥에 불만 뗐는데, 냄새는 확실합니다.\"\n\n군중 속에서 웃음이 터졌다. 황 사장의 볼이 붉어졌다.",
+            "flag": "called-gyehwa"
+          },
+          {
+            "id": "8B",
+            "label": "박 서방의 곳간으로 달려간다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "나는 몸을 빼서 시장 뒤편으로 뛰었다. 등 뒤에서 황 사장이 소리쳤다. \"저놈 도망간다! 잡아!\"\n\n곳간 문을 밀었는데 안이 텅 비었다. 박 서방이 사라진 것이다. 다만 흙 바닥에 짚으로 싼 뭉치 하나가 놓여 있었다. 풀어 보니 접붙인 삼 열 뿌리였다. 물에 불리면 뿌리카락에 꼬아 둔 실밥이 드러난다고 했던 그 표가, 아직 마르지 않은 물에 살짝 부풀어 있었다. 박 서방이 스스로 남기고 간 것이다.\n\n뒤에서 발소리가 났다. 황 사장의 종년 놈 둘이었다. 나는 짚 뭉치를 품에 넣고 뒤 창문으로 뛰어나왔다.\n\n가슴이 턱까지 차올랐다. 박 서방은 어디로 간 걸까.",
+            "flag": "ran-park"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "11월 10일 오후 · 매장 대청",
+        "situation": "오후 두 시. 송 사장이 나를 대청 안쪽으로 불렀다. 문을 닫자 마당 소리가 뚝 끊겼다.\n\n\"두식아. 여기 앉아.\"\n\n송 사장은 내 앞에 차를 따랐다가, 그릇째 다시 물렸다.\n\n\"검품만 넘기면 내가 무얼 줄지 모르지? 다음 달부터 정식 감정사다. 월급 세 배. 계화 엄마 눈약도 내가 대겠다. 박 서방은 내가 경성으로 보내서 새 삼밭을 얻게 해 주지.\"\n\n그가 몸을 기울였다. 목소리가 달콤했다.\n\n\"대신 오늘 밤, 그 입을 다물어야 해. 저 황덕수 놈이 나를 어디까지 아는지 나도 궁금하지만, 지금은 다 같이 살아야 할 때야. 이 매장에서 밥 먹는 사람이 몇인지 아나? 서른두 명이다.\"\n\n문밖에서 짐수레 바퀴 소리가 삐걱거렸다. 사내들이 벌써 상자를 싣기 시작한 것이다.\n\n\"그리고 자네가 이러쿵저러쿵하면, 이 매장에서 나가야 하는 건 자네만이 아니야.\"\n\n송 사장이 웃었다. 눈은 웃지 않았다.",
+        "visual_prompt": "1936 Gaeseong ginseng trading house back room in afternoon, a stout Korean merchant in a vest leaning across a low table offering a cup of tea to a teenage apprentice, closed paper door, dust motes in a shaft of light, hushed coercion, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "interior",
+          "desk",
+          "table",
+          "quiet",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "고개를 숙이고 \"잘 부탁드립니다, 사장님\"이라고 말한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 9,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "나는 차 그릇을 들어 한 모금 마셨다. 목이 타는 것 같았다.\n\n\"…잘 부탁드립니다, 사장님.\"\n\n송 사장의 얼굴이 활짝 폈다. \"그래, 그래야지! 내 눈이 사람 보는 눈은 있거든.\"\n\n그가 내 어깨를 두드리고 서랍에서 새 명함 같은 종이를 꺼내 보여 줬다. '송도삼매장 감정수 강두식'. 벌써 인쇄가 되어 있었다.\n\n문이 열리고 계화가 얼굴을 내밀었다. 나와 눈이 마주치자 그 얼굴이 굳었다.\n\n\"…두식아, 솥 불이 새려고 해.\"\n\n그 말이 끝나기도 전에 그녀는 문을 닫아 버렸다.",
+            "flag": "took-deal"
+          },
+          {
+            "id": "9B",
+            "label": "고개를 들고 \"못 찍습니다. 이 상자는 천삼이 아닙니다\"라고 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -4,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "나는 차 그릇을 내려놓았다.\n\n\"못 찍습니다. 이 상자는 천삼이 아닙니다. 열 뿌리는 접붙인 거고, 검품관 앞에서 그 자국을 봤습니다.\"\n\n송 사장의 웃음이 천천히 식었다. 그는 식탁 위를 한참 내려다봤다.\n\n\"…자네, 밥을 어디서 얻어먹는지 아니?\"\n\n\"이 매장에서 얻어먹습니다. 그래서 매장 간판이 넘어가는 걸 보고 있기 싫습니다.\"\n\n송 사장은 천천히 일어나 문을 열었다. 마당에 서 있던 사내들에게 들리도록 말했다.\n\n\"다들 들어라. 이 막내는 오늘부터 이 매장에서 나간다. 짐을 싸라.\"\n\n사내들이 웅성거렸다. 나는 그 소리를 등지고 계단을 내려갔다. 무섭지 않았다고 하면 거짓말이다. 다리가 조금 떨렸다.",
+            "flag": "refused-deal"
+          },
+          {
+            "id": "9C",
+            "label": "호롱불을 송 사장 책상 서랍에 비춰 뽑아 온다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "requires": {
+              "items_all": [
+                "mk-lantern"
+              ]
+            },
+            "outcome_text": "나는 대답 대신 품에서 호롱불을 꺼내 불을 붙였다. 송 사장이 눈살을 찌푸렸다.\n\n\"대낮에 무슨…\"\n\n불빛을 책상 옆 서랍에 비췄다. 그가 급히 서랍을 밀어 닫으려 했지만, 내 손이 먼저 걸쇠를 잡아당겼다.\n\n서랍 바닥에는 구겨진 쪽지 한 장이 있었다. 송 사장의 가는 글씨로 적혀 있었다. '황덕수 — 접목삼 10뿌리, 뿌리당 일 원, 박 서방. 검품 경성역 11월 10일.'\n\n내가 쪽지를 들고 일어서자 송 사장의 얼굴이 한 순간 백지처럼 하얘졌다.\n\n\"…그걸 어디서. 그건 내 잡문이야.\"\n\n\"잡문이라면 제가 이야기 좀 하고 오겠습니다. 오늘 밤 개성역에서요.\"\n\n그의 손이 내 소매를 잡았다가 힘없이 풀렸다.",
+            "flag": "found-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "11월 10일 저녁 · 증삼 가마",
+        "situation": "해가 지자 가마실은 솥에서 오르는 김으로 가득 찼다. 계화가 부채를 들고 아궁이 옆에 쪼그려 앉아 있었다. 아까 내가 나간다고 했을 때보다 코끝이 더 빨갰다.\n\n\"…뭐 하러 왔어.\"\n\n\"솥 뚜껑 열게. 열 뿌리만 따로 빼야 해.\"\n\n계화가 잠시 나를 노려보다가, 부채를 내려놓았다.\n\n\"뚜껑 틈에서 김이 한 줄기로 고르게 올라올 때 열어야 돼. 미리 열면 향이 날아가고, 늦으면 안에서 눌러붙어.\"\n\n아궁이 불이 숨을 몰아쉬었다. 김이 흔들릴 때마다 계화의 눈이 좁아졌다.\n\n\"두식아. 지금.\"",
+        "visual_prompt": "1936 Gaeseong ginseng house back kitchen at night, a young woman and a teenage apprentice lifting the lid of a huge steaming cauldron, thick white steam rolling out, firelight on their faces, ginseng roots in a straw mat, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fire",
+          "interior",
+          "night",
+          "warm",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "솥 뚜껑 틈의 김이 고르게 뻗는 순간을 잡아 뚜껑을 열어라.",
+          "hint": "표시가 가운데 구역에 왔을 때 누르거나 Enter를 누른다.",
+          "data": {
+            "target": 0.55,
+            "span": 0.12,
+            "period": 2000
+          },
+          "win": {
+            "text": "뚜껑을 들자 김이 확 얼굴을 덮쳤다. 향기 사이로 회끗한 풀 비린내가 끼어 있었다. 열 뿌리에서였다. 구불구불한 수염뿌리에 감긴 실밥까지 물에 불어 드러났다. 계화가 나를 보며 작게 말했다. \"…진짜였네. 박 서방 아저씨 실도 이렇게 꼬아 놨네.\"",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-thread"
+          },
+          "lose": {
+            "text": "김이 한쪽으로 기울었다. 뚜껑을 너무 일찍 열었던 것이다. 향이 확 빠져나가고, 냄새는 뒤섞여 버렸다. 계화가 혀를 찼다. \"봐, 놓쳤잖아.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 뚜껑에 손을 얹었다가 내렸다. 계화가 혀를 차고 대신 뚜껑을 열었다. 풀 비린내가 퍼졌지만, 증거를 챙길 손이 내 것이 아니었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "10A",
+            "label": "실밥이 드러난 열 뿌리를 뽑아 얇은 베에 싸 챙긴다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 열 뿌리를 하나씩 뽑아 증삼 베에 싸 챙겼다.\n\n\"계화야. 네가 그대로 간직해. 내가 못 가져가게 되면, 오늘 밤 개성역으로 들고 와.\"\n\n계화가 고개를 한 번 끄덕였다. 베 보따리를 받아 치마폭에 넣고서는, 생각보다 훨씬 씩씩하게 말했다.\n\n\"만약에 너 못 오면, 나 혼자라도 검품관 앞에 놓을 거야.\"\n\n\"…무섭지 않으냐.\"\n\n\"무섭지. 근데 내 아궁이에서 매일 났던 냄새를 모르는 척하는 건 더 싫어.\"",
+            "flag": "took-ten"
+          },
+          {
+            "id": "10B",
+            "label": "계화에게 뚜껑 냄새를 확인시키고 증인이 되게 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "\"계화야, 잘 맡아 봐. 이 냄새가 뭐냐.\"\n\n계화가 솥 뚜껑 틈에 코를 대더니 얼굴을 찌푸렸다.\n\n\"풀 비린내. 진짜로 있네. 열 뿌리?\"\n\n\"응. 황 사장이 박 서방 시켜 붙였어.\"\n\n계화는 한참 솥만 쳐다보더니 부채를 들었다. \"내가 열 뿌리만 따로 뽑아서 숨겨 둘게. 만일 네가 검품관 앞에 못 서게 되면, 내가 들고 나갈 거야.\"\n\n\"네가? 사람들 앞에서?\"\n\n\"삼 년 동안 이 솥 앞에서 몽둥이로 맞으면서도 신발 안 팔고 버텼어. 말하는 건 그보다 안 무서워.\"",
+            "flag": "gyehwa-witness"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "11월 10일 밤 8시 · 개성역 앞",
+        "situation": "개성역까지는 이십 분이 걸렸다. 저녁 기차가 막 도착한 시간이라 역 앞이 인력거꾼과 짐꾼으로 북적였다.\n\n나는 그 인파 속에서 최 응칠 영감을 만났다. 노인이 감정 상자를 안고 역장 벽 앞에 서 있었다.\n\n\"영감님, 여기 계셨습니까.\"\n\n\"전차는 늙은 놈은 못 앉혀. 그래도 맞을 시간은 맞았다.\"\n\n그가 잠시 숨을 고르더니, 주머니에서 감정서 초안을 꺼내 내게 보여 줬다.\n\n\"스무 해 전. 이 매장에서 처음 천삼이라 적은 삼이 접붙인 삼이었어. 그 겨울 삼밭 지기 한 사람이 개성역 선로에 누운 채로 발견됐지. 사람들은 사고라고 했어. 그 뒤로 나는 도장을 들면 손이 떨리더구나.\"\n\n노인의 눈은 호롱불이 아니라, 스무 해 전 어둠 어딘가를 보고 있었다.\n\n\"오늘은 내가 먼저 말하기로 했었지. 자, 가자. 황덕수가 보채기 전에.\"",
+        "visual_prompt": "1936 Gaeseong railway station forecourt at night, an old Korean appraiser holding a wooden chest beside a brick station wall, bare winter trees, rickshaw pullers and porters crowding under gas lamps, steam from a just-arrived train, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "night",
+          "street",
+          "crowd",
+          "lights",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "상자를 앞세우고 대합실로 들어간다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 상자를 들고 대합실로 들어갔다. 플랫폼 쪽 벤치에 황 사장과 송 사장이 나란히 앉아 있었고, 손님 맞을 옷인 도포를 차려입은 서 검품관이 검사용 흰 탁자 옆에 서 있었다.\n\n\"서 검품관님. 잠시만, 이 상자에 대해서…\"\n\n내가 상자를 탁자에 내려놓자 송 사장이 일어섰다. \"검품관님, 이 친구는 오늘부터 우리 매장 사람이 아닙니다.\"\n\n\"그건 나중에 듣겠소. 지금 이 친구가 뭘 말하려는지가 먼저요.\"\n\n서 검품관이 의자를 당겨 앉았다. 황 사장의 얼굴이 굳었다.",
+            "flag": "opened-box"
+          },
+          {
+            "id": "11B",
+            "label": "황 사장에게 \"박 서방님이 어디 있습니까\"라고 소리 높여 묻는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"황 사장님! 박 서방님은 어디 있습니까?\"\n\n내 목소리가 대합실 기둥 사이로 퍼졌다. 황 사장이 고개를 휙 돌렸다.\n\n\"무슨 소리야. 시골 놈이 어디 갔는지 내가 어떻게…\"\n\n\"부르셨습니까.\"\n\n대합실 구석 기둥 뒤에서 박 서방이 나왔다. 입술이 터져 붉은 자국이 앉은 얼굴이었다. 그는 황 사장의 종년 놈 둘 사이에 끼여 이리저리 끌려온 꼴이었다.\n\n\"박 서방님.\"\n\n\"두식아. 미안하다. 나는… 나는 여기서 입을 다물려고 했는데.\"\n\n황 사장이 혀를 찼다. \"시끄럽다! 서 검품관님, 검품을 보시쇼.\"\n\n서 검품관은 조용히 탁자 앞으로 걸어왔다.",
+            "flag": "pressed-hwang"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "11월 10일 밤 8시 30분 · 개성역 대합실",
+        "situation": "서 검품관이 흰 탁자 앞에 앉았다. 상자에서 삼 열 뿌리를 꺼내 나란히 세웠다.\n\n\"전해 들었소. 접붙인 삼이 있다고?\"\n\n황 사장이 앞으로 나섰다. \"검품관님, 전 그런 거 모릅니다. 시골 놈들이 지어낸 얘기지요. 저 삼은 시장에서 싸게 산 겁니다.\"\n\n\"접붙인 걸 모르고 사셨단 말이오?\"\n\n\"싸서 샀지요!\" 황 사장이 악을 썼다. \"싸게 사는 건 죄가 아니지 않습니까! 검품관님도 장사하시면 알겠지만, 시세가 반인데 안 사 먹으면 미친 놈이죠!\"\n\n대합실을 지나던 사람들이 발을 멈추고 구경을 시작했다. 송 사장은 혀를 차고 황 사장을 외면했다.\n\n서 검품관이 탁자에 손을 짚고 조용히 말했다.\n\n\"황 사장. 지금 이 대합실에 사흘 밤을 새운 사람이 이십 명 남짓 남았는데, 사람들이 다 듣고 있소.\"",
+        "visual_prompt": "1936 Gaeseong railway waiting room at night, a government inspector at a white table with ten ginseng roots lined up, a flustered merchant shouting and gesturing, travelers stopping to watch, wooden benches and warm hanging lamps, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "night",
+          "interior",
+          "people",
+          "lantern"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "물에 불린 열 뿌리를 늘어놓고 뿌리카락에 꼬인 실밥을 풀어 보인다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "나는 베에 싸 온 열 뿌리를 탁자에 쏟았다.\n\n\"검품관님. 뿌리를 물에 불리면 접붙인 자리가 남는 것 말고, 표시가 하나 더 나옵니다.\"\n\n내가 손가락으로 수염뿌리를 쓸자, 새끼손톱만 한 실밥이 물에 불어 꼬여 있는 자리가 드러났다. 열 뿌리 전부였다.\n\n서 검품관이 하나씩 집어 들고 현미경 같은 눈으로 들여다봤다. \"…같은 손이 붙였군. 실 꼬는 법까지 같아.\"\n\n박 서방이 탁자 앞에 무릎을 꿇었다. \"제가 했습니다. 황 사장이 시켜서, 뿌리당 일 원 받고…\"\n\n황 사장이 눈이 뒤집혀 소리쳤다. \"봐라! 이 촌놈이 다 했어! 나는 몰랐어!\"",
+            "flag": "showed-thread"
+          },
+          {
+            "id": "12B",
+            "label": "서 검품관에게 \"상자를 다시 찌워 냄새로 가려냅시다\"고 제안한다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"검품관님, 이 상자를 그대로 다시 한 번 찌워 볼 수 있습니까? 6년근은 찔 때 단내가 나고, 4년근은 풀 비린내가 납니다.\"\n\n서 검품관이 눈썹을 올렸다. \"지금?\"\n\n\"역 뒷마당에 화덕을 빌릴 수 있습니다. 제가 호롱불을 들고 이십 분이면…\"\n\n\"서 검품관님, 상자를 지금 찌우면 출하고 망칩니다!\" 송 사장이 팔을 벌렸다.\n\n\"망하는 건 도장을 잘못 찍었을 때 아니겠소?\" 서 검품관이 일어섰다. \"역무원. 화덕 좀 빌려 주시오.\"\n\n고참 역무원이 머쓱하게 웃으며 앞장섰다. \"저도 냄새 맡아 보겠습니다.\"\n\n황 사장의 이마에 땀이 비치기 시작했다.",
+            "flag": "suggested-resteam"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "11월 10일 밤 9시 · 개성역 대합실",
+        "situation": "화덕에 다시 올린 삼 솥은 삼십 분을 갈기갈기 끓였다. 뚜껑을 들자, 대합실 안에 냄새가 확 퍼졌다.\n\n\"단내가 있네. 아흔 뿌리는 단내가 있어.\" 역무원이 먼저 말했다. 서 검품관이 냄새를 맡더니 뚜껑을 덮었다.\n\n\"이십 뿌리에서 풀 비린내가 난다.\"\n\n그가 고개를 돌렸다. 플랫폼 불빛에 얼굴이 반쪽만 비쳤다.\n\n\"처음 매장에서 나를 모셨을 때, 어린 감정수가 이 상자에 접붙인 삼이 있다고 말했소. 황 사장은 그 막내가 삼을 바꿔치기했다고 했지. 어느 쪽이 참인지 이 자리에서 밝혔으면 좋겠군.\"\n\n송 사장이 입을 열려다 닫았다. 황 사장은 눈을 흘겼고, 최 영감은 두 손을 소매에 넣은 채 나를 보고 있었다.\n\n\"두식이라고 했나. 자네가 말하게.\"",
+        "visual_prompt": "1936 Gaeseong railway waiting room at night, an open steaming cauldron on a brazier in the center, an inspector looking down at a teenage apprentice, a merchant and a middle-aged boss flanking, old appraiser in shadow, warm lamplight and cold blue windows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "night",
+          "interior",
+          "people",
+          "lantern",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "처음부터 끝까지 말한다 — 접붙인 자국, 박 서방의 자백, 송 사장의 회유까지",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 어젯밤 이래 쭉 참았던 숨을 한 번 내쉬었다.\n\n\"어젯밤에 삼을 털다가 노두 아래 자국을 봤습니다. 어제 낮, 박 서방님께 여쭤서 접붙인 걸 알았습니다. 황 사장님은 저더러 뿌리를 넘기고 입을 다물라면서 봉투를 내밀었습니다.\"\n\n\"거짓말—\"\n\n\"그리고 오늘 오후엔 송 사장님이 저를 부르셔서 감정사 자리를 주겠다고 하셨습니다. 검품만 넘기면.\"\n\n대합실이 쥐죽은 듯 조용해졌다. 송 사장의 입이 열린 채 다물어지지 않았다.\n\n\"…어린놈이, 어린놈이.\"\n\n서 검품관이 수첩에 무언가를 받아 적다가 고개를 들었다. \"황 사장. 봉투를 내밀었다는 말, 사실이오?\"\n\n황 사장은 그 질문에 대답하지 못했다.",
+            "flag": "told-all"
+          },
+          {
+            "id": "13B",
+            "label": "고개를 숙이고 송 사장이 말하게 둔다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "나는 고개를 숙였다. 목덜미가 뜨거웠다.\n\n\"…제가 잘못 봤는지도 모릅니다.\"\n\n송 사장이 그 틈을 놓치지 않았다. \"검품관님, 어린애가 밤을 새느라 헛것을 본 겁니다. 접붙인 건 황 사장 쪽에서 시킨 일이고, 우리 매장은 아무 상관 없습니다.\"\n\n\"그래도 아흔 뿌리는 진품이라 그랬지.\" 서 검품관이 두 사람을 번갈아 봤다. \"그럼 열 뿌리는 누구 책임이오?\"\n\n황 사장이 발을 굴렀다. \"박 서방 그 놈이지!\"\n\n박 서방은 아무 말도 하지 않았다. 최 영감이 대합실 기둥에 등을 기대고 나를 봤다. 그 눈에 원망은 없었다. 그게 더 아팠다.\n\n서 검품관이 감정서에 펜을 올렸다.",
+            "flag": "bowed-head"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-root",
+            "label": "소매에 숨긴, 접붙인 자국이 난 뿌리",
+            "line": "소매 안에서 쥐고 있던 뿌리가 손바닥을 눌렀다. 가락 중간의 자국이 아직 손끝에 남아 있다.",
+            "choice": {
+              "id": "13C",
+              "label": "소매에서 그 뿌리를 꺼내 검품관 앞에 놓는다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 소매에서 뿌리를 꺼내 흰 탁자에 놓았다.\n\n\"검품관님, 이게 어젯밤 제 손에 걸린 삼입니다. 옛 자리부터 보시죠.\"\n\n서 검품관이 돋보기를 꺼내 뿌리를 집어 들었다. \"…노두 밑에 살이 아문 자국이 있군. 6년근 머리를 잘라 4년근 몸통에 붙였어.\"\n\n그는 뿌리를 탁자에 내려놓고 황 사장을 불렀다. \"황 사장. 이 자국은 싸게 샀다는 말로는 설명이 안 되오.\"\n\n황 사장의 입가가 경련했다. 그가 한 걸음 물러서다가 대합실 의자에 옷자락을 걸었다."
+            }
+          },
+          {
+            "flag": "took-graft-root",
+            "label": "박 서방의 곳간에서 챙긴 접붙인 삼",
+            "line": "안주머니에 넣은 짚 뭉치가 무겁게 배어 있었다.",
+            "choice": {
+              "id": "13D",
+              "label": "곳간에서 챙긴 접붙인 삼과 박 서방의 말을 함께 내놓는다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 곳간에서 챙긴 뿌리 두 자루를 꺼내 탁자에 놓았다.\n\n\"검품관님. 이건 어제 낮 박 서방님 곳간에서 나온 겁니다. 박 서방님이 황 사장 시킨 일이라 하셨고, 붙인 열 뿌리마다 뿌리카락을 꼬아 표를 해 두셨습니다.\"\n\n박 서방이 내 말을 듣고 고개를 들었다. \"…그거, 두식이가 가져간 걸 내가 알고 있소. 내가 숨기려 해도 상자 수가 안 맞을 텐데.\"\n\n황 사장이 손을 내저었다. \"아니, 나는 그런 거 몰라! 저놈이…\"\n\n서 검품관이 뿌리를 하나씩 세어 보더니, 탁자를 손바닥으로 쳤다. \"열 뿌리. 딱 맞군.\""
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "11월 10일 밤 10시 · 개성역 역무실",
+        "situation": "역무실로 자리를 옮겼다. 서 검품관이 새 감정서를 펴고 붓글씨로 한 줄씩 적어 내려갔다.\n\n'송도삼매장 출하 수삼 백 뿌리 중 등외 십 뿌리, 천삼 구십 뿌리. 접붙인 삼은 즉시 압수한다.'\n\n그가 종이 끝에 붉은 인주 접시와 놋쇠 도장을 놓았다.\n\n\"매장 감정수 이름으로 확인을 받겠소. 누가 찍겠소?\"\n\n최 영감이 도장을 집어 들려다가 멈췄다. 그리고 도장을 내 옆으로 밀었다.\n\n\"오늘은 이 녀석이 찍습니다.\"\n\n송 사장이 벽에 기대어 팔짱을 끼고 있었다. \"…그 도장 찍으면 네 이름은 개성 삼 시장에 그대로 박히는 거야. 잘 생각해.\"",
+        "visual_prompt": "1936 Gaeseong railway office at night, a blank appraisal certificate on a wooden desk beside a red ink pad and brass seal, a teenage apprentice's hand reaching for the seal, an old appraiser watching, a merchant leaning against the wall, lamplight, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "interior",
+          "table"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "새 감정서의 '감정수' 빈칸에 도장을 찍어라.",
+          "hint": "도장을 끌어 빈칸에 맞춘 뒤, 표시가 가운데에 왔을 때 눌렀다가 뗀다.",
+          "data": {
+            "x": 0.68,
+            "y": 0.7,
+            "pressLabel": "감정수 도장 찍기"
+          },
+          "win": {
+            "text": "도장이 빈칸에 꼭 맞게 찍혔다. 붉은 글씨가 또렷했다. '감정수 강두식.' 서 검품관이 종이를 들어 한 번 불었다. \"이 한 줄이 오늘 개성역의 기록이오.\" 최 영감이 내 어깨 너머로 그 도장을 오래 들여다봤다. 노인의 눈가가 붉어졌다.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-order"
+          },
+          "lose": {
+            "text": "도장이 빈칸을 벗어나 번졌다. 서 검품관이 종이를 들어 보더니 새 종이를 내밀었다. \"손이 떨리시오? 다시 찍으시오.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 도장을 들지 않았다. 최 영감이 조용히 내 손에서 도장을 받아 제 이름으로 찍었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "도장을 들어 \"제 이름으로 찍겠습니다\"라고 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 도장을 들었다. 인주에 한 번 누르고, 숨을 참고 찍었다.\n\n'감정수 강두식.'\n\n서 검품관이 서류를 들어 사인을 덧붙였다. \"아흔 뿌리는 검품 합격이오. 열 뿌리는 압수해 조합에 넘기겠소.\"\n\n송 사장이 벽에서 등을 떼었다. \"…스무 해 전, 최 영감도 그랬지. 그때는 내 아버지가, 오늘은 어린애가 날 버리는군.\"\n\n\"버린 게 아닙니다. 사장님이 먼저 간판을 버린 거예요.\"\n\n그는 대답 못 하고 우산도 챙기지 못한 채 역무실을 나갔다. 밖에서 눈이 내리기 시작했다.",
+            "flag": "stamped-true"
+          },
+          {
+            "id": "14B",
+            "label": "도장을 최 영감 쪽으로 밀며 \"영감님이 찍으십시오\"라고 말한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "나는 도장을 최 영감 쪽으로 밀었다.\n\n\"영감님이 찍으십시오. 저는 아직 막내입니다.\"\n\n최 영감은 도장을 한참 내려다봤다. 스무 해 만에 처음으로 활짝 웃었다.\n\n\"네 녀석. 내가 쳐다보는 게 부끄러워서 그렇구나.\"\n\n그가 인주를 묻혀 단호하게 찍었다. '감정수 최응칠.' 서 검품관이 서류를 챙기며 고개를 끄덕였다.\n\n\"오늘은 영감이 이름을 살렸소.\"\n\n최 영감은 나를 보며 낮게 말했다. \"다음엔 네가 찍어라. 이제 네 눈이 내 눈보다 정확하지.\"\n\n나는 붉은 도장 자리를 오래 쳐다봤다.",
+            "flag": "master-signed"
+          },
+          {
+            "id": "14C",
+            "label": "호롱불을 켜 놓고 그 불빛 아래서 도장을 찍는다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 7
+            },
+            "requires": {
+              "items_all": [
+                "mk-lantern"
+              ]
+            },
+            "outcome_text": "나는 품에서 호롱불을 꺼내 역무실 탁자 위에 올리고 불을 붙였다.\n\n\"무슨…\" 서 검품관이 고개를 갸웃했다.\n\n\"이 등잔으로 스무 해 전에 이 매장에서 거짓 도장을 찍었습니다. 영감님이. 오늘은 제 손으로 이 불 아래에서 진짜를 찍겠습니다.\"\n\n최 영감이 아무 말 없이 나를 봤다. 호롱불 불빛이 그의 늙은 얼굴을 붉게 물들였다.\n\n나는 인주를 묻혀 도장을 찍었다. '감정수 강두식.'\n\n최 영감이 아주 작게 중얼거렸다. \"…이제야 불을 끄겠구나.\"\n\n서 검품관이 종이에 잉크가 마르기를 기다리며 말했다. \"그 등잔도 조사 기록에 적어 두겠소.\"",
+            "flag": "lantern-sealed"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "11월 10일 밤 11시 · 개성역 승강장",
+        "situation": "밤 열한 시. 경성행 막차가 승강장에 들어왔다. 김을 내뿜는 증기기관차였다.\n\n아흔 뿌리 천삼만 짐칸에 실렸다. 열 뿌리는 압수되어 역무실 금고에 들어갔다. 서 검품관이 계단 아래에서 나를 불렀다.\n\n\"두식이라고 했나. 나는 이 기차로 올라간다. 내일 아침 검품소로 찾아오든가. 연말에 조수 한 명을 뽑소. 오면 시험 한 번 보게.\"\n\n황덕수는 승강장 구석에서 송만섭에게 따졌다. \"사장님! 나는 시키는 대로 한 겁니다!\"\n\n\"네가 먼저 돈 얘길 꺼냈지!\"\n\n두 사람은 역무원에게 팔을 붙들린 채 승강장에서 끌려 나갔다. 박 서방은 벤치에 앉아 두 손으로 얼굴을 가리고 있었다.\n\n계화가 어디선가 김을 쐰 보리차를 들고 와서 내 앞에 놓았다. \"얼었겠다. 마셔.\"\n\n기적이 울렸다. 최 영감이 내 어깨를 톡톡 쳤다.",
+        "visual_prompt": "1936 Gaeseong railway platform at night, a steam locomotive waiting under platform lamps, a teenage apprentice holding a wrapped wooden chest and a cup of hot barley tea, a young woman beside him, an old appraiser patting his shoulder, scattered snowflakes, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "night",
+          "lights",
+          "people",
+          "street",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "검품소 시험을 보러 가겠다고 말한다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 기적 소리에 맞춰 서 검품관에게 고개를 숙였다.\n\n\"가서 시험 보겠습니다. 개성 삼을 제 눈으로 보고 싶습니다.\"\n\n\"그래. 나쁘지 않은 대답이군.\"\n\n최 영감이 내 등짝을 밀었다. \"가라! 늙은 놈 기차에나 타게.\"\n\n그가 감정 상자를 내 손에 쥐여 줬다. 스무 해 묵은 상자였다. \"이거, 이제부터 네 거다. 삼은 땅을 여섯 번 견뎌야 나오는 거야. 사람은 그걸 못 견디다 붙이지.\"\n\n개성역 승강장에 눈이 내리기 시작했다. 짐칸에 아흔 뿌리 천삼이 실린 기차가 떠나는 걸 보며, 나는 내일 아침 표를 손에 쥐었다.",
+            "flag": "sat-exam"
+          },
+          {
+            "id": "15B",
+            "label": "\"영감님 밑에서 삼 년 더 배우겠습니다\"라고 말한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "\"영감님. 저는 아직 배울 게 많습니다. 삼 년 더 영감님 밑에서 배우겠습니다.\"\n\n최 영감이 눈을 동그랗게 떴다. \"이 녀석아. 내 눈이 어둡단 말 못 들었나.\"\n\n\"어두우셔서 더 배울 게 많습니다. 제가 눈이 되어 드릴게요.\"\n\n노인은 대답 대신 손등으로 눈가를 비볐다. \"…허. 아들 놈이 나보다 낫군.\"\n\n계화가 보리차를 한 모금 마시고 우리를 봤다. \"저 사람들, 감동한 척하는 거야?\"\n\n\"응.\"\n\n\"보리차 식어. 빨리 마셔.\"\n\n그날 밤 나는 개성역 승강장에서 기차가 떠나는 걸 끝까지 지켜봤다. 개성 삼은 아흔 뿌리만 경성으로 갔다.",
+            "flag": "stayed-humble"
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "told-gyehwa",
+            "label": "계화와 나눈 가마실 약속",
+            "line": "계화가 보리차 그릇을 두 손으로 감싸고 내 옆에 서 있었다. 어젯저녁 부채를 내려놓던 얼굴이었다.",
+            "choice": {
+              "id": "15C",
+              "label": "계화에게 \"내년 봄 첫 솥은 내가 불을 때겠다\"고 말한다",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "\"계화야. 내년 봄 첫 솥은 내가 불 때겠다.\"\n\n\"니가? 불 붙이는 것도 못하는 놈이?\"\n\n\"네가 가르쳐 주면 되잖아.\"\n\n계화가 빈 그릇을 들고 씩 웃었다. 얼굴에 탄 자국이 눈 밑으로 접혔다.\n\n\"그래. 대신 그때는 솥 냄새 맡는 건 내가 할 거야. 너는 눈으로만 봐.\"\n\n최 영감이 옆에서 새어 나오는 웃음을 참지 못하고 헛기침을 했다.\n\n기차가 승강장을 떠났다. 내 손 위로 눈송이가 하나 떨어져 녹았다."
+            }
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1936-samjang",
+      "title": "노두의 자국",
+      "hint": "접붙인 자국을 끝까지 파고들어 정직한 선택을 네 번 이상 쌓고, 최 영감의 호롱불을 들고 끝까지 가면 남습니다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "스무 해 전의 불",
+      "description": "서 검품관은 새 감정서와 함께 최 영감의 스무 해 전 감정서 묶음, 그리고 두식이 호롱불 아래서 찾아낸 송 사장의 쪽지를 조합으로 넘겼다. 조사는 스무 해 전 개성역 선로의 사고까지 거슬러 올라갔다. 송 사장은 매장을 내놓았고, 박 서방은 밀린 뿌리값을 돌려받아 이듬해 봄 다시 삼밭을 갈았다. 최 영감은 매장 대청의 호롱불을 처음으로 껐다. 두식은 검품소 조수가 되어 개성 사방의 삼밭을 돌며 노두를 셌고, 그가 지나간 자리마다 '천삼'이라는 도장이 거짓없이 찍혔다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-lantern"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "천삼 아흔 뿌리",
+        "description": "서 검품관은 아흔 뿌리 천삼만 경성으로 보내고 열 뿌리는 조합에 넘겼다. 송만섭 사장은 그해 겨울 매장을 내놓았고, 최 응칠 영감이 다시 감정사를 맡았다. 강두식은 이듬해 검품소 막내 조수가 되어 개성 사방의 삼밭을 돌며 노두를 셌다. 계화의 솥은 개성에서 제일 냄새가 좋다는 소리를 들었다. 박 서방은 밀린 뿌리값을 받아 이듬해 봄 다시 삼밭을 갈았다. 개성역 승강장에는 그 겨울 눈이 유난히 많이 왔다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 63,
+            "luck": 62
+          }
+        }
+      },
+      "normal": {
+        "title": "노두를 보는 눈",
+        "description": "열 뿌리는 압수되고 아흔 뿌리는 검품을 통과했다. 송 사장은 벌금을 내고 매장을 꾸려 갔으며, 황덕수는 개성에서 다시 얼굴을 비치지 못했다. 강두식은 매장에 남아 막내 감정수로 일했다. 최 영감은 여전히 눈이 어둡다고 말했지만, 두식이 감정서를 쓸 때만은 벽난로 앞 의자에서 고개를 들었다. 박 서방의 삼밭은 절반이 남았다. 그 절반으로 그는 다시 시작했다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 48
+          }
+        }
+      },
+      "bad": {
+        "title": "삼 백 뿌리",
+        "description": "두식은 고개를 숙였고, 감정서에는 천삼 백 뿌리라고 적혔다. 한 달 뒤 경성에서 상자째 돌아왔다. 접붙인 삼 냄새는 홍삼이 되어서도 숨지 않았다. 매장은 계약금을 물고 간판을 내렸고, 송 사장은 책임을 막내에게 돌렸다. 두식은 개성 시장에서 이름을 잃고 짐꾼이 되었다. 어느 밤 마당을 지나다 상자에 가득한 삼 백 뿌리를 보았다. 그중 열 뿌리만이, 아무도 모르는 자국을 이고 있었다.",
+        "condition": {}
+      }
+    }
+  }
+}
