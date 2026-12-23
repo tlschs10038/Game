@@ -2,16 +2,51 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-22T19:34:00.986Z",
-  "count": 27,
-  "latest": "2026-12-23",
+  "updated_at": "2026-12-23T14:29:55.591Z",
+  "count": 28,
+  "latest": "2026-12-24",
   "games": [
+    {
+      "date": "2026-12-24",
+      "game_id": "2026-12-24",
+      "era_title": "1883, Hanyang: The Youngest Coiner at the Royal Mint",
+      "era_hook": "A silver coin with six petals. The official die should have struck seven.",
+      "era_intro": "December 1883, the coining workshop of the Royal Mint at Hanyang.\n\nWinter days are short, and by dusk oil lamps are lit along the punching-room windows. This is where the new coins are struck. Eight parts silver to two parts copper, five don per coin, seven petals on the face, twenty dots around the rim. Silver is melted in the crucible and poured into ingots, rolled thin in the press, punched round on the blanking press, and stamped with the flower from the die. In three days, thirty thousand of these coins will go into the palace.\n\nI am the youngest mint hand here. My name is Yun Soedol, seventeen. My father was a silversmith too; he died three winters ago, and since then I bring home what I earn to pay for my mother's medicine.\n\nOld Man Jin Manseok, who keeps the dies, is my master. Without the seal he stamps, no chest leaves this gate. He always says the same thing: \"A coin ages the striker before the counter.\"\n\nThat night, counting the last chest, my hand stopped at one coin.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1883 Hanyang",
+        "royal mint",
+        "coin die",
+        "copy die",
+        "time slip"
+      ],
+      "page_title": "1883, Hanyang: The Youngest Coiner at the Royal Mint",
+      "meta_description": "One new coin has six petals. The rule says seven. A seventeen-year-old mint hand hides it in his sleeve and waits three days for the inspector.",
+      "trending_keywords_used": [
+        "1883년 한성 전환국",
+        "꽃잎 여섯 장",
+        "새 돈 사판"
+      ],
+      "ending_titles": {
+        "legendary": "Seven Petals",
+        "normal": "The Weight of Two Pun",
+        "bad": "The Cracked Die"
+      },
+      "secret_title": "The Sixth Petal",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-24.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2026-12-w4",
+      "week_label": "December 2026 · Week 4"
+    },
     {
       "date": "2026-12-23",
       "game_id": "2026-12-23",
       "era_title": "1936, Gaeseong: The Youngest Appraiser at Songdo Ginseng House",
-      "era_hook": "A hundred roots of cheonsam, three thousand won down. On the root's neck he touched was a thin healed scar.",
-      "era_intro": "November 1936, Gaeseong.\n\nBefore the first snow, the Gaeseong market is thick with the smell of steaming red ginseng. Every year around this time, Songdo Ginseng House picks the cheonsam it will send up to Gyeongseong. Here they call me the youngest appraiser. What's an appraiser? I brush the dirt off roots, feel them with my fingers, and when the old man says his eyes are dim, I do his looking for him. My name is Kang Dushik. I'm seventeen this year.\n\nThree years ago my father died, and ever since I've eaten my meals at this house. My father was a ginseng-field keeper. I remember the cracks on the back of his hand. A six-year root takes six years. You plow the earth six times, take six snows, and survive six winters.\n\nThen on the night of November 8, as I brushed the soil off the last crate, my fingernail caught on something. Right in the middle of the body of a thick, fine root — a thin mark no wider than a layer of nail. A place where someone had cut and reattached, and the flesh had healed.\n\nThe down payment was already six hundred won. A hundred roots of cheonsam, a three-thousand-won deal. My monthly pay is eighteen won.",
+      "era_hook": "A hundred roots of cheonsam, three thousand won down. Where his fingers brushed the root's neck, someone had grafted it and left a thin healed scar.",
+      "era_intro": "November 1936, Gaeseong.\n\nBefore the first snow, the Gaeseong market is thick with the smell of steaming red ginseng. Every year around this time, Songdo Ginseng House picks the cheonsam it will send up to Gyeongseong. Here they call me the youngest appraiser. What's an appraiser? I brush the dirt off roots, feel them with my fingers, and when the old man says his eyes are dim, I do his looking for him. My name is Kang Dushik. I'm seventeen this year.\n\nThree years ago my father died, and ever since I've eaten my meals at this house. My father was a ginseng-field keeper. I remember the cracks on the back of his hand. A six-year root takes six years. You plow the earth six times, weather six snows, and survive six winters.\n\nThen on the night of November 8, as I brushed the soil off the last crate, my fingernail caught on something. Right in the middle of the body of a thick, fine root — a thin mark thinner than a fingernail. A place where someone had cut and reattached, and the flesh had healed.\n\nThe down payment was already six hundred won. A hundred roots of cheonsam, a three-thousand-won deal. My monthly pay is eighteen won.",
       "visual_era": "modern_korea",
       "keywords": [
         "1936 Gaeseong",

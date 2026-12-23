@@ -1,0 +1,1060 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-24",
+    "date": "2026-12-24",
+    "generated_at": "2026-12-23T23:29:19+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1883, Hanyang: The Youngest Coiner at the Royal Mint",
+    "meta_description": "One new coin has six petals. The rule says seven. A seventeen-year-old mint hand hides it in his sleeve and waits three days for the inspector.",
+    "keywords": [
+      "1883 Hanyang",
+      "royal mint",
+      "coin die",
+      "copy die",
+      "time slip"
+    ],
+    "og_title": "1883, Hanyang: The Youngest Coiner at the Royal Mint",
+    "og_description": "One six-petalled coin, a hundred nyang of silver that arrived as ninety-six. The youngest coiner at the Royal Mint must turn the grown men's game with his fingertips and his seal.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-24"
+  },
+  "sns_promo_post": {
+    "text": "Hanyang, 1883. A new silver coin with six petals, where the die allows seven. Fifteen scenes. #AnUnlivedToday #Hanyang1883 #RoyalMint",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Hanyang1883",
+      "#RoyalMint"
+    ]
+  },
+  "game_data": {
+    "era_title": "1883, Hanyang: The Youngest Coiner at the Royal Mint",
+    "era_hook": "A silver coin with six petals. The official die should have struck seven.",
+    "era_intro": "December 1883, the coining workshop of the Royal Mint at Hanyang.\n\nWinter days are short, and by dusk oil lamps are lit along the punching-room windows. This is where the new coins are struck. Eight parts silver to two parts copper, five don per coin, seven petals on the face, twenty dots around the rim. Silver is melted in the crucible and poured into ingots, rolled thin in the press, punched round on the blanking press, and stamped with the flower from the die. In three days, thirty thousand of these coins will go into the palace.\n\nI am the youngest mint hand here. My name is Yun Soedol, seventeen. My father was a silversmith too; he died three winters ago, and since then I bring home what I earn to pay for my mother's medicine.\n\nOld Man Jin Manseok, who keeps the dies, is my master. Without the seal he stamps, no chest leaves this gate. He always says the same thing: \"A coin ages the striker before the counter.\"\n\nThat night, counting the last chest, my hand stopped at one coin.",
+    "era_visual_style": "1883 Seoul Joseon royal mint workshop, teenage apprentice striking silver coins with a steel die, glowing crucible furnace, stacks of new coins, soot and oil lantern light, winter night, cinematic period realism",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1883년 한성 전환국",
+      "꽃잎 여섯 장",
+      "새 돈 사판"
+    ],
+    "starting_stats": {
+      "health": 46,
+      "wealth": 35,
+      "luck": 42,
+      "reputation": 36
+    },
+    "game_over_reason": "If your body gives out, or you're thrown out of the mint with not one silver coin to your name, you won't last in Hanyang.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Night of December 20 · Punching room",
+        "situation": "Ten at night. The punching room was thick with the smell of cold grease and silver dust. I was counting the last chest, setting the coins in one by one, neat and tight. Five hundred to my name tonight. At this pace, in three days all thirty thousand would be ready for the palace.\n\nThen one coin in my palm didn't carry its proper weight. A hair lighter than the others. I turned it over and looked at the flower. Six petals. One petal that should have been there had melted into the one beside it. I counted the dots around the rim too, and one was missing.\n\n\"Soedol.\"\n\nOld Man Jin Manseok stood in the doorway. An oil lamp in his hand, his lips pressed blue and tight, watching me.\n\n\"That coin. Which chest did it come from?\"\n\nHis voice was low. The lamp flame shivered once. I looked down at the coin in my palm, then up at the old man's eyes. They were shaking.",
+        "visual_prompt": "1883 Seoul Joseon mint workshop at night, a teenage Korean apprentice holding a silver coin with a six-petal flower, an old white-haired mint master raising an oil lamp behind him, stacks of new coins and a dim punching bench, soot and warm lantern light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "quiet",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Open your palm and show the coin to the old master",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I opened my hand and held the coin out to him.\n\nHe took it, held it up to the lamp. His fingers touched the petals one by one and stopped at the sixth. A long moment passed before he let out his breath.\n\n\"...With the official die, this flower comes out with seven petals. Petals melting into each other only happen with a bronze copy cast from a plaster take.\"\n\n\"A copy, sir?\"\n\n\"Talk for grown men.\" He put the coin back in my palm and closed my fingers over it. \"If this is in my hand, my neck goes first. You hide it. Until dawn, no one sees it.\"\n\nHe lowered the lamp and dropped his voice further. \"Act as if you never saw me. I'm just an old man whose eyes have gone dim.\"\n\nWhen he walked back down the corridor, all that was left in the punching room was the tremor in my counting fingers.",
+            "flag": "showed-master"
+          },
+          {
+            "id": "1B",
+            "label": "Slip the coin up inside your sleeve",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I brought my hand behind my back and slid the coin up my sleeve. A silver piece, cold against my wrist.\n\n\"Nothing, sir. My hand slipped.\"\n\nInstead of answering, the old man stared at my sleeve for a long while. The lamp flame shivered, and then he gave a low laugh.\n\n\"Seventeen years old and the youngest hand in this room already has slippery fingers? The chest count has to match, or my seal won't match either.\"\n\nHe laid a hand on my shoulder and lowered his voice further. \"This chest is sealed before dawn. If one coin is missing from a sealed chest, that's you stealing.\" He tilted his chin at my sleeve. \"If you're going to hide it, hide it to the end. Tonight I saw nothing.\"\n\nThe lamplight receded down the corridor. The smell of lamp oil left behind was enough to choke on.",
+            "flag": "kept-coin"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning of December 21 · Main hall",
+        "situation": "Next morning the main hall was thick with smells rolling in from the crucible and the grindstone. Clerk Jang Gwangpil stood before the chests, tapping the register with the flat of his hand.\n\n\"We've moved it to tomorrow evening. Before the palace inspector arrives, all thirty thousand coins get sealed. Starting today, I keep the key to the punching-room door.\"\n\nA murmur went through the men. Finishing thirty thousand a day early would take the whole night. Old Man Jin stood in the corner, glaring at the figures in the register.\n\nClerk Jang turned to me. \"Youngest. Did you count the last chest last night?\"\n\nThe coin in my sleeve was wet with a cold sweat. Speak now, and the sealing stops—and my master's name rises with it.",
+        "visual_prompt": "1883 Seoul royal mint main hall in morning, a stern Joseon official in a dark robe tapping a ledger on a coin chest, mint workers gathered, an old white-haired coin master staring at figures in the corner, winter sunlight through paper windows, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Say that last night one coin in the chest had six petals",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I stepped forward and bowed my head.\n\n\"Clerk, last night there was one coin lighter than the rest. It had six petals.\"\n\nThe hall went quiet. Clerk Jang's eyes narrowed. But he didn't get angry. He laughed instead.\n\n\"The new die came in with a dull edge. A petal or two can get flattened.\"\n\nHe closed the register and dropped it lightly on my shoulder. \"One coin out of thirty thousand. Are you going to count them all yourself?\" Then his voice dropped. \"If your eyes went bad from a night's counting, you should keep your mouth shut. Have you forgotten your master's in charge of the dies?\"\n\nIn the corner, Old Man Jin coughed instead of answering.",
+            "flag": "spoke-up"
+          },
+          {
+            "id": "2B",
+            "label": "Before the sealing slips are filled, cut a mark on the corner of that chest",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I nodded and pulled the ledger over.\n\n\"Five hundred for last night. Nothing out of order.\"\n\nClerk Jang smiled, satisfied. The men began moving the chests into the yard. Before the sealing slips were filled, I laid a fingertip on the corner of the last chest. In a crack in the pine board I scratched a small mark with my nail.\n\n\"What are you doing?\"\n\n\"Sawdust caught in the gap. I brushed it out.\"\n\nClerk Jang lost interest. On his way past, Old Man Jin noticed the mark. His face froze for a moment, and then he turned away as if nothing had happened.",
+            "flag": "marked-box"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Noon of December 21 · Polishing room",
+        "situation": "At noon I looked into the polishing room. Okdan sat by the window, wiping new coins one by one with a rag soaked in lye water. Fifteen years old, and her fingertips were quicker than any grown man's in the mint.\n\n\"Soedol, look at this. The new coins are smeared all over with grease. They didn't put on too much mould oil, did they?\"\n\nThe coin she held out had a dull sheen. I crouched in the corner and took out the coin from my sleeve. Dried grease and ash lay thick over the design; I couldn't make out how many petals there were.\n\nI had to rub it with my fingers. I had to see with my own eyes whether this coin truly had six petals.",
+        "visual_prompt": "1883 Seoul royal mint polishing room at midday, a fifteen-year-old Korean girl polishing silver coins with a rag by the window, a teenage apprentice crouching in the corner rubbing grease off a coin, baskets of coins, winter daylight, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "afternoon",
+          "shadow",
+          "table"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the grease off the coin and count the petals.",
+          "hint": "Rub over the covered spot with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "Six petals · nineteen rim dots — one petal and one dot short of the official design.",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "As the grease slid away under my fingers, the design showed through. Six petals. The joins between them were smooth and unbroken. I counted the rim dots and stopped at nineteen. No one who cuts flowers into a die would cut it like this. This is a copy die taken from a press.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "saw-six-petals"
+          },
+          "lose": {
+            "text": "I rubbed too hard and my finger slipped. The coin rolled once across the floor. Even so, six petals was plain to see. It looked colder than it had the night before.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I tucked the coin back into my sleeve. There was no time to wipe off all the grease."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Show the coin to Okdan and ask her to count the petals with you",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I opened my palm to Okdan.\n\n\"Count the petals, one by one.\"\n\nOkdan tilted her head, touched the petals with her finger, and her eyes went round.\n\n\"Six...? Soedol, where did you get this? Is it an old die?\"\n\n\"Not an old die. A copy die somebody took a mould from.\"\n\nOkdan glanced at the door and edged close to me. \"I saw something last night. The clerk's servant carried a lump of plaster wrapped in cotton cloth into the die room. Not something cold—dust was puffing off it. I just thought it was mould powder.\"\n\nHer hands were white and cracked from the lye.",
+            "flag": "told-okdan"
+          },
+          {
+            "id": "3B",
+            "label": "Say nothing to Okdan and keep it to yourself",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I only shook my head at Okdan's question.\n\n\"It's just too much mould oil.\"\n\n\"But you said something was wrong a moment ago.\"\n\n\"Just keep polishing. We can't go home until all thirty thousand are done.\"\n\nOkdan slumped and went back to wiping coins. I held the coin in my sleeve. I didn't want the girl who followed me around to end up in Clerk Jang's mouth too. But looking at her hands, raw with lye, I couldn't tell whether I was protecting her or only hiding.",
+            "flag": "kept-silent"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Afternoon of December 21 · Smelting room",
+        "situation": "In the afternoon the silver came in. Silversmith Bae Deoksam drove his cart into the yard and clapped me on the shoulder with a smile.\n\n\"Youngest coiner! I brought you good silver today. Go on, weigh it.\"\n\nWhen I lifted an ingot in the smelting room, the light flared red off it. Good silver should carry a blue glint. The register said one hundred nyang of silver; the ingots in my hands didn't look like they'd come to that.\n\nThe rule is eight parts silver to two parts copper. Mix in copper and the coin turns red and loses weight. But if I said so out loud, I had no idea how far Bae's smile would go.",
+        "visual_prompt": "1883 Seoul royal mint smelting room in afternoon, a plump Korean silver merchant in a fur-collared coat smiling beside a cart of silver ingots, a teenage apprentice lifting a reddish silver ingot, crucibles and furnace in the background, winter light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "market",
+          "bargain",
+          "hands",
+          "closeup",
+          "day"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Ask Bae whether this is really eight parts silver",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I lifted an ingot and held it out to Bae.\n\n\"Sir, the rule is eight parts silver to two copper. This silver is red.\"\n\nBae blinked once, then laughed loud and easy. \"Sharp eyes. You grow up in a goldsmith's shop, do you?\"\n\nThe laugh ended and his voice changed. \"It's silver that wasn't refined all the way. The register says eight parts silver, so you just trust that and strike the coins.\" He patted my shoulder twice and dropped his voice to my ear alone. \"The clerk knows all about it. A young man whose eyes are too sharp doesn't last long.\"\n\n\"Sir, I'm the dim-eyed sort. It's only that this silver is...\"\n\n\"Sharp eyes come with fast hands.\" He turned away laughing.",
+            "flag": "pressed-bae"
+          },
+          {
+            "id": "4B",
+            "label": "Compare the register's hundred nyang with the ingots in your hands",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "Without a word, I lifted the ingots one by one and counted them on the cart.\n\nThe register said one hundred nyang of silver. But count them as I might, there were twenty-two ingots—ninety-six nyang by weight. Every one of them glowed red.\n\n\"What are you doing? Get it into the smelting room.\"\n\nBae came over and pulled the cart cover down. \"Counting how many I brought, are you? When the paper and the goods don't match, do you know who gets the difference?\"\n\nBae smiled like a man who knew exactly where the missing four nyang went. I didn't answer. I just brushed the silver dust off my hands.",
+            "flag": "counted-ingots"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Evening of December 21 · Die room",
+        "situation": "At dusk Old Man Jin called me into the die room. A small locked wooden chest sat in the middle of the floor. He crouched before it, took out a pipe, and put it back in his pocket.\n\n\"The dies are in this chest. One official, one spare. I'm the only one with the key, and my name is carved into the die register.\"\n\nHe pulled a small key from his belt and pressed it into my hand. The old man's hand was shaking.\n\n\"If I open it, the writing in the record is my hand. You open it. You're the youngest—if your name's on the paper, it's nothing much.\"\n\nHis eyes glistened in the lamplight. I took the key. Once this chest was open, whatever was inside couldn't be put back.",
+        "visual_prompt": "1883 Seoul royal mint die room at dusk, an old Korean coin master pointing at a small locked wooden chest on the floor, a teenage apprentice holding a small iron key, oil lamp on a low shelf, steel dies wrapped in oily cloth beside the chest, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "interior",
+          "lantern",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Unlock the die chest.",
+          "hint": "Drag the key into the hole and turn it. (Keyboard: Enter)",
+          "data": {
+            "cue": "The key is the small one the old man gave you. The lock is in the center of the chest's front."
+          },
+          "win": {
+            "text": "The lock turned with a hollow click. Inside, one steel die lay wrapped in oiled cloth, and beside it a second die—yellowish, soft bronze, its carved petals blunt at the edges. From under the lid came a worn notebook. Thirty years of the old man's die records. On the last page, in letters larger and shakier than the rest: 'December 14. The clerk brings in a new spare die.'",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "mk-notebook",
+            "flag": "got-notebook"
+          },
+          "lose": {
+            "text": "The key stopped crooked inside the catch. Old Man Jin bent down, took my hand, and steadied it. \"Slowly. An old lock won't open if you rush it.\" His own hand was trembling too.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I set the key down on top of the chest. The old man gave a dry laugh, picked it up, and pocketed it. \"A timid one. That's a talent too.\""
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Say that you opened the chest and saw everything yourself",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I closed the lid and looked the old man straight in the eye.\n\n\"Sir. I opened the chest and I saw the spare die. All of it was me. You were only called in to look.\"\n\nHe watched me for a long moment, then shook his head.\n\n\"Say that at your age, and those words go into the record.\"\n\n\"Then they go in.\"\n\nHe raised the lamp to my face. \"...Your father would curse me from the next world. His son putting his own neck out in place of his master's.\"\n\nHe sat back against the wall. I crouched by the chest and caught my breath. Tonight was going to be long.",
+            "flag": "took-blame"
+          },
+          {
+            "id": "5B",
+            "label": "Tell him that as far as anyone knows, the old man knows nothing",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I laid my hand on the chest and looked at him.\n\n\"As far as anyone knows, sir, you didn't know a thing. Say I lost the key and opened it in your place.\"\n\nHis eyes narrowed. \"Lost the key. When my name is carved in the die register?\"\n\n\"That's the only way you stay alive to cut a new die.\"\n\nFor a while he said nothing. Then he pressed the wick down with his finger and dimmed the lamp. \"...You're the boy your father left in my keeping, all right. I won't say thank you. But tomorrow I lock the die room door myself.\"\n\nHe got to his feet. I folded the chest key into my palm and held it there.",
+            "flag": "shielded-master"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Night of December 21 · Back alley",
+        "situation": "Ten at night. Clerk Jang Gwangpil was waiting behind the back wall. A cold alley where the only visible thing was breath.\n\n\"Fifty nyang. I hear your wages are eight. And your mother's medicine is behind, isn't it?\"\n\nI stood there, neither taking the envelope nor pushing it away.\n\n\"One condition. Hand over the coin in your sleeve, and last night you saw nothing. When the inspector comes tomorrow, the word 'petal' doesn't come out of your mouth.\"\n\nHe took a step closer. \"Don't want it? Don't take it. Then I'll make it that you stole from the chest at night—the coin turns up in your own sleeve. Either way the chest is mine.\"",
+        "visual_prompt": "1883 Seoul royal mint back alley at night, a Joseon official in a dark robe pressing a thick paper envelope toward a teenage apprentice, cold breath in the lamplight, snowless winter wall, distant lantern glow, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "quiet",
+          "street"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Push the envelope away and tell him you won't take it",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I pushed the envelope away with the back of my hand. It fell to the frozen ground with a flat slap.\n\n\"I won't take the money, and I won't say I saw nothing.\"\n\nClerk Jang picked up the envelope and brushed the dirt off it. He didn't get angry. That was worse.\n\n\"Is that so? Then from tomorrow morning your name is the boy who stole from the chest. Let's see how long you last.\"\n\nHe put the envelope back inside his coat and walked out of the alley. Past the wall, the mint's lamp swayed. I clenched the coin in my sleeve. My palm was slippery with sweat.",
+            "flag": "refused-bribe"
+          },
+          {
+            "id": "6B",
+            "label": "Take the envelope and say you saw nothing",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 6,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "I took the envelope and put it inside my coat. It was thick. The heaviest paper I had ever held.\n\n\"I'll take the money. What I saw... nothing.\"\n\nClerk Jang looked at me for a long moment, then clapped my shoulder warmly.\n\n\"You lie well too. That's a talent.\"\n\nAt the mouth of the alley he added, \"A man who's taken an envelope keeps his mouth shut. That's how the whole world runs.\"\n\nIn the dark I felt the inside of my coat. The envelope was going damp with sweat. The coin in my sleeve was colder still.",
+            "flag": "took-bribe"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Morning of December 22 · Punching room",
+        "situation": "In the morning we were moving the thirty thousand coins out to the yard. Then a sound of crying came from the middle of the punching room. Clerk Jang had Okdan by the sleeve.\n\n\"This girl crept in through the die room window last night and stole plaster to strike counterfeit coins. Look—plaster dust all over her cuff!\"\n\nOkdan's cuff was white. The hands of a girl who touched lye and plaster every day in the polishing room.\n\n\"Clerk... I went home last night...\"\n\n\"A polisher talking back to me? Your coins are mixed into the chest!\"\n\nA crowd gathered, but no one stepped up. I stood there with my hands on the cart handle. Step up and it would be my neck; stay still, and it would be hers.",
+        "visual_prompt": "1883 Seoul royal mint workshop in morning, a Joseon official gripping a crying teenage girl's sleeve accusing her before a crowd of mint workers, white plaster dust on her cuff, a teenage apprentice standing frozen with a cart handle, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "day",
+          "people",
+          "street",
+          "crowd",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Step forward and say Okdan was with you in the polishing room last night",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "I let go of the handle and stepped forward.\n\n\"Clerk, Okdan was with me in the polishing room last night. She never went near the die room.\"\n\nClerk Jang's eyes fixed on me. \"Now the youngest is covering for a polishing girl?\"\n\n\"The polishing-room lamp was burning until two in the morning. There are others who saw it besides me.\"\n\nSomewhere in the crowd, someone said quietly, \"That's right, it was.\" Okdan stopped crying and looked up at me. Clerk Jang let go of her sleeve. He dusted the plaster off his hand and spoke low. \"...Fine. I'll let it go today.\"\n\nAs he turned away, I wiped the sweat off the back of my hand. My heart was beating in my throat.",
+            "flag": "stood-okdan"
+          },
+          {
+            "id": "7B",
+            "label": "Lower your head and wait until the clerk runs out of steam",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": -1
+            },
+            "outcome_text": "I lowered my head and held on to the cart handle.\n\nClerk Jang shoved Okdan against the wall and shouted over the crowd. \"Lock this girl up before the inspector comes tonight. A counterfeiter has had her hands in the chest—all thirty thousand get counted again!\"\n\nAs they dragged her off, Okdan looked at me once. There was no blame in it. That hurt more.\n\nClerk Jang patted my shoulder as he passed. \"The youngest has a quick eye. Good restraint today.\"\n\nI gripped the handle until my nails bit in. The door closed behind the girl.",
+            "flag": "stayed-quiet"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "Noon of December 22 · Main hall",
+        "situation": "At noon the inspector came down. Inspector Sim, in a blue robe with a book satchel under his arm, swept his eyes once over the men standing in the yard. Two guards followed behind.\n\n\"Sim, sent down from the palace. I hear thirty thousand new coins move this evening. Before that, I'll look with my own eyes.\"\n\nClerk Jang bowed and opened a chest. The inspector's hand picked up a coin and held it to the light.\n\n\"...Six petals. The rule says seven, doesn't it?\"\n\nClerk Jang's face stiffened. He found his smile again right away. \"The die is new, so the strike runs a little soft. It's no copy.\"\n\nThe inspector turned his head and looked at me. \"Youngest coiner. Do you recall counting coins in this chest?\"\n\nEvery eye in the yard turned to me.",
+        "visual_prompt": "1883 Seoul royal mint main hall at midday, a royal inspector in a blue robe holding up a silver coin to the light, a nervous official beside an open chest of coins, a teenage apprentice called forward among the crowd, guards behind, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "day",
+          "people",
+          "interior",
+          "quiet",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Say it isn't one coin—several are off the rule, struck with a copy die",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I stepped forward and bowed.\n\n\"It isn't just one, sir. The coin I handled last night was light, and today I saw several in the chest. They were struck from a copy die.\"\n\nInspector Sim raised an eyebrow. \"A copy die? Do you know what those words mean?\"\n\nClerk Jang cut in. \"Inspector, the boy sat up all night counting and his eyes went...\"\n\n\"Be quiet.\" The inspector reached into the chest and picked up another coin. This time he held it out to me. \"Count the petals. Seven, or six?\"\n\nThe yard held its breath. I reached out and took the coin.",
+            "flag": "warned-inspector"
+          },
+          {
+            "id": "8B",
+            "label": "Answer that all of them were struck to the rule",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "I lowered my head. My neck felt like it wouldn't turn.\n\n\"...All struck to the rule.\"\n\nThe inspector looked at me a long while, then dropped the coin back in the chest. \"A sharp young coiner. Then write that in the register.\"\n\nClerk Jang clapped my shoulder with a satisfied smile. \"You heard him, Inspector. This boy counted the chest all last night. Not a doubt.\"\n\nThe inspector nodded, then looked down at the chest one more time. \"Then I'll count them myself.\" He drew a coin from his sleeve and held it up. \"Six petals, is it?\"\n\nEvery eye in the yard swung back to me. My feet wouldn't move.",
+            "flag": "said-fine"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Afternoon of December 22 · Side room",
+        "situation": "Inspector Sim sealed the chests and called me alone into the side room. There were only the two of us and one of his clerks.\n\n\"Whatever you said out there, if your words change in here, I cannot open this door. Write what you saw on this paper. If you saw nothing, write that.\"\n\nOn the sheet were six words already inked: Statement of the Youngest Coiner. The clerk stood with his back to the door.\n\n\"Your master Jin Manseok's seal is carved into the die register. The man whose seal is on it is punished with it. What is a youngest coiner hiding?\"\n\nThe oil lamp in the room burned low and thin.",
+        "visual_prompt": "1883 Seoul royal mint side room in afternoon, a royal inspector in a blue robe sliding a sheet of paper across a low desk toward a teenage apprentice, a clerk standing by the door, ink brush and oil lamp, tense quiet light, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "interior",
+          "quiet",
+          "desk",
+          "table",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Take the brush and write that you saw nothing out of order",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I took the brush and wrote one line on the sheet. 'I saw nothing out of the ordinary.'\n\nThe inspector picked up the sheet and read it for a long while. \"...I see.\" He folded it into his sleeve. \"Go and call the clerk.\"\n\nWhen I opened the door, Clerk Jang was waiting in the corridor. Without looking at me, the inspector said, \"The youngest says he saw nothing.\"\n\nA smile spread across Clerk Jang's face. The hand that passed my shoulder was heavy. I only managed to breathe again at the far end of the corridor.",
+            "flag": "recanted"
+          },
+          {
+            "id": "9B",
+            "label": "Ask him to let them strike one more coin from the official die",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I did not touch the brush. I lifted my eyes to the inspector.\n\n\"Inspector. Words only make an argument. Have them strike one more coin with the official die. If we build up the furnace now, one coin is possible.\"\n\nHe set down the brush and studied me. \"With your master's die?\"\n\n\"Yes. Eight parts silver to two of copper as the rule says, and one coin struck from the official die beside one from the chest. Then anyone can see whose word is true.\"\n\n\"...Not bad. Not with words, but with your hands.\" He called his clerk. \"Have the smelting room fired. Tonight this mint strikes one new coin again.\"\n\nThrough the door crack, Clerk Jang's hat moved in the corridor.",
+            "flag": "proposed-test"
+          },
+          {
+            "id": "9C",
+            "label": "Open the worn notebook and show him the December 14 entry in the die register",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "outcome_text": "I drew the worn notebook from my coat and opened it.\n\n\"Inspector, this is Old Man Jin's die register. Thirty years of it.\"\n\nMy finger rested on the last page. 'December 14. The clerk brings in a new spare die.' The letters were larger and shakier than the other lines.\n\nThe inspector took the notebook and read that line several times. \"One official die, you said—and a new spare came in. And on that date, six-petalled coins entered the chest.\" He closed it. \"Where did this come from?\"\n\n\"It was inside the die chest.\"\n\n\"...Inside the chest.\" The inspector smiled for the first time. \"Then you are the one who opened it.\"\n\nThe clerk by the door straightened up.",
+            "flag": "showed-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Evening of December 22 · Smelting room",
+        "situation": "While the inspector waited in the main hall, I ran to the smelting room. The furnace, cold since morning, was like a block of ice. The crucible was cold too.\n\n\"Strike one more coin from the official die and show me.\" That was the inspector's order. Eight parts silver, two copper, melted and struck to the rule.\n\nOld Man Jin pushed in the firewood. \"There's still life in the embers. Bring it up, quick. The inspector is waiting.\"\n\nI pressed down on what was left of the coals and blew in air. If I lost this fire, the new coins couldn't be melted down, and the flower couldn't be struck again. Inside the furnace, the flame hesitated.",
+        "visual_prompt": "1883 Seoul royal mint smelting room at evening, a teenage apprentice and an old master kneeling by a cold brick furnace blowing on embers, crucible with silver melting, orange firelight on soot-stained walls, winter night, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fire",
+          "interior",
+          "night",
+          "warm",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Light the dying furnace and bring it back to life.",
+          "hint": "Hold down the ember and wait for the gust to pass. (Keyboard: Enter)",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "The ember caught and spread, and the gaps between the wood turned orange. The silver in the crucible began to melt from the edges. Bubbles rose and red silver pooled. The old man ladled out one coin's worth and poured it into a round iron mould. He lifted the cooled blank and set it before the official die.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "lit-furnace"
+          },
+          "lose": {
+            "text": "A single gust put the ember out. The old man clicked his tongue and picked up the flint again. \"A man who can't light a fire can't strike a coin.\" With soot on his face, he brought the fire back himself.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I kept my hands off the furnace. The old man pushed me aside and pressed the ember down with his own hand. While the crucible warmed, I stood staring at the wall."
+          }
+        },
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Set the cooled blank under the official die and strike one new coin",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I set the cooled blank under the official die and pulled down the press handle. Clack, went the heavy sound.\n\nI held the new coin to the light. Seven petals. Clear as could be. Twenty dots sat in a neat ring around the rim.\n\n\"Look, Inspector. This is how the official die strikes.\"\n\nThe old man took the coin from my hand and looked at it for a long time. \"...This was the flower. The flower I cut, this was it.\"\n\nHe tapped my shoulder. \"This one coin came out of your hands. That's enough.\"\n\nFrom the main hall, footsteps were coming closer.",
+            "flag": "minted-true"
+          },
+          {
+            "id": "10B",
+            "label": "Tell Old Man Jin to melt this silver again before the inspector and speak for it",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I turned to the old man standing by the crucible.\n\n\"Sir, let's melt this silver again in front of the inspector. You tell him yourself what color good silver should be.\"\n\nHe looked at me for a moment, then nodded. \"Right. Thirty years I've looked at nothing but silver.\"\n\nHe ladled up the silver and carried it out under the light toward the main hall. I followed behind him. The red glow of the crucible crossed the yard.\n\n\"Inspector, this silver is red. It is not eight parts silver.\" The old man's voice rang all the way to the hall pillars.",
+            "flag": "called-witness"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Night of December 22 · Yard",
+        "situation": "Nine at night. We were moving the test coin and the chests toward the main hall when the yard broke into noise. Merchant Bae Deoksam was driving his cart toward the back gate. The cart was loaded with silver ingots, and beside it I caught sight of Clerk Jang's hat.\n\n\"There! The clerk's making off with the die!\"\n\nMen began to shout and give chase. Okdan stood in the polishing-room doorway looking toward me; Old Man Jin stood holding the yard lock.\n\nBae's cart caught on the back gatepost and stopped dead. He pulled the bronze die from the cart and raised it to throw it into the mud. If that broke in the dirt, why the flower had six petals could never be proved again.",
+        "visual_prompt": "1883 Seoul royal mint yard at night, a silver merchant's handcart jammed against the back gate post, the merchant lifting a bronze die to throw it into the mud, mint workers running with lanterns, an old master holding a gate lock, a teenage apprentice lunging forward, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "night",
+          "street",
+          "crowd",
+          "people",
+          "lantern"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Run out into the yard shouting to stop the cart and throw yourself at Bae",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I ran across the yard and caught the cart shaft.\n\n\"Stop that cart! Don't throw the die!\"\n\nBae swung his arm and shoved my shoulder. I hit the dirt on my knees but didn't let go of his sleeve. The bronze die slipped from his hand and rolled onto the grass. I got to it first and hugged it against my chest.\n\n\"You brat! Let go!\"\n\nThe men who'd followed pulled down the cart. Old Man Jin took the die and held it up under the lamp. \"One petal melted into the next. A copy die.\"\n\nThe blood drained from Bae's face. The yard didn't take long to go quiet.",
+            "flag": "chased-cart"
+          },
+          {
+            "id": "11B",
+            "label": "Tell Old Man Jin first to lock the back gate",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I ran, calling to Old Man Jin.\n\n\"Sir, lock the back gate first!\"\n\nHe turned the lock at once. With a clack, the back gate shut hard. Bae's cart jerked to a stop in front of it. He pulled the bronze die from the cart to throw it, but I was already a few paces ahead of him.\n\n\"Put it down, sir.\"\n\n\"Out of my way! You little...\"\n\nAs the men closed around him, Bae let the die fall. Old Man Jin picked it up and held it to the lamp. \"Look. The petals run together. Who called this the official die?\"\n\nBae leaned on the cart and sank to the ground.",
+            "flag": "locked-gate"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Night of December 22 · Main hall",
+        "situation": "When the noise in the yard died down, three things lay side by side in the main hall: the test coin, a coin from the chest, and the standard weight. The inspector pushed the balance scale toward me.\n\n\"Weigh it yourself. Let everyone see the hands of the youngest coiner.\"\n\nWhen the standard weight went on the pan, the needle pointed to the red line. When a coin from the chest went on, the needle trembled far below it. Two pun short.\n\nI had to catch the moment the needle passed the center and read the scale. If my hand shook, I couldn't read it at all.",
+        "visual_prompt": "1883 Seoul royal mint main hall at night, a brass balance scale on a wooden table with a silver coin and weight, a teenage apprentice steadying the scale needle, a royal inspector watching, lantern light and people in the background, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "interior",
+          "night",
+          "quiet",
+          "table",
+          "lantern"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Catch the moment the needle crosses the red line and read the weight.",
+          "hint": "Press when the marker enters the middle zone, or press Enter.",
+          "data": {
+            "target": 0.55,
+            "span": 0.12,
+            "period": 2000
+          },
+          "win": {
+            "text": "The needle stood straight on the red line at center. I held my breath and read. \"Official die coin, five don. Chest coin, four don eight pun.\" The inspector wrote the figures down. Two pun. A small difference—but it was where the copy die and the false silver had passed.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-light"
+          },
+          "lose": {
+            "text": "My hand shook and the needle swung to one side. I read the number twice. \"Watch the scale properly.\" The inspector took the balance himself and read it. His brow furrowed. \"Four don eight pun. Two pun light.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I lowered my hands from the scale. The inspector called his clerk to weigh it instead. The clerk called out the number three times. \"Four don eight pun.\" A stir went through the hall."
+          }
+        },
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Ask to pull ten coins from the chest and weigh them one by one",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I took ten coins from the chest and laid them on the scale pan one at a time.\n\n\"It isn't just one, Inspector. See for yourself.\"\n\nTen times the needle swung down. Not one coin reached the red line with the standard weight.\n\nThe inspector clicked his tongue. \"All ten light. Clerk, what did you do to thirty thousand coins?\"\n\nClerk Jang couldn't answer; he stepped back. Beside me, Old Man Jin said quietly, \"A student's hands see clearer than the master's.\"\n\nI put the ten coins back in the chest. My fingertips weren't shaking.",
+            "flag": "weighed-all"
+          },
+          {
+            "id": "12B",
+            "label": "Turn to Bae and demand he say where this silver came from",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "At the scale I turned and looked at Merchant Bae Deoksam.\n\n\"Sir, tell us yourself where this silver came from.\"\n\nThe hall went quiet. Bae stood in the crowd with his eyes lowered. \"...I—I put in silver according to the register.\"\n\n\"The register says a hundred nyang. The cart held ninety-six. Where did the four nyang go?\"\n\nHis mouth opened, then he looked at the inspector. The inspector stood with folded arms and nodded. \"Where the four nyang went—I'd like to hear it too.\"\n\nBae's knees buckled. Quietly, in a voice only two men could hear, he said, \"...The clerk told me to cast a die from the leftover silver.\"",
+            "flag": "asked-source"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "10 p.m., December 22 · Main hall",
+        "situation": "The inspector wrote two lines on the paper and laid down his brush. Once more the hall crowded with people. Old Man Jin, Okdan, Merchant Bae, Clerk Jang. All standing with mud on their shoes.\n\n\"Now I hear it last from your mouth. How the new coins came to be this way—start to finish, not one line left out.\"\n\nClerk Jang bored his stare into my back. A smile still lingered at his mouth. Whether I'd taken the envelope or not, that coin had stayed in my sleeve. And what I said now would decide whether my master's name went down too, and Okdan's hands with it.",
+        "visual_prompt": "1883 Seoul royal mint main hall at night, a royal inspector seated at a table writing, the mint master, a fifteen-year-old girl, a merchant and the accused official standing in a row, a teenage apprentice at the center speaking, lantern and candlelight, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "night",
+          "interior",
+          "people",
+          "lantern",
+          "shadow"
+        ],
+        "echoes": [
+          {
+            "flag": "kept-coin",
+            "label": "The new coin hidden in your sleeve, six petals on its face",
+            "line": "In my sleeve the coin pressed into my wrist. My fingertips still remember the gaps between the petals.",
+            "choice": {
+              "id": "13C",
+              "label": "Take the coin from your sleeve and lay it on the table",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I took the coin from my sleeve and laid it on the table.\n\n\"Inspector, this is the coin my nail caught the first night. Count the petals yourself.\"\n\nHe picked it up and held it to the light. \"...Six petals. Nineteen rim dots.\" He called Clerk Jang. \"Clerk. A coin from the sleeve of a seventeen-year-old boy is more faithful than the flower your die carved.\"\n\nClerk Jang's mouth twitched. He took a step back and snagged his coat on a chair."
+            }
+          },
+          {
+            "flag": "showed-master",
+            "label": "The coin the two of you saw by lamplight",
+            "line": "The old man was watching me from the corner. I remembered the petals the two of us had counted by the lamp that evening.",
+            "choice": {
+              "id": "13D",
+              "label": "Ask the old man to come forward and speak with you",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I looked at the old man in the corner.\n\n\"Sir. What you saw with me that night—say it here.\"\n\nAfter a long moment Old Man Jin took a step forward. His voice shook, but the words were clear. \"That night this old man held that coin to the lamp. Six petals. The official die does not cut that way. It is a bronze copy poured from a take.\"\n\nThe inspector took the old man's hand and laid it on the table. \"Jin Manseok. Thirty years of die craft—even I had heard of it. Today those thirty years saved you.\"\n\nClerk Jang's face went white."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Tell it all from the beginning — six petals, the bronze die, the envelope",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I began at the start. The petal my nail caught the first night, the flower with six petals under the lamp, the bronze die, the entry of December 14, the four nyang between a hundred and ninety-six. Each time I paused for breath, Clerk Jang's eyes clouded a little more.\n\n\"...And you offered me fifty nyang to keep my mouth shut.\"\n\nThe hall stirred. Clerk Jang struck the table. \"The boy's making it up! Inspector, this is...\"\n\n\"Clerk.\" The inspector cut him off. \"Made up or not, I will settle it with one coin from the furnace. Old Man Jin, can you bring up the fire?\"\n\nOld Man Jin stepped out from behind me and bowed. \"Any time.\"\n\nI looked down at the mould oil still stained in my palm.",
+            "flag": "told-all"
+          },
+          {
+            "id": "13B",
+            "label": "Lower your head and let the clerk do the talking",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "I lowered my head.\n\n\"...I think I miscounted from the night's counting. There was nothing out of order.\"\n\nThe inspector's eyes went cold. \"First it was six petals and all the rest, and now it's nothing at all?\"\n\nClerk Jang rushed in. \"The boy's mind went from staying up all night. Inspector, the dies and the chests all came out to the rule.\"\n\nThe inspector looked at me for a long moment, then around the hall. No one spoke. Okdan was staring at the wall; Old Man Jin had his eyes closed.\n\n\"...Then I go back to the chests.\" The inspector picked up his brush.\n\nClerk Jang patted my shoulder. There was no strength in the hand—but it was heavy all the same.",
+            "flag": "bowed-head"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "11 p.m., December 22 · The desk",
+        "situation": "The inspector unfolded a fresh sheet. At its head: Report on Copy-Die Striking at the Royal Mint Coining Workshop. At the bottom, two blank squares: the seal of mint master Jin Manseok, and the seal of the youngest coiner who had spoken tonight.\n\n\"The clerk is already held. When your seal goes on this paper, this paper goes to the palace.\" The inspector slid the seal toward me. \"Stamp it with your own hand.\"\n\nOld Man Jin nodded beside me. Behind me, Okdan drew a sharp breath. Lift the seal and my name is carved into the record. Whether I still had a place in this mint after tonight rested on the same square.",
+        "visual_prompt": "1883 Seoul royal mint main hall at late night, a blank official report sheet on a wooden desk beside a red ink pad and a carved seal, an old master and a royal inspector watching a teenage apprentice's hand, candlelight, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "interior",
+          "table"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp the seal in the 'Coiner' square on the report.",
+          "hint": "Drag the seal into the square, then press and release when the marker is centered.",
+          "data": {
+            "x": 0.68,
+            "y": 0.7,
+            "pressLabel": "Stamp the coiner's seal"
+          },
+          "win": {
+            "text": "The seal came down square in the box. The red letters were crisp. 'Coiner Yun Soedol.' The inspector lifted the sheet and dried it with his breath. \"This one line is this mint's record for today.\" Behind my back, Old Man Jin looked at that seal for a long time. The old man's shoulders dropped a little.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-report"
+          },
+          "lose": {
+            "text": "The seal came down outside the box and smeared. The inspector lifted the sheet, looked at it, and held out a fresh one. \"Is your hand shaking? Stamp it again.\"",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't take the seal. Old Man Jin quietly took it from my hand and stamped it with his own name."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Take up the seal and say you'll stamp it under your own name",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I picked up the seal and pressed it into the red ink pad.\n\n\"I'll stamp it under my own name. What I saw tonight was mine—I'll answer for it.\"\n\nThe seal came down hard on the paper. 'Coiner Yun Soedol.' My name went onto an official record for the first time.\n\nThe inspector lifted the sheet, blew the ink dry, and smiled. \"A name on the record at seventeen. Good. When this reaches the palace, you're no longer the youngest.\"\n\nBehind me, Old Man Jin tapped my shoulder once. The strength in his knuckles was very small.",
+            "flag": "stamped-true"
+          },
+          {
+            "id": "14B",
+            "label": "Push the seal to Old Man Jin and tell him to stamp it",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "I pushed the seal toward Old Man Jin.\n\n\"You stamp it, sir. The die is your thirty years.\"\n\nHe looked at me for a moment, then took the seal and stamped his own name. 'Mint Master Jin Manseok.' The red letters leaned slightly.\n\nThe inspector looked from one of us to the other and nodded. \"The master's name stands in front. That's how a mint lasts thirty years.\"\n\nThe old man set down the seal. \"Inspector. Please write the boy's name beside it. He is the one who opened the die chest.\"\n\nThe inspector took up his brush and wrote my name on the next line. His fingertips shook more than the old man's.",
+            "flag": "master-signed"
+          },
+          {
+            "id": "14C",
+            "label": "Write tonight's weights in the notebook's blank page and stamp above it",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "outcome_text": "I took the worn notebook from my coat and opened it to the blank page.\n\n\"Inspector, let me write one line before I stamp.\"\n\nOn the page I wrote tonight's weights. 'Official die coin, five don. Chest coin, four don eight pun. Night of December 22.' Then I pressed the seal down over it.\n\nThe inspector set notebook and report side by side, looked at them, and after a while said, \"A coiner who writes down the weights is a first for me. This notebook goes to the palace with the report.\"\n\nOld Man Jin looked at the notebook in my hand, then nodded slowly. \"That notebook is yours now.\"\n\nBehind me, Okdan gave a small laugh mixed with tears.",
+            "flag": "notebook-sealed"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Dawn of December 23 · Royal Mint gate",
+        "situation": "Dawn. Snow had begun to fall, a little at a time. The inspector set Clerk Jang and Merchant Bae in a cart and left for the palace. The thirty thousand coins stayed sealed in the hall. They would be counted again, and only what the official die had struck would go on to the palace.\n\nOld Man Jin stood at the gate watching the cart shrink down the road. \"I'll cut new dies myself. Give me a week at the steel, and seven petals will live again.\"\n\nOkdan stood in the doorway blowing on her hands. My own hands shook with the cold. Until yesterday I was the youngest, counting coins by the hour. This dawn I stood where that counting changed.",
+        "visual_prompt": "1883 Seoul royal mint gate at dawn, light snow falling, a cart carrying two bound men receding down the road, an old coin master and a fifteen-year-old girl standing by the gate, a teenage apprentice watching, warm lantern against blue winter dawn, cinematic period realism",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "dawn",
+          "snow",
+          "gate",
+          "people",
+          "hope"
+        ],
+        "echoes": [
+          {
+            "flag": "told-okdan",
+            "label": "Okdan, counting petals with hands raw from lye",
+            "line": "Okdan stood in the doorway blowing on her hands. I remembered her finger counting the petals in the polishing room yesterday.",
+            "choice": {
+              "id": "15C",
+              "label": "Tell Okdan that when the new die comes, she gets the first chest to polish",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -2,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I held out my hand to Okdan.\n\n\"When the new die comes, the first chest to polish is yours.\"\n\nShe blew on her frozen hands and grinned. \"Really? The coins I polish go to the palace?\"\n\n\"They do. Polish those seven petals till they shine.\"\n\n\"What will you do?\"\n\n\"I'm going to learn to cut that flower.\"\n\nShe took my hand and held it tight. Her lye-cracked palm was warm. Snow settled silently in her hair."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Say you want to learn how to cut a new die",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I bowed before the old man.\n\n\"Sir. I want to learn to cut a new die.\"\n\nHis eyes went wide. \"A die? It's ten times harder than counting coins.\"\n\n\"I want to cut seven petals with my own hands.\"\n\nHe looked at me a long while, glanced once at the cold beyond the gate, and burst out laughing. \"...Good. Come here.\"\n\nFrom his belt he drew a small steel chisel and pressed it into my hand. Cold iron met my palm. \"You'll cut the first petal wrong. Cut it anyway.\"\n\nIn the snow before the gate, I closed my hand tight around the chisel.",
+            "flag": "asked-engraver"
+          },
+          {
+            "id": "15B",
+            "label": "Say you'll learn three more years under the old man",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "I bowed my head before the old man.\n\n\"I'll learn three more years under you, sir.\"\n\nHe took out a pipe and lit it. He drew one deep breath, let it out, and said, \"Three years won't teach you to cut one petal.\"\n\n\"Then I'll learn five.\"\n\nHe gave a dry laugh. \"...You're the boy your father sent me, all right.\"\n\nHe locked the gate behind us and walked toward the punching room, nudging my shoulder as he went. \"Go boil some water. Dawn's nearly gone.\"\n\nI followed him. Under my feet the snow creaked.",
+            "flag": "stayed-humble"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "1883-jeonhwan",
+      "title": "The Sixth Petal",
+      "hint": "Keep the six-petalled coin to the end, stack four or more honest choices, and stand before the report with the worn notebook in hand.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The Die Register of Twenty-Two Years",
+      "description": "Inspector Sim bound Old Man Jin's thirty-year notebook and Soedol's two pun of weight into the report and sent them up to the palace. The inquiry climbed back twenty-two years to a delivery of bad silver in the mint's early days. Merchant Bae closed his silver shop; Clerk Jang, stripped of his office, was punished heavily. Yun Soedol was put in charge of cutting new dies and brought seven petals back to life in the steel. On the first die he cut, he struck one tiny extra dot beneath the petals. Only three people knew of that dot: him, Okdan, and Old Man Jin.",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "Seven Petals",
+        "description": "Inspector Sim recounted all thirty thousand coins and sent only those struck from the official die to the palace; the two thousand copy-die coins were melted in the mint yard. Clerk Jang and Merchant Bae lost their posts and repaid the silver. That winter Yun Soedol received the coiner's seal, and from the following spring he learned to cut new dies. Old Man Jin stepped down after watching seven petals live again and print on paper. Okdan became the eldest in the polishing room. The cleanest hands in the mint were always at the seat where she sat.",
+        "condition": {
+          "min_stats": {
+            "reputation": 63,
+            "luck": 62
+          }
+        }
+      },
+      "normal": {
+        "title": "The Weight of Two Pun",
+        "description": "The inspector had every chest counted again, and two thousand coins struck from the copy die were melted. Clerk Jang was dismissed; Merchant Bae paid back the silver and was driven out. Old Man Jin stayed on as keeper of the seals rather than the dies. Yun Soedol remained at the mint, counting as the youngest coiner for three more years. The six-petalled coins disappeared from the world, but the weight of two pun he had held in his palm stayed in his fingertips all through his seventeenth year.",
+        "condition": {
+          "min_stats": {
+            "reputation": 48
+          }
+        }
+      },
+      "bad": {
+        "title": "The Cracked Die",
+        "description": "Soedol bowed his head, and the report read: thirty thousand coins, official die. A month later the chests came back from the palace. Six petals would not hide whether the silver was melted or the flower struck again. The mint gathered up every die, and Clerk Jang laid the blame on the youngest. Yun Soedol lost his name in the mint and became an errand boy at a silver shop outside the South Gate of Hanyang. One night, passing the furnace, he saw a six-petalled flower rise for a moment out of the melting coins.",
+        "condition": {}
+      }
+    }
+  }
+}
