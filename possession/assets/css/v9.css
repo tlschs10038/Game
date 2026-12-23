@@ -28,6 +28,7 @@ body.is-title main.wrap { max-width: none; padding: 0; margin: 0; }
 /* =========================== ① 타이틀 스크린 =========================== */
 #screen-start.title {
   position: relative;
+  z-index: 5; /* isolation stacking context must sit above #start-below so sheets opened after scrolling are not painted under it */
   width: 100%;
   min-height: 100svh;
   overflow: hidden;
