@@ -264,7 +264,19 @@ async function loadGame(entry, index) {
   state.challengeCleared = !!readCleared(localStorage, entry.date);
   document.body.dataset.ready = '1';
   applySeo(game, entry, index);
+  syncLangLinks(entry.date);
   renderStart();
+}
+
+/** 지난 날짜를 보는 중에는 언어 전환 링크에도 같은 날짜를 넘긴다. */
+function syncLangLinks(date) {
+  const wanted = new URLSearchParams(location.search).get('date');
+  if (!wanted || !date) return;
+  document.querySelectorAll('a.lang').forEach((a) => {
+    const href = a.getAttribute('href') || '';
+    const cut = href.split('?')[0];
+    a.setAttribute('href', `${cut}?date=${encodeURIComponent(date)}`);
+  });
 }
 
 function showBootError(e, wanted) {

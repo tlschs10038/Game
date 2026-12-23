@@ -33,8 +33,8 @@
   },
   "game_data": {
     "era_title": "1936, Gaeseong: The Youngest Appraiser at Songdo Ginseng House",
-    "era_hook": "A hundred roots of cheonsam, three thousand won down. On the root's neck he touched was a thin healed scar.",
-    "era_intro": "November 1936, Gaeseong.\n\nBefore the first snow, the Gaeseong market is thick with the smell of steaming red ginseng. Every year around this time, Songdo Ginseng House picks the cheonsam it will send up to Gyeongseong. Here they call me the youngest appraiser. What's an appraiser? I brush the dirt off roots, feel them with my fingers, and when the old man says his eyes are dim, I do his looking for him. My name is Kang Dushik. I'm seventeen this year.\n\nThree years ago my father died, and ever since I've eaten my meals at this house. My father was a ginseng-field keeper. I remember the cracks on the back of his hand. A six-year root takes six years. You plow the earth six times, take six snows, and survive six winters.\n\nThen on the night of November 8, as I brushed the soil off the last crate, my fingernail caught on something. Right in the middle of the body of a thick, fine root — a thin mark no wider than a layer of nail. A place where someone had cut and reattached, and the flesh had healed.\n\nThe down payment was already six hundred won. A hundred roots of cheonsam, a three-thousand-won deal. My monthly pay is eighteen won.",
+    "era_hook": "A hundred roots of cheonsam, three thousand won down. Where his fingers brushed the root's neck, someone had grafted it and left a thin healed scar.",
+    "era_intro": "November 1936, Gaeseong.\n\nBefore the first snow, the Gaeseong market is thick with the smell of steaming red ginseng. Every year around this time, Songdo Ginseng House picks the cheonsam it will send up to Gyeongseong. Here they call me the youngest appraiser. What's an appraiser? I brush the dirt off roots, feel them with my fingers, and when the old man says his eyes are dim, I do his looking for him. My name is Kang Dushik. I'm seventeen this year.\n\nThree years ago my father died, and ever since I've eaten my meals at this house. My father was a ginseng-field keeper. I remember the cracks on the back of his hand. A six-year root takes six years. You plow the earth six times, weather six snows, and survive six winters.\n\nThen on the night of November 8, as I brushed the soil off the last crate, my fingernail caught on something. Right in the middle of the body of a thick, fine root — a thin mark thinner than a fingernail. A place where someone had cut and reattached, and the flesh had healed.\n\nThe down payment was already six hundred won. A hundred roots of cheonsam, a three-thousand-won deal. My monthly pay is eighteen won.",
     "era_visual_style": "1936 Gaeseong Korea ginseng trading house, teenage apprentice inspecting ginseng roots, red ginseng steaming cauldron, wooden ledger room, cloth coats and paper lanterns, early winter snow, cinematic period realism",
     "visual_era": "modern_korea",
     "trending_keywords_used": [
@@ -572,7 +572,7 @@
                 "mk-lantern"
               ]
             },
-            "outcome_text": "Instead of answering, I took the oil lantern from my coat and lit it. Boss Song knitted his brows.\n\n\"What are you doing, in broad daylight...\"\n\nI played the light over the drawer beside the desk. He lunged to push it shut, but my hand got to the clasp first.\n\nOn the drawer's bottom lay one crumpled slip of paper. In Boss Song's fine hand it read: 'Hwang Deoksu — grafted roots 10, one won per root, Park. Inspection Gyeongseong-bound Nov 10.'\n\nWhen I straightened with the slip in my hand, Boss Song's face went white as blank paper.\n\n\"...Where did you get that. That's just my scribble.\"\n\n\"If it's a scribble, I'll go do some talking about it. Tonight at Gaeseong Station.\"\n\nHis hand caught my sleeve, then dropped away without strength.",
+            "outcome_text": "Instead of answering, I took the oil lantern from my coat and lit it. Boss Song knitted his brows.\n\n\"What are you doing, in broad daylight...\"\n\nI played the light over the drawer beside the desk. He lunged to push it shut, but my hand got to the clasp first.\n\nOn the drawer's bottom lay one crumpled slip of paper. In Boss Song's fine hand it read: 'Hwang Deoksu — grafted roots 10, one won per root, Park. Inspection Gaeseong Station, Nov 10.'\n\nWhen I straightened with the slip in my hand, Boss Song's face went white as blank paper.\n\n\"...Where did you get that. That's just my scribble.\"\n\n\"If it's a scribble, I'll go do some talking about it. Tonight at Gaeseong Station.\"\n\nHis hand caught my sleeve, then dropped away without strength.",
             "flag": "found-ledger"
           }
         ]
@@ -751,7 +751,7 @@
         "turn": 13,
         "is_issue_event": true,
         "scene": "9 p.m., November 10 · Gaeseong Station waiting room",
-        "situation": "The pot they set back on the stove boiled hard for thirty minutes. When the lid came off, the smell rolled through the waiting room.\n\n\"There's a sweet smell here. The ninety roots are sweet.\" The stationmaster spoke first. Inspector Seo drew in the scent, then put the lid back.\n\n\"Twenty roots give off raw grass.\"\n\nHe turned his head. In the platform lights only half his face showed.\n\n\"When this house first brought me in, the youngest appraiser told me there were grafted roots in this crate. Merchant Hwang said the boy had swapped the roots. I'd like the truth of it settled in this room, right now.\"\n\nBoss Song opened his mouth and closed it. Merchant Hwang shot a glare sideways, and Old Man Choe stood watching me with both hands tucked in his sleeves.\n\n\"Dushik, was it. You speak.\"",
+        "situation": "The pot they set back on the stove boiled hard for thirty minutes. When the lid came off, the smell rolled through the waiting room.\n\n\"There's a sweet smell here. The ninety roots are sweet.\" The stationmaster spoke first. Inspector Seo drew in the scent, then put the lid back.\n\n\"Ten roots give off raw grass.\"\n\nHe turned his head. In the platform lights only half his face showed.\n\n\"When this house first brought me in, the youngest appraiser told me there were grafted roots in this crate. Merchant Hwang said the boy had swapped the roots. I'd like the truth of it settled in this room, right now.\"\n\nBoss Song opened his mouth and closed it. Merchant Hwang shot a glare sideways, and Old Man Choe stood watching me with both hands tucked in his sleeves.\n\n\"Dushik, was it. You speak.\"",
         "visual_prompt": "1936 Gaeseong railway waiting room at night, an open steaming cauldron on a brazier in the center, an inspector looking down at a teenage apprentice, a merchant and a middle-aged boss flanking, old appraiser in shadow, warm lamplight and cold blue windows, cinematic period realism",
         "visual_category": "event",
         "visual_group": "crowd",
@@ -1002,7 +1002,7 @@
     "secret_achievement": {
       "id": "1936-samjang",
       "title": "The Scar on the Neck",
-      "hint": "Follow the graft scar to the end, stack four or more honest choices, and carry Old Man Choe's oil lantern all the way.",
+      "hint": "Follow the graft scar to the end, make four or more honest choices, and carry Old Man Choe's oil lantern all the way.",
       "condition": {
         "min_stats": {
           "reputation": 58
@@ -1015,7 +1015,7 @@
     },
     "hidden_ending": {
       "title": "The Fire of Twenty Years Ago",
-      "description": "The inspector passed the new sheet to the association with Old Man Choe's twenty-year-old appraisal sheets and the slip Dushik found under the lantern in Boss Song's desk. The inquiry climbed back to the accident on the tracks at Gaeseong Station twenty years before. Boss Song gave up the house; Keeper Park got his back wages and plowed his field again that spring. Old Man Choe put out the hall's oil lantern for the first time. Dushik became an assistant at the inspection office, walked the fields around Gaeseong counting necks, and wherever he passed, the seal of 'cheonsam' went down without a lie.",
+      "description": "The inspector passed the new sheet to the association with Old Man Choe's twenty-year-old appraisal sheets and the slip Dushik found under the lantern in Boss Song's desk. The inquiry climbed back to the accident on the tracks at Gaeseong Station twenty years before. Boss Song put the shop up for sale; Keeper Park got the root money he was owed and plowed his field again that spring. Old Man Choe put out the hall's oil lantern for the first time. Dushik became an assistant at the inspection office, walked the fields around Gaeseong counting necks, and wherever he passed, the seal of 'cheonsam' went down without a lie.",
       "condition": {
         "min_stats": {
           "reputation": 68,
@@ -1033,7 +1033,7 @@
     "endings": {
       "legendary": {
         "title": "Ninety Roots of Cheonsam",
-        "description": "Inspector Seo sent only the ninety roots of cheonsam to Gyeongseong and handed the ten over to the association. Boss Song gave up the house that winter, and Old Man Choe took the appraiser's seat again. The next year Kang Dushik entered the inspection office as its youngest assistant, walking the fields around Gaeseong counting necks. Gyehwa's pot got a name for the best smell in Gaeseong. Keeper Park was paid his back wages and plowed his field again that spring. That winter the snow on the Gaeseong Station platform came unusually thick.",
+        "description": "Inspector Seo sent only the ninety roots of cheonsam to Gyeongseong and handed the ten over to the association. Boss Song put the shop up for sale that winter, and Old Man Choe took the appraiser's seat again. The next year Kang Dushik entered the inspection office as its youngest assistant, walking the fields around Gaeseong counting necks. Gyehwa's pot got a name for the best smell in Gaeseong. Keeper Park got the root money he was owed and plowed his field again that spring. That winter the snow on the Gaeseong Station platform came unusually thick.",
         "condition": {
           "min_stats": {
             "reputation": 63,
@@ -1043,7 +1043,7 @@
       },
       "normal": {
         "title": "An Eye for the Neck",
-        "description": "The ten roots were confiscated and the ninety passed. Boss Song paid his fine and kept the house running; Hwang Deoksu never showed his face in Gaeseong again. Kang Dushik stayed on as the youngest appraiser. Old Man Choe still said his eyes were dim, but only when Dushik wrote out an appraisal sheet did he lift his head from the chair by the stove. Half of Keeper Park's field was left. With that half, he began again.",
+        "description": "The ten roots were confiscated and the ninety passed. Boss Song paid his fine and kept the shop running; Hwang Deoksu never showed his face in Gaeseong again. Kang Dushik stayed on as the youngest appraiser. Old Man Choe still said his eyes were dim, but only when Dushik wrote out an appraisal sheet did he lift his head from the chair by the stove. Half of Keeper Park's field was left. With that half, he began again.",
         "condition": {
           "min_stats": {
             "reputation": 48

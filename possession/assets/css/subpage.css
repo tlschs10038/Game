@@ -803,3 +803,8 @@ body.sub .center-page .btn { min-width: 44px; }
   body.sub .entry:hover .entry__thumb img,
   body.sub .card a:hover .card__thumb img { transform: none; }
 }
+
+/* 공략 페이지의 다른 시대 링크 — 모바일에서 손가락으로 누르기 쉽게 32px 이상 */
+body.sub.guide .prose li a,
+body.sub.guide .prose > p > a { display: inline-flex; align-items: center; min-height: 32px; padding: 3px 2px; }
+body.sub.guide .prose li { margin: 1px 0; }

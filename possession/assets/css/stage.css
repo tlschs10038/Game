@@ -1065,6 +1065,7 @@ body.is-playing #screen-npc #btn-npc-next { width: 100%; min-height: 52px; borde
   top: calc(12px + env(safe-area-inset-top));
   transform: translate(-50%, -140%);
   z-index: 90;
+  width: max-content;
   max-width: min(94vw, 440px);
   padding: 7px 14px 7px 9px;
   display: flex;
@@ -1096,7 +1097,7 @@ body.is-playing #screen-npc #btn-npc-next { width: 100%; min-height: 52px; borde
 .toast--gain .toast__icon { background: rgba(111, 208, 184, .18); color: #a9ffdf; }
 .toast--loss .toast__icon { background: rgba(224, 90, 65, .2); color: #ffb4a3; }
 .toast--trophy .toast__icon { background: rgba(247, 227, 180, .24); color: #ffe9a8; }
-.toast__body { display: flex; align-items: baseline; gap: 7px; white-space: nowrap; }
+.toast__body { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 7px; row-gap: 2px; min-width: 0; white-space: normal; overflow-wrap: anywhere; }
 .toast__body b { font-size: 12.5px; font-weight: 700; }
 .toast__body span { font-size: 11.5px; color: rgba(255, 255, 255, .62); }
 
