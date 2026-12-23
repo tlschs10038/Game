@@ -46,7 +46,7 @@ async function boot() {
 }
 
 function render(items) {
-  countEl.textContent = isEN ? `${items.length} stories` : `${items.length}편`;
+  countEl.textContent = isEN ? `${items.length} ${items.length === 1 ? 'story' : 'stories'}` : `${items.length}편`;
   emptyEl.hidden = items.length !== 0;
   if (!items.length) {
     listEl.innerHTML = '';

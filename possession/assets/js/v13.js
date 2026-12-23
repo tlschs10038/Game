@@ -476,7 +476,7 @@ export function createExtras(api) {
         lead.textContent = this.filter === 'all'
           ? t('eps.lead', { n: Math.max(0, this.total - 1) })
           : pick(`${catLabel(this.filter)} ${shown}편 · 달·주차별로 묶어 봅니다`,
-                 `${catLabel(this.filter)} · ${shown} stories, grouped by month and week`);
+                 `${catLabel(this.filter)} · ${shown} ${shown === 1 ? 'story' : 'stories'}, grouped by month and week`);
       }
       const totalEl = $('#eps-total');
       if (totalEl) totalEl.textContent = String(shown);

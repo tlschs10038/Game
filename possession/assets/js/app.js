@@ -46,7 +46,7 @@ import { createStage3D } from './stage25d.js';
 import { plateFor } from './plates.js';
 import { secretStampFor, noteSecret, readSecrets, SKY_SECRET_LUCK } from './secrets.js';
 import { cluesFor, scanFor, evidenceFor, setBonus, setProgress } from './clues.js';
-import { createExtras } from './v13.js';
+import { createExtras } from './v13.js?v=2';
 
 const $ = (sel) => document.querySelector(sel);
 const STAT_LABEL = {
