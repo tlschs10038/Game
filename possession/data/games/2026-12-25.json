@@ -1,0 +1,1040 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-25",
+    "date": "2026-12-25",
+    "generated_at": "2026-12-24T23:40:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "2054년 심해 기지, 산소 밸브를 쥔 막내 정비사",
+    "meta_description": "수심 4,200미터. 철수 수송정이 18시간 지연된 밤, 제3 격벽 산소 밸브가 열렸다. 기지 로그에는 내 사번 0417이 찍혀 있다.",
+    "keywords": [
+      "2054년 심해 기지",
+      "심해 시추 기지",
+      "산소 밸브",
+      "사번 0417",
+      "시대 빙의"
+    ],
+    "og_title": "2054년 심해 기지, 산소 밸브를 쥔 막내 정비사",
+    "og_description": "철수 수송정은 오지 않고, 산소는 새고, 범인은 나로 찍혔다. 열다섯 장면의 심해 미스터리.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-25"
+  },
+  "sns_promo_post": {
+    "text": "2054년 수심 4,200미터 심해 기지. 철수 수송정이 18시간 늦은 밤, 산소 밸브가 열렸고 로그엔 내 사번이 찍혔다. 열다섯 장면. #살아본적없는오늘 #2054심해기지 #심해기지",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#2054심해기지",
+      "#심해기지"
+    ]
+  },
+  "game_data": {
+    "era_title": "2054년 심해 기지, 산소 밸브를 쥔 막내 정비사",
+    "era_hook": "로그에는 내 사번이 찍혔다. 그 시각 나는 침대에 있었다.",
+    "era_intro": "2054년 12월, 태평양 해구 수심 4,200미터.\n\n바다 밑에 박힌 기지 '심연 4200'은 돔 셋과 격벽 넷으로 이뤄져 있다. 작업동, 거주동, 시추동. 바깥 물압은 420기압이고, 문 하나를 여닫을 때마다 귀가 먹먹해진다. 여기서 3년째 해저면을 뚫어 코어를 뽑고 있다. 본사 한빛해저자원은 그 코어를 '차세대 에너지 자원'이라고 불렀다.\n\n나는 이 기지의 막내 정비사다. 한도경, 스물넷, 사번 0417. 산소 라인과 밸브, 배관을 고친다. 선배들은 나를 이름 대신 '막내'라고 부른다.\n\n기관장 조만수는 삼십 년을 해양 플랜트에서 산 사람이다. 그가 늘 하는 말이 있다. \"물 밑에서는 소리가 먼저 죽는다. 그래서 여기선 눈으로 봐야 한다.\"\n\n오늘 밤, 철수 수송정이 태풍 너울에 걸려 열여덟 시간 밀렸다. 기지 인원은 여덟. 산소는 나흘 치가 남았다. 그런데 새벽 두 시 십오 분, 제3 격벽 산소 라인 경보가 울렸다.\n\n밸브실 단말기에는 한 줄이 떠 있었다. '산소 라인 개방 — 02:13 — 사번 0417.'\n\n그 시각, 나는 침대에 누워 있었다.",
+    "era_visual_style": "2054 deep-sea drilling station on the Pacific abyssal floor, pressure domes, bulkheads, oxygen pipes, crew in orange coveralls, cold blue emergency light and amber lamps, condensation, cinematic sci-fi thriller",
+    "visual_era": "sci_future",
+    "trending_keywords_used": [
+      "2054년 심해 기지",
+      "심해 산소 밸브",
+      "사번 0417"
+    ],
+    "starting_stats": {
+      "health": 46,
+      "wealth": 36,
+      "luck": 42,
+      "reputation": 36
+    },
+    "game_over_reason": "산소가 떨어지거나, 사고 책임자로 몰려 수송정에 오르지 못하면 이 바다 밑에서 끝난다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "12월 24일 02:15 · 제3 격벽 밸브실",
+        "situation": "경보음은 뼈를 타고 올라왔다. 거주동 침대에서 뛰쳐나와 복도를 달리는데, 발바닥에 찬 기지 바닥이 붙을 듯했다.\n\n제3 격벽 밸브실. 산소 라인 손잡이가 반 바퀴쯤 열려 있었다. 틈으로 새어 나온 산소가 시큼하게 코를 찔렀다. 벽면 단말기 화면이 붉게 깜빡였다.\n\n'제3 격벽 산소 라인 개방 — 02:13 — 사번 0417.'\n\n내 사번이다. 스물넷, 막내 정비사 한도경. 그 시각 나는 거주동 침대 위에서 잤다. 꿈도 안 꿨어야 할 시간에 내 사번이 여기 찍혀 있었다.\n\n\"막내.\"\n\n뒤에서 기관장 조만수가 서 있었다. 작업복 위에 잠옷 재킷을 걸친 채, 손전등을 내 얼굴로 비췄다. 노인의 눈이 어두웠다.\n\n\"이게 네 사번이냐.\"",
+        "visual_prompt": "2054 deep-sea valve room at night, a young Korean mechanic in orange coverall staring at a glowing alarm terminal showing a staff number, an oxygen pipe valve partly open venting frosty mist, an older chief with a flashlight behind him, blue and red emergency light, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "night",
+          "closeup",
+          "machine"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "제가 아닙니다. 그 시각 침대에 있었습니다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 손전등 불빛을 정면으로 받으며 말했다.\n\n\"제가 아닙니다. 두 시 십삼 분이면 저는 침대에 있었습니다.\"\n\n기관장은 대답 없이 단말기를 한참 들여다봤다. 화면 속 시각이 깜빡였다.\n\n\"…밸브실 출입문도 같은 시각에 네 카드로 열렸다. 카드는 어디 있나.\"\n\n\"침대 옆 벽에 걸어 뒀습니다.\"\n\n\"가서 가져와라. 그리고 아무도 만지지 마라.\" 그가 손전등을 내리고 목소리를 낮췄다. \"내가 이 기지에서 삼십 년을 봤는데, 새벽에 혼자 열리는 밸브는 처음 본다.\"",
+            "flag": "said-innocent"
+          },
+          {
+            "id": "1B",
+            "label": "일단 로그부터 다시 확인한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 대답 대신 단말기 앞으로 몸을 붙였다. 손가락이 차가웠다.\n\n\"기관장님, 잠깐만요. 로그를 처음부터 다시 봅시다.\"\n\n\"내가 묻는 말에 대답부터…\"\n\n\"개방 명령은 원격입니다. 수동 손잡이는 돌린 흔적이 없어요. 누가 단말 밖에서 열었다는 뜻입니다.\"\n\n기관장이 내 어깨 너머로 화면을 들여다봤다. 그는 잠깐 숨을 멈추더니 낮게 웃었다.\n\n\"제법이군. 쫓겨날 놈이 먼저 증거부터 찾나.\" 그가 손전등을 끄고 벽 쪽을 가리켰다. \"감사관이 곧 내려온다. 그 전에 네가 본 걸 네 입으로 말해라. 나는 못 들은 걸로 하지.\"",
+            "flag": "checked-log"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "12월 24일 02:40 · 거주동 상황실",
+        "situation": "상황실에는 이미 사람이 둘 있었다. 기관장과, 감사관 노하은.\n\n노 감사관은 본사 안전감사실에서 사흘 전 내려왔다. 철수 지휘를 맡고 있었다. 그녀는 사번 발급 대장을 화면에 띄운 채 나를 봤다.\n\n\"사번 0417. 발급은 육 개월 전, 발급자 기관장 조만수. 출입문 로그도 밸브 개방과 같은 시각, 같은 카드.\"\n\n\"저는…\"\n\n\"두 시 십삼 분에 당신 카드가 밸브실 문을 열었다. 두 시 십오 분에 경보가 울렸다. 설명할 수 있습니까?\"\n\n기관장이 팔짱을 낀 채 입을 열었다. \"마스터 키는 내가 관리한다. 사고가 나면 내 이름도 같이 오른다.\"\n\n문가에 지질 연구원 임채원이 서 있었다. 그녀가 무언가 말하려다 입을 다물었다. \"…아니에요. 산소 얘기가 아니고, 그 구역 공기가 조금…\"\n\n말이 잘렸다. 상황실의 공기가 더 차가워졌다.",
+        "visual_prompt": "2054 deep-sea briefing room in emergency light, a cold Korean female inspector in grey pointing at a personnel log on a wall screen, an elderly chief with crossed arms, a young mechanic in orange coverall, a female geologist at the doorway, blue screens, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "office",
+          "screen",
+          "interior"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "내 카드를 감사관에게 맡긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 목에서 카드를 떼어 상황실 탁자에 놓았다.\n\n\"맡기겠습니다. 복제됐는지 확인해 보십시오. 저는 어젯밤 두 시 십오 분 전까지 침대에 있었습니다.\"\n\n노 감사관은 카드를 집어 들고 가장자리를 손톱으로 훑었다. \"현장에 있던 사람이 증거를 먼저 내밀면 보통 두 가지입니다. 진짜 결백하거나, 아주 대담하거나.\"\n\n\"어느 쪽이라고 보십니까.\"\n\n\"아직 모르지요.\" 그녀는 카드를 자기 재킷 안주머니에 넣었다. \"오전 여덟 시에 수송정이 옵니다. 그전에 내 결론이 나와야 해요.\"\n\n기관장이 내 뒤에서 작게 혀를 찼다.",
+            "flag": "handed-card"
+          },
+          {
+            "id": "2B",
+            "label": "카드 분실·복제 이력부터 확인하라고 요구한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "나는 한 걸음 물러서서 말했다.\n\n\"감사관님, 사번 기록이 사고의 시작이면 기록 자체를 확인해야 합니다. 이 카드가 언제 마지막으로 복제됐는지, 마스터 키 사용 기록은 어떻게 남는지 보여 주십시오.\"\n\n노 감사관의 눈이 가늘어졌다. \"영리하군요. 하지만 영리한 사람이 증거를 다룹니다.\"\n\n그래도 그녀는 단말을 돌려 출입 기록표를 열었다. 마스터 키 사용 줄이 하나 깜빡였다. 밸브실 문은 내 카드로 열렸는데, 그 앞줄은 비어 있었다.\n\n\"이 빈 줄은 뭐죠?\"\n\n\"…표시 오류일 겁니다.\" 그녀가 화면을 껐다. 꺼지는 속도가 너무 빨랐다.",
+            "flag": "asked-trace"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "12월 24일 03:00 · 제3 격벽 밸브실",
+        "situation": "감사관이 자리를 비운 사이 나는 밸브실 안으로 돌아왔다. 손전등 빛이 원통형 배관을 따라 미끄러졌다.\n\n산소 라인 손잡이 앞에는 수동 조작을 막는 강철 보호 덮개가 내려와 있었다. 덮개 오른쪽에 세 자리 번호 자물쇠가 달려 있다. 문틀 명판에는 기지 이름과 숫자가 양각으로 박혀 있었다.\n\n'심연 4200 — 설계 수심 4,200 m — 정격 420 bar'\n\n덮개를 열어야 손잡이 둘레의 것을 볼 수 있었다. 봉인 테이프다. 수동으로 손잡이를 돌리면 반드시 찢어지는 테이프다. 이게 온전하면 손으로 연 게 아니라는 뜻이 된다.\n\n자물쇠 번호는 기지 개소식 때부터 이 명판 숫자로 맞춰 두는 게 규칙이었다.",
+        "visual_prompt": "2054 deep-sea station valve room, a young Korean mechanic in orange coverall kneeling before a steel protective cover with a three-digit dial lock on an oxygen pipe, engraved station nameplate on the door frame, flashlight beam, blue emergency light, frosty pipes, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "closeup",
+          "dark"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "보호 덮개의 세 자리 번호 자물쇠를 풀어라.",
+          "hint": "문틀 명판의 설계 수심, 앞 세 자리를 맞춘다. (키보드: 방향키 + Enter)",
+          "data": {
+            "answer": "420",
+            "clue": "명판의 설계 수심 4,200 m — 앞 세 자리"
+          },
+          "win": {
+            "text": "자물쇠가 작게 '딸깍' 울리고 덮개가 열렸다. 손잡이 둘레의 노란 봉인 테이프가 가지런했다. 찢어진 곳도, 손톱 자국도 없다. 누군가 손으로 돌린 게 아니다. 원격 개방이다. 그런데 원격 개방 권한은 통신실, 감사관, 기관장 — 셋뿐이다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "seal-intact"
+          },
+          "lose": {
+            "text": "번호를 세 번 틀리자 자물쇠가 굳게 잠겼다. 억지로 덮개를 벌리자 경첩이 삐걱거렸다. 안쪽 봉인 테이프는 다행히 온전했다. 손으로 연 흔적은 없었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 덮개에 손을 대지 않았다. 번호를 맞힐 자신이 없었다. 봉인된 덮개는 내가 열지 않으면 아무도 열어 볼 사람이 없었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "봉인 테이프를 찍어 감사관에게 바로 보여 준다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 손전등을 물고 덮개의 봉인 테이프를 단말 카메라로 찍었다. 사진을 감사관에게 띄웠다.\n\n\"감사관님, 봉인 테이프가 온전합니다. 손으로 연 게 아닙니다.\"\n\n길게 침묵이 돌아왔다. 화면에 글자가 떴다. '내려가겠다. 거기서 기다려.'\n\n노 감사관은 삼 분 만에 나타났다. 그녀는 덮개를 보더니 고개를 끄덕였다. \"…그렇군. 수동이 아니면 원격이지요.\"\n\n\"원격 권한은 셋뿐입니다. 통신실, 감사관님, 기관장님.\"\n\n그녀의 시선이 잠깐 내 얼굴 위를 스쳤다. \"그 셋 중 하나가 당신 사번을 빌려 썼겠네요.\"",
+            "flag": "showed-seal"
+          },
+          {
+            "id": "3B",
+            "label": "사진만 남기고 덮개를 도로 닫는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": -1
+            },
+            "outcome_text": "나는 사진을 남기고 덮개를 조용히 닫았다.\n\n원격 권한이 셋뿐이라는 걸 알아낸 이상, 상대가 누군지 확정되기 전에 내 패를 다 보여 줄 이유가 없었다.\n\n자물쇠 번호를 돌려 잠그고 손전등을 껐다. 복도로 나오는데 모퉁이에 그림자가 스르르 사라졌다.\n\n누군가 보고 있었다.",
+            "flag": "hid-seal"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "12월 24일 03:30 · 시추동 연구실",
+        "situation": "연구실은 늘 그랬듯 코어 상자 냄새가 났다. 임채원 박사가 탁자에 둥근 흙덩이를 올려놓고 앉아 있었다. 해저면 아래 삼백 미터에서 뽑아 올린 시추 코어다.\n\n\"막내 정비사님도 소문 들었죠? 사번이 찍혔다고.\"\n\n\"제 사번입니다.\"\n\n\"…중요한 건 거기죠.\" 그녀가 코어의 옆면을 돌렸다. 검은 진흙 사이로 하얀 결정이 박혀 있었다. \"다섯 주 전에 이 코어를 뽑았어요. 그때부터 이 구역 공기에서 냄새가 나요. 계란이 썩은 냄새. 황화수소예요.\"\n\n\"시추공에서 새는 겁니까?\"\n\n\"그래서 산소 밸브를 잠깐 열었어요. 냄새가 어디서 오는지 확인하려고. 한 시 오십팔 분에 열었다가 바로 잠갔어요. 그건 제가 한 거 맞아요.\"\n\n그녀가 장갑 낀 두 손을 탁자 위에 올렸다. \"본사에는 네 번 시추 중단 요청을 넣었어요. 회신은 늘 같았어요. '계약 기간을 채워라.'\"",
+        "visual_prompt": "2054 deep-sea geology lab, a female scientist in a grey lab coat showing a cylindrical drill core with pale crystal veins to a young orange-suited mechanic, core sample trays and monitors, cold white lamp light, condensation on steel walls, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "sci_future",
+          "interior",
+          "screen",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "코어 분석 데이터를 보여 달라고 한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 코어 옆에 의자를 끌어와 앉았다.\n\n\"박사님, 그 데이터 보여 주십시오. 가스 감지 수치까지요.\"\n\n임채원은 잠깐 망설이더니 단말을 돌려 나에게 넘겼다. 화면에 붉은 그래프가 떠 있었다. 오른쪽으로 갈수록 선이 가파르게 솟았다.\n\n\"다섯 주 전부터 농도가 오르고 있어요. 여기 산소를 30퍼센트 넘게 섞으면…\"\n\n\"점화원 하나에 전부 타 버립니다. 바다 밑에서 불이 난다고요.\"\n\n\"그래서 제가 밸브를…\" 그녀가 말을 멈추고 나를 봤다. \"이 얘기, 감사관한테는 아직 하지 마세요. 저는 저 사람이 무서워요.\"\n\n\"왜요?\"\n\n\"사흘 전에 내려와서 본사가 뭐라고 하던가요. '코어 데이터는 전부 회수 대상'이라고 했어요. 제 삼 년 치 연구가 상자에 담겨 나갈 거라고요.\"",
+            "flag": "trusted-researcher"
+          },
+          {
+            "id": "4B",
+            "label": "01시 58분에 밸브실에 있었다는 걸 비밀로 해 주겠다고 말한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "나는 목소리를 낮췄다.\n\n\"박사님이 한 시 오십팔 분에 밸브를 잠갔다고 하셨죠. 아직 아무도 그 시간을 모릅니다.\"\n\n임채원이 눈을 크게 떴다. \"…그걸 입에 담으실 건가요?\"\n\n\"담지 않겠습니다. 대신 제게도 하나 주십시오. 그 가스 수치, 출력해서 제게 넘겨 주세요.\"\n\n그녀는 한참 나를 보더니 단말을 두드려 작은 종이를 뽑아 손바닥에 올려놓았다. \"공식 기록은 아니에요. 제가 따로 뽑은 거예요.\"\n\n\"공식 기록은 누가 만듭니까.\"\n\n\"…본사가 만든 대로 나오겠죠.\" 그녀가 종이를 쥐여 주며 덧붙였다. \"이런 거래, 처음 해 봐요. 손이 떨리네요.\"\n\n나도 손이 떨렸다.",
+            "flag": "bargained-researcher"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "12월 24일 04:10 · 밸브실 계기판",
+        "situation": "밸브실 안쪽 벽에는 구식 계기판이 하나 남아 있었다. 디지털 단말기 옆에, 아직도 작은 바늘이 원통형 종이를 긁으며 선을 그리는 아날로그 압력 기록계다.\n\n기관장이 그걸 일부러 디지털 옆에 붙여 뒀다. \"통신이 끊기면 이놈만 남는다\"고 했다. 본사 위성 링크가 끊겨도 종이와 바늘은 혼자 돈다.\n\n유리 덮개 안은 소금기와 녹으로 뿌옇게 덮여 있었다. 지난주 기지 밖 정비 다녀온 뒤로 아무도 닦지 않았다. 손가락으로 문질러야 바늘이 어느 시각에 떨렸는지 보일 것 같았다.",
+        "visual_prompt": "2054 deep-sea station corner with an old analog pressure chart recorder, a young mechanic wiping salt crust and rust from its glass cover with a finger to read a needle's trace, dim amber lamp, frost and condensation, closeup, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "closeup",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "압력 기록계의 녹과 소금기를 문질러 기록을 읽어라.",
+          "hint": "유리 안 기록지를 손가락으로 문지른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "text": "01:58 수동 개폐 후 잠김 — 02:47 원격 개방, 압력 급강하",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "소금기가 밀려나자 종이 위 선이 드러났다. 두 군데에서 선이 꺾여 있었다. '01:58 수동 개폐 후 잠김'. 그리고 '02:47 원격 개방, 압력 급강하'. 단말기 로그의 02:13이 아니다. 삼십사 분이 어긋나 있다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "saw-analog"
+          },
+          "lose": {
+            "text": "힘을 줘 문지르다 종이가 한쪽으로 밀렸다. 그래도 숫자 두 개는 읽혔다. 01:58. 그리고 02:47. 단말기의 02:13이 거짓이라는 것만큼은 분명했다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 유리에 손을 대지 않았다. 녹은 그대로 남았다. 바늘이 그은 선도 그 속에 묻혀 있었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "기록계를 기관장에게 먼저 보여 준다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 기관장을 밸브실로 불렀다. 노인은 허리를 굽혀 기록계 유리에 이마를 붙이듯 들여다봤다.\n\n\"…두 시 사십칠 분. 이 종이가 내가 삼십 년 전에 산 놈이다.\" 그가 손가락으로 유리를 짚었다. \"단말기 시계가 틀렸다는 뜻이군.\"\n\n\"누가 돌렸겠습니까.\"\n\n기관장은 대답 없이 벽에 손을 짚고 한참 서 있었다. 등이 평소보다 더 굽어 보였다.\n\n\"막내. 오늘 밤에 본 걸 남한테 내보이지 마라. 누가 어느 시각에 이 종이를 봤는지, 그게 이미 누군가의 밥그릇을 건드린다.\"\n\n\"기관장님은 누굴 의심하십니까.\"\n\n그가 낮게 웃었다. \"난 의심 안 해. 눈으로 본 것만 믿어. 두 시 사십칠 분, 나는 기관실에 혼자 있었다. 그리고 네가 뭘 했는지도 알고.\"",
+            "flag": "showed-chief-analog"
+          },
+          {
+            "id": "5B",
+            "label": "감사관에게 정면으로 들이민다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 감사관을 밸브실로 불러 기록계 앞에 세웠다.\n\n\"감사관님, 이 종이 좀 보십시오. 단말기에 찍힌 두 시 십삼 분이 아니라, 두 시 사십칠 분에 이 라인이 열렸습니다.\"\n\n노하은은 기록계를 한참 보더니 고개를 저었다. \"기계식 기록계는 보정 오차가 있소.\"\n\n\"오차가 삼십사 분이나 납니까.\"\n\n그녀의 입가가 아주 잠깐 굳었다. 그 순간이었다. 그리고 다시 매끈한 얼굴로 돌아왔다.\n\n\"흥미롭군요, 막내 정비사. 그럼 당신이 그 시각 어디 있었는지부터 증명해 보지요.\"\n\n그녀는 돌아서며 덧붙였다. \"그 종이, 누구 손도 대지 말도록 해 두세요. 증거가 사라지면 곤란하니까.\"",
+            "flag": "confronted-inspector"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "12월 24일 04:50 · 기관실",
+        "situation": "기관실 구석에 오래된 철제 캐비닛이 하나 있었다. 문짝에는 지문 인식도, 전자 잠금도 없다. 그냥 구식 원통 자물쇠다.\n\n기관장이 목에서 작은 열쇠를 꺼내 내 앞에 내밀었다. 금속이 손때로 반들거렸다.\n\n\"여기엔 내가 이 기지에서 오 년 동안 받은 기록이 다 들어 있다. 시추공 가스 감지기록도, 저 압력 기록계 원본도.\"\n\n\"그걸 왜 저한테.\"\n\n\"내가 열면 내 열쇠 사용 기록이 남는다. 이 캐비닛은 잠금 상태를 본사로 보낸다. 네가 열어라. 어차피 오늘 밤 네 사번은 이미 한 번 찍혔다.\"\n\n그의 목소리가 마른 종이 같았다. \"안에 작은 금속 칩이 하나 있을 거다. 그걸 꺼내라. 오 년 치가 다 들어 있다.\"",
+        "visual_prompt": "2054 deep-sea engine room, an old Korean chief handing a small brass key to a young mechanic standing before a weathered steel cabinet with an old cylindrical lock, pipes and gauges around, dim work light, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "office",
+          "dark"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "기관실 철제 캐비닛의 자물쇠를 열어라.",
+          "hint": "열쇠를 끌어 구멍에 맞춘 뒤 돌린다. (키보드: Enter)",
+          "data": {
+            "cue": "열쇠는 기관장이 건넨 작은 원통 열쇠. 자물쇠는 캐비닛 오른쪽 위에 있다."
+          },
+          "win": {
+            "text": "자물쇠가 무겁게 돌았다. 문이 열리자 마른 종이와 절연유 냄새가 쏟아졌다. 안쪽에는 낡은 기록철과, 방수 봉투에 든 은색 칩 하나가 있었다. 표면에 'GD-0501'이라고 작게 새겨져 있었다. 기관장이 봉투째 내 손에 쥐여 줬다. '오 년 치 가스 감지 기록이다. 마지막 장은 내가 세 번째로 시추 중단을 요청한 날이다.'",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "sf-chip",
+            "flag": "got-chip"
+          },
+          "lose": {
+            "text": "열쇠가 자물쇠 안에서 걸렸다. 기관장이 열쇠를 빼서 자기 손으로 돌렸다. 캐비닛은 열렸지만, 그가 안을 한참 보더니 봉투를 꺼내지 않았다. '…아직은 네 손에 쥐여 줄 때가 아닌 것 같군.'",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 열쇠를 돌리지 않았다. 기관장이 대답 대신 열쇠를 도로 목에 걸었다. '겁이 많은 놈.… 그게 오늘 밤엔 유일한 재주다.'"
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "감사관도 마스터 카드를 갖고 있었는지 묻는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 캐비닛 문을 닫으며 물었다.\n\n\"기관장님, 밸브실 마스터 카드를 가진 사람이 기관장님 말고 또 있습니까.\"\n\n\"권한은 내게 있다. 하지만 카드 실물은 하나 더 있지. 감사관이 사흘 전 내려올 때 본사에서 들고 왔다. 안전 감사 권한으로.\"\n\n\"…감사관님이 직접 갖고 있습니까?\"\n\n\"내려온 날 내가 종물 관리대에 넣으라고 했다. 관리는 정비실 선배가 하고.\" 기관장은 턱으로 문밖을 가리켰다. \"오재식이 그동안 그 관리대 열쇠를 쥐고 있었다. 그 녀석 어젯밤까지는 그 얘기를 안 꺼냈어.\"\n\n나는 손 안의 칩을 주머니에 넣었다.",
+            "flag": "asked-master"
+          },
+          {
+            "id": "6B",
+            "label": "마스터 카드 관리대 열쇠가 누구에게 있는지 묻는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "나는 방수 봉투를 작업복 안주머니에 넣으며 물었다.\n\n\"기관장님, 밸브실 마스터 카드 실물 말입니다. 평소에 누가 관리합니까.\"\n\n기관장이 잠깐 눈을 가늘게 떴다. \"정비실 오재식. 삼 년을 같이 일한 선배지. 내려온 감사관에게 카드를 넘기고 관리대에 넣는 것까지 그 녀석이 했을 거다.\"\n\n\"오 선배가요.\"\n\n\"왜, 뭔가 걸리나.\"\n\n\"아뇨. 그냥…\" 나는 어젯밤 오재식이 내게 펌프 사용법을 가르쳐 주던 얼굴을 떠올렸다. \"괜찮습니다.\"\n\n기관장은 내 표정을 오래 보더니 말했다. \"그 녀석도 밥줄이 걸린 사람이야. 다들 그래.\"",
+            "flag": "asked-keykeeper"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "12월 24일 05:20 · 정비실",
+        "situation": "정비실 조명은 늘 한쪽이 나갔다. 선배 오재식이 작업대에 기대어 영양 젤리를 씹고 있었다.\n\n\"막내. 고생 많다. 새벽부터 사번에 밸브에.\"\n\n\"선배는.\"\n\n\"나야 뭐. 어젯밤은 열한 시에 헤어지고 잤지.\" 그가 젤리 봉지를 내밀었다. 나는 받지 않았다.\n\n그는 어깨를 으쓱하더니 목소리를 낮췄다. \"이거, 복잡하게 갈 거 없어. 사고 보고서에 네가 실수로 손잡이를 건드렸다고 한 줄 적어. 본사는 사고 기록만 있으면 보상 처리를 안 해도 되거든. 대신 너는 재교육 받고 복직이고. 다들 조용히 지상 올라가고.\"\n\n\"선배, 그걸 누가 말했습니까.\"\n\n\"…감사관님이 그렇게 정리하자고 하셨어.\" 그가 젤리를 꿀꺽 삼켰다. 목이 한 번 움직였다.",
+        "visual_prompt": "2054 deep-sea station maintenance room, a Korean senior engineer in a worn orange coverall leaning on a workbench offering a small food packet to a young mechanic, tool cabinets and oxygen cylinders behind them, one flickering cold fluorescent light, tense mood, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "interior",
+          "closeup",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "선배가 마스터 카드를 복제했느냐고 묻는다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 작업대에 손을 짚고 그를 똑바로 봤다.\n\n\"선배. 마스터 카드 복제 슬롯, 어제 저녁에 누가 썼습니까.\"\n\n오재식의 얼굴에서 웃음이 꺼졌다. \"…그건 왜.\"\n\n\"관리대 열쇠가 선배한테 있으니까. 밸브실 문이 내 카드로 열리기 전에 지워진 줄이 하나 있었습니다. 마스터 키로 먼저 열고, 내 카드 기록을 덧씌운 흔적이에요.\"\n\n그는 한참 말이 없었다. 작업대 위의 공구 하나를 집었다 놓았다. \"…감사관이 그러는데, 본사 명령이라고 했어. 기지 폐쇄하면 우리 전원 보상 없이 잘릴 수도 있다고. 나는 그게 무서웠다. 너처럼 젊지도 않고.\"\n\n\"그래서 제 사번에 몰아넣은 겁니까.\"\n\n\"…미안하다, 막내.\"",
+            "flag": "pressed-senior"
+          },
+          {
+            "id": "7B",
+            "label": "'알겠습니다' 하고 서명을 미루며 시간을 번다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": -1
+            },
+            "outcome_text": "나는 고개를 끄덕이는 시늉을 했다.\n\n\"알겠습니다, 선배. 보고서는 어디 있습니까. 읽어 보고 서명하지요.\"\n\n오재식의 어깨가 눈에 띄게 내려갔다. \"…그래, 그게 낫지. 상황실 단말기 있잖아. 감사관님이 올려 놨어.\"\n\n\"오전 여덟 시 수송정 오기 전까지 서명하면 된다는 거죠?\"\n\n\"그렇지. 여섯 시간 남았어.\" 그가 다시 젤리 봉지를 꺼내며 웃었다. 이번엔 웃음소리가 조금 비었다.\n\n\"선배, 하나만 더. 어젯밤 열한 시에 헤어졌다고 하셨죠. 그때 관리대 열쇠는 어디에 두셨습니까?\"\n\n그가 젤리를 씹다 말았다. \"…왜 그걸 묻지.\"\n\n\"그냥요.\"",
+            "flag": "stalled-senior"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "12월 24일 06:00 · 거주동 공용 구역",
+        "situation": "오전 여섯 시, 공용 구역 천장 스피커가 세 번 울렸다. 산소 농도 경보였다. 제3 격벽 구역 30.2퍼센트. 기준선을 넘었다.\n\n노 감사관이 구역 입구에 서서 단말기를 들고 있었다. \"제3 격벽 산소 라인은 지금부터 영구 차단합니다. 수송정은 너울에 밀려 열여덟 시간 지연. 여덟 시 도착 예정입니다.\"\n\n\"그때까지 여덟 명 전원 거주동에서 대기합니다. 산소 과잉 구역에는 불꽃은커녕 전원 잭도 꽂지 마세요.\"\n\n기관장이 앞으로 나섰다. \"감사관, 수송정이 오면 기지는 어떻게 됩니까.\"\n\n\"본사가 폐쇄를 결정했습니다. 장비는 회수, 인원은 송환.\"\n\n\"시추 코어는.\" 임채원이 말했다. \"제 연구 데이터는요.\"\n\n\"전부 본사 자산입니다. 회수 목록에 들어 있어요.\" 그녀가 나를 봤다. \"그리고 한도경 정비사는 지금부터 직무 정지. 제3 격벽 출입 금지입니다.\"",
+        "visual_prompt": "2054 deep-sea station common area, a female inspector in grey holding a tablet announcing orders under amber emergency light, oxygen warning on ceiling speakers, an elderly chief, a female scientist and a young mechanic facing her, steel walls with condensation, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "sci_future",
+          "interior",
+          "light",
+          "people"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "직무 정지당해도 격벽 밸브를 잠그러 가겠다고 버틴다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "나는 한 걸음 나갔다.\n\n\"감사관님. 직무 정지는 따르겠습니다. 그런데 제3 격벽 밸브를 잠글 사람이 지금 필요합니다. 원격 차단만으로는 압력이 안 잡힙니다. 제가 손으로 잠그겠습니다.\"\n\n\"내가 금지했다고 했습니다.\"\n\n\"사고 책임자가 밸브를 잘못 잠가서 기지가 날아가면, 그게 더 곤란하지 않겠습니까.\"\n\n노 감사관의 눈이 좁아졌다. 기관장이 그 옆에서 팔짱을 낀 채 짧게 웃었다. \"맞는 말입니다, 감사관. 이 애가 밸브는 잘 만져요.\"\n\n\"…제한 시간 십 분입니다. 그 안에 끝내고 거주동으로 돌아오세요. 그리고 단말기에는 손대지 마세요.\"",
+            "flag": "defied-order"
+          },
+          {
+            "id": "8B",
+            "label": "명령에 따르는 척하고 우회 통로로 격벽 쪽으로 간다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "나는 고개를 숙였다.\n\n\"알겠습니다. 거주동으로 가겠습니다.\"\n\n감사관은 내가 돌아서는 걸 지켜보다가 임채원 쪽으로 고개를 돌렸다. 그 틈에 나는 복도 모퉁이에서 꺾어져 작업동 쪽 계단으로 내려갔다.\n\n기지 설계도를 머리에 넣고 있는 건 막내 정비사의 유일한 자랑이다. 작업동 2층 통로는 격벽 밸브실 바로 옆으로 이어진다. 출입문은 전자식 잠금이지만, 정비용 우회 밸브 캐비닛 안을 지나가는 유지보수 통로가 하나 있다.\n\n뒤에서 누군가 나를 부르는 소리가 들렸지만, 돌아보지 않았다.",
+            "flag": "slipped-away"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "12월 24일 06:20 · 격벽 차단반",
+        "situation": "격벽 차단반에는 구역별 산소 밸브 네 개가 나란히 붙어 있었다. 1번 거주동, 2번 작업동, 3번 시추동, 4번 연구동.\n\n압력계 네 개가 각각 다른 높이를 가리키고 있었다. 제일 센 것부터 잠가야 압력이 역류하지 않는다. 순서가 틀리면 관이 울리고 경보가 다시 터진다.\n\n그런데 압력계를 보고 판단할 틈도 없이 패널의 밸브 표시등이 하나씩 깜빡이기 시작했다. 3번, 1번… 이번엔 세 개가 이어서 켜졌다. 이 순서대로 잠가야 한다. 불이 들어오는 차례를 눈으로 담아 두고, 손이 젖어 미끄러운 손잡이를 그대로 눌러야 했다.",
+        "visual_prompt": "2054 deep-sea station valve manifold panel with four numbered oxygen valves and indicator lamps flashing in sequence, a young Korean mechanic in wet orange coverall pressing them in order, pressure gauges and frosted pipes, blue and amber light, cinema sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "screen",
+          "dark"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "압력이 센 구역부터 — 밸브에 불이 들어온 순서대로 눌러 잠가라.",
+          "hint": "밸브 번호는 1 거주동, 2 작업동, 3 시추동, 4 연구동. 불이 켜진 순서대로 누른다. (키보드: 1~4 키)",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                2
+              ]
+            ]
+          },
+          "win": {
+            "text": "마지막 밸브를 잠그자 배관이 낮게 울다가 잦아들었다. 벽면 농도계 숫자가 30.2에서 26.4, 다시 23.1까지 내려갔다. 시큼하던 산소 냄새가 걷혔다. 나는 젖은 손을 작업복에 문질렀다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "bled-pressure"
+          },
+          "lose": {
+            "text": "순서가 한 번 엇갈리자 배관이 '웅' 하고 울렸다. 경보가 다시 튀었다. 간신히 마지막 밸브를 잠갔지만 농도계는 27퍼센트에서 천천히 내려갔다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 밸브 손잡이를 잡지 않았다. 원격 차단을 기다리기로 했다. 농도계 숫자는 30.2에서 좀처럼 떨어지지 않았다."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "차단반 옆 출입 기록기에서 마스터 카드 이력을 찾는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "나는 밸브를 다 잠그고 차단반 옆 출입 기록기를 열었다.\n\n기록기는 밸브실 문과 같은 계통이었다. 목록을 내리자 새벽 줄들이 차례로 올라왔다.\n\n'01:58 사번 0231 — 수동 밸브 개폐 후 퇴실'\n'02:11 마스터 카드 — 밸브실 문 열림'\n'02:12 마스터 카드 — 원격 개방 명령'\n'02:13 사번 0417 — 출입 기록 생성'\n\n마지막 줄 옆에는 작은 글씨로 '카드 인증 없음'이 붙어 있었다. 누군가 내 사번을 기록에 끼워 넣었다. 0231은 임채원의 사번이다. 그녀가 말한 시각과 맞는다. 나는 그 줄을 아무에게도 말하지 않았다.",
+            "flag": "saw-master-log"
+          },
+          {
+            "id": "9B",
+            "label": "산소 농도가 안정될 때까지 차단반을 지킨다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 농도계 앞에 쭈그려 앉아 숫자가 내려가는 걸 지켜봤다. 26. 24. 23.1. 이십 분쯤 지나자 산소 냄새가 거의 걷혔다.\n\n그동안 복도 쪽에서 발소리가 한 번 가까워졌다가 멀어졌다. 누군가 여기까지 왔다가 들어오지 않고 돌아갔다.\n\n농도계가 안정선에 닿자 나는 차단반 문을 안쪽에서 걸었다. 바깥에 있는 누군가 나를 기다린다는 게 느껴졌다.",
+            "flag": "guarded-panel"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "12월 24일 06:50 · 통신실",
+        "situation": "통신실은 좁고 어두웠다. 수송정 「유영 2호」와의 교신 화면에 파도가 일렁이는 바다 표면이 잡혀 있었다. 선장 목소리가 지지직거렸다.\n\n\"…너울이 아홉 미터다. 지금은 못 내려간다. 여덟 시에 다시 시도한다.\"\n\n\"기지 산소 농도가 올라가 있습니다. 서둘러 주십시오.\"\n\n\"여덟 시가 최선이다. 이상.\"\n\n통신이 끊기고 나서 나는 통신 로그를 열었다. 기지 서버가 본사 위성과 주고받은 기록이 시각별로 남아 있었다. 시각은 위성 중계 서버가 찍은 것이라 기지 시계와 따로 움직인다.\n\n'02:31 — 기지 서버 시계 수동 재설정 — 34분 감소'\n'02:47 — 발신 데이터 4.7GB — 시추 코어 분석 및 가스 감지 로그 — 수신: 본사 법무팀'\n\n두 줄을 보다가 손이 멈췄다. 시계를 돌린 건 기지 안의 누군가다. 그리고 데이터를 빼낸 건 그보다 삼십사 분 뒤. 감사관이 상황실에 혼자 있을 때였다.",
+        "visual_prompt": "2054 deep-sea station radio room, a young Korean mechanic in orange coverall reading a communication log on a console screen, fading waveform of a surface storm on another monitor, dim blue light, cables and headsets, closeup, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "screen",
+          "office",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "이 기록을 임채원에게 들고 간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 통신 로그를 작은 화면에 띄워 연구실로 갔다.\n\n\"박사님, 이거 보십시오. 새벽 두 시 사십칠 분에 코어 분석 데이터가 본사 법무팀으로 빠져나갔습니다. 4.7기가요.\"\n\n임채원은 화면을 보더니 얼굴이 하얗게 질렸다. \"제 연구 데이터잖아요. 제가 회수 동의서에 서명한 적도 없는데.\"\n\n\"서명은커녕 박사님 몰래 나갔습니다.\"\n\n그녀는 한참 화면을 들여다보다가 고개를 들었다. \"막내 정비사님. 저 아까 밸브 얘기했죠. 한 시 오십팔 분에 열었다가 잠갔던 거.\"\n\n\"네.\"\n\n\"제가 감사관에게 협박받은 게 하나 더 있어요. 가스 수치를 '측정 오류'로 고쳐서 제출하라고 했어요. 제가 거절했더니 오늘 아침에 제 출입 권한을 뺏어 놨어요.\" 그녀가 이를 악물었다. \"같이 가면 안 될까요. 증인으로 서겠습니다.\"",
+            "flag": "told-researcher"
+          },
+          {
+            "id": "10B",
+            "label": "이 기록을 기관장에게만 보여 준다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "나는 통신실을 나와 기관실로 갔다. 기관장은 계기판 앞에 앉아 낡은 압력계를 닦고 있었다.\n\n\"기관장님, 이거 보십시오.\"\n\n통신 로그를 보여 주자 노인은 안경을 닦아 쓰고 한참을 들여다봤다. \"…시계를 삼십사 분 돌렸어. 그리고 그 뒤에 데이터를 빼갔고.\"\n\n\"누군지 아시겠습니까.\"\n\n\"권한 가진 사람만 할 수 있지. 통신실 열쇠는 내가 주지 않았어. 그러면 남는 건 하나다.\" 그가 화면을 껐다. \"근데 말이야, 막내. 이 기록을 지금 들고 다니면 누군가가 너를 아예 없애려 들 거다.\"\n\n\"그래서 기관장님께 먼저 왔습니다.\"\n\n\"…영리하네.\" 그는 처음으로 아주 작게 웃었다.",
+            "flag": "told-chief-log"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "12월 24일 07:10 · 격벽 3-4구역",
+        "situation": "격벽 3구역과 4구역 사이 통로의 두꺼운 수밀문이 꽉 닫혀 있었다. 양쪽 압력이 어긋나 잠금 장치가 풀리지 않았다.\n\n연구동 4구역 안쪽에는 임채원이 숨겨 둔 원본 코어 샘플이 있었다. 그녀가 알려 준 비밀번호까지 알고 있었지만, 문이 열리지 않으면 소용없다.\n\n통로 벽면에 밸런스 밸브 손잡이가 하나 나와 있었다. 좌우 압력계 바늘이 계속 흔들리며 중앙 안전선을 왔다 갔다 했다. 바늘이 가운데 붉은 선을 지나는 순간 밸브를 잠가야 압력이 맞는다. 손이 떨리면 놓친다.",
+        "visual_prompt": "2054 deep-sea station bulkhead corridor, a young mechanic turning a pressure balance valve handle beside two oscillating pressure gauges, a heavy watertight door with a lock light, cold blue and amber light, condensation, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "corridor",
+          "dark"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "압력계 바늘이 가운데 안전선을 지나는 순간 밸브를 잠가라.",
+          "hint": "표시가 가운데 구역에 왔을 때 누르거나 Enter를 누른다.",
+          "data": {
+            "target": 0.55,
+            "span": 0.12,
+            "period": 1900
+          },
+          "win": {
+            "text": "바늘이 중앙 붉은 선에 딱 멈췄다. 수밀문 안쪽에서 '척' 하고 잠금이 풀리는 소리가 났다. 문이 천천히 밀려 열렸다. 안쪽 연구동은 불이 꺼져 있었고, 탁자 위에 봉인된 코어 샘플과 감사관 명의의 '코어 회수 인수증' 양식이 놓여 있었다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "opened-seal-door"
+          },
+          "lose": {
+            "text": "손이 떨려 밸브가 반 박자 늦었다. 바늘이 붉은 선을 한참 벗어난 뒤에야 멈췄다. 경고음이 두 번 울리고, 문은 늦게야 열렸다. 안쪽에서 코어 샘플과 인수증 양식이 보였다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 밸브에 손을 대지 않았다. 수밀문은 닫힌 채로 있었다. 안쪽에 무엇이 있는지 알 수 없었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "원본 코어를 임채원에게 가져다준다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 봉인된 코어 샘플을 안고 연구실로 뛰어갔다.\n\n\"박사님. 이거 맞습니까.\"\n\n임채원은 봉인을 뜯어 코어의 옆면을 보더니 숨을 크게 들이켰다. \"…맞아요. 제가 두 주 전에 따로 봉인한 원본이에요. 본사 회수 목록에는 '분석 완료'로 되어 있는 샘플이죠.\"\n\n\"회수 목록에 있지도 않은 걸 회수할 수는 없겠네요.\"\n\n\"그렇죠.\" 그녀가 코어를 두 손으로 감쌌다. \"이건 증거예요. 누가 데이터를 빼돌리고 뭘 지우려 했는지 보여 줄.\"\n\n\"그리고 이 인수증 양식, 감사관 직인이 미리 찍혀 있습니다. 아직 사인만 비어 있어요.\"",
+            "flag": "gave-core-researcher"
+          },
+          {
+            "id": "11B",
+            "label": "원본 코어와 인수증을 들고 감사관 앞에 나간다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 코어와 인수증 양식을 들고 상황실로 갔다. 노 감사관은 벽면 시계를 보고 있었다.\n\n\"감사관님. 제3 구역 수밀문 안에 이게 있었습니다. 박사님 몰래 봉인해 둔 원본 코어, 그리고 감사관님 직인이 찍힌 인수증.\"\n\n노하은은 코어를 보더니 시선을 인수증으로 옮겼다. 잠깐, 눈꺼풀이 떨렸다.\n\n\"그 방에 들어갈 권한은 당신에게 없었소.\"\n\n\"직무 정지된 사람이 문을 열었으니 그렇죠. 어쨌든 이 직인은 감사관님 것을 닮았는데요.\"\n\n\"…내려놓으시오.\" 그녀의 목소리가 처음으로 조금 높아졌다. \"그런 종이는 회사에서 수백 장 찍어요.\"\n\n\"그럼 사인만 비어 있는 것은 왜입니까.\"",
+            "flag": "brought-core-inspector"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "12월 24일 07:30 · 상황실",
+        "situation": "상황실에 사람이 모였다. 기관장, 임채원, 오재식. 그리고 노하은.\n\n나는 아날로그 기록계 사진과 통신 로그, 차단반 출입 기록을 상황실 화면에 나란히 띄웠다.\n\n\"감사관님. 서버 시계는 두 시 삼십일 분에 삼십사 분 되돌려졌습니다. 그래서 두 시 사십칠 분 개방이 두 시 십삼 분으로 찍혔어요. 그 두 시 십삼 분에 감사관님은 기관장님과 통신 회의를 하고 계셨다고 하셨죠. 하지만 회의는 두 시 십삼 분이 아니라, 시계를 돌린 뒤에 시작됐습니다.\"\n\n노하은은 팔짱을 끼고 나를 내려다봤다. \"그 시계를 누가 돌렸는데?\"\n\n\"기록 수정 권한은 본사 안전감사실에만 있습니다.\"\n\n오재식이 뒤에서 무너지는 소리를 냈다. \"…카드 복제는, 제가 했습니다. 감사관님이 본사 명령서를 보여 주셨어요.\"\n\n노 감사관은 오재식을 돌아보지도 않았다. \"본사 지시입니다. 나는 규정대로 움직였어요.\"\n\n\"규정대로 남의 사번을 심었습니까.\"\n\n\"…지금 조용히 넘기면 여덟 명 다 살아서 지상에 올라가요. 한도경 씨, 정말 이걸 다 밝혀서 얻는 게 뭐죠?\"",
+        "visual_prompt": "2054 deep-sea control room, a grey-uniformed female inspector before a wall of logs and an analog pressure chart, an elderly chief and a female scientist behind a young mechanic pointing at the evidence, a guilty senior engineer looking down, hard light, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "sci_future",
+          "office",
+          "screen",
+          "people"
+        ],
+        "echoes": [
+          {
+            "flag": "showed-seal",
+            "label": "감사관에게 건넨 봉인 테이프 사진",
+            "line": "감사관에게 띄웠던 봉인 테이프 사진이 아직 내 단말기에 남아 있었다. 손으로 연 게 아니라는 증거가 여전히 내 주머니에 있었다.",
+            "choice": {
+              "id": "12C",
+              "label": "봉인 테이프 사진을 띄우며 — 손으로 연 게 아니면 원격뿐이다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "나는 단말기를 돌려 봉인 테이프 사진을 화면에 띄웠다.\n\n\"감사관님, 손으로 돌린 흔적이 없습니다. 봉인 테이프는 그때 감사관님이 직접 보셨죠.\"\n\n노하은의 시선이 사진 위에 머물렀다. \"…원격 개방이면 권한자 셋 중 하나라는 거군요.\"\n\n\"아닙니다. 권한자 중 둘은 밸브실에 들어오지 않았습니다. 기관장님은 기관실, 저는 침대 위. 남은 건 셋째뿐입니다.\"\n\n\"통신실은 비어 있었다.\"\n\n\"그런데 원격 명령은 상황실 단말기에서 나갔습니다. 시계를 되돌린 그 단말기요.\"\n\n상황실이 조용해졌다. 노하은이 처음으로 눈을 내리깔았다."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "감사관을 제3 격벽에 격리하라고 요구한다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "나는 상황실 문 앞에 서서 말했다.\n\n\"기관장님. 수송정이 오기 전까지 감사관을 따로 계시는 게 맞다고 봅니다. 제3 격벽 대기실이 잠금이 됩니다.\"\n\n\"무슨 권한으로.\"\n\n\"권한이 아니라 안전입니다. 감사관님이 밸브실 단말기와 통신 서버에 손댈 수 있는 유일한 사람이니까요.\"\n\n기관장이 고개를 끄덕이고 문 옆 열쇠함을 열었다. 노하은은 저항하지 않았다. 지나가면서 내 귀에만 들리게 말했다.\n\n\"한도경 씨. 본사 법무팀이 이미 데이터를 받았어요. 여기서 뭐가 나와도 지상에선 끝난 일이에요.\"\n\n문이 닫혔다. 잠금이 '철컥' 울렸다.",
+            "flag": "confined-inspector"
+          },
+          {
+            "id": "12B",
+            "label": "전 직원을 불러 지금 이 자리에서 다 듣게 한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 상황실 방송을 켰다.\n\n\"전 직원, 지금 상황실로 오세요. 수송정 도착까지 삼십 분 남았습니다. 그전에 보셔야 할 게 있습니다.\"\n\n오 분 뒤 여덟 명이 모였다. 나는 기록계 사진, 통신 로그, 차단반 출입 기록, 그리고 감사관의 인수증 양식을 차례로 띄웠다.\n\n\"시계를 돌린 사람이 있고, 데이터를 본사로 빼간 사람이 있습니다. 제 사번은 그 위에 덧씌워졌고요.\"\n\n노하은은 아무 말도 하지 않았다. 오재식이 먼저 고개를 숙였다. \"…제가 복제했습니다. 감사관님 지시로.\"\n\n여덟 명의 시선이 한꺼번에 노하은에게 꽂혔다. 그녀는 천천히 눈을 감았다. \"본사 명령이었습니다.\"",
+            "flag": "gathered-crew"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "12월 24일 07:40 · 거주동 식당",
+        "situation": "식당에는 여덟 명이 다 모였다. 기관장은 벽에 기댄 채 금속 케이스를 만지작거렸다.\n\n\"내가 두 주 전부터 시추공 가스 감지가 켜지는 걸 봤다. 본사에 세 번 시추 중단을 요청했다. 답은 매번 같았다.\" 그가 말하듯 숨을 내쉬었다. \"'계약 기간을 채워라.'\"\n\n노하은이 입을 열었다. \"본사가 원하는 건 단 하나예요. 이 기지가 '장비 결함으로 폐쇄됐다'는 기록입니다. 오늘 밤 일을 덮고 서류에 서명하면 여덟 명 다 다음 주에 지상에서 새 배를 받아요.\"\n\n그녀가 내 쪽을 봤다. \"당신 사번이 사고 책임자로 남는 건 아쉽겠지만, 구직 기록에서는 빠지게 해 줄게요. 대신 코어와 칩은 내게.\"\n\n임채원이 조용히 중얼거렸다. \"그 코어를 넘기면, 우리는 그 사람들이 뭘 묻는지 평생 모르고 사는 거예요.\"",
+        "visual_prompt": "2054 deep-sea station canteen with eight crew members gathered, a female inspector in grey making an offer across a steel table, an elderly chief leaning on the wall holding a metal case, a female scientist and a young mechanic staring back, cold overhead light, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "sci_future",
+          "interior",
+          "people",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "여덟 명 앞에서 기록 전체를 공개한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 작업복 주머니에서 칩을 꺼내 식탁 위에 올려놓았다.\n\n\"여기 오 년 치 가스 감지 기록이 있습니다. 기관장님이 세 번 요청한 날짜도 다 들어 있어요. 회수 수송정이 오면 이걸 본사가 먼저 가져갈 겁니다. 그 전에 전원이 같이 봅시다.\"\n\n노하은이 탁자에 손을 짚었다. \"그걸 열면 당신들 전원이 계약 위반으로 잘려요.\"\n\n\"여기서 덮으면 지상에서 우리가 뭘 숨긴 사람이 되죠.\"\n\n기관장이 처음으로 몸을 일으켜 식탁 곁에 섰다. \"막내 말이 맞다. 삼십 년 동안 물 밑에서 일했지만, 숨긴 기록은 물에 둥둥 떠서 돌아오더라.\"\n\n그가 칩 옆에 손을 올려놓았다. \"열자.\"",
+            "flag": "went-public"
+          },
+          {
+            "id": "13B",
+            "label": "감사관의 제안을 받고 칩을 넘긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "나는 칩을 손바닥에 올린 채 한참 서 있었다. 여덟 명의 눈이 전부 나를 보고 있었다. 그리고 다시 주머니에 넣지 않고 노하은 쪽으로 내밀었다.\n\n\"…약속하십시오. 여덟 명 다 지상에 올라가게.\"\n\n\"약속할게요.\" 그녀가 칩을 받아 스캐너에 넣었다. 작은 불이 초록색으로 켜졌다. \"잘 판단했어요.\"\n\n기관장이 등을 돌렸다. 임채원은 그 자리에서 일어나지도 못하고 나를 한참 봤다. \"…저는 이거 이해 못 해요, 정비사님.\"\n\n\"저도입니다, 박사님.\" 나는 그렇게 말하고 고개를 숙였다. 식탁 위에는 아무것도 남지 않았다.",
+            "flag": "cut-deal"
+          },
+          {
+            "id": "13C",
+            "label": "칩을 복제해 두고 원본만 넘긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "requires": {
+              "items_all": [
+                "sf-chip"
+              ]
+            },
+            "outcome_text": "칩을 내밀기 전, 나는 정비 단말기로 세 번 훑어 복사해 두었다. 삼 분이면 충분했다.\n\n\"원본은 드리겠습니다, 감사관님.\"\n\n노하은은 칩을 받아 곧장 스캐너에 넣었다. 초록불이 켜졌다. \"현명하네요.\"\n\n\"그런데 감사관님. 하나 물어보죠. 본사 법무팀이 이미 받은 데이터랑 이 칩이랑 같은 내용이면, 굳이 칩까지 거둬 가야 합니까?\"\n\n그녀의 손이 스캐너 위에서 잠깐 멈췄다.\n\n\"지워야 할 게 남았기 때문 아닙니까. 두 시간 전 데이터에 없던 줄이 하나 더 있죠. 세 번째 시추 중단 요청서.\"\n\n노하은이 칩을 쥔 채 나를 다시 봤다. 그 눈에 처음으로 조바심이 비쳤다.",
+            "flag": "duplicated-chip"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "12월 24일 07:50 · 상황실",
+        "situation": "상황실 탁자 위에 두 장의 종이가 나란히 놓였다. 노하은이 미리 올려 둔 '산소 라인 개방 사고 보고서'에는 책임자 칸에 내 사번이 인쇄되어 있었다.\n\n나는 그 옆에 새 종이를 펼쳤다. 제목은 '제3 격벽 산소 라인 원격 개방 및 기록 조작 조사서'.\n\n\"감사관님. 이쪽에 서명할 사람은 저입니다. 대신 내용은 이걸로 갑니다.\"\n\n기관장이 증인 칸에 먼저 이름을 적었다. 임채원이 그 옆에 봉인 확인 서명을 했다. 남은 건 내 칸이다. 막내 정비사 사번 날인. 도장 대신 사번을 찍는 구식 스탬프가 탁자 위에 놓여 있었다.\n\n이 도장이 찍히면, 사흘 전까지 막내였던 내가 이 기지의 기록을 바꾸는 사람이 된다.",
+        "visual_prompt": "2054 deep-sea station control room desk with two official report sheets and an old numbered stamp on an ink pad, a young Korean mechanic holding the stamp over a blank signature box, an elderly chief and a female scientist watching, cold light, closeup, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "desk",
+          "closeup",
+          "office"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "'정비사 확인' 칸에 사번 도장을 찍어라.",
+          "hint": "도장을 끌어 칸에 맞춘 뒤, 표시가 가운데에 왔을 때 눌렀다가 뗀다.",
+          "data": {
+            "x": 0.66,
+            "y": 0.68,
+            "pressLabel": "사번 0417 날인"
+          },
+          "win": {
+            "text": "도장이 빈칸에 꼭 맞게 내려앉았다. 붉은 글씨로 '정비사 한도경 0417'이 또렷하게 박혔다. 기관장이 종이를 들어 입김으로 말렸다. '이 한 줄이 오늘 이 기지가 남긴 기록이다.' 임채원이 옆에서 조용히 고개를 끄덕였다.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-truth"
+          },
+          "lose": {
+            "text": "도장이 빈칸을 벗어나 번졌다. 기관장이 종이를 들어 보더니 새 종이를 집어 왔다. '손이 떨리나. 다시 찍어라. 급할 것 없다.'",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 도장을 들지 않았다. 기관장이 조용히 내 손에서 도장을 받아 제 이름 옆에 사번을 적었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "도장을 들어 내 사번으로 직접 찍는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 도장을 집어 붉은 인주에 눌렀다.\n\n\"제 사번으로 찍겠습니다. 이 기지에서 제일 어린 사람이 책임지겠습니다.\"\n\n도장이 종이에 꾹 내려앉았다. '정비사 한도경 0417'. 스물넷에 처음으로 내 사번이 정식 기록에 올랐다.\n\n기관장이 내 어깨를 한 번 쳤다. \"사번은 사람이 아니라고들 하지. 근데 오늘은 네 사번이 사람 노릇을 했다.\"\n\n임채원이 종이를 접어 봉투에 넣으며 말했다. \"이건 제가 직접 들고 수송정에 탈게요.\"",
+            "flag": "stamped-own"
+          },
+          {
+            "id": "14B",
+            "label": "기관장과 공동 명의로 올린다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "나는 도장을 기관장 쪽으로 밀었다.\n\n\"기관장님, 같이 찍읍시다. 이 기지 삼십 년과 여섯 달을 한 장에 올리면 누구도 못 지웁니다.\"\n\n기관장은 잠깐 나를 보더니 도장을 들어 제 이름 옆에 사번을 찍고, 내 손에 도장을 쥐여 줬다.\n\n\"찍어라.\"\n\n내 사번이 노인의 이름 아래 나란히 박혔다. '정비사 한도경 0417'.\n\n노하은이 두 이름을 번갈아 보며 낮게 말했다. \"…이렇게까지 해 놓으면, 지상에서도 접기 어려워지겠군요.\"",
+            "flag": "joint-report"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "12월 24일 08:00 · 도킹 베이",
+        "situation": "여덟 시 정각, 도킹 베이 바깥 수압문이 낮게 울렸다. 수송정 「유영 2호」의 조명이 탁한 바다 밑을 가르고 들어왔다.\n\n선장이 해치를 열며 소리쳤다. \"여덟 명 다 타세요! 너울이 다시 높아집니다!\"\n\n기관장은 마지막으로 밸브실을 한 번 돌아보고, 임채원은 코어를 담은 상자를 두 손으로 안았다. 노하은은 두 손을 뒤로 한 채 조용히 서 있었다. 수송정 안에는 본사 직원 둘이 더 타고 있어서, 그녀의 신분을 누구에게 넘기느냐가 문제였다.\n\n내 손에는 칩이, 가슴 주머니에는 사번 도장이 들어 있었다. 사흘 전까지만 해도 나는 밸브만 잠그면 되는 막내였다.",
+        "visual_prompt": "2054 deep-sea station docking bay at escape, a small manned transport submersible with its hatch open and lights cutting through dark water, eight crew members boarding with sample cases, a young mechanic pausing at the hatch, cold blue glow, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sci_future",
+          "station",
+          "hangar",
+          "dawn"
+        ],
+        "echoes": [
+          {
+            "flag": "got-chip",
+            "label": "오 년 치 가스 감지 기록이 든 은색 칩",
+            "line": "가슴 주머니에서 칩이 단단하게 걸렸다. 오 년 치 기록. 그리고 세 번째 시추 중단 요청서.",
+            "choice": {
+              "id": "15C",
+              "label": "수송정 통신기로 칩의 데이터를 공개 위성망에 먼저 올린다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 수송정에 오르자마자 조종석 뒤 통신기를 열었다. 선장이 고개를 돌렸다. \"뭡니까, 그거.\"\n\n\"삼십 초면 됩니다.\"\n\n칩을 꽂고 공개 해양 감시 위성망 주소를 찍었다. 오 년 치 가스 감지 기록과 세 번째 시추 중단 요청서가 바깥으로 쏟아져 나갔다. 표시등이 초록으로 바뀌었다. 전송 완료.\n\n임채원이 내 어깨 너머로 화면을 보고 조용히 말했다. \"…이제 지워도 못 지우겠네요.\"\n\n본사 직원 하나가 자리에서 일어서다 말고 굳었다. 노하은은 눈을 감은 채 아무 말도 하지 않았다."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "수송정에 타서 기록을 지상으로 가져간다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 해치에 올라서며 뒤를 돌아봤다.\n\n\"기관장님. 밸브 다 잠갔습니다.\"\n\n\"그래. 이제 올라가자.\"\n\n수송정 문이 닫히고 도킹이 풀렸다. 창밖으로 심연 4200의 등불이 점점 작아졌다. 임채원이 코어 상자를 무릎에 올려놓고 숨을 길게 내쉬었다.\n\n\"지상에 올라가면 제일 먼저 뭐 하실 거예요?\"\n\n\"…사번 0417이 적힌 보고서가 어디까지 올라가는지 보러 갑니다.\"\n\n수송정이 위로 기울었다. 사천이백 미터의 물이 창을 누르며 지나갔다. 나는 손 안의 사번 도장을 꽉 쥐었다.",
+            "flag": "rode-up"
+          },
+          {
+            "id": "15B",
+            "label": "기지에 남아 시추공 봉인을 확인한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "나는 해치 앞에서 한 걸음 물러섰다.\n\n\"기관장님, 박사님, 먼저 올라가십시오. 시추공 밸브가 완전히 닫혔는지 확인하고 다음 수송정으로 가겠습니다.\"\n\n\"미쳤나, 너.\" 기관장이 눈을 부릅떴다. \"다음 수송정은 일주일 뒤야.\"\n\n\"산소는 나흘 치 남았고, 시추공은 아직 살아 있습니다. 봉인 확인은 제가 해야 합니다.\"\n\n한참 서로를 보던 노인이 마침내 고개를 끄덕였다. \"…삼 일 뒤에 내가 직접 올게. 그때까지 살아 있어라.\"\n\n임채원이 코어 대신 복사본을 내게 쥐여 주고 올라갔다. 해치가 닫혔다. 기지에는 나와, 고요와, 닫히는 밸브 소리만 남았다.",
+            "flag": "stayed-abyss"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "abyss-4200",
+      "title": "세 번째 요청서",
+      "hint": "아날로그 기록계를 문질러 읽고, 증거 칩을 챙긴 채, 정직한 선택을 네 번 이상 쌓아 조사서에 사번을 찍으면 남는다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "사천이백 미터의 세 번째 요청",
+      "description": "조사서와 가스 감지 기록은 해양 감시 위성망을 타고 지상으로 올라갔다. 본사 법무팀이 손쓰기 전에, 세 번째 시추 중단 요청서가 국제 해저자원 감독기구의 접수함에 들어갔다. 한빛해저자원의 해구 광구 계약은 석 달 뒤 취소됐고, 감사관 노하은과 오재식은 면허를 잃었다. 심연 4200은 폐쇄 대신 '봉인 관측소'로 남았다. 한도경은 스물다섯에 기관장이 됐다. 그가 매일 밤 밸브실에서 닦는 것은 구식 아날로그 압력 기록계였다. 새 정비사들이 그걸 보고 웃으면, 그는 늘 같은 말을 했다. \"물 밑에서는 소리가 먼저 죽는다. 그래서 이건 눈으로 봐야 돼.\"",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "sf-chip"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "사천이백 미터의 기록",
+        "description": "한도경의 조사서는 수송정과 함께 지상에 올라갔다. 해양 감독기구는 한빛해저자원에 시추 중단과 기록 보존 명령을 내렸고, 노하은은 안전감사 면허를 잃었다. 오재식은 복제 사실을 자백해 겨우 직장을 지켰지만 정비반에서 밀려났다. 심연 4200은 여덟 명이 모두 살아서 빠져나온 첫 기지가 됐다. 한도경은 사번 0417 대신 '기관장 대리'라는 명패를 받았다. 임채원은 코어 상자를 안고 지상 연구소로 돌아갔고, 그해 겨울 세 번째 시추 중단 요청서가 정식 보고서로 채택됐다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 66,
+            "luck": 62
+          }
+        }
+      },
+      "normal": {
+        "title": "열여덟 시간",
+        "description": "수송정은 한도경과 직원들을 태우고 지상으로 올라갔다. 보고서는 접수됐지만 본사가 이미 빼 간 데이터가 발목을 잡았다. 조사는 '기록 관리 부실'로 축소됐고, 노하은은 본사로 돌아갔다. 기지 폐쇄는 그대로 진행됐다. 한도경은 지상에서 새 정비소에 들어갔다. 사번 0417은 그렇게 사라졌지만, 새 작업복 가슴에는 그가 스스로 달은 작은 명찰이 하나 붙어 있었다. '정비사 한도경'.",
+        "condition": {
+          "min_stats": {
+            "reputation": 52
+          }
+        }
+      },
+      "bad": {
+        "title": "정비 부주의",
+        "description": "사고 보고서에는 한 줄이 남았다. '정비사 한도경, 밸브 점검 소홀로 산소 라인 개방.' 한빛해저자원은 그 문장으로 기지를 폐쇄하고 보험 처리를 마쳤다. 여덟 명은 보상 없이 송환됐고, 한도경은 재교육 명단에 이름을 올린 채 오 년 동안 어느 해양 기지에도 배치되지 못했다. 스물네 살의 사번 0417은 그렇게 지워졌다. 가끔 밤에 수도꼭지 소리를 들으면, 그는 아직도 새벽 두 시 사십칠 분의 압력계 바늘을 떠올렸다.",
+        "condition": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,1040 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-25",
+    "date": "2026-12-25",
+    "generated_at": "2026-12-24T23:24:29+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "2054, Deep-Sea Station: The Youngest Mechanic and the Oxygen Valve",
+    "meta_description": "Four thousand two hundred meters down. The night the evacuation craft is delayed eighteen hours, an oxygen valve opens and the station log shows Staff No. 0417. You were asleep.",
+    "keywords": [
+      "2054 deep-sea station",
+      "abyssal rig",
+      "oxygen valve",
+      "staff no. 0417",
+      "time slip"
+    ],
+    "og_title": "2054, Deep-Sea Station: The Youngest Mechanic and the Oxygen Valve",
+    "og_description": "The evacuation craft is late, the oxygen is leaking, and the log says you did it. A fifteen-scene deep-sea mystery.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-25"
+  },
+  "sns_promo_post": {
+    "text": "2054, 4,200 meters down. The evac craft is eighteen hours late, an oxygen valve is open, and the log says Staff No. 0417. Fifteen scenes. #AnUnlivedToday #DeepSea2054 #AbyssStation",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#DeepSea2054",
+      "#AbyssStation"
+    ]
+  },
+  "game_data": {
+    "era_title": "2054, Deep-Sea Station: The Youngest Mechanic and the Oxygen Valve",
+    "era_hook": "The log says my staff number. At that hour I was in bed.",
+    "era_intro": "December 2054, 4,200 meters down in a Pacific trench.\n\nThe station bolted to the seafloor, ABYSS 4200, is three domes and four bulkheads. Work bay, living quarters, drilling bay. Outside pressure is 420 atmospheres, and every door that opens and shuts makes your ears pop. For three years it has been punching the seabed for cores. Headquarters, Hanbit Seabed Resources, calls those cores 'next-generation energy.'\n\nI am the youngest mechanic on this station. Han Dokyeong, twenty-four, Staff No. 0417. I fix oxygen lines, valves, and pipes. The seniors call me 'youngest' instead of my name.\n\nChief Jo Mansu has spent thirty years on offshore rigs. He says the same thing every time. \"Underwater, sound dies first. That's why down here you judge with your eyes.\"\n\nTonight the evacuation craft got caught by a storm swell and is delayed eighteen hours. Eight people on board. Four days of oxygen left. Then at 2:15 a.m., the alarm on the Zone 3 oxygen line went off.\n\nOn the valve room terminal was one line: 'Oxygen line opened — 02:13 — Staff No. 0417.'\n\nAt that hour, I was lying in bed.",
+    "era_visual_style": "2054 deep-sea drilling station on the Pacific abyssal floor, pressure domes, bulkheads, oxygen pipes, crew in orange coveralls, cold blue emergency light and amber lamps, condensation, cinematic sci-fi thriller",
+    "visual_era": "sci_future",
+    "trending_keywords_used": [
+      "2054년 심해 기지",
+      "심해 산소 밸브",
+      "사번 0417"
+    ],
+    "starting_stats": {
+      "health": 46,
+      "wealth": 36,
+      "luck": 42,
+      "reputation": 36
+    },
+    "game_over_reason": "If the oxygen runs out, or you are pinned as the one responsible and left off the craft, you end your days on this seabed.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Night of December 24, 02:15 · Zone 3 valve room",
+        "situation": "The alarm climbed up through my bones. I rolled out of the bunk in the living quarters and ran down the corridor, the cold station floor sticking to my bare soles.\n\nZone 3 valve room. The oxygen line handle was open about half a turn. Oxygen leaking through the gap bit at my nose, sharp and sour. The wall terminal blinked red.\n\n'Zone 3 oxygen line opened — 02:13 — Staff No. 0417.'\n\nMy staff number. Twenty-four years old, youngest mechanic Han Dokyeong. At that hour I was on the bunk in the living quarters. I hadn't even been dreaming. And my number was printed here.\n\n\"Youngest.\"\n\nChief Jo Mansu stood behind me, a night jacket thrown over his work clothes, a flashlight shining in my face. The old man's eyes were dark.\n\n\"Is this your number?\"",
+        "visual_prompt": "2054 deep-sea valve room at night, a young Korean mechanic in orange coverall staring at a glowing alarm terminal showing a staff number, an oxygen pipe valve partly open venting frosty mist, an older chief with a flashlight behind him, blue and red emergency light, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "night",
+          "closeup",
+          "machine"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Say it wasn't you. At that hour you were in bed",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I took the flashlight beam full in the face and spoke.\n\n\"It wasn't me. At two thirteen I was in bed.\"\n\nFor a while the chief just stared at the terminal. The time on the screen blinked.\n\n\"...The valve room door also opened at that same time with your card. Where is your card?\"\n\n\"Hanging on the wall by my bunk.\"\n\n\"Go and get it. And don't let anyone touch it.\" He lowered the flashlight and his voice. \"I've been on this rig thirty years, and I've never seen a valve open by itself before dawn.\"",
+            "flag": "said-innocent"
+          },
+          {
+            "id": "1B",
+            "label": "Check the log again first",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "Instead of answering, I put my face up close to the terminal. My fingers were cold.\n\n\"Chief, wait a moment. Let's read the log from the top.\"\n\n\"Answer my question first—\"\n\n\"The open command was remote. The manual handle shows no sign of being turned. That means someone opened it from outside the room.\"\n\nChief Jo leaned over my shoulder and looked. He held his breath a moment, then laughed quietly.\n\n\"Not bad. The one about to be thrown out finds the evidence first.\" He clicked off the flashlight and pointed at the wall. \"The inspector is on her way down. Before she gets here, you tell her what you saw in your own words. I'll say I didn't hear a thing.\"",
+            "flag": "checked-log"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "December 24, 02:40 · Living quarters briefing room",
+        "situation": "There were already two people in the briefing room. The chief, and Inspector No Haeun.\n\nInspector No came down from headquarters safety audit three days ago. She was in charge of the evacuation. She had the staff issue register up on the screen as she looked at me.\n\n\"Staff No. 0417. Issued six months ago, issuer Chief Jo Mansu. The door log shows the same time and the same card as the valve opening.\"\n\n\"I...\"\n\n\"At two thirteen your card opened the valve room door. At two fifteen the alarm went off. Can you explain that?\"\n\nChief Jo answered with his arms crossed. \"I control the master key. If this becomes an accident, my name goes on it too.\"\n\nGeologist Im Chaewon stood in the doorway. She opened her mouth to say something, then closed it. \"...Never mind. It isn't about the oxygen. The air in that zone was a little...\"\n\nShe swallowed the rest. The air in the briefing room got colder still.",
+        "visual_prompt": "2054 deep-sea briefing room in emergency light, a cold Korean female inspector in grey pointing at a personnel log on a wall screen, an elderly chief with crossed arms, a young mechanic in orange coverall, a female geologist at the doorway, blue screens, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "office",
+          "screen",
+          "interior"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Hand your card to the inspector",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I pulled the card from around my neck and set it on the briefing room table.\n\n\"Take it. Check whether it has been copied. Until two fifteen last night I was in bed.\"\n\nInspector No picked it up and ran a nail along its edge. \"When the person at the scene hands over the evidence first, there are usually two reasons. Truly innocent, or very bold.\"\n\n\"Which do you think?\"\n\n\"I don't know yet.\" She slid the card into the inside pocket of her jacket. \"The craft arrives at eight in the morning. I need my conclusion before then.\"\n\nChief Jo clicked his tongue softly behind me.",
+            "flag": "handed-card"
+          },
+          {
+            "id": "2B",
+            "label": "Demand she check the card loss and duplication records first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I took one step back and spoke.\n\n\"Inspector, if the staff log is where this started, we should check the log itself. Show me when this card was last duplicated, and how master key use is recorded.\"\n\nInspector No's eyes narrowed. \"Clever. But clever people are the ones who handle evidence.\"\n\nEven so, she turned the terminal and opened the access register. One master key line flickered. The valve room door had opened with my card, but the line just above it was blank.\n\n\"What is that blank line?\"\n\n\"...Probably a display error.\" She shut the screen. It went dark too fast.",
+            "flag": "asked-trace"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "December 24, 03:00 · Zone 3 valve room",
+        "situation": "While the inspector was away, I went back into the valve room. The flashlight beam slid along the cylindrical pipes.\n\nA steel protective cover had dropped over the oxygen line handle, blocking manual operation. On the right side of the cover hung a three-digit dial lock. On the door frame, the station name and number were raised in the metal.\n\n'ABYSS 4200 — design depth 4,200 m — rated 420 bar'\n\nI had to open the cover to see what was around the handle. Sealing tape. Tape that would tear the moment anyone turned the handle by hand. If it was intact, nobody had opened it by hand.\n\nThe lock number had been set to the nameplate figure since the station opened.",
+        "visual_prompt": "2054 deep-sea station valve room, a young Korean mechanic in orange coverall kneeling before a steel protective cover with a three-digit dial lock on an oxygen pipe, engraved station nameplate on the door frame, flashlight beam, blue emergency light, frosty pipes, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "closeup",
+          "dark"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Open the three-digit dial lock on the protective cover.",
+          "hint": "Use the first three digits of the design depth on the nameplate. (Keyboard: arrows + Enter)",
+          "data": {
+            "answer": "420",
+            "clue": "Nameplate design depth 4,200 m — the first three digits"
+          },
+          "win": {
+            "text": "The lock gave a small click and the cover opened. The yellow sealing tape around the handle was neat and straight. No tear, no fingernail mark. Nobody turned this by hand. It was opened remotely. But remote opening authority belongs to three people only — the radio room, the inspector, and the chief.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "seal-intact"
+          },
+          "lose": {
+            "text": "I missed the number three times and the lock jammed shut. When I forced the cover it groaned on its hinge. The sealing tape inside was intact, luckily. No sign it had been turned by hand.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the cover alone. I didn't trust myself to hit the number. A sealed cover nobody else would open for me."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Photograph the sealing tape and show the inspector right away",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I held the flashlight in my teeth and took a photo of the sealing tape with my terminal. I sent it to the inspector.\n\n\"Inspector, the sealing tape is intact. It wasn't opened by hand.\"\n\nA long silence came back. Then words appeared on the screen. 'I'm coming down. Stay there.'\n\nInspector No arrived in three minutes. She looked at the cover and nodded. \"...I see. Not manual, then remote.\"\n\n\"Remote authority is limited to three. The radio room, you, and the chief.\"\n\nHer gaze crossed my face for a moment. \"Then one of those three borrowed your staff number.\"",
+            "flag": "showed-seal"
+          },
+          {
+            "id": "3B",
+            "label": "Keep the photo and close the cover again",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": -1
+            },
+            "outcome_text": "I kept the photo and quietly closed the cover.\n\nNow that I knew only three people could open it remotely, there was no reason to show my whole hand before I knew who the other player was.\n\nI spun the dial lock shut and switched off the flashlight. As I came out into the corridor, a shadow slid away around the corner.\n\nSomeone had been watching.",
+            "flag": "hid-seal"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "December 24, 03:30 · Drilling bay lab",
+        "situation": "The lab smelled of core boxes, as it always did. Dr. Im Chaewon sat with a round lump of earth on the table. A drill core pulled from three hundred meters below the seafloor.\n\n\"You heard the talk too, youngest? That a staff number was stamped on it.\"\n\n\"My staff number.\"\n\n\"...That's the part that matters.\" She turned the side of the core. Pale crystals sat wedged in black mud. \"We pulled this core five weeks ago. Since then there's been a smell in the air in that zone. Rotten eggs. Hydrogen sulfide.\"\n\n\"Leaking from the drill hole?\"\n\n\"That's why I opened the oxygen valve for a moment. To check where the smell was coming from. I opened it at 1:58 and shut it right away. That part was me, I admit.\"\n\nShe set both gloved hands on the table. \"I put in four requests to halt drilling. The answer was always the same. 'Fill out the contract period.'\"",
+        "visual_prompt": "2054 deep-sea geology lab, a female scientist in a grey lab coat showing a cylindrical drill core with pale crystal veins to a young orange-suited mechanic, core sample trays and monitors, cold white lamp light, condensation on steel walls, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "sci_future",
+          "interior",
+          "screen",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Ask her to show you the core analysis data",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I pulled a chair up beside the core and sat.\n\n\"Doctor, show me the data. The gas readings too.\"\n\nIm Chaewon hesitated, then turned the terminal toward me. A red graph hung on the screen. The line climbed steeply toward the right.\n\n\"The concentration has been rising for five weeks. If you mix that with oxygen above thirty percent...\"\n\n\"One ignition source and the whole thing goes up. A fire on the ocean floor.\"\n\n\"That's why I turned the valve—\" She stopped and looked at me. \"Don't tell the inspector about this yet. I'm afraid of her.\"\n\n\"Why?\"\n\n\"She came down three days ago and what did headquarters say? 'All core data is subject to retrieval.' My three years of research goes out in a crate.\"",
+            "flag": "trusted-researcher"
+          },
+          {
+            "id": "4B",
+            "label": "Tell her you'll keep the 01:58 valve visit between you",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I lowered my voice.\n\n\"You said you shut the valve at 1:58. Nobody knows that time yet.\"\n\nIm Chaewon's eyes went wide. \"...Are you going to repeat that?\"\n\n\"I won't. But give me something too. Print out those gas readings and hand them to me.\"\n\nShe looked at me for a long moment, then tapped her terminal and tore off a small slip of paper, laying it on her palm. \"This isn't an official record. I pulled it separately.\"\n\n\"And who makes the official record?\"\n\n\"...It comes out however headquarters writes it.\" She pressed the slip into my hand and added, \"This kind of trade, it's my first. My hands are shaking.\"\n\nMine were shaking too.",
+            "flag": "bargained-researcher"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "December 24, 04:10 · Valve room gauge panel",
+        "situation": "On the inner wall of the valve room one old gauge panel was left standing. Next to the digital terminal, a small needle still scratched a line into a rotating drum of paper. An analog pressure recorder.\n\nChief Jo had deliberately mounted it beside the digital one. \"When the comms drop, this is the only one left,\" he said. However the satellite link fails, the paper and needle turn on their own.\n\nThe glass cover was clouded over with salt and rust. Nobody had wiped it since last week's outside maintenance. I'd have to rub it with a finger to see what time the needle had jumped.",
+        "visual_prompt": "2054 deep-sea station corner with an old analog pressure chart recorder, a young mechanic wiping salt crust and rust from its glass cover with a finger to read a needle's trace, dim amber lamp, frost and condensation, closeup, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "closeup",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the rust and salt off the pressure recorder and read the record.",
+          "hint": "Rub the chart inside the glass with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "01:58 manual open, then shut — 02:47 remote opening, pressure drop",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "As the salt slid away, the line on the paper showed through. It broke at two places. '01:58 manual open, then shut.' And '02:47 remote opening, pressure drop.' Not 02:13 like the terminal log. Thirty-four minutes apart.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "saw-analog"
+          },
+          "lose": {
+            "text": "I rubbed too hard and the paper shifted sideways. Two numbers still showed. 01:58. And 02:47. One thing was certain: the terminal's 02:13 was a lie.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't touch the glass. The rust stayed where it was. The line the needle had drawn stayed buried under it."
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Show the recorder to the chief first",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I called Chief Jo down to the valve room. The old man bent over and peered at the recorder glass as if pressing his forehead to it.\n\n\"...Two forty-seven. This paper is a machine I bought thirty years ago.\" He tapped the glass with a finger. \"Means the terminal clock is wrong.\"\n\n\"Who turned it?\"\n\nThe chief said nothing. He braced a hand on the wall and stood a long time, his back looking more bent than usual.\n\n\"Youngest. Don't show what you saw tonight to anyone. Who saw this paper, and at what time, already treads on somebody's rice bowl.\"\n\n\"Who do you suspect, chief?\"\n\nThe old man laughed low. \"I don't suspect. I trust what I see. At two forty-seven I was alone in the engine room. And I know what you did.\"",
+            "flag": "showed-chief-analog"
+          },
+          {
+            "id": "5B",
+            "label": "Confront the inspector with it directly",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I called the inspector down to the valve room and stood her in front of the recorder.\n\n\"Inspector, look at this paper. This line opened at 2:47, not at 2:13 like the terminal says.\"\n\nNo Haeun studied the recorder, then shook her head. \"Mechanical recorders have calibration error.\"\n\n\"Calibration error of thirty-four minutes?\"\n\nThe corner of her mouth went hard, just for an instant. That was the moment. Then the smooth face came back.\n\n\"Interesting, youngest mechanic. Then prove where you were at that time first.\"\n\nShe turned away and added, \"And keep every hand off that paper. It would be awkward if the evidence disappeared.\"",
+            "flag": "confronted-inspector"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "December 24, 04:50 · Engine room",
+        "situation": "In the corner of the engine room stood an old steel cabinet. No fingerprint reader on the door, no electronic lock. Just an old cylindrical lock.\n\nChief Jo took a small key from around his neck and held it out to me. The metal was worn bright by his hands.\n\n\"In here is every record I've received in five years on this station. The drill-hole gas detector logs, and the originals from that pressure recorder too.\"\n\n\"Why me?\"\n\n\"If I open it, a record of my key use is left. This cabinet reports its lock state to headquarters. You open it. Your staff number already got stamped once tonight anyway.\"\n\nHis voice was like dry paper. \"There's a small metal chip inside. Take it out. All five years are in it.\"",
+        "visual_prompt": "2054 deep-sea engine room, an old Korean chief handing a small brass key to a young mechanic standing before a weathered steel cabinet with an old cylindrical lock, pipes and gauges around, dim work light, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "office",
+          "dark"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Open the lock on the steel cabinet in the engine room.",
+          "hint": "Drag the key into the hole and turn it. (Keyboard: Enter)",
+          "data": {
+            "cue": "The key is the small cylindrical key the chief handed you. The lock is on the upper right of the cabinet."
+          },
+          "win": {
+            "text": "The lock turned heavily. The door opened and out poured the smell of dry paper and insulating oil. Inside were old record binders and, in a waterproof pouch, a single silver chip. On its surface 'GD-0501' was engraved small. The chief pressed the pouch into my hand. 'Five years of gas detector logs. The last page is the day I sent my third request to halt drilling.'",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "sf-chip",
+            "flag": "got-chip"
+          },
+          "lose": {
+            "text": "The key caught inside the lock. The chief took it back and turned it himself. The cabinet opened, but he looked inside for a long time and didn't take out the pouch. '...Doesn't seem like the time to put this in your hands yet.'",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't turn the key. Instead of answering, the chief hung it back around his neck. 'A scared kid... Tonight that's your only talent.'"
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Ask whether the inspector had the master card too",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I closed the cabinet and asked.\n\n\"Chief, is there anyone besides you who has the valve room master card?\"\n\n\"Authority is mine. But there's one more physical card. The inspector brought it down from headquarters three days ago. Under safety audit authority.\"\n\n\"...Is the inspector carrying it herself?\"\n\n\"The day she arrived I told her to log it in the equipment control box. The maintenance is handled by her senior.\" The chief tilted his chin at the door. \"Oh Jaesik has had the key to that box all this time. He didn't mention a word of it until last night.\"\n\nI put the chip in my pocket.",
+            "flag": "asked-master"
+          },
+          {
+            "id": "6B",
+            "label": "Ask who holds the key to the master card control box",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I slipped the waterproof pouch into my coverall pocket and asked.\n\n\"Chief, the physical valve room master card. Who usually keeps it?\"\n\nThe chief's eyes narrowed a moment. \"Oh Jaesik in maintenance. A senior I've worked with three years. Passing the card to the inspector and logging it in the box, that would be him.\"\n\n\"Senior Oh?\"\n\n\"Why, does something stick out?\"\n\n\"No. Just...\" I thought of Oh Jaesik's face last night teaching me how to use the pump. \"It's nothing.\"\n\nThe chief watched my face a long while, then said, \"That man's livelihood is on the line too. Everyone's is.\"",
+            "flag": "asked-keykeeper"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "December 24, 05:20 · Maintenance room",
+        "situation": "One side of the maintenance room light had never worked. Senior Oh Jaesik leaned on the workbench chewing a nutrient jelly.\n\n\"Youngest. Must be rough. Since dawn it's been your number, the valve, your number.\"\n\n\"And you?\"\n\n\"Me, nothing. Last night we split at eleven and I slept.\" He held out the jelly packet. I didn't take it.\n\nHe shrugged, then lowered his voice. \"Look, no need to make this complicated. Put one line in the accident report saying you accidentally touched the handle. Headquarters doesn't have to pay compensation if there's an accident record. In exchange you get retraining and your job back. Everyone goes up quietly.\"\n\n\"Senior, who told you that?\"\n\n\"...The inspector said to settle it that way.\" He swallowed the jelly. His throat moved once.",
+        "visual_prompt": "2054 deep-sea station maintenance room, a Korean senior engineer in a worn orange coverall leaning on a workbench offering a small food packet to a young mechanic, tool cabinets and oxygen cylinders behind them, one flickering cold fluorescent light, tense mood, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "interior",
+          "closeup",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Ask your senior whether he copied the master card",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I put my hand on the bench and looked at him straight.\n\n\"Senior. The master card copy slot. Who used it last night?\"\n\nOh Jaesik's smile went out. \"...Why ask that.\"\n\n\"Because the key to the control box is with you. Before the valve room opened with my card there was one blank line. The trace says someone opened it with the master key first, then laid my card record over it.\"\n\nHe was quiet for a long time. Picked up a tool from the bench and set it down. \"...The inspector told me it was a headquarters order. Said if the station closes, all of us could be cut with no compensation. That scared me. I'm not young like you.\"\n\n\"So you put it on my staff number.\"\n\n\"...I'm sorry, youngest.\"",
+            "flag": "pressed-senior"
+          },
+          {
+            "id": "7B",
+            "label": "Say 'understood' and stall on the signature to buy time",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": 2,
+              "reputation": -1
+            },
+            "outcome_text": "I gave the appearance of nodding.\n\n\"Understood, senior. Where's the report? I'll read it and sign.\"\n\nOh Jaesik's shoulders dropped visibly. \"...Yeah, that's better. It's on the briefing room terminal. The inspector put it up.\"\n\n\"Sign before the craft comes at eight, then?\"\n\n\"That's right. Six hours left.\" He pulled out the jelly packet again and smiled. This time the laugh was a little empty.\n\n\"Senior, one more thing. You said you split at eleven last night. Where did you leave the control box key then?\"\n\nHe stopped chewing. \"...Why ask that.\"\n\n\"No reason.\"",
+            "flag": "stalled-senior"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "December 24, 06:00 · Living quarters common area",
+        "situation": "At six in the morning the ceiling speaker in the common area sounded three times. An oxygen concentration alarm. Zone 3 at 30.2 percent. Over the line.\n\nInspector No stood at the zone entrance holding a terminal. \"Zone 3 oxygen line is shut down permanently from now on. The craft is delayed eighteen hours by the swell. Arriving at eight.\"\n\n\"Until then all eight of you stay in the living quarters. In the oxygen-rich zone, no flames, not even a power jack.\"\n\nChief Jo stepped forward. \"Inspector, when the craft comes, what happens to the station?\"\n\n\"Headquarters has decided to close it. Equipment retrieved, personnel sent home.\"\n\n\"The drill cores.\" Im Chaewon spoke. \"My research data.\"\n\n\"All headquarters property. It's on the retrieval list.\" She looked at me. \"And mechanic Han Dokyeong is relieved of duty from now on. Zone 3 is off limits.\"",
+        "visual_prompt": "2054 deep-sea station common area, a female inspector in grey holding a tablet announcing orders under amber emergency light, oxygen warning on ceiling speakers, an elderly chief, a female scientist and a young mechanic facing her, steel walls with condensation, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "sci_future",
+          "interior",
+          "light",
+          "people"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Insist you'll shut the bulkhead valves even under suspension",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I stepped out a pace.\n\n\"Inspector, I'll accept the suspension. But someone has to shut the Zone 3 valves right now. Remote shutoff alone won't hold the pressure. I'll close them by hand.\"\n\n\"I said it's forbidden.\"\n\n\"If the person blamed for the accident shuts a valve wrong and blows the station, wouldn't that be worse for everyone?\"\n\nInspector No's eyes narrowed. Beside her the chief laughed shortly with his arms crossed. \"He's right, inspector. This kid has good hands for valves.\"\n\n\"...Ten minutes. Finish and be back in the living quarters inside that. And keep your hands off the terminal.\"",
+            "flag": "defied-order"
+          },
+          {
+            "id": "8B",
+            "label": "Pretend to obey and take the service passage toward the bulkhead",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I bowed my head.\n\n\"Understood. I'll go to the living quarters.\"\n\nInspector No watched me turn, then shifted her gaze to Im Chaewon. In that gap I rounded the corridor corner and went down the work-bay stairs.\n\nHaving the station schematic memorized is the youngest mechanic's one point of pride. The work-bay second-floor passage runs right beside the bulkhead valve room. The door is electronically locked, but a maintenance passage runs through the bypass valve cabinet.\n\nSomeone called my name behind me, but I didn't look back.",
+            "flag": "slipped-away"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "December 24, 06:20 · Bulkhead manifold",
+        "situation": "Four zone oxygen valves stood in a row on the bulkhead manifold. No. 1 living quarters, No. 2 work bay, No. 3 drilling bay, No. 4 research bay.\n\nFour pressure gauges pointed at different heights. The strongest had to be shut first or the pressure would backflow. Get the order wrong and the pipes would howl and the alarm would go off again.\n\nBut before I could judge from the gauges, the valve lamps on the panel began to blink one by one. No. 3, No. 1... then three more in a row. That was the order to shut them. I had to hold the flashing order in my eyes and press the wet, slippery handles just so.",
+        "visual_prompt": "2054 deep-sea station valve manifold panel with four numbered oxygen valves and indicator lamps flashing in sequence, a young Korean mechanic in wet orange coverall pressing them in order, pressure gauges and frosted pipes, blue and amber light, cinema sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "screen",
+          "dark"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Shut the valves in the order their lamps light, strongest zone first.",
+          "hint": "Valve numbers: 1 living quarters, 2 work bay, 3 drilling bay, 4 research bay. Press in the order they light. (Keyboard: 1–4)",
+          "data": {
+            "rounds": [
+              [
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                2
+              ]
+            ]
+          },
+          "win": {
+            "text": "At the last valve the pipes hummed low and faded. The wall concentration meter dropped from 30.2 to 26.4, then 23.1. The sour oxygen smell lifted. I wiped my wet hands on my coverall.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "bled-pressure"
+          },
+          "lose": {
+            "text": "The order slipped once and the pipes gave a huge groan. The alarm spiked again. I got the last valve shut somehow, but the meter was still at twenty-seven percent and coming down slowly.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't grab the handles. I decided to wait for the remote shutoff. The meter stayed at 30.2 and wouldn't budge."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Search the access recorder beside the manifold for master card records",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "With the valves shut, I opened the access recorder beside the manifold.\n\nThe recorder ran on the same system as the valve room door. I scrolled the list and the small-hours lines came up one by one.\n\n'01:58 Staff No. 0231 — manual valve open/close, then exit'\n'02:11 Master card — valve room door opened'\n'02:12 Master card — remote open command'\n'02:13 Staff No. 0417 — access record created'\n\nBeside the last line, in small type, sat 'no card authentication.' Someone had inserted my staff number into the record. 0231 is Im Chaewon's staff number. It matched the time she told me. I didn't tell anyone about that line.",
+            "flag": "saw-master-log"
+          },
+          {
+            "id": "9B",
+            "label": "Stand watch at the manifold until the oxygen level settles",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I crouched in front of the meter and watched the numbers fall. 26. 24. 23.1. After about twenty minutes the oxygen smell was nearly gone.\n\nSometime in there, footsteps came close along the corridor once and then moved away. Someone had come this far, not come in, and turned back.\n\nWhen the meter touched the safe line I bolted the manifold door from the inside. I could feel someone outside waiting for me.",
+            "flag": "guarded-panel"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "December 24, 06:50 · Radio room",
+        "situation": "The radio room was narrow and dark. On the link to the craft Yeong 2, the surface of the sea rolled and pitched. The captain's voice crackled.\n\n\"...Swell's nine meters. Can't come down now. We'll try again at eight.\"\n\n\"Oxygen levels in the station are rising. Please hurry.\"\n\n\"Eight is the best we can do. Out.\"\n\nThe link cut. I opened the comm log. Every exchange between the station server and the headquarters satellite was listed with its time. The times are stamped by the satellite relay server, so they run apart from the station clock.\n\n'02:31 — station server clock manually reset — minus 34 minutes'\n'02:47 — outgoing data 4.7GB — drill core analysis and gas detector logs — recipient: HQ legal team'\n\nMy hand stopped on the second line. Someone inside the station had turned the clock. And the data had gone out thirty-four minutes later. When the inspector was alone in the briefing room.",
+        "visual_prompt": "2054 deep-sea station radio room, a young Korean mechanic in orange coverall reading a communication log on a console screen, fading waveform of a surface storm on another monitor, dim blue light, cables and headsets, closeup, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "screen",
+          "office",
+          "dark"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Take this record to Im Chaewon",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I put the comm log up on a small screen and went to the lab.\n\n\"Doctor, look at this. At 2:47 last night core analysis data went out to the HQ legal team. Four point seven gigabytes.\"\n\nIm Chaewon looked and her face went white. \"That's my research data. I never signed a retrieval consent.\"\n\n\"It didn't go out with your signature. It went out without your knowledge.\"\n\nShe stared a while, then raised her head. \"Youngest. Remember what I told you about the valve. Opened at 1:58 and shut.\"\n\n\"Yes.\"\n\n\"There's one more thing the inspector pressured me on. She told me to change the gas readings to 'measurement error' and submit them. When I refused, she stripped my access this morning.\" She set her jaw. \"Will you take me along? I'll testify.\"",
+            "flag": "told-researcher"
+          },
+          {
+            "id": "10B",
+            "label": "Show this record only to the chief",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I left the radio room and went to the engine room. Chief Jo sat in front of the gauges wiping an old pressure dial.\n\n\"Chief, look at this.\"\n\nHe cleaned his glasses, put them on, and studied the log for a long time. \"...Turned the clock back thirty-four minutes. And then took the data out.\"\n\n\"Do you know who?\"\n\n\"Only someone with authority could. I didn't give out the radio room key. So there's one left.\" He shut the screen. \"But listen, youngest. If you carry this around now, somebody will try to make you disappear altogether.\"\n\n\"That's why I came to you first.\"\n\n\"...Smart.\" He smiled, very slightly, for the first time.",
+            "flag": "told-chief-log"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "December 24, 07:10 · Between Zones 3 and 4",
+        "situation": "The thick watertight door between Zones 3 and 4 was shut tight. Pressure on either side was off and the lock wouldn't release.\n\nInside the research bay in Zone 4 was the original core sample Im Chaewon had hidden. I even knew the passcode she gave me, but it was no use if the door wouldn't open.\n\nOn the corridor wall was a pressure balance valve handle. The two gauge needles kept swinging back and forth across the center safe line. Shut the valve the instant the needle passed the red line in the middle and the pressure would match. If your hand shook, you'd miss it.",
+        "visual_prompt": "2054 deep-sea station bulkhead corridor, a young mechanic turning a pressure balance valve handle beside two oscillating pressure gauges, a heavy watertight door with a lock light, cold blue and amber light, condensation, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "sci_future",
+          "machine",
+          "corridor",
+          "dark"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Shut the valve as the pressure needle crosses the center safe line.",
+          "hint": "Press or hit Enter when the marker enters the center zone.",
+          "data": {
+            "target": 0.55,
+            "span": 0.12,
+            "period": 1900
+          },
+          "win": {
+            "text": "The needle stopped dead on the center red line. Inside the door something clicked and the lock released. The door slid slowly open. The research bay was dark, and on the table lay a sealed core sample and a 'Core Retrieval Receipt' form in the inspector's name.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "opened-seal-door"
+          },
+          "lose": {
+            "text": "My hand shook and the valve went half a beat late. The needle was well off the red line before it stopped. The warning sounded twice and the door opened late. Inside I could see the core sample and the receipt form.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't touch the valve. The watertight door stayed shut. There was no telling what was on the other side."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Take the original core to Im Chaewon",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I ran to the lab hugging the sealed core sample.\n\n\"Doctor. Is this it?\"\n\nIm Chaewon broke the seal, looked at the side of the core, and drew a sharp breath. \"...Yes. This is the original I sealed separately two weeks ago. The sample headquarters has on the retrieval list as 'analysis complete.'\"\n\n\"You can't retrieve something that isn't on the retrieval list.\"\n\n\"No, you can't.\" She wrapped both hands around the core. \"This is evidence. It shows who took the data and what they were trying to erase.\"\n\n\"And this receipt form already has the inspector's stamp on it. Only the signature line is blank.\"",
+            "flag": "gave-core-researcher"
+          },
+          {
+            "id": "11B",
+            "label": "Carry the core and receipt out in front of the inspector",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I took the core and the receipt form to the briefing room. Inspector No was watching the wall clock.\n\n\"Inspector. This was inside the Zone 3 watertight door. An original core sealed without the doctor's knowledge, and a receipt with your stamp.\"\n\nNo Haeun looked at the core, then moved her eyes to the receipt. Her eyelid twitched once.\n\n\"You had no authority to enter that room.\"\n\n\"A man under suspension opened the door, so that's fair. Anyway, this stamp looks like yours.\"\n\n\"...Put it down.\" Her voice rose a little for the first time. \"The company prints those forms by the hundred.\"\n\n\"Then why is only the signature line blank?\"",
+            "flag": "brought-core-inspector"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "December 24, 07:30 · Briefing room",
+        "situation": "The briefing room filled. The chief, Im Chaewon, Oh Jaesik. And No Haeun.\n\nI put the analog recorder photo, the comm log, and the manifold access record side by side on the screen.\n\n\"Inspector. The server clock was turned back thirty-four minutes at 2:31. So the 2:47 opening was logged as 2:13. You said you were in a comm meeting with the chief at that 2:13. But the meeting didn't start at 2:13. It started after the clock was turned back.\"\n\nNo Haeun looked down at me with her arms crossed. \"And who turned that clock?\"\n\n\"Authority to modify records belongs only to headquarters safety audit.\"\n\nBehind me Oh Jaesik made a sound like something collapsing. \"...The card copy. I did it. The inspector showed me a headquarters order.\"\n\nInspector No didn't even look back at him. \"It was a headquarters instruction. I acted by the rules.\"\n\n\"By the rules, you planted someone else's staff number?\"\n\n\"...If we settle this quietly now, all eight of us get off alive. Han Dokyeong, what exactly do you gain by dragging all this into the light?\"",
+        "visual_prompt": "2054 deep-sea control room, a grey-uniformed female inspector before a wall of logs and an analog pressure chart, an elderly chief and a female scientist behind a young mechanic pointing at the evidence, a guilty senior engineer looking down, hard light, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "sci_future",
+          "office",
+          "screen",
+          "people"
+        ],
+        "echoes": [
+          {
+            "flag": "showed-seal",
+            "label": "The sealing tape photo you sent the inspector",
+            "line": "The photo of the sealing tape I had sent the inspector was still on my terminal. The proof it wasn't opened by hand was still in my pocket.",
+            "choice": {
+              "id": "12C",
+              "label": "Put the tape photo up — if not by hand, then only remote is left",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "I turned the terminal and put the sealing tape photo on the screen.\n\n\"Inspector, there is no sign of a hand turning it. You saw the tape yourself then.\"\n\nNo Haeun's eyes rested on the photo. \"...Remote opening means one of three people with authority.\"\n\n\"No. Two of the three never came into the valve room. The chief was in the engine room, I was in bed. The third is all that's left.\"\n\n\"The radio room was empty.\"\n\n\"But the remote command came from the briefing room terminal. The one you reset the clock on.\"\n\nThe briefing room went quiet. For the first time, No Haeun lowered her eyes."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Demand the inspector be confined to Zone 3",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I stood at the briefing room door and spoke.\n\n\"Chief. Until the craft arrives I think the inspector should be kept somewhere separate. The Zone 3 waiting room can be locked.\"\n\n\"By what authority.\"\n\n\"Not authority. Safety. She's the only one who can touch the valve room terminal and the comm server.\"\n\nThe chief nodded and opened the key box by the door. No Haeun didn't resist. Passing me, she said so only I could hear,\n\n\"Han Dokyeong. The HQ legal team already has the data. Whatever comes out here, on the surface it's already finished.\"\n\nThe door shut. The lock clicked.",
+            "flag": "confined-inspector"
+          },
+          {
+            "id": "12B",
+            "label": "Call in the whole crew and let them hear it here and now",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I switched on the briefing room intercom.\n\n\"All crew, come to the briefing room now. Thirty minutes until the craft arrives. There's something you need to see before then.\"\n\nFive minutes later all eight were there. I put up the recorder photo, the comm log, the manifold access record, and the inspector's receipt form one after another.\n\n\"Someone turned the clock. Someone sent data to headquarters. My staff number was laid over it.\"\n\nNo Haeun said nothing. Oh Jaesik was the first to bow his head. \"...I made the copy. On the inspector's order.\"\n\nEight pairs of eyes fixed on No Haeun at once. She closed her eyes slowly. \"It was a headquarters order.\"",
+            "flag": "gathered-crew"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "December 24, 07:40 · Living quarters canteen",
+        "situation": "All eight were in the canteen. Chief Jo leaned against the wall turning a metal case over in his hands.\n\n\"Two weeks ago I saw the drill-hole gas detector start lighting up. I sent three requests to headquarters to halt drilling. The answer was the same every time.\" He breathed out as if speaking. \"'Fill out the contract period.'\"\n\nNo Haeun spoke up. \"Headquarters wants one thing. A record that this station was closed for 'equipment failure.' Bury tonight's business and sign the papers, and all eight of you get a new ship on the surface next week.\"\n\nShe looked at me. \"It's a pity your staff number has to stick as the one responsible, but I'll get it off your employment record. In exchange, the core and the chip come to me.\"\n\nIm Chaewon murmured quietly, \"If we hand over that core, we spend our whole lives not knowing what those people were hiding.\"",
+        "visual_prompt": "2054 deep-sea station canteen with eight crew members gathered, a female inspector in grey making an offer across a steel table, an elderly chief leaning on the wall holding a metal case, a female scientist and a young mechanic staring back, cold overhead light, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "sci_future",
+          "interior",
+          "people",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Open the whole record in front of all eight",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I took the chip from my coverall pocket and set it on the canteen table.\n\n\"Here are five years of gas detector logs. The dates of the chief's three requests are all in it. When the retrieval craft comes, headquarters takes this first. Before that, let's all look at it together.\"\n\nNo Haeun pressed a hand to the table. \"Open that and all of you get cut for breach of contract.\"\n\n\"Bury it here and on the surface we're the people who hid something.\"\n\nFor the first time Chief Jo stood up straight and came to the table. \"The kid's right. Thirty years under the water, and the records you hide bob back up to the surface.\"\n\nHe laid his hand beside the chip. \"Open it.\"",
+            "flag": "went-public"
+          },
+          {
+            "id": "13B",
+            "label": "Take the inspector's offer and hand over the chip",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I stood a long while with the chip in my palm. All eight of them were looking at me. And then I didn't put it back in my pocket. I held it out toward No Haeun.\n\n\"...Promise me. All eight get to the surface.\"\n\n\"I promise.\" She took the chip and put it in the scanner. A small light turned green. \"Good choice.\"\n\nChief Jo turned his back. Im Chaewon couldn't even stand up from where she sat and just looked at me. \"...I don't understand this, mechanic.\"\n\n\"Neither do I, doctor.\" I said it and bowed my head. Nothing was left on the table.",
+            "flag": "cut-deal"
+          },
+          {
+            "id": "13C",
+            "label": "Copy the chip and hand over only the original",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "requires": {
+              "items_all": [
+                "sf-chip"
+              ]
+            },
+            "outcome_text": "Before I held out the chip, I ran it three times through my maintenance terminal and made a copy. Three minutes was enough.\n\n\"The original is yours, inspector.\"\n\nNo Haeun took the chip and put it straight in the scanner. The light went green. \"Wise.\"\n\n\"But inspector, one question. If the data HQ legal already received is the same as this chip, why collect the chip too?\"\n\nHer hand stopped on the scanner for a moment.\n\n\"Because something still needs erasing. There's one line that wasn't in the data from two hours ago. The third request to halt drilling.\"\n\nNo Haeun, chip still in her hand, looked at me again. For the first time there was something frantic in her eyes.",
+            "flag": "duplicated-chip"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "December 24, 07:50 · Briefing room",
+        "situation": "Two sheets of paper lay side by side on the briefing room table. On the 'Oxygen Line Opening Accident Report' No Haeun had already posted, my staff number was printed in the responsible-person box.\n\nBeside it I spread a new sheet. The title read 'Investigation Report: Remote Opening of the Zone 3 Oxygen Line and Record Tampering.'\n\n\"Inspector. The person signing this side is me. But the content goes as this one.\"\n\nChief Jo wrote his name first in the witness box. Im Chaewon signed the seal verification beside him. Only my box was left. The youngest mechanic's staff stamp. An old stamp for pressing a staff number instead of a seal sat on the table.\n\nOnce this stamp went down, the kid who was nobody three days ago would be the one who changed this station's record.",
+        "visual_prompt": "2054 deep-sea station control room desk with two official report sheets and an old numbered stamp on an ink pad, a young Korean mechanic holding the stamp over a blank signature box, an elderly chief and a female scientist watching, cold light, closeup, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "sci_future",
+          "desk",
+          "closeup",
+          "office"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Press the staff stamp into the 'mechanic verification' box.",
+          "hint": "Drag the stamp onto the box, then press and release when the marker is centered.",
+          "data": {
+            "x": 0.66,
+            "y": 0.68,
+            "pressLabel": "Press staff no. 0417"
+          },
+          "win": {
+            "text": "The stamp came down square in the box. In red letters 'Mechanic Han Dokyeong 0417' struck clean. Chief Jo lifted the paper and dried it with his breath. 'This one line is the record this station leaves today.' Im Chaewon nodded quietly beside him.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "sealed-truth"
+          },
+          "lose": {
+            "text": "The stamp missed the box and smeared. Chief Jo lifted the sheet, then pulled over a fresh one. 'Hand shaking? Stamp it again. No hurry.'",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't pick up the stamp. Quietly the chief took it from my hand and wrote the staff number beside his own name."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Take the stamp and press it with your own staff number",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I picked up the stamp and pressed it into the red ink.\n\n\"I'll stamp it with my staff number. The youngest person on this station takes responsibility.\"\n\nThe stamp came down hard on the paper. 'Mechanic Han Dokyeong 0417.' At twenty-four my staff number went on an official record for the first time.\n\nChief Jo clapped my shoulder once. \"They say a staff number isn't a person. But today your number did a person's work.\"\n\nIm Chaewon folded the paper into an envelope. \"I'll carry this onto the craft myself.\"",
+            "flag": "stamped-own"
+          },
+          {
+            "id": "14B",
+            "label": "File it jointly with the chief",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": 2
+            },
+            "outcome_text": "I slid the stamp toward the chief.\n\n\"Chief, let's stamp it together. Thirty years of this station and six months of me on one sheet, and nobody can erase it.\"\n\nHe looked at me a moment, then took the stamp, pressed his staff number beside his name, and put the stamp back in my hand.\n\n\"Stamp it.\"\n\nMy number struck the paper right under the old man's name. 'Mechanic Han Dokyeong 0417.'\n\nNo Haeun looked from one name to the other and said low, \"...Pushing it this far will make it hard to fold even on the surface.\"",
+            "flag": "joint-report"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "December 24, 08:00 · Docking bay",
+        "situation": "At eight sharp the outer pressure door of the docking bay rumbled low. The lights of the craft Yeong 2 cut down through the murky water and came in.\n\nThe captain threw open the hatch and shouted. \"All eight, get in! The swell's rising again!\"\n\nChief Jo looked back at the valve room one last time, and Im Chaewon hugged the case with the core in both arms. No Haeun stood quietly with her hands behind her. There were two more headquarters staff aboard the craft, so the question was whose hands her confession would go into.\n\nIn my hand was the chip. In my chest pocket, the staff stamp. Only three days ago I had been the youngest whose whole job was turning valves.",
+        "visual_prompt": "2054 deep-sea station docking bay at escape, a small manned transport submersible with its hatch open and lights cutting through dark water, eight crew members boarding with sample cases, a young mechanic pausing at the hatch, cold blue glow, cinematic sci-fi thriller",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sci_future",
+          "station",
+          "hangar",
+          "dawn"
+        ],
+        "echoes": [
+          {
+            "flag": "got-chip",
+            "label": "The silver chip holding five years of gas detector logs",
+            "line": "The chip pressed hard against my chest pocket. Five years of records. And the third request to halt drilling.",
+            "choice": {
+              "id": "15C",
+              "label": "Use the craft's transmitter to upload the chip's data to the public satellite network first",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "The moment I was aboard I opened the radio behind the cockpit. The captain turned his head. \"What's that.\"\n\n\"Thirty seconds.\"\n\nI seated the chip and typed in the address of the public ocean monitoring satellite network. Five years of gas detector logs and the third request to halt drilling poured out. The indicator turned green. Upload complete.\n\nIm Chaewon looked past my shoulder at the screen and said quietly, \"...Now even erasing it won't work.\"\n\nOne of the headquarters staff started to rise and froze half up. No Haeun kept her eyes closed and said nothing."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Board the craft and carry the record up to the surface",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I climbed up to the hatch and looked back.\n\n\"Chief. Valves all shut.\"\n\n\"Good. Let's go up.\"\n\nThe hatch closed and the docking released. Through the porthole the lights of ABYSS 4200 shrank away. Im Chaewon set the core case on her knees and let out a long breath.\n\n\"What's the first thing you'll do on the surface?\"\n\n\"...Go and see how far up the report with Staff No. 0417 climbs.\"\n\nThe craft tilted upward. Four thousand two hundred meters of water pressed against the window as it passed. I gripped the staff stamp in my hand.",
+            "flag": "rode-up"
+          },
+          {
+            "id": "15B",
+            "label": "Stay at the station to confirm the drill hole is sealed",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": 2
+            },
+            "outcome_text": "I stepped back from the hatch.\n\n\"Chief, doctor, go up first. I'll confirm the drill-hole valve is fully closed and take the next craft.\"\n\n\"Are you out of your mind.\" The chief's eyes bulged. \"The next craft is a week away.\"\n\n\"Four days of oxygen left, and the drill hole is still alive. Someone has to confirm the seal, and that's me.\"\n\nThe old man looked at me a long time and at last nodded. \"...In three days I'm coming myself. Stay alive till then.\"\n\nIm Chaewon pressed a copy, not the core, into my hand and climbed aboard. The hatch shut. In the station there was only me, and the quiet, and the sound of valves closing.",
+            "flag": "stayed-abyss"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "abyss-4200",
+      "title": "The Third Request",
+      "hint": "Rub the analog recorder clean to read it, carry the evidence chip, stack four or more honest choices, and stamp your staff number on the report.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The Third Request from 4,200 Meters",
+      "description": "The report and the gas detector logs went up over the public satellite network. Before HQ legal could reach it, the third request to halt drilling landed in the inbox of the international seabed resources authority. Hanbit's trench contract was cancelled three months later, and Inspector No Haeun and Oh Jaesik lost their licenses. ABYSS 4200 stayed open as a sealed observation post. At twenty-five Han Dokyeong became chief. Every night he wipes the old analog pressure recorder in the valve room, and tells new mechanics, \"Underwater, sound dies first. This one you judge with your eyes.\"",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "sf-chip"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Record at 4,200 Meters",
+        "description": "Han Dokyeong's report rode the craft up to the surface. The ocean authority ordered Hanbit Seabed Resources to halt drilling and preserve all records, and No Haeun lost her safety audit license. Oh Jaesik, having confessed the copy, barely kept his job but was pushed out of the maintenance crew. ABYSS 4200 became the first station all eight walked out of alive. Instead of Staff No. 0417, Han Dokyeong received a nameplate reading 'Acting Chief.' Im Chaewon returned to a surface lab with the core case, and that winter the third request to halt drilling was adopted as an official report.",
+        "condition": {
+          "min_stats": {
+            "reputation": 66,
+            "luck": 62
+          }
+        }
+      },
+      "normal": {
+        "title": "Eighteen Hours",
+        "description": "The craft carried Han Dokyeong and the crew up to the surface. The report was filed, but the data headquarters had already pulled held them back. The inquiry shrank to 'poor record management,' and No Haeun went back to headquarters. The station closure went ahead. Han Dokyeong found work at a surface maintenance shop. Staff No. 0417 disappeared like that, but on the chest of his new coverall was one small name tag he had sewn on himself. 'Mechanic Han Dokyeong.'",
+        "condition": {
+          "min_stats": {
+            "reputation": 52
+          }
+        }
+      },
+      "bad": {
+        "title": "Mechanic's Negligence",
+        "description": "One line remained in the accident report. 'Mechanic Han Dokyeong, oxygen line opened through negligent valve inspection.' With that sentence Hanbit Seabed Resources closed the station and finished its insurance claim. All eight were sent home without compensation, and Han Dokyeong went onto a retraining list and was not assigned to any marine station for five years. The staff number of a twenty-four-year-old was erased like that. Sometimes at night, hearing a faucet run, he still remembers the pressure needle at 2:47 before dawn.",
+        "condition": {}
+      }
+    }
+  }
+}

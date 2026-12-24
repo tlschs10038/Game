@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-23T14:29:55.591Z",
-  "count": 28,
-  "latest": "2026-12-24",
+  "updated_at": "2026-12-24T14:24:45.830Z",
+  "count": 29,
+  "latest": "2026-12-25",
   "games": [
+    {
+      "date": "2026-12-25",
+      "game_id": "2026-12-25",
+      "era_title": "2054, Deep-Sea Station: The Youngest Mechanic and the Oxygen Valve",
+      "era_hook": "The log says my staff number. At that hour I was in bed.",
+      "era_intro": "December 2054, 4,200 meters down in a Pacific trench.\n\nThe station bolted to the seafloor, ABYSS 4200, is three domes and four bulkheads. Work bay, living quarters, drilling bay. Outside pressure is 420 atmospheres, and every door that opens and shuts makes your ears pop. For three years it has been punching the seabed for cores. Headquarters, Hanbit Seabed Resources, calls those cores 'next-generation energy.'\n\nI am the youngest mechanic on this station. Han Dokyeong, twenty-four, Staff No. 0417. I fix oxygen lines, valves, and pipes. The seniors call me 'youngest' instead of my name.\n\nChief Jo Mansu has spent thirty years on offshore rigs. He says the same thing every time. \"Underwater, sound dies first. That's why down here you judge with your eyes.\"\n\nTonight the evacuation craft got caught by a storm swell and is delayed eighteen hours. Eight people on board. Four days of oxygen left. Then at 2:15 a.m., the alarm on the Zone 3 oxygen line went off.\n\nOn the valve room terminal was one line: 'Oxygen line opened — 02:13 — Staff No. 0417.'\n\nAt that hour, I was lying in bed.",
+      "visual_era": "sci_future",
+      "keywords": [
+        "2054 deep-sea station",
+        "abyssal rig",
+        "oxygen valve",
+        "staff no. 0417",
+        "time slip"
+      ],
+      "page_title": "2054, Deep-Sea Station: The Youngest Mechanic and the Oxygen Valve",
+      "meta_description": "Four thousand two hundred meters down. The night the evacuation craft is delayed eighteen hours, an oxygen valve opens and the station log shows Staff No. 0417. You were asleep.",
+      "trending_keywords_used": [
+        "2054년 심해 기지",
+        "심해 산소 밸브",
+        "사번 0417"
+      ],
+      "ending_titles": {
+        "legendary": "The Record at 4,200 Meters",
+        "normal": "Eighteen Hours",
+        "bad": "Mechanic's Negligence"
+      },
+      "secret_title": "The Third Request",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-25.en.json",
+      "category": "mystery",
+      "category_en": "Mystery & SF",
+      "week": "2026-12-w4",
+      "week_label": "December 2026 · Week 4"
+    },
     {
       "date": "2026-12-24",
       "game_id": "2026-12-24",
