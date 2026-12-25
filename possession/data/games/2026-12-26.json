@@ -525,7 +525,7 @@
               "정직"
             ],
             "stat_change": {
-              "health": -4,
+              "health": -3,
               "wealth": -2,
               "luck": 5,
               "reputation": 5
@@ -801,7 +801,7 @@
                 "정직"
               ],
               "stat_change": {
-                "health": -5,
+                "health": -4,
                 "wealth": -3,
                 "luck": 5,
                 "reputation": 5
@@ -897,7 +897,7 @@
               "신중"
             ],
             "stat_change": {
-              "health": -4,
+              "health": -3,
               "wealth": -1,
               "luck": 5,
               "reputation": 4

@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-26",
     "date": "2026-12-26",
-    "generated_at": "2026-12-25T23:24:20+09:00",
+    "generated_at": "2026-12-25T23:28:22+09:00",
     "generator": "manual-translation",
     "source": "manual",
     "is_fallback": false,
@@ -525,7 +525,7 @@
               "정직"
             ],
             "stat_change": {
-              "health": -4,
+              "health": -3,
               "wealth": -2,
               "luck": 5,
               "reputation": 5
@@ -801,7 +801,7 @@
                 "정직"
               ],
               "stat_change": {
-                "health": -5,
+                "health": -4,
                 "wealth": -3,
                 "luck": 5,
                 "reputation": 5
@@ -897,7 +897,7 @@
               "신중"
             ],
             "stat_change": {
-              "health": -4,
+              "health": -3,
               "wealth": -1,
               "luck": 5,
               "reputation": 4
