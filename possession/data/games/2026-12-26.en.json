@@ -1,0 +1,1118 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-26",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-25T23:24:20+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1953, Busan: The Youngest Weigher at the Relief Warehouse",
+    "meta_description": "Winter 1953, a relief warehouse in Busan. One flour sack weighs half a geun heavy. Cut it open and it is full of rice husks. An eighteen-year-old weigher's scale begins to tilt.",
+    "keywords": [
+      "1953 Busan relief warehouse",
+      "youngest weigher",
+      "rice husk sack",
+      "Busan 1953",
+      "time slip"
+    ],
+    "og_title": "1953, Busan: The Youngest Weigher at the Relief Warehouse",
+    "og_description": "Four months after the armistice, behind Busan harbor. The night before the UN inspector arrives, a bundle of cash and a sack of husks are laid side by side before the youngest weigher. A fifteen-scene historical mystery.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-26"
+  },
+  "sns_promo_post": {
+    "text": "Busan, 1953. A relief flour sack weighs half a geun too heavy. Cut it open: rice husks. An eighteen-year-old weigher has one night to decide which way his scale tips. #AnUnlivedToday #Busan1953 #ReliefWarehouse",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Busan1953",
+      "#ReliefWarehouse"
+    ]
+  },
+  "game_data": {
+    "era_title": "1953, Busan: The Youngest Weigher at the Relief Warehouse",
+    "era_hook": "The sack weighed half a geun too heavy. Inside was not flour but rice husks.",
+    "era_intro": "December 1953, Beomil-dong, Busan. Four months have passed since the ink dried on the armistice. Behind the harbor stands Relief Warehouse No. 3. Flour, powdered milk, and blankets sent by the UN Relief Office come up from the docks to this yard. People holding ration tickets line up in front of the warehouse, and at the very end of the line, I run the scale.\n\nI'm the youngest weigher here. Cha Man-sik, eighteen. They don't call me by name; they call me Scale. Telling whether a flour sack is fifty pounds or fifty-two is my job. I know more than a dozen weights by fingertip.\n\nChief Ma Chang-geun is an old boatman. He laughs a lot and talks well. He says the same thing often. \"There's no such thing as a lying scale in this world. What lies is the hand that loads it.\"\n\nMy father went out three years ago and never came back. In one room of the shantytown, my mother and my ten-year-old sister Mal-rye wait for me. I make eight hundred hwan a month. Not enough for a sack of rice.\n\nThat night I set the last flour sack on the scale. The needle swung past the mark and settled half a geun too heavy.",
+    "era_visual_style": "1953 post-war Busan relief warehouse, winter port, flour sacks stenciled UN RELIEF, a teenage Korean weigher in a patched jacket, brass weights and old scale, lantern and harbor fog, cinematic period thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1953년 부산 구호 창고",
+      "왕겨 포대",
+      "막내 계수원"
+    ],
+    "starting_stats": {
+      "health": 44,
+      "wealth": 35,
+      "luck": 43,
+      "reputation": 36
+    },
+    "game_over_reason": "If your scale lies, or you are thrown out of the warehouse to go hungry, you will not last this winter.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "December 23, 10 p.m. · Relief Warehouse No. 3, weigh station",
+        "situation": "The needle on the scale trembled at twenty-three geun. A flour sack stamped by the UN should be fifty pounds, twenty-two and a half geun. Out of the forty sacks that came in today, one was running half a geun heavy.\n\nI worked my thumbnail into the seam and tore it open. Instead of the warm smell of flour, dry straw. Rice husks filled half the sack. At the bottom, someone had spread wet sand to make up the weight.\n\n\"Weigher.\"\n\nA voice came from behind me. Chief Ma Chang-geun stood with his hands in his pockets. He was smiling.\n\n\"I knew you'd find it. You've got the best fingers in this warehouse.\"\n\nHe crouched beside the sack and looked into my eyes. \"Man-sik. This sack being husks — from tonight on, that's a secret between the two of us.\"",
+        "visual_prompt": "1953 Busan relief warehouse at night, a teenage Korean weigher in a patched jacket kneeling by a flour sack spilling rice husks, an older warehouse chief squatting beside him with a knowing smile, a balance scale and brass weights, lantern light, cold harbor fog, cinematic period thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "hands",
+          "market"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Pretend nothing happened and sew the sack back up",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": -1
+            },
+            "outcome_text": "I pushed the husks back in and pressed the seam shut. My hands were shaking.\n\n\"Nothing's wrong, sir. It's just a little heavy.\"\n\nChief Ma laughed and clapped my shoulder once. \"Sure. Scales are like that. Now and then they let half a geun slide.\"\n\nHe pressed a folded banknote into my hand and turned away. \"Tomorrow morning, weigh them out like nothing happened.\"\n\nThe paper was warm. I put it in my pocket with fingers that still smelled of husks.",
+            "flag": "covered-husk"
+          },
+          {
+            "id": "1B",
+            "label": "Pull the sack open in front of the chief",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I spread the sack wide with both hands and held it up to him. Husks spilled across the floor.\n\n\"Sir. You said this was flour.\"\n\nChief Ma's smile stopped for a beat. Then it came back wider. \"Well, look at that. Eighteen years old and he digs this up.\"\n\nHe lowered his voice. \"This warehouse is full of rats. A rat eats the flour and packs in husks. To catch that rat, I need you to sit still. Say nothing till morning.\"\n\nHe crouched and swept the spilled husks into a pile. \"Keep your mouth shut, and that rat drops rice at your house too.\"",
+            "flag": "confronted-chief"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "December 24, morning · Warehouse office",
+        "situation": "The stove in the office was burning damp firewood instead of coal. Chief Ma sat behind the paperwork, folding a slip of paper.\n\n\"The UN inspector's coming down tomorrow morning. Day after that, they count, they stamp, they cart it all away.\"\n\nHe pushed the folded paper across to me. \"Your share is twenty sacks. Three thousand hwan a sack. Sixty thousand hwan, and your mother's hospital bill is paid, and your sister stays in school.\"\n\nI didn't touch the paper. My palms had gone damp on their own.\n\n\"When the inspector comes, how many do I count?\"\n\nChief Ma drummed his fingers on the desk. \"Two hundred forty. Same as came in. The rest I'll square myself.\"\n\nThe door opened then, and Dal-ho came in with flour on his hands. He looked at my face and looked away.",
+        "visual_prompt": "1953 Busan relief warehouse office in winter morning, an old coal-and-wood stove, a warehouse chief pushing a folded banknote across a cluttered desk toward a teenage Korean weigher, an older senior worker with flour-dusted hands entering the door, grey daylight, cinematic period drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Push the paper back and ask only what time the inspector arrives",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I pushed the folded paper back across the desk.\n\n\"I can't take this. Just tell me one thing. What time does the inspector come?\"\n\nChief Ma narrowed his eyes. \"Nine in the morning. He's taking a rickshaw from Busan Station, or so they say.\"\n\n\"Does anyone come with him?\"\n\n\"Director Bae from the orphanage. Don't worry. The inspector's a Westerner who only looks at the numbers.\"\n\nHe pocketed the paper and smiled. \"Conscience won't put food on your table. But you bought yourself some time. I'll watch a while and see what you're up to.\"",
+            "flag": "asked-inspector"
+          },
+          {
+            "id": "2B",
+            "label": "Take the money and buy my mother's medicine first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 5,
+              "luck": 1,
+              "reputation": -2
+            },
+            "outcome_text": "I picked up the paper. My fingers shook so hard I had to fold it twice.\n\n\"...I'll buy my mother's medicine first.\"\n\nChief Ma smiled with real warmth. \"There. That's human. An eighteen-year-old looking after himself first — who can blame you.\"\n\nAs I put the paper in my pocket, Dal-ho glanced at me. There was neither scorn nor pity in his eyes, just a tiredness. Somehow that hurt more.\n\nOn my way out, Chief Ma called after me. \"Inspector's at nine in the morning. Director Bae will be with him. Watch your tongue in front of that man.\"",
+            "flag": "took-envelope"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "December 24, midday · Ledger cabinet, warehouse office",
+        "situation": "At lunch the office emptied out. I took this year's release ledger from the cabinet. The pages were damp, and the ink from last summer had bled.\n\nThe entry from eight months ago didn't look right. Someone had painted over the quantity column with fresh ink. A new number sat on top of it. 20.\n\nI scraped at the spot with my thumbnail. The dried ink began to lift little by little.\n\nWhen this warehouse sends flour out, the release ledger records the quantity and the name of whoever took it. If someone erased a line, there was a name worth hiding.",
+        "visual_prompt": "1953 relief warehouse office ledger book open on a wooden desk, a teenage Korean weigher scratching away overpainted ink with his fingernail, black ink smudged under the nail, dim afternoon light through a paper window, closeup, cinematic period mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "table",
+          "desk",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the overpainted ink off the release ledger.",
+          "hint": "Rub the covered spot with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "Aug 14 — Released 20 sacks — Baek Deok-man, Daemok Market",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The ink came away on my palms. Underneath it read: Aug 14 — Released 20 sacks — Baek Deok-man, Daemok Market. So twenty sacks had gone missing the same way eight months ago. Black ink was packed tight under my fingernail.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-ledger"
+          },
+          "lose": {
+            "text": "My nail caught and tore the page. Only half the number showed. Aug... 20... Baek.... Still, half was enough to keep.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I closed the ledger. I didn't have the nerve to put my face that close to the page."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Copy that entry into my notebook",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I dug a pencil stub and an old notebook out of my inner pocket. The notebook was the one my teacher gave me when I quit school last year.\n\n\"August 14. Released 20 sacks. Baek Deok-man, Daemok Market.\"\n\nI copied it out neat and even copied the signature line. The paper and handwriting didn't need to match. The content was enough.\n\nAs I put the ledger back and left the office, the chair by the stove shifted a little. A minute ago there had been nobody there.",
+            "flag": "copied-ledger"
+          },
+          {
+            "id": "3B",
+            "label": "Put it back and carry the numbers in my head",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I slid the ledger back where it belonged and scrubbed the ink off my nail.\n\n\"August 14. Twenty sacks. Baek Deok-man.\"\n\nThe number and the name went into my head and nowhere else. Write it down and that becomes a weakness too. What's in your mouth, nobody can take.\n\nI washed my hands and locked the office door. At the end of the corridor, cigarette smoke was drifting up thin. Whoever put it down and left had let it burn a long time.",
+            "flag": "memorized-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "December 24, afternoon · Weigh station",
+        "situation": "In the afternoon forty sacks were loaded at once. I set yesterday's husk sack apart beside the scale. It looked exactly like the rest. Same UN stamp, same seam, same warehouse number.\n\nOnly one tell: a black thread poking out at the end of the seam. I'd marked it there that morning.\n\nI needed the exact weight, with the brass weights on the balance. The standard was twenty-two and a half geun. Yesterday the needle had swung at twenty-three. If the scale wasn't broken, the inside of this sack was something else.",
+        "visual_prompt": "1953 Korean warehouse weighing corner, a flour sack on an old balance scale, a teenage weigher in patched clothes placing brass weights one by one, other UN relief flour sacks stacked behind, cold winter afternoon light, closeup, cinematic period drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "market",
+          "bargain",
+          "hands",
+          "closeup",
+          "day"
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Put the husk sack on the scale and balance it with the weights.",
+          "hint": "Add weights until both sides balance. (Keyboard: arrows + Enter)",
+          "data": {
+            "left": 23,
+            "weights": [
+              12,
+              8,
+              4,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6,
+            "matchLabel": "Check weight",
+            "leftLabel": "Sack",
+            "rightLabel": "Weights"
+          },
+          "win": {
+            "text": "One weight at a time, the needle settled. It came to rest at exactly twenty-three geun. The standard was twenty-two and a half. Half a geun heavy. Husks packed over wet sand to fake the weight. There were twenty more sacks like it in this warehouse.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-fake"
+          },
+          "lose": {
+            "text": "I set the weights wrong and the beam tipped hard. One weight clattered to the floor. Dal-ho turned his head, and I hurried the sack off the scale.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the weights alone. Passing the scale, I ran a hand over the sack once. Not enough to be sure."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Show the sack to Dal-ho",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I tugged Dal-ho's sleeve and pulled him behind the scale. I opened the seam and showed him a handful of husks.\n\n\"Hyung. Look at this. It's been like this since yesterday.\"\n\nDal-ho took the husks, looked a long moment, and brushed them back into the sack. His hands were thick, his nails black.\n\n\"...How many have you seen?\"\n\n\"More than twenty.\"\n\nHe nodded. \"I know. The one hauling the handcart out every night is me.\"\n\nI couldn't breathe. \"You?\"\n\n\"The chief told me to. If I don't, my little sister goes hungry. Your house isn't the only one going hungry, Man-sik.\"",
+            "flag": "told-dalho"
+          },
+          {
+            "id": "4B",
+            "label": "Peel off a corner of the UN stamp and pocket it",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I worked the UN stamp off the end of the sack with my thumbnail, careful as I could. A scrap of paper the size of a knuckle. Half the words U.N. RELIEF were still there, and half a black number.\n\nThis couldn't pass for proof on its own. But later I could match it against the original sack and the weight I'd measured.\n\nI folded the scrap into my notebook and set the sack back among the others. Across the scale, Dal-ho was watching me. He said nothing and lowered his eyes.",
+            "flag": "kept-stamp"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "December 24, evening · Back yard behind the warehouse",
+        "situation": "After sunset, wind poured into the yard behind the warehouse. Dal-ho was loading empty sacks onto a handcart. Pulling the night's load out ahead of time.\n\n\"Hyung. It's not just the chief doing this, is it.\"\n\n\"It's Baek. Deals flour at Daemok Market. Go through him and the price doubles.\"\n\n\"And Director Bae? The chief said he's coming with the inspector.\"\n\nDal-ho stopped the cart. \"...He's the one who signs the ration coupons at the relief office. Half of what we skim goes under the orphanage's name. Kids' meals, they call it.\"\n\nMy sister Mal-rye eats lunch at that orphanage. I heard that and shut my mouth.\n\n\"Man-sik. Three thousand hwan a sack. Get past the inspector and none of us get hurt. Not you, not me, not the kids.\"",
+        "visual_prompt": "1953 Busan warehouse back yard at dusk, a lean senior worker loading empty sacks onto a wooden handcart, a teenage weigher standing in the winter wind, low roofs and harbor lights beyond the wall, long shadows, cinematic period drama",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "cart",
+          "empty",
+          "shadow",
+          "dusk",
+          "lantern"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Try to talk Dal-ho into standing with me before the inspector tomorrow",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I planted myself in front of him.\n\n\"Hyung. I can't do it. Tomorrow I'm telling the inspector everything.\"\n\n\"Are you out of your mind? Then you spit on Director Bae, and the orphanage meals stop. Mal-rye loses her lunch.\"\n\n\"So you'd take the kids' food to feed them?\"\n\nDal-ho flared. For a while there was only wind. He gripped the cart handles hard, then let go.\n\n\"...I can't. I've got a sister too.\"\n\n\"Then tomorrow, do nothing. Don't step up for me, don't stand in my way. That's all I'm asking.\"\n\nHe answered nothing and pulled the cart away into the dark. No answer was the answer.",
+            "flag": "tried-dalho"
+          },
+          {
+            "id": "5B",
+            "label": "Ask what Dal-ho gets and get in on the deal",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": 0,
+              "reputation": -2
+            },
+            "outcome_text": "I kept my voice low.\n\n\"Put me in too. I'm the one who weighs the sacks. Slip one more out — that's nothing for me.\"\n\nDal-ho stared, then gave a dry laugh. \"Yesterday he was shaking at the smell of husks.\"\n\n\"Yesterday I didn't know what my mother's medicine cost.\"\n\n\"...A thousand hwan a sack, that's my cut. The chief, the Market, the orphanage split the rest.\"\n\nHe put an empty sack on the cart for me. \"Hide this in the corner. Sparrows shouldn't hear. This is without the chief knowing.\"\n\nThe words sat wrong. Without the chief knowing? I nodded anyway, and the back of my neck went cold.",
+            "flag": "joined-run"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "December 24, night · Warehouse office",
+        "situation": "At ten at night Chief Ma went off to the Market. I checked that the office was dark, then went to where the spare keys were kept. Five old keys tied together under the clock on the chief's desk. Office door, ledger cabinet, filing cabinet, warehouse back door, and one I didn't know.\n\nThe filing cabinet was iron. The keyhole small and rusted. If I was caught going through the files at night, that was the end of me. Whatever was inside, I had to see it with my own eyes tonight.\n\nWhich of the five keys fit the cabinet, I'd only find out by trying.",
+        "visual_prompt": "1953 relief warehouse office at night, a teenage Korean weigher in a patched jacket kneeling by a rusty iron filing cabinet, holding a ring of old keys beside a desk clock, lit only by a small lantern, papers and ledgers on the desk, cinematic period thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "interior",
+          "lantern",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Fit the right key into the filing cabinet and turn it.",
+          "hint": "Put the key in the lock and turn the handle all the way. (Keyboard: arrows + Enter)",
+          "data": {
+            "cue": "The keys are under the clock on the chief's desk, one of five old keys."
+          },
+          "win": {
+            "text": "The key slid in, and when I put my weight into it the iron door gave a click and swung. Bundles of release slips and copies of the UN receipts were filed neat inside. On the top slip the box for the person who released the stock had a name written in: Cha Man-sik. Mine. With shaking hands I copied the slip into my notebook and folded one sheet up my sleeve.",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "mk-notebook",
+            "flag": "got-notebook"
+          },
+          "lose": {
+            "text": "I forced the wrong key and it snapped off inside the cabinet. The iron door didn't budge. I picked the broken piece off the floor and wiped it clean. I never got to see what was inside.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the keys back under the clock. My hands were shaking too hard to touch the lock."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Show the bunch of keys to Dal-ho",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I went to Dal-ho's room to show him the keys. When he opened the door, he looked at them in my hand first.\n\n\"Where did you get those?\"\n\n\"The chief's desk. The cabinet key is on the same ring. Hyung, what do you make of that?\"\n\nDal-ho's face hardened. \"...If something goes wrong, the one they hang is the smallest name. Looks like the chief wrote yours down in advance.\"\n\n\"You knew?\"\n\n\"No. I swear I didn't.\" He leaned his head against the wall and stood like that a long while. \"I'm caught too. You, me, all of us.\"\n\nHe took the keys and tucked them inside his coat. \"I'll keep them. Nobody touches them till morning.\"",
+            "flag": "showed-dalho-key"
+          },
+          {
+            "id": "6B",
+            "label": "Walk out of the office like nothing happened",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I turned off the office light and went out into the corridor. I decided not to say one word about keys, or about the cabinet, to anyone.\n\nMy face looked back at me from the mirror at the end of the hall. It wasn't an eighteen-year-old's face.\n\nI locked the office door and went down the stairs, and then my feet stopped. My name was already being used somewhere I didn't know about. The thought took hold of the back of my neck with a cold hand.\n\nOutside, the wind was below freezing. I buttoned the collar of my work jacket and walked out into the dark.",
+            "flag": "relocked-box"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "December 25, morning · Saebit Orphanage",
+        "situation": "Christmas morning, I carried two sacks of flour on my back to Saebit Orphanage. Ration stock going out of the warehouse. Children were lined up in the yard. At the end of the line was my sister, Mal-rye.\n\nDirector Bae was serving himself, ladle in hand. White apron, a voice smooth as honey.\n\n\"Thank you for your work, weigher. Thanks to the UN, our children are filling out nicely.\"\n\nI set the flour down in the kitchen and glanced at the back. The sacks skimmed from the warehouse don't come here. What comes here is real flour.\n\n\"Director. Where does the flour sold at Daemok Market come from, then?\"\n\nDirector Bae's ladle paused, then went back into the pot. \"...Daemok is where the merchants gather. Why do you ask?\"\n\nThere wasn't a hole in his tone anywhere.",
+        "visual_prompt": "1953 Busan orphanage yard on Christmas morning, children lined up with bowls, a gentle director in a white apron ladling thin soup with a ladle, a teenage weigher carrying two flour sacks and watching him, a small girl at the end of the line, cold sunlight, cinematic period drama",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "day",
+          "people",
+          "street",
+          "crowd",
+          "market"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Call him out to his face on how much is flowing to the Market",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I stood by the kitchen door and said it.\n\n\"Twenty sacks. That's what's missing from the warehouse. I hear half of it comes here.\"\n\nDirector Bae set the ladle down. The children's laughter thinned out.\n\n\"Weigher. What year is it?\"\n\n\"1953, sir.\"\n\n\"Yes. The war's over, so you think people have turned honest? I've held this place together for three years. To put food in those bowls, the director has to rot a little.\" He wiped his hands, choosing his words. \"If you can cut off that food and live with it, go ahead. Only don't forget that Mal-rye is standing in that line.\"\n\nHe picked the ladle up again. His hand didn't shake.",
+            "flag": "confronted-director"
+          },
+          {
+            "id": "7B",
+            "label": "Quietly count how much the children's portions have shrunk",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I counted what went into each bowl.\n\nThe ladle came up shallow. One scoop of broth per child, half a scoop of solids. The broth was thinner than three days ago. If less flour was coming in under the orphanage's name, the first place it showed was in the children's bowls.\n\nI went to look at Mal-rye's bowl. She'd stuffed a mouthful of noodles in and still grinned at me.\n\n\"Oppa, take a bite.\"\n\nI shook my head. Thin steam rose off the bowl. What would it take for that one thread of steam not to thin out? I didn't have an answer.",
+            "flag": "counted-children"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "December 25, lunchtime · Warehouse office",
+        "situation": "At lunch Chief Ma locked the office door. A UN acceptance form lay open on the desk. In the recipient box: Relief Warehouse No. 3. In the quantity box, already filled in: 240.\n\n\"When the inspector comes tomorrow, you stamp this paper. Weigher's confirmation. It's the person who ran the scale who signs it.\"\n\nDirector Bae, sitting beside him, spoke warmly. \"One stamp, that's all. And a hundred and forty children get through the winter.\"\n\n\"I weighed a hundred and twenty sacks.\"\n\nChief Ma closed his eyes. \"Man-sik. Rats ate twenty. Even rats get hungry in winter.\"\n\n\"Do rats eat the flour and leave the husks?\"\n\nThe office went silent. Only the clock on the desk ticked. Chief Ma pushed the wooden stamp across to my hand.",
+        "visual_prompt": "1953 warehouse office, a UN relief acceptance form marked 240 on the table, a wooden staff stamp pushed toward a teenage Korean weigher, the warehouse chief and the orphanage director watching him, locked door, harsh window light, closeup, cinematic period thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "table",
+          "interior"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Push the stamp away and put my hands behind my back",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I set the stamp down on the desk and pushed it back.\n\n\"I'm not stamping this paper.\"\n\nThe smile left Chief Ma's face. \"Your mother off her medicine. How long does she last?\"\n\n\"That's a threat.\"\n\n\"That's bookkeeping. Using what can be used.\"\n\nDirector Bae pushed his chair back and stood. \"We'll talk again. The weigher is just frightened.\"\n\nThe door shut and I was alone. A red mark from the stamp stayed on my palm. I had until tonight to decide.",
+            "flag": "refused-stamp"
+          },
+          {
+            "id": "8B",
+            "label": "Stamp it as the ledger says and hand the paper over",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -1,
+              "reputation": -4
+            },
+            "outcome_text": "I picked up the stamp and pressed it into the red ink pad. My hand shook and left a red blot on the page.\n\n\"...No irregularities. Two hundred forty sacks.\"\n\nChief Ma lifted the sheet and waved it dry. \"There. That's how work gets done.\"\n\nDirector Bae patted my shoulder. \"Thank you. On behalf of the children.\"\n\nOutside, the wind bit. The paper in my pocket felt heavier than yesterday. And still my feet kept turning back toward the scale. I'd stamped it myself — so why did my name feel heavier than before?",
+            "flag": "stamped-false"
+          },
+          {
+            "id": "8C",
+            "label": "Open my notebook and show him the figures matched against the release record",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I pulled the notebook from my pocket and opened it. The line I'd copied from the ledger ran across the page at an angle.\n\n\"August 14, released 20 sacks, Baek Deok-man at Daemok. And twenty went out this month too. That makes forty in all. Looks like the rats came in a pack, not one.\"\n\nChief Ma's eyes fixed on the notebook. \"...Where did you see that?\"\n\n\"People who run scales remember numbers. That one's from the ledger.\"\n\nThe warmth fell off Director Bae's face like it had been cut away with shears. \"Chief Ma. Deal with this tomorrow.\"\n\nChief Ma nodded slowly. \"All right. Tomorrow, in front of the inspector, we'll settle everything, weigher.\"",
+            "flag": "challenged-count",
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "December 25, evening · Warehouse yard",
+        "situation": "Christmas evening, the warehouse yard was empty. Everyone had gone home, and I stood in front of the four light switches at the end of the yard. Beyond the wall, in the alley, Dal-ho would be waiting for a signal.\n\nFour lamps: warehouse entrance, scale, office, back door. Flashing them in a certain order is an old habit of the warehouse crew.\n\nI'd guessed the Market men were coming at ten tonight from the way Dal-ho's handcart had come back empty. I had to get word to him before ten.",
+        "visual_prompt": "1953 Busan relief warehouse yard at winter night, a teenage Korean weigher standing before four old wall switches under bare bulbs, one bulb glowing over the yard, a dark alley beyond the wall, fog and cold breath, cinematic period thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "street",
+          "cart"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Signal Dal-ho with the four yard lamps.",
+          "hint": "Press the lamps in the order they light. (Keyboard: 1–4, Enter)",
+          "data": {
+            "rounds": [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                0,
+                1
+              ],
+              [
+                3,
+                2,
+                0,
+                1
+              ]
+            ],
+            "tapLabel": "Lamp switch"
+          },
+          "win": {
+            "text": "When the last lamp went dark, a short cough came back from the alley. Dal-ho's signal, got it. Not ten — they come at twelve. Hold on. I took my hand off the switches and leaned on the wall. My fingertips tingled.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "signaled-dalho"
+          },
+          "lose": {
+            "text": "The order got tangled. The office lamp stayed on in the wrong sequence for a long while. Nothing came back from the alley. Dal-ho must not have understood the signal.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't touch the switches. Just lighting them might catch somebody's eye."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Wait for Dal-ho in the alley by the back door at ten",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "At eight in the evening I slipped out the back door into the alley. I put my back against the shadow of a utility pole and waited.\n\nHalf past nine, Dal-ho came on foot without the cart. \"Man-sik. You shouldn't be here.\"\n\n\"It's no safer for you.\"\n\nHe looked up at the sky a moment. \"Baek's men come at ten. They take twenty sacks and fill in the gaps with fresh husk sacks before the inspector arrives.\"\n\n\"Is there a gap?\"\n\n\"While they load, the yard light goes out. Old Choi the watchman steps out for a smoke. Five minutes or so.\"\n\n\"Five minutes is enough.\"",
+            "flag": "waited-backdoor"
+          },
+          {
+            "id": "9B",
+            "label": "Call a newspaper reporter from the payphone at the corner shop",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I ran to the corner shop at the end of the alley. I spun the dial and asked for the Busan Shinbo switchboard. I fed two ten-won coins into the slot.\n\n\"City desk, please. Is Reporter Seo Jeong-hwa there?\"\n\nBy luck she was working late. \"The relief warehouse? What's going on?\"\n\n\"Nine tomorrow morning, a UN inspector visits Relief Warehouse No. 3. Twenty sacks of flour have been going out by hand, not by rats. There are sacks packed with rice husks in the warehouse right now.\"\n\nThe line went quiet. \"...Are you a student? If this is a lie, your name goes in the paper.\"\n\n\"Cha Man-sik. I'm the weigher.\"\n\n\"All right. I'll be there at nine. I'll bring a photographer, just in case.\"\n\nWhen I hung up and stepped out, someone was standing at the mouth of the alley. Dal-ho. He looked at me a long time without a word, then nodded.",
+            "flag": "called-reporter"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "December 25, 10 p.m. · Inside the warehouse",
+        "situation": "At ten the back door opened. Baek brought in three handcarts instead of a truck. A truck would be noticed.\n\n\"Hurry it up. Inspector comes at dawn. Stand the twenty husk sacks in the front, load the real ones here.\"\n\nTwo laborers came into the warehouse. I folded myself down between the flour stacks. The husk smell stung my nose.\n\n\"Director Bae's cut is halved this time. If word about the inspector gets out, they'll sweep the orphanage too.\"\n\n\"Fine. The husk sacks are finished once the inspector counts them anyway. Do what you want with them.\"\n\n\"One thing, boss. This time Chief Ma put my name down as the one who released the stock. If anything goes wrong, I'm the first one swinging.\"\n\n\"Don't worry. If anything goes wrong, the youngest one suits it better. A weigher who ran the scale — fits he goes on the scale.\"\n\nThey laughed. Between the sacks, I held my breath.",
+        "visual_prompt": "1953 Busan relief warehouse interior at night, two rough laborers loading flour sacks onto wooden handcarts by lantern light, a teenage Korean weigher hiding between tall stacks of flour sacks in the foreground, long shadows, cinematic period crime thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "cart",
+          "empty",
+          "lantern"
+        ],
+        "echoes": [
+          {
+            "flag": "tried-dalho",
+            "label": "The favor I asked of Dal-ho yesterday",
+            "line": "Last evening I asked Dal-ho to do nothing tonight. Don't stand up for me, don't stand in the way. I remembered him nodding without a word.",
+            "choice": {
+              "id": "10C",
+              "label": "Remember Dal-ho's handcart — check the wheels first",
+              "tags": [
+                "신중"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 2
+              },
+              "outcome_text": "I watched only the handcarts from behind the sacks. The front cart had a wheel bent to one side.\n\nA laborer shoved it and swore. \"What the hell. Why's the wheel like this?\"\n\n\"It was fine a minute ago!\"\n\nThe rubber rim was gone off the wheel. Dal-ho had pulled it off, just like I asked. While they went outside to look for a wheel, the yard stood empty for more than five minutes.\n\nIn those five minutes I got out from between the sacks and moved one of the husk sacks over behind the woodpile.",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "While they're outside, carry one husk sack behind the woodpile",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "While the laborers were out fixing the cart, I hoisted a sack onto my shoulder. Twenty-three geun. Lighter than a thing that could save a man ought to be.\n\nI set it behind the woodpile in the yard and scattered dirt over it. My back was soaked.\n\nAs I turned, a lamp came on in the office window. Someone was inside. I stopped breathing and pressed myself into the shadow of the wall.\n\nThe figure in the window sat at the desk and didn't move for a long time.",
+            "flag": "hid-sack-early"
+          },
+          {
+            "id": "10B",
+            "label": "Hold my breath between the sacks and remember everything they say",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I held my breath. The two laborers muttered over the last sack.\n\n\"Where'd you put the fresh husk sacks?\"\n\n\"Behind the iron door next to the office. Lock's the same number we used in August.\"\n\nI even got the door number. I pressed my forehead to a sack and let the breath out. My body shook, but my head was strangely cold.\n\nLong after they'd dragged the carts away, I stayed where I was. The pencil stub in my hand had gone slick with sweat.",
+            "flag": "heard-names"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "December 25, 11 p.m. · Warehouse yard",
+        "situation": "At eleven at night, Old Choi's oil lantern began its rounds of the yard. The old man walks the warehouse three times every night. The light slides along the east wall and comes back around the west side about thirty seconds later.\n\nThe husk sack behind the woodpile had to go as far as the handcart. The cart would wait beside the reporter's rickshaw at the front of the yard.\n\nThe problem was the light. If it caught me full on, my shadow would show first. I had to lift the sack and move in that short gap when the yard went dark.",
+        "visual_prompt": "1953 Busan warehouse yard at late night, a teenage Korean weigher crouching behind a woodpile with a flour sack on his shoulder while an old watchman's oil lantern sends a moving sweep of light across the wall, a wooden handcart waiting in the dark, fog, cinematic period thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "cart",
+          "path"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Move the husk sack in the gap between the watchman's light.",
+          "hint": "Press when the moving mark reaches the safe zone in the middle. (Keyboard: Space)",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2200,
+            "targetLabel": "Dark gap"
+          },
+          "win": {
+            "text": "The moment the light swung round the corner, I hoisted the sack and had it up on the handcart in three steps. The sack landed with a soft thud. Old Choi stopped pulling on his cigarette and looked this way once, but all he saw was the woodpile, because he went on his way.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "moved-sack"
+          },
+          "lose": {
+            "text": "My foot caught the sack and I went down. Husks spilled across the frozen dirt. Old Choi's lantern swung straight into my face. \"Who's there?\" I scooped the husks up frantically, but the sack was half empty.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the sack behind the woodpile. Stepping into that light was a gamble."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Park the cart with the sack beside the reporter's rickshaw",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I loaded the sack onto the handcart and dragged it out to the alley at the front of the yard. Reporter Seo's rickshaw was standing by the utility pole. I set the sack down beside it and weighed it with a stone.\n\nI tucked a note into the rickshaw wheel, too. \"Reporter. Look inside this sack. Don't open it — bring it as is to the inspector. — The weigher.\"\n\nAs I came back round the corner, someone coughed behind me. Old Choi. He hid the glow of his cigarette in his hand, looked at me a long moment, then nodded toward the warehouse without a word.",
+            "flag": "gave-press"
+          },
+          {
+            "id": "11B",
+            "label": "Hide the sack back in the warehouse corner and open it before the inspector tomorrow",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I pushed the sack into a corner of the warehouse under a rat-chewed blanket. A place nobody would bother to look.\n\nWhen the inspector came tomorrow, I'd pull this sack out and show it myself. Someone might find it first. But hauling it out of the yard on a cart drew too much attention.\n\nI covered it with the blanket and locked the warehouse door. The night air was cold as a sheet of ice.",
+            "flag": "hid-sack"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "December 26, 9 a.m. · Relief Warehouse No. 3, yard",
+        "situation": "Nine in the morning, the UN Relief Office inspector Harris stepped down from a rickshaw. Grey coat, a thick clipboard. Behind him came Reporter Seo of the Busan Shinbo and a photographer.\n\nTwo hundred and forty flour sacks stood stacked in rows in the warehouse yard. Chief Ma, Director Bae, and Baek stood side by side.\n\n\"The receipt says two hundred forty. I'll count them all. Do you have a scale?\"\n\nChief Ma waved me over. \"This is our weigher. Nobody handles a scale better than him.\"\n\nInspector Harris's eyes came to rest on me. \"Weigher. Do the numbers you weighed agree with these papers?\"\n\nDirector Bae's stare fixed on the back of my neck. The orphanage where Mal-rye ate. My mother's medicine. The look Chief Ma had given me yesterday. Everything hung on one sentence.",
+        "visual_prompt": "1953 Busan relief warehouse yard on a bright morning, a foreign UN inspector with a clipboard facing a young Korean weigher, the warehouse chief, an orphanage director and a market broker standing in a row, a reporter and photographer behind, rows of flour sacks, cinematic period drama",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "day",
+          "people",
+          "crowd",
+          "street",
+          "market"
+        ],
+        "echoes": [
+          {
+            "flag": "found-ledger",
+            "label": "The old record I found by rubbing ink off the release ledger",
+            "line": "The number from last summer that I'd rubbed out of the ledger still clung to my fingertips. August 14 — Released 20 sacks — Baek Deok-man, Daemok Market.",
+            "choice": {
+              "id": "12C",
+              "label": "Bring up the record — they did the same thing eight months ago",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "I spoke before the inspector could turn the page on the slips.\n\n\"It was the same eight months ago. I rubbed the ink off the release ledger and this is what came out. August 14, released twenty sacks, Baek Deok-man, Daemok Market.\"\n\nChief Ma went white. \"That ledger is still being sorted—\"\n\n\"Being sorted, so you painted ink over it?\"\n\nReporter Seo pushed in beside the clipboard. \"Inspector, may I see that ledger too?\"\n\nHarris looked at my face a moment, then nodded. \"Weigher. Bring me the ledger.\"",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Tell him to count every single sack",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I stepped up in front of the inspector.\n\n\"Count them all, sir. Not one sack left out, and weigh every one.\"\n\nChief Ma reached to pull me back, but the inspector nodded first. \"Good. Weigher, you take the scale.\"\n\nThe inspector pulled on gloves and lifted one sack. His face hardened a little.\n\n\"This is odd. The seam is stitched twice. UN sacks are stitched once.\"\n\nHe picked up a second sack. This time he said nothing and took a knife out of his pocket.",
+            "flag": "invited-count"
+          },
+          {
+            "id": "12B",
+            "label": "Watch the chief's face and say nothing at all",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I said nothing. Head down, I fiddled with the handle of the scale.\n\n\"...Two hundred and forty sacks. No irregularities.\"\n\nDirector Bae let out a long breath. Chief Ma smiled and steered the inspector toward the receipt. The inspector got his signature and climbed back into the rickshaw.\n\n\"Thank you. I'll rely on you again next month.\"\n\nThe rickshaw rolled out of the alley. Chief Ma clapped my shoulder and pressed another slip of paper into my hand. I took it without lifting my head. In the middle of the yard the needle of the scale pointed at empty air.",
+            "flag": "kept-mouth"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "December 26, 10 a.m. · Warehouse office",
+        "situation": "Inspector Harris had gone inside to count, and Chief Ma called me into the office. The bundle of money was already on the desk.\n\n\"You've held out this long. One more time now, that's all.\"\n\n\"What do you mean?\"\n\n\"The inspector's on that scale right now. He opens one husk sack, and it's over. Say that rats ate twenty sacks last night, and he laughs and moves on. The UN doesn't come running after rats.\"\n\nHe pushed the money toward me. \"Pay your mother's hospital bill with it. Get out of the shantytown.\"\n\nThe wall clock ticked. He was smiling in earnest. \"The world remembers the man who runs the scale, not the scale. Whichever hand you raise, I'll remember it either way.\"",
+        "visual_prompt": "1953 warehouse office, a bundle of banknotes on the desk pushed toward a teenage Korean weigher, the warehouse chief smiling warmly across the table, clock on the wall, morning light through a dusty window, tense closeup, cinematic period drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "quiet",
+          "table"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Push the money back and tell the inspector everything",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I slid the bundle back across the desk with one finger.\n\n\"I can't tell the rat story.\"\n\nThis time the smile didn't stay anywhere on Chief Ma's face. \"...Where does an eighteen-year-old learn a backbone like that.\"\n\n\"You told me a scale doesn't lie, sir. You did.\"\n\nThe old man's mouth twitched once. He shoved his chair back and pulled the door open. \"Fine. Then tell the inspector everything. And once you do, this warehouse door closes to you too.\"\n\nI walked out into the yard. Inspector Harris was just setting down a sack split to the side. \"Weigher. You have something to say?\"",
+            "flag": "told-all"
+          },
+          {
+            "id": "13B",
+            "label": "Take the money and agree to tell the rat story",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I heard Chief Ma out and nodded.\n\n\"...Rats ate them. That's what I saw.\"\n\n\"That's all you have to say.\"\n\nThe money fit in my palm. It smelled of paper. I put it in my pocket and went out into the yard.\n\nInspector Harris stood by the scale looking from the papers to the sacks. Chief Ma coughed behind my back. Suddenly the bundle in my pocket had turned hot.",
+            "flag": "accepted-rat"
+          },
+          {
+            "id": "13C",
+            "label": "Tear out the comparison sheet in my notebook and hand it to the inspector first",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I took out my notebook and tore off the comparison sheet I'd copied from the ledger.\n\n\"Sir. The original is in that ledger, so I'll keep this part.\"\n\n\"...What would you do with that now?\"\n\n\"Give it to the inspector myself. How my weights differ from the ledger — that's what he wants to know most.\"\n\nChief Ma half rose from his chair and stopped. If he snatched the paper out of my hand, that itself would be evidence, and he knew it.\n\n\"...You. How long have you been getting ready for this.\"\n\n\"Since the day I started running the scale.\"",
+            "flag": "handed-table",
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "December 26, 10:30 a.m. · Warehouse yard",
+        "situation": "A temporary table was carried out into the yard. Inspector Harris laid out the acceptance form and a statement. On the form, two blank lines had been ruled, one for the quantity, one for remarks.\n\n\"Write the actual quantity received, then sign. Then the weigher's confirmation stamp goes on, and we're done. I'm sending this straight to the UN Relief Office.\"\n\nChief Ma pressed up close beside me. \"One wrong number and you're finished. Think carefully.\"\n\nOn the table lay a wooden stamp carved with my name and a pad of red ink. Cha Man-sik, Weigher, Relief Warehouse No. 3.\n\nWhere the stamp landed, the record of today would be sealed.",
+        "visual_prompt": "1953 warehouse yard, a wooden desk with a UN receipt form and an ink pad, a teenage Korean weigher holding a carved wooden stamp over the empty confirmation box, the UN inspector watching, the chief leaning in behind him, morning light, closeup, cinematic period drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "ink",
+          "table",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp my seal in the 'Weigher's confirmation' box.",
+          "hint": "Drag the stamp to the box, then press and release when the mark is centered.",
+          "data": {
+            "x": 0.62,
+            "y": 0.66,
+            "pressLabel": "Weigher Cha Man-sik"
+          },
+          "win": {
+            "text": "Cha Man-sik — three clear red characters. Inspector Harris nodded. Good. Now let the numbers speak in your own voice. With my name stamped on that page, I was no longer a scale without a name.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "stamped-own"
+          },
+          "lose": {
+            "text": "The stamp landed off the box and smeared. Only Cha Man... could be read. The inspector pulled out a fresh sheet. \"Take it again. There's no hurry.\" Chief Ma laughed softly beside me.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't pick the stamp up. Inspector Harris looked at me a moment, then took it himself and wrote Weigher's confirmation beside the blank in his own hand."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Write '220 sacks received, 20 sacks missing' and sign",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I picked up the brush and wrote 220 in the quantity box, then across the remarks line in big strokes: twenty sacks missing, suspected husk substitution.\n\n\"Weigher!\" Chief Ma's hand shot out, but Inspector Harris lifted the page away.\n\n\"I've seen men change a number to a bigger one. An eighteen-year-old changing it down — that's new.\"\n\nChief Ma raised his voice. \"Inspector, last night this boy—\"\n\n\"Chief. The one who stamped this page is on this side.\" The inspector tapped the spot where my name was stamped. \"Weigher. Is the number you just wrote correct?\"\n\n\"It's the number I weighed, sir. The twenty sacks were husks.\"",
+            "flag": "wrote-truth"
+          },
+          {
+            "id": "14B",
+            "label": "Write '240 sacks, no irregularities' the way the chief tells me",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "My brush shaking, I wrote 240 in the quantity box and No irregularities across the remarks line.\n\n\"Is this right?\" Inspector Harris asked again.\n\n\"...Yes, sir. It's right.\"\n\nChief Ma smiled with relief and clapped my shoulder. The red stamp on the page flashed in the sun.\n\nBut before he folded the form, the inspector added one thing. \"By the way. Last night I saw a man pulling a handcart at the docks. Rice husks were leaking out of the sacks he had loaded...\"\n\nChief Ma's hand stopped on my shoulder. Cold sweat ran down my back.",
+            "flag": "wrote-lie"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "December 26, noon · Front yard of Relief Warehouse No. 3",
+        "situation": "Inspector Harris put the papers in his bag and started toward the rickshaw.\n\n\"These go through Busan Station to the UN Relief Office in Seoul today. A case officer will come down within three days. Until then, leave this warehouse as it stands.\"\n\nChief Ma stood with a grey, frozen face. Director Bae had already turned back toward the orphanage, and Baek had vanished from the yard. Reporter Seo came up beside me.\n\n\"Weigher. Do you mind if we take one photograph? Or — is there something you haven't said yet?\"\n\nIn my hand was the notebook. In front of me, the bundle the chief had pushed at me and the shantytown where my mother and Mal-rye lived. The scale of an eighteen-year-old weigher was still swinging.",
+        "visual_prompt": "1953 Busan relief warehouse front yard at noon, a young Korean weigher standing between a departing rickshaw and a waiting reporter, the chief frozen behind him, winter sun through harbor fog, low roofs in the distance, cinematic period drama final scene",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "dawn",
+          "light",
+          "hope",
+          "crowd",
+          "market"
+        ],
+        "echoes": [
+          {
+            "flag": "gave-press",
+            "label": "The husk sack I left for the reporter",
+            "line": "The husk sack I set beside the reporter's rickshaw last night is still behind the utility pole, held down by a stone.",
+            "choice": {
+              "id": "15C",
+              "label": "Open the husk sack I gave the reporter right here in front of the inspector",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I called the inspector back from the rickshaw.\n\n\"Sir. There's something I need to show you.\"\n\nI moved the stone from behind the utility pole and dragged the sack out. The seam was still torn where I'd opened it. Harris put his fingers into the gap and pulled it wide. Husks flew on the wind.\n\n\"...Where was this last night?\"\n\n\"I moved it out here at night, sir. It was in a corner of the warehouse before.\"\n\nReporter Seo's flash went off. Chief Ma stepped back. \"That sack! That's—\"\n\n\"Chief, last night you said rats ate them. Must have been rats that picked out that sack and dragged it all the way to the alley.\"\n\nThe photographer pressed the shutter once more. This time it was Chief Ma's face.",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Hand the notebook and my records to the inspector and walk out of the warehouse",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I opened the notebook and handed it to the inspector.\n\n\"My own weighing records, and the numbers I copied from the ledger. If you need the warehouse scale, take it. It isn't broken.\"\n\nHarris took the notebook and asked, \"Will you keep working here?\"\n\nI looked back once at the scale behind the warehouse. \"Somebody else will have to run the scale now.\"\n\n\"Then the UN Relief Office at Busan Station needs a man. The scales there have to be even more exact.\"\n\nChief Ma was shouting behind me, but nobody turned round. I rubbed the ink mark left on the notebook with my finger. In the yard, the needle of the scale found level for the first time.",
+            "flag": "walked-out"
+          },
+          {
+            "id": "15B",
+            "label": "Think of my mother's medicine, keep the money, and stay",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I pushed the bundle deep into my pocket and stepped back. Mal-rye's lunch, my mother's medicine, one room in the shantytown through the winter.\n\n\"...Nothing to say, sir.\"\n\nThe inspector looked at me a moment, then climbed into the rickshaw. Reporter Seo gave me a puzzled look, but I turned my head away.\n\nChief Ma laughed with relief. \"That's my boy. That's what a human is.\"\n\nThat night I stayed behind and wiped down the scale. The needle was quiet. Only the numbers left on my fingertips kept coming back. Twenty-three geun, twenty-two and a half, and the half geun between them.",
+            "flag": "stayed-quiet"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "busan-relief-scale",
+      "title": "The Scale Did Not Lie",
+      "hint": "Rub the ink off the overpainted ledger, tuck the release slips into your notebook, stack four or more honest choices, and stand before the inspector.",
+      "condition": {
+        "min_stats": {
+          "reputation": 50
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "Where the Twenty Sacks Went",
+      "description": "Harris packed the husk sack and the notebook's comparison sheet into a crate for Seoul. Days later a UN case officer seized the ledger and slips entire. What came out was not twenty sacks but forty-two, drained over eight months. Ma Chang-geun left the warehouse and Bae Geun-hong his director's chair; a UN-run ration was assigned to the orphanage in their place. The Busan Shinbo led with: 'Not Rats — Men.' Cha Man-sik became a UN Relief Office weighing supervisor the spring he turned nineteen. At the new warehouse he nailed a sign beside the scale: 'Before you ask the weight, show your hands.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 58,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Witness of Twenty-Three Geun",
+        "description": "Inspector Harris reweighed every sack in the yard. Twenty were husks, each running half a geun over the standard. Chief Ma Chang-geun lost his post and had to repay the flour sold at the Market. Baek Deok-man was handed to the harbor police on smuggling charges. Reporter Seo Jeong-hwa's headline read 'The Twenty Sacks the Rats Ate.' That winter Cha Man-sik became a full weigher at the UN Relief Office in Busan. Whenever a new ration depot opened, he was the first they called. \"The scale doesn't lie. The hand that loads it does.\" An eighteen-year-old's half geun became the rule of Busan harbor.",
+        "condition": {
+          "min_stats": {
+            "reputation": 56,
+            "luck": 54
+          }
+        }
+      },
+      "normal": {
+        "title": "One Rat's Winter",
+        "description": "Inspector Harris folded the acceptance form and put it in his bag. The twenty missing sacks were recorded as 'loss in handling,' and Director Bae kept the orphanage kitchen running. A month later Chief Ma was transferred to another warehouse. Cha Man-sik went on running the scale. The shantytown was cold as ever, and steam still rose from Mal-rye's bowl. Sometimes at night, wiping the scale, his fingertips remembered a half geun. Between twenty-two and a half and twenty-three. Nobody ever asked again where that half geun had gone.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "The Stamp in the Husks",
+        "description": "The papers sent up to the UN Relief Office carried the line '240 sacks, no irregularities' and the red stamp of Weigher Cha Man-sik. Three days later a case officer came down, but the numbers matched the papers. Chief Ma laid the blame on the youngest weigher. Cha Man-sik was thrown out of the warehouse, and word that he mixed husks into the flour spread as far as the Market. No flour shop would hire him. The shantytown room couldn't last the winter and passed to its owner. He became a day laborer at the docks. Every time he shouldered a heavy sack, his fingertips still counted half a geun.",
+        "condition": {}
+      }
+    }
+  }
+}
