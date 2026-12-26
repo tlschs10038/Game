@@ -1,0 +1,1155 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-27",
+    "date": "2026-12-27",
+    "generated_at": "2026-12-26T23:30:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "647년 서라벌, 첨성대의 막내 별지기",
+    "meta_description": "647년 서라벌 첨성대. 밤새 적은 점대에 내가 쓰지 않은 붉은 한 줄이 얹혀 있었다. 새벽이 오기 전, 열일곱 별지기의 붓이 흔들린다.",
+    "keywords": [
+      "647년 서라벌",
+      "첨성대 별지기",
+      "살별 점대",
+      "서라벌 천문",
+      "시대 빙의"
+    ],
+    "og_title": "647년 서라벌, 첨성대의 막내 별지기",
+    "og_description": "새벽 다섯 시 병부 군사들이 상대등 집을 친다. 열일곱 별지기 해솔은 점관의 살별 기록과 맞바꾸려는 돈 뭉치 사이에서 붓을 들어야 한다. 열다섯 장면의 시대 미스터리.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-27"
+  },
+  "sns_promo_post": {
+    "text": "647년 서라벌 첨성대. 밤새 적은 점대에 내가 쓰지 않은 붉은 한 줄이 얹혀 있었다. 열일곱 별지기의 새벽이 시작된다. #살아본적없는오늘 #647서라벌 #첨성대별지기",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#647서라벌",
+      "#첨성대별지기"
+    ]
+  },
+  "game_data": {
+    "era_title": "647년 서라벌, 첨성대의 막내 별지기",
+    "era_hook": "그 시각 나는 하늘을 보고 있었다. 별은 떨어지지 않았다.",
+    "era_intro": "647년 정월, 서라벌 남산 기슭. 돌 삼백예순두 개를 스물일곱 단으로 쌓아 올린 돌탑이 서 있다. 첨성대다. 밤마다 이 탑에 올라 북두와 달과 살별의 움직임을 목간에 적는 사람들이 있다. 사람들은 그들을 별지기라고 불렀다.\n\n나는 그중 맨 끝이다. 해솔, 열일곱. 사다리를 井자 돌에 걸고 올라가 밤새 별을 세다가, 동이 트기 전에 점대를 점관 마로에게 바친다. 손이 얼어 획이 비뚤어질 때마다 마로는 웃으며 같은 말을 했다. \"하늘은 말이 없어. 말을 얹는 건 사람의 붓이지.\"\n\n열흘 전, 선배 별지기 단이가 첨성대 사다리에서 떨어져 죽었다. 모두 발을 헛디뎠다고 했다. 그리고 사흘 뒤 내가 그 자리에 올랐다.\n\n누나 해란은 상대등 설원의 집에서 바느질을 하며 내 어머니의 약값을 댄다. 병은 겨울마다 깊어지고, 내 월급은 열매 한 말 값도 안 된다.\n\n정월 열이레 자시, 나는 별을 세고 목간을 내려오다 붉은 한 줄을 보았다. 내가 쓰지 않은 글씨였다. \"자시, 살별이 서북에서 떨어졌다.\"\n\n그 시각 나는 하늘을 보고 있었다. 별은 떨어지지 않았다.",
+    "era_visual_style": "647 Silla star observation, Cheomseongdae stone observatory at winter night, teen Korean stargazer in hemp robe on a ladder, oil lamps and wooden tablets, royal palace at dawn, starry sky, cinematic thriller",
+    "visual_era": "ancient",
+    "trending_keywords_used": [
+      "647년 서라벌",
+      "첨성대 별지기",
+      "살별이 떨어졌다"
+    ],
+    "starting_stats": {
+      "health": 44,
+      "wealth": 35,
+      "luck": 43,
+      "reputation": 36
+    },
+    "game_over_reason": "하늘을 속인 인장이 찍히거나, 별지기 자리에서 쫓겨나면 이 겨울을 버티지 못한다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "정월 열이레 자시 · 첨성대 꼭대기",
+        "situation": "바람이 돌탑 아래에서 불어 올라왔다. 나는 마지막 별을 적고 목간을 소매에 넣었다. \"구름 걷힘. 북두 제자리. 달 밝음.\" 열일곱 자, 손이 얼어 획이 몇 번이나 비뚤어졌다.\n\n사다리를 내려오기 전, 문득 목간을 불빛에 비춰 봤다. 내 글씨 아래에 붉은 먹으로 한 줄이 얹혀 있었다.\n\n\"자시, 살별이 서북에서 떨어졌다.\"\n\n그 시각 나는 하늘을 보고 있었다. 별은 떨어지지 않았다.\n\n탑 아래에서 등불이 흔들렸다. 점관 마로가 소매에 손을 넣은 채 서 있었다. 늘 하던 웃음이었다.\n\n\"해솔아. 하늘은 말이 없지. 말을 얹는 건 사람의 붓이야.\"",
+        "visual_prompt": "647 Silla, Cheomseongdae stone observatory at winter midnight, a teenage Korean stargazer in hemp robe climbing down a ladder holding a wooden tablet with a red ink line, an old official with a lantern waiting below, stone tower under stars, cold wind, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "hands",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "점관이 쓴 줄로 알고 점대를 받아 든다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": -1
+            },
+            "outcome_text": "나는 붉은 줄 위에 손가락을 한 번 얹었다가 내렸다.\n\n\"…점관님께서 쓰신 줄입니까?\"\n\n\"궁에서 내려온 붓이지.\" 마로가 고개를 끄덕였다. \"별지기가 본 대로 적어 두면, 새벽에 이 점대는 궁으로 간다.\"\n\n그가 목간을 내 손에서 받아 품에 넣었다. \"너는 그냥 밤새 별을 봤다고 하면 돼. 그게 네 할 일이고, 네 몫이지.\"\n\n나는 고개를 끄덕였다. 젖은 손톱 밑에 붉은 먹이 묻었다. 그런데 내가 쓴 줄은 한 자도 없었다.",
+            "flag": "accepted-line"
+          },
+          {
+            "id": "1B",
+            "label": "그 시각 별은 떨어지지 않았다고 맞선다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 목간을 점관 앞에 내밀었다.\n\n\"이 줄은 제 글씨가 아닙니다. 자시에 저는 북두를 보고 있었습니다. 별은 떨어지지 않았습니다.\"\n\n마로의 웃음이 잠깐 멈췄다. 곧이어 더 부드럽게 돌아왔다. \"하늘은 네 눈에만 보이는 게 아니야. 밤새 바람을 맞으며 별을 세다 보면 눈이 속지.\"\n\n\"속인 게 아니라니까요.\"\n\n\"해솔아.\" 그가 목소리를 낮췄다. \"사다리에서 떨어진 단이도 너처럼 말이 셌다. 그런데 지금 그 애 이름은 어디에도 없지.\"\n\n그가 목간을 가리켰다. \"새벽까지 네 붓으로 확인해라. 생각이 바뀌면 그때 다시 이야기하자.\"",
+            "flag": "denied-line"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "정월 열이레 축시 · 점관 처소",
+        "situation": "점관의 방 난로에는 참숯이 피어 있었다. 우리 집 화덕엔 젖은 장작만 들어가는데, 여기는 눈을 내쐬어도 발이 시리지 않았다.\n\n마로가 따뜻한 술잔을 내 앞에 밀었다. \"소문은 들었겠지. 상대등 설원이 역모를 꾸민다는 말이 궁 안에 돈다.\"\n\n\"…듣지 못했습니다.\"\n\n\"그 말이 도는 것만으로도 목이 달아나는 세상이야. 그런데 하늘까지 살별을 내려보냈다.\" 그가 목간을 손가락으로 두드렸다. \"서북은 재상의 자리다. 살별이 거기서 떨어졌으니, 누가 하늘의 뜻을 잃었는지 궁에서도 알겠지.\"\n\n그가 몸을 기울였다. \"새벽 다섯 시, 병부 군사들이 상대등 집을 친다. 네 누이 해란이 그 집 안방에서 바느질을 하지 않았나.\"\n\n내 손이 술잔에 닿았다. 뜨거워서 놓았다.\n\n\"네가 확인을 찍으면, 나는 사람을 보내 해란을 먼저 빼 주겠다. 어머니 약도 내가 대지.\"",
+        "visual_prompt": "647 Silla official's warm room with charcoal brazier, an old astrologer offering a cup to a teenage stargazer across a low table, wooden tablets on the desk, candlelight, tense faces, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "점대를 돌려주고 누이를 빼 줄 방법만 묻는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 술잔을 밀어 놓았다.\n\n\"이 점대에는 확인을 못 찍습니다. 대신 누이를 빼려면 어떻게 해야 하는지 알려 주십시오.\"\n\n마로가 눈을 가늘게 떴다. \"새벽 네 시 반까지 해란이를 뒷문으로 빼 주지. 그 시각 병부 군사들은 정문을 두드리고 있을 테니까.\"\n\n\"누이가 안 믿으면요?\"\n\n\"그러면 네가 설득해 오든가.\" 그는 잔을 들며 웃었다. \"양심이 밥을 먹여 주지는 않지. 허나 너를 보니 단이 생각이 나는군. 그 애도 그 눈이었어.\"\n\n나는 방을 나섰다. 등 뒤에서 잔을 내려놓는 소리가 났다.",
+            "flag": "refused-seal"
+          },
+          {
+            "id": "2B",
+            "label": "누이를 빼 주겠다는 약속을 받아 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 5,
+              "luck": 1,
+              "reputation": -2
+            },
+            "outcome_text": "\"…누이를 먼저 빼 주시겠습니까.\"\n\n마로가 흐뭇하게 웃었다. \"그래. 그게 사람이지.\"\n\n그는 난로 옆 궤짝에서 작은 비단 주머니를 꺼내 내 앞에 놓았다. \"약값은 이걸로 대고. 새벽에 해란을 빼는 사람은 내가 따로 붙이지.\"\n\n주머니는 손바닥보다 작았다. 그런데 들자 손목이 무거웠다. 나는 그것을 소매 안주머니에 밀어 넣었다.\n\n\"점대는 새벽 네 시 반까지 확인을 받아야 궁으로 올라간다. 늦으면 나도 너도 끝이야.\"",
+            "flag": "took-deal"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "정월 열이레 낮 · 첨성대 아래 점대 보관고",
+        "situation": "첨성대 밑 돌방에는 지난 석 달 치 점대가 노끈에 꿰어 매달려 있었다. 바람이 들어올 때마다 목간들이 서로 부딪혀 낮게 울었다.\n\n맨 끝에 열흘 전 것이 걸려 있었다. 단이가 마지막으로 적은 점대다. 겉면에 곰삭은 진흙과 기름때가 두껍게 눌어붙어 글씨가 보이지 않았다.\n\n단이는 열흘 전 밤, 첨성대 사다리에서 떨어졌다. 마로는 발을 헛디뎠다고 했다. 그리고 사흘 뒤 내가 그 자리에 올랐다.\n\n나는 손톱으로 단이의 점대를 긁어 보았다. 진흙 밑에서 무언가가 만져졌다. 옆에는 단이가 쓰던 청동 거울이 함께 매달려 있었다. 별빛이 약한 밤이면 거울로 별을 비춰 보던 물건이다.",
+        "visual_prompt": "647 Silla stone storeroom under the observatory, wooden tablets hanging on cords, a teenage stargazer scraping mud off an old wooden tablet with his nails, a bronze mirror hanging beside it, dim lamp light, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "table",
+          "closeup",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "단이의 점대에 눌어붙은 진흙을 문질러 지워라.",
+          "hint": "손가락으로 진흙을 문지른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "text": "섣달 그믐 — 서북 능선에 큰 불 — 별 아님 — 단이",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "진흙이 손바닥에 묻어나며 글씨가 드러났다. 섣달 그믐, 서북 능선에 큰 불, 별 아님, 단이. 열흘 전 밤, 단이는 살별을 본 게 아니었다. 서북 능선에 누가 올린 불을 보고 적었다. 매달려 있던 청동 거울에는 아직 단이의 손때가 남아 있었다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "an-bronze",
+            "flag": "found-tablet"
+          },
+          "lose": {
+            "text": "손톱이 목간을 긁어 진흙이 뭉개졌다. 글씨는 반만 드러났다. 서북… 큰 불… 별…. 그래도 단이가 무언가를 봤다는 것만은 알겠다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 목간을 만지다 말고 손을 뗐다. 단이 물건에 손을 대는 게 겁이 났다."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "점대와 청동 거울을 품에 챙긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 단이의 점대와 청동 거울을 노끈에서 풀어 품에 넣었다. 거울은 얼음처럼 차가웠다.\n\n\"단이 선배. 미안합니다. 이제 제가 빌릴게요.\"\n\n돌방 문을 나서는데 발걸음이 멈췄다. 노끈에 매달린 목간 하나가 반쯤 돌아가 있었다. 아까는 분명 반대편을 보고 있었는데.\n\n누가 들어온 것은 아닌지 문틈을 살폈다. 돌바닥에는 젖은 발자국이 새로 찍혀 있었다.",
+            "flag": "kept-tablet"
+          },
+          {
+            "id": "3B",
+            "label": "그 자리에 두고 글자와 숫자만 외운다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "나는 목간을 제자리에 돌려 걸고 진흙 묻은 손을 닦았다.\n\n섣달 그믐. 서북 능선. 큰 불. 별 아님.\n\n열 개 남짓한 글자를 입 안에서 세 번 굴렸다. 챙겨 가면 그것도 내 목을 조를 증거가 된다.\n\n돌방을 나와 문을 닫았다. 복도 끝에서 참숯 냄새가 희미하게 넘어왔다. 누가 여기까지 따라 내려온 모양이었다.",
+            "flag": "memorized-tablet"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "정월 열이레 해 질 녘 · 첨성대 위",
+        "situation": "해가 서산 뒤로 넘어가자 나는 다시 井자 돌에 사다리를 걸었다. 돌탑 꼭대기는 바람이 두 배로 불었다.\n\n점관이 내민 줄은 \"자시, 살별이 서북에서 떨어졌다\"였다. 살별은 꼬리를 끌고 며칠씩 하늘을 가로지르는 별이다. 하룻밤 사이에 떨어졌다 사라지는 법이 없다. 그런데 목간에는 떨어졌다고 적혀 있었다.\n\n아래를 내려다보았다. 별지기 초리가 네 개의 등잔을 들고 기다리고 있었다. 단이 때부터 써 오던 신호다. 밤하늘을 보고 네 등잔에 불을 가리면, 아래에서 그 순서를 받아 적었다.\n\n북쪽 하늘은 맑았다. 별들은 조금도 흔들리지 않고 제자리에 걸려 있었다.",
+        "visual_prompt": "647 Silla, top of Cheomseongdae at dusk, teenage stargazer signaling with four oil lamps to a companion below, vast clear northern sky with fixed stars, winter wind, indigo twilight, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "dusk",
+          "lantern",
+          "quiet",
+          "wind",
+          "night"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "별등 네 개가 켜지는 순서대로 눌러 초리에게 하늘을 알려라.",
+          "hint": "불이 켜진 순서대로 누른다. (키보드: 1~4, Enter)",
+          "data": {
+            "rounds": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3,
+                0
+              ],
+              [
+                2,
+                0,
+                3,
+                1
+              ]
+            ],
+            "tapLabel": "별등"
+          },
+          "win": {
+            "text": "마지막 등잔이 꺼지자 아래에서 기침 소리가 돌아왔다. 받았다는 뜻이다. 북두는 제자리에 있고 살별은 없다. 어젯밤 서북 능선에서 반짝인 것은 하늘의 별이 아니라 사람이 올린 불이 틀림없었다. 등잔의 기름 냄새가 코끝에 남았다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "confirmed-sky"
+          },
+          "lose": {
+            "text": "등잔 순서가 한 번 엇갈렸다. 아래에서 초리가 고개를 갸웃하며 다시 신호를 보내 왔다. 하늘은 여전히 맑았다. 별은 아무 말도 하지 않았다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 등잔에 손을 대지 않았다. 밤하늘을 손으로 만질 수는 없는 일이었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "해 질 녘 상대등 집 뒷문으로 누나를 만나러 간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 첨성대를 내려와 곧장 상대등 집이 있는 골목으로 갔다.\n\n상대등 설원은 궁에서 손꼽히는 재상이었다. 그 집 담장은 서라벌에서 가장 높았다. 그런데 안방 바느질을 맡은 누나 해란은 늘 그 담장 안을 걱정했다. 주인 어른이 요즘 밤마다 궁에서 늦게 돌아온다고 했다.\n\n뒷문 옆 계집종이 내 얼굴을 보더니 안쪽으로 고개를 끄덕였다.\n\n잠시 뒤 누나가 바느질 상자를 들고 나왔다. \"해솔아. 이 밤중에 웬일이야?\"",
+            "flag": "went-sister"
+          },
+          {
+            "id": "4B",
+            "label": "선배 별지기 초리를 찾아가 단이의 점대를 보여 준다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "초리는 별지기 숙소에서 등잔 기름을 새로 붓고 있었다. 나는 품에서 단이의 점대를 꺼내 보여 주었다.\n\n\"열흘 전 밤, 단이 선배가 적은 겁니다. 서북 능선에 큰 불이 있었다고.\"\n\n초리는 한참 들여다보다가 손가락으로 글씨를 쓸어 보았다. \"…이 글씨, 단이 맞아.\"\n\n\"점관님이 아십니까?\"\n\n\"알겠지.\" 초리의 목소리가 낮아졌다. \"단이가 죽던 날 아침, 점관이 이 점대를 찾으러 왔었어. 없어서 난리를 쳤지. 그러고 나서 사흘 만에 물건이 돌아왔고, 그날 네가 이 자리에 올랐잖아.\"\n\n그가 나를 똑바로 봤다. \"해솔아. 하늘을 봐라. 사람은 못 본다.\"",
+            "flag": "showed-chori"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "정월 열이레 저녁 · 상대등 집 뒷골목",
+        "situation": "누나 해란은 손끝이 붉었다. 밤새 안방 휘장을 감치다 바늘에 찔린 자리였다.\n\n\"누나. 오늘 새벽 다섯 시에 병부 군사들이 이 집을 친대.\"\n\n누나가 바느질 상자를 가슴에 끌어안았다. \"누가 그러는데.\"\n\n\"…궁에 도는 말이 있어.\"\n\n\"거짓말.\" 누나가 나를 노려봤다. \"상대등 어른은 지난겨울 굶는 집에 곡식을 풀었어. 우리 같은 계집종들에게 숯값도 안 아끼셨고. 그런 사람이 역모를 꾸며?\"\n\n그녀는 목소리를 낮췄다. \"어제 저녁에도 점관 댁 심부름꾼이 기름 항아리 두 개를 들고 능선 쪽으로 올라가는 걸 내가 봤어. 아무튼 이 집 주인은 그런 사람이 아니야.\"\n\n나는 품 속의 목간을 만지작거렸다. 누나에게 어디까지 말해야 할지 알 수 없었다.",
+        "visual_prompt": "647 Silla, back alley of a noble house at evening, a young seamstress with reddened fingertips talking to her teenage brother by the servants' gate, cold winter shadows, low tiled wall, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "dusk",
+          "shadow",
+          "people",
+          "street",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "단이의 점대를 보여 주며 다 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "나는 단이의 점대를 누나 손에 쥐여 주고, 점관이 새벽에 이 집을 칠 일과 살별을 지어낸 이야기를 다 말했다.\n\n누나는 듣는 동안 한 번도 눈을 깜빡이지 않았다. 말을 마치자, 그녀는 바느질 상자 맨 밑에서 작은 기름 종이를 꺼냈다.\n\n\"어제 저녁 그 심부름꾼 말이야. 항아리를 들다가 넘어져서 문지방에 기름을 쏟았어. 내가 닦으라고 종이를 줬지. 아직 집 마당에 그 얼룩이 남아 있어.\"\n\n그녀가 종이를 내 손에 쥐여 주었다. \"이걸로 뭐가 되겠어?\"\n\n\"…증인이 됩니다. 누나.\"\n\n누나가 잠깐 나를 보더니 고개를 끄덕였다. \"그러면 내가 그 문지방을 기억하고 있겠다.\"",
+            "flag": "told-sister"
+          },
+          {
+            "id": "5B",
+            "label": "오늘 밤이면 꼭 나오라고만 다그친다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "\"누나. 이유는 묻지 마. 오늘 밤 동이 트기 전에 꼭 여기서 나가. 내가 뒤꼍에서 기다릴게.\"\n\n누나가 서운한 얼굴로 나를 봤다. \"너는 늘 그렇다. 글을 배우고 별을 본다고 말이 앞서지, 정작 무슨 일인지는 안 말해.\"\n\n\"나중에 다 말할게.\"\n\n\"나중.\" 누나가 헛웃음을 냈다. \"단이도 그랬어. 나중에 말할게, 하고선 그 나중이 오지 않더라.\"\n\n나는 대꾸하지 못했다. 누나는 상자를 안고 안쪽으로 돌아섰다. 문이 닫히기 직전, 그녀가 등 뒤로 덧붙였다. \"새벽에 안 나오면 네가 나를 끌고 나가라.\"",
+            "flag": "begged-sister"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "정월 열이레 밤 · 점관 처소",
+        "situation": "점관은 궁에 들어갔다. 방 안 난로는 이미 식어 있었다.\n\n나는 책상 아래 궤짝을 뒤졌다. 맨 밑에 작은 나무함이 있었다. 자물쇠에는 세 자리 숫자 고리가 달려 있었다.\n\n점관이 늘 하는 말이 떠올랐다. 첨성대는 돌 삼백예순두 개로 쌓았다. 한 해의 하루하루를 돌 하나씩 박아 둔 탑이지.\n\n단이가 삼 년 동안 그 돌을 하나씩 세며 밤을 새웠다. 마로는 그 수를 잔소리처럼 달고 살았다.\n\n자물쇠를 돌리다 틀리면 무슨 일이 벌어질지 몰랐다. 그래도 이 함 안에 단이가 왜 죽었는지가 들어 있을 것 같았다.",
+        "visual_prompt": "647 Silla, official's room at night, teenage stargazer opening a small wooden chest with a three digit lock by candlelight, split wooden tablet and folded letter inside, shadows of furniture, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "interior",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "세 자리 자물쇠를 풀어라.",
+          "hint": "위아래 화살표로 숫자를 맞춘 뒤 열기 버튼을 누른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "answer": "362",
+            "clue": "하늘의 날을 박아 둔 돌의 수"
+          },
+          "win": {
+            "text": "세 번째 고리가 맞아떨어지자 자물쇠가 뻑 하고 열렸다. 안에는 쪼개진 목간 한 조각과 접힌 종이 한 장이 들어 있었다. 목간에는 단이의 글씨로 \"사다리 쇠못 세 개가 뽑혀 있었다. 밤에 누가 올라왔다\"라고 적혀 있었다. 종이에는 궁체로 \"그날 밤 능선에 불을 올려라. 별지기가 봤다고 적게 하면 된다. — 을도\"라고 쓰여 있었다.",
+            "stat_change": {
+              "luck": 2
+            },
+            "flag": "got-letter"
+          },
+          "lose": {
+            "text": "고리를 잘못 맞췄는지 함이 꿈쩍도 않았다. 점관이 곧 돌아올 시간이었다. 나는 함을 제자리에 밀어 넣고 물러났다. 안에 든 것은 보지도 못했다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 나무함을 만지다 말았다. 자물쇠를 열다 들키면 변명할 말이 없었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "쪽지와 단이의 목간 조각을 품에 넣고 나온다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 종이와 목간 조각을 품에 넣고 함을 원래 자리에 놓았다.\n\n종이의 낙관은 붉고 또렷했다. 대신 을도. 궁에서 병부를 쥔 사람이다. 그가 직접 능선에 불을 올리라고 적었다.\n\n나는 방 문을 살며시 닫고 마당으로 나왔다. 숨을 곳도 없이 찬 바람이 얼굴을 때렸다. 주머니 속의 종이가 불덩이처럼 뜨거웠다.\n\n담장 너머로 궁의 종이 네 번 울렸다. 새벽 네 시였다.",
+            "flag": "took-proof"
+          },
+          {
+            "id": "6B",
+            "label": "제자리에 두고 내용만 외운다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "나는 종이와 목간을 다시 함에 넣고 자물쇠를 걸었다.\n\n사다리 쇠못 세 개가 뽑혀 있었다. 밤에 누가 올라왔다.\n\n그날 밤 능선에 불을 올려라. 별지기가 봤다고 적게 하면 된다. 을도.\n\n두 문장을 속으로 다섯 번 되뇌었다. 꺼내 가면 증거지만, 내가 훔친 것이 된다는 생각이 들었다.\n\n함을 책상 밑에 밀어 넣고 방을 나섰다. 궁의 종이 네 번 울렸다.",
+            "flag": "memorized-proof"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "정월 열이레 밤 · 남산 아래 냇가 길",
+        "situation": "집으로 가는 길에 초리가 냇가 돌다리에 서 있었다. 손에는 등잔 대신 가느다란 나무 막대가 들려 있었다.\n\n\"점관이 궁으로 갔다. 대신 을도를 만나러.\"\n\n\"알고 있습니다.\"\n\n\"알면 왜 아직 여기 있나.\" 초리가 막대로 돌을 툭툭 쳤다. \"내가 단이한테 들은 말이 있다. 하늘에 별이 사라진 게 아니라, 사람이 별을 사서 쓴다. 그 말 하고 다음 날 단이가 죽었어.\"\n\n\"선배는 그때 뭘 하셨습니까?\"\n\n초리가 대답을 미뤘다. 냇물이 얼어붙은 자리 멀리서 물소리가 났다. \"나는 아무것도 안 했어. 내 몫은 그래도 챙겼지.\"\n\n그가 나를 봤다. \"점대가 궁에 들어가면 확인자 이름은 네가 된다. 잘되면 별지기 노릇 계속 하고, 잘못되면 네 목이 먼저 날아가지. 그래도 가겠나?\"",
+        "visual_prompt": "647 Silla, frozen stream path at night, a lean senior stargazer with a wooden staff facing the teenage stargazer, moonlit ice and stones, breath in cold air, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "path",
+          "quiet",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "초리에게 함께 궁으로 가자고 한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"선배. 같이 가 주십시오.\"\n\n\"나를 부른다고 뭐가 달라져?\"\n\n\"달라집니다. 단이 선배가 마지막으로 적은 점대를 본 사람이 선배밖에 없습니다. 궁에서 누가 열흘 전에 함에 넣어 둔 점대라고 말해 주면, 확인자가 둘이 되는 겁니다.\"\n\n초리가 한참 나를 보더니 막대를 냇가에 내던졌다. \"…미친 소리. 그러면 나도 목이 달아나.\"\n\n그는 한숨을 쉬었다. \"새벽 종이 울리면 문서고 앞에서 기다리겠다. 꼭 나와라.\"\n\n그가 돌아섰다. \"단이 몫까지는 못 해. 네 몫이나 잘 가져라.\"",
+            "flag": "asked-chori"
+          },
+          {
+            "id": "7B",
+            "label": "초리를 돌려보내고 혼자 가기로 한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "나는 고개를 저었다.\n\n\"선배는 여기 계세요. 단이 선배처럼 선배까지 죽으면, 이 일을 아는 사람이 하나도 없게 됩니다.\"\n\n\"그러다 네가 죽으면?\"\n\n\"그땐 선배가 제 몫까지 꺼내 주십시오.\"\n\n초리가 나를 한참 보더니 헛웃음을 냈다. \"열일곱이 어디서 그런 말을 배웠나. 단이도 저랬는데.\"\n\n그는 막대를 어깨에 걸치고 돌아섰다. \"새벽에는 문 닫는 사람이 속을 거야. 그때 궁 문서고 쪽으로 올라가 봐라.\"",
+            "flag": "alone-chori"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "정월 열이레 새벽 네 시 · 점관 처소",
+        "situation": "점관의 방에 돌아오니 마로가 먼저 와 있었다. 그는 내 앞에 점대와 작은 나무 인장을 나란히 놓았다. 인장 면에는 별지기 해솔이라는 네 글자가 새겨져 있었다.\n\n\"새벽 종까지 반 시진밖에 없다. 궁으로 가려면 점대에 네 확인이 찍혀 있어야 해.\"\n\n\"누이는요?\"\n\n\"해란이는 사람을 붙여 두었어. 네가 확인을 찍는 순간, 뒷문으로 빠진다.\" 그가 내 어깨에 손을 얹었다. \"살별이 서북에서 떨어졌다. 재상 하나가 하늘의 노여움을 샀다. 네가 찍은 인장은 그 하늘의 뜻을 증언하는 거야.\"\n\n탁자 위 촛불이 흔들렸다. 점대의 붉은 줄이 불빛에 번들거렸다.\n\n나는 품 안의 청동 거울이 차갑게 배를 누르는 것을 느꼈다.",
+        "visual_prompt": "647 Silla official's room before dawn, an old astrologer pushing a wooden seal and a wooden tablet toward the teenage stargazer across a table with a candle, tense confrontation, closeup, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "table",
+          "interior",
+          "ink"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "인을 밀어내고 점대에 손대지 못하게 막는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "나는 인장을 탁자 위로 밀어 놓았다.\n\n\"이 점대에는 확인을 못 찍습니다. 저는 별이 떨어지는 것을 보지 못했습니다.\"\n\n마로의 웃음이 얼굴에서 사라졌다. \"네 어머니가 약을 끊으면 겨울을 나겠나?\"\n\n\"그건 협박이잖아요.\"\n\n\"협박이 아니라 셈이야. 네가 지금 이 인을 찍으면 시킨 사람은 대신이고, 네가 누리는 건 별지기 자리야. 안 찍으면 네가 하늘을 속인 놈이 되는 거고.\"\n\n그가 벌떡 일어나 문을 열었다. \"좋아. 그럼 궁에 가서 직접 말해 봐. 네 붓으로 쓴 게 아니라는 걸 누가 믿어 줄 것 같나?\"",
+            "flag": "refused-confirm"
+          },
+          {
+            "id": "8B",
+            "label": "점관이 부르는 대로 확인을 찍는다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -1,
+              "reputation": -4
+            },
+            "outcome_text": "나는 인장을 집어 붉은 인주에 눌렀다. 손이 떨려 별 자 한쪽이 번졌다.\n\n\"…별지기 해솔, 확인합니다.\"\n\n마로가 만족스럽게 웃으며 점대를 들어 입김으로 말렸다. \"그래. 이게 일이라는 거야.\"\n\n문 밖에서 누군가 인장을 받으러 왔다. 누이를 빼 주기로 한 사람인지도 몰랐다. 나는 마당으로 나가 찬 공기를 들이켰다. 주머니 속 종이가 갑자기 무거워졌다.\n\n하늘은 아직 어두웠고, 서북 하늘에는 아무 별도 떨어지지 않고 있었다.",
+            "flag": "stamped-confirm"
+          },
+          {
+            "id": "8C",
+            "label": "청동 거울을 꺼내 덧쓴 획을 비춰 보인다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 품에서 단이의 청동 거울을 꺼내 촛불 옆에 들었다. 거울을 비스듬히 기울이자 점대의 붉은 줄이 불빛에 비쳤다.\n\n\"점관님. 보십시오.\"\n\n거울에 비친 붉은 획 밑으로 검은 먹이 겹쳐 보였다. 누군가 먼저 쓴 글자를 긁어내고 그 위에 덧쓴 자국이었다.\n\n\"단이 선배는 별이 떨어지지 않았다고 적었습니다. 그 글자를 지우신 건 누굽니까?\"\n\n마로의 얼굴에서 웃음이 사라졌다. \"…그 거울을 어디서 냈나.\"\n\n\"단이 선배가 쓰던 겁니다. 별을 보던 사람의 거울이, 별을 속인 글을 비추네요.\"",
+            "flag": "challenged-mirror",
+            "requires": {
+              "items_all": [
+                "an-bronze"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "정월 열이레 새벽 네 시 반 · 첨성대 아래 마당",
+        "situation": "궁으로 가기 전에 사람을 깨워야 했다. 상대등 집이 습격당하기 전에 누나와 초리에게 알려야 했다. 하지만 마당을 나서면 병부 사람들이 이미 골목을 막고 있을지도 몰랐다.\n\n첨성대 옆 기둥에 오래된 등롱이 걸려 있었다. 밤마다 별지기가 아래 사람에게 신호를 보내던 불이다. 바람이 세게 불어 성냥을 그어도 불이 붙었다 꺼지기를 몇 번이나 반복했다.\n\n등롱에 불이 들어오면 골목 저편에서 초리가 보고 상대등 집 쪽으로 뛰어가기로 되어 있었다. 그리고 누나도 그 불을 기다리고 있었다. 오늘 밤이면 꼭 나오겠다고 약속했으니까.",
+        "visual_prompt": "647 Silla, foot of Cheomseongdae before dawn, teenage stargazer lighting an old lantern in gusting wind, the stone tower looming behind, signal light glowing over dark alley roofs, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "dawn",
+          "path"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "바람 속에서 등롱에 불을 붙여라.",
+          "hint": "불씨를 누르고 있는다. 돌풍이 불 때 다시 힘을 준다. (키보드: Space 길게)",
+          "data": {
+            "seconds": 10,
+            "gusts": 3,
+            "matchLabel": "성냥 긋기"
+          },
+          "win": {
+            "text": "불꽃이 돌풍에 눕다가 다시 일어섰다. 마침내 등롱 안에서 노란 불이 굳었다. 골목 너머에서 짧은 기침 소리가 돌아왔다. 초리다. 곧 상대등 집 쪽으로 뛰어가는 발소리가 멀어졌다. 나는 등롱을 기둥에 단단히 매달고 궁 쪽으로 달리기 시작했다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "lit-beacon"
+          },
+          "lose": {
+            "text": "돌풍이 불 때마다 불꽃이 꺼졌다. 결국 등롱은 시커먼 안만 남았다. 골목 너머는 여전히 캄캄했다. 누나가 불을 보지 못했을 수 있었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 성냥을 주머니에 넣었다. 등롱을 켜면 누군가의 눈에 띌 수도 있었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "등롱을 켜 둔 채 궁 문서고로 달려간다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 등롱을 매달아 두고 궁 쪽으로 달렸다. 새벽 공기가 폐를 얼리는 듯했다.\n\n궁의 서쪽 문은 아직 열려 있지 않았다. 다만 서리들이 드나드는 작은 쪽문 하나가 불빛을 새고 있었다. 나는 그 틈으로 몸을 밀어 넣었다.\n\n복도 끝에서 누군가 기침을 했다. 마로의 목소리였다.\n\n\"해솔아. 여기까지 왔구나.\"\n\n그가 등잔을 들고 서 있었다. 내 손에 든 점대를 보고 있었다.",
+            "flag": "ran-palace"
+          },
+          {
+            "id": "9B",
+            "label": "초리에게 등롱을 맡기고 누나를 먼저 데리러 간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "나는 등롱을 초리에게 맡기고 상대등 집 뒤꼍으로 달려갔다.\n\n담장 안에서는 아직 불이 켜져 있었다. 누나가 뒷문 옆에서 보따리를 안고 기다리고 있었다. \"정말 오는군.\"\n\n\"빨리 나와.\"\n\n누나가 뒤꼍을 넘어오자마자 골목 어귀에서 병부 군사들의 갑옷 소리가 났다. 나는 누나 손을 잡고 냇가 쪽으로 뛰었다. 뒤에서 대문을 두드리는 소리가 크게 울렸다.\n\n\"해솔아. 점대는?\"\n\n\"여기 있습니다. 궁에 가야 합니다.\"\n\n누나가 내 소매를 잡았다. \"같이 가. 나도 할 말이 있어.\"",
+            "flag": "went-sister-again"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "정월 열이레 새벽 다섯 시 전 · 궁 서쪽 문서고",
+        "situation": "궁 서쪽 문서고에는 밤새 올라온 점대가 벌써 줄줄이 꽂혀 있었다. 늙은 서리가 등잔을 들고 목간을 하나씩 꺼내 손가락으로 짚고 있었다.\n\n\"열이레 점대인가? 여기 놓고 가.\"\n\n점대가 꽂히는 순간, 그 붉은 줄은 궁의 공식 기록이 된다. 뒤집을 수 없다.\n\n서리가 허리띠에서 열쇠 꾸러미를 꺼내며 자리에서 일어섰다. 물을 뜨러 나가는 참이었다. 그 틈은 짧았다.\n\n내 품 안에는 단이의 점대와 청동 거울, 그리고 대신 을도의 쪽지가 들어 있었다.",
+        "visual_prompt": "647 Silla, palace document office at dawn, an old clerk with a lamp among rows of hanging wooden tablets, teenage stargazer holding out a tablet, narrow wooden shelves, quiet tension, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "dawn",
+          "interior",
+          "ledger",
+          "quiet",
+          "table"
+        ],
+        "echoes": [
+          {
+            "flag": "kept-tablet",
+            "label": "품 안에 챙긴 단이의 점대",
+            "line": "열흘 전 밤 단이가 마지막으로 적은 점대가 아직 품 안에 있다. 서북 능선에 큰 불, 별 아님.",
+            "choice": {
+              "id": "10C",
+              "label": "단이의 점대를 꺼내 서리에게 보여 준다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 2
+              },
+              "outcome_text": "나는 품에서 단이의 점대를 꺼내 서리 앞에 올렸다.\n\n\"열흘 전에 단이 선배가 적은 겁니다. 보십시오. 서북 능선에 사람이 불을 올렸다고 되어 있습니다.\"\n\n서리가 등잔을 가까이 대고 목간을 들여다봤다. 얼굴이 굳었다. \"…이건 내가 직접 함에 넣어 준 점대다. 그런데 분명 이 자리에 걸려 있었는데 다음 날 사라졌지.\"\n\n\"점관님이 가져가셨습니까?\"\n\n\"가져가라 한 적은 없네. 나는 찾았네.\" 서리가 잠깐 바깥을 살피더니, 오늘의 점대를 함에 넣지 않고 소매 밑으로 밀어 숨겼다. \"자네가 가져가게. 내가 늙어 눈이 어두워서 그냥 놓쳤다고 하지.\"",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "서리가 물을 뜨러 간 틈에 오늘 점대를 빼돌린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "서리가 문을 나서자마자 나는 함에 손을 넣었다. 오늘의 점대는 맨 앞에 꽂혀 있었다. 붉은 줄이 아직 손끝에 촉촉하게 묻어났다.\n\n목간을 품에 넣고 빈 자리에 단이의 목간을 대신 꽂았다. 대충 보면 구별이 안 될 정도였다. 다만 내 손은 떨렸다.\n\n문 밖에서 서리의 기침 소리가 났다. 나는 벽에 몸을 붙여 숨을 죽였다. 서리가 다시 들어와 함을 들여다봤다. 그냥 고개를 끄덕이고 지나갔다.\n\n나는 함을 등지고 문서고를 빠져나왔다. 심장이 갈비뼈를 두드렸다.",
+            "flag": "stole-tablet"
+          },
+          {
+            "id": "10B",
+            "label": "서리에게 단이의 이름을 내세워 점대를 멈춰 세운다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 서리 앞을 막아섰다.\n\n\"서리님. 오늘 점대는 아직 넣지 마십시오. 단이 선배가 열흘 전에 남긴 점대를 보셔야 합니다.\"\n\n\"단이? 그 애는 이미…\"\n\n\"그 애가 남긴 점대가 있습니다. 이 점대에 찍힌 살별이 거짓일 수도 있습니다.\"\n\n서리가 눈을 가늘게 떴다. \"젊은 것이 감히 궁의 점대를 의심해?\"\n\n그는 점대를 함에 밀어 넣고 고개를 저었다. \"늙은 내 눈이 어둡지. 무슨 말을 하든 함에 들어간 점대는 끝난 걸세.\" 그런데 함을 닫기 전에 지난달의 목간 한 장을 내 손에 쥐여 줬다. \"지난달에도 같은 줄이 올라왔네. 살별이 서북에서 떨어졌다고. 그때도 점관이 확인을 재촉했지.\"\n\n그가 목소리를 낮췄다. \"나도 가끔은 의심이 들 때가 있네.\"",
+            "flag": "stalled-clerk"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "정월 열이레 새벽 다섯 시 · 궁 천문고",
+        "situation": "천문고 안쪽에는 목간을 꽂는 세 칸 함이 있었다. 칸마다 별의 변, 해와 달, 바람과 비라고 적혀 있었다.\n\n서리가 문가에서 안쪽을 가리켰다. \"거기 쌓인 목간들, 네가 정리해라. 내가 눈이 어두워서 못 하겠다.\"\n\n나는 목간을 하나씩 집어 들었다. 오늘 밤 올라온 것도, 지난달 것도 뒤섞여 있었다. 그런데 끌어내다 보니 별의 변 칸에 꽂힌 목간들이 이상했다.\n\n마로의 글씨로 살별이 서북에서 떨어졌다고 적힌 목간이 한 장이 아니었다.",
+        "visual_prompt": "647 Silla palace astronomy archive, three wooden bins full of tablets, teenage stargazer sorting wooden tablets by lamplight, red inked lines visible on the wooden slips, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "table",
+          "interior",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "목간들의 내용을 읽고 알맞은 칸에 나눠 꽂아라.",
+          "hint": "카드를 고른 뒤 알맞은 칸을 누른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "variant": "slot",
+            "bins": [
+              {
+                "id": "star",
+                "label": "별의 변",
+                "icon": "✦"
+              },
+              {
+                "id": "sun",
+                "label": "해와 달",
+                "icon": "☼"
+              },
+              {
+                "id": "wind",
+                "label": "바람과 비",
+                "icon": "☁"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "정월 열이레 — 살별이 서북에서 떨어졌다",
+                "note": "마로 · 오늘",
+                "bin": "star"
+              },
+              {
+                "id": "c2",
+                "label": "섣달 초닷새 — 해가 두 겹으로 보였다",
+                "note": "마로 · 궁 남쪽",
+                "bin": "sun"
+              },
+              {
+                "id": "c3",
+                "label": "섣달 그믐 — 살별이 서북에서 떨어졌다",
+                "note": "마로 · 단이 죽은 밤",
+                "bin": "star"
+              },
+              {
+                "id": "c4",
+                "label": "정월 초삼 — 큰 바람과 우박",
+                "note": "초리 · 남산",
+                "bin": "wind"
+              },
+              {
+                "id": "c5",
+                "label": "섣달 스무날 — 살별이 서북에서 떨어졌다",
+                "note": "마로 · 섣달",
+                "bin": "star"
+              }
+            ]
+          },
+          "win": {
+            "text": "세 번째 목간이 별의 변 칸에 꽂히자 손끝이 멈췄다. 살별이 서북에서 떨어졌다는 마로의 글씨가 벌써 세 장이다. 섣달 스무날, 섣달 그믐, 그리고 오늘. 한 달이 채 안 되어 같은 살별이 세 번이나 떨어졌다는 뜻이었다. 살별은 하룻밤 사이에 떨어지지 않는다. 세 목간을 모두 뽑아 품에 넣었다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-three-tablets"
+          },
+          "lose": {
+            "text": "목간들을 잘못 끼웠다. 초리가 바람 기록을 별의 변 칸에 꽂는 걸 보고 입술을 깨물었다. 오늘 목간 몇 장은 흩어져 버렸다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 목간 더미에서 손을 뗐다. 시간이 없었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "세 목간을 뽑아 들고 천문고를 나선다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "나는 별의 변 칸에서 마로의 목간 세 장을 뽑아 품에 넣었다. 섣달 스무날, 섣달 그믐, 그리고 정월 열이레. 같은 글씨, 같은 살별, 같은 서북.\n\n서리가 등잔을 들고 뒤에서 말했다. \"어디로 가나?\"\n\n\"정전입니다. 여왕께서 새벽 조회를 여신다고 들었습니다.\"\n\n\"미친놈.\" 서리 입에서 처음으로 욕이 나왔다. 그런데 그가 몸을 비켜 주었다. \"가거라. 그리고 이 늙은이는 아무것도 못 봤다.\"",
+            "flag": "took-three"
+          },
+          {
+            "id": "11B",
+            "label": "한 장만 몰래 빼고 나머지는 제자리에 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 가장 오래된 섣달 스무날 목간 한 장만 품에 넣고 나머지는 칸에 꽂았다.\n\n모두 챙기면 잃을 것이 많다. 한 장이면 내 목을 지킬 증거로 충분하고, 나머지는 점관이 스스로 무너뜨릴 빌미가 된다.\n\n서리는 목간을 꽂는 내 손을 가만히 보고 있었다. \"뭘 뺐나?\"\n\n\"…아무것도요.\"\n\n\"노인이 눈은 어두워도 귀는 밝지.\" 그가 고개를 저었다. \"빨리 가 보게. 종이 울리기 전에.\"",
+            "flag": "hid-one"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "정월 열이레 새벽 다섯 시 · 궁 정전 뜰 앞",
+        "situation": "궁의 종이 다섯 번 울렸다. 정전 뜰에는 대신 을도가 검은 관복을 입고 서 있었고, 그 뒤에 점관 마로가 목간 궤를 들고 따랐다. 여왕은 아직 높은 자리에 오르지 않았다.\n\n\"어명이 내려졌다. 상대등 설원이 하늘의 뜻을 잃었으니, 병부 군사들이 새벽에 그 집을 치겠다.\"\n\n마로가 궤에서 점대를 꺼내 을도에게 올렸다. \"별지기 해솔이 밤새 살별을 보고 확인한 점대입니다.\"\n\n을도의 눈이 나를 향했다. \"열일곱 별지기. 네 붓이 맞는가?\"\n\n내 손에는 단이의 거울과 목간, 그리고 주머니 속에 을도의 이름이 적힌 종이가 들어 있었다. 정전 뜰의 돌은 얼음처럼 차가웠다.",
+        "visual_prompt": "647 Silla royal palace courtyard at dawn, a teenage stargazer in hemp robe stepping into the middle of the courtyard before officials in black robes, an old queen on a raised seat, palace pillars and first light, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "gate",
+          "people",
+          "dawn",
+          "crowd",
+          "silhouette"
+        ],
+        "echoes": [
+          {
+            "flag": "took-proof",
+            "label": "품 속에 넣어 둔 대신 을도의 쪽지",
+            "line": "밤에 점관의 나무함에서 꺼낸 종이에 \"그날 밤 능선에 불을 올려라 — 을도\"라고 적혀 있었다.",
+            "choice": {
+              "id": "12C",
+              "label": "품에서 대신 을도의 쪽지를 꺼내 정전 뜰에 펼친다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "나는 품에서 접힌 종이를 꺼내 을도 앞에 펼쳤다.\n\n\"대신님. 이 글씨는 대신님께서 점관님께 보낸 것이 맞습니까?\"\n\n종이에는 \"그날 밤 능선에 불을 올려라. 별지기가 봤다고 적게 하면 된다. — 을도\"라고 적혀 있었다. 낙관은 붉고 또렷했다.\n\n을도의 얼굴이 처음으로 흔들렸다. \"그건…\"\n\n\"점관님 함 안에 있었습니다. 별지기가 쓰는 함이 아닙니다.\"\n\n마로가 궤를 쥔 손을 떨었다. 을도가 한 걸음 물러서며 마로를 냉정하게 내려다봤다. \"마로. 이걸 네가 감춰 둔 거냐?\"\n\n\"대신님, 저는…!\"\n\n정전 뜰이 술렁였다. 여왕이 높은 자리에 앉아 있었고, 그 시선이 이쪽을 향하고 있었다.",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "정전 뜰에 뛰어들어 여왕 앞에서 직접 아뢴다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "나는 을도의 앞을 지나 정전 뜰 한가운데로 뛰어들었다. 병부 장수 하나가 창을 겨눴지만 나는 멈추지 않았다.\n\n\"여왕 폐하! 오늘 올라온 살별은 별이 아닙니다. 서북 능선에 사람이 올린 불입니다!\"\n\n뜰이 조용해졌다.\n\n\"별지기 해솔! 무엄하구나!\" 을도가 소리를 질렀다.\n\n\"열흘 전 단이 선배가 같은 불을 보고 적었습니다. 별 아님. 그 점대를 감춘 사람이 오늘 그 별을 다시 꺼내 들었습니다.\"\n\n높은 자리에서 여왕의 목소리가 들렸다. \"별지기. 그대가 밤새 무엇을 보았는지 자세히 아뢰라.\"",
+            "flag": "spoke-court"
+          },
+          {
+            "id": "12B",
+            "label": "점관 뒤에 서서 아무 말도 하지 않는다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "나는 마로 뒤에 서서 고개를 숙였다.\n\n\"…제가 본 대로입니다.\"\n\n을도가 고개를 끄덕였다. \"별지기의 확인이 있으니 점대는 궁의 기록이 되겠군.\"\n\n마로가 내 어깨를 살며시 두드렸다. 손끝이 차가웠다. 곧 병부 군사들이 일제히 뜰을 돌아 나갔다. 갑옷 소리가 점점 멀어졌다.\n\n주머니 속 종이가 손끝에 씹히는 듯했다. 나는 아무 말도 하지 않았다. 그런데 정전 뜰의 돌이 오늘따라 유난히 차가웠다.",
+            "flag": "kept-mouth"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "정월 열이레 새벽 다섯 시 반 · 정전 뒤 시랑방",
+        "situation": "정전 조회가 끝나고, 을도가 나를 뒤 시랑방으로 불렀다. 탁자 위에는 벌써 돈 보따리가 놓여 있었다.\n\n\"별지기. 지금까지 참 대단했어.\" 을도가 웃었다. \"마로가 꼬였어. 하늘을 팔아먹으려 한 건 그 사람이고, 너는 끌려다닌 것뿐이야.\"\n\n\"…무슨 말씀이십니까.\"\n\n\"오늘 살별 이야기는 덮겠다. 대신 상대등 집은 다른 죄로 다시 캘 거야. 그리고 너는 이 보따리를 들고 고향으로 내려가라. 어머니 약도, 누이도 다 무사해진다.\"\n\n마로가 방구석에 서 있었다. 촛불이 그 얼굴 위에서 흔들렸다.\n\n\"네가 여기서 입을 다물면, 별지기 자리는 네가 계속 가져. 목간은 내가 다 처리하지.\"",
+        "visual_prompt": "647 Silla, side room behind the throne hall, a powerful minister pushing a heavy money pouch across a table toward the teenage stargazer, a disgraced official standing in the corner, candles low, tense closeup, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "interior",
+          "table",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "돈을 밀어내고 천문고의 세 목간을 다 꺼내 놓기로 한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 돈 보따리를 손가락 하나로 탁자 반대편으로 밀었다.\n\n\"이 돈은 못 받겠습니다. 천문고의 세 목간을 여왕께 직접 보여 드리겠습니다.\"\n\n을도의 얼굴에서 웃음이 사라졌다. \"…열일곱이 어디서 그런 고집을 배웠나.\"\n\n\"하늘은 말이 없다고 배웠습니다. 말을 얹는 건 붓이라고요.\"\n\n방구석의 마로가 한 번 움찔했다. 을도가 일어서서 문을 열었다. \"좋아. 꺼내 봐. 꺼내면 이 궁에서 네가 설 자리도 끝나는 거야.\"\n\n시랑방 바깥 정전 뜰에 여왕의 가마가 아직 떠나지 않고 서 있었다.",
+            "flag": "refused-all"
+          },
+          {
+            "id": "13B",
+            "label": "눈감아 주는 대가로 돈을 받는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "나는 돈 보따리를 들었다. 손바닥만 한데 손목이 휘어질 만큼 무거웠다.\n\n\"…알겠습니다. 고향으로 내려가겠습니다.\"\n\n을도가 흐뭇하게 웃었다. \"그래. 그게 현명한 거야. 열일곱이면 앞날도 많잖아.\"\n\n마로가 방구석에서 안도의 한숨을 내쉬었다. 나는 보따리를 품에 넣고 시랑방을 나섰다. 정전 뜰의 여왕 가마가 이제 막 떠나려 하고 있었다. 그 앞을 지날 때, 나는 고개를 들지 못했다.",
+            "flag": "accepted-bribe"
+          },
+          {
+            "id": "13C",
+            "label": "청동 거울 뒤에 단이가 새긴 글씨를 을도 앞에 내민다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "나는 품에서 청동 거울을 꺼내 뒤집어 을도 앞에 들었다.\n\n\"대신님. 이 거울 뒤를 보십시오.\"\n\n거울 뒷면에는 날카로운 끝으로 긁어 새긴 글씨가 있었다. 살별 아님. 사람의 불. 단이.\n\n\"열흘 전 단이 선배가 이 거울에 새겨 둔 글입니다. 죽기 전날 밤에 새긴 거겠지요. 단이 선배는 별이 아니라 사람이 올린 불을 봤습니다.\"\n\n을도의 얼굴이 굳었다. \"거울 하나로 무슨…\"\n\n\"여왕께서 보셔야 합니다. 거울은 거짓말을 하지 않습니다. 사람이 새긴 글씨만 보여 줄 뿐입니다.\"",
+            "flag": "showed-mirror-back",
+            "requires": {
+              "items_all": [
+                "an-bronze"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "정월 열이레 동틀 무렵 · 정전 뜰",
+        "situation": "여왕의 가마가 뜰에 멈췄다. 늙은 여왕은 직접 뜰로 내려와 탁자 앞에 섰다. 탁자 위에는 천변 대장과 오늘 점대가 놓여 있었다.\n\n\"별지기. 지금 이 대장에 무엇을 적을 것인가.\"\n\n대신 을도가 내 옆에 바짝 붙었다. \"잘 생각해라. 한 줄이면 오늘 하루가 끝난다.\"\n\n탁자 위에는 내 이름이 새겨진 작은 나무 인장과 붉은 인주가 놓여 있었다. 인장을 어디에 찍느냐에 따라 오늘의 하늘이 정해졌다.",
+        "visual_prompt": "647 Silla palace courtyard at sunrise, a teenage stargazer holding a carved wooden seal over an open ledger on a table, the old queen watching, officials leaning in, red ink pad, closeup, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ink",
+          "table",
+          "closeup",
+          "dawn"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "별지기 확인 칸에 내 인장을 찍어라.",
+          "hint": "인장을 끌어 칸에 맞춘 뒤, 표시가 가운데에 왔을 때 눌렀다가 뗀다.",
+          "data": {
+            "x": 0.6,
+            "y": 0.64,
+            "pressLabel": "별지기 해솔"
+          },
+          "win": {
+            "text": "인장이 정확히 칸 안에 내려앉았다. 별지기 해솔 네 글자가 붉게 박혔다. 여왕이 고개를 끄덕였다. \"이제 이 인장 위에 네 입으로 하늘을 말하라.\" 이름이 박힌 이상, 나는 더 이상 하늘 아래 이름 없는 아이가 아니었다.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "stamped-own"
+          },
+          "lose": {
+            "text": "인장이 칸을 벗어나 글자가 번졌다. 해…솔…만 겨우 읽혔다. 여왕이 새 종이를 집어 들었다. \"다시 찍어라. 급할 것 없다.\" 을도가 옆에서 작게 웃었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 인장을 들지 않았다. 여왕이 잠깐 나를 보더니, 직접 인장을 집어 대장 옆에 이름을 적었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "확인서에 살별 없음, 점관의 점대는 사람이 꾸민 불이라고 적고 인을 찍는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 붓을 들었다.\n\n정월 열이레 자시, 살별 없음. 서북 능선의 불빛은 사람이 올렸다. 점대의 붉은 줄은 후에 덧썼다.\n\n을도가 팔을 뻗었지만 여왕이 먼저 대장을 들어 올렸다.\n\n\"대신. 별지기가 적은 글을 읽겠다. 후에 덧썼다.\"\n\n\"폐하, 이 아이가…\"\n\n\"대신은 잠자코 있으라.\" 여왕이 내 이름이 박힌 자리를 손끝으로 짚었다. \"별지기. 이 글에 틀림이 없느냐?\"\n\n\"틀림없습니다. 그 밤 저는 하늘을 보고 있었습니다.\"",
+            "flag": "wrote-truth"
+          },
+          {
+            "id": "14B",
+            "label": "점관이 불러 주는 대로 살별이 서북에서 떨어졌다고 적고 인을 찍는다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "나는 붓 끝을 떨며 대장에 적었다. 정월 열이레 자시, 살별이 서북에서 떨어졌다.\n\n\"이것이 맞느냐.\" 여왕이 다시 물었다.\n\n\"…예, 맞습니다.\"\n\n을도가 만족스럽게 웃으며 내 어깨를 두드렸다. 붉은 인장이 아침 햇빛에 번쩍였다.\n\n그런데 여왕이 대장을 덮기 전에 한 가지를 덧붙였다. \"별지기. 어젯밤 서북 능선에서 이상한 불빛을 보았다는 백성이 둘이나 찾아왔다. 사람이 올린 불 같다고 하더군.\"\n\n을도의 손이 내 어깨 위에서 멈췄다. 등에 식은땀이 흘렀다.",
+            "flag": "wrote-lie"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "정월 열이레 해 뜰 무렵 · 궁 정전 뜰",
+        "situation": "여왕이 대장을 덮고 높은 자리로 돌아갔다. 시랑들이 옆으로 몰려나가며 수군거렸다. 을도는 뜰 한쪽에서 병부 장수와 말을 주고받았고, 마로는 누가 보기에도 얼굴이 새파랗게 서 있었다.\n\n\"오늘 안으로 조사가 있을 것이다.\" 여왕의 목소리가 뜰에 내렸다. \"그때까지 누구도 이 뜰을 떠나지 말라.\"\n\n뜰 한쪽에서 누나 해란이 나를 찾고 있었다. 오늘 새벽의 일을 알고 있다는 얼굴이었다. 손에는 바느질 상자가 들려 있었다.\n\n여왕이 나를 돌아보았다. \"별지기 해솔. 그대는 오늘 무엇을 하겠는가?\"",
+        "visual_prompt": "647 Silla palace courtyard at sunrise, teenage stargazer handing wooden tablets and a bronze mirror to the old queen, guards leading officials away, warm morning light on stone pavement, cinematic historical drama final scene",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "light",
+          "hope",
+          "crowd",
+          "dawn"
+        ],
+        "echoes": [
+          {
+            "flag": "told-sister",
+            "label": "누나가 기억해 둔 마당의 기름 얼룩",
+            "line": "어제 저녁 점관 댁 심부름꾼이 기름 항아리를 들다 상대등 댁 문지방에 쏟았다. 누나가 닦으라고 준 종이가 아직 집 마당에 있고, 얼룩도 남아 있다.",
+            "choice": {
+              "id": "15C",
+              "label": "누나가 본 기름 항아리 심부름꾼을 여왕 앞에서 증언하게 한다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "나는 누나를 불러 여왕 앞에 세웠다. 누나는 바느질 상자를 안은 채 첫머리를 떼지 못하다가, 이내 숨을 크게 들이켰다.\n\n\"저, 어제 저녁 점관 댁 심부름꾼이 기름 항아리 두 개를 들고 서북 능선 쪽으로 올라갔습니다. 넘어져서 상대등 댁 문지방에 기름을 쏟았고요. 그걸 제가 닦았습니다.\"\n\n\"마당에 아직 그 자국이 있겠는가?\"\n\n\"예. 닦아도 냄새가 남았습니다.\"\n\n여왕이 손짓하자 병부 장수 둘이 뜰을 나갔다. 반 시진 뒤, 그들은 서북 능선에서 기름 묻은 항아리 두 개와 문지방 얼룩을 떼어 왔다. 마로는 그 자리에서 무릎을 꿇었다.\n\n\"심부름꾼은 점관님이 시켰다고 아뢰었습니다. 불을 올린 것도, 별지기를 속인 것도 전부.\"",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "대장과 거울, 목간을 여왕께 넘기고 첨성대를 내려온다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 품에서 단이의 목간과 청동 거울, 그리고 마로의 목간 세 장을 꺼내 여왕 앞에 올렸다.\n\n\"여기 증거가 있습니다. 단이 선배가 적은 진짜 하늘과, 점관님이 지어낸 살별 세 번이요.\"\n\n여왕이 한참 그것들을 들여다보았다. \"별지기. 그대가 오늘 이 자리에 서지 않았더라면, 어젯밤 서라벌에서 누가 죽었을지 모르는 일이었지.\"\n\n\"…저는 별을 본 것뿐입니다.\"\n\n\"별을 본 사람이 거짓을 이겼구나.\" 그녀는 시랑을 불렀다. \"천문고의 일관 자리를 하나 비워 두어라. 별지기 해솔에게 맡기겠다.\"\n\n마로가 끌려나갔고, 을도는 뜰 끝에 선 채 고개를 들지 못했다. 나는 첨성대 쪽으로 걸어갔다. 돌탑 위로 아침 해가 막 떠오르고 있었다.",
+            "flag": "walked-out"
+          },
+          {
+            "id": "15B",
+            "label": "어머니 약값을 생각해 돈 보따리를 쥔 채 별지기 자리에 남는다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "나는 대답 대신 주머니 속 돈 보따리를 만지작거렸다. 어머니의 약, 누나의 일자리, 첨성대 아래에서 굶지 않는 겨울.\n\n\"…저는 그냥 별지기로 남겠습니다.\"\n\n여왕은 나를 한참 보더니 고개를 끄덕였다. \"그러면 오늘의 대장은 그대로 두겠다.\"\n\n을도가 안도하며 낮게 웃었다. 마로는 떨리는 손으로 이마의 땀을 닦았다.\n\n그날 밤 나는 첨성대 위에서 다시 별을 세었다. 북두는 제자리에 있었고, 서북 능선은 캄캄했다. 하늘은 아무 말도 하지 않았는데, 내가 적은 목간에는 오늘도 붉은 먹 한 줄이 얹혀 있겠지.",
+            "flag": "stayed-quiet"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "silla-star-gazer",
+      "title": "별이 떨어지지 않은 밤",
+      "hint": "진흙 묻은 단이의 점대를 문질러 지우고, 청동 거울을 챙긴 채, 정직한 선택을 네 번 이상 쌓아 여왕 앞에 서면 남는다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 52
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "사람이 올린 별",
+      "description": "여왕은 서북 능선에서 기름 묻은 항아리를 가져오게 했다. 마로는 무릎을 꿇고 을도의 쪽지를 내밀었고, 을도는 그 자리에서 병부의 인을 반납했다. 거울 뒤에 새긴 단이의 글씨는 궁의 기록고에 열흘 전의 하늘로 남았다. 단이는 첨성대 아래 묘역에 이름을 얻었고, 해솔은 열여덟이 되던 해 천문고의 새 일관이 됐다. 그가 처음 한 일은 첨성대 입구에 작은 나무패를 다는 것이었다. \"이 돌은 하늘을 보는 곳이다. 사람이 불을 올리는 곳이 아니다.\" 서라벌 아이들이 그 나무패를 외워 노래로 불렀다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "an-bronze"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "삼백예순두 돌의 증인",
+        "description": "여왕은 천문고의 일관 자리를 해솔에게 내렸다. 마로는 하늘을 속인 죄로 파직되어 먼 섬으로 귀양 갔고, 대신 을도는 점관에게 붉은 줄을 쓰게 한 죄로 병부에서 물러났다. 단이의 이름은 첨성대 아래 돌비에 다시 새겨졌다. 해솔이 처음 한 일은 단이의 청동 거울을 천문고 벽에 거는 것이었다. 거울에는 아직 단이의 손때가 남아 있었다. 새 별지기가 들어올 때마다 해솔은 같은 말을 해 주었다. \"하늘은 말이 없어. 말을 얹는 건 사람의 붓이지.\" 그해 겨울, 서라벌의 밤하늘에는 한 번도 살별이 떨어지지 않았다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 57,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "하늘을 적는 붓",
+        "description": "여왕은 오늘 대장을 그대로 두고 사흘 뒤 다시 조사하겠다고 했다. 마로는 점관 자리에서 물러났지만, 을도는 증거가 모자라 이번에도 자리를 지켰다. 누나 해란은 상대등 집을 나와 작은 바느질방을 차렸고, 어머니의 약은 끊기지 않았다. 해솔은 계속 첨성대 위에 올랐다. 밤마다 별을 세다가, 문득 목간에 붉은 줄이 얹혀 있지 않은지 먼저 확인하는 버릇이 생겼다. 하늘은 여전히 말이 없었다. 해솔은 그 위에 조심스럽게 글씨를 얹었다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "살별을 찍은 인장",
+        "description": "궁의 천변 대장에는 정월 열이레 자시, 살별이 서북에서 떨어졌다는 한 줄과 별지기 해솔의 붉은 인장이 남았다. 새벽 병부 군사들이 상대등 집을 쳤고, 거짓 별로 시작된 조사는 엉뚱한 사람들을 옥에 가둬 버렸다. 곧이어 별을 속인 어린 별지기라는 죄가 해솔에게 씌워졌다. 첨성대에서 쫓겨난 그는 서라벌 변두리에서 남의 목간을 베껴 주며 겨울을 났다. 밤마다 하늘을 보면 서북 능선만 눈에 밟혔다. 다시는 하늘을 보지 않겠다고 다짐했는데, 별은 그가 무엇을 적었는지 기억하고 있었다.",
+        "condition": {}
+      }
+    }
+  }
+}

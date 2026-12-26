@@ -1,0 +1,1155 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-27",
+    "date": "2026-12-27",
+    "generated_at": "2026-12-27T04:38:57+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "647, Seorabeol: The Youngest Stargazer at Cheomseongdae",
+    "meta_description": "Seorabeol, 647. On the omen tablet I wrote all night, a red line I never wrote has appeared. Before dawn, a seventeen-year-old stargazer's brush wavers.",
+    "keywords": [
+      "647 Seorabeol",
+      "Cheomseongdae stargazer",
+      "comet omen tablet",
+      "Silla stargazing",
+      "time slip"
+    ],
+    "og_title": "647, Seorabeol: The Youngest Stargazer at Cheomseongdae",
+    "og_description": "Before dawn at five, War Office soldiers march on the Grand Councillor's house. Between a forged comet and a pouch of hush money, stargazer Haesol must lift his brush. A fifteen-scene historical mystery.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-27"
+  },
+  "sns_promo_post": {
+    "text": "Seorabeol, 647. On the omen tablet I wrote all night, a red line I never wrote has appeared. A seventeen-year-old stargazer has until dawn to decide what the sky said. #AnUnlivedToday #Seorabeol647 #StargazerSilla",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#Seorabeol647",
+      "#StargazerSilla"
+    ]
+  },
+  "game_data": {
+    "era_title": "647, Seorabeol: The Youngest Stargazer at Cheomseongdae",
+    "era_hook": "At that hour I was watching the sky. No star fell.",
+    "era_intro": "First month, 647. At the foot of South Mountain in Seorabeol stands a stone tower built from three hundred and sixty-two stones in twenty-seven tiers. Cheomseongdae. Every night, people climb it to write the movement of the Dipper, the moon, and comets onto wooden tablets. People call them stargazers.\n\nI'm the youngest of them. Haesol, seventeen. I hook a ladder to the well-shaped capstone, count stars until dawn, and hand the omen tablet to Astrologer Maro before sunrise. Whenever my cold fingers made a crooked stroke, Maro would smile and say the same thing. \"The sky is silent. It's the brush that puts words in it.\"\n\nTen days ago, senior stargazer Dan-i fell from the Cheomseongdae ladder and died. Everyone said he missed his footing. Three days later, I took his place.\n\nMy sister Haeran sews in Grand Councillor Seol-won's house and pays for my mother's medicine. Her cough deepens every winter, and my monthly pay won't buy a single sack of grain.\n\nOn the seventeenth night of the first month, I counted the stars and climbed down with my tablet — and saw a line of red ink. Not my writing. \"Hour of midnight: a comet fell in the northwest.\"\n\nAt that hour I was watching the sky. No star fell.",
+    "era_visual_style": "647 Silla star observation, Cheomseongdae stone observatory at winter night, teen Korean stargazer in hemp robe on a ladder, oil lamps and wooden tablets, royal palace at dawn, starry sky, cinematic thriller",
+    "visual_era": "ancient",
+    "trending_keywords_used": [
+      "647년 서라벌",
+      "첨성대 별지기",
+      "살별이 떨어졌다"
+    ],
+    "starting_stats": {
+      "health": 44,
+      "wealth": 35,
+      "luck": 43,
+      "reputation": 36
+    },
+    "game_over_reason": "If your seal stamps a lie about the sky, or you are cast off the stargazing tower, you won't last this winter.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "First month, day 17, midnight · Top of Cheomseongdae",
+        "situation": "The wind came up from the foot of the stone tower. I wrote down the last star and tucked the wooden tablet into my sleeve. \"Clouds cleared. Dipper in place. Moon bright.\" Seventeen characters, and the cold made my strokes crooked more than once.\n\nBefore climbing down the ladder, I held the tablet up to my lamp. Beneath my own writing, a line of red ink had been laid on top.\n\n\"Hour of midnight: a comet fell in the northwest.\"\n\nAt that hour I had been watching the sky. No star fell.\n\nA lantern swayed at the bottom of the tower. Astrologer Maro stood with his hands in his sleeves. The same smile as always.\n\n\"Haesol. The sky is silent. It's the brush that puts words in it.\"",
+        "visual_prompt": "647 Silla, Cheomseongdae stone observatory at winter midnight, a teenage Korean stargazer in hemp robe climbing down a ladder holding a wooden tablet with a red ink line, an old official with a lantern waiting below, stone tower under stars, cold wind, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "hands",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Take it as the astrologer's line and accept the tablet",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": -1
+            },
+            "outcome_text": "I let my finger rest on the red line, then took it away.\n\n\"...Did you write this line, sir?\"\n\n\"A brush sent down from the palace.\" Maro nodded. \"Write down what the stargazer saw, and before dawn this tablet goes to the palace.\"\n\nHe took the tablet from my hand and tucked it into his sleeve. \"All you have to say is that you watched the stars all night. That is your job, and your share.\"\n\nI nodded. Red ink stained the wet under my nail. Not one character of it was mine.",
+            "flag": "accepted-line"
+          },
+          {
+            "id": "1B",
+            "label": "Tell him no star fell at that hour",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I held the tablet out to the astrologer.\n\n\"This line isn't my writing. At midnight I was watching the Dipper. No star fell.\"\n\nMaro's smile stopped for a beat. Then it came back softer. \"The sky doesn't show itself to your eyes alone. Count stars in the wind all night and your eyes start to lie.\"\n\n\"They're not lying.\"\n\n\"Haesol.\" He lowered his voice. \"Dan-i had a sharp tongue like yours. And where is his name now?\"\n\nHe tapped the tablet. \"Confirm it with your own brush by dawn. When you've changed your mind, we'll talk again.\"",
+            "flag": "denied-line"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "First month, day 17, the hour past midnight · Astrologer's room",
+        "situation": "In the brazier of the astrologer's room, good charcoal glowed. Our hearth at home only ever gets damp firewood; here, my feet didn't get cold even in the snow.\n\nMaro pushed a warm cup of wine toward me. \"You've heard the rumor, I suppose. Word is going round the palace that Grand Councillor Seol-won is plotting treason.\"\n\n\"...I haven't heard it.\"\n\n\"Just that word going round is enough to cost a man his neck these days. And now the sky itself has sent down a comet.\" He drummed his fingers on the tablet. \"The northwest is the seat of a councillor. A comet falling from there tells the palace who has lost heaven's favor.\"\n\nHe leaned in. \"Five before dawn, War Office soldiers march on the Grand Councillor's house. Your sister Haeran sews in that house's inner rooms, doesn't she.\"\n\nMy hand touched the cup. It was hot; I let go.\n\n\"Stamp your confirmation, and I'll send men to pull Haeran out first. I'll pay for your mother's medicine too.\"",
+        "visual_prompt": "647 Silla official's warm room with charcoal brazier, an old astrologer offering a cup to a teenage stargazer across a low table, wooden tablets on the desk, candlelight, tense faces, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Push the tablet back and ask only how to get my sister out",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I pushed the cup aside.\n\n\"I can't confirm this tablet. Just tell me how to get my sister out.\"\n\nMaro narrowed his eyes. \"We pull Haeran out the back gate by half past four. By then the soldiers will be knocking on the front gate.\"\n\n\"And if she won't believe it?\"\n\n\"Then you'll have to persuade her yourself.\" He lifted his cup and smiled. \"Conscience won't put food on the table. But seeing you reminds me of Dan-i. He had those same eyes.\"\n\nI left the room. Behind me, a cup was set down on the table.",
+            "flag": "refused-seal"
+          },
+          {
+            "id": "2B",
+            "label": "Accept his promise to get my sister out",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 5,
+              "luck": 1,
+              "reputation": -2
+            },
+            "outcome_text": "\"...You'll get my sister out first?\"\n\nMaro smiled with real warmth. \"There. That's human.\"\n\nFrom a box by the brazier he took a small silk pouch and set it before me. \"Pay for her medicine with this. I'll assign someone to pull Haeran out at dawn.\"\n\nThe pouch was smaller than my palm. Yet when I picked it up, my wrist felt heavy. I pushed it into my inner sleeve.\n\n\"The tablet has to carry your confirmation by half past four to go up to the palace. Be late and it's finished for both of us.\"",
+            "flag": "took-deal"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "First month, day 17, daytime · Omen tablet room under Cheomseongdae",
+        "situation": "In the stone room beneath Cheomseongdae, three months of omen tablets hung from cords. Every time the wind pushed in, the wooden slips knocked against each other and hummed low.\n\nAt the very end hung the one from ten days ago. Dan-i's last tablet. Decayed mud and lamp oil had crusted over its face so thick that no writing showed.\n\nTen nights ago, Dan-i fell from the Cheomseongdae ladder. Maro said he missed his footing. Three days later, I took his seat.\n\nI scraped at Dan-i's tablet with my nail. Something was there under the mud. Hanging beside it was the bronze mirror Dan-i used — on nights when starlight was thin, he would catch the stars in it.",
+        "visual_prompt": "647 Silla stone storeroom under the observatory, wooden tablets hanging on cords, a teenage stargazer scraping mud off an old wooden tablet with his nails, a bronze mirror hanging beside it, dim lamp light, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "table",
+          "closeup",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the dried mud off Dan-i's omen tablet.",
+          "hint": "Rub the mud away with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "Last night of the 12th month — Big fire on the northwest ridge — Not a star — Dan-i",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "The mud came off on my palm and the writing showed through. Last night of the twelfth month. Big fire on the northwest ridge. Not a star. Dan-i. Ten nights ago, Dan-i hadn't seen a comet. He had seen a fire somebody lit on the northwest ridge. The bronze mirror hanging beside it still held the polish of his hands.",
+            "stat_change": {
+              "luck": 3
+            },
+            "item": "an-bronze",
+            "flag": "found-tablet"
+          },
+          "lose": {
+            "text": "My nail caught the tablet and smeared the mud. Only half the writing showed. Northwest... big fire... star.... Still, it was clear enough that Dan-i had seen something.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I touched the tablet and drew my hand back. I didn't have the nerve to meddle with Dan-i's things."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Pocket the tablet and the bronze mirror",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I untied Dan-i's tablet and bronze mirror from the cord and slipped them into my clothes. The mirror was cold as ice.\n\n\"Dan-i. Forgive me. I'm borrowing them now.\"\n\nAs I stepped out of the stone room, my feet stopped. One of the tablets on the cord had turned half around. A moment ago it had faced the other way.\n\nI checked the gap of the door for any sign someone had come in. On the stone floor, a fresh wet footprint had been pressed.",
+            "flag": "kept-tablet"
+          },
+          {
+            "id": "3B",
+            "label": "Leave them where they hang and memorize the words",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "I hung the tablet back in its place and wiped the mud off my hands.\n\nLast night of the twelfth month. Northwest ridge. Big fire. Not a star.\n\nTen or so words, rolled three times in my mouth. Carry them off and they would become evidence to hang me with, too.\n\nI stepped out and closed the door. From the end of the passage, the smell of good charcoal drifted faintly down. Someone had followed me here.",
+            "flag": "memorized-tablet"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "First month, day 17, dusk · Top of Cheomseongdae",
+        "situation": "As the sun went down behind the western hills, I hooked the ladder onto the well-shaped capstone again. The wind blew twice as hard at the top.\n\nThe line Maro had put before me read: \"Hour of midnight: a comet fell in the northwest.\" A comet drags its tail across the sky for nights on end. It does not fall and vanish in a single night. Yet the tablet said it had fallen.\n\nI looked down. Senior stargazer Chori waited with four oil lamps. It was the signal they had used since Dan-i's time. You watched the sky and shaded the four lamps in order, and below they wrote the order down.\n\nThe northern sky was clear. The stars hung fixed in place, not trembling at all.",
+        "visual_prompt": "647 Silla, top of Cheomseongdae at dusk, teenage stargazer signaling with four oil lamps to a companion below, vast clear northern sky with fixed stars, winter wind, indigo twilight, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "dusk",
+          "lantern",
+          "quiet",
+          "wind",
+          "night"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Press the four star lamps in the order they light to tell Chori what the sky shows.",
+          "hint": "Press the lamps in the order they light. (Keyboard: 1–4, Enter)",
+          "data": {
+            "rounds": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3,
+                0
+              ],
+              [
+                2,
+                0,
+                3,
+                1
+              ]
+            ],
+            "tapLabel": "Star lamp"
+          },
+          "win": {
+            "text": "When the last lamp went dark, a cough came back from below. Message received. The Dipper was in its place and there was no comet. What had glittered on the northwest ridge last night was surely not a star but a fire lit by a person. The smell of lamp oil stayed in my nose.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "confirmed-sky"
+          },
+          "lose": {
+            "text": "I got the lamp order wrong once. Chori tilted his head below and signaled again. The sky was still clear. The stars said nothing.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I left the lamps alone. You can't touch the night sky with your hands."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "At dusk, go to the back gate of the Grand Councillor's house to see my sister",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I came down from Cheomseongdae and went straight to the alley where Grand Councillor Seol-won's house stood.\n\nGrand Councillor Seol-won was one of the highest ministers at court. His compound had the tallest wall in Seorabeol. Yet my sister Haeran, who sewed in the inner rooms, always worried about what went on inside that wall. She said the master had been coming back from the palace late every night.\n\nA maid by the back gate looked at my face and nodded toward the inside.\n\nA moment later Haeran came out with her sewing box. \"Haesol. What are you doing here at this hour?\"",
+            "flag": "went-sister"
+          },
+          {
+            "id": "4B",
+            "label": "Go to senior stargazer Chori and show him Dan-i's tablet",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "Chori was filling his lamp with fresh oil in the stargazers' quarters. I took Dan-i's tablet from my clothes and held it out.\n\n\"Ten nights ago. Senior Dan-i wrote this. A big fire on the northwest ridge.\"\n\nChori studied it a long while, then ran his finger over the writing. \"...This is Dan-i's hand.\"\n\n\"Does the astrologer know?\"\n\n\"Of course he does.\" Chori's voice dropped. \"The morning Dan-i died, Maro came looking for this tablet. Tore the place apart when he couldn't find it. Three days later it turned up again — the same day you took his seat.\"\n\nHe looked me straight in the eye. \"Haesol. Look at the sky. Not at the people.\"",
+            "flag": "showed-chori"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "First month, day 17, evening · Back alley of the Grand Councillor's house",
+        "situation": "My sister Haeran's fingertips were red. She had been hemming the inner curtains all night and pricking herself with the needle.\n\n\"Haeran. At five before dawn, War Office soldiers are coming for this house.\"\n\nShe clutched her sewing box to her chest. \"Who told you that?\"\n\n\"...Word is going round the palace.\"\n\n\"Don't lie.\" She glared at me. \"The Grand Councillor opened his granary to hungry houses last winter. He didn't spare firewood money for servant girls like us. And you say he's plotting treason?\"\n\nShe lowered her voice. \"Just last evening I saw an errand boy from the astrologer's house carry two oil jars up toward the ridge. Anyway, the master of this house isn't that kind of man.\"\n\nI fidgeted with the tablet inside my clothes. I couldn't tell how much to tell her.",
+        "visual_prompt": "647 Silla, back alley of a noble house at evening, a young seamstress with reddened fingertips talking to her teenage brother by the servants' gate, cold winter shadows, low tiled wall, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "dusk",
+          "shadow",
+          "people",
+          "street",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Show her Dan-i's tablet and tell her everything",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I put Dan-i's tablet into Haeran's hand and told her everything — that the astrologer meant to strike this house at dawn, and that the comet had been invented.\n\nShe didn't blink once while I spoke. When I finished, she dug a small oiled paper out of the bottom of her sewing box.\n\n\"Last evening, that errand boy — he tripped carrying the jars and spilled oil on the doorstep. I gave him a rag to wipe it up. The stain is still there in the courtyard.\"\n\nShe pressed the paper into my hand. \"What good is this?\"\n\n\"...It makes you a witness, Haeran.\"\n\nShe looked at me a moment, then nodded. \"Then I'll remember that doorstep.\"",
+            "flag": "told-sister"
+          },
+          {
+            "id": "5B",
+            "label": "Only press her to leave before dawn",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "\"Haeran. Don't ask why. Just leave this house before dawn tonight. I'll wait in the back yard.\"\n\nHaeran looked at me, hurt. \"You're always like this. You learn letters and watch the stars, and your mouth runs ahead of you — but you never say what's actually going on.\"\n\n\"I'll tell you everything later.\"\n\n\"Later.\" She let out a dry laugh. \"Dan-i was the same. 'I'll tell you later.' And later never came.\"\n\nI had nothing to say. She hugged her box and turned back inside. Just before the door shut, she added over her shoulder, \"If I'm not out by dawn, you come drag me out.\"",
+            "flag": "begged-sister"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "First month, day 17, night · Astrologer's room",
+        "situation": "Maro had gone up to the palace. The brazier in his room had already gone cold.\n\nI dug through the chest under his desk. At the very bottom was a small wooden box. Its lock had a ring with three number wheels.\n\nMaro's old saying came back to me. Cheomseongdae was built of three hundred and sixty-two stones. A tower with one stone set for every day of the year.\n\nDan-i had spent three years counting those stones through the nights. Maro wore that number out like a scolding.\n\nI had no idea what would happen if I turned the lock and got it wrong. Still, I felt sure this box held the reason Dan-i died.",
+        "visual_prompt": "647 Silla, official's room at night, teenage stargazer opening a small wooden chest with a three digit lock by candlelight, split wooden tablet and folded letter inside, shadows of furniture, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "interior",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Open the three-digit lock.",
+          "hint": "Use the arrows to set the numbers, then press the dial. (Keyboard: arrows + Enter)",
+          "data": {
+            "answer": "362",
+            "clue": "The number of stones that mark the days of heaven"
+          },
+          "win": {
+            "text": "The third wheel clicked into place and the lock sprang open. Inside lay a split piece of wooden tablet and one folded slip of paper. On the tablet, in Dan-i's hand: \"Three iron pins on the ladder had been pulled. Someone came up in the night.\" On the paper, in court style: \"Light the fire on the ridge that night. Have the stargazer write that he saw it. — Euldo.\"",
+            "stat_change": {
+              "luck": 2
+            },
+            "flag": "got-letter"
+          },
+          "lose": {
+            "text": "I must have set the wheels wrong, because the box wouldn't budge. Maro would be back any moment. I pushed the box into its place and backed away. I never got to see what was inside.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I touched the box and stopped. If I was caught picking the lock, I'd have no excuse."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take the note and Dan-i's tablet piece and slip out",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I put the paper and the broken tablet into my clothes and set the box back where it had been.\n\nThe seal on the paper was red and crisp. Minister Euldo. The man who held the War Office at court. He himself had written the order to light the ridge.\n\nI eased the door shut and went out into the yard. The cold wind hit my face with nowhere to hide from it. The paper in my pocket burned like a coal.\n\nBeyond the wall, the palace bell rang four times. Four before dawn.",
+            "flag": "took-proof"
+          },
+          {
+            "id": "6B",
+            "label": "Leave them there and memorize the words",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I put the paper and the tablet back into the box and closed the lock.\n\nThree iron pins on the ladder had been pulled. Someone came up in the night.\n\nLight the fire on the ridge that night. Have the stargazer write that he saw it. Euldo.\n\nI repeated the two sentences five times in my head. Carrying them out would be proof — but I felt like it would also make me a thief.\n\nI slid the box back under the desk and left the room. The palace bell rang four times.",
+            "flag": "memorized-proof"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "First month, day 17, night · Stream path below South Mountain",
+        "situation": "On my way home, Chori stood on the stone bridge over the stream. In his hand he held a thin wooden staff instead of a lamp.\n\n\"The astrologer went up to the palace. To see Minister Euldo.\"\n\n\"I know.\"\n\n\"If you know, why are you still here?\" Chori tapped a stone with the staff. \"I've got words Dan-i said to me. 'Stars don't vanish from the sky. Men buy them and write them down as they please.' He said that, and the next day he was dead.\"\n\n\"Senior. What did you do then?\"\n\nChori put off the answer. Far off, beyond the frozen stretch of the stream, water sounded. \"I did nothing. I still took my share.\"\n\nHe looked at me. \"Once the tablet enters the palace, the name on the confirmation is yours. If it goes well, you keep your job as a stargazer. If it goes badly, your neck is the first to go. Will you still go?\"",
+        "visual_prompt": "647 Silla, frozen stream path at night, a lean senior stargazer with a wooden staff facing the teenage stargazer, moonlit ice and stones, breath in cold air, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "path",
+          "quiet",
+          "dusk"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Ask Chori to come to the palace with me",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Senior. Come with me.\"\n\n\"What good does calling my name do?\"\n\n\"It does. You're the only one who saw Dan-i's last tablet. If someone tells the court that it was filed ten days ago, there are two witnesses to the confirmation instead of one.\"\n\nChori stared at me, then flung the staff down on the bank. \"...You're out of your mind. They'll cut my neck too.\"\n\nHe let out a breath. \"When the dawn bell rings, I'll wait by the archive. Be sure you come out.\"\n\nHe turned away. \"I can't do Dan-i's share. Mind your own.\"",
+            "flag": "asked-chori"
+          },
+          {
+            "id": "7B",
+            "label": "Send Chori back and go alone",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I shook my head.\n\n\"Stay here, senior. If you die like Dan-i, nobody will be left who knows.\"\n\n\"And if you die?\"\n\n\"Then just pull out my share for me.\"\n\nChori looked at me a long while, then gave a dry laugh. \"Where does a seventeen-year-old learn to talk like that? Dan-i was the same.\"\n\nHe slung the staff over his shoulder and turned away. \"At dawn the gatekeeper is dozing. Slip up to the palace archive then.\"",
+            "flag": "alone-chori"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "First month, day 17, four before dawn · Astrologer's room",
+        "situation": "When I came back to the astrologer's room, Maro was already there. He had laid the tablet and a small wooden seal side by side before me. Cut into its face were four words: Stargazer Haesol.\n\n\"Half an hour to the dawn bell. To enter the palace, the tablet has to carry your confirmation.\"\n\n\"And my sister?\"\n\n\"Haeran has men assigned to her. The moment you stamp, she goes out the back gate.\" He laid a hand on my shoulder. \"A comet fell in the northwest. A councillor has earned heaven's anger. The seal you stamp is your witness to that will.\"\n\nThe candle on the table shivered. The red line on the tablet gleamed in the light.\n\nAgainst my stomach, the bronze mirror in my clothes pressed cold.",
+        "visual_prompt": "647 Silla official's room before dawn, an old astrologer pushing a wooden seal and a wooden tablet toward the teenage stargazer across a table with a candle, tense confrontation, closeup, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "table",
+          "interior",
+          "ink"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Push the seal away and stop the tablet",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I pushed the seal across the table.\n\n\"I can't confirm this tablet. I never saw a star fall.\"\n\nThe smile vanished from Maro's face. \"If your mother stops taking her medicine, will she last the winter?\"\n\n\"That's a threat.\"\n\n\"That's arithmetic. If you stamp this seal, the man behind it is the Minister, and what you gain is a stargazer's seat. If you don't, you are the one who lied about the sky.\"\n\nHe shoved back from the table and pulled the door open. \"Fine. Then go to the palace and say it there. Who do you think will believe your brush wasn't yours?\"",
+            "flag": "refused-confirm"
+          },
+          {
+            "id": "8B",
+            "label": "Stamp the confirmation as the astrologer tells me",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -1,
+              "reputation": -4
+            },
+            "outcome_text": "I picked up the seal and pressed it into the red ink pad. My hand shook and the character for star smeared at one edge.\n\n\"...Stargazer Haesol. Confirmed.\"\n\nMaro lifted the tablet with a satisfied smile and waved it dry in his breath. \"There. That's what work is.\"\n\nSomeone came to the door outside for the seal. I couldn't tell if it was the men who were to pull my sister out. I went out into the yard and drew in the cold air. The paper in my pocket had suddenly grown heavy.\n\nThe sky was still dark, and in the northwest no star was falling at all.",
+            "flag": "stamped-confirm"
+          },
+          {
+            "id": "8C",
+            "label": "Take out the bronze mirror and show the overwritten strokes",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I took Dan-i's bronze mirror from my clothes and held it beside the candle. Tilting it a little, I caught the red line of the tablet in the flame.\n\n\"Sir. Look.\"\n\nIn the mirror, beneath the red strokes, black ink showed through in layers. Someone had scraped out the words first written there and written over them.\n\n\"Senior Dan-i wrote that no star had fallen. Who scraped that line out?\"\n\nThe smile left Maro's face. \"...Where did you get that mirror?\"\n\n\"It was senior Dan-i's. The mirror of a man who watched the stars — and it shows up a line written to fool them.\"",
+            "flag": "challenged-mirror",
+            "requires": {
+              "items_all": [
+                "an-bronze"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "First month, day 17, half past four before dawn · Yard below Cheomseongdae",
+        "situation": "Before going to the palace, I had to wake someone. I had to warn my sister and Chori before the Grand Councillor's house was raided. But if I stepped out of the yard, War Office men might already have the alley blocked.\n\nOn a post beside Cheomseongdae hung an old lantern. It was the light stargazers had used to signal people below each night. The wind was fierce, and match after match caught and went out.\n\nIf the lantern caught, Chori would see it from the far end of the alley and run for the Grand Councillor's house. And my sister was waiting for that light too. I had promised her she would leave tonight.",
+        "visual_prompt": "647 Silla, foot of Cheomseongdae before dawn, teenage stargazer lighting an old lantern in gusting wind, the stone tower looming behind, signal light glowing over dark alley roofs, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "dawn",
+          "path"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Light the lantern in the wind.",
+          "hint": "Hold the flame. Push harder when the gusts hit. (Keyboard: hold Space)",
+          "data": {
+            "seconds": 10,
+            "gusts": 3,
+            "matchLabel": "Strike a match"
+          },
+          "win": {
+            "text": "The flame flattened under the gust, then stood up again. At last a steady yellow light took hold inside the lantern. From beyond the alley came a short cough. Chori. Soon, footsteps running toward the Grand Councillor's house faded away. I tied the lantern tight to the post and broke into a run for the palace.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "lit-beacon"
+          },
+          "lose": {
+            "text": "Every gust put the flame out. In the end the lantern held nothing but a black wick. The alley beyond stayed dark. My sister might not have seen the light.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the matches back in my pocket. Lighting the lantern could catch someone's eye."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Leave the lantern lit and run for the palace archive",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I left the lantern hanging and ran for the palace. The dawn air felt like it was freezing my lungs.\n\nThe west gate of the palace was not yet open. Only a small side door used by clerks leaked light. I forced my way in through the gap.\n\nSomeone coughed at the end of the corridor. Maro's voice.\n\n\"Haesol. So you've come this far.\"\n\nHe stood holding a lamp. He was looking at the tablet in my hand.",
+            "flag": "ran-palace"
+          },
+          {
+            "id": "9B",
+            "label": "Give Chori the lantern and go for my sister first",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I handed the lantern to Chori and ran for the back of the Grand Councillor's house.\n\nThe lamps inside the wall were still burning. Haeran was waiting by the back gate with a bundle in her arms. \"So you really came.\"\n\n\"Get out, quick.\"\n\nThe moment she climbed over the back wall, the clatter of War Office armor sounded at the mouth of the alley. I grabbed my sister's hand and ran toward the stream. Behind us, knocking on the front gate boomed.\n\n\"Haesol. The tablet?\"\n\n\"Here. We have to go to the palace.\"\n\nShe caught my sleeve. \"Then I'm coming with you. I have something to say too.\"",
+            "flag": "went-sister-again"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "First month, day 17, just before five · Palace archive, west wing",
+        "situation": "In the palace's west archive, the omen tablets that had come up all night already hung in rows. The old clerk, lamp in hand, was taking them down one by one and checking them with his finger.\n\n\"The seventeenth? Put it here and go.\"\n\nThe moment the tablet was filed, that red line would become the palace's official record. It could not be undone.\n\nThe clerk took a ring of keys from his belt and rose from his stool. He was going out for water. The gap would be short.\n\nIn my clothes were Dan-i's tablet, the bronze mirror, and Minister Euldo's note.",
+        "visual_prompt": "647 Silla, palace document office at dawn, an old clerk with a lamp among rows of hanging wooden tablets, teenage stargazer holding out a tablet, narrow wooden shelves, quiet tension, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "dawn",
+          "interior",
+          "ledger",
+          "quiet",
+          "table"
+        ],
+        "echoes": [
+          {
+            "flag": "kept-tablet",
+            "label": "Dan-i's tablet still in my clothes",
+            "line": "The tablet Dan-i wrote on his last night is still inside my clothes. Big fire on the northwest ridge. Not a star.",
+            "choice": {
+              "id": "10C",
+              "label": "Take out Dan-i's tablet and show it to the clerk",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 2
+              },
+              "outcome_text": "I took Dan-i's tablet from my clothes and laid it before the clerk.\n\n\"Ten days ago senior Dan-i wrote this. Look. It says a person lit a fire on the northwest ridge.\"\n\nThe clerk brought his lamp close and peered at the tablet. His face hardened. \"...I filed this tablet myself. It hung right here. And the next day it was gone.\"\n\n\"Did the astrologer take it?\"\n\n\"He never asked for it. I looked for it.\" The clerk glanced outside, then pushed today's tablet under his sleeve without filing it. \"You take it. I'm old and my eyes are dim. I'll say it simply slipped past me.\"",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "While the clerk is fetching water, slip out today's tablet",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "The moment the clerk left the door, I reached into the rack. Today's tablet was at the very front. The red ink was still damp under my fingers.\n\nI put the tablet in my clothes and hung Dan-i's tablet in its place. At a glance you couldn't tell the difference. Only my hand was shaking.\n\nOutside, the clerk coughed. I pressed against the wall and held my breath. He came back in and looked at the rack. Then he simply nodded and moved on.\n\nI turned my back on the rack and slipped out of the archive. My heart hammered against my ribs.",
+            "flag": "stole-tablet"
+          },
+          {
+            "id": "10B",
+            "label": "Stop the clerk by invoking Dan-i's name",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I blocked the clerk's way.\n\n\"Sir, don't file today's tablet yet. You have to see the one senior Dan-i left ten days ago.\"\n\n\"Dan-i? That boy is already—\"\n\n\"There's a tablet he left. The comet on this one may be a lie.\"\n\nThe clerk narrowed his eyes. \"A boy like you dares to doubt a palace tablet?\"\n\nHe slid the tablet into the rack and shook his head. \"These old eyes are dim. Whatever you say, once a tablet's in the rack it's done.\" But before he closed the rack, he put a tablet from last month into my hand. \"The same line came up last month too. A comet fell in the northwest. Maro was in a hurry for the confirmation then, as well.\"\n\nHe lowered his voice. \"Even I have my doubts now and then.\"",
+            "flag": "stalled-clerk"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "First month, day 17, five before dawn · Palace Astronomy Archive",
+        "situation": "In the back of the Astronomy Archive stood three racks for tablets. Each slot was marked: Star Signs, Sun and Moon, Wind and Rain.\n\nThe clerk pointed inside from the doorway. \"Those tablets piled there — sort them for me. My eyes are too dim for it.\"\n\nI picked them up one at a time. Tonight's were mixed in with last month's. But as I pulled them out, the ones in the Star Signs slot looked wrong.\n\nThere was more than one tablet in Maro's hand reading that a comet had fallen in the northwest.",
+        "visual_prompt": "647 Silla palace astronomy archive, three wooden bins full of tablets, teenage stargazer sorting wooden tablets by lamplight, red inked lines visible on the wooden slips, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "table",
+          "interior",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Read the tablets and file each one in the right slot.",
+          "hint": "Select a card, then press the right slot. (Keyboard: arrows + Enter)",
+          "data": {
+            "variant": "slot",
+            "bins": [
+              {
+                "id": "star",
+                "label": "Star Signs",
+                "icon": "✦"
+              },
+              {
+                "id": "sun",
+                "label": "Sun and Moon",
+                "icon": "☼"
+              },
+              {
+                "id": "wind",
+                "label": "Wind and Rain",
+                "icon": "☁"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "1st month, day 17 — A comet fell in the northwest",
+                "note": "Maro · today",
+                "bin": "star"
+              },
+              {
+                "id": "c2",
+                "label": "12th month, day 5 — The sun appeared doubled",
+                "note": "Maro · south gate",
+                "bin": "sun"
+              },
+              {
+                "id": "c3",
+                "label": "12th month, last night — A comet fell in the northwest",
+                "note": "Maro · night Dan-i died",
+                "bin": "star"
+              },
+              {
+                "id": "c4",
+                "label": "1st month, day 3 — Great wind and hail",
+                "note": "Chori · South Mountain",
+                "bin": "wind"
+              },
+              {
+                "id": "c5",
+                "label": "12th month, day 20 — A comet fell in the northwest",
+                "note": "Maro · 12th month",
+                "bin": "star"
+              }
+            ]
+          },
+          "win": {
+            "text": "When the third tablet slid into the Star Signs slot, my fingers stopped. Three tablets in Maro's hand were already written: a comet fell in the northwest. The twentieth of the twelfth month, the last night of the twelfth month, and today. Not a month had passed and the same comet had fallen three times. Comets don't drop out of the sky in a single night. I pulled all three tablets out and put them in my clothes.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-three-tablets"
+          },
+          "lose": {
+            "text": "I filed the tablets wrong. Chori watched me put a wind record in the Star Signs slot and bit his lip. A few of tonight's tablets got scattered.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hands off the pile. There was no time."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Pull the three tablets and walk out of the archive",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I pulled three of Maro's tablets from the Star Signs slot and put them in my clothes. The twentieth of the twelfth month, the last night of the twelfth month, and the seventeenth of the first month. Same handwriting, same comet, same northwest.\n\nBehind me, the clerk lifted his lamp. \"Where are you going?\"\n\n\"The throne hall. I heard the Queen holds a dawn audience.\"\n\n\"Madman.\" The first curse I had ever heard from the old clerk. Yet he stepped aside. \"Go. And this old man saw nothing.\"",
+            "flag": "took-three"
+          },
+          {
+            "id": "11B",
+            "label": "Pocket only one tablet and leave the rest in place",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I pocketed only the oldest one, from the twentieth of the twelfth month, and put the rest back in their slots.\n\nTaking them all would risk more than it gained. One tablet was enough to keep my neck. The others would be the rope for the astrologer to hang himself with.\n\nThe clerk watched my hands filing the tablets in silence. \"What did you take?\"\n\n\"...Nothing.\"\n\n\"An old man's eyes may be dim, but his ears are sharp.\" He shook his head. \"Go quickly. Before the bell rings.\"",
+            "flag": "hid-one"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "First month, day 17, five before dawn · Palace courtyard before the throne hall",
+        "situation": "The palace bell rang five times. In the courtyard before the throne hall stood Minister Euldo in a black court robe, and behind him Astrologer Maro carried the tablet chest. The Queen had not yet taken her high seat.\n\n\"The royal command has gone out. Grand Councillor Seol-won has lost heaven's favor. At dawn, War Office soldiers will strike his house.\"\n\nMaro lifted the omen tablet from the chest and held it up to Euldo. \"Stargazer Haesol watched the comet all night and confirmed this tablet.\"\n\nEuldo's eyes turned on me. \"Seventeen-year-old stargazer. Is this your brush?\"\n\nIn my hands were Dan-i's mirror and tablet, and in my pocket the paper with Euldo's name on it. The paving stones of the courtyard were cold as ice.",
+        "visual_prompt": "647 Silla royal palace courtyard at dawn, a teenage stargazer in hemp robe stepping into the middle of the courtyard before officials in black robes, an old queen on a raised seat, palace pillars and first light, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "gate",
+          "people",
+          "dawn",
+          "crowd",
+          "silhouette"
+        ],
+        "echoes": [
+          {
+            "flag": "took-proof",
+            "label": "Minister Euldo's note tucked in my clothes",
+            "line": "The paper I took from the astrologer's box last night: Light the fire on the ridge that night. — Euldo.",
+            "choice": {
+              "id": "12C",
+              "label": "Take out Minister Euldo's note and spread it in the courtyard",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "I unfolded the slip from my clothes and spread it out before Euldo.\n\n\"Minister. Is this your hand, written to the astrologer?\"\n\nThe paper read: \"Light the fire on the ridge that night. Have the stargazer write that he saw it. — Euldo.\" The seal was red and clear.\n\nFor the first time, Euldo's face wavered. \"That is—\"\n\n\"It was in the astrologer's box. Not a box a stargazer keeps.\"\n\nMaro's hand shook on the chest. Euldo stepped back and looked down at him coldly. \"Maro. Have you been hiding this?\"\n\n\"Minister, I—!\"\n\nA murmur ran through the courtyard. The Queen was seated on the high dais, and her eyes were turning this way.",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Burst into the courtyard and speak directly before the Queen",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I walked past Euldo and ran into the middle of the courtyard. A War Office captain leveled a spear at me, but I did not stop.\n\n\"Your Majesty! The comet that came up today is no star. It is a fire a man lit on the northwest ridge!\"\n\nThe courtyard went still.\n\n\"Stargazer Haesol! How dare you!\" Euldo shouted.\n\n\"Ten days ago senior Dan-i saw the same fire and wrote it down. Not a star. The man who buried that tablet brought the same star out again today.\"\n\nFrom the high seat came the Queen's voice. \"Stargazer. Tell me in full what you saw in the night.\"",
+            "flag": "spoke-court"
+          },
+          {
+            "id": "12B",
+            "label": "Stand behind the astrologer and say nothing",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I stood behind Maro and bowed my head.\n\n\"...It is as I saw it.\"\n\nEuldo nodded. \"With the stargazer's confirmation, the tablet becomes a record of the court.\"\n\nMaro patted my shoulder softly. His fingertips were cold. A moment later the War Office soldiers turned as one and marched out of the courtyard. The clatter of armor faded.\n\nThe paper in my pocket felt like it was biting my fingers. I had said nothing. Yet the paving stones of the courtyard were colder today than ever.",
+            "flag": "kept-mouth"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "First month, day 17, half past five · Side office behind the throne hall",
+        "situation": "After the dawn audience ended, Euldo called me into the side office. On the table a heavy pouch of money was already waiting.\n\n\"Stargazer. You've been remarkable so far.\" Euldo smiled. \"Maro got greedy. He was the one selling the sky. You were just dragged along.\"\n\n\"...What do you mean, sir?\"\n\n\"We bury today's comet. The Grand Councillor's house we'll pull down again on some other charge. And you take this pouch and go back to your village. Your mother's medicine, your sister — all safe.\"\n\nMaro stood in the corner of the room. The candlelight wavered over his face.\n\n\"Keep your mouth shut here, and the stargazer's seat stays yours. I'll deal with the tablets.\"",
+        "visual_prompt": "647 Silla, side room behind the throne hall, a powerful minister pushing a heavy money pouch across a table toward the teenage stargazer, a disgraced official standing in the corner, candles low, tense closeup, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "interior",
+          "table",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Push the money back and open up every tablet in the Astronomy Archive",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I pushed the pouch back across the table with one finger.\n\n\"I can't take this. I'll show the Queen the three tablets from the archive myself.\"\n\nThe smile vanished from Euldo's face. \"...Where did a seventeen-year-old learn stubbornness like that?\"\n\n\"I learned that the sky has no voice. That it's the brush that puts words in it.\"\n\nIn the corner, Maro flinched. Euldo stood and pulled the door open. \"Fine. Bring them out. And when you do, your place in this palace is finished too.\"\n\nOutside the side office, the Queen's palanquin still stood in the courtyard, not yet departed.",
+            "flag": "refused-all"
+          },
+          {
+            "id": "13B",
+            "label": "Take the money in exchange for keeping quiet",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I lifted the pouch. It was no bigger than my palm, and heavy enough to bend my wrist.\n\n\"...Understood. I'll go back to my village.\"\n\nEuldo smiled warmly. \"There. That's the wise choice. Seventeen — you've got a whole life ahead.\"\n\nIn the corner, Maro let out a breath of relief. I put the pouch in my clothes and walked out of the side office. The Queen's palanquin was just beginning to leave the courtyard. As I passed before it, I couldn't lift my head.",
+            "flag": "accepted-bribe"
+          },
+          {
+            "id": "13C",
+            "label": "Hold up the bronze mirror with Dan-i's engraving on the back",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I took out the bronze mirror and turned its back to Euldo.\n\n\"Minister. Look at the back of this mirror.\"\n\nScratched into the bronze with a sharp point were the words: Not a comet. A man's fire. Dan-i.\n\n\"Senior Dan-i carved this on the mirror ten days ago. The night before he died, I'd guess. Dan-i saw no star. He saw a fire a man had lit.\"\n\nEuldo's face hardened. \"One mirror is hardly—\"\n\n\"The Queen should see it. A mirror doesn't lie. It only shows what a hand has written on it.\"",
+            "flag": "showed-mirror-back",
+            "requires": {
+              "items_all": [
+                "an-bronze"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "First month, day 17, daybreak · Palace courtyard",
+        "situation": "The Queen's palanquin stopped in the courtyard. The old Queen came down herself and stood before the table. On it lay the court's celestial ledger and today's omen tablet.\n\n\"Stargazer. What will you write in this ledger now?\"\n\nMinister Euldo pressed close to my side. \"Think carefully. One line ends today.\"\n\nOn the table lay the small wooden seal with my name cut into it and a pad of red ink. Where the seal came down would decide the sky for today.",
+        "visual_prompt": "647 Silla palace courtyard at sunrise, a teenage stargazer holding a carved wooden seal over an open ledger on a table, the old queen watching, officials leaning in, red ink pad, closeup, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ink",
+          "table",
+          "closeup",
+          "dawn"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp my seal in the 'Stargazer's confirmation' box.",
+          "hint": "Drag the seal to the box, then press and release when the mark is centered.",
+          "data": {
+            "x": 0.6,
+            "y": 0.64,
+            "pressLabel": "Stargazer Haesol"
+          },
+          "win": {
+            "text": "The seal came down squarely inside the box. Four red characters: Stargazer Haesol. The Queen nodded. \"Now, over that seal, say what the sky was with your own mouth.\" With my name stamped there, I was no longer a nameless boy under the sky.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "stamped-own"
+          },
+          "lose": {
+            "text": "The seal landed outside the box and the characters smeared. Only Hae...sol... could be read. The Queen picked up a fresh sheet. \"Stamp it again. There's no hurry.\" Euldo laughed softly beside me.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't pick up the seal. The Queen looked at me a moment, then took the seal herself and wrote my name beside the ledger."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Write no comet — the astrologer's tablet was a fire set by a man — and stamp my seal",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I picked up the brush.\n\nSeventeenth of the first month, midnight. No comet. The light on the northwest ridge was lit by a man. The red line on the tablet was written over afterward.\n\nEuldo reached out an arm, but the Queen lifted the ledger first.\n\n\"Minister. I will read what the stargazer has written. 'Written over afterward.'\"\n\n\"Your Majesty, this boy—\"\n\n\"Minister, be silent.\" The Queen's fingertip rested on the spot where my name was stamped. \"Stargazer. Is there any error in this?\"\n\n\"None. I was watching the sky that night.\"",
+            "flag": "wrote-truth"
+          },
+          {
+            "id": "14B",
+            "label": "Write that a comet fell in the northwest, as he dictates, and stamp my seal",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "My brush shaking, I wrote in the ledger. Seventeenth of the first month, midnight. A comet fell in the northwest.\n\n\"Is that right?\" the Queen asked again.\n\n\"...Yes, Your Majesty.\"\n\nEuldo smiled with satisfaction and clapped my shoulder. The red seal flashed in the morning sun.\n\nBut before the Queen closed the ledger, she added one thing. \"Stargazer. Last night two commoners came to me saying they saw a strange light on the northwest ridge. They said it looked like a fire set by a man.\"\n\nEuldo's hand stopped on my shoulder. Cold sweat ran down my back.",
+            "flag": "wrote-lie"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "First month, day 17, sunrise · Palace courtyard",
+        "situation": "The Queen closed the ledger and returned to her high seat. The courtiers crowded off to one side, murmuring. Euldo was talking with a War Office captain at the edge of the courtyard, and Maro stood grey as ash for anyone to see.\n\n\"There will be an inquiry before the day is out.\" The Queen's voice came down into the courtyard. \"Until then, no one leaves this courtyard.\"\n\nAcross the courtyard, my sister Haeran was looking for me. Her face said she knew what had happened this dawn. In her hands she held her sewing box.\n\nThe Queen turned her eyes on me. \"Stargazer Haesol. What will you do today?\"",
+        "visual_prompt": "647 Silla palace courtyard at sunrise, teenage stargazer handing wooden tablets and a bronze mirror to the old queen, guards leading officials away, warm morning light on stone pavement, cinematic historical drama final scene",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "light",
+          "hope",
+          "crowd",
+          "dawn"
+        ],
+        "echoes": [
+          {
+            "flag": "told-sister",
+            "label": "The oil stain on the courtyard my sister remembers",
+            "line": "Last evening the astrologer's errand boy spilled oil on the Grand Councillor's doorstep carrying the jars. The rag Haeran gave him is still in the yard, and so is the stain.",
+            "choice": {
+              "id": "15C",
+              "label": "Have my sister testify before the Queen about the oil jars",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I brought Haeran forward and stood her before the Queen. Clutching her sewing box, she couldn't get the first word out — then she drew a deep breath.\n\n\"Last evening, the astrologer's errand boy carried two oil jars up toward the northwest ridge. He tripped and spilled oil on the Grand Councillor's doorstep. I wiped it up myself.\"\n\n\"Would the mark still be in the courtyard?\"\n\n\"Yes. I wiped it, but the smell stayed.\"\n\nThe Queen raised a hand and two War Office soldiers left the courtyard. Half an hour later they returned with two oil-stained jars from the northwest ridge and a scrap of the stained threshold stone. Maro dropped to his knees on the spot.\n\n\"The errand boy says the astrologer sent him. The fire, the false tablet — all of it.\"",
+              "flag": null
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Hand the ledger, the mirror, and the tablets to the Queen and come down from the tower",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I took out Dan-i's tablet and bronze mirror, and Maro's three tablets, and laid them before the Queen.\n\n\"The proof is here. The true sky senior Dan-i wrote, and the three comets the astrologer invented.\"\n\nThe Queen studied them a long while. \"Stargazer. If you had not stood in this courtyard today, there is no telling who would have died in Seorabeol last night.\"\n\n\"...I only watched the stars.\"\n\n\"And the one who watched the stars defeated the lie.\" She called a courtier. \"Leave one seat of the Court Astronomer open. It goes to Stargazer Haesol.\"\n\nMaro was dragged away. Euldo stood at the edge of the courtyard and could not lift his head. I walked toward Cheomseongdae. Over the stone tower, the morning sun was just rising.",
+            "flag": "walked-out"
+          },
+          {
+            "id": "15B",
+            "label": "Think of my mother's medicine, keep the pouch, and stay on as stargazer",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "Instead of answering, I turned the money pouch over in my pocket. My mother's medicine, my sister's work, a winter without hunger beneath the tower.\n\n\"...I will simply stay a stargazer.\"\n\nThe Queen looked at me a long moment, then nodded. \"Then today's ledger stays as it is.\"\n\nEuldo laughed low in relief. Maro wiped his brow with a trembling hand.\n\nThat night I climbed Cheomseongdae and counted the stars again. The Dipper was in place, and the northwest ridge was dark. The sky said nothing — and on the tablet I wrote, another line of red ink would be laid by morning.",
+            "flag": "stayed-quiet"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "silla-star-gazer",
+      "title": "The Night No Star Fell",
+      "hint": "Rub the dried mud off Dan-i's tablet, take up the bronze mirror, and stack four or more honest choices before you stand before the Queen.",
+      "condition": {
+        "min_stats": {
+          "reputation": 52
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "A Star a Man Lit",
+      "description": "The Queen had the oil-stained jars brought down from the northwest ridge. Maro knelt and handed over Euldo's note, and Euldo surrendered the War Office seal on the spot. Dan-i's words scratched on the back of the mirror entered the palace archive as the sky of ten days before. Dan-i's name was carved on a stone tablet below Cheomseongdae, and at eighteen Haesol became the new Court Astronomer. His first act was to nail a wooden sign at the foot of the tower: \"This stone is for watching the sky. Not for lighting fires on.\" The children of Seorabeol memorized the sign and sang it as a song.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "an-bronze"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Witness of Three Hundred and Sixty-Two Stones",
+        "description": "The Queen gave Haesol the seat of Court Astronomer. Maro was stripped of his post for lying about the sky and exiled to a distant island; Minister Euldo retired from the War Office for putting a red line in a clerk's hand. Dan-i's name was carved again into the stone stele below Cheomseongdae. Haesol's first act was to hang Dan-i's bronze mirror on the wall of the Astronomy Archive. His hands' polish still clung to it. Whenever a new stargazer came in, Haesol told them the same thing. \"The sky is silent. It's the brush that puts words in it.\" That winter, no comet ever fell over Seorabeol.",
+        "condition": {
+          "min_stats": {
+            "reputation": 57,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "The Brush That Writes the Sky",
+        "description": "The Queen left today's ledger as it was and ordered a new inquiry three days hence. Maro stepped down from his post, but Euldo kept his place for lack of proof. Haeran left the Grand Councillor's house and opened a small sewing shop, and the medicine for their mother never ran out. Haesol kept climbing Cheomseongdae. Counting stars at night, he took up a new habit first: checking that no red line had been laid over his tablet. The sky was still silent. Haesol laid his brush on it carefully.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "The Seal That Stamped a Comet",
+        "description": "In the court's celestial ledger stood the line \"Day 17, first month, midnight: a comet fell in the northwest\" — and the red seal of Stargazer Haesol. At dawn War Office soldiers struck the Grand Councillor's house, and an inquiry born of a false star put innocent people in jail. Then the charge of lying about the sky fell on Haesol. Cast off from Cheomseongdae, he spent the winter on the edge of Seorabeol copying tablets for other men. Whenever he looked at the night sky, his eyes went to the northwest ridge. He swore never to look at the stars again. The stars remembered what he had written.",
+        "condition": {}
+      }
+    }
+  }
+}

@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-25T14:32:23.140Z",
-  "count": 30,
-  "latest": "2026-12-26",
+  "updated_at": "2026-12-26T19:39:20.577Z",
+  "count": 31,
+  "latest": "2026-12-27",
   "games": [
+    {
+      "date": "2026-12-27",
+      "game_id": "2026-12-27",
+      "era_title": "647, Seorabeol: The Youngest Stargazer at Cheomseongdae",
+      "era_hook": "At that hour I was watching the sky. No star fell.",
+      "era_intro": "First month, 647. At the foot of South Mountain in Seorabeol stands a stone tower built from three hundred and sixty-two stones in twenty-seven tiers. Cheomseongdae. Every night, people climb it to write the movement of the Dipper, the moon, and comets onto wooden tablets. People call them stargazers.\n\nI'm the youngest of them. Haesol, seventeen. I hook a ladder to the well-shaped capstone, count stars until dawn, and hand the omen tablet to Astrologer Maro before sunrise. Whenever my cold fingers made a crooked stroke, Maro would smile and say the same thing. \"The sky is silent. It's the brush that puts words in it.\"\n\nTen days ago, senior stargazer Dan-i fell from the Cheomseongdae ladder and died. Everyone said he missed his footing. Three days later, I took his place.\n\nMy sister Haeran sews in Grand Councillor Seol-won's house and pays for my mother's medicine. Her cough deepens every winter, and my monthly pay won't buy a single sack of grain.\n\nOn the seventeenth night of the first month, I counted the stars and climbed down with my tablet — and saw a line of red ink. Not my writing. \"Hour of midnight: a comet fell in the northwest.\"\n\nAt that hour I was watching the sky. No star fell.",
+      "visual_era": "ancient",
+      "keywords": [
+        "647 Seorabeol",
+        "Cheomseongdae stargazer",
+        "comet omen tablet",
+        "Silla stargazing",
+        "time slip"
+      ],
+      "page_title": "647, Seorabeol: The Youngest Stargazer at Cheomseongdae",
+      "meta_description": "Seorabeol, 647. On the omen tablet I wrote all night, a red line I never wrote has appeared. Before dawn, a seventeen-year-old stargazer's brush wavers.",
+      "trending_keywords_used": [
+        "647년 서라벌",
+        "첨성대 별지기",
+        "살별이 떨어졌다"
+      ],
+      "ending_titles": {
+        "legendary": "The Witness of Three Hundred and Sixty-Two Stones",
+        "normal": "The Brush That Writes the Sky",
+        "bad": "The Seal That Stamped a Comet"
+      },
+      "secret_title": "The Night No Star Fell",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-27.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-12-w4",
+      "week_label": "December 2026 · Week 4"
+    },
     {
       "date": "2026-12-26",
       "game_id": "2026-12-26",
