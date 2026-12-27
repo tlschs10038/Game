@@ -1,0 +1,1114 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-28",
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T04:29:35+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "Hanseong's Mapo Ferry, 1804: The Youngest Boatman Who Held the Tide",
+    "meta_description": "Mapo Ferry, Hanseong, 1804. What came out of the boat's bilge was not rice but wet sand. Before the dawn tide, seventeen-year-old boatman Dolgae must choose what his pole is worth.",
+    "keywords": [
+      "Mapo Ferry 1804",
+      "Joseon boatman",
+      "tax rice scandal",
+      "Han River tide",
+      "time slip"
+    ],
+    "og_title": "Hanseong's Mapo Ferry, 1804: The Youngest Boatman Who Held the Tide",
+    "og_description": "At the first tide before dawn, the grain officer plans to sink the tax boat and bury four hundred sacks of rice in the river. His mentor Chilbong is in on it. Fifteen scenes of a Joseon river mystery.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-28"
+  },
+  "sns_promo_post": {
+    "text": "Mapo Ferry, Hanseong, 1804. What came out of the boat's bilge was not rice but wet sand. A seventeen-year-old boatman has one night before the tide. #AnUnlivedToday #MapoFerry #JoseonBoatman",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#MapoFerry",
+      "#JoseonBoatman"
+    ]
+  },
+  "game_data": {
+    "era_title": "Hanseong's Mapo Ferry, 1804: The Youngest Boatman Who Held the Tide",
+    "era_hook": "What lay in the bilge was not rice. It was wet sand.",
+    "era_intro": "Seventh month, 1804. Mapo Ferry, Hanseong. The rain had stopped, but the river was still red and swollen. A grain transport boat called Baekdori lowered its sail and touched the pier. They said four hundred sacks of the crown's tax rice were aboard.\n\nI am the youngest boatman on that boat. Dolgae, seventeen. At night I hold the mooring rope; before dawn I read the tide. The Han River rises and falls twice a day. Miss the tide and a boatman loses his meal. Catch it at the wrong hour and the river eats the boat.\n\nMy father poled boats on this river too. One rainy night a boat broke on a sandbar, and my father stayed in the water with it. I have lived on the riverbank ever since. Chilbong, an older boatman, took me on and shared his rice.\n\nBut tonight, the moment I climbed onto Baekdori, the boat sat strangely heavy. I opened the bilge. One of the burlap sacks had split. What oozed out was not white rice but wet sand, mixed with husks—half of it slid out at a touch.\n\nBehind me a lantern swayed. Grain Officer Choe Deukryang of Mapo Warehouse. \"Dolgae. Tonight this boat is going to sink. You didn't see a thing.\"",
+    "era_visual_style": "1804 late Joseon Hanseong Mapo ferry, grain transport boat on the Han River at night, teen Korean boatman in hemp vest, oil lanterns, wooden warehouse pier, misty summer river, cinematic historical thriller",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "1804년 마포나루",
+      "모래 섞인 세곡",
+      "물때를 쥔 막내 사공"
+    ],
+    "starting_stats": {
+      "health": 45,
+      "wealth": 36,
+      "luck": 42,
+      "reputation": 35
+    },
+    "game_over_reason": "A boatman who goes into the river leaves no name in the ledger. If you go down with the boat, that's the end.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "7th month, day 20, midnight · Mapo Ferry pier",
+        "situation": "It was the hour of midnight. Mist from the end of the rainy season hung low over the ferry. The grain boat Baekdori had barely dropped anchor and tied up at the pier. One by one the boatmen climbed ashore. I, the youngest, stayed aboard to tie the mooring rope.\n\nSomething was wrong. The boat sat a hand's width deeper than yesterday. Four hundred sacks would not do that. A boat this heavy lets the river seep into the bilge, and on a sandbar it catches like a skewer and snaps.\n\nI took a lantern down into the bilge. The water rose to my ankles. In one corner a sack lay split open on its side. I put my hand in it. What poured out was not rice. It was wet sand—coarse sand mixed with husks. Half of it slid out at a touch.\n\nBehind me a lantern swayed. Grain Officer Choe Deukryang stood halfway down the ladder, looking at me.\n\n\"Dolgae. Tonight this boat is going to sink. You didn't see a thing.\"",
+        "visual_prompt": "1804 Joseon, dark hold of a grain boat at Mapo ferry on the Han River at night, teen Korean boatman holding an oil lantern, torn burlap sack spilling wet sand across the bilge, an official with a lantern on the ladder above, misty river, cinematic thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "hands",
+          "closeup"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Shoulder one sand sack and hide it away",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I folded the torn sack in half and slung it across my back. It weighed as much as a grown man. Climbing the ladder, I coughed once on purpose. Choe turned his head.\n\n\"What are you carrying?\"\n\n\"A wet oar sock. The hemp rotted.\"\n\nThe officer studied my face a long moment, then nodded. \"Change the wet one in the morning. Tonight, that's tomorrow too.\"\n\nI hid the sack behind the warehouse under the firewood pile. My palm was thick with husks. If this sack had never touched the river water, then tomorrow this sand would speak for me.",
+            "flag": "kept-sack"
+          },
+          {
+            "id": "1B",
+            "label": "Play along and pretend to bail the bilge",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "I wiped my hands on my coat and bowed my head. \"...Yes. The boat seems to be leaking a little.\"\n\n\"Good.\" Choe patted my shoulder. \"A leaking boat needs bailing. Bail until dawn. I'll see to your share.\"\n\nI took up the bucket and bailed the bilge. With every scoop it felt as if the sand sacks were getting lighter. No—the sacks stayed the same. Only my hands grew heavier.\n\nBefore dawn the boat would surely take on water. And that bucket in my hands would be the witness that this boat really had leaked and sunk.",
+            "flag": "played-dumb"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, 1 a.m. · Mapo Warehouse, officer's room",
+        "situation": "The officer's room was still dark. Inside, the smell of wet sailcloth mixed with cold rice. Choe Deukryang spread a sheet of paper and wrote down my name.\n\n\"Dolgae. You know how your father ended on this river.\"\n\n\"...I know.\"\n\n\"The boat broke on the bar. Four hundred sacks of the crown's rice went into the water. The son of the boatman who poled it is seventeen now.\" He pressed the tip of his brush against my name, tap, tap. \"This time no boatman dies. Only the boat breaks, and the rice goes in the ledger as lost to water. At the first tide before dawn, take Baekdori onto Eel Bar and it's done.\"\n\n\"...Why sand?\"\n\n\"The boat has to be heavy already so it leaks.\" He didn't smile. \"If you stamp the boatman's confirmation in the ledger before dawn, your share is ten sacks of rice. The price of a boat of your own. Chilbong already stamped his.\"\n\nMy fingers went numb. Chilbong. The man who fed me after my father died.",
+        "visual_prompt": "1804 Joseon warehouse office at night, a middle-aged Korean grain officer in a dark robe writing a name on paper by candlelight, a seventeen-year-old boatman standing before the desk with wet hair, ink brush and ledger, tense faces, warm candle and cold shadows, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Turn down the deal and ask who else is in it",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "\"I won't take ten sacks of rice. Just answer one thing. Did a boat sink at the same tide last year?\"\n\nChoe's eyes narrowed. \"You're too curious about other people's business.\"\n\n\"A boatman has to know when a boat breaks.\"\n\nHe looked at me a while, then set down his brush. \"One boat last year. One the year before. All boats lost to the water.\" He pointed at me. \"But Dolgae. The boatmen who went down with those boats never came back. If you don't want that to be you, keep your mouth shut.\"\n\nI left the room and shut the door behind me. Inside, a candle was lit again. The words ten sacks of rice stuck to my ear and would not fall off.",
+            "flag": "refused-deal"
+          },
+          {
+            "id": "2B",
+            "label": "Take the promise of ten sacks of rice",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 5,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "\"...Ten sacks would buy me a boat?\"\n\n\"You alone are enough. If the boatman stamps his confirmation, then even if the boat breaks it's the tide's fault, not a man's.\" Choe smiled in satisfaction. \"A boy with no sense, but he can count.\"\n\nHe took a yellow envelope from a chest and slid it into my sleeve. A token that I had taken ten sacks. \"The tide is at half past five. Don't leave Baekdori before then. Ah—your name is already first in the boatman's box of the ledger. Step down and only your name is left.\"\n\nI walked out into the yard with the envelope in my fist. My father's boat must have been written in the ledger as lost to water, just like this. And my name was about to be laid on top of it.",
+            "flag": "took-deal"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, noon · Mapo Warehouse grain yard",
+        "situation": "The warehouse yard only grew noisy once the sun was high. Clerk Han Dusong of Mapo Warehouse set the old beam scale in the middle of the yard and weighed the tax sacks one by one. This was the handover of the boat's load from yesterday.\n\n\"Hurry, hurry! If we miss the tide, are you going to carry it?\"\n\nChoe Deukryang waved his fan and urged them on. The boatmen shouldered sacks to the scale. Clerk Han squinted as he moved the weights. Then, passing by me, he muttered very low.\n\n\"Dolgae. These sacks—what touches your hands isn't all the same weight. Watch the scale.\"\n\nI nodded and went to the scale. On the left pan sat one sack that looked full of sand. I had to match its weight with weights on the right. Only then would the number go into the ledger as real rice.",
+        "visual_prompt": "1804 Joseon grain warehouse yard at noon, an old clerk weighing burlap rice sacks on a wooden beam scale, a teenage boatman crouching by the weights, sacks of grain stacked behind, a stern official with a fan watching, bright summer light and dust, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "table",
+          "interior",
+          "people",
+          "ledger",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Stack the weights on the scale to match the sack.",
+          "hint": "Press weights to add them, and confirm when they match the left side. (Keyboard: arrows + Enter)",
+          "data": {
+            "left": 11,
+            "weights": [
+              7,
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 1.5,
+            "moves": 6,
+            "leftLabel": "Sack",
+            "rightLabel": "Weights",
+            "matchLabel": "Match the weight"
+          },
+          "win": {
+            "text": "The weights balanced and the beam leveled. Clerk Han wrote the number in the ledger and tilted his head. \"Eleven doe... no, this isn't a rice sack.\" A true rice sack weighed thirteen doe. A sack of sand mixed with husks was two doe light. Clerk Han caught my eye. It meant half of what had come into this warehouse was fake.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-fake"
+          },
+          "lose": {
+            "text": "My hand slipped while stacking weights and the beam tipped. A weight clattered to the ground, rolling loud, and Choe looked over. \"Did it match?\" Clerk Han slapped the ledger shut. \"It did. Next sack!\" The number was wrong, but one thing was clear: this sack was light.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hand off the weights. The officer's eyes were stuck to my back."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Make Clerk Han write the scale reading just as it is",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Clerk Han. That sack just now, it was eleven doe. Write it as it is.\"\n\nInstead of answering, Clerk Han pressed his brush to the ledger. Eleven doe. Beside us Choe's fan stopped. \"Eleven doe? A rice sack at eleven doe?\"\n\n\"My hands are old, I suppose.\" Clerk Han blinked. \"This young one read it for me. Maybe my eyes are dim. The sack is light.\"\n\nChoe's eyes brushed over me. I wore a face that said nothing had happened and shouldered the next sack. A number written in the ledger cannot be rubbed out. That alone made today worth the try.",
+            "flag": "marked-sacks"
+          },
+          {
+            "id": "3B",
+            "label": "Pretend not to have seen and let it pass",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "\"...Eleven doe.\"\n\n\"Oh? Then I'll write it here.\" Clerk Han lifted his brush.\n\nChoe cut in right then. \"Wait. I weighed that sack myself. Write thirteen doe.\" He tapped my back. \"Dolgae reads tides, not scales.\"\n\nClerk Han glanced at me briefly and moved his brush. Thirteen doe went into the ledger. The right number left my mouth and vanished from the officer's.\n\nI shouldered the next sack. A light weight caught at my fingertips, but if I spoke now my word would only become a lie.",
+            "flag": "kept-quiet"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, afternoon · Baekdori's bilge",
+        "situation": "When the afternoon tide went out, the river dropped a hand's width. I came back from the warehouse and went down into the bilge. The water was half gone, and dark red silt lay thick on the floor.\n\nI scratched at the floorboards with my nail. Part of the original planking had been cut out, and another board was nailed down over it. Someone had made the bottom of this boat double. Sand sacks were wedged into the gap like skewers.\n\nAt the edge of the false floor, mud had dried thick. Under it I could feel letters scratched in with something sharp. I rolled up my sleeve and rubbed the mud away with my palm.",
+        "visual_prompt": "1804 Joseon wooden grain boat bilge, teenage Korean boatman with rolled sleeves scraping mud off a false floor plank, hidden carved characters emerging in the dark timber, lantern light in the cramped hold, wet sand sacks, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "ledger",
+          "ink",
+          "table",
+          "closeup",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the crusted mud off the boat's floorboard.",
+          "hint": "Rub the mud away with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "Rice skimmed last year: 427 sacks — Choe",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "The mud came away on my palm and the number showed. Four hundred and twenty-seven sacks. Beside it the surname Choe. Officer Choe Deukryang had written his own tally under this boat all along. Four hundred and twenty-seven sacks in one year—a full boatload. I tapped the number three times with my finger and memorized it.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "found-carving"
+          },
+          "lose": {
+            "text": "My nail caught the board and smeared the mud. Half the number showed. Four hundred... twenty... sacks. Still, the surname scratched at the end was clear. Choe. At least I knew whose number this was.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I stopped my hand. If I scraped off all the mud, the marks of my own fingers would stay behind."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Tear up the false floor and count the sand sacks",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I twisted the nails out with my fingers. Blood came from under my nails, but as the floorboard lifted, sand sacks spilled out. One, two, three... past twenty I didn't need to count. Half the bottom of this boat was sand, same as the real rice.\n\nJust then the boat groaned low. Someone was stepping on the deck. I threw the board back and held my breath. Choe's voice came from above. \"Dolgae. Are you down there?\"\n\n\"Bailing water!\"\n\nThe footsteps moved away. My heart pounded at my throat. If I tore the whole floor up, this boat would surely push me into the river first.",
+            "flag": "counted-sand"
+          },
+          {
+            "id": "4B",
+            "label": "Cover the floor and only memorize what I saw",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I put the floorboard back as it was and smeared mud over it. The smell of mud under my nails stung my nose.\n\n\"Four hundred and twenty-seven sacks. Choe.\"\n\nI rolled the words around my mouth three times. Written down, it was evidence—but the fact that I pried it open was evidence too. Everyone on this boat was on the officer's side. On this boat, I was the only one on mine.\n\nClimbing out of the bilge, I looked back. Water was rising again over the double floor. The boat floated quietly on the river as if nothing had happened.",
+            "flag": "covered-floor"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, dusk · Chilbong's boathouse",
+        "situation": "When the sun hung on the western ridge, I went to Chilbong's boathouse at the end of the ferry—a house of timbers laid over the water. When the door opened, cooking smoke stung my eyes. Five mouths lived in that house. There were three bowls.\n\n\"You came.\" Chilbong was shaving a long pole by the clay stove. \"Don't get on the boat tonight. Say you're sick.\"\n\n\"Chilbong. In Baekdori's bilge, half the sacks are full of sand.\"\n\nThe hand on the pole stopped. \"...You saw.\"\n\n\"You knew too.\"\n\nChilbong stared at the stove a long while, then nodded. \"Since three years back. The officer slips us a little extra and one sack gets swapped. I just hold the sail rope.\" He wiped his eyes with the back of his hand. \"Last year a boat sank at the same tide. Two boatmen never came back, and that winter the officer raised a new house.\"\n\n\"Then report him. If we go to the Grain Office—\"\n\n\"Go there and I'm the first one dragged in.\" Chilbong looked at me. \"Three children go hungry. Dolgae, I'm sorry I'm not your father.\"",
+        "visual_prompt": "1804 Joseon boathouse on the Han River at dusk, a tired middle-aged Korean boatman sharpening a long pole by a clay stove, a teenage boatman standing in the doorway, three small bowls on the floor, cooking smoke, river light behind, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "dusk",
+          "interior",
+          "people",
+          "quiet",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Tell him everything from the bilge and ask for help",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I laid it all out—the number carved in the floor, four hundred and twenty-seven sacks, a boat half full of sand. When I finished, Chilbong's face went blotchy. \"...Four hundred and twenty-seven.\"\n\n\"In one year alone.\"\n\nHe lifted a brick beside the stove. Behind it a slip of oiled paper was folded. \"The day before the tide last year, the officer called me in and offered me three sacks of rice. I didn't take them. But the ledger says I did. That's why my feet have been tied to this ever since.\"\n\nHe pressed the paper into my hand. \"This is the slip with my share written on it. The officer's hand is still on it, plain as day. If you're going to show this to anyone but me, you need this.\"\n\nChilbong pressed his forehead. \"Where to go, you decide. I won't set foot on the boat tonight.\"",
+            "flag": "told-chilbong"
+          },
+          {
+            "id": "5B",
+            "label": "Only tell him not to board the boat tonight",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "\"Chilbong. Don't ask why. The boat sinks tonight. Stay off it.\"\n\nChilbong gave a bitter smile. \"I know the boat sinks. It's not that I never thought about it.\"\n\n\"Then why...\"\n\n\"If I don't get on, someone else does.\" He snapped the pole clean in two. \"If a man who knows the river worse than me gets on, he really dies. If I get on, at least I can steer the boat wide of Eel Bar.\"\n\n\"Chilbong.\"\n\n\"What you saw, tell only me.\" He pushed one bowl of rice in front of me. \"Eat and go. There may be no supper tonight.\"\n\nI held the bowl and could not answer. Steam blurred and vanished over the soup.",
+            "flag": "warned-chilbong"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, night · Mapo Warehouse archive",
+        "situation": "When night came I went to the archive behind Mapo Warehouse. I remembered Clerk Han's words from noon, when he slipped a key into my sleeve. \"The archive lock opens with this key. I'm going to sit and pound medicine tomorrow morning.\"\n\nThe key was rusted, and the lock was the size of my palm. Inside would be the grain ledgers of everything that had come into and gone out of Mapo Warehouse. I had a feeling there would be two sets: a real ledger and a ledger for show.\n\nBeyond the wall the palace bell rang. Ten at night. If I opened the door, whatever was inside would be evidence. If I failed, I would be a thief.",
+        "visual_prompt": "1804 Joseon warehouse archive at night, a teenage boatman kneeling before a small rusted iron padlock on a wooden door, holding an old key, oil lantern light on the wood grain, moonlit courtyard behind, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "interior",
+          "shadow",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Put the key in the lock and turn it to open the archive door.",
+          "hint": "Insert the key into the hole, then turn the knob. (Keyboard: hold Enter)",
+          "data": {
+            "cue": "The key Clerk Han gave me was rusted through.",
+            "keyLabel": "Rusted key"
+          },
+          "win": {
+            "text": "Click—the lock gave way. Inside the archive, two ledgers lay open on the desk. One read: rice in, four hundred sacks; rice out, four hundred sacks. The other read: rice in, four hundred sacks; rice lost to water, four hundred sacks. I took the older ledger from the back shelf and tucked it into my coat. On the cover, in Clerk Han's hand: For the Grain Office report.",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "jo-ledger",
+            "flag": "got-ledger"
+          },
+          "lose": {
+            "text": "The key caught and the lock would not budge an inch. Outside the door someone coughed. I pulled the key out, tucked it in my sleeve, and ducked low along the wall. I never got to see the ledgers inside.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the key in my pocket and turned away. If I was caught opening a door, I'd be nothing but a thief."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take the old ledger and leave",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I put the ledger in my coat and left the room. In the moonlight I locked the archive door again. My hands shook so much I dropped the key twice.\n\nA few steps from the archive, a shadow moved at the corner of the wall. One of Choe's runners. \"Who's there.\"\n\nI held my breath and pressed myself behind the firewood pile. The runner swung his lantern, took a few steps closer, then turned away. The ledger in my coat was like a burning coal.\n\nLess than half an hour remained until the predawn tide.",
+            "flag": "took-ledger"
+          },
+          {
+            "id": "6B",
+            "label": "Memorize the numbers and put the ledger back",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I slid the ledger back into place and locked the archive. With a finger I traced each line and memorized the numbers.\n\nFour hundred and twenty-seven sacks. For the Grain Office report. Choe.\n\nI repeated it three times and stepped out. No one would believe these numbers alone, but I had not become a thief.\n\nOn the way back, a runner's lantern swept over the wall. I held my breath and pressed into the shadow of the wall. The lantern lingered a moment, then moved away.",
+            "flag": "memorized-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, night · Mapo Warehouse back pier",
+        "situation": "On my way out of the archive, a small ferry boat lay tied at the back pier. I hid in the shadow behind the boat and listened.\n\n\"At the first tide before dawn, Baekdori breaks on Eel Bar. All four hundred sacks of tax rice go in the ledger as lost to water. The goods have already reached the Hanseong warehouse, I take it?\"\n\nIt was a voice I had never heard. A fat yangban with a yellow-threaded badge embroidered on his collar.\n\n\"That's nothing for you to worry about. I've received the price.\" Choe's voice. \"Master Pak may come to the office at dawn. The rice lost to water will be written off by the Grain Office, and with that money buy yourself more.\"\n\nAt the edge of the ferry boat lay a folded sheaf of papers. Something like a bill of sale. My hand reached out on its own.",
+        "visual_prompt": "1804 Joseon Mapo back pier at night, a small ferry boat tied beside a wooden dock, two men in dark robes talking under a lantern, a teenage boatman crouched in shadow behind the boat, papers lying on the boat's edge, misty Han River, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "shadow",
+          "lantern",
+          "river",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Pull one sheet from the ferry boat into my coat",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "I picked up the paper with my fingertips and slipped it into my sleeve. The wind stirred and the boat tilted slightly. Someone turned to look, and I dropped low beneath the ferry boat.\n\n\"...What was that.\" A man, maybe the boatman, raised his lantern. On the ferry boat only the mooring rope swayed against the pier.\n\n\"Just the wind knocking.\" Choe waved his hand.\n\nThe ferry boat drifted out toward midstream. I unfolded the paper. Seventh month, day 20. Tax rice, four hundred sacks. Baekdori. Master Pak. Neat, tidy writing. Under the night sky, this single sheet burned in my hand like a flame.",
+            "flag": "took-slip"
+          },
+          {
+            "id": "7B",
+            "label": "Memorize the ferry man's face and name",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I held my breath and looked at the man on the ferry boat. A fat yangban with a badge embroidered in yellow thread: Hanseong Attaché. Master Pak—a rich man who ran a rice shop in Hanseong.\n\n\"...I've received the price.\"\n\n\"Come to the office yourself at dawn. The rice lost to water will be written off by the Grain Office, and with that money buy yourself more.\" Choe's voice drew closer.\n\nAs he stepped this way, I folded myself behind the firewood pile. From the turning ferry boat Master Pak said, crisp and clear, \"If four hundred sacks are lost to water, who pays that debt?\"\n\n\"The boatman pays.\" Choe laughed. \"A boatman who loses a boat for nothing—there's one in every village.\"\n\nThat laugh stayed at the back of my neck.",
+            "flag": "memorized-merchant"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "7th month, day 20, 4 a.m. · Mapo Warehouse yard",
+        "situation": "Four in the morning. When the palace bell rang four times, people gathered in the Mapo Warehouse yard. Two clerks, six boatmen, three runners. Choe Deukryang stood in the middle holding a lantern high.\n\n\"We launch Baekdori at the first tide. But a report came in last night that the boat took on water.\" He looked at me once and smiled. \"The only one who guarded the boat all night is Dolgae here. He's also the first to see the water.\"\n\nEvery eye in the yard fell on me. In the back, Clerk Han had his eyes shut and his mouth closed.\n\n\"If you confirm that the bilge filled with water overnight, the boat has to launch now. Otherwise we miss the dawn tide, and the crown's rice sits on this riverbank for a month.\" He laid a hand on my shoulder. \"Which is it, Dolgae. Did it fill with water?\"\n\nThe ledger in my coat pressed heavy at my waist.",
+        "visual_prompt": "1804 Joseon grain warehouse courtyard before dawn, an official holding a lantern high before a crowd of clerks and soldiers, a teenage boatman standing alone in the middle under everyone's stare, cold blue light, tense faces, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "lantern",
+          "dawn",
+          "people",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Say it isn't water but sand in the bilge",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I shook Choe's hand off and stepped into the middle of the yard. \"It's not water. Half the sacks in Baekdori's bilge are full of sand. The boat leaks because it's too heavy. The officer ordered the swap.\"\n\nThe yard went quiet. Choe blinked a couple of times, then burst out laughing. \"Ha, Dolgae. Bailing all night scrambled your head.\"\n\n\"Open the floor and see. There's another board nailed over the old one. The boats that sank last year must have been the same.\"\n\nA clerk muttered, \"A double floor...?\"\n\nChoe's laugh thinned. \"...A man who talks nonsense doesn't ride my boat. You're not going out on the tide today.\"",
+            "flag": "refused-lie"
+          },
+          {
+            "id": "8B",
+            "label": "Confirm the leak as the officer tells you to",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "\"...It filled with water.\" The words came out barely louder than a mosquito.\n\n\"What? Speak up.\"\n\n\"Water came into the bilge. I bailed and it kept coming.\"\n\nChoe nodded with satisfaction. \"Good. That's settled. Launch on the tide.\"\n\nThe people in the yard murmured and scattered. A runner tapped my shoulder as he passed. \"Good work, youngest boatman.\"\n\nI bowed my head. The ledger in my coat suddenly grew heavy. As the dawn water rose, the words I had spoken would sink along with the boat.",
+            "flag": "confirmed-leak"
+          },
+          {
+            "id": "8C",
+            "label": "Take the ledger from my coat and spread it in the yard",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I pulled the ledger from my coat and opened it in the middle of the yard. On the cover: For the Grain Office report.\n\n\"Officer. This ledger records four hundred and twenty-seven sacks skimmed last year. The same number is carved into Baekdori's floor.\"\n\nFor the first time the smile vanished from Choe's face. \"...Where did you get that.\"\n\n\"It was in the Mapo Warehouse archive. Two ledgers, and the numbers don't match.\" I tapped a line with my finger. \"Rice in, four hundred sacks. Rice lost to water, four hundred sacks. But the sacks weighed in the yard yesterday came out at eleven doe. Real rice sacks are thirteen. Where did the real rice go?\"\n\n\"You young—\" Choe called to his runners. \"Seize him—!\"\n\n\"Officer.\" Clerk Han stepped forward. \"This old man wrote down every scale reading yesterday.\"\n\nThe yard went quiet again. Sweat shone on Choe's forehead.",
+            "flag": "showed-ledger",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, 4:30 a.m. · Mapo Warehouse pier",
+        "situation": "Half driven out of the yard, I came down to the pier. The river had already begun to rise. Less than an hour until the first tide.\n\nAt the end of the pier, four old oil lanterns hung from wooden posts, the ones the boatmen used. Lit from the left in order, they meant: do not launch the boat. Across the ferry, Chilbong and the boatmen bailing the boat would see them. The officer did not know this signal. It was a promise the boatmen had kept since my father's day.\n\nThe mist clung to the unlit lanterns. I struck a match.",
+        "visual_prompt": "1804 Joseon river dock before dawn, four old oil lanterns hanging on wooden posts, a teenage boatman reaching up to light them in sequence, flooded dark river and fog beyond, warm sparks against blue mist, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "dawn",
+          "lantern",
+          "river",
+          "quiet",
+          "night"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Press the four pier lanterns in the order they light to signal 'do not launch the boat.'",
+          "hint": "Press them in the order they light. (Keyboard: 1–4, Enter)",
+          "data": {
+            "rounds": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3,
+                0
+              ],
+              [
+                2,
+                0,
+                3,
+                1
+              ]
+            ],
+            "tapLabel": "Lantern"
+          },
+          "win": {
+            "text": "When the last lantern went dark, a short cough came back from across the ferry. Message received. Down the pier a boatman raised a lantern and shook it. Hands tying the mooring rope went still. The promise was still alive.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "sent-signal"
+          },
+          "lose": {
+            "text": "I got the lantern order wrong once. The light across the ferry wavered and stopped. They probably couldn't read it over there. Only the smell of lamp oil stayed on the pier.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I put the matches back in my pocket. Signal or not, the officer's eyes would find me."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "After the signal, run to the Grain Office",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I left the lanterns and ran along the river path toward the Grain Office. The mist scraped at my face. From Mapo Ferry to the office was half an hour's run.\n\nOne row of the office quarters had a light on. I remembered what I had heard yesterday: an inspector from the Grain Office had come down to check the tax rice. Breathing hard, I pounded on the door.\n\n\"Who is it, at this hour!\"\n\n\"A boatman from Mapo Warehouse! The tax rice on Baekdori was swapped for sand at dawn! The officer—!\"\n\nThe door opened. An old clerk came out with a lantern, and behind him a man in a black robe leaned out. His eyes were hard. \"Inspector Min Seokgu. Come in and tell me.\"",
+            "flag": "ran-office"
+          },
+          {
+            "id": "9B",
+            "label": "Leave the signal to Clerk Han and go back to the boat",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I put the lanterns into Clerk Han's hands and ran back to the boat. Without a word he nodded.\n\nTwo runners stood on Baekdori's deck. \"The tide! Raise anchor!\"\n\n\"Wait! The water is still—\"\n\nA runner shoved me away. I fell on the deck and split my elbow. Then across the ferry a lantern shook. Two boatmen slowed their hands on the mooring rope. One beat late, but the boat was still tied to the pier.\n\n\"The officer's coming.\" someone shouted. Choe Deukryang was walking down the pier ahead of his runners.",
+            "flag": "back-to-boat"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, 5 a.m. · Mapo Warehouse pier",
+        "situation": "The tide was on the doorstep. The river surged as if to swallow the pier posts, and Baekdori groaned against its rope. Choe Deukryang reached the pier and drove the men on.\n\n\"What are you doing! Raise anchor now!\"\n\n\"Officer!\" I stepped forward. \"You can't launch the boat. Look at the bilge. It's full of sand.\"\n\n\"This boy, still—\"\n\nAt Choe's gesture two runners seized my arms. I struggled and stared past the end of the pier. Through the mist, the road to the office was opening pale. The inspector had not come yet.\n\nIf I'd known, I'd have made more evidence last night. If only there were one thing hidden somewhere, I could pull it out and show them now.",
+        "visual_prompt": "1804 Joseon Mapo pier at the predawn high tide, soldiers gripping a struggling teenage boatman while an official shouts orders, a grain boat straining at its rope in misty flooded river, lanterns and fog, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "dawn",
+          "crowd",
+          "lantern",
+          "river",
+          "shadow"
+        ],
+        "echoes": [
+          {
+            "flag": "kept-sack",
+            "label": "The sand sack hidden under the firewood",
+            "line": "Last night I hid one torn sand sack under the firewood pile behind the Mapo Warehouse.",
+            "choice": {
+              "id": "10C",
+              "label": "Pull out the sand sack hidden under the firewood and show it",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -3,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 2
+              },
+              "outcome_text": "\"Wait, just a moment. There's something I can show you.\"\n\nI shook off the runners' hands and ran to the firewood pile behind the warehouse. It was still there. I shouldered the half-folded sack, came back to the pier, and dropped it on the boards.\n\nThe sack split and wet sand and husks spilled out across the pier. A Mapo Warehouse clerk cried out. \"...That's sand!\"\n\n\"It came out of Baekdori's bilge last night. It was torn, so I set it aside.\" I looked Choe straight in the eye. \"There are more than twenty sacks like this in the bilge. The officer had better see for himself.\"\n\nChoe's face stiffened. \"That... someone put that in the bilge.\"\n\n\"Whoever did, if you launch the boat now, this sand goes in the ledger as four hundred sacks of tax rice.\""
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Shake off the runners and cut the rope to hold the boat",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I bit one runner's arm and wrenched free. I ran to the rope wound around the pier post and sawed at it with the knife in my pocket. One thick hemp strand parted, then a second.\n\n\"You lunatic! Grab him!\"\n\nOne strand left. Choe lunged himself. Then two boatmen from across the ferry leapt in and caught his arm. \"Officer! Hold on!\"\n\nThe last strand snapped. Baekdori missed the tide and circled in midstream on the spot. I dropped onto the pier boards, gasping. The boat was still afloat.",
+            "flag": "cut-rope"
+          },
+          {
+            "id": "10B",
+            "label": "Refuse to sign the receipt and wait for the inspector",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "\"I can't confirm the receipt.\" I put my hands behind my back. \"When the inspector comes, I'll show him everything myself.\"\n\n\"The inspector?\" Choe laughed dryly. \"The inspector comes this afternoon. Miss the tide before then and it's your fault.\"\n\n\"Then I'll take the blame.\" I sat down with my back against the pier post. \"But officer—why are you so afraid of the inspector coming?\"\n\nThe yard went quiet. Even the runners traded looks. Choe glared at me a long while, then let it go.\n\n\"Fine. One tide can be missed. But when dawn is gone, the boat floats no matter what you do.\"\n\nHe snapped his fan shut and walked to the end of the pier. The river was still rising.",
+            "flag": "stalled-sign"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, 5:30 a.m. · Mapo Warehouse, officer's room",
+        "situation": "While Choe was away at the pier, I slipped back into the officer's room. The chest was still under the desk. Its lock had three number wheels.\n\nThe number from the floorboard last night was fixed in my head. Four hundred and twenty-seven. If the officer carved that number into the bottom of his own boat, he would have used the same number on his own chest.\n\nGet it wrong and the chest might jam for good. But there was no time.",
+        "visual_prompt": "1804 Joseon official's room before dawn, a teenage boatman kneeling over a small wooden chest with a three digit number lock, candlelight on brass wheels, an open paper window letting in blue dawn, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "night",
+          "interior",
+          "closeup",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Turn the three-digit lock to open the officer's chest.",
+          "hint": "Use the arrows to set the numbers, then press the dial. (Keyboard: arrows + Enter)",
+          "data": {
+            "answer": "427",
+            "clue": "The number of skimmed sacks carved into the boat's floor"
+          },
+          "win": {
+            "text": "The third wheel clicked into place and the lock sprang open. Inside were several bills of sale exchanged with Master Pak, the Hanseong rice merchant, and a sheet listing the names of the boats lost last year. At the bottom of the sheet, in black ink: Rice lost to water is the boatman's debt. I put that sheet in my coat.",
+            "stat_change": {
+              "luck": 2
+            },
+            "flag": "opened-chest"
+          },
+          "lose": {
+            "text": "The wheels must have caught wrong, because the chest would not move. Footsteps sounded outside. I pushed the chest back under the desk and ducked toward the window. I never saw what was inside.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I touched the chest and stopped. Caught picking the lock, I'd have no excuse."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Take the bills of sale and the list of last year's boats",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I put the bills and the sheet in my coat and set the chest back in place. As I opened the door, Choe's voice came from the yard. \"...The inspector already?\"\n\nMy heart dropped. The inspector had arrived. I hid behind the soy-sauce jars beside the room. Choe hurried across the yard with two runners toward the pier.\n\nIn my coat were the ledger, the bills of sale, and the number 427. All that was left was to stand before the inspector.",
+            "flag": "took-contract"
+          },
+          {
+            "id": "11B",
+            "label": "Memorize the contents and shut the chest",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I memorized only the dates and names on the bills and closed the chest. Master Pak. Baekdori. Four hundred sacks. And the line at the bottom—rice lost to water is the boatman's debt.\n\nThat line kept catching at my eye. The boatman of the boat that sank last year must have gone into the river paying that debt too.\n\nI shut the door softly and went out into the yard. Choe's voice came from the yard side. \"...The inspector already?\" I hid behind the soy-sauce jars.",
+            "flag": "memorized-contract"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "7th month, day 20, daybreak · Mapo Warehouse yard",
+        "situation": "Dawn was beginning to break. A man in a black robe entered the Mapo Warehouse yard. Inspector Min Seokgu of the Grain Office. Three soldiers followed him. Choe bent low before him.\n\n\"Inspector. Mapo Warehouse has been robbed. A boatman stole the ledger and staved in the hull of the tax boat.\"\n\nHis finger pointed at me.\n\n\"That boatman, Dolgae. He guarded the boat all night and broke it at dawn. The water in the bilge is surely his doing.\"\n\nTwo soldiers seized my arms. Every eye in the yard fell on me again. Clerk Han started forward, saw a runner's glance, and stopped.\n\n\"Inspector, I...\" My throat closed. The ledger in my coat was heavy, but the moment I brought it out, I would be a boatman who framed an officer.",
+        "visual_prompt": "1804 Joseon warehouse courtyard at dawn, a royal inspector in black robes confronting a young boatman held by soldiers, an official pointing accusingly, clerks watching in tense silence, pink dawn sky over the Han River, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "gate",
+          "people",
+          "dawn",
+          "crowd",
+          "shadow"
+        ],
+        "echoes": [
+          {
+            "flag": "took-slip",
+            "label": "Master Pak's bill of sale taken from the ferry boat",
+            "line": "The paper pulled from the ferry boat last night read: Seventh month, day 20. Tax rice, four hundred sacks. Baekdori. Master Pak.",
+            "choice": {
+              "id": "12C",
+              "label": "Spread Master Pak's bill of sale before the inspector",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -3,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "I took the folded paper from my coat and spread it before the inspector.\n\n\"Inspector. This came from the ferry boat at Mapo Warehouse's back pier last night. It's a bill of sale between the officer and Master Pak, the Hanseong rice merchant.\"\n\nOn the paper, clear as could be: Seventh month, day 20. Tax rice, four hundred sacks. Baekdori. Master Pak. The inspector read it a long while, then looked down at Choe.\n\n\"Officer. What is this paper?\"\n\n\"Th-that...!\" Choe's face went white. \"That boatman forged it! He searched the ferry boat at dawn—\"\n\n\"Then we'll ask who rode the ferry boat at dawn.\" The inspector called to his soldiers. \"Bring me the rice merchant called Master Pak. And cut open every sack in the warehouse.\""
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Step before the inspector and tell of the sand and 427 sacks",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I shook off the soldiers' hands and knelt before the inspector. \"Inspector. Half the sacks in Baekdori's bilge are full of wet sand. The officer swapped out four hundred sacks of tax rice.\"\n\n\"Insolent. Have you evidence?\"\n\n\"The officer carved the number himself into the boat's floor. Four hundred and twenty-seven sacks skimmed last year. And the sacks weighed in the yard yesterday came to eleven doe. Real rice sacks are thirteen.\"\n\nThe yard buzzed. Clerk Han stepped forward with a ledger in his hands. \"Inspector, this old man wrote down every scale reading yesterday.\"\n\nThe inspector took the ledger. \"Open the warehouse sacks first.\"",
+            "flag": "spoke-official"
+          },
+          {
+            "id": "12B",
+            "label": "Side with the officer and testify that the bilge filled with water",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I bowed my head. \"...It filled with water. I watched all night. The officer has spoken the truth.\"\n\n\"I see.\" The inspector nodded. \"Then it's the boatman's negligence.\"\n\nChoe tapped my shoulder lightly. His fingertips were cold as ice. \"Inspector, the young boatman just tired himself bailing. I'll handle it well.\"\n\nThe soldiers let me go. The people in the yard scattered. As the dawn water drained, Baekdori slipped little by little toward midstream. The ledger in my coat seemed to bite at my fingertips.",
+            "flag": "kept-lie"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, sunrise · inside Mapo Warehouse",
+        "situation": "The inspector came into the warehouse. Rows and rows of the sacks that had entered Mapo Warehouse last night stood inside. The inspector told his soldiers to open them one by one.\n\n\"Officer. Are these the sacks you weighed yourself? So light?\"\n\nRrrip. The sack split and sand poured out. Choe backed away, then caught himself.\n\n\"Inspector. All of this is Dolgae's doing. This boy was alone on the boat all night. He's the one who swapped the floorboards too.\"\n\nHe glared at me. \"Dolgae. Tell the inspector yourself where you were and what you did last night. If you don't help me now, your boatman's work and your own boat both go into the river.\"\n\nHe pulled a thin envelope from his sleeve and tossed it in front of me. Ten sacks of rice. The promise from before.\n\nThe ledger was still pressing at my waist.",
+        "visual_prompt": "1804 Joseon grain warehouse interior at sunrise, soldiers cutting open burlap sacks spilling sand on the floor, a cornered official pointing at a teenage boatman, a money envelope lying between them, shafts of morning light through wooden slats, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "interior",
+          "desk",
+          "shadow",
+          "table",
+          "dawn"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Push the money aside and hand the ledger to the inspector",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I pushed the envelope onto the floor and held out the ledger to the inspector. \"Inspector. This ledger came from the Mapo Warehouse archive. The old ledger says rice in, four hundred sacks; rice out, four hundred sacks. But the ledger sent to the Grain Office says rice lost to water, four hundred sacks.\"\n\nThe inspector laid the two ledgers side by side and studied them a long while. \"...The numbers differ.\"\n\n\"The officer meant to sink the boat and skim the rice. Last year a boat sank at the same tide too. Two boatmen never came back.\"\n\nChoe shook his head. \"Inspector, that ledger is forged. This boy went into the archive—\"\n\n\"Officer.\" The inspector closed the ledger. \"If you call this ledger forged, tell me first where the archive key is kept.\"",
+            "flag": "refused-all"
+          },
+          {
+            "id": "13B",
+            "label": "Take the money for keeping quiet",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I picked up the envelope. The paper was cold as ice.\n\n\"...Inspector. I was rash all night. The boat missing the tide is the bigger fault.\"\n\nChoe let out a breath of relief. \"That's right, Inspector. I'll take the boy in hand.\"\n\nThe inspector looked at me a long while, then nodded. \"The boatman's word it is. I'll write it so. Still, it's strange that the sacks are so light.\"\n\nOut in the warehouse yard the envelope bent my wrist with its weight. With this money I could buy a boat of my own. Yet I could not lift my head.",
+            "flag": "accepted-bribe"
+          },
+          {
+            "id": "13C",
+            "label": "Show the inspector the bill of sale from the chest",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I took from my coat the paper from the chest and spread it before the inspector.\n\n\"Inspector. This is a bill of sale from the officer's chest. Master Pak, the Hanseong rice merchant, was to buy four hundred sacks of tax rice. The date is today.\"\n\nThe inspector read it. \"Master Pak. The man who runs the rice shop in Hanseong.\"\n\n\"The names of the boats lost last year are on it too. And at the bottom: Rice lost to water is the boatman's debt.\"\n\nChoe's knees buckled. \"Inspector, that's—!\"\n\n\"Officer. The chest was in your quarters. A paper from your chest—I think we can take the hand for yours.\" The inspector nodded to the soldiers. \"Hold the officer.\"",
+            "flag": "showed-contract",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, after sunrise · Mapo Warehouse yard",
+        "situation": "The sun broke over the ridge across the river. In the Mapo Warehouse yard, with soldiers standing guard over Choe Deukryang, the inspector sat at a table. On the table lay the grain receipt and a red ink pad.\n\n\"Boatman Dolgae. Write in your own hand what became of today's tax rice on this receipt, and stamp your confirmation.\"\n\nThe inspector held out the brush. Behind him Clerk Han was nodding. Choe, standing between two soldiers, was still glaring at me. His lips moved silently. Think carefully.\n\nOn the table lay a small wooden seal carved with my three-syllable name. Boatman Dolgae. The name I had spent seventeen years carrying on other men's backs.",
+        "visual_prompt": "1804 Joseon warehouse courtyard at sunrise, a teenage boatman holding a small carved wooden seal over a grain receipt on a table, a royal inspector watching, red ink pad, officials and soldiers in the background, warm morning light, closeup, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ink",
+          "table",
+          "closeup",
+          "sunrise"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp my seal in the boatman's confirmation box on the grain receipt.",
+          "hint": "Drag the seal to the box, then press and release when the mark is centered.",
+          "data": {
+            "x": 0.6,
+            "y": 0.64,
+            "pressLabel": "Boatman Dolgae"
+          },
+          "win": {
+            "text": "The seal came down squarely inside the box. Boatman Dolgae. The red characters flashed in the morning sun. The inspector nodded. \"Now, over that seal, say with your own mouth what became of today's tax rice.\" With my name stamped there, I was no longer a nameless boy hiding behind someone's back.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "stamped-own"
+          },
+          "lose": {
+            "text": "The seal landed outside the box and the characters smeared. Only Boat...man... could be read. The inspector picked up a fresh sheet. \"Stamp it again. There's no hurry.\" Beside me Choe laughed softly.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I didn't pick up the seal. The inspector looked at me a moment, then took the seal himself and wrote my name beside the paper."
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Write that the 400 sacks were swapped for sand, not lost to water, and stamp it",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I took up the brush.\n\nSeventh month, day 20. Of four hundred sacks of tax rice, two hundred were swapped and loaded as wet sand. Done by Officer Choe Deukryang. Baekdori was to be run onto Eel Bar and broken.\n\nChoe reached out an arm, but the inspector lifted the receipt first. \"Officer. I'll read what the boatman wrote. Swapped and loaded as wet sand.\"\n\n\"Inspector, that boy—!\"\n\n\"Officer, be silent.\" The inspector touched the spot where my name was stamped. \"Boatman Dolgae. Is this writing without error?\"\n\n\"Without error. Last night I opened the bilge with my own hands.\"",
+            "flag": "wrote-truth"
+          },
+          {
+            "id": "14B",
+            "label": "Write that the boat was lost to water as the officer dictates, and stamp it",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "My brush tip shaking, I wrote on the receipt. Seventh month, day 20. Four hundred sacks of tax rice lost to water.\n\n\"Is this correct?\" the inspector asked again.\n\n\"...Yes, correct.\"\n\nChoe smiled in satisfaction and patted my shoulder. The red seal flashed in the morning light.\n\nBut before the inspector closed the paper, he added one thing. \"Boatman. Two boatmen came to me at dawn saying they saw a ferry boat loaded with sand near Eel Bar last night. They say it was the boat of Master Pak, a Hanseong rice merchant.\"\n\nChoe's hand stopped on my shoulder. Cold sweat ran down my back.",
+            "flag": "wrote-lie"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "7th month, day 20, morning · Mapo Warehouse pier",
+        "situation": "The inspector closed the receipt and rose from his seat. Soldiers pinned Choe Deukryang's arms behind him. The crowd in the Mapo Warehouse yard held its breath.\n\n\"Officer Choe Deukryang goes under guard to the Grain Office. Open and count every sack in the warehouse, and bring in Master Pak.\" The inspector turned to me. \"Boatman Dolgae. If you had not done what you did today, this boat would be under the river. Now—what will you do.\"\n\nAt the end of the pier Chilbong was watching me. All along his face had said nothing. Beside him stood Clerk Han, a ledger in his hands.\n\nThe river was falling. Baekdori lay tied tight to the pier, taking the morning sun.",
+        "visual_prompt": "1804 Joseon Mapo pier in bright morning, soldiers leading a disgraced official away, a teenage boatman standing by the moored grain boat, an old clerk and a senior boatman watching, calm river and sunlight, cinematic historical drama final scene",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "light",
+          "hope",
+          "crowd",
+          "river"
+        ],
+        "echoes": [
+          {
+            "flag": "told-chilbong",
+            "label": "The oiled-paper slip Chilbong kept hidden",
+            "line": "The oiled paper Chilbong hid behind a brick listed the shares the officer handed out to the boatmen last year.",
+            "choice": {
+              "id": "15C",
+              "label": "Call Chilbong to testify before the inspector",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "I called Chilbong to stand before the inspector. He kept his mouth shut a long while, then took a slip of oiled paper from his coat.\n\n\"Inspector. The day before the tide last year, the officer called me in and offered me three sacks of rice. I refused. But this slip says I took them.\"\n\nThe inspector studied the paper. \"The hand matches the officer's.\"\n\n\"Since I didn't take it, someone else did. The officer kept the boatmen's shares and put only our names in the ledger.\"\n\nChilbong bowed his head. \"The boatmen who went into the river last year must have kept their mouths shut because of a slip like this.\"\n\nThe inspector nodded. \"Officer. Even the crimes you pinned on the boatmen are out in the open now.\""
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Hand over the ledger and papers, and stay the boatman of Mapo Ferry",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I laid the ledger, the bills of sale, and the number from the boat's floor before the inspector. \"Here is the evidence. Four hundred and twenty-seven sacks in one year—the number carved into the boat's floor.\"\n\nThe inspector looked them over a long while. \"Boatman Dolgae. If you had not stood here today, no telling who would have died on this river.\"\n\n\"...I only poled a boat.\"\n\n\"A man who poles a boat stopped the officer's boat.\" He called Clerk Han. \"Recount the boatman's share for Mapo Warehouse. Give Dolgae a boat of his own, and carve a fresh boatman's badge for Mapo Ferry.\"\n\nChoe never lifted his head even as the soldiers led him away. I walked to the end of the pier and tied Baekdori's rope again. The wet rope glistened in the morning sun.",
+            "flag": "walked-out"
+          },
+          {
+            "id": "15B",
+            "label": "Say nothing, clutch the ten-sack envelope, and leave the river",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "Instead of answering, I touched the envelope inside my sleeve. A boat of my own, a winter without hunger, a life growing old on the water.\n\n\"...I'll just stay a boatman.\"\n\nThe inspector looked at me a long while, then nodded. \"Then today's receipt stays as it is.\"\n\nChoe let out a breath of relief. Clerk Han closed his eyes. I came down off the pier and passed the firewood pile behind Mapo Warehouse. The sand sack I had hidden there still smelled of mud.\n\nThat evening Baekdori was given to another boatman after all. The river went on its way as if nothing had happened.",
+            "flag": "walked-away"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "mapo-boatman",
+      "title": "The Boatman Who Stopped the Dawn Tide",
+      "hint": "Rub the mud off the boat's floorboard to read the number, take the ledger from the archive, and stack four or more honest choices before you stand before the inspector.",
+      "condition": {
+        "min_stats": {
+          "reputation": 52
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "A Boat of My Own and Four Hundred and Twenty-Seven Sacks",
+      "description": "The inspector opened every sack in Mapo Warehouse, counted two hundred sacks of sand, and found the skimmed rice in the Hanseong rice merchant's storehouse. Choe Deukryang was stripped of his post and sent into exile. Chilbong was cleared of the crime pinned on him, and at seventeen Dolgae got a boat of his own. He named it Ivy. That winter, the first boat Dolgae poled carried people before it carried tax rice. River children called to the boat at every tide: \"Boatman Dolgae, the water is clear today!\"",
+      "condition": {
+        "min_stats": {
+          "reputation": 58,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "jo-ledger"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Boatman Who Stopped the Tide",
+        "description": "The inspector sent Choe Deukryang under guard to the Grain Office and had a fresh boatman's badge carved for Dolgae. Ten sacks of rice never bought him a boat, but Dolgae became the youngest boatman at Mapo Ferry. Every sack the officer had skimmed came back to the warehouse, and the names of the boatmen lost last year were written into the Mapo ledger again. On the dawn Dolgae first launched his boat, Chilbong stood behind him holding the pole—the pole my father left. The river still rose and fell twice a day, and at every tide Dolgae read the water like a scale.",
+        "condition": {
+          "min_stats": {
+            "reputation": 57,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "The Dawn Tide",
+        "description": "The inspector dismissed Choe and said he would look into it again in three days. The Hanseong rice merchant pleaded innocence, and the officer's chest was empty. Still, the sacks of sand stayed in the warehouse. Dolgae went on working as the youngest boatman at Mapo Ferry. Every dawn before boarding, he took to knocking once on the bilge. Real rice knocked dull; sand hissed. That winter, not one boat at Mapo Ferry went down by the same trick.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "Rice Turned to Sand",
+        "description": "In the Mapo Warehouse ledger, four hundred sacks of Baekdori's tax rice were written down as lost to water that day. And beside them went the name of Boatman Dolgae. Choe Deukryang got a new boat, and Master Pak doubled his rice shops. Dolgae was driven from Mapo Ferry and drifted from pier to pier. One day, poling a boat, he smelled sand from the bilge and could say nothing at all. The river remembered what he had swallowed.",
+        "condition": {}
+      }
+    }
+  }
+}
