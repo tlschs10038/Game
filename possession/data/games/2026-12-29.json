@@ -687,7 +687,7 @@
         "turn": 10,
         "is_issue_event": false,
         "scene": "1712년 11월 19일 자정 · 뒷개울 부두",
-        "situation": "자정 무렵, 개울 물이 가장 낮게 빠졌다. 거룻배는 부두 기둥에 밧줄로 묶여 있었지만, 물살이 밧줄을 잡아당기며 배를 천천히 돌리고 있었다. 물이 빠지는 사이, 기둥에 감긴 밧줄이 한 코씩 풀려 나가고 있었다.\n\n배 위에서 사콘의 하인이 다급하게 소리쳤다. \"썰물이 꺾인다! 지금 끌어내!\"\n\n썰물이 가장 낮아진 그 한 박자, 물살이 멈추는 순간에 밧줄을 당기면 배를 부두에 붙여 둘 수 있다. 놓치면 배는 개울 입구로 흘러간다.\n\n두 팔에 밧줄을 감았다. 손바닥이 붉게 벗겨졌다. 물소리와 숨소리 말고는 아무것도 들리지 않았다.",
+        "situation": "자정 무렵, 개울 물이 가장 낮게 빠졌다. 거룻배는 부두 기둥에 밧줄로 묶여 있었지만, 물살이 밧줄을 잡아당기며 배를 천천히 돌리고 있었다. 물이 빠지는 사이, 기둥에 감긴 밧줄이 한 코씩 풀려 나가고 있었다.\n\n배 위에서 사콘의 하인이 다급하게 소리쳤다. \"썰물이 꺾인다! 지금 끌어내!\"\n\n두 팔에 밧줄을 감았다. 손바닥이 벗겨지고 팔이 뽑힐 것 같았다. 썰물이 가장 낮아진 그 한 박자, 물살이 멈추는 순간을 노려 나는 있는 힘껏 밧줄을 당겼다.\n\n쿵, 거룻배가 부두 기둥에 부딪히며 멈췄다. 나는 밧줄을 기둥에 두 번 더 감고 몸으로 눌러앉았다. 배 위의 하인들이 고함을 질렀지만, 발을 뻗어 배를 밀어낼 수는 없었다.\n\n상자 세 개는 아직 이쪽 물에 있었다.",
         "visual_prompt": "1712 Joseon Waegwan back stream dock at midnight, a teenage Korean interpreter with rope around his forearms straining to hold a wooden ferry boat against the ebbing tide, three crates on the boat, two Japanese servants shouting, moonlit black water, cinematic historical thriller",
         "visual_category": "event",
         "visual_group": "crisis",
@@ -698,32 +698,6 @@
           "shadow",
           "water"
         ],
-        "interactive": {
-          "type": "balance_timing",
-          "prompt": "썰물이 가장 낮아진 순간 밧줄을 당겨 거룻배를 붙잡아라.",
-          "hint": "표시가 가운데 초록 칸에 왔을 때 누른다. (키보드: Space/Enter)",
-          "data": {
-            "target": 0.55,
-            "span": 0.13,
-            "period": 2200
-          },
-          "win": {
-            "text": "밧줄을 힘껏 당기자 거룻배가 부두 기둥에 쿵 부딪히며 멈췄다.\n\n물살이 멈췄던 그 한 박자를 정확히 잡았다. 나는 밧줄을 기둥에 두 번 더 감고 몸으로 눌러앉았다. 배 위의 하인들이 고함을 질렀지만, 발을 뻗어 배를 밀어낼 수는 없었다.\n\n상자 세 개는 아직 이쪽 물에 있었다.",
-            "stat_change": {
-              "luck": 3
-            },
-            "flag": "held-boat"
-          },
-          "lose": {
-            "text": "밧줄을 당기는 타이밍이 한 박자 늦었다. 물살이 밧줄을 풀어 가며 거룻배를 개울 가운데로 밀어냈다. 나는 밧줄 끝을 놓치고 물속에 주저앉았다.\n\n허나 다행히 개울 입구에서 썰물이 꺾였다. 배는 얕은 여울에 걸려 멈췄고, 사콘의 하인들은 배를 밀어 보다 지쳐 물가에 웅크렸다.\n\n밤새 배는 그 자리에 있었다.",
-            "stat_change": {
-              "luck": -2
-            }
-          },
-          "skip": {
-            "text": "나는 밧줄에 손을 대지 못했다. 사콘의 하인 둘이 배 위에서 나를 내려다보고 있었다."
-          }
-        },
         "echoes": [
           {
             "flag": "kept-plank",

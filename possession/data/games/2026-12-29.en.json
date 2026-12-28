@@ -3,7 +3,7 @@
     "schema_version": "1.0.0",
     "game_id": "2026-12-29",
     "date": "2026-12-29",
-    "generated_at": "2026-12-29T04:23:06+09:00",
+    "generated_at": "2026-12-29T04:26:22+09:00",
     "generator": "manual-translation",
     "source": "manual",
     "is_fallback": false,
@@ -687,7 +687,7 @@
         "turn": 10,
         "is_issue_event": false,
         "scene": "11th month, day 19, midnight · back-stream dock",
-        "situation": "Around midnight, the stream fell to its lowest. The ferry boat was tied to a dock post, but the current pulled at the rope and turned the boat slowly. As the water dropped, the rope wound round the post was unwinding one coil at a time.\n\nFrom the boat one of Sakon's servants shouted urgently. \"The ebb's turning! Haul it out now!\"\n\nPull the rope in the one beat when the ebb is lowest and the current stops, and the boat stays against the dock. Miss it and the boat drifts to the stream mouth.\n\nI wrapped the rope around both arms. The skin of my palms tore red. Nothing could be heard but the water and my own breath.",
+        "situation": "Around midnight, the stream fell to its lowest. The ferry boat was tied to a dock post, but the current pulled at the rope and turned the boat slowly. As the water dropped, the rope wound round the post was unwinding one coil at a time.\n\nFrom the boat one of Sakon's servants shouted urgently. \"The ebb's turning! Haul it out now!\"\n\nI wrapped the rope around both arms. My palms tore and my arms felt about to leave their sockets. Watching for the one beat when the ebb was lowest and the current stopped, I pulled the rope with everything I had.\n\nThud — the ferry boat struck the dock post and stopped. I wound the rope twice more round the post and sat down on it with my whole body. The servants on the boat shouted, but they could not push the boat off with their feet.\n\nThe three crates were still in this stretch of water.",
         "visual_prompt": "1712 Joseon Waegwan back stream dock at midnight, a teenage Korean interpreter with rope around his forearms straining to hold a wooden ferry boat against the ebbing tide, three crates on the boat, two Japanese servants shouting, moonlit black water, cinematic historical thriller",
         "visual_category": "event",
         "visual_group": "crisis",
@@ -698,32 +698,6 @@
           "shadow",
           "water"
         ],
-        "interactive": {
-          "type": "balance_timing",
-          "prompt": "When the ebb is lowest, pull the rope to hold the ferry boat.",
-          "hint": "Press when the marker is in the green zone in the middle. (Keyboard: Space/Enter)",
-          "data": {
-            "target": 0.55,
-            "span": 0.13,
-            "period": 2200
-          },
-          "win": {
-            "text": "As I hauled on the rope, the ferry boat struck the dock post with a thud and stopped.\n\nI had caught exactly the beat when the current stopped. I wound the rope twice more round the post and sat down on it with my whole body. The servants on the boat shouted, but they could not push the boat off with their feet.\n\nThe three crates were still in this stretch of water.",
-            "stat_change": {
-              "luck": 3
-            },
-            "flag": "held-boat"
-          },
-          "lose": {
-            "text": "I was one beat late pulling the rope. The current slipped the rope loose and pushed the ferry boat out toward the middle of the stream. I lost the end and sat down in the water.\n\nLuckily, the ebb turned at the stream mouth. The boat caught on a shallow shoal and stopped, and Sakon's servants, tired of trying to push it, crouched down on the bank.\n\nAll night the boat stayed there.",
-            "stat_change": {
-              "luck": -2
-            }
-          },
-          "skip": {
-            "text": "I could not bring my hands to the rope. Two of Sakon's servants were looking down at me from the boat."
-          }
-        },
         "echoes": [
           {
             "flag": "kept-plank",
