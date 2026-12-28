@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-27T19:30:03.428Z",
-  "count": 32,
-  "latest": "2026-12-28",
+  "updated_at": "2026-12-28T19:23:44.809Z",
+  "count": 33,
+  "latest": "2026-12-29",
   "games": [
+    {
+      "date": "2026-12-29",
+      "game_id": "2026-12-29",
+      "era_title": "Dongnae Waegwan, 1712: The Youngest Interpreter Who Read the Cargo Tags",
+      "era_hook": "A crate labeled dried radish smelled of ginseng.",
+      "era_intro": "Eleventh month, 1712. Choryang Waegwan, Dongnae, Gyeongsang Province.\n\nThe first winter wind off the sea comes over the compound wall. Inside this wall live people from Tsushima. With the trading fair (gaesi) three days off, when Joseon merchants and Tsushima merchants buy and sell under one roof, every warehouse is stacked with goods and every yard is full of people.\n\nI am Hansae, eighteen, an interpreter at the Waegwan. What is a sotongsa? The man who carries words between Joseon and Tsushima. I learned the Japanese tongue from my father. In this place a single word misread on a cargo tag can cost your neck, so words were life.\n\nMy father, Han Manseok, was an interpreter too. Six years ago he was stripped of his post on the charge of rewriting ginseng as dried radish—a lie pinned on him—and that winter, on a snowy day, he died. Mother's cough has grown worse since then, and the medicine bill is always two months behind.\n\nTen days ago the interpreter before me, Senior Mun Dohyeon, came up out of the stream behind the Waegwan. People said he had been drunk and lost his footing. I inherited his empty seat.\n\nThen this morning, a sealed paper fell out from under the false bottom of Mun Dohyeon's desk drawer. On the outside was my name.",
+      "visual_era": "joseon",
+      "keywords": [
+        "Dongnae Waegwan 1712",
+        "Joseon interpreter",
+        "ginseng smuggling",
+        "cargo manifest forgery",
+        "time slip"
+      ],
+      "page_title": "Dongnae Waegwan, 1712: The Youngest Interpreter Who Read the Cargo Tags",
+      "meta_description": "Dongnae Waegwan, 1712. A crate labeled dried radish smelled of ginseng. Eighteen-year-old interpreter Hansae inherits a dead colleague's letter — and his own name is already on the manifest.",
+      "trending_keywords_used": [
+        "1712년 동래 왜관",
+        "무로 적힌 인삼",
+        "막내 소통사"
+      ],
+      "ending_titles": {
+        "legendary": "The Youngest Interpreter Who Restored the Manifest",
+        "normal": "The Dawn of the Fair",
+        "bad": "Ginseng Written Down as Radish"
+      },
+      "secret_title": "Father's First Draft",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-29.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-12-w5",
+      "week_label": "December 2026 · Week 5"
+    },
     {
       "date": "2026-12-28",
       "game_id": "2026-12-28",

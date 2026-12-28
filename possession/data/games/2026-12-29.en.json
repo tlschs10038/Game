@@ -1,0 +1,1189 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-29",
+    "date": "2026-12-29",
+    "generated_at": "2026-12-29T04:23:06+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "Dongnae Waegwan, 1712: The Youngest Interpreter Who Read the Cargo Tags",
+    "meta_description": "Dongnae Waegwan, 1712. A crate labeled dried radish smelled of ginseng. Eighteen-year-old interpreter Hansae inherits a dead colleague's letter — and his own name is already on the manifest.",
+    "keywords": [
+      "Dongnae Waegwan 1712",
+      "Joseon interpreter",
+      "ginseng smuggling",
+      "cargo manifest forgery",
+      "time slip"
+    ],
+    "og_title": "Dongnae Waegwan, 1712: The Youngest Interpreter Who Read the Cargo Tags",
+    "og_description": "Ten days ago the senior interpreter drowned. Then a sealed letter surfaced in his desk: 'Your name is already on the manifest.' Three days before the trading fair opens, the cargo tags and scales of the Waegwan begin to lie. Fifteen scenes of a Joseon port mystery.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-29"
+  },
+  "sns_promo_post": {
+    "text": "Dongnae Waegwan, 1712. A crate labeled dried radish smelled of ginseng. Three days before the fair opens, an eighteen-year-old interpreter has one dead man's letter to go on. #AnUnlivedToday #DongnaeWaegwan #Interpreter",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#DongnaeWaegwan",
+      "#Interpreter"
+    ]
+  },
+  "game_data": {
+    "era_title": "Dongnae Waegwan, 1712: The Youngest Interpreter Who Read the Cargo Tags",
+    "era_hook": "A crate labeled dried radish smelled of ginseng.",
+    "era_intro": "Eleventh month, 1712. Choryang Waegwan, Dongnae, Gyeongsang Province.\n\nThe first winter wind off the sea comes over the compound wall. Inside this wall live people from Tsushima. With the trading fair (gaesi) three days off, when Joseon merchants and Tsushima merchants buy and sell under one roof, every warehouse is stacked with goods and every yard is full of people.\n\nI am Hansae, eighteen, an interpreter at the Waegwan. What is a sotongsa? The man who carries words between Joseon and Tsushima. I learned the Japanese tongue from my father. In this place a single word misread on a cargo tag can cost your neck, so words were life.\n\nMy father, Han Manseok, was an interpreter too. Six years ago he was stripped of his post on the charge of rewriting ginseng as dried radish—a lie pinned on him—and that winter, on a snowy day, he died. Mother's cough has grown worse since then, and the medicine bill is always two months behind.\n\nTen days ago the interpreter before me, Senior Mun Dohyeon, came up out of the stream behind the Waegwan. People said he had been drunk and lost his footing. I inherited his empty seat.\n\nThen this morning, a sealed paper fell out from under the false bottom of Mun Dohyeon's desk drawer. On the outside was my name.",
+    "era_visual_style": "1712 late Joseon Dongnae Waegwan, a Japanese-style walled compound in winter, young Korean interpreter in hemp hanbok, wooden cargo crates, lanterns, sea mist, ink and paper manifests, cinematic historical thriller",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "1712년 동래 왜관",
+      "무로 적힌 인삼",
+      "막내 소통사"
+    ],
+    "starting_stats": {
+      "health": 39,
+      "wealth": 35,
+      "luck": 42,
+      "reputation": 36
+    },
+    "game_over_reason": "An interpreter who falsifies a manifest is buried nameless in the stream. Once your seal is stamped, it's over.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "11th month, day 19, before dawn · interpreter quarters",
+        "situation": "The paper looked freshly folded and sealed. But the seal pressed into the wax was Mun Dohyeon's, and he had been dead ten days. I broke the seal with my fingertips.\n\n'To Hansae. On the day of the fair, do not open cargo tag No. 317, three crates of ginseng. Your name is already on the manifest. — Mun Dohyeon'\n\nOutside the window, the night watchman's lantern went past. Ten days ago the instructor said Mun Dohyeon had been drunk and fell in. But would a drunk man, the night before he dies, write a sealed letter to me and hide it under the bottom of his desk?\n\nMun Dohyeon used to say, 'An interpreter is not a man who carries words; he is the man who keeps them from leaking.' The last thing he left me was a sheet of paper like this.\n\nFootsteps sounded at the end of the corridor. Instructor Yi Seokchae's voice. \"Hansae. Are you still at your desk?\"",
+        "visual_prompt": "1712 Joseon Dongnae Waegwan interpreter quarters at dawn, an eighteen-year-old Korean interpreter in a hemp hanbok holding a freshly opened sealed letter by candlelight, wooden desk with open drawer, cold blue winter light through paper window, tense closeup, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "hands",
+          "closeup"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Hide the letter in my coat and search Mun Dohyeon's desk",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I folded the letter, pushed it inside my collar, and went through Mun Dohyeon's desk. When I pulled the drawer out, the nails under its bottom had been bent flat. Someone had hidden a letter there.\n\nOne sheet came out with it. A first draft of the cargo manifest. The line reading 'ginseng, three hundred geun' was struck out in thick black ink, and beside it another hand had written 'dried radish, three hundred geun.'\n\nThe door opened. Instructor Yi Seokchae stood there with a lantern. \"What are you doing?\"\n\n\"I wanted to look over the manifest for the fair in three days. It was my senior's work, so I should finish it.\"\n\nThe instructor looked from my hands to the desk, then smiled. \"Diligent. I hope that diligence doesn't put you in the water.\"",
+            "flag": "kept-letter"
+          },
+          {
+            "id": "1B",
+            "label": "Hand the letter straight to Instructor Yi Seokchae",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I took the letter and opened the door. Instructor Yi Seokchae held the candle and looked down at the paper I held out. While he read, his face showed nothing.\n\n\"A drunk note Mun Dohyeon left. Even alive, the dead man had a habit of dragging other men's names into things.\"\n\nHe put the paper to the candle flame. The fire ate up from the wax seal.\n\n\"Hansae. If you don't want to end up like your senior, just check the manifest. Don't look too deep.\"\n\nAsh fell on the floor. I bowed my head. The letter was gone, but one line stayed pinned in my eye. 'Your name is already on the manifest.'",
+            "flag": "gave-letter"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "11th month, day 19, morning · Waegwan office",
+        "situation": "The Waegwan office was already full. Deputy Jeong Eungsu had spread the ledger of goods across a long table and was making his brush marks line by line. A heap of cargo tags lay at the end of the table. With the fair three days off, the tags still had to be matched with the crates one by one.\n\nInstructor Yi Seokchae tapped my shoulder. \"Hansae. From today you check the tags against the crates. It was Mun Dohyeon's work, so you'll be used to it.\"\n\nThe deputy raised his head. \"Instructor. The boy has been in this seat less than a month.\"\n\n\"Which is why he's good. Nothing has rubbed off on him yet.\" The instructor smiled. \"But Hansae, your name is already entered as the interpreter on the manifest draft. Mun Dohyeon must have put it in the blank himself.\"\n\nAs I left the office, Senior O Deukgu was waiting at the end of the corridor. He was the one who brought me to this post. He asked quietly, \"Did Mun Dohyeon leave anything behind? You went through his desk at dawn.\"",
+        "visual_prompt": "1712 Joseon Waegwan office in Dongnae, a stern clerk in a dark official robe at a long table covered with cargo manifests, a young interpreter bowing his head before him, two older officials watching, winter light through paper doors, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Show O Deukgu the letter and ask for his help",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I took the letter from my collar and put it in O Deukgu's hand. He read it twice, three times, then leaned against the wall and breathed out long.\n\n\"...You crazy fool. Even dying.\"\n\n\"Senior, what does this mean?\"\n\n\"Mun Dohyeon went into the warehouse alone every night before the fair. Pretending to weigh crates, he pulled the tags one by one. And then he found this.\" O Deukgu gave the paper back. \"Ten days ago, that night, the instructor called me and told me to lock the warehouse door. I... locked it. That night Mun Dohyeon went into the water.\"\n\nHis voice cracked. \"I was in this seat when your father was here too, Hansae. This time I won't lock the door.\"",
+            "flag": "told-odeuk"
+          },
+          {
+            "id": "2B",
+            "label": "Suspect O Deukgu and hide the letter",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "\"There was nothing under the desk.\"\n\nO Deukgu looked at my face a long while, then laughed without strength. \"Right. There was nothing.\" Turning away, he added low, \"Hansae. In this Waegwan, whatever you find out alone you take to the grave alone. Like your father did.\"\n\nA chill went down my back. The letter inside my collar did not weigh like one sheet of paper.\n\nI left the office holding that thought. If I had to do it alone, then I would finish it alone.",
+            "flag": "hid-from-odeuk"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "11th month, day 19, noon · warehouse yard",
+        "situation": "At noon the warehouse yard smelled of salt and frozen ice and paper. Cargo unloaded from the Tsushima boat and goods carried in by Joseon peddlers lay in hills in the middle of the yard. The warehouse keeper held out a bundle of cargo tags. \"Hansae. These have to go on each warehouse door, but I can never tell which is headed which way.\"\n\nThere were two kinds of tags. Goods coming in from Tsushima to Joseon, and goods going out from Joseon to Tsushima. And sometimes a tag that could go nowhere. One tag on the wrong crate and the load goes onto the wrong boat — and the blame lands on the interpreter who put it there.\n\nOne tag at the top stopped my eye. 'No. 317. Dried radish, three crates.'",
+        "visual_prompt": "1712 Joseon Waegwan warehouse yard at noon, stacks of wooden crates and burlap-covered cargo, a teenage Korean interpreter sorting paper cargo tags at a small table, a warehouse keeper pointing, Japanese merchants in the background, cold winter sunlight and sea wind, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "table",
+          "people",
+          "ledger",
+          "day",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the cargo tags into the right box at the warehouse gate.",
+          "hint": "Drag each tag into a box. (Keyboard: arrows + Enter)",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "joseon",
+                "label": "Into Joseon",
+                "icon": "⚓"
+              },
+              {
+                "id": "tsushima",
+                "label": "Out to Tsushima",
+                "icon": "⛵"
+              },
+              {
+                "id": "hold",
+                "label": "Hold for check",
+                "icon": "❓"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "Pepper, four sacks",
+                "note": "off the Tsushima boat",
+                "bin": "joseon"
+              },
+              {
+                "id": "c2",
+                "label": "No. 317 dried radish, 3 crates",
+                "note": "weight looks wrong",
+                "bin": "hold"
+              },
+              {
+                "id": "c3",
+                "label": "White paper, five bundles",
+                "note": "Dongnae merchant, to Tsushima",
+                "bin": "tsushima"
+              },
+              {
+                "id": "c4",
+                "label": "Iron nails, one chest",
+                "note": "off the Tsushima boat",
+                "bin": "joseon"
+              },
+              {
+                "id": "c5",
+                "label": "Medicinal herbs, six bundles",
+                "note": "Dongnae merchant, to Tsushima",
+                "bin": "tsushima"
+              }
+            ]
+          },
+          "win": {
+            "text": "As I stuck the last tag, the warehouse keeper flinched. \"No. 317 is supposed to say three crates of radish...\"\n\nThe character for 'radish' on the tag had been written over in another hand. When I scratched the top word gently with my nail, strokes of the character for 'ginseng' showed underneath. Someone had altered ginseng into radish. I slipped the No. 317 tag into my sleeve.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "saw-label"
+          },
+          "lose": {
+            "text": "I must have stuck a tag in the wrong place, because the warehouse keeper tilted his head. \"Hansae, this one goes to Tsushima.\"\n\nMy face burned and I peeled the tag off and stuck it again. But while I was at it, the No. 317 tag caught my eye. Over the word 'radish' there was a faint trace of extra strokes. I wasn't sure — but this tag was not one to walk past.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I pushed the tags back to the keeper. If I hurried and made a real mistake, that would be on me."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Set crate No. 317 apart and tag only the rest",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I tagged everything else, and stood the No. 317 crate alone in the corner of the warehouse. The keeper tilted his head. \"Why is that one set apart?\"\n\n\"The weight is wrong. Three sacks of radish would not be that heavy.\"\n\n\"It can't be. It says so right on the tag.\"\n\n\"What's written and what's inside should match. That's what a manifest is.\"\n\nI spread a hemp cloth over the crate. Someone could still touch it in the night. But for now, at least, this crate was inside my sight.",
+            "flag": "set-aside"
+          },
+          {
+            "id": "3B",
+            "label": "Open crate No. 317 right there and look inside",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I put my hand on the crate right there. Two nails were already pulled loose. Someone had opened it once before. I lifted the lid slowly.\n\n— Dried radish lay in tight layers. ...But between them one thin root stuck out. A dry, finger-like root that never grows out of dried radish. White ginseng.\n\nBehind me the warehouse keeper coughed. \"What's in there?\"\n\nI snapped the lid shut. \"...Nothing. The radish dried well.\"\n\nOnly the top row was radish. What lay behind it, I did not yet know. But this crate was not radish.",
+            "flag": "peeked-crate"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "11th month, day 19, afternoon · the scales inside the warehouse",
+        "situation": "As the sun sank, the warehouse grew dark. I dragged crate No. 317 over to the scale. Every time I lifted it my wrist ached. Three bunches of dried radish lose their moisture and come to eight geun a crate, nine at the most. This crate was not that weight, not after lifting it three times.\n\nThe keeper set up the thin beam scale. \"Think you can read the marks?\"\n\n\"When it comes to counting numbers at the Waegwan, numbers always came before words for me.\"\n\nI set the crate on the left pan and began laying weights on the right, one by one. I had to watch which way the beam tipped. If the numbers did not match, the manifest was wrong too — and so was my word.",
+        "visual_prompt": "1712 Joseon Waegwan warehouse interior, a teenage Korean interpreter crouching beside a wooden beam scale weighing a tied straw crate, bronze weights on the right pan, an old warehouse keeper watching, sacks stacked in shadow, lantern light and dust, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "table",
+          "interior",
+          "closeup",
+          "quiet",
+          "ledger"
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Stack the weights on the scale to match crate No. 317.",
+          "hint": "Press weights to add them, and confirm when they match the left side. (Keyboard: arrows + Enter)",
+          "data": {
+            "left": 14,
+            "weights": [
+              8,
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6,
+            "leftLabel": "Crate No. 317",
+            "rightLabel": "Weights",
+            "matchLabel": "Match the weight"
+          },
+          "win": {
+            "text": "With the weights stacked, the beam eased slowly level. Fourteen geun. The keeper's face stiffened. \"Three bunches of dried radish at fourteen geun? Eight is plenty.\"\n\nI bent my nose to the gap in the crate. Not the smell of dirt — a sharp, stinging smell of ginseng. Not fourteen geun of radish. Fourteen geun of ginseng.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-heavy"
+          },
+          "lose": {
+            "text": "My hand slipped while laying a weight and the beam tipped. One weight clattered loud across the floor. The keeper scooped it up fast and gave me a look.\n\n\"...Roughly over ten geun, anyway.\"\n\nThe number was off, but one thing was clear: this crate did not weigh three bunches of radish.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hand off the weights. If I handled the scale too long, someone's eye would find me."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Tear the corner of the crate open and check what is inside",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I worked my fingers into the straw at the crate's corner. Dry straw snapped, and a handful of long dry roots spilled through the gap. Greyish, pointed at the tips — white ginseng, plain as day to anyone.\n\n\"...It's ginseng.\" My voice split. \"No. 317 is not a radish crate. It is a ginseng crate.\"\n\nThe keeper grabbed my arm. \"Hansae. You can't say that carelessly. The tag says radish.\"\n\n\"Someone wrote that in.\"\n\nI hid three ginseng roots in my sleeve and smeared mud over the torn corner. That this crate was not radish was now inside my sleeve.",
+            "flag": "tore-crate"
+          },
+          {
+            "id": "4B",
+            "label": "Cover the crate as it was and only remember the number",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I spread the hemp back over the crate and pushed the scale back where it had been.\n\n\"What did it weigh?\"\n\n\"...Heavier than radish.\"\n\n\"So it's not radish?\" The keeper laughed. \"The radish must have drunk water.\"\n\nI did not laugh back. Fourteen geun. I rolled the number around my mouth three times. If this crate is radish, then every radish in the world should float on water.\n\nI had not torn it open yet. Tear it and you cannot undo it — but a number cannot be rubbed out by anyone.",
+            "flag": "marked-weight"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "11th month, day 19, dusk · Tsushima residence",
+        "situation": "At dusk word came from the Tsushima side that they wanted the interpreter. When I stepped into the residence courtyard, the merchant Tokuemong met me with a sleeve-puffed smile. Beside him stood the official Sakon with his arms folded.\n\n\"Hansae. So you're the new interpreter? Mun Dohyeon had a quick tongue. How far can you hear, I wonder?\"\n\nThey had not called me for interpreting. Tokuemong spoke Joseon perfectly.\n\n\"On the day of the fair, close your eyes a little when you check the tags. Where a little crate like No. 317 ends up, the radish left in the warehouse is radish, and the ginseng leaving is ginseng.\" He drew a leather pouch from his sleeve and set it on the table. Clink, silver coins. \"Ten nyang in silver. Right now you earn a nyang and a half a month.\"\n\nTen nyang in silver. Two years of Mother's medicine.",
+        "visual_prompt": "1712 Joseon Waegwan, a Japanese residence courtyard at dusk, a wealthy Japanese merchant sliding a leather pouch of silver coins across a low table, a calm Japanese official with folded arms, a teenage Korean interpreter standing rigid, lanterns lit, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "dusk",
+          "lantern",
+          "table",
+          "interior",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Push the silver back and ask straight out what No. 317 is",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I pushed the pouch back across the table. \"No. 317 is not radish.\"\n\nTokuemong's smile stopped as if cut off. Sakon unfolded his arms.\n\n\"And you're going to insist radish is ginseng?\"\n\n\"I'm the one being insisted to. I've never seen a radish that weighs fourteen geun.\"\n\nTokuemong smiled thinly. \"A brave interpreter. Mun Dohyeon said the same kind of thing. And that friend of yours liked falling in the water.\"\n\nSakon said nothing. But that silence weighed heavier than the instructor's threats.",
+            "flag": "refused-silver"
+          },
+          {
+            "id": "5B",
+            "label": "Take the pouch of silver",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I hesitated, then picked up the pouch. Heavier than I expected. Ten nyang. Tokuemong's mark was pressed into the leather at the bottom.\n\n\"A wise choice.\" Tokuemong patted my shoulder. \"On the day of the fair, you'll be an interpreter who saw nothing.\"\n\nAs I turned to leave with the pouch in my sleeve, Sakon spoke low at my back. \"Mun Dohyeon was like that too. He didn't take the money. That's why he's in the water.\"\n\nI could not answer, and walked out through the courtyard. The silver in my sleeve burned like a coal.",
+            "flag": "took-silver"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "11th month, day 19, night · stream behind the Waegwan",
+        "situation": "When night came I went down to the stream behind the Waegwan. If Mun Dohyeon fell in, it was here. At low tide the stream was black water up to the ankle, and under the plank bridge floated a film like oil. For a man to lose his footing and fall in here, the water was far too shallow.\n\nA post of the plank bridge rose above the water. Thick crusted mud covered its lower part, and in that mud my fingers found the shape of letters scratched with a nail.\n\nFar off the night watchman's lantern swayed. I rolled up my sleeve and put my hand on the post.",
+        "visual_prompt": "1712 Joseon Waegwan back stream at night, a teenage Korean interpreter kneeling on a low wooden plank bridge, scraping crusted mud from a wooden post with his palm, a lantern glow far away, black shallow water and reeds, winter moonlight, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "river",
+          "shadow",
+          "closeup",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the crusted mud off the bridge post to reveal the writing.",
+          "hint": "Rub the mud away with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "No. 317 three crates — 600 nyang silver — 10 p.m., back-stream boat",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "As the mud came off on my palm, letters scratched with a nail appeared. No. 317 three crates. Six hundred nyang in silver. Ten at night, the back stream.\n\nWhere the crates were going at ten at night was written there. At the end of the line was a single circle, like the knot Mun Dohyeon always hung from his brush handle. The writing of a man the night before he died.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "read-plank"
+          },
+          "lose": {
+            "text": "My nail raked the wood and smeared the mud. Half the writing showed. 'No. 317... three crates... ten at night...'\n\nThe number and the hour were clear, anyway. Tonight at ten. Something happens at this stream.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I pulled my hand back. Scrape all the mud off and the marks of my own fingers would stay."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Pry the plank loose and take it as evidence",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "With a stone I knocked the nails out of the post. My nail split and water sprayed my hand. When one plank fell away from the post, the scratched letters stood out sharp in the moonlight.\n\nI wedged the plank inside my coat. It was two hand-lengths long. My coat bulged, but I was the only one who could read the writing.\n\nA lantern came along the stream. I clutched the plank and flattened myself under the bridge. My shin went into the water.\n\nThe lantern lingered, then moved off. Water soaked from the plank into my clothes.",
+            "flag": "kept-plank"
+          },
+          {
+            "id": "6B",
+            "label": "Fix the writing in my head and leave the post alone",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I smoothed the mud back over it with my palm instead. If the place I touched showed, that would give me away.\n\nThree crates. Six hundred nyang. Ten at night. Back stream.\n\nI spoke it three times under my breath. Ten at night. Tonight.\n\nA lantern came and swept the bridge. I sank into the water and held my breath. The water reached my chin, but what I had to keep was already inside my eyes.",
+            "flag": "memorized-plank"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "11th month, day 19, night · Mun Dohyeon's room",
+        "situation": "At the far west end of the Waegwan, Mun Dohyeon's room was still left empty. His smell was still in it. Old book smell, stale salt pillow smell.\n\nUnder the desk was a small chest, black lacquered, with a three-digit brass ring lock on the front. Alive, Mun Dohyeon always set a stone on top of this chest and called it 'my ledger.'\n\nThree digits. There was only one number Mun Dohyeon would use on a lock. The crate number that had followed me all day. 317.\n\nGet it wrong and the ring might catch and make a sound. Outside in the corridor the night watchman's steps still went round.",
+        "visual_prompt": "1712 Joseon Waegwan small room at night, a teenage Korean interpreter kneeling before a black lacquered chest with a three digit brass lock, candlelight on the brass wheels, brush and inkstone on the desk, cold moonlight, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "interior",
+          "closeup",
+          "desk",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Turn the three-digit lock to open Mun Dohyeon's chest.",
+          "hint": "Use the arrows to set the numbers, then press the dial. (Keyboard: arrows + Enter)",
+          "data": {
+            "answer": "317",
+            "clue": "The crate number that followed me all day long"
+          },
+          "win": {
+            "text": "The third wheel clicked home and the lock sprang open. Inside lay a palm-sized ledger and one yellowed sheet.\n\nThe cover read 'True Manifest.' Ginseng three hundred geun, silver six hundred nyang, shipped to Tsushima. The last page listed names and amounts: Instructor Yi Seokchae, three hundred nyang; Deputy Jeong Eungsu, two hundred nyang.\n\nThe yellowed sheet was in my father's hand. 'Ginseng has been changed to radish. There is no one to tell.'",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "jo-ledger",
+            "flag": "got-ledger"
+          },
+          "lose": {
+            "text": "The wheels must have caught wrong, because the chest would not move. Footsteps sounded closer outside. I pushed the chest back under the desk and folded myself behind the jars in the corner.\n\nThe watchman's lantern passed by the gap in the door. I never saw what was inside the chest.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I touched the brass ring and stopped. Caught opening a lock, I would have no excuse."
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Tuck the ledger inside my coat and leave the room",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I put the ledger and the yellowed sheet inside my coat and shut the chest. As I opened the door, the watchman's lantern was coming down the corridor. I pressed myself behind the jars beside the room.\n\nThe lantern paused in front of the room, then moved on. My heart pounded in my throat.\n\nThree things were inside my coat. The true manifest, my father's one line, and the number 317. Now all that was left was deciding where to hold them out.",
+            "flag": "took-ledger"
+          },
+          {
+            "id": "7B",
+            "label": "Memorize the numbers and close the chest",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I took out the ledger and ran my eyes over it from start to finish. Ginseng three hundred geun. Silver six hundred nyang. Shipped to Tsushima. Instructor Yi Seokchae three hundred nyang, Deputy Jeong Eungsu two hundred nyang. I spoke the numbers three times, and my father's line with them.\n\nI put the ledger back and locked the chest. Numbers alone would convince no one, but without a stolen ledger I was no thief either.\n\nAs I opened the door, the watchman's lantern was coming down the corridor. I pressed myself behind the jars.\n\nThe lantern lingered before the room, then passed. The chest stayed where it was.",
+            "flag": "memorized-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "11th month, day 19, 10 p.m. · bank of the back stream",
+        "situation": "A little past ten at night, I was keeping low in the reeds of the back stream. A small ferry boat came quietly over the black water. From the warehouse side three men came walking out with a crate on their shoulders. Three crates wrapped in hemp cloth. I held my breath.\n\nIn the ferry boat stood the Tsushima official Sakon. And the man walking out of the warehouse shadow behind him was... Instructor Yi Seokchae. He did not get in the boat. Standing on the bank, he spoke low.\n\n\"When the sun rises tomorrow, the deputy comes from Dongnae to check the tags. If these crates leave the stream before that, only radish is left in the warehouse.\"\n\nSakon nodded. \"And Mun Dohyeon?\"\n\n\"That interpreter liked going into the water. Your man handled it well.\" The instructor's voice was flat. \"Six years ago there was a fellow like him too. What was his name. Han... Manseok, was it. His son has sharp eyes too.\"\n\nOne of the men lowering a crate stumbled and the crate tipped. A few dry roots dropped from the gap onto the water. Ginseng. Sakon laughed shortly. \"Joseon interpreters do carry precious things about.\"\n\nThe lantern swung this way. I sank lower among the reeds. If they caught me here, my road ends in this water.",
+        "visual_prompt": "1712 Joseon Waegwan back stream at night, three men loading burlap-wrapped crates onto a small wooden ferry boat, a Japanese official standing in the boat, a Korean official on the bank pointing, a teenage interpreter hiding in reeds, lantern on black water, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "river",
+          "lantern",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Hold my breath and fix the boat's mark and crate count in my mind",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "A wooden tag carved with 'three' hung on the bow. Three crates. The mooring rope was some twenty paces, and the ebb tide was well out. At half past ten the water is lowest. The boat leaves the stream then.\n\nThe lantern swung once around the reeds and went back. I pressed my fingers into the dirt without even breathing out. I had to remember this moment.\n\nThe boat began to move. I crawled out of the reeds toward the Waegwan wall. My chest felt about to burst.",
+            "flag": "watched-loading"
+          },
+          {
+            "id": "8B",
+            "label": "Climb secretly onto the back of the boat",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I burst out of the reeds, hooked my arm over the stern of the ferry, and hauled myself up. The boat tilted a little, but the stream was louder.\n\nOn the boat were only the three crates and two of Sakon's servants. Sakon and the instructor stayed on the dock. The servants had their heads down re-tying the crates.\n\nI lay flat under the crates and felt along the corner of one. The straw was wet. Pushing my fingers into the gap, I caught a dry root. Ginseng.\n\nThe boat came out into the middle of the stream. Water scraped under the hull. Now there was nowhere to get down to.",
+            "flag": "aboard-boat"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "11th month, day 19, 11 p.m. · north wall",
+        "situation": "Outside the Waegwan's north wall runs the road where the Dongnae soldiers patrol at night. The high plank wall stood between me and them. Senior O Deukgu had told me once: knock the planks inside the wall in the right order at night, and the patrol outside knows the signal. The gatekeeper will not open the gate at night without it.\n\nThe signal comes in three parts. You knock the four boards along the wall in the order the light falls on them, and they take it outside for 'one of ours.' Get it wrong and no one answers.\n\nI pressed my ear to the wall. Outside, the soldier's footsteps were coming slowly closer.",
+        "visual_prompt": "1712 Joseon Waegwan high wooden plank wall at night, a teenage Korean interpreter pressing his ear to the wall and tapping wooden boards with his knuckles, faint lantern glow along the top of the fence, winter sea mist and moonlight, closeup of hands on old planks, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "gate",
+          "shadow",
+          "hands",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Knock the four boards in the order the light falls on them to send the gate signal.",
+          "hint": "Press them in the order they light. (Keyboard: 1–4, Enter)",
+          "data": {
+            "rounds": [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                3,
+                1,
+                0,
+                2
+              ]
+            ],
+            "tapLabel": "Board"
+          },
+          "win": {
+            "text": "When I knocked the last board, a low voice came back from outside the wall. \"...Dongnae soldier Choe Subong. Who's there.\"\n\n\"Interpreter Hansae! Three crates are going out by the back stream right now. Ginseng!\"\n\nA short silence. The footsteps came right up against the wall. \"Before the dawn fair, I'll bring the deputy in. Hold onto those crates until then.\"\n\nThe steps moved away. I leaned my forehead on the wall and gulped air. I was not alone anymore.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "called-guard"
+          },
+          "lose": {
+            "text": "I must have knocked in the wrong order, because nothing came back from outside the wall. The footsteps simply passed by.\n\nI pressed my forehead to the wall and held my breath. When dawn comes, I will have to meet this with words.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I raised my hand to the boards and lowered it. I didn't even know who was out there; I could not send a signal carelessly."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Run to the back stream and try to hold the ferry boat",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I ran along the wall down to the back stream. The sound of the ebb tide filled my ears. The ferry boat was sliding slowly toward the middle of the stream. Two of Sakon's servants clung to the crates on board.\n\nOne beat late and that boat is past the mouth of the stream.\n\nI snatched up the mooring rope left on the dock. My arm felt like it would come out of its socket, but the rope was still in my hand.",
+            "flag": "ran-to-creek"
+          },
+          {
+            "id": "9B",
+            "label": "Wake Senior O Deukgu and go together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I ran to the interpreter quarters and knocked on O Deukgu's door. He opened it without even lighting a lamp.\n\n\"The back-stream boat. The crates are going out right now.\"\n\nO Deukgu pulled a coat over his sleeping clothes and nodded once instead of answering. \"I'll go to the mouth of the stream first. If the boat gets past the mouth, it's finished.\"\n\n\"Senior, what about me?\"\n\n\"You hold the boat. Don't let go of the rope. That was what your father did best.\"\n\nHe vanished into the dark.",
+            "flag": "brought-odeuk"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "11th month, day 19, midnight · back-stream dock",
+        "situation": "Around midnight, the stream fell to its lowest. The ferry boat was tied to a dock post, but the current pulled at the rope and turned the boat slowly. As the water dropped, the rope wound round the post was unwinding one coil at a time.\n\nFrom the boat one of Sakon's servants shouted urgently. \"The ebb's turning! Haul it out now!\"\n\nPull the rope in the one beat when the ebb is lowest and the current stops, and the boat stays against the dock. Miss it and the boat drifts to the stream mouth.\n\nI wrapped the rope around both arms. The skin of my palms tore red. Nothing could be heard but the water and my own breath.",
+        "visual_prompt": "1712 Joseon Waegwan back stream dock at midnight, a teenage Korean interpreter with rope around his forearms straining to hold a wooden ferry boat against the ebbing tide, three crates on the boat, two Japanese servants shouting, moonlit black water, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "river",
+          "hands",
+          "shadow",
+          "water"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "When the ebb is lowest, pull the rope to hold the ferry boat.",
+          "hint": "Press when the marker is in the green zone in the middle. (Keyboard: Space/Enter)",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2200
+          },
+          "win": {
+            "text": "As I hauled on the rope, the ferry boat struck the dock post with a thud and stopped.\n\nI had caught exactly the beat when the current stopped. I wound the rope twice more round the post and sat down on it with my whole body. The servants on the boat shouted, but they could not push the boat off with their feet.\n\nThe three crates were still in this stretch of water.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "held-boat"
+          },
+          "lose": {
+            "text": "I was one beat late pulling the rope. The current slipped the rope loose and pushed the ferry boat out toward the middle of the stream. I lost the end and sat down in the water.\n\nLuckily, the ebb turned at the stream mouth. The boat caught on a shallow shoal and stopped, and Sakon's servants, tired of trying to push it, crouched down on the bank.\n\nAll night the boat stayed there.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I could not bring my hands to the rope. Two of Sakon's servants were looking down at me from the boat."
+          }
+        },
+        "echoes": [
+          {
+            "flag": "kept-plank",
+            "label": "The writing on the plank",
+            "line": "I had pried loose the plank that Mun Dohyeon scratched with his nail on the stream post.",
+            "choice": {
+              "id": "10C",
+              "label": "Take out the plank I pried loose and show it",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 3
+              },
+              "outcome_text": "I pulled the plank from inside my coat and held it out into the dark. In the moonlight the scratched letters were sharp. 'No. 317 three crates — 600 nyang silver — 10 p.m., back-stream boat.'\n\nA torch came nearer out of the dark. Dongnae soldier Choe Subong. He held the flame close and read. \"...Mun Dohyeon's hand?\"\n\n\"Tomorrow — no, the night before he died. He scratched it here.\"\n\nChoe Subong's face hardened. \"This goes to Dongnae as it is.\" He took the plank and tucked it into his coat."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Open one crate, grab a handful of ginseng, and keep the boat tied",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I leapt onto the boat and pushed back the straw on one crate's lid. A bundle of dry roots spilled out. Not radish. Not one of them — all ginseng.\n\nA servant grabbed at me, but I clutched a fistful of roots and dropped off the boat. My knee hit hard, but roots were in my hand.\n\nSakon stood at the end of the dock looking down at me. \"Joseon interpreter. What do you mean to do with that?\"\n\n\"Show it to the Dongnae deputy.\"\n\nHe tilted his head slightly instead of answering.",
+            "flag": "grabbed-ginseng"
+          },
+          {
+            "id": "10B",
+            "label": "Tie the boat tightly to the dock and wait for dawn",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I wound the rope round the post three times, tied it off, and set a stone on top.\n\nThe boat could not get two paces from the dock. Sakon's servants glared at me from the boat, but they did not have the nerve to climb down and push me away.\n\nI sat at the end of the dock and watched the sky turn toward dawn. When dawn comes, the deputy comes.\n\nThe ledger inside my coat was heavy.",
+            "flag": "tied-boat"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "11th month, day 20, before dawn · Waegwan yard",
+        "situation": "Before dawn, people gathered in the Waegwan yard. Instructor Yi Seokchae stood in the middle holding a lantern high. Beside him stood Deputy Jeong Eungsu, and the soldier Choe Subong. Choe Subong glanced at me once, then lowered his eyes.\n\n\"Deputy. Last night the interpreter Hansae searched the warehouse and made off with three crates. He meant to load them on the back-stream boat and run. I stopped it.\" The instructor pointed at me. \"His father was stripped of his post six years ago for the same thing, falsifying a manifest. Blood can't lie.\"\n\nEvery eye turned on me. Deputy Jeong Eungsu swallowed dry. \"Instructor, that is too much. Hansae — tell us yourself what you did last night.\"\n\nAt the end of the yard, the ferry boat that had hung on the shoal all night had been dragged up. The three crates were still on it.",
+        "visual_prompt": "1712 Joseon Waegwan courtyard before dawn, an official holding a lantern high pointing at a lone teenage interpreter, a royal clerk and a military officer watching in tense silence, a ferry boat with three crates dragged into the yard, cold blue light, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "lantern",
+          "dawn",
+          "people",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Step into the middle of the yard and tell what I saw last night exactly",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I stepped past the instructor's hand to the front. \"Deputy. The instructor has it backwards. It was not I who took the crates out to the back stream last night.\"\n\n\"Then who?\"\n\n\"Crate No. 317. The tag says dried radish, but what's inside is ginseng. At ten last night the instructor and the Tsushima official Sakon loaded it onto the boat themselves.\"\n\nThe yard went quiet. The smile thinned on the instructor's face. \"...Deputy. The boy bailed water all night and lost his mind.\"\n\nThe deputy looked at me a long while, then pointed toward the warehouse. \"No. 317. Put that crate here now.\"",
+            "flag": "spoke-truth"
+          },
+          {
+            "id": "11B",
+            "label": "Play along with the instructor and suggest opening crate No. 317",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "\"...Deputy. I did touch the crate last night. But I wasn't trying to steal it. The weight was wrong.\"\n\nThe instructor narrowed his eyes. \"What?\"\n\n\"Crate No. 317. The tag says dried radish, but it weighed fourteen geun. Eight is plenty for dried radish.\"\n\nDeputy Jeong Eungsu turned his head. \"Instructor. We had better check.\"\n\nThe instructor's lips twitched. \"Deputy, the boy handled the crate. Whatever comes out, it will be the same as if he made it.\"\n\nThe deputy called the warehouse keeper instead of answering.",
+            "flag": "played-dumb"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "11th month, day 20, daybreak · the table in the yard",
+        "situation": "People crowded in front of the warehouse. The three crates were moved to the middle of the yard, and Deputy Jeong Eungsu laid the manifest ledger and a red ink pad on the table. \"Hansae. Stamp the confirmation of the tag check with your own hand. You were the last to check it, so answer for it with your seal.\"\n\nOn the table lay a small wooden seal carved with my name. 'Interpreter Hansae.' Until a month ago my name was only a word the eye slid past in the corner of a tag.\n\nThe instructor stood close behind me. \"Stamp it. Where will you get insisting on ginseng crates.\" His words touched the back of my neck.\n\nThe seal in my hand was cold at the fingertips. The moment it came down, the numbers on the manifest became a document of the state.",
+        "visual_prompt": "1712 Joseon Waegwan courtyard at daybreak, a teenage interpreter holding a carved wooden seal over a cargo ledger beside a red ink pad, a royal clerk watching, an official glaring behind him, three crates on the ground, warm dawn light, closeup, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ink",
+          "table",
+          "closeup",
+          "dawn"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp my seal in the interpreter's confirmation box on the manifest.",
+          "hint": "Drag the seal to the box, then press and release when the mark is centered.",
+          "data": {
+            "x": 0.6,
+            "y": 0.6,
+            "pressLabel": "Interpreter Hansae"
+          },
+          "win": {
+            "text": "The seal came down squarely in the box. Red characters: 'Interpreter Hansae.' The deputy picked up the ledger.\n\n\"That's done. Your seal is on it, so your words answer for it too.\"\n\nI stopped my hand on the No. 317 line. Now that the seal was down — what was I going to say next.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "stamped"
+          },
+          "lose": {
+            "text": "The seal landed outside the box and the characters smeared. 'Interp—' could be read and 'Hansae' was blurred. The deputy pushed a fresh sheet over.\n\n\"Stamp it again. There's no hurry.\"\n\nBehind me the instructor laughed softly.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I did not pick up the seal. The deputy looked at me a moment, then took the seal himself and wrote my name beside the paper."
+          }
+        },
+        "echoes": [
+          {
+            "flag": "kept-letter",
+            "label": "The dead Mun Dohyeon's letter",
+            "line": "The letter Senior Mun Dohyeon hid under the false bottom of his desk drawer was inside my collar.",
+            "choice": {
+              "id": "12C",
+              "label": "Take out Mun Dohyeon's letter and hand it to the deputy",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 4
+              },
+              "outcome_text": "I took the paper with the broken seal from inside my collar and spread it before the deputy. \"A letter from Senior Mun Dohyeon, who died ten days ago. It came from under his desk.\"\n\nThe deputy read it aloud. \"'On the day of the fair, do not open cargo tag No. 317, three crates of ginseng. Your name is already on the manifest.'\"\n\nThe yard stirred. The deputy studied the seal and the hand a long while, then turned his head toward the instructor. \"Instructor. I was told the interpreter who wrote this letter drowned ten days ago.\"\n\nThe blood left the instructor's face. \"...The writing of a dead man has no force.\"\n\nThe deputy folded the letter into his coat and said, \"Then let us open the crate and see."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Stamp the seal and call for crate No. 317 to be opened here",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "After stamping, I walked to crate No. 317 and called the warehouse keeper.\n\n\"Deputy. You should open this crate first. The tag says dried radish, but the weight is fourteen geun.\"\n\nThe instructor laughed dryly. \"Fine, open it. You opened it, so you answer for it.\"\n\nWhen the deputy nodded, the keeper came over with a tool for pulling nails. People crowded in a circle.\n\nOne nail, then two. The lid lifted.",
+            "flag": "demanded-open"
+          },
+          {
+            "id": "12B",
+            "label": "Avoid their eyes, write 'dried radish,' and stamp the seal",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I took up the brush and wrote in the ledger. 'No. 317, dried radish, three crates, nothing wrong.' Then I pressed the seal down hard.\n\nThe deputy nodded. \"Good work.\" The instructor patted my shoulder lightly. His fingertips were cold as ice.\n\nBut before the deputy closed the ledger, he added one thing. \"By the way, a boat was found hung up at the stream mouth at dawn and dragged up. Three crates were on it. No such cargo on the tags — do you know whose it is?\"\n\nThe instructor's hand stopped on my shoulder. Cold sweat ran down my back.",
+            "flag": "stamped-lie"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "11th month, day 20, dawn · yard before the warehouse",
+        "situation": "The warehouse keeper pulled the nails and lifted the lid. Thirty people in the yard stopped breathing at once.\n\nGinseng filled it. Dry yellow roots layered over straw, glistening like oil in the first morning sun. The first crate was so. The second, the third, the same. Three hundred geun.\n\n\"...Ginseng!\" the keeper cried. People murmured. The face of Instructor Yi Seokchae went white.\n\nThen Deputy Jeong Eungsu stepped forward and slammed the lid shut. \"This crate is seized by Dongnae. Take the interpreter Hansae to the office.\"\n\n\"Deputy...?\"\n\n\"Not content with stealing crates in the night, you packed them with ginseng and falsified the tags — and you mean to pin that on us?\" The deputy's eyes were not yesterday's eyes. He did not look at me. He met the instructor's eyes, briefly. That one glance was enough. The deputy was on the same side.\n\nThe soldier Choe Subong seized my arm. But his hand had no strength in it, and the voice that reached my ear was very small. \"...The Dongnae magistrate comes into the Waegwan this morning to inspect the fair. Hold out until then.\"",
+        "visual_prompt": "1712 Joseon Waegwan courtyard at dawn, an open crate overflowing with dried ginseng roots, a royal clerk slamming the lid shut and pointing at a young interpreter held by a soldier, an official standing pale, murmuring crowd, morning light, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "gate",
+          "people",
+          "dawn",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Shake off the soldier's hand and shout to the people in the yard",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I shook off Choe Subong's hand, stepped into the middle of the yard, and shouted. \"Warehouse keepers, merchants, boatmen! Crate No. 317 was entered as dried radish! Who changed it to ginseng? The ones who loaded it on the back-stream boat at ten last night were Instructor Yi Seokchae and the Tsushima official Sakon!\"\n\nThe instructor roared. \"You lunatic! Shut his mouth!\"\n\nBut the warehouse keepers stepped back. \"...Last night this crate weighed fourteen geun. Too heavy for dried radish.\" When one spoke, another opened his mouth. \"The instructor kept the warehouse key on himself at night, not with us.\"\n\nThe deputy's face stiffened. The eyes in the yard were on my side now.",
+            "flag": "spoke-crowd"
+          },
+          {
+            "id": "13B",
+            "label": "Keep my mouth shut and wait for the magistrate",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I closed my mouth. Words crowded my throat, but with the deputy and the instructor moving together, anything I said went into the water.\n\nChoe Subong pulled me into a side room beside the warehouse. Before locking the door he said very quietly, \"The magistrate is coming soon. Until then, say nothing. Words are what living men speak.\"\n\nThe room was dark. Outside people came and went, and the sound of crate lids closing came several times. I pressed the ledger inside my coat with my hand.",
+            "flag": "kept-quiet"
+          },
+          {
+            "id": "13C",
+            "label": "Take the true manifest from my coat and spread it in the yard",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I pulled the palm-sized ledger from my coat and spread it in the middle of the yard. Its cover read 'True Manifest.'\n\n\"Deputy. Senior Mun Dohyeon hid this ledger in a chest. Ginseng three hundred geun, silver six hundred nyang, shipped to Tsushima. The tags say dried radish, but the true manifest was always this.\"\n\nThe deputy snatched the ledger and flipped it, then stopped at the last page. I watched where he stopped. 'Deputy Jeong Eungsu, two hundred nyang.'\n\nThe yard went quiet. The deputy's lips trembled. \"...This is forged. Forged.\"\n\n\"Whether it is forged, the Dongnae magistrate will see when he looks.\"",
+            "flag": "showed-ledger",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "11th month, day 20, morning · Waegwan yard",
+        "situation": "As the sun broke over the wall, the Waegwan gate swung open. The Dongnae magistrate came in with ten soldiers. The inspection before the fair happened every year, but this year the magistrate came himself. It was thanks to Choe Subong, who had run through the night.\n\n\"I heard the Waegwan was in an uproar three days before the fair.\" The magistrate walked the yard once. \"The drowning of the interpreter Mun Dohyeon, and the tale that the interpreter Hansae moved the crates. Let us finish all of it here.\"\n\nThe instructor bent deep at the waist. \"Magistrate. This interpreter Hansae robbed the warehouse in the night and swapped the crates. I saw it myself.\" The deputy bowed too. \"The crates are seized by Dongnae.\"\n\nThe magistrate looked down at me. \"Hansae. Have you anything to say?\"\n\nThe yard waited for my answer. I felt inside my coat.",
+        "visual_prompt": "1712 Joseon Waegwan courtyard in morning light, a Korean magistrate in a black official hat with ten soldiers confronting two bowing officials, a teenage interpreter standing upright before him, open ginseng crates on the ground, watching crowd, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "gate",
+          "people",
+          "morning",
+          "shadow"
+        ],
+        "echoes": [
+          {
+            "flag": "took-silver",
+            "label": "The pouch of silver from Tokuemong",
+            "line": "The leather pouch Tokuemong had given me to look away from the tags was still inside my sleeve.",
+            "choice": {
+              "id": "14C",
+              "label": "Hold out the silver pouch Tokuemong gave me before the magistrate",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 4,
+                "reputation": 3
+              },
+              "outcome_text": "I pulled the leather pouch from my coat and poured it out on the yard. Ten silver coins rang across the planks. Pressed into the leather bottom was the mark of the Tsushima merchant Tokuemong.\n\n\"At dusk yesterday, Tokuemong gave me this to look away when I checked the tags. I took it. So I am guilty too.\"\n\nThe magistrate picked up one coin. \"Tokuemong. The Tsushima merchant who trades at the fair.\"\n\nThe instructor's face stiffened. \"Magistrate, that merchant has traded fairly at every Waegwan fair...\"\n\n\"Fairly? With ginseng written down as radish?\" The magistrate looked down at the instructor."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Tell everything I saw from last night to this morning, start to end",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I began with the one sheet of paper from Mun Dohyeon's drawer at dawn, the weight of crate No. 317, the talk I heard by the back stream, the ferry boat at ten at night — in order.\n\n\"Three hundred geun of ginseng for six hundred nyang of silver. The instructor wrote 'radish' over the tag, and the deputy checked the manifest. Senior Mun Dohyeon found out and died by the back stream ten days ago.\"\n\n\"Have you evidence?\"\n\nI pointed at crate No. 317. \"It is in the yard. A crate full of ginseng.\"\n\nThe magistrate turned his head. The warehouse keeper opened the lid again. In the morning sun the ginseng glistened.\n\nThe magistrate looked at the deputy. \"Deputy. You said a moment ago you seized this crate. Why seize it?\" The deputy's answer caught in his throat.",
+            "flag": "told-all"
+          },
+          {
+            "id": "14B",
+            "label": "Keep my mouth shut before the magistrate too",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "I closed my mouth. Said nothing at all.\n\nThe instructor smiled in satisfaction. The deputy spoke for him. \"Magistrate, the boy is eighteen and frightened out of his tongue. I will deal with him at the office.\"\n\nThe magistrate looked at me a long while, then nodded. \"Do so.\"\n\nThe soldiers pulled my arm. Dragged out, I looked back — the warehouse keepers had their heads bowed. The ledger inside my coat was still pressing at my waist.",
+            "flag": "silent-court"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "11th month, day 20, morning · Waegwan yard",
+        "situation": "The magistrate had the instructor's and the deputy's official caps taken off. The people in the yard held their breath. As the soldiers began searching warehouse and quarters, two large crates covered in straw came out of the Tsushima residence courtyard. The ginseng that had left the crates last night. Sakon stepped back saying, \"Tsushima paid silver and received goods, that is all,\" but the magistrate pushed a single document before him. \"A Joseon interpreter died inside the Waegwan. Dongnae will enter that in the record.\"\n\nThe magistrate turned to me. \"Hansae. If you had not opened your mouth today, nothing but radish would have been left in this Waegwan. Now — what will you do.\"\n\nThe instructor, wedged between soldiers, was still glaring at me. The deputy stood with his head bowed deep. Mother's medicine bill, my father's name — all of it hung on this one answer.",
+        "visual_prompt": "1712 Joseon Waegwan courtyard in bright morning, soldiers leading two disgraced officials away with hats removed, a teenage interpreter before the magistrate, a clerk holding a ledger, open ginseng crates on the ground, winter sunlight over tiled roofs, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "light",
+          "hope",
+          "crowd",
+          "gate"
+        ],
+        "echoes": [
+          {
+            "flag": "told-odeuk",
+            "label": "What O Deukgu knew",
+            "line": "Senior O Deukgu was the man who locked the warehouse the night Mun Dohyeon died. He had chosen my side.",
+            "choice": {
+              "id": "15C",
+              "label": "Call Senior O Deukgu to testify about the year my father died",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -1,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "I called Senior O Deukgu. He walked out before the people and knelt.\n\n\"Magistrate. The same thing happened six years ago. Interpreter Han Manseok found out that ginseng had been changed to radish and reported it, and was charged with forging the manifest. The man who checked the manifest then was Deputy Jeong Eungsu.\"\n\nThe deputy's shoulder flinched. \"And ten days ago, the man who locked the warehouse door the night Mun Dohyeon died was me. The instructor ordered it. That night I was afraid... I locked the door.\"\n\nO Deukgu put his forehead to the ground. \"Han Manseok's false charge and Mun Dohyeon's death were both made by the two men standing here.\"\n\nThe magistrate said nothing for a long time. The yard was silent."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Submit the true manifest and stay on as Dongnae's interpreter",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I knelt before the magistrate and held up the true manifest from Mun Dohyeon's chest and my father's note. \"Here is the true manifest. Ginseng three hundred geun, silver six hundred nyang.\"\n\nThe magistrate studied the ledger a long while. \"Han Manseok. The interpreter who was said to have forged a manifest six years ago — his name is here. The son has restored the father's name.\"\n\nHe called the warehouse keeper. \"Tell Dongnae. Lift the dismissal of Han Manseok, and give Hansae the seal of a full interpreter. Strip the instructor and the deputy and send them under guard.\"\n\nThe deputy did not lift his head as they took him away. I looked up at the winter sunlight caught in the eaves. As long as there were tags and scales, no one could call ginseng radish.",
+            "flag": "walked-out"
+          },
+          {
+            "id": "15B",
+            "label": "Say nothing, take the silver and a small seat, and step back",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I bowed my head instead of answering. \"...I will only stay an interpreter.\"\n\nThe magistrate looked at me a long while, then nodded. \"So be it. The crates are seized.\"\n\nThat afternoon the deputy, in exchange for leaving out of the record that I had searched the warehouse in the night, put five nyang of silver in my hand. My seat as interpreter stayed as it was.\n\nI walked out of the Waegwan and along the shore at Choryang. The water came in and went out as if nothing had happened. My father's name stayed a stain above the manifest.",
+            "flag": "walked-away"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "waegwan-interpreter",
+      "title": "Father's First Draft",
+      "hint": "Rub the mud off the stream post to read its message, take the true ledger from Mun Dohyeon's chest, and stack four or more honest choices before you stand before the magistrate.",
+      "condition": {
+        "min_stats": {
+          "reputation": 54
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The Name of Han Manseok",
+      "description": "The magistrate read the last page of the true manifest and had the instructor and deputy sent under guard. The charge of 'forging a manifest' pinned on Han Manseok six years ago was struck from the record that day. The ginseng found in the Tsushima quarters went back to the Dongnae storehouse, and official Sakon was handed a document recording that a Joseon interpreter had died inside the Waegwan. On the first day of the winter fair, Hansae, now wearing a full interpreter's seal, took cargo tag No. 317 in hand first. No one could add a stroke to it anymore. Mother's medicine bill was never late again.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "jo-ledger"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Youngest Interpreter Who Restored the Manifest",
+        "description": "The magistrate had Instructor Yi Seokchae and Deputy Jeong Eungsu stripped of their caps and handed to the soldiers. The three hundred geun of ginseng from crate No. 317 went back to the crown's storehouse, and the merchant Tokuemong was thrown out of the fair. Mun Dohyeon's death was entered in the record again — no longer an accident in the water. At eighteen, Hansae became the youngest full interpreter at the Waegwan. On fair day he stood at the warehouse gate with one tag in his hand. That the fingers which wrote 'radish' were still free here became, at last, something he could bear.",
+        "condition": {
+          "min_stats": {
+            "reputation": 54,
+            "luck": 54
+          }
+        }
+      },
+      "normal": {
+        "title": "The Dawn of the Fair",
+        "description": "The magistrate dismissed the instructor and deputy and said he would look into it again in three days. The Tsushima side insisted they had only paid silver, and only half the ginseng in the quarters was found. Still, crate No. 317 and the true manifest stayed in the Dongnae storehouse. Hansae went on working as the youngest interpreter at the Waegwan. From then on, whenever he took a cargo tag, he made a habit of scraping the word 'radish' with his fingernail. That winter, not one crate at the Waegwan was billed as radish when it held ginseng.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "Ginseng Written Down as Radish",
+        "description": "In the Dongnae record, crate No. 317 was entered that day as 'dried radish, nothing wrong.' Beside it went one line: the interpreter Hansae robbed the warehouse at night. That winter Instructor Yi Seokchae gained a bigger house in the Waegwan, and Deputy Jeong Eungsu kept the documents of Dongnae in his hand. Hansae was driven out of his post and drifted into the dockside porters of Choryang. One day, when ginseng smell rose from a crate unloaded on the shore, he could say nothing at all. The words he had swallowed floated on the water all that winter.",
+        "condition": {}
+      }
+    }
+  }
+}

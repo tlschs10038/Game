@@ -1,0 +1,1189 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-29",
+    "date": "2026-12-29",
+    "generated_at": "2026-12-29T04:30:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1712년 동래 왜관, 물표를 읽는 막내 소통사",
+    "meta_description": "1712년 동래 왜관. 무 세 상자라 적힌 상자에서 인삼 냄새가 났다. 열여덟 막내 소통사 한새가 익사한 선배의 편지를 받아 든다.",
+    "keywords": [
+      "1712년 동래 왜관",
+      "막내 소통사",
+      "무로 적힌 인삼",
+      "물표 위조",
+      "시대 빙의"
+    ],
+    "og_title": "1712년 동래 왜관, 물표를 읽는 막내 소통사",
+    "og_description": "열흘 전 익사한 선배가 편지를 남겼다. '네 이름이 이미 물목에 적혀 있다.' 개시 사흘 전, 왜관의 물표와 저울이 거짓말을 시작한다. 열다섯 장면의 조선 왜관 미스터리.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-29"
+  },
+  "sns_promo_post": {
+    "text": "1712년 동래 왜관. 무 세 상자라 적힌 상자에서 인삼 냄새가 났다. 열여덟 막내 소통사 한새의 개시 사흘 전. #살아본적없는오늘 #동래왜관 #소통사",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#동래왜관",
+      "#소통사"
+    ]
+  },
+  "game_data": {
+    "era_title": "1712년 동래 왜관, 물표를 읽는 막내 소통사",
+    "era_hook": "무 세 상자라고 적힌 상자에서, 인삼 냄새가 났다.",
+    "era_intro": "1712년 11월, 경상도 동래부 초량 왜관.\n\n바다에서 부는 첫 겨울 바람이 왜관 담장을 넘어온다. 이 담 안에는 대마도 사람들이 산다. 조선 상인과 대마도 상인이 물건을 사고파는 개시(開市)가 사흘 뒤로 다가오자, 창고마다 짐이 쌓이고 마당마다 사람이다.\n\n나는 왜관에서 소통사로 일하는 열여덟 한새. 소통사가 뭐냐면, 조선 사람과 대마도 사람 사이에 오가는 말을 옮기는 통역이다. 나는 왜말을 아버지에게 배웠다. 물표에 적힌 낱말 하나 때문에 목이 달아나는 자리니, 말이 곧 목숨이었다.\n\n아버지 한만석도 소통사였다. 여섯 해 전, 인삼을 무로 바꿔 적었다는 누명을 뒤집어쓰고 파직됐고, 그해 겨울 눈 오는 날 돌아가셨다. 어머니는 그 뒤로 기침이 잦아졌고, 약값은 늘 두 달 치씩 밀린다.\n\n열흘 전에는 전임 소통사 문도현 선배가 왜관 뒷개울에서 떠오른 채 나왔다. 사람들은 술에 취해 발을 헛디뎠다고 했다. 나는 그 빈자리를 물려받아 이 자리에 앉았다.\n\n그런데 오늘 새벽, 문도현의 책상 서랍 밑판에서 봉한 종이가 튀어나왔다. 겉에 적힌 이름은 내 것이었다.",
+    "era_visual_style": "1712 late Joseon Dongnae Waegwan, a Japanese-style walled compound in winter, young Korean interpreter in hemp hanbok, wooden cargo crates, lanterns, sea mist, ink and paper manifests, cinematic historical thriller",
+    "visual_era": "joseon",
+    "trending_keywords_used": [
+      "1712년 동래 왜관",
+      "무로 적힌 인삼",
+      "막내 소통사"
+    ],
+    "starting_stats": {
+      "health": 39,
+      "wealth": 35,
+      "luck": 42,
+      "reputation": 36
+    },
+    "game_over_reason": "물목을 속인 소통사는 왜관 물속에 이름도 없이 묻힌다. 네 인장이 찍히면 끝이다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "1712년 11월 19일 새벽 · 소통사 처소",
+        "situation": "종이는 방금 접은 것처럼 보드랍게 봉해져 있었다. 하지만 봉랍에 찍힌 도장은 문도현의 것이었고, 그가 죽은 지는 벌써 열흘째였다. 나는 손끝으로 봉한 곳을 뜯었다.\n\n'한새에게. 개시 날 317호 인삼 상자 셋을 열지 마라. 네 이름이 이미 물목에 적혀 있다. — 문도현'\n\n창밖으로 왜관 불침번의 등불이 지나갔다. 열흘 전, 훈도는 문도현이 술에 취해 빠졌다고 했다. 그런데 술 취한 사람이 죽기 전날 밤에, 내 이름을 붙여 봉한 편지를 써서 책상 밑판에 감춰 두겠는가.\n\n문도현은 늘 말했다. '소통사는 말을 옮기는 놈이 아니라, 말이 새지 않게 막는 놈이다.' 그가 마지막으로 내게 남긴 말이 이런 종이 한 장이었다.\n\n복도 끝에서 발소리가 났다. 훈도 이석채의 목소리였다. \"한 소통, 아직 자리에 있나?\"",
+        "visual_prompt": "1712 Joseon Dongnae Waegwan interpreter quarters at dawn, an eighteen-year-old Korean interpreter in a hemp hanbok holding a freshly opened sealed letter by candlelight, wooden desk with open drawer, cold blue winter light through paper window, tense closeup, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "hands",
+          "closeup"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "편지를 품에 감추고 문도현의 책상을 뒤진다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "나는 편지를 접어 옷깃 안쪽에 찔러 넣고, 문도현의 책상을 샅샅이 뒤졌다. 서랍을 빼자 밑판에 못을 박았던 자리가 뭉개져 있었다. 편지를 감춰 둔 흔적이었다.\n\n종이 한 장도 함께 나왔다. 물목 초(物目草)였다. '인삼 삼백 근'이라 적힌 줄이 검은 먹으로 굵게 그어져 있고, 그 옆에 다른 글씨로 '말린 무 삼백 근'이라고 덧쓰여 있었다.\n\n문이 열렸다. 훈도 이석채가 등불을 들고 서 있었다. \"뭐 하는 거지?\"\n\n\"사흘 뒤 개시 물목을 미리 보려고요. 선배가 보던 것이니 제가 마저 봐야 하지 않겠습니까.\"\n\n훈도는 내 손과 책상을 번갈아 보더니 빙긋 웃었다. \"성실하군. 그 성실함이 너를 물에 빠뜨리지 않으면 좋겠어.\"",
+            "flag": "kept-letter"
+          },
+          {
+            "id": "1B",
+            "label": "편지를 훈도 이석채에게 그대로 올린다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "나는 편지를 들고 문을 열었다. 훈도 이석채는 촛불을 든 채 내가 내미는 종이를 내려다봤다. 읽는 동안 그의 얼굴은 아무렇지도 않았다.\n\n\"문도현이 술주정에 남긴 글이군. 죽은 놈은 살아생전에도 남의 이름을 끌어들이는 버릇이 있었어.\"\n\n그는 종이를 촛불에 댔다. 불이 봉랍부터 천천히 먹어 올라갔다.\n\n\"한 소통. 네 선배처럼 되고 싶지 않으면 물목 대조만 해라. 깊이 보지 말고.\"\n\n재가 바닥에 떨어졌다. 나는 고개를 숙였다. 편지는 사라졌지만, 그 한 줄은 눈에 박혀 떨어지지 않았다. '네 이름이 이미 물목에 적혀 있다.'",
+            "flag": "gave-letter"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "1712년 11월 19일 오전 · 왜관 청사",
+        "situation": "왜관 청사에는 벌써 사람이 가득했다. 별차 정응수가 탁자 위에 물목 대장을 펼쳐 놓고 줄마다 붓으로 표를 잡고 있었다. 탁자 끝에는 물표가 수북했다. 개시가 사흘 뒤면, 그 물표를 상자와 하나씩 맞춰 보는 일이 남았다.\n\n훈도 이석채가 내 어깨를 두드렸다. \"한 소통. 오늘부터 물표와 상자 대조는 네가 맡아라. 문도현이 하던 일이니 익숙할 거야.\"\n\n별차가 고개를 들었다. \"훈도님, 이 아이는 이 자리에 온 지 한 달도 안 됐습니다.\"\n\n\"그래서 좋아. 아직 아무에게도 물들지 않았으니까.\" 훈도가 웃었다. \"허나 물목 초에 이미 네 이름이 소통사로 적혀 있더군. 문도현이 빈칸에 미리 넣어 둔 모양이야.\"\n\n청사를 나서자 오득구 선배가 복도 끝에서 나를 기다리고 있었다. 나를 이 자리에 데려온 사람이다. 그는 낮게 물었다. \"문도현이 뭘 남기고 갔나. 네가 새벽에 서랍을 뒤졌지.",
+        "visual_prompt": "1712 Joseon Waegwan office in Dongnae, a stern clerk in a dark official robe at a long table covered with cargo manifests, a young interpreter bowing his head before him, two older officials watching, winter light through paper doors, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "interior",
+          "table",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "오득구에게 편지를 보여 주고 도움을 청한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 옷깃에서 편지를 꺼내 오득구에게 쥐여 줬다. 그는 종이를 두 번, 세 번 읽더니 벽에 기대어 깊게 숨을 쉬었다.\n\n\"…이 미친놈. 죽으면서까지.\"\n\n\"선배, 이게 무슨 뜻입니까.\"\n\n\"문도현은 개시 전날 밤마다 창고에 혼자 들어갔어. 상자 무게를 다는 척하면서 물표를 하나씩 뽑아 봤지. 그러다 이걸 찾은 거야.\" 오득구가 종이를 돌려줬다. \"열흘 전 그날 밤, 훈도가 나를 불러서 창고 문을 잠그라고 했어. 나는… 잠갔어. 그날 밤 문도현이 물에 들어갔지.\"\n\n그의 목소리가 갈라졌다. \"나는 네 아버지 때도 이 자리에 있었어, 한새야. 이번에는 문을 잠그지 않겠다.\"",
+            "flag": "told-odeuk"
+          },
+          {
+            "id": "2B",
+            "label": "오득구를 의심하고 편지 이야기를 숨긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 0
+            },
+            "outcome_text": "\"책상 밑판에는 아무것도 없더군요.\"\n\n오득구는 내 얼굴을 한참 보더니 힘없이 웃었다. \"그래. 아무것도 없었지.\" 그가 돌아서며 낮게 덧붙였다. \"한새야. 이 왜관에서 혼자 알아낸 것은 혼자 무덤까지 가져가야 해. 네 아버지가 그랬듯이.\"\n\n등이 서늘했다. 옷깃 안쪽의 편지가 종이 한 장 무게가 아니었다.\n\n나는 그 말을 새기며 청사 밖으로 나왔다. 혼자 해야 한다면, 혼자 끝까지 가는 수밖에 없었다.",
+            "flag": "hid-from-odeuk"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "1712년 11월 19일 한낮 · 창고 마당",
+        "situation": "한낮의 창고 마당은 짠 얼음 냄새와 종이 냄새가 뒤섞여 있었다. 대마도 배에서 내린 짐과 조선 장꾼들이 들여온 짐이 마당 가운데 산처럼 쌓였다. 창고지기가 물표 뭉치를 내밀었다. \"한 소통. 이걸 각 창고 문에 붙여야 하는데, 어느 게 어느 쪽으로 가는지 영 헷갈려서요.\"\n\n물표는 두 종류였다. 대마도에서 조선으로 들어오는 물건, 조선에서 대마도로 실려 나가는 물건. 그리고 가끔, 어느 쪽에도 붙일 수 없는 물표가 섞여 있었다. 물표 한 장 잘못 붙이면 짐이 엉뚱한 배에 오르고, 책임은 붙인 소통사에게 돌아온다.\n\n맨 위에 놓인 물표 하나에 눈이 멈췄다. '317호. 말린 무 세 상자.'",
+        "visual_prompt": "1712 Joseon Waegwan warehouse yard at noon, stacks of wooden crates and burlap-covered cargo, a teenage Korean interpreter sorting paper cargo tags at a small table, a warehouse keeper pointing, Japanese merchants in the background, cold winter sunlight and sea wind, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "table",
+          "people",
+          "ledger",
+          "day",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "창고 문 앞에서 물표를 골라 알맞은 칸에 붙여라.",
+          "hint": "물표를 끌어 칸에 넣는다. (키보드: 방향키 + Enter)",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "joseon",
+                "label": "조선으로 들임",
+                "icon": "⚓"
+              },
+              {
+                "id": "tsushima",
+                "label": "대마도로 실음",
+                "icon": "⛵"
+              },
+              {
+                "id": "hold",
+                "label": "검사 보류",
+                "icon": "❓"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "후추 네 포",
+                "note": "대마도 배에서 내림",
+                "bin": "joseon"
+              },
+              {
+                "id": "c2",
+                "label": "317호 말린 무 세 상자",
+                "note": "무게가 수상함",
+                "bin": "hold"
+              },
+              {
+                "id": "c3",
+                "label": "흰 종이 다섯 접",
+                "note": "동래 상인, 대마도로",
+                "bin": "tsushima"
+              },
+              {
+                "id": "c4",
+                "label": "쇠못 한 궤짝",
+                "note": "대마도 배에서 내림",
+                "bin": "joseon"
+              },
+              {
+                "id": "c5",
+                "label": "약재 여섯 접",
+                "note": "동래 상인, 대마도로",
+                "bin": "tsushima"
+              }
+            ]
+          },
+          "win": {
+            "text": "마지막 물표를 붙이자 창고지기가 흠칫했다. \"317호는 무 세 상자라고 적혀 있는데…\"\n\n물표의 '무' 자가 다른 글씨로 덧쓰여 있었다. 본래 적힌 글자를 손톱으로 살살 긁어 보니, 아래에 '삼' 자의 획이 남아 있었다. 누군가 인삼을 무로 고쳐 쓴 것이다. 나는 317호 물표를 따로 챙겨 소매에 넣었다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "saw-label"
+          },
+          "lose": {
+            "text": "물표를 잘못 붙였는지 창고지기가 고개를 갸웃했다. \"한 소통, 이건 대마도로 가는 건데요.\"\n\n나는 얼굴이 뜨거워져 물표를 떼어 다시 붙였다. 그런데 그 와중에 317호 물표가 눈에 들어왔다. '무' 자 위에 다른 획이 덧대어진 자국이 희미하게 보였다. 확실치는 않았지만, 이 물표가 그냥 지나칠 것은 아니었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 물표를 창고지기에게 도로 밀어 줬다. 서둘러 붙이다 큰 실수를 할 것 같았다."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "317호는 따로 세워 두고 나머지 물표만 붙인다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "물표를 다 붙이고, 317호 상자만 창고 구석에 따로 세웠다. 창고지기가 고개를 갸웃했다. \"그건 왜 따로 두십니까?\"\n\n\"무게가 안 맞습니다. 무 세 상자 치고는 너무 묵직해요.\"\n\n\"그럴 리가요. 물표에 그렇게 적혀 있는데.\"\n\n\"적혀 있는 것과 든 것이 같아야 물목이지요.\"\n\n나는 상자 위에 삼베 천을 덮어 두었다. 밤에 누군가 이 상자를 손댈 수는 있다. 하지만 적어도 지금, 이 상자는 내 눈 안에 있었다.",
+            "flag": "set-aside"
+          },
+          {
+            "id": "3B",
+            "label": "317호 상자를 그 자리에서 열어 속을 확인한다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "그 자리에서 상자에 손을 댔다. 못 두 개는 이미 쑥 빠져나와 있었다. 누군가 한 번 열어 본 자리였다. 나는 뚜껑을 천천히 들어 올렸다.\n\n― 말린 무가 켜켜이 쌓여 있었다. …그런데 그 사이로 가느다란 뿌리 하나가 삐져나와 있었다. 말린 무에는 절대 달리지 않는, 마른 손가락 같은 뿌리. 백삼이었다.\n\n등 뒤에서 창고지기가 기침을 했다. \"뭐가 있습니까?\"\n\n나는 재빨리 뚜껑을 덮었다. \"…아무것도요. 무가 잘 말랐네요.\"\n\n앞줄만 무였다. 뒤에 무엇이 들었는지는 아직 모른다. 하지만 이 상자, 무가 아니다.",
+            "flag": "peeked-crate"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "1712년 11월 19일 오후 · 창고 안 저울",
+        "situation": "해가 기울자 창고 안이 어두워지기 시작했다. 나는 317호 상자를 저울 옆으로 끌고 갔다. 상자를 들 때마다 손목이 욱신거렸다. 무 세 포를 말리면 무게가 흙이 빠져 한 상자에 여덟 근, 넉넉해도 아홉 근이다. 그런데 이 상자는 세 번 들어 봐도 그 무게가 아니었다.\n\n창고지기가 가느다란 저울대를 세워 주었다. \"눈금 보는 건 자신 있습니까?\"\n\n\"왜관에서 숫자를 세는 일이라면, 말보다 숫자가 먼저였습니다.\"\n\n나는 왼쪽 접시에 상자를 올리고, 오른쪽 접시에 추를 하나씩 올렸다. 저울대가 어느 쪽으로 기우는지 봐야 한다. 맞지 않으면 물목의 숫자도 틀리고, 내 말도 틀린 것이 된다.",
+        "visual_prompt": "1712 Joseon Waegwan warehouse interior, a teenage Korean interpreter crouching beside a wooden beam scale weighing a tied straw crate, bronze weights on the right pan, an old warehouse keeper watching, sacks stacked in shadow, lantern light and dust, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "table",
+          "interior",
+          "closeup",
+          "quiet",
+          "ledger"
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "저울에 추를 올려 317호 상자의 무게를 재어라.",
+          "hint": "추를 눌러 올리고, 왼쪽과 같아지면 확인한다. (키보드: 방향키 + Enter)",
+          "data": {
+            "left": 14,
+            "weights": [
+              8,
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6,
+            "leftLabel": "317호 상자",
+            "rightLabel": "추",
+            "matchLabel": "무게 맞추기"
+          },
+          "win": {
+            "text": "추를 다 올리자 저울대가 천천히 수평을 잡았다. 열네 근. 창고지기의 얼굴이 굳었다. \"말린 무 세 포가 열네 근이라니요. 보통 여덟 근이면 넉넉한데.\"\n\n나는 상자 틈에 코를 대 보았다. 흙 냄새가 아니라 톡 쏘는 인삼 냄새가 났다. 열네 근의 무가 아니라, 열네 근의 인삼이었다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-heavy"
+          },
+          "lose": {
+            "text": "추를 올리다 손이 미끄러져 저울대가 기울었다. 떨어진 추 하나가 바닥을 크게 굴렀다. 창고지기가 재빨리 추를 주워 주며 눈짓을 했다.\n\n\"…대충 열 근은 넘습니다.\"\n\n숫자는 틀렸지만, 이 상자가 무 세 포 무게가 아니라는 것만은 알겠다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 추에서 손을 뗐다. 저울을 오래 만지고 있으면 누군가의 눈에 띌 것 같았다."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "상자 옆구리를 찢어 안에 든 것을 확인한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 손가락으로 상자 모서리의 짚을 벌렸다. 마른 짚이 바스락 끊어지고, 그 틈으로 길고 마른 뿌리가 한 줌 쏟아졌다. 회색빛이 도는, 끝이 뾰족한, 누가 봐도 백삼이었다.\n\n\"…인삼입니다.\" 내 목소리가 갈라졌다. \"317호는 무 상자가 아닙니다. 인삼 상자입니다.\"\n\n창고지기가 내 팔을 붙잡았다. \"한 소통. 그 말을 함부로 하면 안 됩니다. 물표에 무라고 적혀 있잖아요.\"\n\n\"사람이 적어 넣은 거지요.\"\n\n나는 인삼 세 뿌리를 소매에 감추고, 찢어진 모서리는 진흙으로 발라 덮었다. 이 상자가 무가 아니라는 증거는 이제 내 소매 안에 있었다.",
+            "flag": "tore-crate"
+          },
+          {
+            "id": "4B",
+            "label": "상자를 원래대로 덮어 두고 숫자만 기억한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 상자 위에 삼베를 다시 덮고, 저울을 원래 자리에 밀어 두었다.\n\n\"무게가 어떻게 나왔습니까?\"\n\n\"…무보다 무겁습니다.\"\n\n\"그럼 무가 아니라는 말이오?\" 창고지기가 웃었다. \"무가 물을 먹었겠지요.\"\n\n나는 웃어 주지 않았다. 열네 근. 그 숫자를 입 안에서 세 번 굴렸다. 이 상자가 무라면, 이 세상의 무는 모두 물 위에 둥둥 떠야 한다.\n\n아직은 찢지 않았다. 찢으면 돌이킬 수 없지만, 숫자는 누구도 못 지운다.",
+            "flag": "marked-weight"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "1712년 11월 19일 해 질 녘 · 대마도 관사",
+        "situation": "해 질 녘, 대마도 쪽에서 소통사를 부른다는 말이 왔다. 내가 관사 마당으로 들어가자, 상인 도쿠에몬이 소매를 부풀린 웃음으로 맞았다. 곁에는 관원 사콘이 팔짱을 끼고 서 있었다.\n\n\"한 소통. 자네가 새로 온 소통사지? 문도현은 말이 빨랐는데, 자넨 어디까지 들을 수 있나?\"\n\n통역이 필요해서 부른 게 아니었다. 도쿠에몬은 조선말을 아주 잘했다.\n\n\"개시 날 물표 대조는 눈을 조금 감아 주게. 317호 같은 작은 상자가 어디로 가든, 창고에 남은 무는 무고, 떠나는 인삼은 인삼 아니겠나.\" 그가 소매에서 가죽 주머니를 꺼내 탁자 위에 올렸다. 짤랑, 은화 소리가 났다. \"은화 열 냥. 자네가 지금 벌어 봐야 한 달에 한 냥 반이지.\"\n\n은화 열 냥. 어머니 약값이 두 해 치였다.",
+        "visual_prompt": "1712 Joseon Waegwan, a Japanese residence courtyard at dusk, a wealthy Japanese merchant sliding a leather pouch of silver coins across a low table, a calm Japanese official with folded arms, a teenage Korean interpreter standing rigid, lanterns lit, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "dusk",
+          "lantern",
+          "table",
+          "interior",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "은화를 밀어내고 317호가 무엇인지 정면으로 묻는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 주머니를 탁자 위로 밀어냈다. \"317호는 무가 아니지요.\"\n\n도쿠에몬의 웃음이 떼어 놓은 것처럼 멈췄다. 사콘이 팔짱을 풀었다.\n\n\"무를 인삼이라고 우기려는 겁니까?\"\n\n\"우기는 건 쪽이지요. 저는 열네 근이 나가는 무는 처음 봤습니다.\"\n\n도쿠에몬이 빙긋 웃었다. \"용감한 소통사군. 문도현도 그런 말을 하더라고. 그런데 그 친구는 물에 빠지는 걸 좋아하더만.\"\n\n사콘은 아무 말도 하지 않았다. 하지만 그 침묵이 훈도의 말보다 무거웠다.",
+            "flag": "refused-silver"
+          },
+          {
+            "id": "5B",
+            "label": "은화 주머니를 받아 챙긴다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "나는 잠깐 망설이다가 주머니를 집어 들었다. 생각보다 무거웠다. 열 냥. 주머니 바닥에는 도쿠에몬의 상표가 눌려 있었다.\n\n\"현명하군.\" 도쿠에몬이 웃으며 내 어깨를 두드렸다. \"개시 날, 자네는 아무것도 못 본 소통사가 되는 거야.\"\n\n주머니를 소매에 넣고 돌아서는데, 사콘이 내 등에 대고 낮게 말했다. \"문도현은 그랬어. 돈은 안 받았지. 그래서 저 물속에 있는 거야.\"\n\n나는 대답하지 못하고 마당을 걸어 나왔다. 소매 속 은화가 불덩이 같았다.",
+            "flag": "took-silver"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "1712년 11월 19일 밤 · 왜관 뒷개울",
+        "situation": "밤이 되자 나는 왜관 뒤편 개울로 내려갔다. 문도현이 빠진 곳이라면 여기였다. 썰물이 빠진 개울은 발목까지 차는 검은 물이었고, 널판다리 밑에는 기름 같은 물결이 떠 있었다. 사람 하나가 여기서 발을 헛디뎌 빠지기에는, 물이 너무 얕았다.\n\n널판다리 기둥이 물 위로 올라와 있었다. 기둥 아래쪽에 진흙이 굳어 두껍게 덮여 있었는데, 그 진흙 속에 손톱으로 긁은 듯한 글씨 자리가 만져졌다.\n\n멀리서 불침번의 등불이 흔들렸다. 나는 소매를 걷고 기둥에 손을 댔다.",
+        "visual_prompt": "1712 Joseon Waegwan back stream at night, a teenage Korean interpreter kneeling on a low wooden plank bridge, scraping crusted mud from a wooden post with his palm, a lantern glow far away, black shallow water and reeds, winter moonlight, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "river",
+          "shadow",
+          "closeup",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "널판 기둥에 굳은 진흙을 문질러 글씨를 드러내라.",
+          "hint": "손가락으로 진흙을 문지른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "text": "317호 세 상자 — 은 육백 냥 — 밤 열 시, 뒷개울 배",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "진흙이 손바닥에 걷어지자 손톱으로 긁어 쓴 글씨가 드러났다. 317호 세 상자. 은 육백 냥. 밤 열 시, 뒷개울.\n\n밤 열 시에 상자가 어디로 가는지가 적혀 있었다. 글씨 끝에는 문도현이 늘 붓대에 매달아 두던 매듭처럼 동그라미 하나가 그려져 있었다. 그가 죽기 전날 밤에 남긴 글씨였다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "read-plank"
+          },
+          "lose": {
+            "text": "손톱이 나무를 긁어 진흙이 뭉개졌다. 글씨는 반만 드러났다. '317… 세 상자… 밤 열 시…'\n\n그래도 숫자와 시간만은 분명했다. 오늘 밤 열 시. 이 개울에 무슨 일이 벌어진다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 손을 거뒀다. 진흙을 다 걷어 내면 내가 손댄 자국이 남을 것 같았다."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "널판을 뜯어 증거로 챙긴다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "돌멩이로 기둥의 못을 두드려 뽑았다. 손톱이 깨지고 손등에 물이 튀었다. 널판 하나가 기둥에서 떨어져 나오자, 긁힌 글씨가 달빛에 뾰족하게 드러났다.\n\n나는 널판을 옷 안에 끼웠다. 길이가 두 뼘은 됐다. 겉옷이 울퉁불퉁해 보였지만, 이 글씨를 읽을 수 있는 사람은 나뿐이었다.\n\n개울 위로 등불이 다가왔다. 나는 널판을 움켜쥐고 널판다리 밑으로 몸을 낮췄다. 정강이가 물에 잠겼다.\n\n등불은 잠시 머물다 멀어졌다. 널판 안쪽에 밴 물이 옷 안으로 스몄다.",
+            "flag": "kept-plank"
+          },
+          {
+            "id": "6B",
+            "label": "글씨를 눈에 새기고 기둥을 그대로 둔다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 진흙을 오히려 손바닥으로 고르게 발라 냈다. 손댄 자리가 눈에 띄면 안 되니까.\n\n세 상자. 은 육백 냥. 밤 열 시. 뒷개울.\n\n입으로 세 번 읊었다. 열 시. 오늘 밤이다.\n\n등불이 다가와 널판다리 위를 비췄다. 나는 물속에 몸을 담그고 숨을 참았다. 물이 턱까지 차올랐지만, 지켜야 할 것은 이미 눈 안에 들어 있었다.",
+            "flag": "memorized-plank"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "1712년 11월 19일 밤 · 문도현의 방",
+        "situation": "왜관 서쪽 끝, 문도현이 살던 방은 아직 비워 두고 있었다. 방 안에는 그의 냄새가 남아 있었다. 묵은 책 냄새, 짜게 삭은 베개 냄새.\n\n책상 밑에는 작은 궤짝이 있었다. 흑칠을 한 궤짝이었고, 앞에는 놋으로 만든 세 자리 숫자 고리가 달려 있었다. 문도현은 이 궤짝 위에 늘 돌 하나를 올려 두고 '내 장부'라고 불렀다.\n\n세 자리. 문도현이 자물쇠에 쓸 만한 숫자는 하나뿐이었다. 오늘 하루 내 눈에 밟힌 그 상자 번호. 317.\n\n틀리면 고리가 걸려 소리가 날 수도 있었다. 바깥 복도에는 아직 불침번의 발소리가 돌고 있었다.",
+        "visual_prompt": "1712 Joseon Waegwan small room at night, a teenage Korean interpreter kneeling before a black lacquered chest with a three digit brass lock, candlelight on the brass wheels, brush and inkstone on the desk, cold moonlight, closeup, cinematic historical mystery",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "night",
+          "interior",
+          "closeup",
+          "desk",
+          "quiet"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "세 자리 자물쇠를 돌려 문도현의 궤짝을 열어라.",
+          "hint": "위아래 화살표로 숫자를 맞춘 뒤 열기 버튼을 누른다. (키보드: 방향키 + Enter)",
+          "data": {
+            "answer": "317",
+            "clue": "오늘 하루 내내 눈에 밟힌 상자 번호"
+          },
+          "win": {
+            "text": "세 번째 고리가 맞아떨어지자 자물쇠가 탁 풀렸다. 궤짝 안에는 손바닥만 한 장부 한 권과 바랜 종이 한 장이 들어 있었다.\n\n겉장에는 '물목 진본'이라 적혀 있었다. 뒤적이자 숫자가 쏟아졌다. 인삼 삼백 근, 은 육백 냥, 대마도 반출. 마지막 장에는 받은 이름과 은 수가 적혀 있었다. 훈도 이석채 삼백 냥, 별차 정응수 이백 냥.\n\n바랜 종이의 필체는 아버지의 것이었다. '인삼이 무로 바뀌었다. 고할 곳이 없다.' 그 한 줄뿐이었다.",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "jo-ledger",
+            "flag": "got-ledger"
+          },
+          "lose": {
+            "text": "고리가 잘못 걸렸는지 궤짝이 꿈쩍도 않았다. 밖에서 발소리가 가까워졌다. 나는 궤짝을 책상 밑으로 밀어 넣고 방 구석 장독 뒤로 몸을 접었다.\n\n문틈으로 불침번의 등불이 지나갔다. 궤짝 안은 보지 못했다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 놋 고리를 만지다 말았다. 자물쇠를 풀다 들키면 변명할 말이 없었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "궤짝 안의 장부를 품에 넣고 방을 나온다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 장부와 바랜 종이를 옷 안에 넣고 궤짝을 닫았다. 문을 나서는데 복도 끝에서 불침번의 등불이 다가오고 있었다. 나는 방 옆 장독 뒤로 몸을 붙였다.\n\n등불이 방 앞에서 잠깐 멈추더니 다시 멀어졌다. 심장이 목구멍에서 뛰었다.\n\n품 안에 든 것은 세 가지였다. 물목 진본, 아버지의 한 줄, 그리고 '317'이라는 숫자. 이제 남은 건 이것을 어디에 내밀지 정하는 일이었다.",
+            "flag": "took-ledger"
+          },
+          {
+            "id": "7B",
+            "label": "장부의 숫자만 외우고 궤짝을 닫아 둔다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 장부를 꺼내 처음부터 끝까지 눈으로 훑었다. 인삼 삼백 근. 은 육백 냥. 대마도 반출. 훈도 이석채 삼백 냥, 별차 정응수 이백 냥. 숫자를 세 번 읊고, 아버지의 한 줄도 함께 외웠다.\n\n장부를 도로 넣고 궤짝을 잠갔다. 숫자만으로는 누구도 믿어 주지 않겠지만, 훔친 장부가 없으니 도둑놈도 되지 않았다.\n\n문을 나서는데 복도 끝에서 불침번의 등불이 다가오고 있었다. 나는 장독 뒤로 몸을 붙였다.\n\n등불이 방 앞에서 잠시 머물다 지나갔다. 궤짝은 제자리에 있었다.",
+            "flag": "memorized-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "1712년 11월 19일 밤 열 시 · 뒷개울 물가",
+        "situation": "밤 열 시가 조금 지났을 때, 나는 뒷개울 갈대밭에 몸을 낮추고 있었다. 검은 물 위로 거룻배 한 척이 조용히 다가왔다. 왜관 창고 쪽에서 사람 셋이 상자를 어깨에 얹고 걸어 나왔다. 삼베로 덮은 상자 세 개. 나는 숨을 참았다.\n\n거룻배 위에는 대마도 관원 사콘이 서 있었다. 뒤이어 창고 그림자에서 걸어 나오는 사람은… 훈도 이석채였다. 그가 배에 오르지 않고 물가에 서서 낮게 말했다.\n\n\"내일 해가 뜨면 동래부에서 별차가 나와 물표를 대조하겠지. 그 전에 이 상자들이 개울을 벗어나면, 창고에는 무만 남아.\"\n\n사콘이 고개를 끄덕였다. \"문도현은요?\"\n\n\"그 소통사는 물에 들어가는 걸 좋아하더군. 자네 하인이 잘 처리했지.\" 훈도의 목소리는 담담했다. \"여섯 해 전에도 이런 놈이 하나 있었어. 이름이 뭐였더라. 한… 만석이었나. 아들도 제법 눈이 밝던데.\"\n\n상자 하나를 내리는 사내가 발을 헛디뎌 상자가 기울었다. 틈에서 마른 뿌리 몇 가닥이 물 위로 떨어졌다. 인삼이었다. 사콘이 짧게 웃었다. \"조선의 소통사는 참 귀한 걸 싣고 다니는군.\"\n\n등불이 이쪽으로 돌아왔다. 나는 갈대 사이로 몸을 더 낮췄다. 여기서 들키면, 내 길은 이 물속에서 끝난다.",
+        "visual_prompt": "1712 Joseon Waegwan back stream at night, three men loading burlap-wrapped crates onto a small wooden ferry boat, a Japanese official standing in the boat, a Korean official on the bank pointing, a teenage interpreter hiding in reeds, lantern on black water, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "river",
+          "lantern",
+          "shadow",
+          "quiet"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "숨을 죽이고 배의 표와 상자 수를 눈에 새긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "배의 뱃머리에 '삼' 자를 새긴 목패가 달려 있었다. 상자는 셋. 밧줄은 스무 자쯤, 썰물이 한참 빠져 있었다. 열 시 반이면 물이 가장 낮아진다. 이 배는 그때 개울을 빠져나간다.\n\n등불이 갈대밭 앞을 한 바퀴 비추고 돌아갔다. 나는 숨도 내쉬지 못한 채 손가락으로 흙을 눌렀다. 이 순간을 기억해야 한다.\n\n배가 움직이기 시작했다. 나는 갈대밭을 빠져나와 왜관 담 쪽으로 기어갔다. 가슴이 터질 것 같았다.",
+            "flag": "watched-loading"
+          },
+          {
+            "id": "8B",
+            "label": "배 뒤쪽에 몰래 올라탄다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 갈대밭을 뛰어나가 거룻배 꼬리에 팔을 걸고 몸을 끌어올렸다. 배가 살짝 기울었지만 개울 물소리가 더 컸다.\n\n배 위에는 상자 세 개와 사콘의 하인 둘뿐이었다. 사콘과 훈도는 부두에 남았다. 하인들은 상자를 다시 묶느라 고개를 숙이고 있었다.\n\n나는 배 밑에 엎드려 상자 모서리를 더듬었다. 짚이 젖어 있었다. 틈에 손가락을 넣자 마른 뿌리가 손끝에 잡혔다. 인삼이다.\n\n배가 개울 가운데로 나왔다. 물이 배 밑을 긁고 지나갔다. 이제 내려도 내려볼 곳이 없었다.",
+            "flag": "aboard-boat"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "1712년 11월 19일 밤 열한 시 · 북쪽 담장",
+        "situation": "왜관 북쪽 담장 밖은 동래부 군관들이 밤순찰을 도는 길이다. 높다란 판자 담이 사람을 가로막았다. 오득구 선배가 전에 이런 말을 한 적이 있었다. 밤에 담 안에서 판자를 정해진 순서로 두드리면, 밖을 도는 군관이 그 신호를 알아듣는다고. 왜관 문지기는 밤마다 그 신호 없이는 문을 열지 않는다.\n\n신호는 세 번에 나눠진다. 담장 널판 네 개 중 불이 비치는 순서대로 두드려야 밖에서 '조선 사람'으로 알아듣는다. 틀리면 대답이 없다.\n\n나는 담장에 귀를 기울였다. 바깥에서 군관의 발소리가 천천히 다가오고 있었다.",
+        "visual_prompt": "1712 Joseon Waegwan high wooden plank wall at night, a teenage Korean interpreter pressing his ear to the wall and tapping wooden boards with his knuckles, faint lantern glow along the top of the fence, winter sea mist and moonlight, closeup of hands on old planks, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "gate",
+          "shadow",
+          "hands",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "네 널판을 불이 비치는 순서대로 두드려 통문 신호를 보내라.",
+          "hint": "불이 켜진 순서대로 누른다. (키보드: 1~4, Enter)",
+          "data": {
+            "rounds": [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                3,
+                1,
+                0,
+                2
+              ]
+            ],
+            "tapLabel": "널판"
+          },
+          "win": {
+            "text": "마지막 널판을 두드리자 담 밖에서 낮은 목소리가 돌아왔다. \"…동래부 군관 최수봉이다. 누구냐.\"\n\n\"소통사 한새입니다! 지금 뒷개울로 상자 세 개가 빠져나갑니다. 인삼입니다!\"\n\n잠깐의 침묵. 발소리가 담에 바짝 붙었다. \"새벽 개시 전에 별차님을 모시고 들어간다. 그때까지 상자를 놓치지 마라.\"\n\n발소리가 멀어졌다. 나는 담에 이마를 대고 숨을 몰아쉬었다. 이제 혼자가 아니었다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "called-guard"
+          },
+          "lose": {
+            "text": "널판을 잘못 두드렸는지 담 밖에서 아무 대답이 없었다. 발소리는 그냥 지나가 버렸다.\n\n나는 이마를 담에 대고 숨을 죽였다. 새벽이 오면, 그때는 말로 부딪치는 수밖에 없다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 판자에 손을 올렸다가 내렸다. 밖에 누가 있는지도 모르는데 함부로 신호를 보낼 수 없었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "뒷개울로 달려가 거룻배를 붙잡으려 한다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "나는 담을 따라 달려 뒷개울로 내려갔다. 썰물이 빠지는 소리가 귓가를 찼다. 거룻배는 개울 가운데를 향해 천천히 미끄러지고 있었다. 사콘의 하인 둘이 배 위에서 상자를 붙들고 있었다.\n\n한 박자만 늦으면 저 배는 개울 입구를 넘어간다.\n\n나는 부두에 남은 밧줄을 움켜쥐었다. 팔이 뽑힐 것 같았지만, 밧줄은 아직 내 손 안에 있었다.",
+            "flag": "ran-to-creek"
+          },
+          {
+            "id": "9B",
+            "label": "오득구 선배를 깨워 함께 간다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "나는 소통사 처소로 뛰어가 오득구의 방문을 두드렸다. 그가 등불도 켜지 않고 문을 열었다.\n\n\"뒷개울 배요. 지금 상자가 실려 나갑니다.\"\n\n오득구는 잠옷 위에 겉옷을 걸치며 대답 대신 고개를 한 번 끄덕였다. \"나는 먼저 개울 입구로 갈게. 배가 입구를 넘어가면 끝장이야.\"\n\n\"선배, 저는요?\"\n\n\"너는 배를 붙잡아. 밧줄을 놓지 마. 그건 네 아버지가 제일 잘하던 거였어.\"\n\n그가 어둠 속으로 사라졌다.",
+            "flag": "brought-odeuk"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "1712년 11월 19일 자정 · 뒷개울 부두",
+        "situation": "자정 무렵, 개울 물이 가장 낮게 빠졌다. 거룻배는 부두 기둥에 밧줄로 묶여 있었지만, 물살이 밧줄을 잡아당기며 배를 천천히 돌리고 있었다. 물이 빠지는 사이, 기둥에 감긴 밧줄이 한 코씩 풀려 나가고 있었다.\n\n배 위에서 사콘의 하인이 다급하게 소리쳤다. \"썰물이 꺾인다! 지금 끌어내!\"\n\n썰물이 가장 낮아진 그 한 박자, 물살이 멈추는 순간에 밧줄을 당기면 배를 부두에 붙여 둘 수 있다. 놓치면 배는 개울 입구로 흘러간다.\n\n두 팔에 밧줄을 감았다. 손바닥이 붉게 벗겨졌다. 물소리와 숨소리 말고는 아무것도 들리지 않았다.",
+        "visual_prompt": "1712 Joseon Waegwan back stream dock at midnight, a teenage Korean interpreter with rope around his forearms straining to hold a wooden ferry boat against the ebbing tide, three crates on the boat, two Japanese servants shouting, moonlit black water, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "river",
+          "hands",
+          "shadow",
+          "water"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "썰물이 가장 낮아진 순간 밧줄을 당겨 거룻배를 붙잡아라.",
+          "hint": "표시가 가운데 초록 칸에 왔을 때 누른다. (키보드: Space/Enter)",
+          "data": {
+            "target": 0.55,
+            "span": 0.13,
+            "period": 2200
+          },
+          "win": {
+            "text": "밧줄을 힘껏 당기자 거룻배가 부두 기둥에 쿵 부딪히며 멈췄다.\n\n물살이 멈췄던 그 한 박자를 정확히 잡았다. 나는 밧줄을 기둥에 두 번 더 감고 몸으로 눌러앉았다. 배 위의 하인들이 고함을 질렀지만, 발을 뻗어 배를 밀어낼 수는 없었다.\n\n상자 세 개는 아직 이쪽 물에 있었다.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "held-boat"
+          },
+          "lose": {
+            "text": "밧줄을 당기는 타이밍이 한 박자 늦었다. 물살이 밧줄을 풀어 가며 거룻배를 개울 가운데로 밀어냈다. 나는 밧줄 끝을 놓치고 물속에 주저앉았다.\n\n허나 다행히 개울 입구에서 썰물이 꺾였다. 배는 얕은 여울에 걸려 멈췄고, 사콘의 하인들은 배를 밀어 보다 지쳐 물가에 웅크렸다.\n\n밤새 배는 그 자리에 있었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 밧줄에 손을 대지 못했다. 사콘의 하인 둘이 배 위에서 나를 내려다보고 있었다."
+          }
+        },
+        "echoes": [
+          {
+            "flag": "kept-plank",
+            "label": "널판에 새겨진 글씨",
+            "line": "문도현이 개울 기둥에 손톱으로 새긴 글씨를 널판째 뜯어 두었다.",
+            "choice": {
+              "id": "10C",
+              "label": "뜯어 온 널판을 꺼내 보인다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": 0,
+                "luck": 4,
+                "reputation": 3
+              },
+              "outcome_text": "나는 옷 안에서 널판을 꺼내 어둠 속으로 내밀었다. 달빛 아래 긁힌 글씨가 또렷했다. '317호 세 상자 — 은 육백 냥 — 밤 열 시, 뒷개울 배.'\n\n어둠 속에서 횃불이 다가왔다. 동래부 군관 최수봉이었다. 그가 불을 가까이 대고 글씨를 읽었다. \"…문도현 소통사의 글씨요?\"\n\n\"네. 죽기 전날 밤에 여기 새겨 두었습니다.\"\n\n최수봉의 얼굴이 굳었다. \"동래부에 이대로 알려야겠소.\" 그가 널판을 받아 품에 넣었다."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "상자 하나를 열어 인삼을 한 줌 챙기고 배를 묶어 둔다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "나는 배 위로 뛰어올라 상자 하나의 뚜껑을 젖힌 짚을 헤쳤다. 안에서 마른 뿌리 뭇이 쏟아졌다. 무가 아니었다. 하나도 아니고, 전부 인삼이었다.\n\n하인 하나가 나를 붙잡았지만, 나는 인삼 한 줌을 움켜쥐고 배 밑으로 뛰어내렸다. 무릎이 부딪혔지만 손안에 뿌리가 쥐여 있었다.\n\n사콘이 부두 끝에 서서 나를 내려다보고 있었다. \"조선 소통사. 그것을 어디에 쓰려고?\"\n\n\"동래부 별차님께 보여 드리려고요.\"\n\n그는 대답 대신 고개를 조금 기울였다.",
+            "flag": "grabbed-ginseng"
+          },
+          {
+            "id": "10B",
+            "label": "배를 부두에 단단히 묶어 두고 새벽을 기다린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 밧줄을 기둥에 세 번 감고 돌려 묶은 뒤, 그 위에 돌을 얹어 두었다.\n\n배는 부두에서 두 자도 못 벗어났다. 사콘의 하인들이 배 위에서 나를 노려보았지만, 내려와 나를 밀어낼 만큼 용기가 있지는 않았다.\n\n나는 부두 끝에 앉아 동이 트는 하늘을 보았다. 새벽이 오면, 별차가 온다.\n\n품 안의 장부가 묵직했다.",
+            "flag": "tied-boat"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "1712년 11월 20일 동트기 전 · 왜관 마당",
+        "situation": "동이 트기 전, 왜관 마당에는 사람이 모였다. 훈도 이석채가 등불을 높이 든 채 가운데 서 있었다. 그 옆에는 별차 정응수, 그리고 군관 최수봉이 서 있었다. 최수봉은 내 쪽을 한 번 보더니 눈을 내리깔았다.\n\n\"별차님. 어젯밤 소통사 한새가 창고를 뒤지고 상자 셋을 빼돌렸습니다. 뒷개울 배에 실어 도망치려던 것을 제가 막아 두었지요.\" 훈도가 나를 가리켰다. \"저 놈의 아버지도 여섯 해 전에 물목을 속였다가 파직된 자입니다. 피는 속일 수가 없지요.\"\n\n사람들의 눈이 나에게 몰렸다. 별차 정응수가 마른 침을 삼켰다. \"훈도님, 말씀이 지나칩니다. 한 소통, 어젯밤 무엇을 했는지 직접 말해 보아라.\"\n\n마당 끝에는 밤새 개울 입구 여울에 걸려 있던 거룻배가 끌어 올려져 있었다. 상자 세 개는 그대로 배 위에 있었다.",
+        "visual_prompt": "1712 Joseon Waegwan courtyard before dawn, an official holding a lantern high pointing at a lone teenage interpreter, a royal clerk and a military officer watching in tense silence, a ferry boat with three crates dragged into the yard, cold blue light, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "lantern",
+          "dawn",
+          "people",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "마당 한가운데로 나서서 어젯밤 본 것을 그대로 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "나는 훈도의 손을 피해 앞으로 나섰다. \"별차님. 훈도님이 하신 말씀은 거꾸로입니다. 어젯밤 뒷개울로 상자를 빼낸 건 제가 아니었습니다.\"\n\n\"어디로요?\"\n\n\"317호 상자입니다. 물표에는 말린 무라 적혀 있지만 속은 인삼입니다. 어젯밤 열 시에 훈도님과 대마도 관원 사콘이 함께 배에 실었습니다.\"\n\n마당이 조용해졌다. 훈도의 얼굴에서 웃음이 옅어졌다. \"…별차님. 이 아이가 밤새 물을 퍼내다 미친 겁니다.\"\n\n별차는 나를 한참 보더니 창고 쪽을 가리켰다. \"317호. 그 상자를 지금 이 자리에 내놓아라.\"",
+            "flag": "spoke-truth"
+          },
+          {
+            "id": "11B",
+            "label": "훈도의 말을 따르는 척하며 317호 상자를 열어 보자고 한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "\"…별차님. 밤에 상자를 만진 건 사실입니다. 하지만 훔치려던 게 아닙니다. 무게가 이상해서요.\"\n\n훈도가 눈을 가늘게 떴다. \"뭐?\"\n\n\"317호 상자, 물표에는 말린 무라 적혀 있는데 열네 근이 나왔습니다. 말린 무는 여덟 근이면 충분한데요.\"\n\n별차 정응수가 고개를 돌렸다. \"훈도님. 확인해 봐야겠습니다.\"\n\n훈도의 입술이 꿈틀했다. \"별차님, 아이가 상자를 건드렸습니다. 결과가 나오면 그것은 아이가 꾸민 것이나 다름없습니다.\"\n\n별차는 대답 대신 창고지기를 불렀다.",
+            "flag": "played-dumb"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "1712년 11월 20일 동틀 녘 · 마당 탁자",
+        "situation": "사람들이 창고 앞으로 몰려갔다. 상자 세 개가 마당 가운데로 옮겨졌고, 별차 정응수가 탁자에 물목 대장과 붉은 인주를 놓았다. \"한 소통. 물표 대조 확인은 네 손으로 찍어라. 네가 마지막까지 대조한 것이니, 네 인장으로 책임져라.\"\n\n탁자 위에는 내 이름을 새긴 작은 나무 인장이 놓여 있었다. '소통사 한새'. 한 달 전까지만 해도 내 이름은 물표 구석을 스쳐 가는 글자였다.\n\n훈도가 내 뒤에 가까이 섰다. \"어서 찍어라. 인삼 상자라고 우긴 자로 어딜 가겠느냐.\" 그 말이 목덜미에 닿았다.\n\n인장을 들자 손끝이 차가웠다. 이 인장이 찍히는 순간, 물목의 숫자는 나랏문서가 된다.",
+        "visual_prompt": "1712 Joseon Waegwan courtyard at daybreak, a teenage interpreter holding a carved wooden seal over a cargo ledger beside a red ink pad, a royal clerk watching, an official glaring behind him, three crates on the ground, warm dawn light, closeup, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ink",
+          "table",
+          "closeup",
+          "dawn"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "물목 대조표의 소통사 확인 칸에 인장을 찍어라.",
+          "hint": "인장을 끌어 칸에 맞춘 뒤, 표시가 가운데에 왔을 때 눌렀다가 뗀다.",
+          "data": {
+            "x": 0.6,
+            "y": 0.6,
+            "pressLabel": "소통사 한새"
+          },
+          "win": {
+            "text": "인장이 칸 한가운데 떨어졌다. 붉은 글씨 '소통사 한새'. 별차가 대장을 집어 들었다.\n\n\"이제 됐다. 네 인장이 찍힌 이상, 네 말도 책임이 따라야 한다.\"\n\n나는 317호 줄에서 손을 멈췄다. 이 인장을 찍은 다음, 이제 무엇을 말할 것인가.",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "stamped"
+          },
+          "lose": {
+            "text": "인장이 칸을 벗어나 글자가 번졌다. '소통'까지 읽히고 '사 한새'는 흐릿했다. 별차가 새 종이를 밀었다.\n\n\"다시 찍어라. 서두를 것 없다.\"\n\n훈도가 뒤에서 작게 웃었다.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "나는 인장을 들지 않았다. 별차가 잠깐 나를 보더니 인장을 직접 집어 종이 옆에 내 이름을 적었다."
+          }
+        },
+        "echoes": [
+          {
+            "flag": "kept-letter",
+            "label": "죽은 문도현의 편지",
+            "line": "선배 문도현이 책상 서랍 밑판에 감춰 둔 편지가 옷깃 안쪽에 있었다.",
+            "choice": {
+              "id": "12C",
+              "label": "품에서 문도현의 편지를 꺼내 별차에게 올린다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -5,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 4
+              },
+              "outcome_text": "나는 옷깃 안쪽에서 봉랍이 뜯긴 종이를 꺼내 별차 앞에 펼쳤다. \"열흘 전에 죽은 문도현 선배의 편지입니다. 책상 밑판에서 나왔습니다.\"\n\n별차가 소리 내어 읽었다. \"'개시 날 317호 인삼 상자 셋을 열지 마라. 네 이름이 이미 물목에 적혀 있다.'\"\n\n마당이 술렁였다. 별차는 봉랍과 필체를 한참 들여다보다가 훈도 쪽으로 고개를 돌렸다. \"훈도님. 이 편지를 쓴 소통사가 열흘 전에 익사했다고 들었습니다.\"\n\n훈도의 얼굴에서 핏기가 빠졌다. \"…죽은 자의 글은 아무 효력도 없습니다.\"\n\n별차는 종이를 접어 품에 넣으며 말했다. \"그러니 상자를 열어 보지요."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "인장을 찍고 317호 상자를 이 자리에서 열어 보자고 한다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "인장을 찍은 다음, 나는 317호 상자 앞으로 걸어가 저장고지기를 불렀다.\n\n\"별차님. 이 상자부터 열어 보셔야 합니다. 물표에는 말린 무라 적혀 있지만, 무게가 열네 근입니다.\"\n\n훈도가 헛웃음을 냈다. \"좋다, 열어라. 네가 연 것이니 네가 책임져라.\"\n\n별차가 고개를 끄덕이자 창고지기가 못 뽑는 도구를 들고 다가왔다. 사람들이 둥글게 모여들었다.\n\n못 하나, 둘. 뚜껑이 들렸다.",
+            "flag": "demanded-open"
+          },
+          {
+            "id": "12B",
+            "label": "보는 눈을 피해 '말린 무'로 대장에 적고 인장을 찍는다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "나는 붓을 들어 대장에 적었다. '317호, 말린 무 세 상자, 이상 없음.' 그리고 인장을 힘껏 눌렀다.\n\n별차가 고개를 끄덕였다. \"수고했다.\" 훈도가 내 어깨를 살짝 두드렸다. 손끝이 얼음처럼 차가웠다.\n\n그런데 별차가 대장을 덮기 전에 한 가지를 덧붙였다. \"참, 새벽에 개울 입구에 배 한 척이 걸려 있어 끌어 올렸다. 상자 셋이 실려 있더군. 물표에는 없던 짐인데, 누구 짐인지 아나?\"\n\n훈도의 손이 내 어깨 위에서 멈췄다. 등에 식은땀이 흘렀다.",
+            "flag": "stamped-lie"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "1712년 11월 20일 새벽 · 창고 앞 마당",
+        "situation": "창고지기가 못을 뽑고 상자 뚜껑을 들어 올렸다. 마당의 서른 명이 한꺼번에 숨을 멈췄다.\n\n안에는 인삼이 가득했다. 누렇게 마른 뿌리가 짚 위에 켜켜이 깔려, 아침 첫 햇빛에 기름처럼 번들거렸다. 첫 상자가 그랬고, 둘째도, 셋째도 그랬다. 삼백 근.\n\n\"…인삼이오!\" 창고지기가 외쳤다. 사람들이 웅성거렸다. 훈도 이석채의 얼굴이 하얗게 질렸다.\n\n그런데 별차 정응수가 한 걸음 앞으로 나서더니 상자 뚜껑을 쾅 닫았다. \"이 상자는 동래부에서 압수한다. 소통사 한새는 관아에 잡아 두어라.\"\n\n\"별차님…?\"\n\n\"상자를 몰래 빼돌린 것도 모자라 인삼을 넣어 물표를 속였다는 죄를 네가 뒤집어쓸 셈이냐.\" 별차의 눈빛이 어제와 달랐다. 그는 나를 보지 않고 훈도와 짧게 눈을 맞췄다. 그 눈맞춤 한 번이면 충분했다. 별차도 같은 편이었다.\n\n군관 최수봉이 내 팔을 붙잡았다. 하지만 그의 손에는 힘이 빠져 있었고, 귀에 닿는 목소리는 아주 작았다. \"…동래부사께서 개시 검사차 오늘 아침 왜관에 들어오신다. 그때까지 버텨라.\"",
+        "visual_prompt": "1712 Joseon Waegwan courtyard at dawn, an open crate overflowing with dried ginseng roots, a royal clerk slamming the lid shut and pointing at a young interpreter held by a soldier, an official standing pale, murmuring crowd, morning light, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "gate",
+          "people",
+          "dawn",
+          "shadow"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "팔을 뿌리치고 마당의 사람들에게 소리 높여 외친다",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 최수봉의 손을 뿌리치고 마당 가운데로 나서서 외쳤다. \"여기 계신 창고지기들, 상인들, 뱃사공들! 317호 상자는 원래 말린 무로 적혀 있었습니다. 누가 인삼으로 바꿨습니까? 어젯밤 열 시에 이 상자를 뒷개울 배에 실은 사람이 바로 훈도님과 대마도 관원 사콘입니다!\"\n\n훈도가 고함쳤다. \"미친놈! 당장 입을 막아라!\"\n\n하지만 창고지기들이 물러섰다. \"…어젯밤에 이 상자, 열네 근이었습니다. 말린 무 치고는 너무 무거웠습니다.\" 한 명이 그렇게 말하자 다른 한 명도 입을 열었다. \"훈도님이 밤마다 창고 열쇠를 제가 아니라 따로 챙기셨습니다.\"\n\n별차의 얼굴이 굳었다. 마당의 눈들이 이제 내 쪽이었다.",
+            "flag": "spoke-crowd"
+          },
+          {
+            "id": "13B",
+            "label": "입을 다물고 동래부사가 올 때까지 기다린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "나는 입을 다물었다. 목구멍까지 차오르는 말이 많았지만, 별차와 훈도가 함께 움직이는 동안에는 무슨 말을 해도 물에 빠진다.\n\n최수봉이 나를 창고 옆 쪽방으로 끌고 갔다. 문을 잠그기 전, 그가 아주 작게 말했다. \"동래부사께서 곧 오십니다. 그때까지 아무 말도 하지 마십시오. 말은, 사는 사람이 하는 겁니다.\"\n\n쪽방 안은 어두웠다. 밖에서 사람들이 오가고, 상자 뚜껑을 닫는 소리가 몇 번 들렸다. 나는 품 안의 장부를 손으로 눌렀다.",
+            "flag": "kept-quiet"
+          },
+          {
+            "id": "13C",
+            "label": "품에서 물목 진본을 꺼내 마당에 펼친다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 품에서 손바닥만 한 장부를 꺼내 마당 한가운데에 펼쳤다. 겉장에 '물목 진본'이라 적힌 장부였다.\n\n\"별차님. 이 장부는 문도현 선배가 궤짝에 감춰 둔 것입니다. 인삼 삼백 근, 은 육백 냥, 대마도 반출. 물표에는 말린 무로 적혀 있지만 진짜 물목은 처음부터 이랬습니다.\"\n\n별차가 장부를 낚아채 뒤적이다가 마지막 장에서 손을 멈췄다. 나는 그 멈춘 자리를 보았다. '별차 정응수, 은 이백 냥.'\n\n마당이 조용해졌다. 별차의 입술이 떨렸다. \"…이건 위조다. 위조야.\"\n\n\"위조인지 아닌지는 동래부사께서 보시면 알겠지요.",
+            "flag": "showed-ledger",
+            "requires": {
+              "items_all": [
+                "jo-ledger"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "1712년 11월 20일 아침 · 왜관 마당",
+        "situation": "해가 담장 위로 터질 무렵, 왜관 문이 활짝 열렸다. 동래부사가 관군 열 명을 거느리고 들어왔다. 개시 전 왜관 검사는 해마다 있는 일이지만, 올해는 부사가 직접 나섰다. 밤새 달려간 최수봉의 고한 덕이었다.\n\n\"개시를 사흘 앞두고 왜관이 소란하다는 말을 들었다.\" 부사가 마당을 한 바퀴 둘러보았다. \"문도현 소통사가 익사한 것도, 소통사 한새가 상자를 옮겼다는 말도. 전부 여기서 끝내 보자.\"\n\n훈도가 허리를 깊숙이 숙였다. \"부사님. 이 소통사 한새가 밤에 창고를 털고 상자를 바꿔치웠습니다. 제가 직접 보았습니다.\" 별차도 고개를 숙였다. \"상자는 동래부에서 압수해 두었습니다.\"\n\n부사가 나를 내려다보았다. \"한 소통. 할 말이 있느냐?\"\n\n마당이 내 대답을 기다렸다. 나는 품 안을 더듬었다.",
+        "visual_prompt": "1712 Joseon Waegwan courtyard in morning light, a Korean magistrate in a black official hat with ten soldiers confronting two bowing officials, a teenage interpreter standing upright before him, open ginseng crates on the ground, watching crowd, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "gate",
+          "people",
+          "morning",
+          "shadow"
+        ],
+        "echoes": [
+          {
+            "flag": "took-silver",
+            "label": "도쿠에몬이 쥐여 준 은화 주머니",
+            "line": "도쿠에몬이 물표 대조를 눈감아 주는 대가로 쥐여 준 가죽 주머니가 소매 안에 있었다.",
+            "choice": {
+              "id": "14C",
+              "label": "도쿠에몬이 쥐여 준 은화 주머니를 부사 앞에 내민다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 4,
+                "reputation": 3
+              },
+              "outcome_text": "나는 품에서 가죽 주머니를 꺼내 마당에 쏟았다. 은화 열 냥이 짤랑하고 판자 위에 흩어졌다. 주머니 바닥에는 대마도 상인 도쿠에몬의 상표가 눌려 있었다.\n\n\"어제 해 질 녘, 도쿠에몬이 이 돈을 주며 개시 날 물표 대조를 눈감아 주라고 했습니다. 저는 받아 챙겼습니다. 그러니 저도 죄가 있습니다.\"\n\n부사가 은화 한 닢을 집어 들었다. \"도쿠에몬. 개시 때 대마도 쪽 물건을 파는 상인이군.\"\n\n훈도의 얼굴이 굳었다. \"부사님, 저 상인은 매해 왜관 개시에서 정당하게 거래하던…\"\n\n\"정당하게? 인삼을 무로 바꿔 적으면서?\" 부사가 훈도를 내려다보았다."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "어젯밤부터 아침까지 본 것을 처음부터 끝까지 말한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "나는 어제 새벽 문도현의 서랍에서 나온 종이 한 장부터 시작해, 317호 상자의 무게, 뒷개울에서 들은 대화, 밤 열 시의 거룻배까지 차례로 말했다.\n\n\"인삼 삼백 근에 은 육백 냥입니다. 훈도님이 물표에 '무' 자를 덧쓰고, 별차님이 물목을 대조하셨습니다. 문도현 선배는 그것을 알아내고 열흘 전 뒷개울에서 죽었습니다.\"\n\n\"증거가 있느냐?\"\n\n나는 317호 상자를 가리켰다. \"마당에 있습니다. 인삼이 든 상자가요.\"\n\n부사가 고개를 돌렸다. 창고지기가 상자 뚜껑을 다시 열었다. 아침 햇빛에 인삼이 번들거렸다.\n\n부사가 별차를 보았다. \"별차. 아까 이 상자를 압수했다고 했지. 왜 압수했나?\" 별차의 대답이 막혔다.",
+            "flag": "told-all"
+          },
+          {
+            "id": "14B",
+            "label": "부사 앞에서도 입을 다물고 아무 말 하지 않는다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "나는 입을 다물었다. 아무 말도 하지 않았다.\n\n훈도가 흐뭇하게 웃었다. 별차가 대신 말했다. \"부사님, 열여덟 살 아이가 두려워 입도 못 여는 모양입니다. 제가 관아에서 잘 다스리겠습니다.\"\n\n부사가 나를 한참 보더니 고개를 끄덕였다. \"그리하라.\"\n\n관군이 내 팔을 이끌었다. 끌려 나가며 뒤를 돌아보니 창고지기들이 고개를 숙이고 있었다. 품 안의 장부가 아직 허리를 누르고 있었다.",
+            "flag": "silent-court"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "1712년 11월 20일 오전 · 왜관 마당",
+        "situation": "부사는 별차와 훈도의 관모를 벗기게 했다. 마당에 모인 사람들이 숨을 죽였다. 관군이 창고와 관사를 뒤지기 시작하자, 대마도 관사 마당에서 짚을 덮은 큰 상자 두 개가 나왔다. 어젯밤 상자 속에서 빠져나간 인삼이었다. 사콘은 \"대마도는 은을 냈고 물건을 받았을 뿐\"이라며 물러섰지만, 부사는 그 앞으로 문서 한 장을 밀었다. \"왜관 안에서 조선의 소통사가 죽었다. 이 일은 동래부가 기록에 남기겠소.\"\n\n부사가 나를 돌아봤다. \"한 소통. 오늘 네가 입을 열지 않았으면 이 왜관에는 무만 남았을 것이다. 이제 너는 어쩌겠느냐.\"\n\n훈도는 관군 사이에 끼어 서서도 나를 노려보고 있었다. 별차는 고개를 푹 숙인 채였다. 어머니의 약값도, 아버지의 이름도, 모든 것이 이 대답 하나에 걸려 있었다.",
+        "visual_prompt": "1712 Joseon Waegwan courtyard in bright morning, soldiers leading two disgraced officials away with hats removed, a teenage interpreter before the magistrate, a clerk holding a ledger, open ginseng crates on the ground, winter sunlight over tiled roofs, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "sunrise",
+          "light",
+          "hope",
+          "crowd",
+          "gate"
+        ],
+        "echoes": [
+          {
+            "flag": "told-odeuk",
+            "label": "오득구가 알고 있던 진실",
+            "line": "오득구 선배는 문도현이 죽은 밤 창고 문을 잠근 사람이다. 그가 내 편에 서기로 했다.",
+            "choice": {
+              "id": "15C",
+              "label": "오득구 선배를 불러 아버지 때 일을 증언하게 한다",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -1,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "나는 오득구 선배를 불렀다. 그가 사람들 앞으로 걸어 나와 무릎을 꿇었다.\n\n\"부사님. 여섯 해 전에도 같은 일이 있었습니다. 한만석 소통사는 인삼이 무로 바뀐 것을 발견하고 고했다가, 물목을 위조한 죄로 몰렸습니다. 그때 물목을 대조한 사람이 바로 저 별차 정응수입니다.\"\n\n별차의 어깨가 움찔했다. \"그리고 열흘 전, 문도현이 죽은 밤에 창고 문을 잠근 사람은 저입니다. 훈도가 시켜서요. 저는 그날 겁이 나서… 문을 잠갔습니다.\"\n\n오득구가 이마를 땅에 댔다. \"한만석의 누명도, 문도현의 죽음도, 다 여기 계신 두 분이 꾸민 겁니다.\"\n\n부사는 한참 말이 없었다. 마당이 조용했다."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "물목 진본을 올리고 동래부의 소통사로 남는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 부사 앞에 무릎을 꿇고, 문도현의 궤짝에서 나온 물목 진본과 아버지의 쪽지를 올렸다. \"여기 진짜 물목이 있습니다. 인삼 삼백 근, 은 육백 냥입니다.\"\n\n부사가 장부를 한참 들여다보았다. \"한만석. 여섯 해 전에 물목을 위조했다던 소통사 이름이 여기 있군. 아들이 아버지 이름을 되돌린 셈이지.\"\n\n그는 창고지기를 불렀다. \"동래부에 알려라. 한만석의 파직을 거두고, 소통사 한새에게 정식 소통사 패를 내려라. 훈도와 별차는 파직해 압송한다.\"\n\n별차는 끌려가면서도 고개를 들지 못했다. 나는 처마 끝에 걸린 겨울 햇빛을 올려다봤다. 물표와 저울이 있는 한, 누구도 인삼을 무라고 부를 수 없었다.",
+            "flag": "walked-out"
+          },
+          {
+            "id": "15B",
+            "label": "아무 말 없이 은화와 작은 자리를 받고 물러난다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "나는 대답 대신 고개를 숙였다. \"…저는 그저 소통사로 남겠습니다.\"\n\n부사는 나를 한참 보더니 고개를 끄덕였다. \"그리하라. 상자는 압수하겠다.\"\n\n그날 오후, 별차는 내가 밤에 창고를 뒤졌던 일을 기록에 남기지 않는 대신, 은화 다섯 냥을 쥐여 주었다. 소통사 자리도 그대로 두었다.\n\n나는 왜관을 나와 초량 갯가를 걸었다. 물은 아무 일 없다는 듯 밀려왔다가 빠졌다. 아버지의 이름은 여전히 물목 위에 얼룩으로 남았다.",
+            "flag": "walked-away"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "waegwan-interpreter",
+      "title": "아버지의 초역",
+      "hint": "갯가 기둥의 진흙을 문질러 글씨를 읽고, 문도현의 궤짝에서 진본 장부를 꺼낸 채, 정직한 선택을 네 번 이상 쌓아 동래부사 앞에 서면 아버지의 이름이 돌아온다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 54
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "한만석의 이름",
+      "description": "동래부사는 물목 진본의 마지막 장을 읽고 훈도 이석채와 별차 정응수를 파직해 압송했다. 여섯 해 전 아버지 한만석에게 씌워진 '물목 위조'의 누명도 그날 기록에서 지워졌다. 대마도 관사에서 나온 인삼 두 상자와 상자 속 삼백 근은 동래부 창고에 다시 들어갔고, 대마도 관원 사콘에게는 왜관 안에서 조선 소통사가 죽은 일을 적은 문서가 건네졌다. 겨울 개시 첫날, 정식 소통사 패를 단 한새는 317호 물표를 가장 먼저 손에 들었다. 물표에는 이제 아무도 글자를 덧쓸 수 없었다. 어머니의 약값은 그해 겨울 한 번도 밀리지 않았다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "jo-ledger"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "물목을 되돌린 막내 소통사",
+        "description": "동래부사는 훈도 이석채와 별차 정응수의 관모를 벗기고 관군에 넘겼다. 317호 상자에서 쏟아진 인삼 삼백 근은 나랏 창고로 돌아갔고, 대마도 상인 도쿠에몬은 개시에서 쫓겨났다. 문도현의 죽음은 '물에 빠진 사고'가 아니라 '죽음에 이른 사건'으로 장부에 다시 적혔다. 한새는 열여덟에 왜관에서 가장 젊은 소통사가 됐다. 개시 날 그는 물표 한 장을 손에 들고 창고 문 앞에 섰다. '무' 자를 덧쓴 손이 이 왜관에서 아직 자유롭다는 사실이, 그날 처음으로 견딜 만해졌다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 54,
+            "luck": 54
+          }
+        }
+      },
+      "normal": {
+        "title": "개시의 새벽",
+        "description": "부사는 훈도와 별차를 파직하고 사흘 뒤 다시 조사하겠다고 했다. 대마도 쪽은 '은을 냈을 뿐'이라며 발뺌했고, 관사에서 찾은 인삼은 반만 남아 있었다. 그래도 317호 상자와 물목 진본은 동래부 창고에 남았다. 한새는 계속 왜관의 막내 소통사로 일했다. 그 뒤로 그는 물표를 받을 때마다 '무' 자를 손톱으로 긁어 보는 버릇이 생겼다. 그해 겨울 왜관에서는 인삼이 무로 바뀐 상자가 한 상자도 나오지 않았다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "무로 적힌 인삼",
+        "description": "동래부 기록에는 그날 317호 상자가 '말린 무, 이상 없음'으로 남았다. 그리고 소통사 한새가 밤에 창고를 털었다는 한 줄이 그 옆에 붙었다. 훈도 이석채는 그해 겨울 왜관에서 더 큰 집을 얻었고, 별차 정응수는 동래부의 문서를 그대로 쥐고 있었다. 한새는 소통사 자리에서 쫓겨나 초량 갯가의 짐꾼으로 흘러갔다. 어느 날 배에서 내린 상자에서 인삼 냄새가 났을 때, 그는 아무 말도 하지 못했다. 그가 삼킨 말은 그 겨울 내내 물 위에 떠 있었다.",
+        "condition": {}
+      }
+    }
+  }
+}
