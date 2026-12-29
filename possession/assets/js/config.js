@@ -16,7 +16,7 @@ export const SITE = {
  */
 export const ADS = {
   enabled: false, // 광고 단위 ID가 아직 없다(2026-12-17 정리)
-  client: 'ca-pub-3579535751257390',
+  client: 'ca-pub-6280154217024235',
   slots: {
     top: '',
     mid: '',

@@ -69,13 +69,13 @@ Cloudflare Pages / Netlify도 동일하게 폴더를 그대로 올리면 됩니�
 
 ## Google AdSense 준비 상태
 
-- `ca-pub-3579535751257390` 메타(`google-adsense-account`)와 광고 스크립트만 남아 있고, **화면에 노출되는 광고 자리(빈 박스)는 두지 않았습니다**. 2026-12-17 정리.
+- `ca-pub-6280154217024235` 메타(`google-adsense-account`)와 광고 스크립트만 남아 있고, **화면에 노출되는 광고 자리(빈 박스)는 두지 않았습니다**. 2026-12-17 정리.
 - 실제 광고 단위 ID가 발급되면 아래처럼 자리를 만들고 스크립트를 이미 로드된 상태에서 `push`합니다.
   ```html
   <aside class="ad-slot" aria-label="광고">
     <ins class="adsbygoogle"
          style="display:block"
-         data-ad-client="ca-pub-3579535751257390"
+         data-ad-client="ca-pub-6280154217024235"
          data-ad-slot="실제 광고단위ID"
          data-ad-format="auto"
          data-full-width-responsive="true"></ins>
@@ -93,7 +93,7 @@ Cloudflare Pages / Netlify도 동일하게 폴더를 그대로 올리면 됩니�
   `assets/css/style.css`에 광고 영역 스타일을 다시 추가합니다.
 - AdSense는 `https://사이트/ads.txt` 파일이 있어야 합니다. 도메인 루트에 발급받은 게시자 ID로 두었습니다:
   ```
-  google.com, pub-3579535751257390, DIRECT, f08c47fec0942fa0
+  google.com, pub-6280154217024235, DIRECT, f08c47fec0942fa0
   ```
 
 ## 심사 대비 체크리스트
