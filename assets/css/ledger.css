@@ -1,29 +1,47 @@
-/* 장부 신문 디자인 시스템 — /Game/ 다크 적용판 (2026-12-29)
-   메인 사이트(종이+잉크+주홍)의 다크모드 대응: 먹색 배경+종이색 글자+주홍 도장색.
+/* 장부 신문 디자인 시스템 — /Game/ 적용판 v2 (2026-12-29)
+   메인 사이트(종이+잉크+주홍) 대응: 다크=먹색+종이색, 라이트=종이+잉크.
    규칙: 그라데이션·글래스·소프트섀도 금지 / 각진 모서리 / 굵은 괘선 /
-   명조 제목 / 모노 숫자. 게임 보드·장면 자체 색은 기능이라 유지. */
+   명조 제목 / 모노 숫자. 게임 보드·장면 자체 색은 기능이라 유지.
+   v2: 독립 QA FAIL 수정 — 라이트 테마 토큰 분리(다크 고정 해제),
+   possession 본문 배경은 페이지 자체 --paper를 존중. */
 :root{
   --bg:#141310!important;--bg-soft:#1a1813!important;
   --surface:#1e1c16!important;--surface-2:#26231b!important;--surface-3:#2e2a20!important;
-  --text:#f0e9d6!important;--muted:#b3ab92!important;--faint:#a89f85!important;
-  --line:rgba(240,233,214,.14)!important;--line-strong:rgba(240,233,214,.32)!important;
-  --accent:#e0684a!important;--accent-ink:#fff8ec!important;--accent-soft:rgba(224,104,74,.16)!important;
-  --accent-2:#e0684a!important;--accent-2-soft:rgba(224,104,74,.16)!important;
-  --info:#f0e9d6!important;
+  --text:#f0e9d6!important;--muted:#c0b89e!important;--faint:#b3ab92!important;
+  --line:rgba(240,233,214,.16)!important;--line-strong:rgba(240,233,214,.36)!important;
+  --accent:#e0684a!important;--accent-ink:#fff8ec!important;--accent-soft:rgba(224,104,74,.18)!important;
+  --accent-2:#e0684a!important;--accent-2-soft:rgba(224,104,74,.18)!important;
+  --info:#f0e9d6!important;--danger:#f09a86!important;
   --radius-lg:2px!important;--radius:2px!important;--radius-sm:2px!important;
   --shadow:none!important;
-  --serif:"Noto Serif KR","Nanum Myeongjo",Georgia,"Times New Roman",serif;
+  --serif:"Noto Serif KR","Noto Serif CJK KR","Nanum Myeongjo","AppleMyungjo","Batang",Georgia,"Times New Roman",serif;
+}
+html[data-theme="light"]{
+  --bg:#f6f1e3!important;--bg-soft:#efe7d2!important;
+  --surface:#fffdf4!important;--surface-2:#efe7d2!important;--surface-3:#e7dcc0!important;
+  --text:#17150f!important;--muted:#57513c!important;--faint:#6b6450!important;
+  --line:rgba(23,21,15,.16)!important;--line-strong:rgba(23,21,15,.42)!important;
+  --accent:#b3351b!important;--accent-ink:#fff8ec!important;--accent-soft:rgba(179,53,27,.12)!important;
+  --accent-2:#7c1d0e!important;--accent-2-soft:rgba(179,53,27,.12)!important;
+  --info:#17150f!important;--danger:#9d2413!important;
+  --board-bg:#efe7d2!important;--cell-empty:#e7dcc0!important;
 }
 body.sub{
   --sp-ink:#f0e9d6!important;--sp-gold:#e0684a!important;--sp-gold-2:#f0a58c!important;
   --sp-deep:#141310!important;--sp-deep-2:#1a1813!important;--sp-glass:#1e1c16!important;
 }
-body{background-color:#141310!important;}
+html[data-theme="light"] body.sub{
+  --sp-ink:#17150f!important;--sp-gold:#b3351b!important;--sp-gold-2:#7c1d0e!important;
+  --sp-deep:#f6f1e3!important;--sp-deep-2:#efe7d2!important;--sp-glass:#fffdf4!important;
+}
+body{background-color:var(--paper,var(--bg))!important;}
 h1,h2,.brand,.title,.game-title{font-family:var(--serif)!important;letter-spacing:-.02em!important;font-weight:800!important;}
 h2{border-top:3px solid currentColor;padding-top:.55em;}
 *{border-radius:2px!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;}
 button,.btn,[type="submit"]{border-radius:2px!important;font-weight:700!important;min-height:44px;}
 button:hover,.btn:hover{background:#b3351b!important;border-color:#b3351b!important;color:#fff8ec!important;}
+.segmented button[aria-pressed="true"],.tabs button[aria-selected="true"]{
+  background:#b3351b!important;color:#fff8ec!important;}
 input,select,textarea{border-radius:2px!important;font-variant-numeric:tabular-nums;}
 table{font-variant-numeric:tabular-nums;}
 :focus-visible{outline:3px solid #e0684a!important;outline-offset:2px!important;}
