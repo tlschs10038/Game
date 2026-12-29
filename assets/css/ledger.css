@@ -47,3 +47,9 @@ table{font-variant-numeric:tabular-nums;}
 :focus-visible{outline:3px solid #e0684a!important;outline-offset:2px!important;}
 ::selection{background:#b3351b;color:#fff8ec;}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;}}
+/* QA F-20261229-018 P1: possession .below는 테마 무관 먹색 판 — 라이트 --ink-2 본문이 묻히지 않게 크림 글씨 고정 */
+.below{background:#08090b!important;color:#f4ecdc!important;}
+.below .prose,.below .prose p,.below .prose li,.below__text,.below .faq summary{color:rgba(244,236,220,.82)!important;}
+.below .prose h2,.below__title,.below .prose b{color:#f4ecdc!important;}
+.below .prose a{color:#f3d9a4!important;}
+.below .faq p,.below__cards span{color:rgba(244,236,220,.68)!important;}
