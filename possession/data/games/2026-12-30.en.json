@@ -1,0 +1,1151 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-30",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30T04:24:16+09:00",
+    "generator": "manual-translation",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "Gangjin Celadon Kiln, 1152: The Youngest Potter Who Fired the Jade Glaze",
+    "meta_description": "Gangjin, 1152. A royal tribute crate holds twenty-one saucers instead of twenty. On the twenty-first, the seal of seventeen-year-old potter Cheongi is stamped.",
+    "keywords": [
+      "Gangjin celadon 1152",
+      "youngest Goryeo potter",
+      "inlaid celadon dish",
+      "royal tribute fraud",
+      "time slip story"
+    ],
+    "og_title": "Gangjin Celadon Kiln, 1152: The Youngest Potter Who Fired the Jade Glaze",
+    "og_description": "Five days before the tribute ships to Kaegyong, one extra saucer turns up with my stamp on its foot — though I never made it. Fifteen scenes in a Goryeo celadon kiln.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-30"
+  },
+  "sns_promo_post": {
+    "text": "Gangjin celadon kiln, 1152. Twenty-one saucers in a twenty-piece tribute crate. The twenty-first carried my own seal — and I never made it. #AnUnlivedToday #GangjinCeladon #Potter",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#GangjinCeladon",
+      "#Potter"
+    ]
+  },
+  "game_data": {
+    "era_title": "Gangjin Celadon Kiln, 1152: The Youngest Potter Who Fired the Jade Glaze",
+    "era_hook": "Twenty-one saucers came out of a twenty-piece tribute crate.",
+    "era_intro": "April 1152. Dae-gu-so, Gangjin, in Jeolla Province. The spring wind off the sea already carries a blue tint. The blue-green ware that comes from some twenty kilns around this bay is what people call jade-green celadon. The dishes that climb to the palace in Kaegyong and the dishes Song merchants pay gold for all come from here, from this clay.\n\nI am Cheongi, seventeen, the youngest potter at Dae-gu-so. Master Jeongdam taught me to read the color of a glaze with my eyes and the thickness of a foot with my fingertips. And he taught me one new technique no one else knew: cutting a pattern into the surface of a dish and pressing white clay into it. Inlay.\n\nTwo months ago, after a great quarrel with Inspector Yu Haengsu, my master vanished. People whisper that he stole the tribute ware and ran to Song. I do not believe it. He is not a man who steals dishes.\n\nThis morning before dawn, I opened the crate that was to go to the palace. The crate was meant to hold twenty saucers. Twenty-one came out.",
+    "era_visual_style": "1152 Goryeo Gangjin celadon kiln at dawn, young Korean potter in hemp clothes, jade-green celadon ceramics, wood kiln fire, white inlay technique, river mist, cinematic historical thriller",
+    "visual_era": "goryeo",
+    "trending_keywords_used": [
+      "1152년 강진 청자",
+      "스물한 번째 접시",
+      "막내 도공"
+    ],
+    "starting_stats": {
+      "health": 44,
+      "wealth": 35,
+      "luck": 42,
+      "reputation": 36
+    },
+    "game_over_reason": "A potter who cheats the royal tribute is buried nameless in the kiln yard's clay.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Dawn, 18 April 1152 · Dae-gu-so kiln yard",
+        "situation": "When I lifted the kiln lid, heat still struck my face. The firing had worked. Twenty saucers for the royal tribute gleamed side by side in jade green.\n\nThen Bae-du, the clerk counting the crate, raised his voice. \"...Twenty-one. Why twenty-one?\"\n\nI picked up the twenty-first saucer from the bottom of the crate. On its face, a cloud pattern was inlaid in white clay. Inlay. The technique Master Jeongdam had taught to me alone — a technique no kiln at Dae-gu-so had ever sent out as tribute.\n\nI turned over the foot. A small seal was stamped there. 'Cheongi.' My seal.\n\nI never made that saucer last night. I had made twenty, packed them, covered the leftover clay on the wheel, and slept. Yet here was a saucer from somewhere with my name stamped on it.\n\nBehind the yard, the voice of Inspector Yu Haengsu rang out. \"Cheongi. That saucer — you made it, didn't you?\"",
+        "visual_prompt": "1152 Goryeo Gangjin celadon kiln yard at dawn, young Korean potter in hemp clothes lifting a jade-green celadon saucer from an open royal tribute crate, white inlay cloud pattern on the twenty-first saucer, warm kiln glow, tense closeup, cinematic historical thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "dawn",
+          "kiln",
+          "hands",
+          "closeup",
+          "ceramic"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Hide the saucer in my sleeve and tell the inspector nothing happened",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I slid the saucer inside my sleeve and shut the crate lid. \"There are twenty, sir. The clerk miscounted.\"\n\nBae-du began counting the crate again. One, two. Twenty. He tilted his head. \"...Strange. There were clearly twenty-one just now.\"\n\n\"Your eyes are tired. You've been counting crates since dawn.\"\n\nYu Haengsu glanced once at my sleeve. He said nothing. But that silence meant 'I saw it too.'\n\nCold sweat ran down my back. The saucer in my sleeve was as heavy as a brick.",
+            "flag": "kept-saucer"
+          },
+          {
+            "id": "1B",
+            "label": "Hand the twenty-first saucer straight to Inspector Yu Haengsu",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "I held out the saucer on both palms to Yu Haengsu.\n\nHe held it to the candle and scratched the seal on its foot with his nail. \"Cheongi. This seal is yours?\"\n\n\"Yes. But I never—\"\n\n\"Never made it. That's what you mean to say.\" He slipped the saucer into his sleeve. \"Into a tribute crate bound for the palace, someone slipped a dish beyond the set number. Do you know what crime that is?\"\n\n\"...No, sir.\"\n\n\"It's a crime that gets the Dae-gu-so kilns locked shut.\" He smiled. \"I'll cover it for you. From today, you do as I say.\"\n\nThe saucer was gone. I should have been glad the evidence had vanished. Instead the back of my neck ran cold.",
+            "flag": "handed-saucer"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Morning, 18 April 1152 · Dae-gu-so office",
+        "situation": "The Dae-gu-so office smelled of clay and old paper. The tribute ledger spread on the desk read: 'Royal tribute saucers, twenty. To Kaegyong by the twentieth of this month.' Five days left.\n\nYu Haengsu shut the door and sat down in front of me. \"Cheongi. Your master Jeongdam is a thief who stole the tribute pieces and ran to Song. I have already reported him so to the office.\"\n\nMy hand gripped the edge of the desk. \"Master would never do that.\"\n\n\"Wouldn't he.\" He drew a small bundle of paper from his sleeve. \"The Song merchant Ju Hyeon pays ten nyang of gold for one inlaid saucer. Not twenty-one — make me twenty, and it's two hundred nyang. Half is yours.\"\n\nTwo hundred nyang of gold. More than a Dae-gu-so potter could touch in a lifetime at the wheel. My mother's eyes have been dimming fast lately. The apothecary's prices in Kaegyong rose long ago.\n\n\"The twenty royal pieces for the palace, I'll provide separately,\" Yu Haengsu added quietly. \"The saucers you make go to Song. Nobody gets hurt.\"",
+        "visual_prompt": "1152 Goryeo official kiln office, a stern royal inspector in dark robes sliding a pouch of gold coins across a wooden desk toward a young potter, tribute ledger and brush, candlelight, uneasy faces, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "office",
+          "desk",
+          "coins",
+          "lantern",
+          "closeup"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Refuse the offer and press him on where my master is",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "\"I won't take it. Instead, answer me. Where is my master?\"\n\nYu Haengsu looked at me like a man caught off guard. \"...So you're worried about your master.\"\n\n\"The night he vanished, only one boat left Dae-gu-so's bounds. The Chilryang ferry across the river.\" My voice did not shake. \"But that boat came back empty the next morning. No cargo, no people.\"\n\nHis eyes narrowed. \"A clever one.\" He stood. \"Very well. If you're curious where your master is, start by finding out who made that dish.\"\n\nThe door slammed shut.",
+            "flag": "refused-deal"
+          },
+          {
+            "id": "2B",
+            "label": "Take the gold and agree to make the tribute saucers again",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 5,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "I swallowed. \"...How do I make them?\"\n\nYu Haengsu smiled and pressed five nyang of gold coins into my hand. The weight of gold in my palm was heavier than I expected.\n\n\"Stamp your seal on the foot, and bring the clay from Chilryang. We fire the kiln over the river at night.\" He patted my shoulder. \"Your master shook his head at first too, and broke his promise in the end. I hope you're sharper than the old man.\"\n\nBefore he finished, the name 'Chilryang' was already driven into my ears.\n\nI put the gold into my pouch. Heavy as it was, my hand shook.",
+            "flag": "took-deal"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Noon, 18 April 1152 · in front of the tribute crate",
+        "situation": "At noon, dishes were lined up before the kiln floor. The work was sorting them: those to go in the tribute crate, those to go to the Song merchant, those to throw away because they had cracked or the firing had missed. One wrong look and an ugly dish climbs toward the palace, and the blame falls on the youngest potter who chose it.\n\nOld Maksoe straightened his back. \"Cheongi. They say your eye is the sharpest here these days. Sort them, will you? My back's too sore.\"\n\nEach dish in the front row had a tag tied to it. Royal quality must be an even jade green like standing water, without a single ice-crack. A dish whose glaze ran down to the foot cannot go to the palace.\n\nThen one saucer at the very end caught my eye. White clay inlaid in a cloud pattern on its face... it was the inlaid saucer from the crate this morning.",
+        "visual_prompt": "1152 Goryeo celadon pottery yard at noon, rows of jade-green celadon bowls and vases laid out on straw mats, young potter sorting pieces into open crates, white inlay dish in his hand, bright spring light, detailed cinematic shot",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "market",
+          "ceramic",
+          "hands",
+          "day",
+          "work"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the dishes into the right boxes for the royal tribute crate.",
+          "hint": "Drag each dish into a box. (Keyboard: arrows + Enter)",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "royal",
+                "label": "Royal tribute",
+                "icon": "🏯"
+              },
+              {
+                "id": "song",
+                "label": "Song trade",
+                "icon": "⛵"
+              },
+              {
+                "id": "discard",
+                "label": "Throw away",
+                "icon": "🔥"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "Cracked maebyeong",
+                "note": "a hairline crack at the foot",
+                "bin": "discard"
+              },
+              {
+                "id": "c2",
+                "label": "Four jade-green bowls",
+                "note": "even, no ice-crack",
+                "bin": "royal"
+              },
+              {
+                "id": "c3",
+                "label": "Inlaid cloud saucer",
+                "note": "the Song merchant paid for it",
+                "bin": "song"
+              },
+              {
+                "id": "c4",
+                "label": "Glaze-run saucer",
+                "note": "yellowed in the firing",
+                "bin": "discard"
+              },
+              {
+                "id": "c5",
+                "label": "Two maebyeong",
+                "note": "even jade green",
+                "bin": "royal"
+              },
+              {
+                "id": "c6",
+                "label": "Twelve saucers, straight feet",
+                "note": "for the tribute crate",
+                "bin": "royal"
+              }
+            ]
+          },
+          "win": {
+            "text": "As I set the last saucer in its box, old Maksoe leaned over. \"That inlaid saucer — the seal looks odd, doesn't it?\"\n\nI turned over the foot. The seal 'Cheongi' was stamped there, but the strokes of the letters stood backwards. Not pressed from the seal in my hand, but stamped by a clay mold made from my seal.\n\nMy fingertips went cold. Someone had copied my seal.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "forged-seal"
+          },
+          "lose": {
+            "text": "I must have set one dish wrong, because old Maksoe tilted his head. \"This one's glaze ran to the foot. It can't go to the palace.\"\n\nMy face burned and I moved it to the throw-away box. Turning the dish over, the seal 'Cheongi' looked different from usual somehow. I couldn't tell just what was off.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I stepped back. Sorting dishes wrong invites trouble the way this morning did, so today I was better off keeping quiet."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Take the inlaid saucer out of the crate and confront the inspector",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I carried the inlaid saucer into the office. \"Inspector. This saucer was not made from Dae-gu-so clay.\"\n\nYu Haengsu slowly raised his eyes from the ledger. \"What are you saying?\"\n\n\"The seal on the foot is not mine. The strokes stand backwards. Someone copied my seal.\"\n\nHe smiled for a moment, then slapped the desk with his palm. \"And who copied it? Few people in Dae-gu-so can even see your seal.\"\n\n\"...I don't know. But this saucer must not go into the tribute crate.\"\n\n\"Very well.\" Yu Haengsu snatched the saucer and put it back in the crate before my eyes. \"I'll note in the ledger that you deny making it. Someone will answer for it later, I'm sure.\"\n\nThat one line frightened me more.",
+            "flag": "challenged-gaugwan"
+          },
+          {
+            "id": "3B",
+            "label": "Say nothing and put it in the crate as arranged",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "I put the saucer back into the tribute crate. I shut the lid and set the wax seal.\n\nOld Maksoe looked at my hands. \"Cheongi. That saucer just now — it looked wrong to your eyes too. Why put it in?\"\n\n\"The inspector decided it.\"\n\n\"The inspector said twenty, and now twenty-one went in.\" He spoke low. \"If the twenty-first reaches the palace, that's thievery with your seal on it.\"\n\nI know. Knowing it, I pressed the wax seal down. My mother's medicine bill moved my hand instead of me.",
+            "flag": "packed-it"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Afternoon, 18 April 1152 · by the scale",
+        "situation": "As the sun sank, I brought one inlaid saucer and one of old Maksoe's tribute saucers to the scale. A tribute saucer for the palace is made to weigh five nyang. A sagging dish loses clay in the firing, so its weight drops.\n\nI set the dish on the beam. It sat heavy as stone. On the left the inlaid saucer; on the right I had to add the weights one at a time until the beam balanced. If it would not balance, I would have to walk away without its true weight.\n\nOld Maksoe narrowed his eyes. \"Different clay weighs differently. Plenty of iron in the body and it's heavy; plenty of sand and it's light. A scale doesn't lie.\"\n\nThe left pan was slowly tipping.",
+        "visual_prompt": "1152 Goryeo potter by a hanging beam scale weighing a celadon dish against brass weights, old master potter watching, clay-dusted hands, kiln yard at dusk, warm lantern light, closeup cinematic",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "closeup",
+          "hands",
+          "lantern",
+          "dusk",
+          "work"
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Add the weights to the scale and weigh the inlaid saucer.",
+          "hint": "Press the weights to add them, and confirm when the beam matches. (Keyboard: arrows + Enter)",
+          "data": {
+            "left": 7,
+            "weights": [
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6,
+            "leftLabel": "Inlaid saucer",
+            "rightLabel": "Weights",
+            "matchLabel": "Balance the scale"
+          },
+          "win": {
+            "text": "When the last weight went on, the beam settled level. Seven nyang.\n\n\"A saucer that should be five nyang weighs seven.\" Old Maksoe's face hardened. \"That means its belly's full. Iron in the body. Dae-gu-so's white clay is never this heavy.\"\n\nI scratched the inside of the foot with my nail. It was not pale gray clay but coarse sand with a red cast, packed under my nail. It was the clay from Chilryang, across the river.",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "weighed-heavy"
+          },
+          "lose": {
+            "text": "My hand slipped adding a weight and the beam tipped. One weight rolled loudly across the floor.\n\nOld Maksoe picked it up for me and shrugged. \"I can tell by eye well enough. That saucer isn't five nyang. That much is certain.\"\n\nI missed the exact number, but one thing is clear: this saucer is not Dae-gu-so's tribute work.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I took my hand off the weights. Handling the scale too long would catch someone's eye."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Scratch the foot and take the red clay that comes out",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I scraped deeper inside the foot of the saucer. Red clay gathered thick under my nail. Dae-gu-so clay turns pale gray when it meets water; this clay had a red cast and crumbled fine.\n\n\"Chilryang clay.\" Old Maksoe spoke low. \"There are a few kilns at Chilryang across the river too. But none fit to fire tribute ware. That clay is full of iron, so the glaze burns red.\"\n\n\"Then whoever fires it, it can never go as tribute.\"\n\n\"Right.\" He gripped my shoulder. \"So the problem is your seal stamped on that saucer.\"\n\nI wrapped the red clay in a handkerchief and put it in my sleeve.",
+            "flag": "scraped-clay"
+          },
+          {
+            "id": "4B",
+            "label": "Cover the saucer again and keep only the number in mind",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I wrapped the saucer in cloth again and set it beside the crate.\n\n\"How did it weigh?\" old Maksoe asked.\n\n\"...Heavy. Two nyang more than a tribute saucer.\"\n\n\"Don't say that out loud.\" He lowered his voice. \"Say one word about weight and the man who touched the saucer is suspected first.\"\n\nI nodded. Seven nyang. I rolled the number around my mouth three times. If this saucer is Dae-gu-so clay, then every lump of clay in this county should be stone.\n\nI had not yet torn the saucer open. But the number stayed in my head.",
+            "flag": "marked-weight"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Sunset, 18 April 1152 · landing on the back stream",
+        "situation": "At sunset a strange boat lay at the back-stream landing. Its sail was furled, but even the shape of its bow was unlike anything local. Ju Hyeon, a merchant from Song, stepped off and called to me.\n\n\"You're Cheongi, the potter at Dae-gu-so?\" His Joseon was smooth. \"Your master Jeongdam's inlaid work — I paid well for it.\"\n\n\"You bought inlay from my master?\"\n\n\"Bought it. Twenty pieces for twenty nyang of gold.\" He shook a leather pouch from his sleeve. A crisp jingle. \"But at the last moment the old man doubled his price. So the deal fell through.\"\n\nHe opened the pouch and gold coins flashed in the sun. \"You can take his place. Twenty inlaid pieces, forty nyang of gold. Sign now and here's ten nyang as down payment.\"\n\nWhen I looked back, a fire was being lit at the kiln yard. At the empty landing, one boatman sat on the gunwale, watching this side.",
+        "visual_prompt": "1152 Goryeo riverbank landing at sunset, a Song merchant in silk robes offering a leather pouch of gold coins to a young Korean potter beside a moored boat, reeds, orange sky, tense meeting, cinematic",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "river",
+          "boat",
+          "coins",
+          "dusk",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Push the gold away and ask where the inlaid dishes are going",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I pushed the pouch back. \"My master didn't double his price for money. He did it on purpose to stop selling.\"\n\nJu Hyeon's smile stiffened a little.\n\n\"What was my master's last deal? Where was he sending the boat?\"\n\n\"...You say dull things.\" He put the pouch back into his sleeve. \"The old man named his price to me and vanished by night. I didn't take him. I'd have liked to know who did.\"\n\n\"Then who took him?\"\n\n\"Someone who counts the tribute crates at Dae-gu-so.\" Ju Hyeon stepped onto the boat and looked back. \"Someone who holds your seal.\"\n\nThe boat slid out along the stream. I had no gold in my hand, but I held one useful sentence instead.",
+            "flag": "refused-silver"
+          },
+          {
+            "id": "5B",
+            "label": "Take the down-payment pouch of gold coins",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "I reached out and took the pouch. Heavier than I expected. Ten nyang. More money than a Dae-gu-so potter could touch spinning the wheel all year.\n\n\"Clever.\" Ju Hyeon laughed and clapped my shoulder. \"The first potter I've met who talks sense in pictures. Better than your master.\"\n\n\"Where did my master go?\"\n\n\"Who knows.\" He perched on the gunwale. \"He doubled his price, and from the next night on I never saw his face. A windy river — maybe his boat turned over.\"\n\n\"...A boat?\"\n\n\"A boat's been moving every night from Chilryang.\" Ju Hyeon did not smile. \"I'd stay off that boat if I were you.\"\n\nThe gold in my sleeve burned like a coal.",
+            "flag": "took-silver"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Night, 18 April 1152 · Master Jeongdam's hut",
+        "situation": "At the edge of the woods behind Dae-gu-so stood my master's hut. Two months without a visitor had left dust on the threshold.\n\nInside, everything was as it had been. One bowl he had treasured, a reed mat, and the earthen stove. The inside wall of the stove was thickly coated in black soot. Whenever something happened, my master used to scratch words into the stove wall with his nail.\n\nAt first I could not read it. Someone had written the words and then covered them under soot. I had to rub the soot away with my hand.\n\nOutside, the wind moaned. There was no night watchman's step.",
+        "visual_prompt": "1152 Goryeo potter's thatched hut interior at night, young potter kneeling by a soot-blackened earthen stove scraping soot from the wall with his hand, hidden writing appearing, loose floor brick, single candle, suspenseful cinematic closeup",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "interior",
+          "hands",
+          "shadow",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the soot off the stove wall until the writing shows.",
+          "hint": "Rub the soot with your finger. (Keyboard: arrows + Enter)",
+          "data": {
+            "text": "Twenty tribute saucers — three of them to Song — Yu Haengsu, thirty nyang of gold",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The soot came away black on my palm. Nail-scratched words showed underneath. 'Twenty tribute saucers — three of them to Song — Yu Haengsu, thirty nyang of gold.'\n\nBeneath the writing, one of the floor bricks of the stove was loose. I lifted it and found a ledger wrapped in cloth. On the cover was written 'Tribute Ledger'. Date by date and number by number, three of every twenty were taken out, and the last line said only this: 'Jeongdam, refused.'",
+            "stat_change": {
+              "luck": 2
+            },
+            "item": "gr-ledger",
+            "flag": "got-ledger"
+          },
+          "lose": {
+            "text": "The soot came away until my nail split. Only half the writing showed. 'Twenty tribute saucers — three of them… to Song — Yu Haengsu…'\n\nStill, one name and one number were clear. Yu Haengsu, and Song. One floor brick looked strangely loose, but a sound outside made me pull my hand back.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I did not touch the stove. Wiping off the soot would leave the trace of my visit exactly where it was."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Put the tribute ledger from the stove inside my coat and go out",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I tucked the ledger inside my clothes and covered the floor brick. As I stepped out the door, a footstep came from the trees.\n\nI thought it was the watchman. It wasn't. Clerk Bae-du stood there with a lantern in his hand. \"...Cheongi? What are you doing here at night?\"\n\n\"I came for my master's things.\"\n\n\"Oh-ho. The inspector said no one was to enter the hut.\" Bae-du peered inside. \"...Did you take something from the stove?\"\n\n\"Nothing.\"\n\nHe studied my coat a long while, then shook his head. \"The inspector will come looking in the morning. Hide it well till then.\" He turned to go and added, \"If you can hide it.\"\n\nThe lantern vanished into the trees.",
+            "flag": "took-ledger"
+          },
+          {
+            "id": "6B",
+            "label": "Memorize the numbers in the ledger and put it back where it was",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 2,
+              "reputation": 0
+            },
+            "outcome_text": "I opened the ledger and ran my eyes from first page to last. Three of every twenty tribute saucers slipped away to Song. Thirty nyang of gold taken by Yu Haengsu. And the last line: 'Jeongdam, refused.'\n\nI recited the numbers three times, wrapped the ledger in cloth, and put it back under the floor brick. Taking the ledger makes me a thief; what I've memorized no one can carry off.\n\nAs I left the hut, a footstep came from the trees. I hid behind the jar stand beside the hut.\n\nClerk Bae-du walked past with a lantern. He glanced at the hut door for a moment, then went on by.\n\nWalking the dark forest path, I kept rolling the numbers around my mouth.",
+            "flag": "memorized-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Ten at night, 18 April 1152 · Chilryang kiln yard across the river",
+        "situation": "There was only one ferry across the river. After ten at night I crouched in the reeds and looked across. A boat lay at the Chilryang landing, and three men carried crates on their shoulders toward the kiln yard.\n\nOn the hillside a small kiln was breathing fire even at this hour. Unlike the official kilns of Dae-gu-so, it carried no mark at all — a private kiln. By the fire stood Inspector Yu Haengsu and the clerk Bae-du, and an old man with his back turned was tapping the feet of saucers with a seal in his hand.\n\nThe old man was... not my master Jeongdam. One of Chilryang's potters.\n\n\"These twenty are the last. The twenty tribute pieces for the palace, Cheongi at Dae-gu-so will make.\" Yu Haengsu spoke.\n\nI held my breath among the reeds. Bae-du was pressing red wax seals onto crates beside the kiln. The wax bore the word 'Tribute.'",
+        "visual_prompt": "1152 Goryeo hidden night kiln across the river, small hill kiln glowing orange in darkness, men in shadows sealing crates with red wax, young potter hiding in reeds watching, smoke and firelight, cinematic thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "fire",
+          "shadow",
+          "smoke",
+          "thriller"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Take one freshly fired inlaid saucer from the kiln",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 2
+            },
+            "outcome_text": "While their backs were turned, I crawled to the crates beside the kiln. I lifted the lid of one still warm inside. Inlaid saucers lay in rows.\n\nI slipped the top saucer into my coat and put a rag in its place. Coming down, the back of my hand touched the hot crate. The skin burned red.\n\nBae-du turned his head. I was already rolling into the reeds. \"...What was that sound?\"\n\n\"Wind.\" It was Yu Haengsu's voice.\n\nBack on the left bank across the river, the saucer in my coat was still faintly warm.",
+            "flag": "took-proof"
+          },
+          {
+            "id": "7B",
+            "label": "Count only the crates and scorched wood, then withdraw",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 1
+            },
+            "outcome_text": "I lay flat in the reeds, counting numbers with my breath. Twenty crates. Twenty seals. One boat to carry them. The wood under the kiln was dry pine; its smoke was unusually black.\n\nYu Haengsu said to the old man, \"Finish by tomorrow night. The day after, at dawn, the envoy comes from Kaegyong.\"\n\nThe day after at dawn. Those words drove into my chest.\n\nAs I withdrew, I broke off a handful of reed leaves and scattered them over my footprints. I left no trace that I had been there.\n\nOn the ferry back, my hands trembled. But my head was full of numbers.",
+            "flag": "memorized-kiln"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": true,
+        "scene": "Morning, 19 April 1152 · Dae-gu-so yard",
+        "situation": "The next morning the people of Dae-gu-so gathered in the yard. No sound of chopping wood, no sound of the wheel. Yu Haengsu stood with an official at his side and swept the yard with his eyes. He set down a crate with its seal broken.\n\n\"Last night, twenty-one inlaid saucers came out of this crate. A crate meant for tribute held pieces not in the order.\" Yu Haengsu pointed my way. \"And on the foot was Cheongi's seal.\"\n\nThe crowd murmured. Old Maksoe turned his head and looked at me.\n\n\"And more.\" Yu Haengsu went on. \"Jeongdam stole dishes from the kiln night after night and sold them to Song. And there is one who helped him.\"\n\nHe pointed at me. \"Cheongi. Tell us where you were last night. If you saw your master stealing, speak now.\"",
+        "visual_prompt": "1152 Goryeo celadon kiln courtyard morning, crowd of potters gathered, stern inspector pointing at a young potter beside an opened tribute crate, overturned bowls, dramatic confrontation, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "gate",
+          "day",
+          "confrontation",
+          "silhouette"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Walk out into the yard and shout that my master never stole a thing",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I walked out from the crowd. \"My master never stole a dish.\"\n\nYu Haengsu scowled. \"So the clever boy ends up shielding his master.\"\n\n\"The clay of the inlaid saucer is not Dae-gu-so clay. Its weight is different too. It is Chilryang clay.\" My voice carried across the yard. \"My master wasn't sneaking inlaid saucers out of the tribute crate. He was trying to stop them from going into it.\"\n\n\"Madness!\"\n\n\"Then why do you cross to Chilryang every night, Inspector?\"\n\nThe yard went quiet. Every eye turned toward Yu Haengsu. The blood drained from his face. \"...This mad potter has worked the crowd into a frenzy. Shut his mouth at once!\"\n\nAn official seized my arm.",
+            "flag": "refused-lie"
+          },
+          {
+            "id": "8B",
+            "label": "Admit that I saw my master steal from the kiln",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I bowed my head. \"...I saw him. I saw my master take dishes from the kiln at night, once.\"\n\nYu Haengsu smiled with satisfaction. \"Of course you did. A master may teach a disciple wrong, but the disciple is still a disciple.\"\n\nA sigh broke through the crowd. Old Maksoe turned his back. He seemed unwilling to look at my face.\n\nYu Haengsu patted my shoulder. \"From today you will make the tribute saucers fresh. Leave the yard.\"\n\nI stumbled out of the yard. I bit my lip, but the taste of the words I had swallowed would not leave.",
+            "flag": "confirmed-lie"
+          },
+          {
+            "id": "8C",
+            "label": "Spread the tribute ledger out in the yard",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "requires": {
+              "items_all": [
+                "gr-ledger"
+              ]
+            },
+            "outcome_text": "I took the ledger wrapped in cloth from my coat and spread it in the middle of the yard.\n\n\"This is the tribute ledger from under the floor brick of my master's stove. Three of every twenty tribute saucers went to Song, and it says the gold the inspector received was thirty nyang. The last line holds the words 'Jeongdam, refused.'\"\n\nYu Haengsu's face went white. \"...Forgery! The boy forged some paper he picked up somewhere!\"\n\n\"Forgery or not, the envoy coming from Kaegyong will know when he sees it.\"\n\nThe crowd stirred. Old Maksoe came forward and studied the ledger. \"This hand... this is Master Jeongdam's writing, all right.\"\n\nThe official's grip on my arm loosened a little.",
+            "flag": "showed-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": false,
+        "scene": "Evening, 19 April 1152 · Dae-gu-so test kiln",
+        "situation": "After sunset I stood before the small test kiln at the far end of Dae-gu-so. Unlike the great kiln that fires tribute ware, this one is lit only to test new clay or new glaze.\n\nI called old Maksoe to bring two lumps of clay. One was Dae-gu-so's fine white clay; the other was the red clay of the inlaid saucer's foot, kneaded thick. I set two saucers side by side inside and lit the fire.\n\n\"You must not lose it before the flame turns blue,\" Maksoe said. \"The glaze takes its jade color in that instant alone. If wind gets in, the flame bends red — so whenever the fire wavers, press down hard and pack the fuel in.\"\n\nA clear flame wavered at the kiln mouth. From the stream side, wind was rising.",
+        "visual_prompt": "1152 Goryeo small test kiln at dusk, young potter and old potter feeding firewood, bright blue-green flame at the kiln mouth, two small celadon dishes inside, sparks and smoke, dramatic low light, cinematic",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fire",
+          "dusk",
+          "smoke",
+          "hands",
+          "work"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Hold the fire steady until the glaze turns jade green.",
+          "hint": "Press and hold the flame. If you lose it when the wind blows, the fire bends. (Keyboard: hold)",
+          "data": {
+            "seconds": 12,
+            "gusts": 3
+          },
+          "win": {
+            "text": "The flame turned blue. As the kiln mouth filled with a cool green light, old Maksoe held his breath.\n\n\"Look at that.\"\n\nI put out the fire and drew out the saucers. The saucer of Dae-gu-so clay shone in a fine jade green. But the saucer of red clay had cracked glaze and sat dead yellow. Same fire, same glaze — different clay, different dish.\n\n\"That red clay can't go as tribute,\" Maksoe said, shaking his head. \"No matter who fires it.\"",
+            "stat_change": {
+              "luck": 3
+            },
+            "flag": "fired-test"
+          },
+          "lose": {
+            "text": "Wind came in and the flame bent red. Black smoke poured into the kiln mouth.\n\n\"Enough, enough.\" Old Maksoe pulled out the firewood, shaking his head. \"The fire's gone cold.\"\n\nWhen we drew out the saucers, both were scorched and uneven. The glaze had not taken. Yet the color of the clay left in their bases was different: one pale gray, one red. That alone made the old man's eyes widen.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I stood at the fire and then stepped back. Someone from the storehouse might come to tend the stove."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Carry the two freshly fired saucers and run to the yard",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I wrapped the two warm saucers in cloth and ran to the Dae-gu-so yard. Night though it was, a light burned in the office. The envoy from Kaegyong was already lodged at Dae-gu-so.\n\nThe man at the gate stopped me. \"Where do you think you're going! At this hour!\"\n\n\"I have something urgent to show the envoy from Kaegyong. Why the tribute saucers take that color — these two saucers can prove it.\"\n\nHe looked at me a long while, then stepped aside. \"...The envoy is still awake. I'll ask.\"\n\nIn my hands the two saucers cooled, hardening into two different colors.",
+            "flag": "ran-yard"
+          },
+          {
+            "id": "9B",
+            "label": "Wake old Maksoe and tend the fire together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I knocked on old Maksoe's hut door. He came out in his hemp coat, looked at my face, and sighed.\n\n\"...Light the kiln at this hour? If the inspector catches us, we're both finished.\"\n\n\"Sir. Tonight I have to prove this saucer isn't Dae-gu-so clay. Once the envoy from Kaegyong comes tomorrow, it's over.\"\n\nHe stood silent a long while, then shouldered the firewood. \"Living all your life as a potter and dying as one — when was that easy? Still, let me end a potter.\"\n\nThe old man's hands at the fire were old, but they did not shake. Where my fire fell short, his filled it. Blue light rose at the kiln mouth.",
+            "flag": "brought-maksoe"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Night, 19 April 1152 · tribute crate storehouse",
+        "situation": "At ten at night the lock behind the Dae-gu-so storehouse stood open. Someone had come and gone in a hurry. I stepped into the storehouse stacked with crates, keeping my steps silent.\n\nThe tribute crate had been moved deep against the wall. Fresh wax seal. Yu Haengsu must have moved it this morning. Did it hold twenty now, or twenty-one?\n\nFar outside the door a lantern swayed. Bae-du's voice came. \"Inspector, there's a light in the storehouse.\"\n\nThere is no time to go back. I can carry out only one thing from this room.",
+        "visual_prompt": "1152 Goryeo dark storehouse filled with stacked wooden tribute crates sealed with red wax, young potter crouching and lifting a celadon saucer, lantern light approaching at the door, tense night scene, cinematic thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lantern",
+          "shadow",
+          "interior",
+          "thriller"
+        ],
+        "echoes": [
+          {
+            "flag": "kept-saucer",
+            "label": "The twenty-first saucer hidden at dawn",
+            "line": "The twenty-first inlaid saucer I slipped out of the tribute crate at dawn was still inside my coat.",
+            "choice": {
+              "id": "10C",
+              "label": "Show old Maksoe the twenty-first saucer I hid in my coat",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 4,
+                "reputation": 4
+              },
+              "outcome_text": "I left the storehouse and ran to old Maksoe's hut. The moment he saw the saucer in my hand, his face hardened.\n\n\"...This. This is the inlaid saucer that was in the crate this morning.\"\n\n\"Sir. Look at this saucer. What about the clay?\"\n\nHe held the foot to the lantern and scratched a little inside with his nail. \"Red. Not our clay. Chilryang clay.\"\n\n\"And the seal, sir. The strokes stand backwards.\"\n\n\"...Someone copied it and stamped it.\" He gripped my shoulder hard. \"Cheongi. Don't show this saucer to anyone. Keep it in your coat until the envoy from Kaegyong comes.\"\n\nI wrapped the saucer in cloth again and put it in my coat. This morning it had been evidence; now it was a thing with my life hanging on it."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Break the wax seal and slip an inlaid saucer into my coat",
+            "tags": [
+              "대담"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "I scraped off the wax with my nail and opened the crate. I stopped breathing. Twenty-one. I took the inlaid saucer on top, put it in my coat, and closed the crate back to twenty.\n\nThe wax seal I pressed back on carelessly. It showed.\n\nThe storehouse door opened. Bae-du stood with a lantern. \"Who's there!\"\n\nI rolled beside a crate and slipped out through a gap at the back. The lantern fell on where I had been, but did not reach my face.\n\nIn the moonlight the saucer in my coat gleamed cold. The twenty-first saucer, stamped with my seal, was now inside my coat.",
+            "flag": "hid-saucer"
+          },
+          {
+            "id": "10B",
+            "label": "Study only the marks on the seal and touch nothing",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I touched nothing on the crate and studied only the wax. Two fingernail marks at the edge of the seal. Someone had torn it off in a hurry and pressed it back.\n\nThe crate weighs differently than before. That means twenty-one are inside.\n\n\"...Anyone in the storehouse?\" Bae-du's voice came closer.\n\nI hid behind a crate and held my breath. The lantern swept once over the crates and moved on. The footsteps faded.\n\nI left the crate untouched. Instead I fixed the nail marks on the seal in my memory. Someone handled that crate. Tomorrow, if I see those nails, I will know.",
+            "flag": "inspected-seal"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Before dawn, 20 April 1152 · Inspector Yu Haengsu's office",
+        "situation": "Before dawn, the door of Yu Haengsu's office was not locked. He must have forgotten in the night's rush of sealing crates. I went in and shut the door.\n\nUnder the desk sat a chest. A black-lacquered chest with a three-digit brass ring lock on the front. Turn a ring and a digit changes.\n\nThree digits. If Yu Haengsu has one number on his mind now, it is only this: the number of saucers that should be in the tribute crate. Twenty. '020'.\n\nIf the ring catches wrong, it will sound, and at dawn a sound carries far.",
+        "visual_prompt": "1152 Goryeo office at pre-dawn, young potter kneeling by a black lacquer chest with a three-digit brass ring lock, papers inside, dim blue light through paper window, careful hands, suspenseful cinematic closeup",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "interior",
+          "hands",
+          "closeup",
+          "shadow"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Turn the three-digit lock and open the inspector's chest.",
+          "hint": "Use the up and down arrows to set the digits, then press open. (Keyboard: arrows + Enter)",
+          "data": {
+            "answer": "020",
+            "clue": "The number of saucers that should be in the tribute crate"
+          },
+          "win": {
+            "text": "The rings fell into place and the chest clicked open. Two folded papers lay inside.\n\nOne read: 'Song merchant Ju Hyeon — twenty inlaid sets — forty nyang of gold — ship leaving for the sea.' The other was a few hurried lines: 'Keep the old man in the Chilryang warehouse. When it is done, send him down the river.'\n\nThe old man. My master is alive. Locked in the Chilryang warehouse.",
+            "stat_change": {
+              "luck": 2
+            },
+            "flag": "opened-box"
+          },
+          "lose": {
+            "text": "I turned a ring wrong and the chest banged. A dog barked outside.\n\nI shoved the chest back under the desk and pressed myself behind the door. Later a footstep passed outside. I could not touch the rings again.\n\nI never saw inside the chest. But a corner of paper poked slightly from a seam. Something was being kept hidden — that much I knew.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I touched the brass rings and took my hand away. One sound at dawn and it all ends here."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Take the two papers from the chest",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I folded the two papers into my clothes and closed the chest. I spun the rings to some random number.\n\nAs I made for the door, a shadow moved in the yard in front of the office. I pressed myself behind a wall. Yu Haengsu was striding across the yard with a dark face, in a hurry. In his hand was something like a long stick.\n\nHe was heading for the back gate of Dae-gu-so, the path to the river. The road to Chilryang.\n\nI pressed the papers into my coat and held my breath. Dawn air entered my lungs, cold.",
+            "flag": "took-paper"
+          },
+          {
+            "id": "11B",
+            "label": "Memorize the writing and close the chest as it was",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 1
+            },
+            "outcome_text": "I opened both papers and ran my eyes over them. 'Song merchant Ju Hyeon — twenty inlaid sets — forty nyang of gold.' 'Keep the old man in the Chilryang warehouse. When it is done, send him down the river.'\n\nMy master is alive. That one line spread through my head like fire. I folded the papers back into the chest and turned the rings shut.\n\nAs I left the room, Yu Haengsu was hurrying across the yard. A long stick was in his hand. He was heading for the back gate that leads to the river.\n\nMy coat was empty, but my head was heavier than ever. I recited the numbers and the name again and again.",
+            "flag": "memorized-box"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": true,
+        "scene": "Morning, 20 April 1152 · Dae-gu-so yard",
+        "situation": "When the morning sun crossed the wall, a royal envoy came into Dae-gu-so. Yun Dam, an official of the Sangseo Office. A lean face, sharp eyes, two soldiers behind him.\n\nAll the potters were called into the yard. Yu Haengsu bowed before Yun Dam. \"Sir. Thieves entered Dae-gu-so. The potter Cheongi crept into the storehouse night after night, and with his master Jeongdam swapped out the tribute saucers. Last night he broke the storehouse lock as well.\"\n\nThe soldiers' eyes fixed on me. Yun Dam looked down at me. \"Potter Cheongi. Have you anything to say?\"\n\nEvery eye in the yard waited on my mouth. Yu Haengsu stood with the face of a man with nothing to hide.",
+        "visual_prompt": "1152 Goryeo kiln courtyard morning, a royal inspector in official robes confronting a young potter holding out a celadon dish, soldiers behind, crowd of potters, dramatic sunlight, cinematic historical drama",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "day",
+          "confrontation",
+          "silhouette",
+          "gate"
+        ],
+        "echoes": [
+          {
+            "flag": "took-proof",
+            "label": "The inlaid saucer from the Chilryang private kiln",
+            "line": "I had carried home one freshly fired inlaid saucer from the hidden kiln in Chilryang.",
+            "choice": {
+              "id": "12C",
+              "label": "Hold out the inlaid saucer from the secret kiln before Yun Dam",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 5,
+                "reputation": 5
+              },
+              "outcome_text": "I took the saucer wrapped in cloth from my coat and set it before Yun Dam. Black ash from the kiln still clung to its foot.\n\n\"Sir. This saucer was fired last night at a private kiln in Chilryang. The same night, saucers disappeared from the Dae-gu-so storehouse.\"\n\nYun Dam picked it up and turned over the foot. The seal 'Cheongi' was stamped there. \"You said this seal is not yours. What's different?\"\n\n\"The strokes stand backwards. It was stamped from clay molded after my seal.\"\n\nYun Dam scratched the inside of the foot with his nail. Red clay fell in a small heap. \"This is not Dae-gu-so clay.\" He raised his head. \"Surround the Chilryang kiln at once.\"\n\nThe yard stirred. The blood drained from Yu Haengsu's face."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Step into the yard and tell everything I saw at the Chilryang kiln last night",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "I stepped out from the crowd and stood without kneeling. \"Sir. I did not go into the storehouse to rob it. I went to check the private kiln in Chilryang, across the river.\"\n\n\"Chilryang?\"\n\n\"Yes. Last night at the Chilryang kiln, Inspector Yu Haengsu and Clerk Bae-du were sealing crates of inlaid saucers. They are siphoning three of every twenty tribute saucers off to Song.\"\n\nYu Haengsu burst out. \"Sir! The nonsense of a seventeen-year-old!\"\n\nYun Dam raised a hand to stop him. \"Potter. Do you have evidence?\"\n\n\"I do.\" I put my hand into my coat.",
+            "flag": "spoke-truth"
+          },
+          {
+            "id": "12B",
+            "label": "Keep my mouth shut and watch Yun Dam's mood",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 4,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I could not open my mouth. Yu Haengsu's eyes were fixed on me. My mother's face passed before me. What weight could a potter's word carry before an envoy from Kaegyong?\n\n\"...I have nothing to say, sir.\"\n\nYun Dam looked at me a long while, then turned to Yu Haengsu. \"Inspector. It seems the potter is the culprit, as you said. Hand him to the soldiers.\"\n\nThe soldiers came forward. Yu Haengsu brushed past my shoulder and whispered, very low, \"A wise choice. I'll see to what comes after.\"\n\nIron closed around my wrist. The cold weight stung my fingertips.",
+            "flag": "kept-mouth"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": false,
+        "scene": "Morning, 20 April 1152 · empty room behind the office",
+        "situation": "While Yun Dam took the soldiers to inspect the storehouse, Yu Haengsu dragged me into an empty room behind the office. He shut the door and set a pouch of gold coins on the table from his sleeve.\n\n\"Cheongi. What you said in the yard just now, take it back. One line — 'I saw it wrong' — is all it takes.\" He pushed the pouch toward me. \"Ten nyang of gold. Your mother's medicine bill is mine. And I've made it that Bae-du broke into the storehouse. You've no crime at all.\"\n\n\"And my master?\"\n\n\"Old Jeongdam is...\" He chose his words, then smiled. \"I'm feeding him well in Chilryang. If you keep your mouth shut, the old man comes back alive and whole. Otherwise, one more potter falls in the river.\"\n\nSweat filled my palms. Seven years ago I learned to bow my head before this man.",
+        "visual_prompt": "1152 Goryeo narrow back room of a kiln office, royal inspector pressing a pouch of gold coins toward a young potter, harsh whisper, shadows on paper walls, tense negotiation, cinematic closeup",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "interior",
+          "coins",
+          "shadow",
+          "closeup",
+          "deal"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Refuse the offer and say I will tell Yun Dam everything",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I swept the pouch off the table to the floor. Gold coins scattered through the gaps in the boards.\n\n\"I won't take it back. I'll tell the envoy that my master is alive, too.\"\n\nThe smile vanished from Yu Haengsu's face. \"...Then you won't walk out of Dae-gu-so today.\"\n\n\"That's not yours to decide, Inspector.\"\n\nWhen he seized my collar, the soldiers' footsteps came crowding outside the door. I tore his hand away and threw myself through the door. My arm struck the frame and throbbed, but my body was already rolling out into the yard.",
+            "flag": "refused-all"
+          },
+          {
+            "id": "13B",
+            "label": "Take the pouch of gold and take back what I said in the yard",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I picked up the pouch. Ten nyang of gold. It jingled in my hand.\n\n\"...I saw it wrong. I'll go to the yard and say so.\"\n\nYu Haengsu laughed loudly and clapped my shoulder. \"A wise potter lives long. If your master had bent like you, he'd be turning the wheel at the kiln right now.\"\n\nWhen I came out into the yard, Yun Dam was returning from the storehouse. I bowed my head before the people. \"I saw it wrong.\"\n\nThe moment the words left my mouth, a cold laugh came from behind me. The road back was now as short as the shade under the eaves.",
+            "flag": "accepted-bribe"
+          },
+          {
+            "id": "13C",
+            "label": "Take out the original tribute ledger and hold it up before Yun Dam",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 4
+            },
+            "requires": {
+              "items_all": [
+                "gr-ledger"
+              ]
+            },
+            "outcome_text": "I did not wait for Yu Haengsu to finish. I opened the door and walked out into the yard. Yun Dam was coming back from the storehouse, and we met face to face.\n\n\"Sir. I have something to show you.\" I took the ledger from my coat and held it out in both hands. \"The original tribute ledger, found in my master's hut.\"\n\nYun Dam opened it and turned page after page. At the last page his hand stopped. \"...Yu Haengsu. Why is this name here?\"\n\nYu Haengsu, following behind, went white. \"Forgery! The boy made—\"\n\n\"If it were forgery, it could not match this old potter's hand so well.\" Yun Dam folded the ledger into his coat. \"Inspector. Stay where you are. Not one step until the inquiry is done.\"\n\nYu Haengsu could not move.",
+            "flag": "showed-ledger-2"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Midday, 20 April 1152 · Dae-gu-so office",
+        "situation": "Past noon, Yun Dam spread the tribute register on the office desk. The paper listed twenty-one saucers in a long column. 'Tribute saucers, potter Cheongi.' The check box beside it stood empty.\n\n\"Documents sent to Kaegyong carry the potter's seal and the checker's mark together.\" Yun Dam held out the brush. \"But if these saucers are not yours, the register must say so. In your own hand.\"\n\nOn the desk lay my seal. A small celadon stamp carved with my name, 'Cheongi' — the seal my master made for me when he first taught me the wheel.\n\nOutside the window Yu Haengsu's eyes were fixed on me in a long line. Two soldiers stood guard over him. When I took up the brush, my fingertips were cold.",
+        "visual_prompt": "1152 Goryeo office desk at midday, young potter pressing a small celadon seal stamp onto a long paper register, red ink seal, royal inspector watching, brush and inkstone, focused closeup, cinematic",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "office",
+          "desk",
+          "seal",
+          "closeup",
+          "day"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Stamp your seal in the potter's check box on the tribute register.",
+          "hint": "Drag the seal to the box, then press and release as the marker crosses the center.",
+          "data": {
+            "x": 0.62,
+            "y": 0.58,
+            "pressLabel": "Potter Cheongi"
+          },
+          "win": {
+            "text": "The seal landed dead center in the box. In red, the characters 'Cheongi' stood crisp on the paper.\n\nYun Dam picked up the register. \"Good. With your seal on it, your words carry responsibility now.\"\n\nI touched the last line, 'Inlaid cloud-pattern saucer.' What would I write now?",
+            "stat_change": {
+              "reputation": 2
+            },
+            "flag": "stamped-own"
+          },
+          "lose": {
+            "text": "The seal missed the box and the letters smeared. Only 'Cheong' stayed clear; the rest blurred. Yun Dam pushed another sheet across.\n\n\"Stamp again. There's no hurry.\"\n\nBehind me Yu Haengsu laughed softly. I took a breath and lifted the seal again.",
+            "stat_change": {
+              "luck": -2
+            }
+          },
+          "skip": {
+            "text": "I did not take up the seal. Yun Dam glanced at me, then picked up the seal himself and wrote my name beside the paper. \"Potter Cheongi, personal seal withheld.\""
+          }
+        },
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Write on the register that I did not make the twenty-first saucer",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "I took up the brush and wrote at the bottom of the register. 'Twenty-first inlaid saucer — not Dae-gu-so clay, not made by potter Cheongi. Seal copied from his.'\n\nYun Dam read it aloud. \"...You wrote it without hiding the trace.\"\n\n\"Hiding it would make a greater crime.\"\n\n\"That is also true.\" Yun Dam took up the brush and wrote his own name in the next box. \"Call Yu Haengsu. And open the Chilryang warehouse.\"\n\nIn the yard the soldiers' footsteps moved. Yu Haengsu's face showed behind the lattice. He was no longer able to smile.",
+            "flag": "wrote-truth"
+          },
+          {
+            "id": "14B",
+            "label": "Write on the register that I secretly made the inlaid saucer",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I took up the brush and wrote. 'One inlaid saucer — made in secret by potter Cheongi and put in the crate.'\n\nBehind the lattice Yu Haengsu's eyes showed satisfaction.\n\nYun Dam read the register and tilted his head. \"First you said you didn't, and now you say you made it? Your manner keeps changing.\"\n\n\"...I am sorry, sir.\"\n\n\"Nothing to be sorry for. Once written, a document follows you to the end.\" Yun Dam folded the register and handed it to the soldiers. \"The Chilryang kiln inquiry goes on as planned. Your crime will be decided after.\"\n\nThe soldier's hand touched my shoulder again.",
+            "flag": "wrote-lie"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Afternoon, 20 April 1152 · Dae-gu-so yard",
+        "situation": "In the afternoon Yun Dam's soldiers returned from Chilryang. Behind them came twenty crates and a thin old man dragged forward. My master Jeongdam. Two months gone, his face was scorched black, but his eyes were alive.\n\n\"We found Master Jeongdam locked in the Chilryang warehouse. Inspector Yu Haengsu and Clerk Bae-du are handed to the soldiers.\" Yun Dam looked over the people in the yard. \"The Song merchant Ju Hyeon fled by boat last night.\"\n\nMy master looked my way. For a moment he could not speak. \"...Cheongi. So you kept the seal.\"\n\nYun Dam turned to me. \"Potter Cheongi. You set the tribute register right. What will you do now?\"\n\nEvery person in the yard waited on my answer.",
+        "visual_prompt": "1152 Goryeo celadon kiln courtyard afternoon, young potter and worn old master potter standing together before a royal inspector, a rescued crate of celadon on the ground, crowd applauding, warm sunlight, triumphant cinematic",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "day",
+          "warm",
+          "hope",
+          "gate"
+        ],
+        "echoes": [
+          {
+            "flag": "took-silver",
+            "label": "The pouch of gold from the Song merchant Ju Hyeon",
+            "line": "The ten nyang of gold Ju Hyeon gave me as down payment at sunset yesterday was still in my sleeve.",
+            "choice": {
+              "id": "15C",
+              "label": "Spill the Song merchant's pouch of gold before Yun Dam",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": -4,
+                "wealth": -2,
+                "luck": 4,
+                "reputation": 3
+              },
+              "outcome_text": "I took the leather pouch from my coat and poured it onto the yard's earth. Ten nyang of gold coins scattered with a jingle.\n\n\"Sir. At sunset yesterday the Song merchant Ju Hyeon gave me this money and ordered twenty more inlaid pieces. I took it. So I have a share in this too.\"\n\nYun Dam picked up one gold coin. \"You spoke honestly, so that crime will be dealt with lightly.\"\n\nMy master gripped my shoulder. \"A boy who took the money and still came back whole. That's a first.\"\n\nYu Haengsu bowed his head among the soldiers. I gathered the gold from the dirt and put it into the soldiers' hands. As the weight of gold left my palm, my chest felt a little lighter."
+            }
+          }
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Stay at Dae-gu-so with the tribute ledger and my master's name",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "I knelt before Yun Dam and held up the ledger. \"Sir. I will make the tribute saucers again with my own hands. With Dae-gu-so clay, in a Dae-gu-so fire.\"\n\nYun Dam looked at me for a moment, then nodded. \"The thirty nyang of gold Yu Haengsu took goes to the state storehouse. Jeongdam's name is cleared in today's record. The Chilryang kiln is sealed for the time being.\"\n\nMy master gripped my shoulder. His hand was rough and thin, and warm all the same. \"Make the twenty tribute pieces within three days. I'll tend the fire beside you.\"\n\nApplause broke out in the yard. Old Maksoe laughed, showing the gap in his teeth. Watching him laugh, I took a handful not of red clay but of Dae-gu-so's white clay.",
+            "flag": "stayed"
+          },
+          {
+            "id": "15B",
+            "label": "Take the reward and a small office and leave Dae-gu-so",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 5,
+              "luck": -4,
+              "reputation": -4
+            },
+            "outcome_text": "I bowed my head. \"...It will be hard for me to stay at Dae-gu-so now.\"\n\nYun Dam did not misunderstand. \"Yes. Stay in this county and only talk will follow you.\" He wrote my name on a slip of paper and handed it over. \"Enter your name at the Sangseo Office's workshop. Ten nyang of gold and a small post are yours.\"\n\nI took the paper and walked out of the yard. My master watched my back, and I did not turn around.\n\nCrossing the river by boat, I looked toward Dae-gu-so. A single line of smoke rose above the kiln yard. My seal was still in my sleeve. No one called my name.",
+            "flag": "walked-away"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "gangjin-potter",
+      "title": "The Seal That Won Back the Jade",
+      "hint": "Rub the soot off the stove wall to read the writing, take the ledger from under the floor brick, and stack four or more honest choices to stand before the envoy from Kaegyong — then your master's name comes back.",
+      "condition": {
+        "min_stats": {
+          "reputation": 52
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "The Jade My Master Brought Home",
+      "description": "Yun Dam broke open the Chilryang warehouse and pulled Master Jeongdam out. Two months locked away, he had scratched twelve saucer patterns into the clay wall. Yu Haengsu and Bae-du were stripped of their caps and arrested, and Ju Hyeon's boat was caught at Byeokrando. Yun Dam read the tribute ledger and beside 'Jeongdam, refused' wrote 'Cheongi, succeeded.' That autumn twenty inlaid celadon sets climbed to the palace in Kaegyong. My master fed the kiln fire, and I turned the wheel. On every foot two seals stood side by side: 'Cheongi' and 'Jeongdam.' The children called them the two-name dishes.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "gr-ledger"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Youngest Potter Who Kept the Jade",
+        "description": "Yun Dam stripped Yu Haengsu and Bae-du of their caps and handed them to the soldiers. The twenty inlaid saucers from Chilryang went back to the state storehouse, and Ju Hyeon's boat never entered Byeokrando. My master Jeongdam's name was cleared that day. At eighteen Cheongi became the youngest full potter at Dae-gu-so. The twenty tribute saucers that climbed to Kaegyong each bore the seal 'Cheongi' his own hand had pressed. Years later palace people murmured: the jade was so deep it was not water pooled, but water shining to the bottom.",
+        "condition": {
+          "min_stats": {
+            "reputation": 57,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "Dawn of the Tribute",
+        "description": "Yun Dam dismissed Yu Haengsu and sealed the Chilryang kiln. Yet with evidence gone back and forth, Master Jeongdam's charge stayed 'under inquiry,' and only half the inlaid saucers came back. Cheongi went on working as Dae-gu-so's youngest potter. After that he took to scratching the strokes of a seal with his nail whenever he turned over a dish's foot. That autumn, not one tribute saucer from Dae-gu-so bore a backwards letter again.",
+        "condition": {
+          "min_stats": {
+            "reputation": 40
+          }
+        }
+      },
+      "bad": {
+        "title": "The Seal That Took a Price",
+        "description": "The Dae-gu-so record of that day read: 'Potter Cheongi put a dish outside the set into the tribute crate and conspired with his master. Seal confiscated.' Yu Haengsu moved to a larger office that autumn, and the Chilryang kiln filled with more men. Cheongi was driven from Dae-gu-so and drifted into hauling clay along the river for day wages. One day, when a familiar blue gleam flashed from a crate unloaded at the landing, he turned his head away. His seal was now in other hands, stamping other names.",
+        "condition": {}
+      }
+    }
+  }
+}

@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-28T19:29:06.890Z",
-  "count": 33,
-  "latest": "2026-12-29",
+  "updated_at": "2026-12-29T19:24:41.682Z",
+  "count": 34,
+  "latest": "2026-12-30",
   "games": [
+    {
+      "date": "2026-12-30",
+      "game_id": "2026-12-30",
+      "era_title": "Gangjin Celadon Kiln, 1152: The Youngest Potter Who Fired the Jade Glaze",
+      "era_hook": "Twenty-one saucers came out of a twenty-piece tribute crate.",
+      "era_intro": "April 1152. Dae-gu-so, Gangjin, in Jeolla Province. The spring wind off the sea already carries a blue tint. The blue-green ware that comes from some twenty kilns around this bay is what people call jade-green celadon. The dishes that climb to the palace in Kaegyong and the dishes Song merchants pay gold for all come from here, from this clay.\n\nI am Cheongi, seventeen, the youngest potter at Dae-gu-so. Master Jeongdam taught me to read the color of a glaze with my eyes and the thickness of a foot with my fingertips. And he taught me one new technique no one else knew: cutting a pattern into the surface of a dish and pressing white clay into it. Inlay.\n\nTwo months ago, after a great quarrel with Inspector Yu Haengsu, my master vanished. People whisper that he stole the tribute ware and ran to Song. I do not believe it. He is not a man who steals dishes.\n\nThis morning before dawn, I opened the crate that was to go to the palace. The crate was meant to hold twenty saucers. Twenty-one came out.",
+      "visual_era": "goryeo",
+      "keywords": [
+        "Gangjin celadon 1152",
+        "youngest Goryeo potter",
+        "inlaid celadon dish",
+        "royal tribute fraud",
+        "time slip story"
+      ],
+      "page_title": "Gangjin Celadon Kiln, 1152: The Youngest Potter Who Fired the Jade Glaze",
+      "meta_description": "Gangjin, 1152. A royal tribute crate holds twenty-one saucers instead of twenty. On the twenty-first, the seal of seventeen-year-old potter Cheongi is stamped.",
+      "trending_keywords_used": [
+        "1152년 강진 청자",
+        "스물한 번째 접시",
+        "막내 도공"
+      ],
+      "ending_titles": {
+        "legendary": "The Youngest Potter Who Kept the Jade",
+        "normal": "Dawn of the Tribute",
+        "bad": "The Seal That Took a Price"
+      },
+      "secret_title": "The Seal That Won Back the Jade",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-30.en.json",
+      "category": "classic",
+      "category_en": "Classics",
+      "week": "2026-12-w5",
+      "week_label": "December 2026 · Week 5"
+    },
     {
       "date": "2026-12-29",
       "game_id": "2026-12-29",
