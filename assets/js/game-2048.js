@@ -38,6 +38,9 @@
   var goalEl = DA.qs('[data-goal]');
   var goalFillEl = DA.qs('[data-goal-fill]');
   var goalLabelEl = DA.qs('[data-goal-label]');
+  var undoBtn = DA.qs('[data-undo]');
+  var undoStack = [];
+  var gameSeq = 0;
 
   /* 목표 타일 — 다음에 노릴 숫자를 항상 화면에 띄워 둔다. */
   var GOALS = [128, 256, 512, 1024, 2048, 4096];
@@ -268,6 +271,13 @@
       return;
     }
 
+    /* 되돌리기용 스냅샷 — 성공한 수 직전 상태만 최대 20개 보관한다.
+       데일리 기록(최고 점수)은 무른다고 지우지 않는다. */
+    undoStack.push({ board: state.board.slice(), score: state.score, moves: state.moves,
+      reached2048: state.reached2048, lastTile: state.lastTile });
+    if (undoStack.length > 20) undoStack.shift();
+    paintUndo();
+
     state.board = next;
     state.score += gained;
     state.moves += 1;
@@ -308,11 +318,32 @@
     saveDaily();
 
     if (isGameOver()) {
-      setTimeout(endGame, 240);
+      var seq = gameSeq;
+      setTimeout(function () { if (seq === gameSeq && isGameOver()) endGame(); }, 240);
     }
   }
 
+  function paintUndo() { if (undoBtn) undoBtn.disabled = !undoStack.length; }
+
+  function undo() {
+    if (!undoStack.length) return;
+    var prev = undoStack.pop();
+    gameSeq += 1; /* 예약된 게임오버 판정을 취소한다 */
+    state.board = prev.board.slice();
+    state.score = prev.score;
+    state.moves = prev.moves;
+    state.reached2048 = prev.reached2048;
+    state.lastTile = prev.lastTile;
+    state.over = false;
+    render(-1, null);
+    paintUndo();
+    if (DA.arcade) { DA.arcade.sfx.select(); DA.arcade.buzz(6); }
+  }
+
   function newGame(mode) {
+    gameSeq += 1;
+    undoStack = [];
+    paintUndo();
     state.mode = mode || state.mode;
     state.board = [];
     for (var i = 0; i < SIZE * SIZE; i++) state.board.push(0);
@@ -341,7 +372,17 @@
   };
 
   DA.on(document, 'keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'z' || e.key === 'Z')) {
+      var m0 = document.getElementById('da-modal');
+      if (m0 && m0.classList.contains('is-open')) return;
+      e.preventDefault(); undo(); return;
+    }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === 'u' || e.key === 'U') {
+      var m1 = document.getElementById('da-modal');
+      if (m1 && m1.classList.contains('is-open')) return;
+      undo(); return;
+    }
     var dir = KEYS[e.key];
     if (!dir) return;
     var modal = document.getElementById('da-modal');
@@ -373,7 +414,7 @@
     if (!t) return;
     var dx = t.clientX - startX;
     var dy = t.clientY - startY;
-    if (Math.max(Math.abs(dx), Math.abs(dy)) < 24) return;
+    if (Math.max(Math.abs(dx), Math.abs(dy)) < 18) return;
     if (Math.abs(dx) > Math.abs(dy)) move(dx > 0 ? 'right' : 'left');
     else move(dy > 0 ? 'down' : 'up');
   }, { passive: true });
@@ -396,6 +437,8 @@
   DA.on(DA.qs('[data-restart]'), 'click', function () {
     newGame(state.mode);
   });
+
+  DA.on(undoBtn, 'click', undo);
 
   newGame('daily');
 })();

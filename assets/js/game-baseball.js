@@ -27,6 +27,9 @@
   var submitBtn = DA.qs('[data-submit]');
   var dailyEl = DA.qs('[data-daily-record]');
   var dotsEl = DA.qs('[data-bb-dots]');
+  var hintBtn = DA.qs('[data-hint]');
+  var hintText = DA.qs('[data-hint-text]');
+  var hintCount = 0;
 
   for (var i = 0; i < 4; i++) {
     var s = document.createElement('div');
@@ -85,18 +88,49 @@
     return { s: strikes, b: balls };
   }
 
-  function countCandidates() {
+  function aliveCandidates() {
     var pool = allCandidates();
-    var alive = 0;
+    var out = [];
     for (var i = 0; i < pool.length; i++) {
       var ok = true;
       for (var h = 0; h < history.length; h++) {
         var j = judge(pool[i], history[h].digits);
         if (j.s !== history[h].s || j.b !== history[h].b) { ok = false; break; }
       }
-      if (ok) alive += 1;
+      if (ok) out.push(pool[i]);
     }
-    return alive;
+    return out;
+  }
+
+  function countCandidates() { return aliveCandidates().length; }
+
+  /* 힌트 — 정답을 보지 않고, 남은 후보 집합의 숫자 빈도만 계산해 알려 준다. */
+  function showHint() {
+    if (!hintText) return;
+    if (finished) { hintText.textContent = '판이 끝났어요. 새로 시작하면 힌트를 다시 쓸 수 있습니다.'; return; }
+    var pool = aliveCandidates();
+    if (!pool.length) { hintText.textContent = '남은 후보가 없어요. 기록을 다시 확인해 보세요.'; return; }
+    var digitFreq = [0,0,0,0,0,0,0,0,0,0];
+    var posFreq = [];
+    for (var p = 0; p < 4; p++) posFreq.push([0,0,0,0,0,0,0,0,0,0]);
+    pool.forEach(function (cand) {
+      cand.forEach(function (d, pos) { digitFreq[d] += 1; posFreq[pos][d] += 1; });
+    });
+    var bestDigit = 0;
+    for (var d = 1; d < 10; d++) if (digitFreq[d] > digitFreq[bestDigit]) bestDigit = d;
+    var bestPos = 0, bestPosDigit = 0;
+    for (var p2 = 0; p2 < 4; p2++) {
+      for (var d2 = 0; d2 < 10; d2++) {
+        if (posFreq[p2][d2] > posFreq[bestPos][bestPosDigit]) { bestPos = p2; bestPosDigit = d2; }
+      }
+    }
+    hintCount += 1;
+    hintText.innerHTML = '후보 <b>' + DA.fmtInt(pool.length) + '개</b> · 숫자 <b>' + bestDigit +
+      '</b>가 후보의 <b>' + Math.round((digitFreq[bestDigit] / pool.length) * 100) +
+      '%</b>에 들어 있어요. ' + (bestPos + 1) + '번째 자리에는 <b>' + bestPosDigit +
+      '</b>가 가장 자주 옵니다(' + Math.round((posFreq[bestPos][bestPosDigit] / pool.length) * 100) +
+      '%). <span>힌트 ' + hintCount + '회 사용</span>';
+    if (DA.arcade) DA.arcade.sfx.select();
   }
 
   function renderSlots() {
@@ -181,6 +215,8 @@
   function newGame(nextMode) {
     mode = nextMode || mode;
     finished = false;
+    hintCount = 0;
+    if (hintText) hintText.textContent = '힌트는 남은 후보를 세어 자주 나오는 숫자를 알려 줍니다. 정답을 직접 알려 주지는 않아요.';
     history = [];
     guess = [];
     if (mode === 'daily') {
@@ -354,6 +390,7 @@
     });
   });
 
+  DA.on(hintBtn, 'click', showHint);
   DA.on(DA.qs('[data-back]'), 'click', backspace);
   DA.on(submitBtn, 'click', submit);
 

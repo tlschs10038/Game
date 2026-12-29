@@ -37,6 +37,7 @@
 <script src="../assets/js/site.js" defer></script>
 <script src="../assets/js/arcade.js" defer></script>
 <script src="../assets/js/game-reaction.js" defer></script>
+<script src="../assets/js/premium.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,8 +55,9 @@
 }
 </script>
 <link rel="stylesheet" href="/Game/assets/css/ledger.css">
+<link rel="stylesheet" href="../assets/css/premium.css">
 </head>
-<body>
+<body data-premium-game="reaction" data-premium-tip="빨간 화면에서 기다리다 초록색이 되는 순간 누르세요. 너무 일찍 누르면 그 판은 다시 시작하고, 5회 평균과 중앙값이 함께 나옵니다.">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 
 <header class="site-header">
@@ -127,7 +129,7 @@
           <div class="reaction-stage__inner">
             <div class="reaction-stage__signal" data-signal aria-hidden="true">⚡</div>
             <p class="reaction-stage__big" data-big>준비되면 시작하세요</p>
-            <p class="reaction-stage__sub" data-sub>화면을 누르거나 스페이스바를 누르면 5회 측정이 시작됩니다.</p>
+            <p class="reaction-stage__sub" data-sub>화면을 누르거나 스페이스바를 누르면 5회 측정이 시작됩니다. 누르는 순간(pointerdown)에 재어 클릭 지연을 줄였습니다.</p>
           </div>
         </div>
         <p class="live" data-round aria-live="assertive"></p>
@@ -135,6 +137,7 @@
 
         <div class="rdots" data-dots aria-hidden="true"></div>
         <ol class="round-list" data-rounds aria-label="회차별 기록"></ol>
+        <p class="pm-live" data-premium-live aria-live="polite">중앙값 <b>—</b> · 편차 <b>—</b> · 성급한 클릭 <b>0회</b></p>
 
         <p class="game-note">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>

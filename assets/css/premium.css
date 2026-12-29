@@ -1,0 +1,91 @@
+/* 프리미엄 레이어 — 장부 신문 디자인(종이·잉크·주홍, 각진 모서리, 굵은 괘선) 위에
+   조작감·접근성·모바일 대응만 얹는다. 그라데이션·글래스·소프트섀도 없음. */
+:root{
+  --pm-accent:var(--accent,#b3351b);
+  --pm-ink:var(--text,#17150f);
+  --pm-paper:var(--surface,#fffdf4);
+  --pm-line:var(--line-strong,rgba(23,21,15,.42));
+  --pm-muted:var(--muted,#57513c);
+}
+html{scroll-behavior:smooth}
+body{padding-bottom:env(safe-area-inset-bottom,0)}
+main{animation:pm-enter .38s ease-out both}
+@keyframes pm-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* 눌림 피드백 + 전환 */
+button,a.btn,.game-card,.memory-cell,.bb-keypad button,.touch-pad button,.choices button{
+  transition:transform .12s ease,background-color .15s ease,color .15s ease,border-color .15s ease,opacity .15s ease;
+  -webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button:active:not(:disabled),a.btn:active{transform:translateY(1px) scale(.985)}
+button:disabled{cursor:not-allowed}
+:focus-visible{outline:3px solid var(--pm-accent);outline-offset:2px}
+.game-card:hover{transform:translateY(-2px)}
+
+/* 터치 타깃 */
+.pm-btn,.pm-chip{min-height:44px}
+.bb-keypad button,.touch-pad button{min-height:48px}
+.segmented button,[data-mode-btn]{min-height:44px}
+
+/* 프리미엄 툴바 */
+.pm-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 2px}
+.pm-btn{appearance:none;border:2px solid var(--pm-ink);background:var(--pm-paper);color:var(--pm-ink);
+  border-radius:2px;padding:8px 14px;font:inherit;font-weight:700;font-size:.92rem;cursor:pointer}
+.pm-btn[aria-pressed="true"]{background:var(--pm-accent);border-color:var(--pm-accent);color:#fff8ec}
+.pm-chip{display:inline-flex;align-items:center;border:1.5px dashed var(--pm-line);border-radius:2px;
+  padding:6px 12px;font-size:.9rem;color:var(--pm-muted);font-variant-numeric:tabular-nums}
+.pm-chip b{color:var(--pm-ink);margin-left:4px}
+
+/* 온보딩/알림 토스트 */
+.pm-toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0));transform:translate(-50%,16px);
+  z-index:9990;max-width:min(92vw,480px);background:var(--pm-paper);color:var(--pm-ink);
+  border:2.5px solid var(--pm-ink);border-radius:2px;padding:12px 44px 12px 16px;
+  font-size:.95rem;line-height:1.5;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease}
+.pm-toast.is-on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.pm-toast__x{position:absolute;top:4px;right:4px;width:36px;height:36px;border:0;background:none;
+  color:inherit;font-size:1.1rem;cursor:pointer}
+
+/* 진행 막대 (기억력·스토리 공용) */
+.pm-progress{display:flex;align-items:center;gap:10px;margin:10px 0;font-size:.9rem;color:var(--pm-muted)}
+.pm-progress__track{flex:1;height:10px;border:2px solid var(--pm-ink);border-radius:2px;overflow:hidden;background:transparent}
+.pm-progress__fill{display:block;height:100%;width:0;background:var(--pm-accent);transition:width .35s ease}
+.pm-progress__label{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* 게임별 보조 표시 */
+.pm-live{margin:10px 0 0;font-size:.95rem;color:var(--pm-muted);font-variant-numeric:tabular-nums}
+.pm-live b{color:var(--pm-ink)}
+.pm-hintrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.pm-hinttext{flex:1 1 220px;margin:0;font-size:.95rem;line-height:1.55;color:var(--pm-muted)}
+.pm-hinttext b{color:var(--pm-ink)}
+
+/* 스토리 지난 대사 */
+.pm-log{border:2px solid var(--pm-ink);border-radius:2px;background:var(--pm-paper);color:var(--pm-ink);
+  padding:12px 16px;margin:10px 0;max-height:38vh;overflow:auto;-webkit-overflow-scrolling:touch}
+.pm-log h3{margin:0 0 8px;font-size:1rem}
+.pm-log ol{margin:0;padding-left:1.4em;line-height:1.6;font-size:.95rem}
+.pm-log li{margin:4px 0}
+
+/* 축하 파티클 — 작은 종이 조각 */
+.pm-particles{position:fixed;inset:0;pointer-events:none;z-index:9980;overflow:hidden}
+.pm-particles i{position:absolute;top:-14px;width:9px;height:13px;border-radius:1px;
+  animation:pm-fall linear forwards}
+@keyframes pm-fall{to{transform:translateY(108vh) rotate(560deg);opacity:.15}}
+
+/* 숫자 변화 펄스 */
+.pm-pulse{animation:pm-pulse .4s ease}
+@keyframes pm-pulse{35%{transform:scale(1.14);color:var(--pm-accent)}}
+
+/* 보드 스와이프 중 페이지 스크롤 방지 보강 */
+.board2048{touch-action:none}
+.reaction-stage{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+
+@media (max-width:640px){
+  .pm-toolbar{gap:6px}
+  .pm-btn{padding:8px 11px;font-size:.9rem}
+  .pm-toast{bottom:calc(12px + env(safe-area-inset-bottom,0))}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  main,.pm-particles i,.pm-pulse{animation:none!important}
+  button,a.btn,.game-card,.pm-toast,.pm-progress__fill{transition:none!important}
+  button:active:not(:disabled),a.btn:active,.game-card:hover{transform:none}
+}

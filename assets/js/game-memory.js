@@ -32,6 +32,21 @@
   var dailyEl = DA.qs('[data-daily-record]');
   var timerBar = DA.qs('[data-mtimer]');
   var timerFill = timerBar ? timerBar.querySelector('i') : null;
+  var progTrack = DA.qs('[data-memory-progress]');
+  var progFill = DA.qs('[data-memory-progress-fill]');
+  var progLabel = DA.qs('[data-memory-progress-label]');
+
+  function paintProgress() {
+    if (!progFill || !progLabel) return;
+    var total = pattern.length;
+    var pct = total ? Math.round((picked.length / total) * 100) : 0;
+    progFill.style.width = pct + '%';
+    if (progTrack) progTrack.setAttribute('aria-valuenow', String(pct));
+    if (!total) progLabel.textContent = '시작 전';
+    else if (phase === 'show') progLabel.textContent = 'Lv.' + level + ' · ' + total + '칸 외우는 중';
+    else if (picked.length >= total) progLabel.textContent = 'Lv.' + level + ' 완료!';
+    else progLabel.textContent = 'Lv.' + level + ' · 남은 칸 ' + (total - picked.length) + ' / ' + total;
+  }
 
   var mode = 'daily';
   var level = 1;
@@ -123,6 +138,7 @@
     var endsAt = Date.now() + total;
     showTimerBar(total);
 
+    paintProgress();
     setStatus('패턴을 외우세요 · ' + pattern.length + '칸');
 
     clearInterval(countTimer);
@@ -140,6 +156,7 @@
       clearBoard();
       phase = 'input';
       for (var j = 0; j < cells.length; j++) cells[j].removeAttribute('disabled');
+      paintProgress();
       setStatus('기억한 ' + pattern.length + '칸을 차례로 눌러 주세요.');
       if (cells[0]) cells[0].focus({ preventScroll: true });
     }, total);
@@ -163,6 +180,7 @@
         });
       }
     }
+    paintProgress();
     updateStats();
     setStatus('정답! +' + DA.fmtInt(bonus) + '점 · 다음 레벨 준비 중…');
     timer = setTimeout(showLevel, 750);
@@ -238,6 +256,7 @@
       return;
     }
     picked.push(index);
+    paintProgress();
     cells[index].classList.add('is-picked');
     cells[index].setAttribute('aria-pressed', 'true');
     setStatus('좋아요 · ' + picked.length + ' / ' + pattern.length);

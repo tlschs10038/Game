@@ -19,6 +19,7 @@
   var listEl = DA.qs('[data-rounds]');
   var startBtn = DA.qs('[data-start]');
   var dotsEl = DA.qs('[data-dots]');
+  var liveEl = DA.qs('[data-premium-live]');
 
   var TOTAL_ROUNDS = 5;
   var state = 'idle';        /* idle | wait | go | early | result | done */
@@ -76,7 +77,22 @@
     }
   }
 
+  function paintLive() {
+    if (!liveEl) return;
+    if (!rounds.length) {
+      liveEl.innerHTML = '중앙값 <b>—</b> · 편차 <b>—</b> · 성급한 클릭 <b>' + earlyCount + '회</b>';
+      return;
+    }
+    var sorted = rounds.slice().sort(function (a, b) { return a - b; });
+    var mid = Math.floor(sorted.length / 2);
+    var median = sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+    var spread = sorted[sorted.length - 1] - sorted[0];
+    liveEl.innerHTML = '중앙값 <b>' + Math.round(median) + 'ms</b> · 편차 <b>' +
+      Math.round(spread) + 'ms</b> · 성급한 클릭 <b>' + earlyCount + '회</b>';
+  }
+
   function updateStats() {
+    paintLive();
     if (avgEl) {
       if (!rounds.length) avgEl.textContent = '—';
       else {
@@ -138,6 +154,7 @@
     if (state === 'wait') {
       clearTimeout(timer);
       earlyCount += 1;
+      paintLive();
       if (DA.arcade) { DA.arcade.sfx.bad(); DA.arcade.combo.miss(); DA.arcade.shake(stage, 0.6); DA.arcade.buzz([30, 60, 30]); }
       setStage('early', '너무 빨라요!', '초록색이 된 뒤에 눌러야 기록됩니다. 이번 판은 다시 합니다.', '!');
       timer = setTimeout(function () { beginRound(); }, 950);
@@ -252,8 +269,18 @@
     beginRound();
   }
 
-  /* 화면 탭 */
-  DA.on(stage, 'click', tap);
+  /* 화면 탭 — 누르는 순간(pointerdown)에 재어 click 지연을 측정에서 뺀다.
+     pointerdown 뒤 따라오는 click은 한 번만 세도록 무시한다. */
+  var lastPointerTap = 0;
+  DA.on(stage, 'pointerdown', function (e) {
+    lastPointerTap = Date.now();
+    if (e.preventDefault) e.preventDefault();
+    tap();
+  });
+  DA.on(stage, 'click', function () {
+    if (Date.now() - lastPointerTap < 600) return;
+    tap();
+  });
   DA.on(stage, 'keydown', function (e) {
     if (e.key === ' ' || e.key === 'Enter') {
       e.preventDefault();

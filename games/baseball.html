@@ -37,6 +37,7 @@
 <script src="../assets/js/site.js" defer></script>
 <script src="../assets/js/arcade.js" defer></script>
 <script src="../assets/js/game-baseball.js" defer></script>
+<script src="../assets/js/premium.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,8 +55,9 @@
 }
 </script>
 <link rel="stylesheet" href="/Game/assets/css/ledger.css">
+<link rel="stylesheet" href="../assets/css/premium.css">
 </head>
-<body>
+<body data-premium-game="baseball" data-premium-tip="서로 다른 숫자 4개를 10번 안에 맞히세요. 막히면 힌트 버튼이 남은 후보에서 자주 나오는 숫자를 알려 줍니다.">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 
 <header class="site-header">
@@ -139,6 +141,8 @@
           <button type="button" data-key="0">0</button>
           <button type="button" data-submit disabled>확인</button>
         </div>
+
+        <div class="pm-hintrow"><button type="button" class="pm-btn" data-hint>힌트 보기</button><p class="pm-hinttext" data-hint-text aria-live="polite">힌트는 남은 후보를 세어 자주 나오는 숫자를 알려 줍니다. 정답을 직접 알려 주지는 않아요.</p></div>
 
         <ol class="bb-history" data-history aria-label="시도 기록"></ol>
 
