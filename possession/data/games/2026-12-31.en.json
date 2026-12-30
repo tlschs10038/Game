@@ -1,0 +1,1089 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-31",
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31T04:18:34+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1989 Seoul Bosingak, Junior Sound Engineer",
+    "meta_description": "New Year's Eve 1989 at Bosingak Pavilion. Fifty-eight minutes to air, a strange warning voice speaks from the backup bell tape.",
+    "keywords": [
+      "1989 Bosingak",
+      "New Years Eve bell",
+      "junior sound engineer",
+      "live broadcast thriller",
+      "Korean history game"
+    ],
+    "og_title": "1989 Seoul Bosingak, Junior Sound Engineer",
+    "og_description": "58 minutes before midnight. A hidden warning on the backup reel urges you to stop the fifth strike. A 15-scene live broadcast thriller.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2026-12-31"
+  },
+  "sns_promo_post": {
+    "text": "New Year's Eve 1989, Bosingak, Seoul. 58 minutes to live broadcast—and a stranger's warning replaces the bell on the backup reel. #AnUnlivedToday #1989Seoul #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#1989Seoul",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "1989 Seoul Bosingak, Junior Sound Engineer",
+    "era_hook": "Fifty-eight minutes to air. A stranger's voice leaked out of the backup bell tape instead of the chime.",
+    "era_intro": "December 31, 1989, Jongno, Seoul. Even at minus eight degrees Celsius, the plaza before Bosingak Pavilion is packed shoulder to shoulder. Crowds in thick parkas wait for midnight while a gray broadcast van hums beside the curb.\n\nI am Minsu, twenty-two, a first-year junior sound engineer. Catching a one-second hum through bulky headphones is the only real knack I have. Tonight is my first major assignment: carrying all thirty-three strikes of the New Year's bell cleanly into millions of living rooms.\n\nSomething feels off, though. For three days, my senior engineer Yoon has wrapped red electrical tape over the backup rack switch and snapped at anyone who reached near it. At 11 p.m. sharp, he slipped out saying he needed the restroom.\n\nOut of habit, I threaded the backup reel and lowered the headphones over my ears. Instead of the bell, a hoarse man's whisper came through.",
+    "era_visual_style": "1989 Seoul Bosingak New Year's Eve, snowy crowd, gray OB van with glowing VU meters and reel-to-reel deck, young Korean sound engineer in headphones, amber lamp vs icy blue night, thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1989년 보신각",
+      "제야의 종 생중계",
+      "막내 음향기사"
+    ],
+    "starting_stats": {
+      "health": 40,
+      "wealth": 34,
+      "luck": 38,
+      "reputation": 34
+    },
+    "game_over_reason": "When a live broadcast goes wrong, the youngest name on the crew sheet is the first one crossed out.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Dec 31, 1989 · 23:02 · Bosingak OB Van",
+        "situation": "Two turns into the reel, the hiss dropped away—and a raspy voice cut straight into my ears.\n\n\"Can you hear me? Don't ring all thirty-three strikes tonight. There's a hairline crack on the fifth hook.\"\n\nCold ran straight down my spine. The label clearly read '1988 Bosingak Master.' Someone had taped over our emergency backup.\n\nJust then the side door burst open, letting in icy wind and Chief PD Jang. \"Minsu, test done? Wait—why are your hands shaking on that deck?\"\n\nHis eyes locked onto my finger hovering over the stop button. Fifty-eight minutes to live air.",
+        "visual_prompt": "1989 Korean broadcast van interior at night, shocked young sound engineer with headphones gripping stop button on reel-to-reel deck, stern veteran PD opening door with cold breath mist, amber VU meters glowing, tense cinematic thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "studio",
+          "headphones",
+          "tape",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Pull the reel, hide it in your jacket, and say everything is fine",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I slapped stop and slipped the reel straight inside my parka. \"Just a little hum, sir. Swapping in the spare.\"\n\nJang narrowed his eyes at the deck. \"Keep it clean tonight. The director's watching the live feed himself.\"\n\nOnce the door slammed, sweat prickled inside my fist. The reel pressed against my chest felt like a slab of ice.",
+            "flag": "kept-reel"
+          },
+          {
+            "id": "1B",
+            "label": "Play the hidden warning straight back for Chief PD Jang",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 2,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "I handed Jang the headphones and hit rewind. Before the whisper even finished, he ripped the reel off the hub.\n\n\"Another prankster,\" Jang said, his face hardening. \"Wipe it. Right now. If a rumor leaks out there, people get trampled in the plaza.\"\n\nHe patted my shoulder on the way out. His mouth smiled, but his eyes never did.",
+            "flag": "told-jang"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "scene": "Dec 31, 1989 · 23:08 · Yoon's Desk in the Van",
+        "situation": "Ten minutes passed and Yoon still hadn't returned. His thick gloves sat abandoned across the chair back.\n\nHis metal drawer stood half open. Inside lay a patch cord wrapped in red electrical tape and a grease-stained sheet folded at the corner.\n\nA blue stamp across the top read 'Bosingak Bell Facility Inspection,' while the bottom line vanished under black grease.\n\nOutside, the plaza loudspeakers boomed: \"One, two, mic check!\" At that moment a worn pocket notebook slipped from the back of the drawer. Yoon's crooked handwriting covered the cover: 'If something happens, give this to Minsu.'",
+        "visual_prompt": "Open metal drawer inside 1989 broadcast van, red electrical tape patch cord, grease-stained inspection sheet, battered pocket notebook with Korean handwriting, warm desk lamp, noir suspense",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "drawer",
+          "notebook",
+          "lamp",
+          "clue",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Take both the inspection sheet and Yoon's worn notebook",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I shoved the notebook deep into my coat. Page after page held three months of dated vibration readings.\n\n'Oct 14: Micro-resonance up. Reported. Rejected.'\n'Nov 29: Hook #5 needs visual check. Deleted on Chief's orders.'\n\nMy fingertips trembled. This wasn't a prank. Someone knew—and buried it.",
+            "flag": "pocketed-note"
+          },
+          {
+            "id": "2B",
+            "label": "Leave the private notebook and only check the official sheet",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "Getting caught with someone's personal diary would only sink me faster. I folded the official inspection sheet and slipped it into my pocket.\n\nAs I pushed the drawer shut, a figure stared straight through the frost-rimmed window. When I looked up, it had already melted into the crowd."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 3,
+        "scene": "Dec 31, 1989 · 23:12 · Van Workbench",
+        "situation": "The bottom line of the inspection form felt slick with machine grease. At first glance it looked like smudged ink, yet holding it toward the desk lamp revealed deep ballpoint grooves beneath the grime.\n\n\"Need to wipe this clean to read the real code.\"\n\nI grabbed an alcohol pad and dry gauze from the shelf. Gently, so the damp paper wouldn't tear. The wall clock ticked past 23:12—forty-eight minutes to midnight.",
+        "visual_prompt": "Close-up of hands gently wiping dark grease off a vintage 1989 Korean inspection form under an amber desk lamp inside a broadcast van, faint pencil numbers emerging beneath grime",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "hands",
+          "document",
+          "lamp",
+          "wipe",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Wipe the greased inspection sheet to read the hidden note.",
+          "hint": "Rub across the darkened strip with your finger.",
+          "data": {
+            "text": "Bell Hook 031 — No 5th Strike",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "Black grease rolled away to uncover crisp ink: 'Bell Hook 031 — No 5th Strike.' Three red circles ringed the number—the exact code matching the spare broadcast rack.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "read-031"
+          },
+          "lose": {
+            "text": "I pressed too hard and nicked the edge. The first digit smeared, leaving only '31' and 'No Strike' barely readable.",
+            "stat_change": {
+              "luck": -1
+            }
+          },
+          "skip": {
+            "text": "No time left—I folded the sheet still streaked with grease."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Copy the code onto the back of your hand in ballpoint ink",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I wrote '031 · NO #5' across my knuckles and tucked the sheet away. Even if somebody tore the paper later, the number stayed on my skin.\n\nThe blue ink dried fast in the freezing cab. Pieces of tonight finally clicked into place."
+          },
+          {
+            "id": "3B",
+            "label": "Call headquarters engineering desk anonymously before going up",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "I picked up the studio hotline. The night duty engineer sounded half asleep. \"Bosingak? Chief Jang holds full authority there. HQ can't touch his feed.\"\n\nThe line went dead with a long dial tone. Nobody upstairs was coming to save us."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 4,
+        "scene": "Dec 31, 1989 · 23:17 · Van Dispatch Window",
+        "situation": "With forty minutes to air, urgent crew slips poured through the sliding window. \"Minsu! Sort these or the cue sheet explodes!\" the assistant director shouted through white breath.\n\nCrowd noise reports, anchor line trims, a bad bell mic cable, and one unsigned urgent note. One misrouted slip now and midnight goes off the rails.\n\nJang barked over the headset: \"Clear that stack and send status immediately!\"",
+        "visual_prompt": "Hands sorting urgent handwritten Korean broadcast memo slips at the cramped sliding window of a 1989 outdoor TV van in falling snow, busy crew shadows outside",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "memos",
+          "sorting",
+          "van",
+          "snow",
+          "crew"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort all four urgent crew memos into the right tray.",
+          "hint": "Drag each slip to its matching department.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "tech",
+                "label": "Tech Desk",
+                "icon": "🎛"
+              },
+              {
+                "id": "pd",
+                "label": "PD Booth",
+                "icon": "📋"
+              },
+              {
+                "id": "bell",
+                "label": "Bell Crew",
+                "icon": "🔔"
+              }
+            ],
+            "cards": [
+              {
+                "id": "m1",
+                "label": "Mic #2 static",
+                "note": "Needs cable swap",
+                "bin": "tech"
+              },
+              {
+                "id": "m2",
+                "label": "Anchor opening",
+                "note": "Cut 15 seconds",
+                "bin": "pd"
+              },
+              {
+                "id": "m3",
+                "label": "Ringers ready",
+                "note": "2F stairs",
+                "bin": "bell"
+              },
+              {
+                "id": "m4",
+                "label": "Check safety hook",
+                "note": "Unsigned slip",
+                "bin": "bell"
+              }
+            ]
+          },
+          "win": {
+            "text": "The fourth slip clicked into place and the AD flashed a thumbs-up. Scrawled lightly on the back of the unsigned note: 'Back steps behind the van. — Cho.'",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-clean"
+          },
+          "lose": {
+            "text": "One slip landed wrong and came flying back. As the unsigned note fluttered to the floor, I caught a single pencil initial on the back: 'Cho.'",
+            "stat_change": {
+              "reputation": -1
+            }
+          },
+          "skip": {
+            "text": "I shoved the whole stack aside; the AD groaned and sorted them himself."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Hand the desk to the AD for two minutes and head behind the van",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "\"Watch the mic check for two—checking the generator line.\" I popped my collar and bolted down the steel steps.\n\nSub-zero wind sliced across my cheek. Beneath the stair rail stood a man in a navy coat, staring quietly into the dark."
+          },
+          {
+            "id": "4B",
+            "label": "Stay inside and page Yoon on intercom channel three",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": -5,
+              "reputation": -2
+            },
+            "outcome_text": "I pressed channel three. \"Yoon, you copy?\" Only wind hissed back.\n\nInstead, a flashlight blinked twice past the frosted back window—a signal calling me outside. I grabbed my coat anyway."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 5,
+        "scene": "Dec 31, 1989 · 23:22 · Alley Behind the OB Van",
+        "situation": "The man in the navy coat looked up. It was Cho, the engineer who got fired three months ago taking the blame for an outdoor broadcast glitch.\n\n\"Long time, Minsu. Ears still sharp?\" Cho gave a tired half-smile. \"I slipped my voice onto that backup reel. Walking in the front door just gets me bounced by Jang.\"\n\n\"Is the fifth hook crack real?\"\n\n\"Dead real. Caught the fracture ping during our autumn check. Jang threw the report in the shredder—said nobody ruins the year-end special. Thirty-three full strikes tonight could snap that hook.\"\n\nOver the wall, crowds practiced counting down and clapped. Every cheer made my stomach twist tighter.",
+        "visual_prompt": "Two Korean men in winter coats whispering in a shadowy snowy alley behind a broadcast truck near Bosingak pavilion at night, warm streetlamp rim light, crowd lights blurred in distance",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "alley",
+          "night",
+          "snow",
+          "two_men",
+          "winter"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Trust Cho and promise to check the vibration sound yourself",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "\"I'll listen to the signal myself. If that crack is real, I'm not letting it slide.\"\n\nCho's eyes reddened briefly. \"Thanks. Sorry I dragged you in. Yoon's already up in the pavilion—watch out for Jang.\"",
+            "flag": "backed-cho"
+          },
+          {
+            "id": "5B",
+            "label": "Ask if this is a grudge and demand the original recording first",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": -5
+            },
+            "outcome_text": "\"I'm sorry you got let go, but I can't blow up a national broadcast on rumors alone. Got proof?\"\n\nCho smiled bitterly and pressed a cassette into my palm. \"Filter it yourself. Your ears won't lie to you.\"",
+            "flag": "doubted-cho"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 6,
+        "scene": "Dec 31, 1989 · 23:27 · Van Audio Rack",
+        "situation": "Back inside, I patched Cho's tape over the live mic feed from the pavilion rafters. Tens of thousands of cheering voices buried every subtle frequency.\n\n\"Roll off the low roar and isolate the 1.8 kHz metallic ring…\"\n\nHolding my breath over the analog VU meter, I waited for the sweeping needle to center inside the notch. Only a dead-on lock will separate the crack's shimmer from the crowd.",
+        "visual_prompt": "Analog broadcast mixing console VU meter needles glowing warm amber in dark OB van, sound engineer's hand hovering over slider button, intense focus",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "console",
+          "meter",
+          "audio",
+          "dark",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Stop the needle inside the filter notch to isolate the bell hook vibration.",
+          "hint": "Tap stop the moment the marker enters the bright zone.",
+          "data": {
+            "target": 0.55,
+            "span": 0.14,
+            "period": 2100
+          },
+          "win": {
+            "text": "Dead center! The plaza roar dropped out—and a shrill, tearing metallic shimmer bit straight into my ears. Goosebumps ran down both arms. It was real.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "heard-crack"
+          },
+          "lose": {
+            "text": "I mistimed the stop and the crowd boomed back into the cans. Still, a split-second of jagged metallic rattle scraped underneath.",
+            "stat_change": {
+              "health": -2
+            }
+          },
+          "skip": {
+            "text": "I skipped filtering and left the raw roar untouched; the shimmer vanished in the noise."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Record the isolated crack rattle onto a spare cassette",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "The record key clicked down. Thirty quiet seconds ticked by with the red lamp glowing and nobody opening the door.\n\nNo more rumor. No more guesswork. That was live iron shaking above Seoul right now."
+          },
+          {
+            "id": "6B",
+            "label": "Reset the EQ knobs before Jang spots anything unusual",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "I clicked all three dials back to neutral. Anyone walking in would see a textbook setup.\n\nI let out a slow breath, though that icy metallic shiver still rang inside my skull."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 7,
+        "scene": "Dec 31, 1989 · 23:31 · OB Van Side Door",
+        "situation": "Three sharp knocks rattled the window. Yoon stood outside dusted in snow, nose red from the wind. The second I let him in, his eyes went straight to the reel deck.\n\n\"Tell me you didn't touch that red tape.\"\n\nWhen I nodded, Yoon dragged a hand down his face. \"Damn… so you heard it too. Listen, I'm not helping Jang cover this up. He told me to pull the live bell mic and run last year's tape.\"\n\nYoon's stare turned sharp. \"If we did that, nobody would ever fix that crack. That's why I left Cho's warning on the backup reel—to force a real check.\"",
+        "visual_prompt": "Exhausted senior Korean broadcast engineer dusted with snow stepping into warm glowing OB van, talking earnestly to young junior engineer, late night New Year's Eve",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "snow",
+          "van",
+          "engineers",
+          "confession",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Grip Yoon's shoulder and commit to stopping the full strike together",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "\"I just heard the crack myself. You're not taking the fall alone.\"\n\nYoon let out a shaky laugh and clapped my back. \"Crazy first-year with a director's nerve. All right—no time left. Let's beat Jang to the punch.\"",
+            "flag": "trusted-yoon"
+          },
+          {
+            "id": "7B",
+            "label": "Ask how to handle the live broadcast before confronting Jang",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "\"If we kill air with twenty-nine minutes left, the station and plaza both riot. What's the plan?\"\n\nYoon nodded. \"Don't cancel the bell—ring three safe strikes and give an honest live notice. First we need proof of Jang's order.\""
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 8,
+        "scene": "Dec 31, 1989 · 23:36 · Main Desk Overhead Speaker",
+        "situation": "Chief Jang's voice ripped suddenly from the overhead speaker—someone had left the talkback latch open.\n\n\"Bell crew foreman! Copy? At 23:58 sharp you pull hard on the cue. All thirty-three strikes. Don't stall!\"\n\nA tense voice crackled back from the rafters. \"Chief, Elder Park says the hook looks—\"\n\n\"You want to blow live air over an old man's nerves? Do as I say!\"\n\nYoon went chalk-white. \"He's really forcing it.\" My paycheck, my career, and Jang's wrath sat on one side; thousands of cheering people standing directly under that steel hook sat on the other.",
+        "visual_prompt": "Loudspeaker on ceiling of 1989 broadcast truck crackling, two shocked Korean engineers staring up in horror under amber light, radio waves tension",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "radio",
+          "speaker",
+          "panic",
+          "crisis",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Record Jang's order on tape and patch straight to the pavilion",
+            "tags": [
+              "과감",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "Before Yoon could stop me, I punched the spare reel live. \"Not losing a single word of that.\"\n\n\"Get caught and we're both finished!\" Yoon yelled—even as his hand slid the pavilion patch cord across to mine."
+          },
+          {
+            "id": "8B",
+            "label": "Keep the pavilion dark and try reaching the station director first",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -7,
+              "reputation": -6
+            },
+            "outcome_text": "Ten rings before a secretary picked up. \"The director already stepped out to the VIP tent. Should I leave a note?\"\n\nThe handset clicked down. Three precious minutes vanished into thin air."
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 9,
+        "scene": "Dec 31, 1989 · 23:39 · Main Audio Console",
+        "situation": "Before Jang toggles the radio again, we have to route four console channels to feed both the recorder and the pavilion intercom without a telltale click.\n\n\"One wrong tap and a beep gives us away!\" Yoon whispered while watching the door. Four dim buttons waited in order.",
+        "visual_prompt": "Four glowing colored channel buttons on a vintage 1989 audio broadcast console, engineer's fingers poised to tap them in sequence, senior engineer watching door anxiously",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "console",
+          "buttons",
+          "sequence",
+          "hands",
+          "tension"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Tap the flashing channel sequence to open both recording and pavilion lines.",
+          "hint": "Memorize the lit order and repeat it cleanly.",
+          "data": {
+            "rounds": [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                1
+              ]
+            ]
+          },
+          "win": {
+            "text": "Clean click! Zero static. Jang's order rolled straight onto tape while Elder Park's raspy breathing came live over the pavilion intercom.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "recorded-order"
+          },
+          "lose": {
+            "text": "A slip triggered a short beep. Jang barked, \"Who touched the line?\" Yoon shouted back, \"Loose jack!\" and barely saved us.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            }
+          },
+          "skip": {
+            "text": "I left the routing untouched and gave up recording the order."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Leave Yoon at the console and sprint up to the pavilion second floor",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "\"I need to check that hook with my own eyes and warn Elder Park!\" Grabbing a handheld mic and Cho's tape, I burst out into the snow.\n\nPushing through dense crowds burned cold air into my lungs, yet I never slowed down."
+          },
+          {
+            "id": "9B",
+            "label": "Stay in the van and warn Elder Park over the intercom",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "\"Elder Park, it's Minsu! Don't pull strike five!\"\n\nWind roared down the line. \"Words don't count! Get someone up here with eyes!\" Somebody had to climb those stairs."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 10,
+        "scene": "Dec 31, 1989 · 23:44 · Bosingak Pavilion, 2nd Floor",
+        "situation": "I climbed the steep wooden stairs tasting iron in the freezing air. Beside the massive bronze bell stood Elder Park, nearly fifty years a bell ringer, flashlight in hand.\n\nHis beam swept onto the fifth iron suspension hook. When he brushed away frost and soot, a pale hairline crack shone plainly across the curve.\n\n\"Your ears were right, kid,\" Park muttered. \"Thirty-three heavy swings could split that open. Still—if we stop completely, the plaza turns ugly. What's your call?\"",
+        "visual_prompt": "Old Korean bell ringer holding flashlight up to a giant bronze Bosingak bell hook showing a fine hairline crack, young engineer out of breath beside him, icy blue night through wooden pavilion eaves",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "bell",
+          "flashlight",
+          "crack",
+          "elder",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Propose three gentle strikes paired with an honest live safety broadcast",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "\"Three real strikes for safety beats thirty-three built on a lie. I'll open the live mic and explain it straight.\"\n\nPark studied me, then smiled. \"Guess there's still a real human left at the station. All right. Three strikes, the bell holds.\"",
+            "flag": "called-park"
+          },
+          {
+            "id": "10B",
+            "label": "Insist on zero strikes and calling the police immediately",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "\"If it's cracked, we shouldn't swing once. Call the police.\"\n\nPark shook his head. \"Send cops up here at midnight and forty thousand people panic into a stampede. Three soft strikes keeps everyone safe.\""
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 11,
+        "scene": "Dec 31, 1989 · 23:47 · Pavilion Steel Control Box",
+        "situation": "A rusted steel box on the timber pillar locks both the backup damping wedge lever and the direct broadcast hotline. Elder Park unhooked his ring of keys.\n\n\"Eyes are going bad. Find the right one and turn it—thirteen minutes left.\"\n\nBlowing warm breath onto stiff fingers, I slipped the brass key home. Turn it cleanly to drop the safety wedge and lock in our direct feed.",
+        "visual_prompt": "Close-up of cold hands turning an iron key in a rusted steel control box bolted to a traditional Korean wooden bell pavilion pillar at night, snow swirling",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "key",
+          "lock",
+          "pavilion",
+          "winter",
+          "hands"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Fit the key and turn it to release the safety wedge and direct hotline.",
+          "hint": "Line up the key, then turn gently.",
+          "data": {
+            "cue": "The longest, most worn brass key on the ring."
+          },
+          "win": {
+            "text": "The latch snapped back! Park yanked the lever down, seating the backup wedge beside the hook. \"Good! Three strikes won't budge her now!\"",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "unlocked-brake"
+          },
+          "lose": {
+            "text": "Numb fingers fumbled twice. Park had to bump the door loose with his elbow, costing us three tight minutes.",
+            "stat_change": {
+              "health": -2
+            }
+          },
+          "skip": {
+            "text": "We left the box locked and lashed the rope tighter by hand."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Send Elder Park's safety confirmation straight down the hotline",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "Park spoke steadily into the phone. \"Fifth hook hairline crack confirmed. Requesting reduction to three safety strikes.\"\n\nYoon answered breathless. \"Got it! Get back down—Jang's trying to lock the van door!\""
+          },
+          {
+            "id": "11B",
+            "label": "Ask a press photographer below to snap the crack with a flash",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "The newspaper shooter fired three white flashes up into the eaves. \"If this checks out, it's tomorrow's front page!\"\n\nNo way Jang could bury it quietly now."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 12,
+        "scene": "Dec 31, 1989 · 23:51 · Outside the OB Van",
+        "situation": "Panting back to the curb, I found Chief Jang blocking the door with folded arms. Inside, Yoon hammered furiously against the glass.\n\n\"End of the line, Minsu,\" Jang said low. \"Open that mic and live air blows up. The director's job, mine, and your whole future go with it. You ready to eat the lawsuit?\"\n\nVan keys and the main rack card gleamed in his fist. Behind him, crowds laughed and warmed up their countdown chant.",
+        "visual_prompt": "Confrontation outside a 1989 Korean broadcast van in falling snow, stern veteran PD blocking door holding keys, resolute young engineer breathing vapor, colleague knocking window inside",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "confrontation",
+          "snow",
+          "keys",
+          "van",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Play your proof—Park's voice, Jang's taped order, and press photos",
+            "tags": [
+              "과감",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "\"Your order's on tape, sir, and a press photographer already shot the crack. Bury it now and the whole network burns.\"\n\nJang's jaw clamped shut. After three silent seconds, the keys clattered onto the snow.",
+            "flag": "stayed-booth"
+          },
+          {
+            "id": "12B",
+            "label": "Lower your head, protect Jang's face, and beg him to step aside",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -6,
+              "reputation": -6
+            },
+            "outcome_text": "\"We'll announce it as an official safety call under your direction—no blame on you.\"\n\nJang glared, then scoffed. \"You own it if it blows.\" He unlocked the door, though something soured inside my chest."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 13,
+        "scene": "Dec 31, 1989 · 23:54 · Spare Broadcast Rack",
+        "situation": "Inside, the primary switch lay dead—Jang had slapped a three-digit steel padlock onto the spare broadcast rack before stepping out.\n\n\"Dammit, what's the code?\" Yoon rattled the dial.\n\nThe cleaned inspection form flashed behind my eyes—the exact three digits copied in blue ballpoint across my knuckles. Six minutes to midnight.",
+        "visual_prompt": "Close-up of a three-digit steel combination dial lock securing a 1989 broadcast rack inside a cramped OB van, frantic hands in dim amber light, wall clock approaching midnight",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "dial",
+          "lock",
+          "rack",
+          "countdown",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Dial the three-digit code to unlock the spare broadcast rack.",
+          "hint": "The bell hook number you wiped clean earlier.",
+          "data": {
+            "answer": "031",
+            "clue": "Bell Hook 031 — No 5th Strike"
+          },
+          "win": {
+            "text": "Click! 0-3-1 sprang the shackle. Green standby lights washed back across the console. \"We're live! Feed's ours!\"",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "unlocked-rack"
+          },
+          "lose": {
+            "text": "I missed twice in the rush before Yoon glimpsed my hand and hit the third try—the clock already blinked 23:57.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            }
+          },
+          "skip": {
+            "text": "We bypassed the rack through a rough outdoor mic line; grainy, yet audible."
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Flip the spare line to main and pass the cue card to the anchor",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "The anchor took the card with trembling fingers and nodded. \"Understood. We tell the nation the truth.\"\n\nOnly the wall clock ticked loud inside the cab. 23:58… 23:59…"
+          },
+          {
+            "id": "13B",
+            "label": "Blend last year's tape with a quiet safety crawl at the bottom",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -4,
+              "reputation": -6
+            },
+            "outcome_text": "Yoon shook his head. \"Eyes miss a crawl, ears never forget.\" Still, it dodged an obvious dead-air scare."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 14,
+        "scene": "Dec 31, 1989 · 23:59 · Live Broadcast ON AIR",
+        "situation": "One minute left. Tens of thousands roared across Jongno: \"Ten! Nine! Eight!\" The red ON AIR lamp snapped bright.\n\nThe single fader under my palm decides the very first sound of 1990. Open the honest live mic for three safe strikes, or hide behind last year's pristine reel?\n\nYoon laid his hand over mine. \"Your call, Minsu. You saved tonight with your own ears.\"",
+        "visual_prompt": "Glowing red ON AIR lamp above broadcast console in 1989 OB van, hand poised on master audio fader, snowy Jongno crowd outside the window counting down to 1990",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "onair",
+          "fader",
+          "midnight",
+          "climax",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Open the live mic: announce three safety strikes and air the real bell",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "I pushed the fader straight to the top. The anchor's steady voice carried across Korea. \"For everyone's safety, tonight's Bosingak bell will ring three times.\"\n\nThe plaza held its breath—then broke into applause. Bong—! The deep first strike rolled across the frozen sky.",
+            "flag": "live-honest"
+          },
+          {
+            "id": "14B",
+            "label": "Run last year's prerecorded bell reel to finish without fuss",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -8,
+              "reputation": -9
+            },
+            "outcome_text": "I flipped the backup master. Warm living rooms heard thirty-three spotless chimes welcoming 1990.\n\nOutside our frosted glass, the real pavilion stayed dead silent. When I pulled the headphones off, my ears rang hollow."
+          },
+          {
+            "id": "14C",
+            "label": "Send Yoon's notebook and taped order to audit & press while going live",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 7,
+              "reputation": 9
+            },
+            "outcome_text": "I handed over Yoon's dated notebook logs and the taped radio order for faxing to audit and press desks simultaneously.\n\n\"Three safe strikes—rolling live!\" The real bell roared out once, twice, three times. Jang never even got to turn around. It sounded pure."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-reel",
+            "label": "The reel tucked inside your coat comes back to mind.",
+            "line": "Hiding the backup reel early stopped Jang from erasing it first.",
+            "choice": {
+              "id": "14E1",
+              "label": "Place the hidden backup reel straight onto the main deck as proof",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 3,
+                "reputation": 4
+              },
+              "outcome_text": "Early silence became the strongest shield. The red-labeled reel spun smoothly under the desk lamp."
+            }
+          },
+          {
+            "flag": "called-park",
+            "label": "Your promise to Elder Park echoes back.",
+            "line": "The agreement for three safe strikes still rings in your ears.",
+            "choice": {
+              "id": "14E2",
+              "label": "Key the intercom and give Elder Park the midnight cue yourself",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 0,
+                "luck": 0,
+                "reputation": 4
+              },
+              "outcome_text": "\"Now, Elder Park!\" Three deep, clear tolls carried farther across the cold sky than thirty-three ever could."
+            }
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 15,
+        "scene": "Jan 1, 1990 · 00:03 · Bosingak Plaza, Seoul",
+        "situation": "A new decade arrived beneath slow flakes turning gold in the streetlamps. Strangers patted each other's shoulders calling out Happy New Year.\n\nI stepped out of the van into crisp night air. Yoon pressed a hot canned coffee into my numb palms.\n\nWord crackled over the radio that district safety inspectors and station crews had arrived. December 31, 1989 was already becoming history.",
+        "visual_prompt": "Snowy Seoul Jongno plaza just after midnight on January 1, 1990, warm golden lights of Bosingak pavilion, young Korean engineer holding a warm canned coffee beside senior engineer watching peaceful crowd disperse",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "dawn",
+          "snow",
+          "coffee",
+          "plaza",
+          "newyear"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Log every detail honestly in the broadcast journal and sign your name",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "I inked the final line: 'Jan 1, 1990, 00:00. Three safety strikes completed. Zero injuries.'\n\nMy first-year signature looked surprisingly steady. One sip of hot coffee warmed me all the way through."
+          },
+          {
+            "id": "15B",
+            "label": "Pack your gear quietly and head for the first subway of 1990",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "I coiled my headphones neatly inside my bag. No speech needed, no medal wanted—only the fact that nobody got hurt tonight.\n\nWarm platform lights glowed below Jonggak Station. 1990 had begun."
+          }
+        ],
+        "is_issue_event": false
+      }
+    ],
+    "secret_achievement": {
+      "id": "bosingak-1989",
+      "title": "Three Honest Tolls",
+      "hint": "Keep Yoon's notebook, clean the inspection sheet, record the order, and stack at least four Honest choices before facing ON AIR.",
+      "condition": {
+        "min_stats": {
+          "reputation": 54
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "1990, The Three Bells That Survived",
+      "description": "Next morning's front page read: '22-Year-Old Junior Engineer Prevents Bosingak Disaster.' With Yoon's notebook logs and Jang's taped order filed at audit, Cho was officially reinstated. Jang was removed, and the pavilion hook was replaced mid-January. That spring, a small wooden plaque carved by Elder Park appeared on Minsu's desk: 'Three bells rung true outlasted thirty-three.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 62,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Junior Who Guarded the Bell",
+        "description": "The three-strike decision became New Year's warmest headline. Audit disciplined Chief Jang and codified annual pavilion inspections. Yoon and Cho shared coffee together again, and Minsu became lead outdoor broadcast engineer within a year. Every December 31 after, he still checked the backup reel before touching anything else.",
+        "condition": {
+          "min_stats": {
+            "reputation": 58,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "A Quiet Midnight",
+        "description": "1990 opened without incident. Quiet repairs fixed the bell hook days later, while vague rumors lingered around the van crew. Minsu stayed a junior engineer coiling cables—though whenever he passed Jonggak, he looked up at the eaves and remembered that steel shiver.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "Only an Empty Reel",
+        "description": "The official log read simply: 'No audio anomaly. Thirty-three recorded strikes aired.' Nobody was hurt that night, yet the real crack surfaced only during a routine check two months later. Warned for 'unauthorized interference,' Minsu got sidelined—one unerased backup reel still resting at the bottom of his drawer.",
+        "condition": {
+          "min_stats": {
+            "health": 1
+          }
+        }
+      }
+    }
+  }
+}

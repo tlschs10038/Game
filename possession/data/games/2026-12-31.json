@@ -1,0 +1,1089 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2026-12-31",
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31T04:15:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1989년 서울 종로, 제야의 종을 지키는 막내 음향기사",
+    "meta_description": "1989년 12월 31일 밤 종로 보신각. 생중계까지 58분 남았는데, 백업 릴테이프에서 정각 종소리 대신 경고음이 흘러나왔다.",
+    "keywords": [
+      "1989년 보신각",
+      "제야의 종",
+      "막내 음향기사",
+      "방송 사고 미스터리",
+      "시대 빙의"
+    ],
+    "og_title": "1989년 서울 종로, 제야의 종을 지키는 막내 음향기사",
+    "og_description": "자정까지 58분. 백업 릴테이프 속에 숨겨진 '다섯 번째 타종을 멈춰라'는 목소리. 열다섯 장면의 연말 생중계 스릴러.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2026-12-31"
+  },
+  "sns_promo_post": {
+    "text": "1989년 12월 31일 밤 보신각. 생중계 58분 전, 백업 테이프에서 정각 종소리 대신 낯선 목소리가 튀어나왔다. #살아본적없는오늘 #보신각 #제야의종",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#보신각",
+      "#제야의종"
+    ]
+  },
+  "game_data": {
+    "era_title": "1989년 서울 종로, 제야의 종을 지키는 막내 음향기사",
+    "era_hook": "생중계까지 58분. 백업 릴테이프에서 종소리 대신 낯선 목소리가 흘러나왔다.",
+    "era_intro": "1989년 12월 31일 밤, 서울 종로 보신각 앞. 입김이 하얗게 얼어붙는 영하 여덟 도의 한파에도 광장은 발 디딜 틈이 없다. 두꺼운 파카 차림의 인파가 카운트다운만 기다리며 웅성거린다. 그 한복판에 회색 중계차 한 대가 웅웅거리며 발전기를 돌리고 있다.\n\n나는 방송국 입사 1년 차 막내 음향기사, 스물둘의 민수다. 남들은 그냥 흘려듣는 1초짜리 험 노이즈도 헤드폰만 쓰면 잡아내는 게 내 유일한 장기다. 오늘 밤 전국 수천만 가구 안방에 제야의 종소리 서른세 번을 깨끗하게 실어 보내는 게 내 첫 큰 임무다.\n\n그런데 이상한 구석이 하나 있다. 사흘 전부터 사수 윤 선배가 중계차 예비 랙 스위치에 빨간 절연 테이프를 감아 두고, 누가 손대면 화를 냈다. 오늘 밤 11시 정각, 윤 선배가 잠깐 화장실에 다녀온다며 자리를 비웠다.\n\n나는 습관처럼 비상용 백업 릴테이프를 걸고 모니터 헤드폰을 귀에 얹었다. 종소리가 울려야 할 테이프에서, 쉰 남자의 속삭임이 튀어나왔다.",
+    "era_visual_style": "1989 Seoul Bosingak New Year's Eve, snowy crowd, gray OB van with glowing VU meters and reel-to-reel deck, young Korean sound engineer in headphones, amber lamp vs icy blue night, thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1989년 보신각",
+      "제야의 종 생중계",
+      "막내 음향기사"
+    ],
+    "starting_stats": {
+      "health": 40,
+      "wealth": 34,
+      "luck": 38,
+      "reputation": 34
+    },
+    "game_over_reason": "생방송 사고 뒤에는 가장 먼저 막내의 이름부터 잘려 나간다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "1989년 12월 31일 23:02 · 보신각 앞 중계차",
+        "situation": "릴이 두 바퀴쯤 돌자 헤드폰 속이 조용해졌다. 그러더니 잡음 너머로 쉰 목소리가 툭 튀어나왔다.\n\n\"들리나? 오늘 밤 종을 서른세 번 다 치면 안 돼. 다섯 번째 타종 고리에 실금이 갔어.\"\n\n등골이 오싹해졌다. 테이프 라벨에는 분명 '1988 보신각 마스터'라고 적혀 있었다. 백업으로 쓰려고 챙긴 테이프에 누가 몰래 덧녹음을 해 둔 셈이다.\n\n바로 그때 중계차 옆문이 벌컥 열리며 찬바람과 함께 장 부장이 들이닥쳤다. \"민수야, 송신 테스트 끝났어? 어, 그 헤드폰 왜 떨고 있어?\"\n\n장 부장의 시선이 내 손가락이 얹힌 정지 버튼에 꽂혔다. 생중계까지 58분 남았다.",
+        "visual_prompt": "1989 Korean broadcast van interior at night, shocked young sound engineer with headphones gripping stop button on reel-to-reel deck, stern veteran PD opening door with cold breath mist, amber VU meters glowing, tense cinematic thriller",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "studio",
+          "headphones",
+          "tape",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "테이프를 즉시 빼서 가방에 감추고 문제없다고 둘러댄다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "나는 정지 버튼을 누르자마자 릴을 뽑아 점퍼 안주머니에 밀어 넣었다. \"노이즈가 좀 타서 예비 테이프로 바꾸려던 참이었습니다.\"\n\n장 부장이 미간을 찌푸리며 릴 데크를 훑었다. \"그래, 제발 사고만 치지 마. 오늘 국장님도 생방 모니터 앞에서 안 주무신다.\"\n\n문이 닫히자 주먹 쥔 손에서 땀이 배어 나왔다. 가슴팍의 릴테이프가 얼음장처럼 차가웠다.",
+            "flag": "kept-reel"
+          },
+          {
+            "id": "1B",
+            "label": "방금 들은 목소리를 장 부장에게 그대로 재생해 준다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 2,
+              "luck": -6,
+              "reputation": -5
+            },
+            "outcome_text": "헤드폰을 벗어 장 부장 귀에 얹고 되감기를 눌렀다. 목소리가 채 끝나기도 전에 부장이 테이프를 뜯어내듯 잡아 뺐다.\n\n\"장난질하는 놈이 또 붙었군.\" 부장 표정이 싸늘하게 굳었다. \"지워 버려. 지금 당장. 소문 새어 나가면 광장 사람들 압사 난다.\"\n\n그는 내 어깨를 툭 치고 나갔다. 웃는 얼굴이었는데, 눈은 한 번도 웃지 않았다.",
+            "flag": "told-jang"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "scene": "1989년 12월 31일 23:08 · 중계차 윤 선배 자리",
+        "situation": "윤 선배는 10분이 지나도록 돌아오지 않았다. 의자 등받이엔 벗어 둔 털장갑만 덩그러니 걸려 있다.\n\n선배 서랍이 반쯤 열려 있었다. 안쪽엔 빨간 절연 테이프가 감긴 패치 코드 하나, 그리고 모서리가 너덜너덜해진 기름때 묻은 종이 한 장이 끼어 있었다.\n\n종이 위쪽엔 '종로 보신각 타종 설비 점검표'라는 파란 도장이 찍혀 있었고, 맨 아랫줄은 시커먼 구리스로 뭉개져 글씨가 보이지 않았다.\n\n밖에서는 광장 확성기 테스트 소리가 쩌렁쩌렁 울려 퍼졌다. \"하나, 둘, 마이크 테스트!\" 그 순간 서랍 안쪽에서 낡은 수첩 하나가 툭 떨어졌다. 앞장엔 윤 선배의 삐뚤빼뚤한 글씨로 '사고 나면 민수한테 줄 것'이라고 적혀 있었다.",
+        "visual_prompt": "Open metal drawer inside 1989 broadcast van, red electrical tape patch cord, grease-stained inspection sheet, battered pocket notebook with Korean handwriting, warm desk lamp, noir suspense",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "drawer",
+          "notebook",
+          "lamp",
+          "clue",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "점검표와 윤 선배의 낡은 수첩을 모두 챙긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "나는 망설이지 않고 수첩을 안주머니 깊숙이 찔러 넣었다. 첫 장을 넘기니 지난 석 달간 날짜별로 적힌 진동 측정 숫자가 빼곡했다.\n\n'10월 14일: 미세 공진 증가. 보고함. 반려.'\n'11월 29일: 고리 5번 부위 육안 확인 필요. 부장님 지시로 삭제.'\n\n손끝이 떨렸다. 이건 장난이 아니다. 누군가 이미 알고 있었고, 덮었다.",
+            "flag": "pocketed-note"
+          },
+          {
+            "id": "2B",
+            "label": "수첩은 서랍에 남겨 두고 점검표만 빼내 살핀다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "남의 사적인 수첩까지 들고 있다가 걸리면 내 꼴만 우스워진다. 나는 공적인 서류인 점검표 한 장만 접어 주머니에 넣었다.\n\n서랍을 밀어 닫는 찰나, 바깥 창문 너머로 누군가 나를 물끄러미 쳐다보는 그림자가 스쳤다. 고개를 돌렸을 땐 이미 인파 속으로 사라진 뒤였다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 3,
+        "scene": "1989년 12월 31일 23:12 · 중계차 작업대",
+        "situation": "기름때가 뭉친 점검표 아랫줄이 손에 닿을 때마다 미끌거렸다. 얼핏 보면 그냥 인쇄가 번진 것 같지만, 종이 뒷면을 조명에 비춰 보니 펜으로 꾹꾹 눌러 쓴 자국이 선명하다.\n\n\"이걸 닦아 내야 진짜 번호가 나올 텐데.\"\n\n나는 작업대 구석에 놓인 알코올 솜과 마른 거즈를 집어 들었다. 종이가 찢어지지 않게 살살 문질러 기름을 걷어 내야 한다. 중계차 시계가 23시 12분을 넘어섰다. 생방송까지 48분.",
+        "visual_prompt": "Close-up of hands gently wiping dark grease off a vintage 1989 Korean inspection form under an amber desk lamp inside a broadcast van, faint pencil numbers emerging beneath grime",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "hands",
+          "document",
+          "lamp",
+          "wipe",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "기름때 묻은 점검표를 문질러 숨겨진 메모를 읽어라.",
+          "hint": "손가락으로 검은 부분을 문질러 지운다.",
+          "data": {
+            "text": "종추 고리 031 — 5번 타종 금지",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "검은 기름이 밀려나자 볼펜 글씨가 또렷하게 드러났다. '종추 고리 031 — 5번 타종 금지'. 옆엔 빨간 색연필로 동그라미가 세 번 쳐져 있었다. 숫자 031은 예비 송출 랙과도 맞물리는 코드다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "read-031"
+          },
+          "lose": {
+            "text": "힘을 너무 줬는지 종이 끝이 살짝 찢어졌다. 앞자리는 번졌지만 끝의 숫자 '31'과 '타종 금지'라는 글자는 간신히 읽혔다.",
+            "stat_change": {
+              "luck": -1
+            }
+          },
+          "skip": {
+            "text": "시간이 없어 점검표를 대충 접어 넣었다. 기름 묻은 숫자들은 끝내 어둡게 남았다."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "점검표 메모를 볼펜으로 손등에 옮겨 적는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "손등에 '031 · 5번 금지'라고 적어 두고 점검표는 반듯하게 접어 안주머니에 넣었다. 나중에 누가 문서를 찢더라도 내 손등과 기억은 남는다.\n\n파란 볼펜 잉크가 찬 공기 속에서 금세 말랐다. 이제 이 밤을 어떻게 굴려야 할지 조금씩 윤곽이 잡혔다."
+          },
+          {
+            "id": "3B",
+            "label": "종루에 직접 가기 전에 방송국 기술국에 익명으로 전화한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": -3,
+              "reputation": -1
+            },
+            "outcome_text": "중계차 직통 수화기를 들었다. 수화기 너머 당직 기사는 졸린 목소리로 답했다. \"보신각이요? 거기 장 부장님이 전권 쥐고 계셔서 본사선 못 건드립니다.\"\n\n뚝 끊긴 수화기 너머로 발신음만 길게 울렸다. 본사조차 손 놓고 있다는 뜻이었다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 4,
+        "scene": "1989년 12월 31일 23:17 · 중계차 전달 창구",
+        "situation": "생방송 40여 분을 앞두고 중계차 작은 창문으로 현장 연락 메모가 무더기로 쏟아져 들어왔다. \"민수 씨! 이거 정리 안 하면 큐시트 다 꼬여요!\" 조연출이 입김을 뿜으며 소리쳤다.\n\n종로 인파 소음, 아나운서 멘트 변경, 종루 케이블 불량, 그리고 출처 불명의 긴급 메모까지. 지금 한 장만 잘못 넘겨도 12시 정각 방송이 아수라장이 된다.\n\n헤드폰 너머로 장 부장이 소리쳤다. \"정리 끝나는 대로 바로 보고 올려!\"",
+        "visual_prompt": "Hands sorting urgent handwritten Korean broadcast memo slips at the cramped sliding window of a 1989 outdoor TV van in falling snow, busy crew shadows outside",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "memos",
+          "sorting",
+          "van",
+          "snow",
+          "crew"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "밀려든 현장 연락 메모 4장을 알맞은 칸에 분류하라.",
+          "hint": "메모를 끌어다 해당 담당 칸에 놓는다.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "tech",
+                "label": "기술실",
+                "icon": "🎛"
+              },
+              {
+                "id": "pd",
+                "label": "PD석",
+                "icon": "📋"
+              },
+              {
+                "id": "bell",
+                "label": "종루 현장",
+                "icon": "🔔"
+              }
+            ],
+            "cards": [
+              {
+                "id": "m1",
+                "label": "2번 마이크 잡음",
+                "note": "라인 교체 필요",
+                "bin": "tech"
+              },
+              {
+                "id": "m2",
+                "label": "아나운서 오프닝",
+                "note": "15초 단축 지시",
+                "bin": "pd"
+              },
+              {
+                "id": "m3",
+                "label": "타종수 대기 완료",
+                "note": "2층 계단 집결",
+                "bin": "bell"
+              },
+              {
+                "id": "m4",
+                "label": "안전 고리 재확인",
+                "note": "익명 쪽지",
+                "bin": "bell"
+              }
+            ]
+          },
+          "win": {
+            "text": "메모 네 장이 제자리에 꽂히자 조연출이 엄지를 치켜세웠다. 맨 마지막 익명 쪽지 뒷면에 연필로 짧게 적힌 글씨가 눈에 띄었다. '중계차 뒤편 계단으로 나와라. 조.'",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-clean"
+          },
+          "lose": {
+            "text": "한 장을 잘못 꽂아 조연출이 다시 되돌려 보냈다. 정신없는 틈에 익명 쪽지가 발밑으로 떨어졌지만, 주우면서 뒷면의 '조' 한 글자를 보았다.",
+            "stat_change": {
+              "reputation": -1
+            }
+          },
+          "skip": {
+            "text": "메모를 한 뭉치로 책상 옆에 밀어 두었다. 조연출이 한숨을 쉬며 직접 훑고 나갔다."
+          }
+        },
+        "choices": [
+          {
+            "id": "4A",
+            "label": "조연출에게 자리를 2분만 맡기고 중계차 뒤편 계단으로 간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 5,
+              "reputation": 3
+            },
+            "outcome_text": "\"형, 마이크 체크 2분만 봐주세요. 발전기 배선만 보고 올게요.\" 나는 조연출 대답도 끝까지 안 듣고 파카 깃을 세워 뛰어내렸다.\n\n영하의 바람이 뺨을 베는 듯했다. 철계단 아래, 남색 롱코트를 입은 남자가 담배도 피우지 않고 서 있었다."
+          },
+          {
+            "id": "4B",
+            "label": "중계차 안을 지키며 마이크 인터컴으로 윤 선배를 호출한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": -5,
+              "reputation": -2
+            },
+            "outcome_text": "채널 3번 인터컴을 눌렀다. \"윤 선배, 계십니까?\" 지지직거리는 바람 소리만 돌아왔다.\n\n대신 계단 창문으로 누군가 손전등을 두 번 깜빡였다. 나를 밖으로 부르는 신호였다. 결국 나는 코트를 걸치고 밖으로 나갈 수밖에 없었다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 5,
+        "scene": "1989년 12월 31일 23:22 · 보신각 중계차 뒤편 골목",
+        "situation": "남색 코트의 남자가 고개를 들었다. 석 달 전 야외 중계 사고의 책임을 뒤집어쓰고 방송국을 떠난 조 기사였다.\n\n\"오랜만이다, 민수야. 네 귀는 아직 쓸 만한가 보네.\" 조 기사가 옅게 웃었다. \"백업 릴에 내 목소리 넣어 둔 건 나야. 정면으로 가면 장 부장이 또 문전박대할 테니까.\"\n\n\"선배님, 다섯 번째 타종 고리란 게 정말입니까?\"\n\n\"진짜야. 석 달 전 음향 점검 때 녹음한 진동음에 이미 균열 소리가 잡혔어. 내가 올린 보고서를 장 부장이 '연말 행사 망칠 일 있냐'며 파쇄기에 넣었지. 오늘 서른세 번 다 치면 정각에 종추 고리가 나갈 수도 있어.\"\n\n광장 너머에서 시민들이 카운트다운 연습을 하며 박수를 쳤다. 웃음소리가 가까울수록 속이 뒤집어졌다.",
+        "visual_prompt": "Two Korean men in winter coats whispering in a shadowy snowy alley behind a broadcast truck near Bosingak pavilion at night, warm streetlamp rim light, crowd lights blurred in distance",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "alley",
+          "night",
+          "snow",
+          "two_men",
+          "winter"
+        ],
+        "choices": [
+          {
+            "id": "5A",
+            "label": "조 기사의 말을 믿고 균열 진동음을 직접 확인하겠다고 약속한다",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "\"그 진동 소리, 제가 직접 들어 볼게요. 정말 균열이 맞으면 전 절대 그냥 못 넘깁니다.\"\n\n조 기사의 눈가가 잠시 붉어졌다. \"고맙다. 너까지 휘말리게 해서 미안하다만… 윤 선배도 이 일 때문에 종루에 올라가 있다. 부장한테 들키지 않게 조심해.\"",
+            "flag": "backed-cho"
+          },
+          {
+            "id": "5B",
+            "label": "개인적인 원한은 아닌지 따지며 증거 원본부터 내놓으라고 한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -4,
+              "reputation": -5
+            },
+            "outcome_text": "\"잘리신 건 안타깝지만, 생방 30분 전에 말만 믿고 판을 엎을 순 없습니다. 원본 있어요?\"\n\n조 기사가 씁쓸하게 웃더니 코트 주머니에서 카세트테이프 하나를 꺼내 내 손에 쥐여 줬다. \"직접 필터 걸어서 들어 봐. 네 귀가 거짓말은 안 할 테니까.\"",
+            "flag": "doubted-cho"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 6,
+        "scene": "1989년 12월 31일 23:27 · 중계차 오디오 랙",
+        "situation": "중계차로 돌아와 조 기사의 테이프를 걸고 보신각 종루 내부 마이크 신호에 겹쳤다. 바깥 광장의 수만 명 함성이 뒤섞여 도무지 진동음이 잡히지 않았다.\n\n\"저역대만 날리고, 1.8킬로헤르츠 금속 공진만 뽑아내면…\"\n\n바늘이 흔들리는 아날로그 레벨 미터 위에서 숨을 죽였다. 움직이는 표시가 정확히 안전 구역 한가운데에 올 때 멈춰야 균열 특유의 '쩍' 하는 떨림이 선명하게 들린다.",
+        "visual_prompt": "Analog broadcast mixing console VU meter needles glowing warm amber in dark OB van, sound engineer's hand hovering over slider button, intense focus",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "console",
+          "meter",
+          "audio",
+          "dark",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "움직이는 바늘을 중앙 필터 구역에서 멈춰 종루 진동음을 잡아내라.",
+          "hint": "표시가 밝은 구역에 들어왔을 때 멈춘다.",
+          "data": {
+            "target": 0.55,
+            "span": 0.14,
+            "period": 2100
+          },
+          "win": {
+            "text": "딱 맞았다! 광장 함성이 거짓말처럼 사라지고 종루 쇠고리에서 '찌르르… 툭' 하고 찢어지는 금속 떨림이 선명하게 귀를 찔렀다. 소름이 팔뚝 끝까지 돋았다. 진짜였다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "heard-crack"
+          },
+          "lose": {
+            "text": "타이밍이 빗나가 함성만 크게 터져 헤드폰이 울렸다. 그래도 끝자락에 쇠가 부딪히는 낯선 쇳소리가 0.5초쯤 스쳐 지나갔다.",
+            "stat_change": {
+              "health": -2
+            }
+          },
+          "skip": {
+            "text": "필터 조정을 건너뛰고 원음 그대로 넘겼다. 함성 속에서 균열음은 거의 묻혀 버렸다."
+          }
+        },
+        "choices": [
+          {
+            "id": "6A",
+            "label": "방금 잡아낸 금속 떨림음을 예비 카세트에 따로 녹음해 둔다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "녹음 버튼이 찰칵 눌렸다. 빨간 램프가 깜빡이는 30초 동안 아무도 문을 열지 않았다.\n\n이제 증거는 소문도, 추측도 아니다. 지금 이 순간 보신각 종루 위에서 들리는 살아있는 소리다."
+          },
+          {
+            "id": "6B",
+            "label": "장 부장에게 들키기 전에 오디오 EQ를 원상 복구해 둔다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "손잡이 세 개를 딱딱 제자리에 돌렸다. 누가 와서 봐도 평범한 세팅 그대로였다.\n\n조용히 숨을 골랐지만, 귀 안쪽엔 아직도 그 서늘한 금속 떨림이 잔향처럼 남아 있었다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 7,
+        "scene": "1989년 12월 31일 23:31 · 중계차 앞문",
+        "situation": "창문 두드리는 소리가 세 번 울렸다. 눈을 잔뜩 뒤집어쓴 윤 선배가 코를 빨갛게 얼린 채 서 있었다. 문을 열자마자 선배는 내 목덜미 대신 릴 데크부터 살폈다.\n\n\"야, 너 그 빨간 테이프 건드렸냐?\"\n\n내가 고개를 끄덕이자 윤 선배가 이마를 짚으며 한숨을 푹 내쉬었다. \"하… 너까지 알았구나. 솔직히 말할게. 내가 공범이라 테이프를 바꾼 게 아니야. 장 부장이 나 보고 아예 종루 마이크 선을 뽑고 작년도 녹음본을 틀라더라고.\"\n\n선배의 눈빛이 매서워졌다. \"그대로 뒀으면 아무도 모르는 채로 서른세 번 쳤을 거야. 그래서 내가 공식 계측을 다시 시키려고 일부러 백업 릴에 조 기사 목소리를 남겨 둔 거다.\"",
+        "visual_prompt": "Exhausted senior Korean broadcast engineer dusted with snow stepping into warm glowing OB van, talking earnestly to young junior engineer, late night New Year's Eve",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "snow",
+          "van",
+          "engineers",
+          "confession",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "윤 선배 손을 잡고 오늘 밤 끝까지 같이 막겠다고 말한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 5
+            },
+            "outcome_text": "\"선배님, 저도 방금 그 균열 소리 들었습니다. 혼자 지지 마세요. 같이 막아요.\"\n\n윤 선배가 헛웃음을 터뜨리더니 내 등을 세게 두드렸다. \"미친 놈, 입사 1년 차가 배짱은 국장급이네. 좋아, 그럼 시간 없어. 부장 움직이기 전에 선수 치자.\"",
+            "flag": "trusted-yoon"
+          },
+          {
+            "id": "7B",
+            "label": "장 부장에게 맞설 구체적인 방송 대책부터 묻는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "\"생방 29분 남았는데 그냥 끄면 방송국이랑 광장이 다 뒤집힙니다. 대안이 있으세요?\"\n\n윤 선배가 고개를 끄덕였다. \"당연하지. 타종을 아예 멈추는 게 아니라, 안전하게 세 번만 치고 정식 안내를 내보내는 거야. 근데 그러려면 장 부장 무전부터 잡아야 해.\""
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 8,
+        "scene": "1989년 12월 31일 23:36 · 중계차 메인 데스크",
+        "situation": "천장 스피커에서 갑자기 장 부장의 목소리가 찢어지듯 흘러나왔다. 실수로 무전 스위치가 열린 모양이다.\n\n\"거기 종루 인부 반장! 들려? 11시 58분에 신호 떨어지면 물어볼 것도 없이 첫 줄 세게 당겨. 올해는 33타 다 채워야 해. 시간 끌지 말고.\"\n\n종루 쪽 무전이 대답했다. \"부장님, 아까 박 어르신이 고리 이상하다고…\"\n\n\"그 노인네 말 듣고 생방 펑크 낼 거야?! 시키는 대로 해!\"\n\n윤 선배 얼굴이 새하얗게 질렸다. \"저 사람, 기어이 강행하려는 거다.\" 방송국 명예, 그리고 내 직장과 월급. 반면 종루 아래에는 수천 명의 시민이 모자를 뒤집어쓴 채 하늘만 보고 웃고 있다.",
+        "visual_prompt": "Loudspeaker on ceiling of 1989 broadcast truck crackling, two shocked Korean engineers staring up in horror under amber light, radio waves tension",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "radio",
+          "speaker",
+          "panic",
+          "crisis",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "장 부장의 무전 지시를 증거로 확보하고 종루 직통선을 연결한다",
+            "tags": [
+              "과감",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -3,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "나는 윤 선배가 말릴 틈도 없이 예비 릴을 돌렸다. \"저 말, 한 마디도 안 놓치고 다 따 둘 겁니다.\"\n\n\"들키면 진짜 둘 다 잘려!\" 선배가 소리쳤지만 손은 벌써 종루 직통 패치 코드를 내 쪽으로 밀어 주고 있었다."
+          },
+          {
+            "id": "8B",
+            "label": "종루에는 일단 알리지 말고 국장실 직통 전화로 먼저 보고한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 2,
+              "luck": -7,
+              "reputation": -6
+            },
+            "outcome_text": "국장실 번호를 눌렀지만 신호음만 열 번 울리다 비서실이 받았다. \"국장님 지금 행사장 귀빈석으로 이동하셨습니다. 메모 남길까요?\"\n\n수화기를 내려놓자 3분만 허공으로 증발했다. 위에서 해결해 줄 사람은 아무도 없었다."
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 9,
+        "scene": "1989년 12월 31일 23:39 · 중계차 메인 콘솔",
+        "situation": "장 부장이 종루 무전을 다시 켜기 전에 메인 콘솔의 4채널 라우팅을 전환해야 한다. 채널 램프가 깜빡이는 순서를 그대로 따라 눌러야 녹음 라인과 종루 인터컴이 잡음 없이 동시에 열린다.\n\n\"실수하면 삐 소리 나서 부장이 눈치챈다!\" 윤 선배가 문밖을 망보며 속삭였다. 내 손가락 끝에서 콘솔 버튼 네 개가 차갑게 빛났다.",
+        "visual_prompt": "Four glowing colored channel buttons on a vintage 1989 audio broadcast console, engineer's fingers poised to tap them in sequence, senior engineer watching door anxiously",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "console",
+          "buttons",
+          "sequence",
+          "hands",
+          "tension"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "깜빡이는 콘솔 채널 순서대로 눌러 녹음선과 종루 인터컴을 열어라.",
+          "hint": "불이 켜진 순서를 기억해 그대로 누른다.",
+          "data": {
+            "rounds": [
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                2,
+                1
+              ]
+            ]
+          },
+          "win": {
+            "text": "딸깍! 잡음 하나 없이 직통선이 열렸다. 릴테이프가 조용히 돌며 장 부장의 지시 음성이 선명하게 저장됐고, 종루 2층 수화기에서 박 어르신의 거친 숨소리가 들렸다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "recorded-order"
+          },
+          "lose": {
+            "text": "순서가 한 번 꼬여 짧은 비프음이 났다. 장 부장이 무전 너머로 \"뭐야, 누가 라인 만졌어?\" 하고 물었지만 윤 선배가 \"접촉 불량입니다!\" 하며 간신히 넘겼다.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            }
+          },
+          "skip": {
+            "text": "콘솔 전환을 멈추고 녹음선을 포기했다. 무전 지시는 그저 귀에만 남았다."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "윤 선배에게 중계차를 맡기고 종루 2층으로 직접 뛰어간다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "\"직접 눈으로 보고 박 어르신께 전해 드려야 합니다!\" 나는 휴대용 마이크와 조 기사의 테이프를 챙겨 중계차 문을 박차고 뛰쳐나갔다.\n\n수천 명의 인파 사이를 헤집고 달리는 동안 목구멍에서 찬 쇠 맛이 났다. 그래도 멈출 수 없었다."
+          },
+          {
+            "id": "9B",
+            "label": "중계차에 남아 인터컴으로 박 어르신께 상황을 전달한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": -3,
+              "reputation": -2
+            },
+            "outcome_text": "\"어르신, 저 막내 기사 민수입니다. 제발 5번 줄 당기기 전에 멈춰 주세요!\"\n\n수화기 너머 바람 소리가 컸다. \"…말로는 못 믿는다! 내 눈으로 봐야 할 놈이 올라와라!\" 결국 누군가 한 명은 올라가야 했다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 10,
+        "scene": "1989년 12월 31일 23:44 · 보신각 종루 2층",
+        "situation": "가파른 나무 계단을 뛰어 올라오자 묵직한 쇠 냄새와 찬바람이 한꺼번에 들이쳤다. 거대한 보신각 종 옆에 쉰 해 가까이 종을 쳐 온 박 어르신이 손전등을 들고 서 계셨다.\n\n어르신이 손전등 불빛을 종을 매단 다섯 번째 쇠고리에 비추었다. 먼지를 쓸어내자 손가락 마디만 한 얇은 실금이 하얗게 갈라져 있었다.\n\n\"이놈아, 네 귀가 맞았다.\" 어르신이 낮게 중얼거렸다. \"서른세 번을 다 때리면 진동이 겹쳐서 여기부터 벌어질 수 있어. 근데 그냥 멈추면 광장에서 사람들이 돌 던지고 아수라장 난다. 어쩔래?\"",
+        "visual_prompt": "Old Korean bell ringer holding flashlight up to a giant bronze Bosingak bell hook showing a fine hairline crack, young engineer out of breath beside him, icy blue night through wooden pavilion eaves",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "bell",
+          "flashlight",
+          "crack",
+          "elder",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "안전하게 세 번만 치고, 정식 안전 안내 방송을 내보내자고 설득한다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "\"어르신, 거짓말로 서른세 번 채우는 것보다 안전하게 세 번 울리는 게 진짜 제야의 종입니다. 방송 멘트는 제가 책임지고 열겠습니다.\"\n\n박 어르신이 잠시 나를 보더니 빙긋 웃었다. \"거참, 방송국에 아직 사람이 남았네. 좋다. 세 번이면 이 종도 버틴다.\"",
+            "flag": "called-park"
+          },
+          {
+            "id": "10B",
+            "label": "종은 한 번도 치지 말고 즉시 타종 중단을 경찰에 알리자고 한다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -4,
+              "luck": -2,
+              "reputation": -2
+            },
+            "outcome_text": "\"위험하면 단 한 번도 안 치는 게 맞습니다. 경찰 부르죠.\"\n\n어르신이 고개를 저었다. \"자정에 갑자기 경찰이 올라오면 이 좁은 광장에 몇만 명이 몰려 있다가 서로 밟는다. 세 번만 약하게 치는 게 다치는 사람도 없는 길이다.\""
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 11,
+        "scene": "1989년 12월 31일 23:47 · 종루 계단 옆 제어함",
+        "situation": "종루 기둥 옆에 붙은 녹슨 철제 제어함에는 보조 충격 흡수 쐐기 레버와 방송 직통 전화 스위치가 함께 잠겨 있다. 박 어르신이 목에 걸고 있던 열쇠 꾸러미를 풀며 내게 내밀었다.\n\n\"눈이 침침해서 안 보인다. 이 중에서 자물쇠에 맞는 걸 찾아 돌려라. 시간 없다, 13분 남았다.\"\n\n얼어붙은 손가락을 입김으로 녹이며 열쇠를 꽂았다. 손잡이가 부드럽게 돌아가야 안전 브레이크 쐐기가 내려오고 방송 직통 라인도 확보된다.",
+        "visual_prompt": "Close-up of cold hands turning an iron key in a rusted steel control box bolted to a traditional Korean wooden bell pavilion pillar at night, snow swirling",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "key",
+          "lock",
+          "pavilion",
+          "winter",
+          "hands"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "열쇠를 구멍에 끼우고 돌려 안전 브레이크와 직통 라인을 열어라.",
+          "hint": "열쇠를 맞춰 끼운 뒤 천천히 돌린다.",
+          "data": {
+            "cue": "열쇠 꾸러미에서 가장 길고 닳은 황동 열쇠."
+          },
+          "win": {
+            "text": "철컥! 녹슨 걸쇠가 풀리고 철문이 열렸다. 박 어르신이 즉시 레버를 내려 보조 쐐기를 고리 옆에 물렸다. \"됐다! 이제 세 번까진 끄떡없어!\"",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "unlocked-brake"
+          },
+          "lose": {
+            "text": "손이 시려 열쇠를 두 번이나 헛돌렸다. 어르신이 직접 팔꿈치로 철문을 툭 쳐서 겨우 열었지만, 3분을 더 써 버렸다.",
+            "stat_change": {
+              "health": -2
+            }
+          },
+          "skip": {
+            "text": "제어함을 열지 못하고 돌아섰다. 박 어르신이 맨손으로 밧줄만 단단히 묶어 대비했다."
+          }
+        },
+        "choices": [
+          {
+            "id": "11A",
+            "label": "직통 전화로 박 어르신의 안전 확인 음성을 중계차에 먼저 송출한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "박 어르신이 수화기를 대고 또박또박 말씀하셨다. \"다섯 번째 고리 실금 육안 확인. 안전 타종 3회로 축소 요청합니다.\"\n\n중계차에서 윤 선배의 목소리가 들렸다. \"잘 받았어! 민수야, 얼른 내려와. 장 부장이 여기 문 걸어 잠그려 해!\""
+          },
+          {
+            "id": "11B",
+            "label": "고리 균열 상태를 휴대용 카메라로 찍어 달라고 사진기자에게 부탁한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "계단 아래 있던 신문사 사진기자가 플래시를 세 번 터뜨렸다. \"이게 진짜면 내일 아침 1면입니다!\"\n\n하얀 플래시 불빛이 종루 처마를 환하게 비추었다. 덕분에 장 부장도 이제 그냥 덮을 순 없게 됐다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 12,
+        "scene": "1989년 12월 31일 23:51 · 보신각 앞 중계차",
+        "situation": "숨을 헐떡이며 중계차로 돌아오자, 장 부장이 차 문 앞에 팔짱을 끼고 버티고 서 있었다. 안쪽에서는 윤 선배가 유리창을 쾅쾅 두드리고 있었다.\n\n\"거기까지다, 민수야.\" 장 부장의 목소리가 낮게 가라앉았다. \"지금 네가 마이크 열면 생방 펑크야. 국장님 모가지, 내 모가지, 그리고 네 놈 인생까지 다 날아가. 손해배상 청구서 날아오는 거 감당할 수 있어?\"\n\n그의 손에 중계차 열쇠와 메인 랙 보안 잠금 카드가 들려 있었다. 뒤편에선 경찰차 사이렌 대신 시민들의 카운트다운 응원 소리가 점점 커졌다.",
+        "visual_prompt": "Confrontation outside a 1989 Korean broadcast van in falling snow, stern veteran PD blocking door holding keys, resolute young engineer breathing vapor, colleague knocking window inside",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "confrontation",
+          "snow",
+          "keys",
+          "van",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "종루에서 녹음한 박 어르신 증언과 무전 녹음을 부장 앞에서 꺼낸다",
+            "tags": [
+              "과감",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "\"부장님, 아까 내리신 강행 지시도 테이프에 있고 신문사 기자도 위에서 고리 찍었습니다. 지금 덮으시면 방송국 전체가 끝납니다.\"\n\n장 부장의 입술이 굳게 다물렸다. 3초의 침묵 끝에, 부장이 쥔 열쇠가 찰그랑 소리를 내며 눈 위로 떨어졌다.",
+            "flag": "stayed-booth"
+          },
+          {
+            "id": "12B",
+            "label": "고개를 숙이며 부장의 체면을 세워 주고 조용히 비켜 달라고 호소한다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -6,
+              "reputation": -6
+            },
+            "outcome_text": "\"부장님 책임 안 지시게, 저희가 '안전 점검에 따른 긴급 축소'로 부장님 지시인 것처럼 올리겠습니다.\"\n\n장 부장이 한참을 나를 노려보더니 코웃음을 쳤다. \"…야, 그건 네가 책임져라.\" 문이 열렸다. 대신 마음 한편이 쓰라렸다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 13,
+        "scene": "1989년 12월 31일 23:54 · 중계차 예비 송출 랙",
+        "situation": "차 안에 들어서자 메인 송출 스위치는 이미 잠겨 있었다. 장 부장이 떠들며 나가는 사이 예비 방송 송출 랙에 세 자리 다이얼 자물쇠를 채워 뒀다.\n\n\"아이씨, 번호가 뭐야!\" 윤 선배가 다급하게 다이얼을 흔들었다.\n\n아까 작업대에서 기름때를 닦아 내며 읽었던 점검표가 머릿속에 스쳤다. 손등에 파란 볼펜으로 옮겨 적어 둔 바로 그 숫자. 자정까지 6분 남았다.",
+        "visual_prompt": "Close-up of a three-digit steel combination dial lock securing a 1989 broadcast rack inside a cramped OB van, frantic hands in dim amber light, wall clock approaching midnight",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "dial",
+          "lock",
+          "rack",
+          "countdown",
+          "closeup"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "세 자리 다이얼을 돌려 예비 송출 랙 잠금을 풀어라.",
+          "hint": "점검표에서 읽은 종추 고리 번호 세 자리.",
+          "data": {
+            "answer": "031",
+            "clue": "종추 고리 031 — 5번 타종 금지"
+          },
+          "win": {
+            "text": "딸칵! 0-3-1에 맞추자 자물쇠가 시원하게 풀렸다. 빨간 온에어(ON AIR) 램프에 다시 초록 대기 불빛이 살아났다. \"됐어! 송출권 우리 손에 왔다!\"",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "unlocked-rack"
+          },
+          "lose": {
+            "text": "급한 마음에 번호를 두 번이나 빗맞혔다. 윤 선배가 손등을 훔쳐보고 나서야 세 번째에 겨우 풀렸고, 시계는 이미 23시 57분을 가리켰다.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            }
+          },
+          "skip": {
+            "text": "다이얼을 풀지 못해 보조 야외 마이크로 급하게 우회 연결했다. 음질은 거칠지만 목소리는 나갔다."
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "예비 송출 라인을 메인으로 전환하고 아나운서에게 멘트를 넘긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "아나운서가 떨리는 손으로 쪽지를 받아 들고 고개를 끄덕였다. \"네, 알겠습니다. 전국 시청자 여러분께 사실대로 말씀드리겠습니다.\"\n\n중계차 안에 시계 초침 소리만 크게 울렸다. 58분, 59분…"
+          },
+          {
+            "id": "13B",
+            "label": "작년도 녹음 종소리를 살짝 깔면서 안전 안내만 자막으로 보낸다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -4,
+              "reputation": -6
+            },
+            "outcome_text": "윤 선배가 고개를 저었다. \"자막은 눈 감고 넘겨도 귀는 기억한다, 민수야.\" 그래도 방송사고라는 딱지 하나는 피할 수 있는 길이었다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 14,
+        "scene": "1989년 12월 31일 23:59 · 보신각 생방송 ON AIR",
+        "situation": "자정 1분 전. 종로 광장에 수만 명의 함성이 파도처럼 솟구쳤다. \"십! 구! 팔!\" 붉은 온에어 램프가 번쩍 켜졌다.\n\n지금부터 내가 올리는 페이더 하나가 1990년 첫 1초의 소리를 결정한다. 정직하게 생방송 마이크를 열고 박 어르신의 '안전 타종 3회' 안내를 내보낼 것인가, 아니면 안전한 녹음본 뒤에 숨을 것인가.\n\n윤 선배가 내 손 위에 손을 얹었다. \"네가 정해, 민수야. 이 밤은 네 귀로 지킨 밤이니까.\"",
+        "visual_prompt": "Glowing red ON AIR lamp above broadcast console in 1989 OB van, hand poised on master audio fader, snowy Jongno crowd outside the window counting down to 1990",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "onair",
+          "fader",
+          "midnight",
+          "climax",
+          "crowd"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "생방송 마이크를 열고 '안전 타종 3회' 안내와 실제 종소리 세 번을 송출한다",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "페이더를 끝까지 밀어 올렸다. 아나운서의 담담한 목소리가 전국으로 흘러나갔다. \"시민 여러분의 안전을 위해, 올해 보신각 제야의 종은 세 번만 울리겠습니다.\"\n\n잠깐 숨이 멎었던 광장에서… 누가 먼저랄 것도 없이 박수가 터져 나왔다. 딩—! 묵직한 첫 번째 종소리가 영하의 밤하늘을 갈랐다.",
+            "flag": "live-honest"
+          },
+          {
+            "id": "14B",
+            "label": "사태를 조용히 넘기기 위해 작년 녹음 종소리 테이프를 틀어 방송을 마친다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 4,
+              "luck": -8,
+              "reputation": -9
+            },
+            "outcome_text": "나는 백업 마스터 스위치를 올렸다. 거실에서 텔레비전을 보던 사람들은 평온하게 서른세 번의 종소리를 들으며 새해를 맞았다.\n\n하지만 중계차 창밖의 진짜 보신각 종루는, 고요히 얼어붙은 채 단 한 번도 울리지 않았다. 헤드폰을 벗으니 귓가가 멍했다."
+          },
+          {
+            "id": "14C",
+            "label": "윤 선배의 낡은 수첩과 무전 녹음을 감사실·기자단에 동시 발송하며 생방을 연다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 7,
+              "reputation": 9
+            },
+            "outcome_text": "안주머니에서 꺼낸 윤 선배의 수첩 날짜 기록과 방금 딴 무전 녹음을 팩스와 릴테이프로 감사실·현장 기자단에 동시에 넘겼다.\n\n\"안전 타종 3회, 지금 나갑니다!\" 생방 마이크가 열리고, 첫 번째 종소리가 울려 퍼졌다. 뒤이어 두 번째, 세 번째. 장 부장이 뒤돌아볼 틈조차 없었다. 그 소리는 완벽했다."
+          }
+        ],
+        "echoes": [
+          {
+            "flag": "kept-reel",
+            "label": "안주머니의 릴테이프가 다시 떠오른다.",
+            "line": "처음 감춰 둔 백업 릴 덕분에 장 부장이 미리 손을 쓰지 못했다.",
+            "choice": {
+              "id": "14E1",
+              "label": "감춰 둔 백업 릴을 꺼내 진실의 증거로 메인 데스크에 올린다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 3,
+                "reputation": 4
+              },
+              "outcome_text": "처음의 침묵이 도리어 가장 강한 방패가 됐다. 빨간 라벨이 붙은 릴이 조명을 받으며 천천히 돌았다."
+            }
+          },
+          {
+            "flag": "called-park",
+            "label": "박 어르신과의 약속을 떠올린다.",
+            "line": "종루에서 세 번만 치기로 약속한 목소리가 귓가에 울린다.",
+            "choice": {
+              "id": "14E2",
+              "label": "인터컴을 열어 박 어르신께 정각 카운트 신호를 직접 보낸다",
+              "tags": [
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 0,
+                "luck": 0,
+                "reputation": 4
+              },
+              "outcome_text": "\"어르신, 지금입니다!\" 세 번의 깊고 맑은 울림이, 그 어떤 서른세 번보다 길게 밤하늘에 퍼졌다."
+            }
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 15,
+        "scene": "1990년 1월 1일 00:03 · 서울 종로 보신각 광장",
+        "situation": "새해가 밝았다. 눈발이 가로등 불빛 아래서 천천히 흩날린다. 광장을 메웠던 사람들은 서로 어깨를 두드리며 \"새해 복 많이 받으세요!\" 하고 외친다.\n\n중계차에서 내려 찬 공기를 깊이 들이마셨다. 윤 선배가 따뜻한 캔커피 하나를 내 손에 쥐여 주었다. 따뜻한 캔이 얼었던 손바닥을 천천히 녹였다.\n\n종루 앞쪽에서 웅성거림이 잦아들고, 방송국 취재차와 구청 안전 점검반이 도착했다는 무전이 들어왔다. 1989년의 마지막 밤은 이제 막 기록으로 남으려 하고 있다.",
+        "visual_prompt": "Snowy Seoul Jongno plaza just after midnight on January 1, 1990, warm golden lights of Bosingak pavilion, young Korean engineer holding a warm canned coffee beside senior engineer watching peaceful crowd disperse",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "dawn",
+          "snow",
+          "coffee",
+          "plaza",
+          "newyear"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "중계 일지에 오늘 밤 있었던 일을 한 줄도 빠짐없이 기록해 서명한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "볼펜을 눌러 마지막 줄을 적었다. '1990년 1월 1일 0시 00분. 안전 타종 3회 완료. 인명 피해 0.'\n\n서명을 마치니 1년 차 막내의 글씨가 유난히 단단해 보였다. 따뜻한 캔커피 한 모금이 속까지 퍼졌다."
+          },
+          {
+            "id": "15B",
+            "label": "말없이 장비를 정리하고 1990년의 첫 지하철을 타러 발길을 옮긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 0
+            },
+            "outcome_text": "헤드폰을 조심히 감아 가방에 넣었다. 거창한 영웅담도, 훈장도 필요 없다. 그냥 오늘 밤 종로에서 다친 사람이 아무도 없었다는 것.\n\n첫차 불빛이 종각역 계단 아래서 따뜻하게 번졌다. 1990년이 시작했다."
+          }
+        ],
+        "is_issue_event": false
+      }
+    ],
+    "secret_achievement": {
+      "id": "bosingak-1989",
+      "title": "세 번의 정직한 울림",
+      "hint": "윤 선배의 수첩을 품고, 기름때 묻은 점검표와 무전 녹음을 챙긴 뒤 정직한 선택을 네 번 이상 쌓아 생방송 ON AIR 앞에 서면 된다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 54
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "1990년, 살아남은 세 번의 종소리",
+      "description": "이튿날 아침 신문 1면은 '보신각 제야의 종, 22세 막내 기사가 막은 참사'였다. 윤 선배의 낡은 수첩과 장 부장의 강행 지시 무전 녹음이 감사실에 제출되면서, 석 달 전 억울하게 잘렸던 조 기사도 정식으로 복직했다. 장 부장은 보직 해임됐고, 보신각 종추 고리는 1월 중순에 전면 교체됐다. 그해 봄, 민수의 책상 위에는 박 어르신이 종루 나무 조각에 새겨 보낸 패 하나가 놓였다. '세 번 울린 종이, 서른세 번보다 깊었다.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 62,
+          "luck": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "종소리를 지킨 막내 기사",
+        "description": "안전 타종 3회 결정은 새해 첫날 아침 시민들의 가장 따뜻한 뉴스가 됐다. 방송국 감사실은 11시 58분 강행 지시를 내린 장 부장을 징계하고, 보신각 종루 안전 점검을 공식 절차로 못 박았다. 윤 선배와 조 기사는 다시 한자리에서 커피를 마셨고, 민수는 입사 1년 만에 주요 야외 생중계 전담 엔지니어가 됐다. 해마다 12월 31일이 오면, 민수는 송신 테스트 전 반드시 백업 릴부터 귀에 걸어 보는 버릇을 지켰다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 58,
+            "luck": 56
+          }
+        }
+      },
+      "normal": {
+        "title": "무사히 넘긴 자정",
+        "description": "1990년 1월 1일은 큰 사고 없이 지나갔다. 보신각 종은 며칠 뒤 비공개 점검을 거쳐 수리됐고, 방송국 안팎에선 '그날 밤 중계차에서 소란이 좀 있었다더라'는 소문만 옅게 돌았다. 민수는 여전히 1년 차 막내 엔지니어로 마이크 선을 감고 릴을 정리한다. 그래도 가끔 종각역 앞을 지날 때면, 보신각 처마 아래를 올려다보며 그날 밤 들었던 쇠소리를 기억해 낸다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "빈 릴테이프만 남은 새해",
+        "description": "중계 기록지에는 이렇게만 적혔다. '야외 음향 이상 없음. 33타 녹음 송출 완료.' 다행히 그날 밤 종은 울리지 않아 아무도 다치지 않았지만, 진짜 종루 균열은 두 달 뒤 정기 점검에서야 우연히 발견됐다. 민수는 '생방송 중 임의 조작 시도' 경고를 받고 한직으로 밀려났다. 책상 서랍 맨 밑에는 아직 지우지 않은 백업 릴테이프 하나가 조용히 굴러다녔다.",
+        "condition": {
+          "min_stats": {
+            "health": 1
+          }
+        }
+      }
+    }
+  }
+}

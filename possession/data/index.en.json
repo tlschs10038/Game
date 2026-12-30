@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-29T19:24:41.682Z",
-  "count": 34,
-  "latest": "2026-12-30",
+  "updated_at": "2026-12-30T19:18:54.685Z",
+  "count": 35,
+  "latest": "2026-12-31",
   "games": [
+    {
+      "date": "2026-12-31",
+      "game_id": "2026-12-31",
+      "era_title": "1989 Seoul Bosingak, Junior Sound Engineer",
+      "era_hook": "Fifty-eight minutes to air. A stranger's voice leaked out of the backup bell tape instead of the chime.",
+      "era_intro": "December 31, 1989, Jongno, Seoul. Even at minus eight degrees Celsius, the plaza before Bosingak Pavilion is packed shoulder to shoulder. Crowds in thick parkas wait for midnight while a gray broadcast van hums beside the curb.\n\nI am Minsu, twenty-two, a first-year junior sound engineer. Catching a one-second hum through bulky headphones is the only real knack I have. Tonight is my first major assignment: carrying all thirty-three strikes of the New Year's bell cleanly into millions of living rooms.\n\nSomething feels off, though. For three days, my senior engineer Yoon has wrapped red electrical tape over the backup rack switch and snapped at anyone who reached near it. At 11 p.m. sharp, he slipped out saying he needed the restroom.\n\nOut of habit, I threaded the backup reel and lowered the headphones over my ears. Instead of the bell, a hoarse man's whisper came through.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1989 Bosingak",
+        "New Years Eve bell",
+        "junior sound engineer",
+        "live broadcast thriller",
+        "Korean history game"
+      ],
+      "page_title": "1989 Seoul Bosingak, Junior Sound Engineer",
+      "meta_description": "New Year's Eve 1989 at Bosingak Pavilion. Fifty-eight minutes to air, a strange warning voice speaks from the backup bell tape.",
+      "trending_keywords_used": [
+        "1989년 보신각",
+        "제야의 종 생중계",
+        "막내 음향기사"
+      ],
+      "ending_titles": {
+        "legendary": "The Junior Who Guarded the Bell",
+        "normal": "A Quiet Midnight",
+        "bad": "Only an Empty Reel"
+      },
+      "secret_title": "Three Honest Tolls",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2026-12-31.en.json",
+      "category": "mystery",
+      "category_en": "Mystery & SF",
+      "week": "2026-12-w5",
+      "week_label": "December 2026 · Week 5"
+    },
     {
       "date": "2026-12-30",
       "game_id": "2026-12-30",
