@@ -1,0 +1,1076 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2027-01-01",
+    "date": "2027-01-01",
+    "generated_at": "2026-12-31T23:15:54+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1904 Palmido Lighthouse, Apprentice Keeper",
+    "meta_description": "Dawn on New Year's Day 1904 at Palmido Island. A steamship blows its horn in thick fog while a wet brass key jams the lighthouse gears.",
+    "keywords": [
+      "1904 Palmido lighthouse",
+      "Incheon harbor history",
+      "apprentice lighthouse keeper",
+      "New Year maritime thriller",
+      "Korean history game"
+    ],
+    "og_title": "1904 Palmido Lighthouse, Apprentice Keeper",
+    "og_description": "4:28 a.m., January 1, 1904. A missing chief keeper, watered kerosene, and the first steamship of the year bearing down on the rocks.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2027-01-01"
+  },
+  "sns_promo_post": {
+    "text": "New Year's Day 1904, Palmido Lighthouse off Incheon. Ten minutes before the first steamship arrives—and someone jammed a wet brass key into the lens gears. #AnUnlivedToday #1904Korea #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#1904Korea",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "1904 Palmido Lighthouse, Apprentice Keeper",
+    "era_hook": "Ten minutes to the first steamship horn. A wet brass key shrieked between the lens gears and killed the flame.",
+    "era_intro": "January 1, 1904, before dawn on Palmido Island off Incheon. Salt-heavy winter fog swallows the rocky shore whole. High atop the white tower lit only half a year ago, the oil lamp fights the howling draft.\n\nI am Haeseong, twenty, the youngest apprentice keeper. Telling seawater from clean kerosene with a single sniff is the only skill that pays my keep. Tonight's job is simple: guide the year's first steamship safely into Jemulpo Harbor.\n\nYet everything has gone crooked. My chief, old man Bae, climbed down to the cellar fuel room thirty minutes ago and hasn't come back. Then the grinding clockwork suddenly died.\n\nI sprinted up the iron spiral stairs out of breath—and found a soaked brass key wedged straight into the rotating gears.",
+    "era_visual_style": "1904 Palmido Island white stone lighthouse in winter sea fog at dawn, amber Fresnel lens vs slate sea, young Korean keeper with brass lantern, maritime thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1904년 팔미도",
+      "인천 등대",
+      "막내 등대수"
+    ],
+    "starting_stats": {
+      "health": 38,
+      "wealth": 36,
+      "luck": 38,
+      "reputation": 36
+    },
+    "game_over_reason": "When a lighthouse goes dark, the youngest keeper is the first name written into the blame book.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Jan 1, 1904 · 04:28 · Palmido Lantern Room",
+        "situation": "Sparks spat from the brass teeth. I yanked the weight lever to stop the shaft just as a low, mournful horn rolled across the fog.\n\n\"Bwoooo—!\"\n\nThe first steamship of the new year. Less than ten minutes to the reef.\n\nI pried the brass key free. Red paint flecked its bow, still slick with seawater. Down below, heavy boots slammed up the iron stairs.\n\n\"Haeseong! Why did the lamp stop?\" It was Customs Officer Oh from Jemulpo. He claimed he stayed overnight for routine inspection—yet here he stood at 4 a.m., already gloved and staring at the door.",
+        "visual_prompt": "Interior of 1904 lighthouse lantern room, brass clockwork gears jammed by a wet brass key, shocked young Korean keeper gripping lever as foggy window shows faint sea mist, stern customs official emerging at iron hatch door, amber vs icy blue",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lighthouse",
+          "key",
+          "gears",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Slip the wet brass key into your pocket and blame stiff grease",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I curled my fist and shoved the key deep inside my padded trousers. \"Just stiff from the cold, sir. I'll have her turning in a moment.\"\n\nOh skipped the gears and scanned the pitch-black West Sea beyond the glass. \"See that you do. That ship cannot be delayed today.\"\n\nWhen his footsteps faded, cold sweat prickled down my spine. Why would a customs officer hover here at four in the morning over one ordinary steamer?",
+            "flag": "kept-brass-key"
+          },
+          {
+            "id": "1B",
+            "label": "Hand the wet brass key straight to Customs Officer Oh",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": -7,
+              "reputation": -7
+            },
+            "outcome_text": "Without thinking, I held out the soaked key. \"Sir, somebody jammed this right into the gears.\"\n\nOh's brow twitched once. He snatched it like a coin and stuffed it inside his wool coat. \"Old Bae must be slipping. Keep quiet and fill the lamp.\"\n\nRust smeared across my empty palm. Only then did it hit me: he came up here looking for that key.",
+            "flag": "gave-key-oh"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "scene": "Jan 1, 1904 · 04:32 · Keeper's Office Desk",
+        "situation": "The office downstairs sat dead silent. Old Bae's leather tobacco pouch lay stone-cold beside the iron stove. He had been gone a long time.\n\nA desk drawer stood ajar. Inside lay Bae's red-lined lighthouse logbook beside an official customs letter stamped with Oh's seal.\n\nThe heading chilled my blood: 'Request for Night Blackout Inspection — New Year's Day, 1904.' A blackout? In killer winter fog?\n\nA dry cough drifted past the window. I told myself it was wind—until a dark figure slipped along the rocky trail without a lantern.",
+        "visual_prompt": "1904 Korean lighthouse keeper office desk, cold brass pipe pouch beside iron stove, open drawer holding red-lined logbook and stamped customs letter, dark sea fog outside frosted window, warm oil lamp glow",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "lamp",
+          "clue",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Take Bae's logbook and copy down the blackout letter details",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "Leaving the original letter untouched, I copied the date, seal number, and Oh's signature into my notes and tucked the logbook inside my coat.\n\nTrembling brush script filled the last page: 'Oh plans to hide a ship. Meet Stoker Mun beneath the south rocks.'\n\nThis was no accident. Someone meant to kill the New Year's light.",
+            "flag": "took-logbook"
+          },
+          {
+            "id": "2B",
+            "label": "Leave the customs letter in place and hide the logbook beneath the stove",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -4
+            },
+            "outcome_text": "If Oh caught me sniffing around his paperwork, I'd be finished. I slid Bae's logbook beneath the tin ash pan and pushed the drawer shut.\n\nAs I turned away, three faint pencil digits caught my eye along the margin of the letter—half smudged under soot.",
+            "flag": "hid-logbook"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 3,
+        "scene": "Jan 1, 1904 · 04:36 · Beneath the Desk Lamp",
+        "situation": "The back page of the logbook and corner of the notice were caked with lamp soot and dried salt. Holding them close to the oil flame revealed deep stylus grooves underneath.\n\n\"If I clear this smudge, I'll know where Old Bae went.\"\n\nI grabbed a dry cotton rag and a drop of kerosene from the shelf. Gently, so the damp paper wouldn't tear. The wall clock clicked away precious seconds.",
+        "visual_prompt": "Close-up of soot-stained 1904 maritime logbook page under warm oil lamp, cotton cloth gently wiping soot to reveal compass numbers, brass inkwell and magnifying lens on wooden desk",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "clue",
+          "paper",
+          "lamp",
+          "wipe"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Wipe away the soot to reveal the hidden signal code.",
+          "hint": "Rub across the darkened strip with your finger.",
+          "data": {
+            "text": "SW 3 ri · Signal Code 047",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The soot rolled away to reveal crisp writing: 'SW 3 ri · Signal Code 047'—the exact three digits for the emergency lamp chest upstairs.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-047"
+          },
+          "lose": {
+            "text": "I pressed too hard and tore the margin. Only 'SW 3 ri' and '47' stayed faintly legible.",
+            "stat_change": {
+              "luck": -1
+            }
+          },
+          "skip": {
+            "text": "No time left—I folded the soot-streaked sheet straight into my coat."
+          },
+          "great": {
+            "text": "Not a single fiber torn. 'SW 3 ri · Signal Code 047'!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "knows-047"
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Write the three digits inside your wrist with cold charcoal",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "I lifted a cooled ember from the stove and traced '047' inside my cuff. Even if someone searched me or soaked the paper, the code stayed on my skin.\n\nMy pulse steadied. Bae hadn't run away. He left me a trail."
+          },
+          {
+            "id": "3B",
+            "label": "Race straight upstairs and work on the lantern gears first",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "Codes could wait—if that steamer hit the reef, nothing mattered. I took the iron stairs two at a time and shouldered open the hatch.\n\nIcy wind slapped me wide awake. First priority: bring the flame back."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 4,
+        "scene": "Jan 1, 1904 · 04:40 · Outer Iron Balcony",
+        "situation": "Gripping the wet iron railing, I squinted into the fog. A faint red masthead lantern rocked far closer than anyone expected.\n\nRight below us, a tiny candle winked twice against the dark southern cliff. Old Bae's rocky cove!\n\nBehind me, Oh's voice snapped like a whip. \"Haeseong! What are you staring at? That steamer is still miles away.\"\n\nLiar. That was her bow lamp—much closer than he claimed.",
+        "visual_prompt": "Windy 1904 lighthouse outdoor iron balcony above dark winter sea fog, distant red ship lantern glowing through mist, tiny flickering candle signal on jagged rocks below, tense Korean keeper looking back toward doorway",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "balcony",
+          "sea",
+          "fog",
+          "signal",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Pretend to check the wind vane while sizing up Oh",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "\"Checking the draft direction, sir. Fog's thick tonight.\" Keeping my tone flat, I glanced toward his coat pocket.\n\nIt bulged heavy. Whatever sat inside—key, coin, or warrant—this man wanted the beacon late. My stomach dropped."
+          },
+          {
+            "id": "4B",
+            "label": "Shout out loud that the steamship is already closing on the reef",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "My voice carried straight through the mist. Down at the quarters, a startled keeper poked his lantern out the doorway.\n\nOh's face twisted ugly. \"Stop screaming!\" Too late—now we had a witness. He couldn't kill the flame quietly anymore."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 5,
+        "scene": "Jan 1, 1904 · 04:44 · Central Fresnel Lamp",
+        "situation": "The wick had cooled pitch black. Fresh oil filled the font, yet sharp drafts through a cracked vent kept whipping every match dead.\n\n\"Bwoooo—!\"\n\nThe second horn boomed far louder. I could almost hear churning paddles biting into black water.\n\nOnly three sulfur matches left. Miss the brief lull in the wind and hundreds of passengers go straight onto Palmido's jagged rocks.",
+        "visual_prompt": "Close-up of giant brass 1904 Fresnel lighthouse lamp wick in howling winter draft, trembling hands shielding tiny sulfur match flame, cold mist seeping through cracked vent, urgent golden light vs dark indigo",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fire",
+          "lamp",
+          "wind",
+          "lighthouse",
+          "crisis"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "Hold steady during the lull to ignite the main lighthouse wick.",
+          "hint": "Hold down while the wind eases, release when a gust hits.",
+          "data": {
+            "seconds": 10,
+            "gusts": 3
+          },
+          "win": {
+            "text": "Hiss—! Golden flame caught cleanly and roared high. The glass prisms hurled the year's first bright beam into the thick fog!",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "lit-beacon"
+          },
+          "lose": {
+            "text": "Two matches snapped dead in the wind, yet the last ember finally caught. My blistered thumb throbbed.",
+            "stat_change": {
+              "health": -3
+            }
+          },
+          "skip": {
+            "text": "My shaking hands slipped in a weaker spare lamp. Better than pitch dark."
+          },
+          "great": {
+            "text": "One single match! Brilliant amber light split the winter mist clean in two!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "lit-beacon"
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Block the cracked vent with your own back to shield the flame",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "I unbuttoned my padded jacket and wedged myself against the howling seam. Razor wind chewed right through to the bone—yet the light blazed bright and steady behind the glass.\n\n\"Got it... got it!\" A short horn answered from the fog, almost like relief."
+          },
+          {
+            "id": "5B",
+            "label": "Slow the clockwork to half speed to stretch the remaining oil",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 3,
+              "luck": 1,
+              "reputation": -1
+            },
+            "outcome_text": "The fuel gauge hovered dangerously low. If this beam had to last until sunrise, slowing the turn was the only math that worked.\n\nThe sweep slowed, yet the reef line stayed unmistakably clear."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 6,
+        "scene": "Jan 1, 1904 · 04:49 · Southern Rocky Shore",
+        "situation": "Stealing a minute to run down the cliff trail, I found a coal-smudged man crouched behind wet granite. He had dragged a skiff ashore—and immediately held out Old Bae's silver pocket watch.\n\n\"Haeseong? They locked Bae inside the cellar fuel room.\"\n\nMy breath caught. \"Who are you?\"\n\n\"Mun, stoker off the Jemulpo mail boat.\" He tapped an oiled-paper parcel inside his coat. \"Original reef soundings—the chart customs buried after taking bribes. Oh wants this steamer wrecked tonight so the proof sinks with her!\"",
+        "visual_prompt": "Dark rocky shore beneath 1904 Korean lighthouse at dawn, coal-smudged ship stoker holding silver pocket watch and waxed-paper parcel of sea charts, shocked young lighthouse keeper with lantern, churning icy waves and fog",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "rocks",
+          "sea",
+          "fog",
+          "watch",
+          "secret"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Take the pocket watch and chart parcel and hide them close",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "Inside the watch lid shone Bae's engraved line: 'Light keeps people alive.'\n\n\"Deal. First we get Old Bae out. Then this chart reaches the harbor office alive.\"\n\nMun gripped my shoulder hard with coal-rough fingers. \"Counting on you, kid!\"",
+            "flag": "sided-with-mun"
+          },
+          {
+            "id": "6B",
+            "label": "Verify the parcel contents under your lantern before trusting him",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "What if he was just a smoother smuggler than Oh? I peeled back the wax corner: red-inked soundings of Palmido Reef bearing the Jemulpo customs chief's official seal stared back.\n\nHe wasn't lying. My heart hammered against my ribs.",
+            "flag": "checked-chart"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 7,
+        "scene": "Jan 1, 1904 · 04:53 · First-Floor Fuel Storage",
+        "situation": "Racing back up with Mun, I spotted three unfamiliar wooden casks beside the kerosene valve. One whiff told my nose everything.\n\n\"...Wait. This isn't pure kerosene.\"\n\nA briny stench cut straight through the fuel. Somebody had laced the oil with seawater! The moment that slop hit the wick, the beacon would choke out in black smoke.\n\nAbove us, Oh barked down the shaft: \"Haeseong! Why aren't you up here? Pour the spare casks now!\"",
+        "visual_prompt": "1904 lighthouse basement fuel storage room, three wooden kerosene barrels beside iron tank valve, young Korean keeper sniffing a small sample cup suspiciously in dim amber lantern light, stone wall shadows",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "basement",
+          "barrel",
+          "lantern",
+          "clue",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Plug the tainted casks quietly and haul up only clean fuel",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"Coming right up, sir!\" I yelled back while sniffing each bung in rapid succession to isolate the untouched barrel.\n\nMun blinked wide-eyed. \"You caught that just by smell?\"\n\n\"A year of hauling oil drums pays off sometimes.\""
+          },
+          {
+            "id": "7B",
+            "label": "Kick the tainted cask over and expose the seawater openly",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "One hard boot sent the barrel rolling—clear brine and amber oil split right across the stone floor.\n\nOh froze halfway down the stairs. \"Are you insane?\" Too late: two startled keepers at the doorway saw the floating oil layer plain as day."
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 8,
+        "scene": "Jan 1, 1904 · 04:56 · Fuel Measuring Bench",
+        "situation": "Every label on the barrels had been peeled clean, leaving the other keepers unsure which cask was real fuel and which was watered slop. Words alone wouldn't convict a customs officer.\n\n\"Put them on the scale. Seawater makes the mixture noticeably heavier.\"\n\nMun slid out a brass dish balance and weights. Nail the measurement cleanly and Oh runs out of excuses.",
+        "visual_prompt": "Brass apothecary balance scale on wooden table inside 1904 lighthouse basement, glass sample jars of kerosene and seawater mixture, brass weights laid out neatly under warm lantern glow",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "scale",
+          "weights",
+          "lamp",
+          "clue"
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "Balance the brass scale to prove the fuel casks are watered down.",
+          "hint": "Combine weights on the right pan to match the left side (9).",
+          "data": {
+            "left": 9,
+            "weights": [
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6
+          },
+          "win": {
+            "text": "Dead level! Cup for cup, the doctored barrel outweighed pure kerosene by two full brass weights.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "proved-watered-oil"
+          },
+          "lose": {
+            "text": "My trembling hands missed the exact count, though the separated water sheen on the stone still spoke for itself.",
+            "stat_change": {
+              "reputation": -1
+            }
+          },
+          "skip": {
+            "text": "No time for weighing—we rushed straight toward the cellar door."
+          },
+          "great": {
+            "text": "Perfectly level on the first try! Gasps ran around the cellar doorway.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "proved-watered-oil"
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Seal a glass vial of the watered oil as solid proof",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "I jammed in the cork and pressed hot wax across the lip. One tiny bottle could bury any lie Oh tried to spin later.\n\nUp by the stairs, Oh's face drained chalk white."
+          },
+          {
+            "id": "8B",
+            "label": "Show the vial to Oh and demand he free Old Bae quietly",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 5,
+              "luck": -3,
+              "reputation": -5
+            },
+            "outcome_text": "\"Keep it out of the harbor office—just unlock Bae and walk away tonight.\"\n\nOh ground his jaw hard. Nothing in those cold eyes promised mercy. No deal would ever stick with a shark like him."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 9,
+        "scene": "Jan 1, 1904 · 05:00 · Cellar Iron Door",
+        "situation": "Heavy pounding boomed from behind the iron door. \"Haeseong! Are you out there?\"\n\nOld Bae! Alive!\n\nThe heavy brass padlock hung strictly on the outside. Someone had trapped him in there and run off.\n\nMun bit his thumb raw, whispering fast: \"Oh just hailed the guard from the entrance. If they catch us down here before the door opens, we're done!\"",
+        "visual_prompt": "Cold damp stone stairs descending to heavy riveted iron cellar door in 1904 lighthouse basement, thick brass padlock, two tense men whispering under flickering lantern as footsteps echo overhead",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "door",
+          "stairs",
+          "lock",
+          "cellar",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Tell Mun to watch the stairs while you tackle the padlock",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "\"Hold the top landing!\" Mun snatched an iron coal shovel and hugged the stone corner.\n\n\"Count on it—I'll roll the coal bucket down their shins if they try!\" His dry grin cut clean through the panic."
+          },
+          {
+            "id": "9B",
+            "label": "Yank the fog bell rope once to lure Oh back upstairs",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "Dong— dong—! The heavy fog bell rattled the entire rock island.\n\nBoots overhead stuttered, then scrambled madly back toward the lantern room. Our opening."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 10,
+        "scene": "Jan 1, 1904 · 05:03 · Cellar Padlock",
+        "situation": "Hardened salt jammed deep inside the keyhole. Twist too hard and the brass shaft snaps clean off.\n\n\"Easy... just a little more...\"\n\nBehind the iron plate, Old Bae burst into a ragged cough. Bad air was closing in fast. I wiped sweat across my trousers and took one slow breath.",
+        "visual_prompt": "Close-up of weathered corroded brass padlock on heavy iron cellar door, brass key trembling inside keyhole under warm lantern glow, tense atmosphere in stone corridor",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "key",
+          "lock",
+          "door",
+          "lantern"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Slide the key in and turn the salt-caked padlock slowly.",
+          "hint": "Move the key into the slot and rotate clockwise carefully.",
+          "data": {
+            "cue": "Easy—salt crust inside could snap the teeth."
+          },
+          "win": {
+            "text": "Clack! The rusted bolt snapped open. Iron swung wide and Old Bae stumbled out coughing into the cool hall.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "freed-bae"
+          },
+          "lose": {
+            "text": "The key snagged tight, forcing Mun to pry the iron hinge free with a crowbar.",
+            "stat_change": {
+              "health": -3
+            }
+          },
+          "skip": {
+            "text": "We cracked the lower vent for fresh air and raced back toward the lantern."
+          },
+          "great": {
+            "text": "Smooth as butter! Color flooded straight back into Old Bae's cheeks.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "freed-bae"
+          }
+        },
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Wrap your coat over Old Bae and help him back upstairs",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "I draped my padded coat across his chilled shoulders. \"Sorry I was late, Chief.\"\n\nBae rasped a crooked smile. \"Late? You got the light back first. That means you beat him, kid.\""
+          },
+          {
+            "id": "10B",
+            "label": "Check behind the cellar racks for what Oh hid inside",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 3,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "Behind the spare tins sat an oiled black envelope packed with cash receipts and a payoff note!\n\n'Five hundred silver taels upon successful New Year blackout.' Unbelievable—the man really tried to drown a ship for silver."
+          }
+        ],
+        "echoes": [
+          {
+            "label": "The wet brass key pocketed in Scene 1",
+            "line": "I pulled out the soaked brass key and slid it straight into the cellar padlock—a flawless fit! The very key Oh threw into the gears had locked Bae inside.",
+            "choice": {
+              "id": "10C",
+              "label": "Unlock the cellar with Oh's own key and seal it as proof",
+              "tags": [
+                "정직",
+                "계산"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 6,
+                "reputation": 7
+              },
+              "outcome_text": "The exact key shoved into the clockwork opened Bae's prison! Even Old Bae let out a shocked whistle.\n\n\"He nailed his own boot to the deck with that one.\"",
+              "flag": "matched-key-proof"
+            },
+            "flag": "kept-brass-key"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 11,
+        "scene": "Jan 1, 1904 · 05:08 · Ground-Floor Entryway",
+        "situation": "Back on the main floor, Oh stood blocking the door beside a watchman gripping a heavy baton.\n\n\"You've seen too much tonight, boy. You and that smuggler Mun ruined the light—and you're going straight to Jemulpo jail.\"\n\nThe sheer nerve stole my breath. Just then Old Bae stepped out from behind the stone pillar leaning on his cane.\n\n\"Who exactly is sending whom to jail, Officer Oh?\"",
+        "visual_prompt": "Tense standoff inside 1904 stone lighthouse ground floor hall, arrogant customs official with guard blocking doorway, fragile elderly chief keeper stepping forward beside young apprentice and coal-stained stoker, dramatic amber shadows",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "hall",
+          "confront",
+          "lantern",
+          "shadow",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Hold up the payoff note and watered-oil vial before everyone",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I lifted the five-hundred-tael bribe note beside the sealed bottle of brine-laced fuel. The watchman's eyes widened fast.\n\n\"Sir... is this true?\" Quietly, he lowered his baton.\n\nVeins corded across Oh's neck. \"Forgeries! Seize them!\" Nobody moved a finger.",
+            "flag": "recorded-confession"
+          },
+          {
+            "id": "11B",
+            "label": "Skip the argument and bolt upstairs to warn the incoming ship",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "Arguing downstairs wouldn't stop steel hitting rock. That steamer was almost on top of us.\n\nCatching Bae's eye, I sprinted back up the tower. \"Save the ship first—settle him second!\""
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 12,
+        "scene": "Jan 1, 1904 · 05:13 · Lantern Room Windows",
+        "situation": "At last the giant black hull broke free of the fog—white surf roaring violently beneath her red bow light.\n\nBad news: she was still drifting half a length too close to the outer reef. One white beam alone couldn't tell the captain where to steer.\n\n\"Open the red emergency lamp box!\" Bae gasped, pointing toward a riveted iron chest bolted beside the wall.",
+        "visual_prompt": "1904 lighthouse lantern room overlooking giant dark steamship looming too close in thick dawn sea fog, urgent red waves near rocks, desperate young keeper pointing at locked iron emergency signal box",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ship",
+          "fog",
+          "rocks",
+          "red",
+          "lighthouse"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Lean out the windward window waving a burning oil rag",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "I lit a soaked rag and whipped wide arcs through the icy dark. Smoke stung my throat raw, yet the massive prow groaned left across the surf.\n\nMy knuckles blistered—and I couldn't stop grinning."
+          },
+          {
+            "id": "12B",
+            "label": "Pull the foghorn cord in three long reef-warning blasts",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "Bwooo— bwooo— bwooo! The booming horn shook dust down the masonry.\n\nAn instant later, the steamer answered short and sharp, cutting engines just in time."
+          },
+          {
+            "id": "12C",
+            "label": "Flash sharp Morse warning signals using your brass lantern",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-lantern"
+              ]
+            },
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "Three short blinks, one long flare through the shutter: 'Reef ahead—hard to port!'\n\nSeconds later the ship's bridge searchlight answered three crisp blinks back. Her bow sliced clean into safe deep water!",
+            "flag": "lantern-saved-ship"
+          }
+        ],
+        "echoes": [
+          {
+            "label": "Old Bae's red-lined logbook from Scene 2",
+            "line": "Inside the rear cover of Bae's logbook sat bold brush ink: 'Red Emergency Signal — Clear Reef 047.'",
+            "choice": {
+              "id": "12D",
+              "label": "Follow the exact emergency procedure recorded by Old Bae",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "Thanks to Bae's notes, I didn't hesitate for half a second and raced straight to the iron signal chest.\n\n\"Right code, guaranteed!\"",
+              "flag": "verified-procedure"
+            },
+            "flag": "took-logbook"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 13,
+        "scene": "Jan 1, 1904 · 05:17 · Emergency Signal Chest",
+        "situation": "A rusted three-digit dial locked the iron box holding the harbor bureau's red emergency lantern and signal flares.\n\n\"She clears the channel in under sixty seconds!\"\n\nMy numb fingers slipped across the brass wheels. Three numbers from the logbook back page—no room left to waste.",
+        "visual_prompt": "Close-up of weathered iron signal box with three-digit brass combination dial lock inside 1904 lighthouse lantern room, glowing red lantern glass faintly visible inside seam, foggy dawn horizon outside",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "dial",
+          "lock",
+          "box",
+          "red",
+          "crisis"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Enter the three-digit signal code from the logbook to unlock the chest.",
+          "hint": "Recall the emergency number revealed in Scene 3.",
+          "data": {
+            "answer": "047",
+            "clue": "SW 3 ri · Emergency Signal Number"
+          },
+          "win": {
+            "text": "0—4—7! Clack! Red warning glass burst bright across the fog, steering the steamer cleanly clear of the jagged shoals!",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "opened-signal-box"
+          },
+          "lose": {
+            "text": "The dials jammed—until Old Bae smashed the hasp straight off with a hammer.",
+            "stat_change": {
+              "health": -2,
+              "reputation": 1
+            }
+          },
+          "skip": {
+            "text": "We left the chest shut and kept waving our hand lamp desperately through the window."
+          },
+          "great": {
+            "text": "0-4-7 straight on! Crimson light washed the mist as faint cheers rose off the passing deck!",
+            "stat_change": {
+              "luck": 5,
+              "reputation": 4
+            },
+            "flag": "opened-signal-box"
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Hold the red emergency lantern high until she enters calm harbor water",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "Half frozen at the sill, I kept the crimson beacon hoisted straight overhead. The dark iron silhouette slipped past the reef and vanished safely toward Jemulpo.\n\n\"We saved her...\" Warm air rushed out of all of us at once."
+          },
+          {
+            "id": "13B",
+            "label": "Fire a red flare skyward to alert the harbor patrol at Jemulpo",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "Fwoosh—! Crimson fire tore high above the winter fog. Moments later, two answering flares popped above Jemulpo pier.\n\nOfficer Oh had nowhere left to run."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 14,
+        "scene": "Jan 1, 1904 · 05:26 · Palmido Stone Pier",
+        "situation": "The horizon softened from slate gray to pale peach. A patrol launch dispatched by the safely docked steamer dropped anchor at our stone pier.\n\nAs the harbor investigator climbed ashore in a heavy wool coat, cornered Officer Oh snarled one last bluff.\n\n\"Don't believe a word! That drunken apprentice killed the lamp and pinned it on me!\"\n\nThe investigator turned calmly toward me. \"Show me what you've got, son.\"",
+        "visual_prompt": "Dawn light breaking pink and pale gold through sea fog at 1904 Palmido stone pier, moored patrol launch, customs investigator in heavy coat listening to young Korean keeper presenting wrapped evidence while disgraced official glares",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "pier",
+          "dawn",
+          "ship",
+          "confront",
+          "evidence"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Lay out every piece of proof beside Old Bae and Stoker Mun",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "The logbook, blackout copy, watered-oil vial, and five-hundred-tael payoff note—we set every sheet flat in the morning light.\n\nThe investigator's face turned cold iron. \"Officer Oh, you're coming back to Jemulpo in irons.\"\n\nOh's knees folded straight onto the wet stone. The first dawn of 1904 gave no cover to liars."
+          },
+          {
+            "id": "14B",
+            "label": "Hand over the evidence quietly while keeping your own name out",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 3,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "\"I only got the light back up, sir. Chief Bae can explain the rest.\" I stepped carefully back.\n\nLess trouble at inquiry—though less credit for the night too."
+          }
+        ],
+        "echoes": [
+          {
+            "label": "Payoff note and watered fuel revealed in Scene 11",
+            "line": "Every keeper on shift—plus the watchman himself—had already seen the five-hundred-tael bribe note and brine-laced fuel downstairs.",
+            "choice": {
+              "id": "14C",
+              "label": "Submit the official report signed by all keepers and the watchman",
+              "tags": [
+                "정직",
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 2,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "Seeing five signed witnesses beneath the report, the investigator bowed slightly. \"Hundreds owe their lives to you tonight. The harbor office will remember your name.\"",
+              "flag": "full-testimony"
+            },
+            "flag": "recorded-confession"
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 15,
+        "scene": "Jan 1, 1904 · 07:38 · Lighthouse Balcony",
+        "situation": "The first sun of 1904 broke cleanly above the eastern clouds, turning white stone and salt-crusted cliffs pale gold.\n\nOld Bae pressed a steaming ceramic bowl of barley tea into my hands. Warmth crept straight back into my stiff knuckles.\n\nFar off in Jemulpo Bay, the New Year's steamship gleamed quietly at anchor. Our long night was finally done.",
+        "visual_prompt": "Warm sunrise on January 1, 1904 over calm sea fog from Palmido Island white lighthouse balcony, golden sun piercing clouds, elderly keeper handing steaming bowl of barley tea to young smiling apprentice keeper, distant steamship safely anchored",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "dawn",
+          "sunrise",
+          "sea",
+          "lighthouse",
+          "newyear"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Record every line of the night truthfully and sign the New Year log",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I dipped the brush deep and wrote the opening line: 'Jan 1, 1904. Light burning clean. First steamer safely docked.'\n\nBeneath it, my twenty-year-old signature stood surprisingly steady. Hot barley tea warmed all the way down."
+          },
+          {
+            "id": "15B",
+            "label": "Polish the glass prisms silently and greet the first morning of 1904",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "With a clean dry cloth, I wiped soot from every facet until the lens sparkled bright. No medals needed. Nobody drowned out there tonight.\n\nTomorrow evening, this light will shine just the same."
+          }
+        ],
+        "is_issue_event": false
+      }
+    ],
+    "secret_achievement": {
+      "id": "palmido-1904",
+      "title": "Honest Light Through the Fog",
+      "hint": "Keep the lighthouse logbook, expose the watered kerosene, and stack four honest choices before the dawn of 1904.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "1904, the New Year Light That Never Died",
+      "description": "Next morning, twenty-year-old apprentice Haeseong's name stood at the top of the Jemulpo harbor notice board. With Bae's logbook, the watered-fuel vial, the brass key, and the five-hundred-tael bribe note, Officer Oh was stripped of rank before winter ended. The hidden reef chart was printed officially and issued to every vessel sailing the West Sea. That spring, Bae nailed a small brass plaque beside the lantern room door: 'The thicker the fog, the truer the flame.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-lantern"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "Keeper of the First Flame",
+        "description": "The steamship captain sent a launch back to Palmido the very next morning to thank the crew. Customs sacked Officer Oh and ordered double fuel inspections across every station. Old Bae handed the master key ring to Haeseong, making him the youngest chief keeper in Korea. Every New Year's Day afterward, Haeseong still sniffed the first barrel himself before lighting the wick.",
+        "condition": {
+          "min_stats": {
+            "reputation": 64,
+            "luck": 60
+          }
+        }
+      },
+      "normal": {
+        "title": "A Safe First Dawn",
+        "description": "New Year's Day 1904 passed without a wreck. Officer Oh quietly transferred to another port, leaving only faint rumors about 'bad fuel that foggy night.' Haeseong stayed on as apprentice, wiping glass prisms and trimming wicks. Still, whenever heavy sea fog rolls in before dawn, he scans the southwest waves and remembers the horn echoing through the dark.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "A Dimmed New Year Watch",
+        "description": "The harbor log kept only one dry sentence: 'Temporary blackout due to poor fuel; minor arrival delay.' Thankfully the steamer scraped past the rocks unharmed, yet the mystery of the brass key got quietly buried. Haeseong drew a negligence warning and moved to mainland warehouse work. Inside his worn pocket lingered only the faint rusty mark of the key.",
+        "condition": {
+          "min_stats": {
+            "health": 1
+          }
+        }
+      }
+    }
+  }
+}

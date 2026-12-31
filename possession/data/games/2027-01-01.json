@@ -1,0 +1,1076 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2027-01-01",
+    "date": "2027-01-01",
+    "generated_at": "2026-12-31T23:15:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1904년 인천 팔미도, 새해 첫 불을 밝히는 막내 등대수",
+    "meta_description": "1904년 1월 1일 새벽 안개 낀 팔미도 등대. 기선 뱃고동이 울리는데 렌즈 톱니 사이에 젖은 놋쇠 열쇠가 끼어 등불이 꺼지기 직전이다.",
+    "keywords": [
+      "1904년 팔미도",
+      "인천 등대",
+      "막내 등대수",
+      "새해 미스터리",
+      "시대 빙의"
+    ],
+    "og_title": "1904년 인천 팔미도, 새해 첫 불을 밝히는 막내 등대수",
+    "og_description": "1904년 1월 1일 새벽 4시 28분. 사라진 선임 등대수, 불순물이 섞인 등유, 암초로 향하는 새해 첫 기선. 열다섯 장면의 해상 스릴러.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2027-01-01"
+  },
+  "sns_promo_post": {
+    "text": "1904년 1월 1일 새벽, 인천 팔미도 등대. 새해 첫 배가 들어오는데 누군가 등불 렌즈 톱니에 놋쇠 열쇠를 쑤셔 박아 두었다. #살아본적없는오늘 #팔미도등대 #1904년",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#팔미도등대",
+      "#1904년"
+    ]
+  },
+  "game_data": {
+    "era_title": "1904년 인천 팔미도, 새해 첫 불을 밝히는 막내 등대수",
+    "era_hook": "새해 첫 뱃고동까지 10분. 회전하는 렌즈 톱니 사이에서 젖은 놋쇠 열쇠가 긁히며 불꽃이 꺼졌다.",
+    "era_intro": "1904년 1월 1일 새벽, 인천 앞바다 팔미도. 손끝이 에일 만큼 짠 겨울 해무가 바위섬을 통째로 삼킨 밤이다. 지난해 여름 처음 불을 올린 흰 등대 꼭대기에서, 석유등이 거친 바람을 견디며 웅웅 돌아간다.\n\n나는 스무 살 막내 등대수 해성이다. 기름 냄새만 한 번 맡아도 바닷물이 섞였는지, 불순물이 가라앉았는지 잡아내는 게 내 유일한 밥줄이다. 오늘 새벽 제물포로 들어오는 새해 첫 기선을 무사히 안내하는 게 내 임무다.\n\n그런데 뭔가 단단히 틀어졌다. 선임 배 영감님은 등유 한 통을 들고 지하 창고로 내려간 지 삼십 분이 넘도록 올라오지 않는다. 그 사이 쇠톱니 도는 소리가 뚝 멎었다.\n\n숨이 턱 막혀 등실 계단을 뛰어 올라가니, 놋쇠 기어 사이에 바닷물에 젖은 열쇠 하나가 억지로 처박혀 있었다.",
+    "era_visual_style": "1904 Palmido Island white stone lighthouse in winter sea fog at dawn, amber Fresnel lens vs slate sea, young Korean keeper with brass lantern, maritime thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1904년 팔미도",
+      "인천 등대",
+      "막내 등대수"
+    ],
+    "starting_stats": {
+      "health": 38,
+      "wealth": 36,
+      "luck": 38,
+      "reputation": 36
+    },
+    "game_over_reason": "등불이 꺼진 밤의 책임은 언제나 맨 아래 막내부터 뒤집어쓴다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "1904년 1월 1일 04:28 · 팔미도 등대 등실",
+        "situation": "기어 사이에서 불꽃 같은 쇳가루가 튀었다. 서둘러 시계추 레버를 잡아 멈추자, 짙은 해무 너머로 낮고 긴 뱃고동 소리가 울려 퍼졌다.\n\n\"뿌우—!\"\n\n새해 첫 기선이다. 암초까지 채 10분도 안 남았다.\n\n끼어 있던 놋쇠 열쇠를 빼내 손바닥에 올렸다. 손잡이엔 붉은 페인트가 살짝 묻어 있었고, 아직 바닷기가 덜 말라 차가웠다. 바로 그때 아래쪽 철문에서 둔한 구두 소리가 쿵쿵 올라왔다.\n\n\"해성아! 불이 왜 멈췄어!\" 제물포 세관의 오 주사였다. 어제 저녁 배로 온 뒤 섬에서 묵겠다더니, 새벽 4시에 벌써 장갑까지 끼고 등실 문 앞에 서 있었다.",
+        "visual_prompt": "Interior of 1904 lighthouse lantern room, brass clockwork gears jammed by a wet brass key, shocked young Korean keeper gripping lever as foggy window shows faint sea mist, stern customs official emerging at iron hatch door, amber vs icy blue",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "lighthouse",
+          "key",
+          "gears",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "젖은 놋쇠 열쇠를 주머니에 감추고 기름 때가 끼었다고 둘러댄다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "손가락을 오므려 열쇠를 솜바지 주머니 깊숙이 밀어 넣었다. \"추위에 톱니가 좀 얼었습니다. 금방 돌리겠습니다.\"\n\n오 주사는 대답 대신 내 코끝을 내려다보더니, 렌즈 유리창 너머 깜깜한 서해를 훑었다. \"그래야지. 오늘 들어오는 배는 절대 늦으면 안 되는 배야.\"\n\n그가 내려가자마자 등줄기에 식은땀이 쫙 흘렀다. 평범한 여객선 하나 때문에 세관 주사가 새벽 4시에 이 난리를 친다고?",
+            "flag": "kept-brass-key"
+          },
+          {
+            "id": "1B",
+            "label": "오 주사에게 톱니에 끼어 있던 놋쇠 열쇠를 그대로 내민다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": -7,
+              "reputation": -7
+            },
+            "outcome_text": "나는 아무 의심 없이 젖은 열쇠를 내밀었다. \"오 주사님, 누가 이걸 기어에 쑤셔 박아 놨습니다.\"\n\n오 주사의 눈썹이 잠깐 튀었다. 그는 열쇠를 낚아채듯 받아 외투 안으로 쑤셔 넣더니 헛기침을 했다. \"배 영감이 늙어서 헛짓을 했겠지. 입 다물고 기름이나 부어.\"\n\n열쇠를 빼앗긴 손바닥에 시커먼 녹 자국만 남았다. 그제야 알았다. 저 사람, 이걸 찾으러 올라온 거다.",
+            "flag": "gave-key-oh"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "scene": "1904년 1월 1일 04:32 · 등대 관리실 책상",
+        "situation": "기름을 챙기러 내려온 관리실은 쥐 죽은 듯 조용했다. 배 영감님의 가죽 담배쌈지가 난로 옆에서 식어 가고 있었다. 떠난 지 한참 됐다는 뜻이다.\n\n책상 서랍이 반쯤 열려 있었고, 그 안에 붉은 줄이 그어진 등대 일지와 오 주사의 봉인 도장이 찍힌 공문서 한 장이 나란히 놓여 있었다.\n\n공문서 제목은 '1904년 정월 초하루 야간 소등 점검 요청'. 소등? 안개 낀 새벽에 등불을 끄라고?\n\n그때 창문 밖에서 마른기침 소리가 났다. 바닷바람인 줄 알았는데, 비탈진 바위길 쪽에서 등불 없이 걸어오는 검은 그림자가 스쳤다.",
+        "visual_prompt": "1904 Korean lighthouse keeper office desk, cold brass pipe pouch beside iron stove, open drawer holding red-lined logbook and stamped customs letter, dark sea fog outside frosted window, warm oil lamp glow",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "lamp",
+          "clue",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "배 영감님의 등대 일지를 챙기고 소등 공문서 사본을 베껴 둔다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "공문서 원문을 남겨 둔 채 수첩 뒷장에 날짜와 도장 번호, 오 주사의 서명까지 똑같이 옮겨 적고 일지를 품에 넣었다.\n\n일지 마지막 장엔 떨리는 먹글씨가 적혀 있었다. '오 주사가 정체 모를 배를 숨기려 한다. 남쪽 바위 밑에서 문 화부를 만나라.'\n\n이건 단순한 고장이 아니었다. 누군가 일부러 새해 첫 불을 끄려 하고 있다.",
+            "flag": "took-logbook"
+          },
+          {
+            "id": "2B",
+            "label": "공문서만 책상 위에 두고 얼른 일지를 난로 밑에 숨긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -4
+            },
+            "outcome_text": "어설프게 흔적을 남겼다가 오 주사 눈에만 띄면 끝장이다. 일지를 양철통 밑바닥에 쑤셔 넣고 책상을 원래대로 닫았다.\n\n돌아서려는데 소등 공문서 맨 밑에 연필로 끄적인 숫자 세 개가 스쳤다. 그을음에 번져 잘 보이진 않았다.",
+            "flag": "hid-logbook"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 3,
+        "scene": "1904년 1월 1일 04:36 · 관리실 등잔 밑",
+        "situation": "일지 뒷장과 공문서 모서리가 시커먼 그을음과 바닷소금으로 엉겨 붙어 있었다. 램프 불빛을 바짝 대고 보니 종이 밑에 꾹꾹 눌러 쓴 철필 자국이 비쳤다.\n\n\"이걸 읽어야 배 영감님이 어디로 갔는지 알 수 있어.\"\n\n선반에서 마른 무명 헝겊과 등유 방울을 꺼냈다. 젖은 종이를 찢지 않게 살살 문질러야 한다. 벽시계 초침이 딸깍딸깍 새해 새벽을 갉아먹었다.",
+        "visual_prompt": "Close-up of soot-stained 1904 maritime logbook page under warm oil lamp, cotton cloth gently wiping soot to reveal compass numbers, brass inkwell and magnifying lens on wooden desk",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "clue",
+          "paper",
+          "lamp",
+          "wipe"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "그을음 묻은 일지 뒷장을 문질러 숨겨진 신호 번호를 읽어라.",
+          "hint": "검게 덮인 부분을 손가락으로 문질러 지우세요.",
+          "data": {
+            "text": "남서 3리 · 비상 신호 047",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "그을음이 벗겨지자 또렷한 글씨가 드러났다. '남서 3리 · 비상 신호 047'. 등실 비상 신호함 자물쇠의 세 자리 번호와 딱 떨어졌다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-047"
+          },
+          "lose": {
+            "text": "힘을 너무 준 탓에 끝자리가 찢어졌다. '남서 3리'와 '47'만 어렴풋이 남았다.",
+            "stat_change": {
+              "luck": -1
+            }
+          },
+          "skip": {
+            "text": "시간이 촉박해 그을음 묻은 종이를 그대로 접어 주머니에 넣었다."
+          },
+          "great": {
+            "text": "종이 한 올 안 상하고 한 번에 닦아냈다. '남서 3리 · 비상 신호 047'!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 2
+            },
+            "flag": "knows-047"
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "읽어 낸 번호를 손목 안쪽에 숯으로 적어 둔다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 2
+            },
+            "outcome_text": "난로에서 식은 숯 조각을 집어 손목 안쪽에 '047'을 꾹 눌러 적었다. 종이를 빼앗겨도, 물에 젖어도 내 살에 남긴 번호는 안 지워진다.\n\n마음이 조금 가라앉았다. 배 영감님은 겁먹고 도망친 게 아니다. 나한테 길을 남겨 둔 거다."
+          },
+          {
+            "id": "3B",
+            "label": "그냥 등실로 뛰어가 일단 톱니부터 손본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "암호고 뭐고, 배가 암초에 들이받으면 다 헛수고다! 철계단을 두 칸씩 뛰어올라 등실 문을 젖혔다.\n\n찬 바람이 얼굴을 때리자 잠이 확 깼다. 일단 이 불부터 살려야 한다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 4,
+        "scene": "1904년 1월 1일 04:40 · 팔미도 등대 등실 밖 난간",
+        "situation": "철제 난간에 매달려 서해를 내다보니, 안개 너머 멀지 않은 곳에 희미한 붉은 뱃등이 흔들리고 있었다.\n\n그런데 바로 아래쪽 바위 밑에서도 손전등보다 작은 촛불 하나가 두 번 깜박였다. 배 영감님이 말한 남쪽 바위다!\n\n바로 그때 뒤쪽에서 오 주사의 목소리가 쨍하게 들렸다. \"해성아, 뭘 그렇게 내려다봐? 기선 들어올 시간 아직 멀었어.\"\n\n틀렸다. 저건 기선 뱃등이다. 거리를 속이고 있다.",
+        "visual_prompt": "Windy 1904 lighthouse outdoor iron balcony above dark winter sea fog, distant red ship lantern glowing through mist, tiny flickering candle signal on jagged rocks below, tense Korean keeper looking back toward doorway",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "balcony",
+          "sea",
+          "fog",
+          "signal",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "바다 안개만 본 척하며 시선을 돌리고 오 주사의 반응을 살핀다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "\"안개가 너무 짙어서 풍향계를 확인 중이었습니다.\" 태연히 대답하며 오 주사의 손목에 걸린 주머니를 곁눈질했다.\n\n불룩했다. 그 안에 든 게 열쇠든 전표든, 어쨌든 저 사람은 등불이 늦게 켜지길 바라고 있다. 속이 서늘해졌다."
+          },
+          {
+            "id": "4B",
+            "label": "\"저기 배가 벌써 들어오고 있습니다!\" 하고 일부러 크게 외친다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "내 목소리가 해무를 가르며 쩡쩡 울렸다. 아래쪽 섬지기 숙소에서도 깜짝 놀란 인영이 불쑥 나타났다.\n\n오 주사의 얼굴이 순식간에 일그러졌다. \"시끄럽게 굴지 마!\" 하지만 증인이 생겼다. 이제 저 사람도 함부로 등불을 끄진 못한다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 5,
+        "scene": "1904년 1월 1일 04:44 · 등실 중앙 석유등",
+        "situation": "등불 심지가 새까맣게 식어 있었다. 새 기름을 부었는데도 바람막이 틈으로 들이친 칼바람이 성냥불을 번번이 꺼뜨렸다.\n\n\"뿌우우—!\"\n\n두 번째 뱃고동은 아까보다 훨씬 가까웠다. 기선의 스크루가 검은 물을 휘젓는 소리가 귓전에 웅웅 울렸다.\n\n남은 황성냥은 세 개뿐이다. 바람이 잦아드는 그 짧은 틈을 놓치면, 수백 명을 태운 기선이 통째로 팔미도 갯바위에 얹힌다.",
+        "visual_prompt": "Close-up of giant brass 1904 Fresnel lighthouse lamp wick in howling winter draft, trembling hands shielding tiny sulfur match flame, cold mist seeping through cracked vent, urgent golden light vs dark indigo",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "fire",
+          "lamp",
+          "wind",
+          "lighthouse",
+          "crisis"
+        ],
+        "interactive": {
+          "type": "ignite_hold",
+          "prompt": "칼바람이 멈추는 틈에 꾹 눌러 등대 심지에 불을 붙여라.",
+          "hint": "바람 표시가 약해졌을 때 길게 누르고, 거세지면 손을 떼세요.",
+          "data": {
+            "seconds": 10,
+            "gusts": 3
+          },
+          "win": {
+            "text": "치이익—! 마침내 황금빛 불꽃이 심지를 타고 번쩍 솟구쳤다! 프리즘 렌즈가 첫 줄기 빛을 짙은 해무 너머로 쏘아 올렸다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "lit-beacon"
+          },
+          "lose": {
+            "text": "성냥 두 개가 바람에 날아갔지만, 마지막 개비 끝을 쥐고 억지로 불씨를 살렸다. 손끝이 데어 욱신거렸다.",
+            "stat_change": {
+              "health": -3
+            }
+          },
+          "skip": {
+            "text": "손이 떨려 예비 램프를 먼저 끼웠다. 빛줄기가 평소보다 흐렸다."
+          },
+          "great": {
+            "text": "성냥 한 개로 단숨에 살려 냈다! 주황빛 광채가 해무를 쩍 갈랐다!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "lit-beacon"
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "불이 꺼지지 않게 방풍 유리창 틈을 내 겉옷으로 막아 선다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "솜저고리 단추를 풀어 찬 바람이 들이치는 창틈에 등을 대고 버텼다. 얼음 같은 해풍이 뼈까지 시렸지만, 유리 너머로 번쩍이는 불빛이 점점 밝아졌다.\n\n\"됐다... 됐어!\" 나도 모르게 입꼬리가 올라갔다. 뱃고동 소리가 안심하듯 짧게 한 번 더 울렸다."
+          },
+          {
+            "id": "5B",
+            "label": "기어 레버를 반속으로만 돌려 등유를 아낀다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": 1,
+              "wealth": 3,
+              "luck": 1,
+              "reputation": -1
+            },
+            "outcome_text": "기름통 눈금이 바닥을 보인다. 지금 있는 등유로 동이 틀 때까지 버티려면 회전 속도를 줄이는 수밖에 없다.\n\n빛이 느릿하게 돌았지만, 암초 위치쯤은 분명히 보인다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 6,
+        "scene": "1904년 1월 1일 04:49 · 팔미도 남쪽 갯바위",
+        "situation": "잠시 숨을 돌릴 틈을 타 비탈길을 내려가자, 축축한 바위 그늘 아래 석탄가루 묻은 사내가 웅크리고 있었다. 낡은 배를 끌어 올린 채 뱃머리에 앉아 있던 그가, 내 손등을 보자마자 배 영감님의 은제 회중시계를 쑥 내밀었다.\n\n\"해성인가? 배 영감님은 지하 기름 창고에 갇혀 계셔.\"\n\n나는 숨이 멎을 뻔했다. \"당신 누굽니까?\"\n\n\"제물포 우편선 화부 문 씨야.\" 그는 품에서 기름종이 꾸러미를 꺼내 보였다. \"이 안에 암초 측량 원본이 들어 있어. 제물포 세관이 뇌물 먹고 숨긴 수로 지도지. 오 주사가 오늘 밤 이 배를 좌초시켜서 이걸 통째로 바닷속에 묻으려는 거야!\"",
+        "visual_prompt": "Dark rocky shore beneath 1904 Korean lighthouse at dawn, coal-smudged ship stoker holding silver pocket watch and waxed-paper parcel of sea charts, shocked young lighthouse keeper with lantern, churning icy waves and fog",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "rocks",
+          "sea",
+          "fog",
+          "watch",
+          "secret"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "회중시계와 암초 측량 원본을 받아 품에 꼭 감춘다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "시계 뚜껑 안쪽에 배 영감님이 새겨 둔 글씨가 빛났다. '빛은 사람을 살린다.'\n\n\"좋습니다. 배 영감님부터 꺼내고, 이 지도는 제물포 항무청까지 반드시 살려 보내겠습니다.\"\n\n문 화부가 거친 손으로 내 어깨를 꽉 쥐었다. \"믿네, 막내!\"",
+            "flag": "sided-with-mun"
+          },
+          {
+            "id": "6B",
+            "label": "증거가 맞는지 반신반의하며 기름종이 내용부터 열어 본다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "혹시 오 주사보다 더 위험한 밀수꾼이면 어쩌나. 봉인을 반쯤 떼어 등불을 비춰 보니, 정말로 붉은 먹으로 찍힌 팔미도 암초 수심도와 제물포 세관장 직인이 선명했다.\n\n거짓말이 아니었다. 심장이 쿵쾅거렸다.",
+            "flag": "checked-chart"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 7,
+        "scene": "1904년 1월 1일 04:53 · 등대 1층 기름 저장소 앞",
+        "situation": "문 화부와 함께 등대 아래로 뛰어 올라왔더니, 등유 탱크 밸브 옆에 낯선 나무통 세 개가 새로 놓여 있었다. 마개 틈으로 옅은 기름 냄새가 났지만, 내 코를 속일 순 없었다.\n\n\"...어? 이건 순수한 등유가 아닌데?\"\n\n비릿한 소금 냄새가 코끝을 찔렀다. 누군가 정제유에 바닷물을 섞어 두었다! 저 기름이 심지까지 올라가는 순간, 불꽃은 검은 연기만 토하다 푸슈욱 꺼져 버린다.\n\n그 순간, 등실 쪽에서 오 주사의 목소리가 떨어졌다. \"해성아! 왜 또 내려왔어? 예비 기름이나 빨리 부어 올려!\"",
+        "visual_prompt": "1904 lighthouse basement fuel storage room, three wooden kerosene barrels beside iron tank valve, young Korean keeper sniffing a small sample cup suspiciously in dim amber lantern light, stone wall shadows",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "basement",
+          "barrel",
+          "lantern",
+          "clue",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "7A",
+            "label": "오 주사에게 들키지 않게 나무통 마개를 막고 순수한 등유통만 골라낸다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "\"예, 금방 올리겠습니다!\" 크게 대답해 놓고, 세 통 모두 코로 확인해 가며 멀쩡한 통을 따로 빼두었다.\n\n문 화부가 눈을 휘둥그레 떴다. \"와, 그걸 냄새로 잡아내?\"\n\n\"1년 내내 기름만 만졌는데요, 뭐.\""
+          },
+          {
+            "id": "7B",
+            "label": "기름통을 통째로 걷어차 엎어 버리고 물 탄 사실을 크게 폭로한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": -1,
+              "reputation": 1
+            },
+            "outcome_text": "발길질 한 번에 나무통이 데구루루 굴렀고, 투명한 바닷물과 기름 층이 돌바닥에 쫙 갈라졌다.\n\n계단을 내려오던 오 주사가 멍하니 멈춰 섰다. \"무, 무슨 짓이야!\" 하지만 1층까지 달려온 숙소 등대원들 눈에도 물 섞인 기름은 똑똑히 보였다."
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 8,
+        "scene": "1904년 1월 1일 04:56 · 기름 계량대",
+        "situation": "기름통 겉표지가 전부 뜯겨 있어서, 육안으로는 어느 게 정제유고 어느 게 물 섞인 가짜인지 헷갈린다. 등대원들이 확실히 믿게 하려면 말만으로는 부족하다.\n\n\"저울로 달면 바로 나옵니다. 물이 섞인 기름이 훨씬 무거워요.\"\n\n문 화부가 놋쇠 접시저울과 작은 분동들을 내밀었다. 눈앞의 눈금을 딱 맞추면, 오 주사가 뭐라고 변명해도 빠져나갈 구멍이 없어진다.",
+        "visual_prompt": "Brass apothecary balance scale on wooden table inside 1904 lighthouse basement, glass sample jars of kerosene and seawater mixture, brass weights laid out neatly under warm lantern glow",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "scale",
+          "weights",
+          "lamp",
+          "clue"
+        ],
+        "interactive": {
+          "type": "scale_balance",
+          "prompt": "분동을 올려 좌우 무게를 맞추고 불순물 기름의 증거를 잡아라.",
+          "hint": "오른쪽 접시에 분동을 조합해 왼쪽(9)과 똑같이 맞추세요.",
+          "data": {
+            "left": 9,
+            "weights": [
+              5,
+              3,
+              2,
+              1
+            ],
+            "tolerance": 0.5,
+            "moves": 6
+          },
+          "win": {
+            "text": "저울대가 수평으로 딱 멈췄다! 같은 한 컵인데도 바닷물 섞인 가짜 기름이 정제유보다 분동 두 개는 더 무거웠다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "proved-watered-oil"
+          },
+          "lose": {
+            "text": "손이 급해 분동을 잘못 올렸다. 그래도 바닥에 튄 기름방울이 분리된 건 누구 눈에나 보였다.",
+            "stat_change": {
+              "reputation": -1
+            }
+          },
+          "skip": {
+            "text": "저울질은 건너뛰고 바로 지하 창고 열쇠부터 찾았다."
+          },
+          "great": {
+            "text": "흔들림 없이 한 번에 수평! 지켜보던 등대원들 입에서 탄성이 터졌다.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "proved-watered-oil"
+          }
+        },
+        "choices": [
+          {
+            "id": "8A",
+            "label": "가짜 기름 시료를 작은 유리병에 담아 증거로 챙긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "뚜껑을 꼭 닫아 밀랍으로 살짝 눌러 봉했다. 이 작은 병 하나면, 훗날 누가 나를 거짓말쟁이로 몰아도 한 방에 뒤집을 수 있다.\n\n오 주사의 얼굴이 서서히 하얗게 질려 갔다."
+          },
+          {
+            "id": "8B",
+            "label": "시료 병을 오 주사의 손에 쥐여 주며 조용히 물러나라고 경고한다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 5,
+              "luck": -3,
+              "reputation": -5
+            },
+            "outcome_text": "\"이걸 항무청에 넘기지 않겠습니다. 대신 지금 당장 배 영감님을 풀어 주고 조용히 내려가시죠.\"\n\n오 주사가 어금니를 꽉 물었다. 순순히 물러날 눈빛은 아니었다. 역시, 정직한 놈한테 양보해 줄 양반이 아니다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 9,
+        "scene": "1904년 1월 1일 05:00 · 지하 창고 철문 앞",
+        "situation": "돌계단 끝에서 묵직한 두드림 소리가 들렸다. \"해성아! 거기 있느냐!\"\n\n배 영감님이다! 다행히 살아 계신다!\n\n철문 자물쇠는 두꺼운 놋쇠 자물쇠였고, 안에서 잠글 수 없는 구조였다. 누군가 바깥에서 잠그고 도망간 거다.\n\n문 화부가 손톱을 물어뜯으며 속삭였다. \"오 주사가 1층에서 경비병을 부른 것 같아. 저 철문 열기 전에 붙잡히면 끝장이다!\"",
+        "visual_prompt": "Cold damp stone stairs descending to heavy riveted iron cellar door in 1904 lighthouse basement, thick brass padlock, two tense men whispering under flickering lantern as footsteps echo overhead",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "door",
+          "stairs",
+          "lock",
+          "cellar",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "9A",
+            "label": "문 화부에게 계단 위를 망보게 하고 곧장 자물쇠에 달려든다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "\"위쪽 좀 막아 주십시오!\" 문 화부가 철제 삽을 쥐고 계단 모퉁이에 바짝 붙었다.\n\n\"걱정 마, 놈들이 내려오면 석탄통이라도 굴려 버릴 테니까!\" 그의 낮은 웃음이 등골의 공포를 조금 덜어 주었다."
+          },
+          {
+            "id": "9B",
+            "label": "일단 오 주사의 시선을 돌리기 위해 등실 종을 크게 울린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "안개 종줄을 힘껏 당기자 '뎅— 뎅—!' 묵직한 쇠종 소리가 섬 전체에 퍼졌다.\n\n위에서 들리던 구두 소리가 우뚝 멈추더니 허둥지둥 등실 쪽으로 올라갔다. 지금이다!"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 10,
+        "scene": "1904년 1월 1일 05:03 · 지하 창고 자물쇠",
+        "situation": "자물쇠 구멍 안쪽에 바닷소금이 굳어 뻑뻑했다. 무리해서 꺾으면 열쇠 머리가 똑 부러진다.\n\n\"조금만... 조금만 더...\"\n\n배 영감님이 철문 너머에서 기침을 터뜨렸다. 창고 안이 공기가 탁해져 오래 버티지 못하실 것 같았다. 손바닥의 땀을 바지에 문지르고, 숨을 깊게 들이마셨다.",
+        "visual_prompt": "Close-up of weathered corroded brass padlock on heavy iron cellar door, brass key trembling inside keyhole under warm lantern glow, tense atmosphere in stone corridor",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "key",
+          "lock",
+          "door",
+          "lantern"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "열쇠를 자물쇠에 끼우고 뻑뻑한 걸쇠를 천천히 돌려 열어라.",
+          "hint": "열쇠를 구멍으로 옮긴 뒤 시계 방향으로 끝까지 돌리세요.",
+          "data": {
+            "cue": "소금기가 끼어 있으니 부러지지 않게 천천히."
+          },
+          "win": {
+            "text": "철컥—! 녹슨 걸쇠가 둔한 소리와 함께 풀렸다. 철문이 열리자 배 영감님이 기침을 하며 밖으로 쏟아져 나오셨다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "freed-bae"
+          },
+          "lose": {
+            "text": "열쇠가 걸려 애를 먹었지만, 문 화부가 쇠지렛대로 경첩을 힘껏 밀어 겨우 문을 땄다.",
+            "stat_change": {
+              "health": -3
+            }
+          },
+          "skip": {
+            "text": "철문 아래 틈으로 공기가 통하게만 해 두고 급한 대로 등실로 돌아갔다."
+          },
+          "great": {
+            "text": "단 한 번의 걸림도 없이 철컥! 배 영감님 얼굴에 핏기가 돌았다.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "freed-bae"
+          }
+        },
+        "choices": [
+          {
+            "id": "10A",
+            "label": "배 영감님께 외투를 덮어 드리고 등대 1층으로 부축한다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 2,
+              "reputation": 4
+            },
+            "outcome_text": "차갑게 식은 영감님 어깨에 내 외투를 벗어 덮어 드렸다. \"늦어서 죄송합니다, 영감님.\"\n\n영감님은 쉰 목소리로 씩 웃으셨다. \"늦긴. 불부터 살렸으면 네가 이긴 거다, 해성아.\""
+          },
+          {
+            "id": "10B",
+            "label": "창고 안 구석에 숨겨 둔 오 주사의 증거물부터 훑어본다",
+            "tags": [
+              "계산"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 3,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "선반 뒤에서 검은 기름 먹은 봉투 하나가 손에 잡혔다. 안에 든 건 제물포 거상과 오 주사가 주고받은 현금 영수증과 지령서였다!\n\n'정월 초하루 소등 성공 시 은화 오백 냥.' 와, 이 인간 진짜 돈에 미쳐 있었구나."
+          }
+        ],
+        "echoes": [
+          {
+            "label": "1턴에 챙겨 둔 놋쇠 열쇠",
+            "line": "주머니에 감춰 둔 젖은 놋쇠 열쇠를 꺼내 대 보자, 자물쇠 홈에 딱 맞게 딸깍 들어갔다! 오 주사가 직접 잠그고 기어에 던져 버린 열쇠가 맞았다.",
+            "choice": {
+              "id": "10C",
+              "label": "오 주사의 지문이 남은 놋쇠 열쇠로 열고 증거로 봉한다",
+              "tags": [
+                "정직",
+                "계산"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 6,
+                "reputation": 7
+              },
+              "outcome_text": "오 주사가 톱니에 처박았던 그 열쇠가 그대로 지하 창고의 열쇠였다! 배 영감님도 기가 막혀 혀를 내둘렀다.\n\n\"이놈이 제 발등을 제 열쇠로 찍었구나.\"",
+              "flag": "matched-key-proof"
+            },
+            "flag": "kept-brass-key"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 11,
+        "scene": "1904년 1월 1일 05:08 · 등대 1층 현관",
+        "situation": "1층으로 올라오니, 오 주사가 경비병 한 명을 거느리고 문 앞을 가로막고 있었다. 그의 손에 들린 몽둥이가 램프 빛을 받아 번쩍였다.\n\n\"해성아, 넌 오늘 밤 너무 많은 걸 봤어. 문 화부 저 밀수꾼하고 작당해서 등대를 망가뜨린 죄로 제물포 감옥에 보내 주마.\"\n\n적반하장도 유분수다. 그때 배 영감님이 기둥 뒤에서 지팡이를 짚고 뚜벅뚜벅 걸어 나오셨다.\n\n\"누가 누구를 감옥에 보낸다는 건가, 오 주사.\"",
+        "visual_prompt": "Tense standoff inside 1904 stone lighthouse ground floor hall, arrogant customs official with guard blocking doorway, fragile elderly chief keeper stepping forward beside young apprentice and coal-stained stoker, dramatic amber shadows",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "hall",
+          "confront",
+          "lantern",
+          "shadow",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "등대원들 앞에서 뇌물 전표와 바닷물 섞인 기름 시료를 당당히 꺼낸다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "은화 오백 냥짜리 지령서와 물 탄 기름 병을 나란히 들어 올렸다. 경비병의 눈동자가 크게 흔들렸다.\n\n\"오 주사님... 이게 정말입니까?\" 경비병이 슬그머니 몽둥이를 내렸다.\n\n오 주사의 목덜미에 붉은 핏줄이 불끈 솟았다. \"위조야! 당장 뺏어!\" 하지만 아무도 그를 돕지 않았다.",
+            "flag": "recorded-confession"
+          },
+          {
+            "id": "11B",
+            "label": "정면 충돌을 피해 등실로 뛰어 올라가 기선 쪽에 먼저 신호를 보낸다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "지금 여기서 말싸움할 시간이 없다! 배가 암초 앞까지 다 왔다.\n\n나는 배 영감님께 눈짓하고 곧장 등실로 내달렸다. \"먼저 배부터 살리고 따집시다!\""
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 12,
+        "scene": "1904년 1월 1일 05:13 · 팔미도 등실 유리창",
+        "situation": "안개 사이로 기선의 거대한 검은 선체가 마침내 윤곽을 드러냈다. 뱃머리에서 튕겨 나가는 하얀 파도가 붉은 뱃등에 비쳐 사나웠다.\n\n큰일이다! 기선이 아직도 암초 쪽으로 반 뼘쯤 치우쳐 들어오고 있었다. 큰 등불 하나만으로는 '돌려라'는 경고 신호를 정확히 줄 수 없다.\n\n\"비상 신호등 함을 열어야 해!\" 배 영감님이 숨을 몰아쉬며 구석의 철제 상자를 가리켰다. 붉은 색유리 신호등이 안에 들어 있었다.",
+        "visual_prompt": "1904 lighthouse lantern room overlooking giant dark steamship looming too close in thick dawn sea fog, urgent red waves near rocks, desperate young keeper pointing at locked iron emergency signal box",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "ship",
+          "fog",
+          "rocks",
+          "red",
+          "lighthouse"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "오른쪽 유리창을 열고 수건에 불을 붙여 흔들어 경고를 보낸다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "기름 묻은 걸레에 불을 붙여 허공에 크게 원을 그렸다. 뜨거운 연기에 기침이 터졌지만, 거대한 뱃머리가 끼이익— 물살을 가르며 왼쪽으로 틀어지기 시작했다.\n\n손등이 그슬렸는데도 숨이 탁 트였다."
+          },
+          {
+            "id": "12B",
+            "label": "기적 줄을 연달아 당겨 암초 경고음 세 번을 길게 쏜다",
+            "tags": [
+              "안전"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "뿌우— 뿌우— 뿌우—! 산울림 같은 무적(霧笛) 소리가 바위섬을 흔들었다.\n\n잠시 뒤 기선 쪽에서도 응답 기적이 짧게 울리며 속도를 줄였다. 시간이 아슬아슬하게 벌어졌다."
+          },
+          {
+            "id": "12C",
+            "label": "챙겨 둔 손등을 들어 해무 너머로 정확한 모스 신호를 깜박인다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-lantern"
+              ]
+            },
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": 6,
+              "reputation": 7
+            },
+            "outcome_text": "손등 뚜껑을 세 번 짧게, 한 번 길게 여닫았다. '암초·좌현 우회!'\n\n몇 초 뒤, 기선 조타실의 탐조등이 똑같이 세 번 깜박였다. 뱃머리가 칼같이 물길을 틀어 안전한 수로로 미끄러져 들어왔다!",
+            "flag": "lantern-saved-ship"
+          }
+        ],
+        "echoes": [
+          {
+            "label": "2턴에 챙긴 배 영감님의 등대 일지",
+            "line": "품에서 꺼낸 배 영감님의 붉은 일지 뒷표지에, '비상 붉은 신호등 — 우현 암초 회피 047'이라고 큼직하게 적혀 있었다.",
+            "choice": {
+              "id": "12D",
+              "label": "일지에 적힌 공식 회피 절차대로 붉은 신호등을 꺼내 준비한다",
+              "tags": [
+                "정직"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 0,
+                "luck": 5,
+                "reputation": 6
+              },
+              "outcome_text": "영감님 일지 덕분에 한 치의 망설임도 없었다. 나는 철제 신호등 함 앞으로 곧장 달려갔다.\n\n\"이 번호면 틀림없습니다!\"",
+              "flag": "verified-procedure"
+            },
+            "flag": "took-logbook"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 13,
+        "scene": "1904년 1월 1일 05:17 · 등실 비상 신호등 함",
+        "situation": "녹슨 철제 상자 앞에 세 자리 숫자 자물쇠가 걸려 있었다. 안에는 제물포 항무청이 내려 준 붉은 색유리 비상 신호등과 신호탄이 들어 있다.\n\n\"기선이 1분 안에 수로를 빠져나가야 해!\"\n\n손끝이 떨려 자꾸 쇠톱니 다이얼이 미끄러졌다. 아까 일지에서 본 숫자 세 개. 틀릴 기회는 많지 않다.",
+        "visual_prompt": "Close-up of weathered iron signal box with three-digit brass combination dial lock inside 1904 lighthouse lantern room, glowing red lantern glass faintly visible inside seam, foggy dawn horizon outside",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "dial",
+          "lock",
+          "box",
+          "red",
+          "crisis"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "일지에서 읽은 세 자리 번호로 비상 신호등 함을 열어라.",
+          "hint": "세 번째 장면 일지 뒷장에 적혀 있던 비상 번호를 맞추세요.",
+          "data": {
+            "answer": "047",
+            "clue": "남서 3리 · 비상 신호 번호"
+          },
+          "win": {
+            "text": "0—4—7! 딱! 묵직한 철판이 튀어 열리며 붉은 신호등이 번쩍 빛을 뿜었다. 해무 너머 기선이 곧바로 뱃머리를 돌려 안전한 수로로 들어섰다!",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 4
+            },
+            "flag": "opened-signal-box"
+          },
+          "lose": {
+            "text": "다이얼이 헛돌았지만, 배 영감님이 쇠망치로 걸쇠를 내려쳐 겨우 뚜껑을 뜯어 열었다.",
+            "stat_change": {
+              "health": -2,
+              "reputation": 1
+            }
+          },
+          "skip": {
+            "text": "자물쇠는 건너뛰고 창밖을 향해 손등을 계속 흔들어 신호를 보냈다."
+          },
+          "great": {
+            "text": "단 한 번에 0-4-7! 붉은 빛줄기가 새벽 바다를 물들이자 기선 갑판에서 환호가 터졌다!",
+            "stat_change": {
+              "luck": 5,
+              "reputation": 4
+            },
+            "flag": "opened-signal-box"
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "붉은 신호등을 높이 들어 기선이 항구로 완전히 들어설 때까지 지킨다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "얼굴이 얼어붙는 줄도 모르고 붉은 신호등을 머리 위로 들었다. 시커먼 배의 그림자가 팔미도 암초를 아슬아슬하게 비켜 가더니, 마침내 잔잔한 내항 쪽으로 사라졌다.\n\n\"살렸다... 우리가 살렸어!\" 등실 안에서 처음으로 뜨거운 숨이 터졌다."
+          },
+          {
+            "id": "13B",
+            "label": "신호탄 한 발까지 쏘아 올려 제물포 항무청에 비상 사태를 알린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": -2,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "피융—! 붉은 신호탄이 짙은 안개를 뚫고 밤하늘에 크게 번졌다. 멀리 제물포 부두 쪽에서도 응답 신호가 두 발 올라왔다.\n\n이제 오 주사가 도망칠 배는 어디에도 없었다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 14,
+        "scene": "1904년 1월 1일 05:26 · 팔미도 선착장",
+        "situation": "하늘 끝이 잿빛에서 희미한 복숭아빛으로 물들기 시작했다. 무사히 입항한 기선이 내려 보낸 경비선 한 척이 팔미도 선착장에 닻을 내렸다.\n\n제물포 항무청 조사관이 두꺼운 모직 코트 차림으로 올라오자, 등대원들 사이에 갇혀 있던 오 주사가 마지막으로 내게 이를 갈며 소리쳤다.\n\n\"저놈 말을 믿지 마시오! 막내 등대수가 술 취해 등불을 끄고 나한테 덮어씌우는 거요!\"\n\n조사관이 조용히 내 얼굴을 바라보았다. \"자네, 증거를 보여 줄 수 있겠나?\"",
+        "visual_prompt": "Dawn light breaking pink and pale gold through sea fog at 1904 Palmido stone pier, moored patrol launch, customs investigator in heavy coat listening to young Korean keeper presenting wrapped evidence while disgraced official glares",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "pier",
+          "dawn",
+          "ship",
+          "confront",
+          "evidence"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "배 영감님·문 화부와 함께 모든 증거를 조사관 앞에 사실대로 펼친다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "등대 일지, 소등 공문서 사본, 바닷물 섞인 기름 시료, 그리고 은화 오백 냥 지령서까지 한 장도 빠짐없이 내놓았다.\n\n조사관의 눈이 차갑게 식었다. \"오 주사, 지금 당장 제물포로 압송한다.\"\n\n오 주사의 무릎이 꺾여 차가운 돌바닥에 주저앉았다. 1904년의 첫 새벽은 거짓말쟁이의 손을 들어 주지 않았다."
+          },
+          {
+            "id": "14B",
+            "label": "내 이름은 빼 달라며 증거 꾸러미만 조용히 조사관에게 넘긴다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 3,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "\"저는 시키는 대로 등불만 다시 켰습니다. 나머지는 배 영감님께 들으시면 됩니다.\" 한 걸음 물러났다.\n\n귀찮은 재판 증인으로 불려 다니진 않겠지만, 내 몫의 공적도 그만큼 옅어지리라."
+          }
+        ],
+        "echoes": [
+          {
+            "label": "11턴에 공개한 뇌물 전표와 기름 시료",
+            "line": "이미 등대원 전원이 1층에서 오 주사의 은화 오백 냥 지령서와 물 탄 기름을 똑똑히 본 뒤였다. 경비병까지 나서서 증언해 주었다.",
+            "choice": {
+              "id": "14C",
+              "label": "등대원들과 경비병의 서명을 덧붙여 공식 보고서로 제출한다",
+              "tags": [
+                "정직",
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 2,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "증인이 다섯 명이나 붙은 보고서를 본 조사관이 고개를 깊이 끄덕였다. \"자네 덕분에 오늘 새벽 수백 명이 살았네. 항무청이 이 이름을 꼭 기억하겠네.\"",
+              "flag": "full-testimony"
+            },
+            "flag": "recorded-confession"
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 15,
+        "scene": "1904년 1월 1일 07:38 · 팔미도 등대 난간",
+        "situation": "1904년의 첫 해가 구름 틈을 뚫고 동쪽 바다 위로 둥글게 떠올랐다. 붉은 햇살이 하얀 등대 벽과 짠바람에 얼어붙은 바위를 따뜻하게 적셨다.\n\n배 영감님이 따뜻한 보리차 한 사발을 내 손에 쥐여 주었다. 김이 모락모락 올라와 얼었던 손끝이 살살 녹았다.\n\n멀리 제물포 항구에 닻을 내린 새해 첫 기선이 아침 햇빛을 받아 반짝였다. 긴 새벽이 이제야 정말 끝났다.",
+        "visual_prompt": "Warm sunrise on January 1, 1904 over calm sea fog from Palmido Island white lighthouse balcony, golden sun piercing clouds, elderly keeper handing steaming bowl of barley tea to young smiling apprentice keeper, distant steamship safely anchored",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "dawn",
+          "sunrise",
+          "sea",
+          "lighthouse",
+          "newyear"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "새해 첫 등대 일지에 오늘 밤 있었던 일을 한 줄도 빠짐없이 적고 서명한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "먹을 듬뿍 찍어 첫 줄을 눌러 썼다. '1904년 정월 초하루. 등불 이상 없음. 입항 기선 무사 통과.'\n\n서명을 마치니 스무 살 막내의 이름 석 자가 햇빛 아래 유난히 또렷했다. 따뜻한 보리차 한 모금이 가슴 끝까지 번졌다."
+          },
+          {
+            "id": "15B",
+            "label": "말없이 렌즈 유리를 맑게 닦으며 1904년의 첫 아침을 맞는다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "부드러운 마른 천으로 밤새 그을린 유리 프리즘을 반짝반짝 닦았다. 거창한 칭찬도 훈장도 필요 없다. 오늘 밤 서해 바다에서 다친 사람이 아무도 없었다는 것.\n\n내일 밤에도 이 불은 변함없이 켜질 것이다."
+          }
+        ],
+        "is_issue_event": false
+      }
+    ],
+    "secret_achievement": {
+      "id": "palmido-1904",
+      "title": "안개 너머의 정직한 불빛",
+      "hint": "등대 일지를 챙기고, 바닷물 섞인 기름을 밝혀낸 뒤 정직한 선택을 네 번 이상 쌓아 1904년의 첫 새벽을 지키면 된다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "1904년, 한 번도 꺼지지 않은 새해 첫 불",
+      "description": "이튿날 제물포 항무청 공고판에는 20세 막내 등대수 해성의 이름이 가장 위에 올랐다. 배 영감님의 일지와 바닷물 섞인 기름 시료, 놋쇠 열쇠, 그리고 은화 오백 냥 지령서 덕분에 오 주사는 그해 겨울 직위 해제됐고, 세관이 숨겼던 암초 측량 원본은 정식 항해도로 새로 찍혀 서해를 오가는 모든 배에 배포됐다. 그해 봄, 팔미도 등실 문 옆에는 배 영감님이 직접 깎은 작은 놋쇠 명패가 걸렸다. '안개가 깊을수록, 불빛은 정직해야 한다.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-lantern"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "새해 첫 불을 지킨 등대수",
+        "description": "무사히 입항한 기선의 선장은 다음 날 아침 팔미도까지 작은 배를 보내 등대원들에게 감사를 전했다. 항무청은 오 주사를 징계하고, 등유 검수 절차를 두 번씩 확인하는 규정을 새로 만들었다. 배 영감님은 해성에게 등실 열쇠 꾸러미를 정식으로 맡겼고, 해성은 대한제국에서 가장 젊은 책임 등대수가 되었다. 해마다 정월 초하루가 오면 해성은 기름통 마개부터 열어 코끝으로 확인하는 버릇을 잊지 않았다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 64,
+            "luck": 60
+          }
+        }
+      },
+      "normal": {
+        "title": "무사히 지나간 첫 새벽",
+        "description": "1904년 정월 초하루는 큰 사고 없이 밝았다. 오 주사는 석연치 않은 이유로 다른 항구로 전출됐고, 등대 안팎에선 '그날 새벽 기름이 좀 이상했다더라'는 말만 조용히 떠돌았다. 해성은 여전히 막내 등대수로 유리창을 닦고 심지를 다듬는다. 그래도 가끔 짙은 안개가 밀려오는 새벽이면, 남서쪽 바다를 바라보며 그날 울렸던 뱃고동 소리를 떠올린다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "꺼져 간 등실의 새벽",
+        "description": "새해 첫 일지에는 짧은 문장만 남았다. '등유 불량으로 일시 소등, 경미한 항해 지연.' 다행히 기선은 암초를 스쳐 지나 큰 참사는 피했지만, 누가 기어에 놋쇠 열쇠를 쑤셔 박았는지는 끝내 덮였다. 해성은 근무 태만 경고를 받고 육지 창고 정리로 밀려났다. 낡은 바지 주머니 구석에서는 아직 녹이 슬지 않은 작은 놋쇠 열쇠 자국만 선명했다.",
+        "condition": {
+          "min_stats": {
+            "health": 1
+          }
+        }
+      }
+    }
+  }
+}

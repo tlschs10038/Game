@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-30T19:18:54.685Z",
-  "count": 35,
-  "latest": "2026-12-31",
+  "updated_at": "2026-12-31T14:16:09.216Z",
+  "count": 36,
+  "latest": "2027-01-01",
   "games": [
+    {
+      "date": "2027-01-01",
+      "game_id": "2027-01-01",
+      "era_title": "1904 Palmido Lighthouse, Apprentice Keeper",
+      "era_hook": "Ten minutes to the first steamship horn. A wet brass key shrieked between the lens gears and killed the flame.",
+      "era_intro": "January 1, 1904, before dawn on Palmido Island off Incheon. Salt-heavy winter fog swallows the rocky shore whole. High atop the white tower lit only half a year ago, the oil lamp fights the howling draft.\n\nI am Haeseong, twenty, the youngest apprentice keeper. Telling seawater from clean kerosene with a single sniff is the only skill that pays my keep. Tonight's job is simple: guide the year's first steamship safely into Jemulpo Harbor.\n\nYet everything has gone crooked. My chief, old man Bae, climbed down to the cellar fuel room thirty minutes ago and hasn't come back. Then the grinding clockwork suddenly died.\n\nI sprinted up the iron spiral stairs out of breath—and found a soaked brass key wedged straight into the rotating gears.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1904 Palmido lighthouse",
+        "Incheon harbor history",
+        "apprentice lighthouse keeper",
+        "New Year maritime thriller",
+        "Korean history game"
+      ],
+      "page_title": "1904 Palmido Lighthouse, Apprentice Keeper",
+      "meta_description": "Dawn on New Year's Day 1904 at Palmido Island. A steamship blows its horn in thick fog while a wet brass key jams the lighthouse gears.",
+      "trending_keywords_used": [
+        "1904년 팔미도",
+        "인천 등대",
+        "막내 등대수"
+      ],
+      "ending_titles": {
+        "legendary": "Keeper of the First Flame",
+        "normal": "A Safe First Dawn",
+        "bad": "A Dimmed New Year Watch"
+      },
+      "secret_title": "Honest Light Through the Fog",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2027-01-01.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2027-01-w1",
+      "week_label": "January 2027 · Week 1"
+    },
     {
       "date": "2026-12-31",
       "game_id": "2026-12-31",
