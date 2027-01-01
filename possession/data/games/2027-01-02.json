@@ -1,0 +1,1122 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2027-01-02",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T23:15:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1991년 서울 충무로, 심야 필름 현상소의 막내 암실기사",
+    "meta_description": "1991년 1월 2일 새벽 충무로 지하 암실. 시사회까지 6시간 남았는데, 마지막 릴에서 찍힌 적 없는 열 번째 사람이 웃고 있었다.",
+    "keywords": [
+      "1991년 충무로",
+      "필름 현상소",
+      "암실기사",
+      "영화 미스터리",
+      "시대 빙의"
+    ],
+    "og_title": "1991년 서울 충무로, 심야 필름 현상소의 막내 암실기사",
+    "og_description": "1991년 새벽 1시 10분, 충무로 세광현상소. 사라진 수석 기사, 사라지려는 4번 릴 18초, 검은 가죽 가방을 든 기획실장.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2027-01-02"
+  },
+  "sns_promo_post": {
+    "text": "1991년 새벽, 충무로 지하 암실. 아침 시사회까지 6시간 남았는데 현상 트레이에 떠오른 마지막 릴에, 찍힌 적 없는 열 번째 사람이 웃고 있었다. #살아본적없는오늘 #충무로 #1991년",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#충무로",
+      "#1991년"
+    ]
+  },
+  "game_data": {
+    "era_title": "1991년 서울 충무로, 심야 필름 현상소의 막내 암실기사",
+    "era_hook": "시사회까지 여섯 시간. 마지막 릴에서 찍힌 적 없는 열 번째 사람이 웃고 있었다.",
+    "era_intro": "1991년 1월 2일 새벽 한 시 십 분, 서울 중구 충무로 「세광현상소」 지하 암실. 시큼한 정착액 냄새와 낡은 환풍기 윙윙 소리가 좁은 복도를 채운 밤이다.\n\n나는 스물한 살 막내 암실기사 도윤이다. 스톱워치도 없이 현상액 냄새랑 온도만으로 3초 차이를 잡아내는 손재주가 내 유일한 밥줄이다. 오늘 아침 일곱 시 명보극장 시사회에 걸릴 장편 영화 1호 프린트를 뽑아 두는 게 내 임무다.\n\n그런데 분위기가 영 싸하다. 평소 같으면 이 시간에 믹스커피 타 들고 잔소리할 수석 박 기사님이 옥상 바람 쐬러 간다더니 삼십 분째 감감무소식이다.\n\n조심스레 핀셋으로 마지막 4번 릴 테스트 필름을 건져 붉은 등 아래 비춰 본 순간, 숨이 턱 멎었다. 야간 부두 장면에 아홉 명만 찍혔어야 했는데, 컨테이너 뒤편에서 낯선 남자 하나가 렌즈를 똑바로 보며 웃고 있었다.",
+    "era_visual_style": "1991 Seoul Chungmuro underground film lab darkroom at night, crimson safelight reflecting off chemical trays and 35mm film strips, young Korean apprentice with tweezers, noir thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1991년 충무로",
+      "필름 현상소",
+      "암실기사"
+    ],
+    "starting_stats": {
+      "health": 39,
+      "wealth": 35,
+      "luck": 38,
+      "reputation": 36
+    },
+    "game_over_reason": "필름 한 컷이 잘려 나간 밤의 책임은 늘 제일 먼저 막내 암실기사에게 떨어진다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "1991년 1월 2일 01:12 · 지하 암실 철문 앞",
+        "situation": "손에 쥔 35밀리 테스트 스트립이 가늘게 떨렸다. 아홉 번째 배우 등 뒤, 흐릿한 나트륨 등 밑에 낯선 남자가 서 있었다. 손에 들린 건 낡은 철제 공구함이 아니라 시꺼먼 서류 가방이었다.\n\n\"똑, 똑, 똑.\"\n\n바로 그때 지하 철문이 거칠게 울렸다. \"도윤아, 나다. 한양영화사 강 실장. 문 좀 열어 봐.\"\n\n제작사 기획실장이 새벽 한 시 넘어 암실 앞까지 내려올 일이 뭐가 있단 말인가. 게다가 문틈 사이로 젖은 담배 연기와 두 사람분의 구두 그림자가 얼핏 비쳤다.",
+        "visual_prompt": "1991 Korean film lab darkroom heavy steel door at night, crimson safelight behind young apprentice holding hanging 35mm film strip, harsh yellow hallway light under door gap showing two shadows of visitors",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "darkroom",
+          "film",
+          "door",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "테스트 필름을 앞치마 안쪽에 감추고 암실 잠금쇠만 살짝 열어 상대를 떠본다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "얼른 필름 조각을 흰 면장갑 사이로 말아 앞치마 속주머니에 찔러 넣었다. 문고리를 반 뼘만 열고 얼굴을 내밀었다. \"실장님, 지금 약품 도는 중이라 문 활짝 열면 다 탑니다.\"\n\n강 실장은 검은 가죽 가방을 고쳐 쥐며 씩 웃었다. \"박 기사는? 아까 나랑 통화했는데 4번 릴 다시 봐야 한다며.\"\n\n거짓말이다. 박 기사님은 전화기 선을 아예 뽑아 두고 일하는 사람이다.",
+            "flag": "hid-test-strip"
+          },
+          {
+            "id": "1B",
+            "label": "별일 아닐 거라 생각하고 문을 활짝 열어 방금 본 4번 릴 이야기를 꺼낸다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 1,
+              "luck": -7,
+              "reputation": -7
+            },
+            "outcome_text": "순진하게 철문을 열어젖히며 말했다. \"실장님, 4번 릴 구석에 이상한 사람이 찍혔는데요.\"\n\n강 실장의 미소가 1초 만에 싹 식었다. 옆에 서 있던 덩치 큰 운전기사가 문틈으로 몸을 밀어 넣더니 내 손에서 필름 조각을 낚아챘다. \"막내가 눈이 좋네. 이건 조명 기사가 잘못 걸린 거니까 네가 신경 쓸 일 아니야.\"\n\n빈 핀셋만 손에 남았다. 그때야 감이 왔다. 저 사람은 이걸 치우러 온 거다.",
+            "flag": "showed-strip-kang"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "scene": "1991년 1월 2일 01:18 · 현상실 작업대",
+        "situation": "강 실장은 2층 접수대에서 커피나 한잔하고 내려온다며 슬쩍 자리를 비웠다. 올라가기 직전, 그는 내 작업대 옆 필름 통들을 눈으로 하나하나 세어 갔다.\n\n그의 구두 소리가 계단 위에서 사라지자마자 박 기사님 자리로 뛰어갔다. 식어 빠진 보리차 캔 옆에 낡은 가죽 장갑이 아무렇게나 놓여 있었고, 반쯤 열린 철제 서랍 안에서 붉은 사인펜으로 X표가 그어진 편집 지시서 한 장이 보였다.\n\n지시서 여백엔 급히 휘갈긴 박 기사님 필체가 있었다. '4번 릴 18초 삭제 요청 — 거절함. 강 실장 놈이 금고 뒤진다.'\n\n갑자기 벽에 붙은 인터폰이 짧게 틱, 소리를 내며 울렸다.",
+        "visual_prompt": "1991 darkroom stainless steel desk with cold tea can, leather gloves, half-open drawer showing red-marked film edit sheet, red safelight, vintage wall intercom crackling on tiled wall",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "clue",
+          "darkroom",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "편집 지시서를 베껴 적고 인터폰 너머 목소리를 확인한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "담배갑 은박지 뒷면에 강 실장의 도장 번호와 삭제 타임코드(42:11~42:29)를 그대로 옮겨 적었다. 그러고 인터폰 수화기를 들자 헐떡이는 여자 목소리가 튀어나왔다.\n\n\"도윤 씨! 나 조감독 지연이에요. 공중전화에서 거는 거예요. 강 실장님이 현상소로 간댔어요?\"\n\n박 기사님이 거절했다는 그 18초. 영화가 아니라 진짜 사고 현장일지도 모른다.",
+            "flag": "copied-edit-sheet"
+          },
+          {
+            "id": "2B",
+            "label": "지시서는 원위치에 두고 인터폰부터 황급히 내려놓아 들키지 않게 한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "2층에서 언제 내려올지 몰라 서랍을 닫고 인터폰을 도로 걸어 두었다. 손은 깔끔했지만 당장 무슨 일이 터졌는지는 여전히 안개 속이었다.\n\n서랍 틈을 닫던 순간, 현상 트레이 바닥에 가라앉은 작은 사진 인화지 한 장이 눈에 걸렸다. 약품 찌꺼기에 절반쯤 덮여 있었다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 3,
+        "scene": "1991년 1월 2일 01:24 · 암실 현상 트레이",
+        "situation": "트레이 한쪽 구석에 삐딱하게 잠겨 있는 인화지를 핀셋으로 조심스럽게 꺼냈다. 검게 뭉친 산화 약품 찌꺼기가 글씨 위를 두껍게 덮고 있었다.\n\n\"박 기사님이 일부러 여기 숨겨 두신 건가?\"\n\n부드러운 스펀지를 미지근한 물에 살짝 적셨다. 너무 세게 문지르면 유제층이 벗겨진다. 위층 복도에서 발소리가 다시 쿵쿵 울리기 전에 읽어야 한다.",
+        "visual_prompt": "Close-up of hands using wet soft sponge over a soaking photo print in a darkroom developing tray, dark chemical residue wiping away under glowing red safelight, tense atmosphere",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "darkroom",
+          "clue",
+          "photo",
+          "hands"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "산화 찌꺼기를 살살 문질러 인화지에 숨긴 메모를 읽어라.",
+          "hint": "검게 덮인 부분을 손가락으로 문질러 닦아 낸다.",
+          "data": {
+            "text": "보관함 314 · 4번 릴 원본 사수",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "얼룩이 걷히며 박 기사님 글씨가 또렷이 떠올랐다. '보관함 314 · 4번 릴 원본 사수'. 지하 복도 끝 철제 금고 번호다!",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-314"
+          },
+          "lose": {
+            "text": "서두르다 종이 끝이 살짝 찢어졌다. 흐릿하게 '314' 숫자만 간신히 살아남았다.",
+            "stat_change": {
+              "luck": -2
+            },
+            "flag": "knows-314"
+          },
+          "great": {
+            "text": "단 한 자도 안 번지고 깨끗하게 드러났다! '보관함 314 · 4번 릴 원본 사수'.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "knows-314"
+          },
+          "skip": {
+            "text": "문지를 틈이 없어 젖은 인화지를 그대로 접어 앞치마에 찔러 넣었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "수성 펜으로 손목 안쪽에 '314'를 작게 적어 두고 인화지는 찢어 버린다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "소매 안쪽 살갗에 숫자 세 개를 눌러 적었다. 누가 몸을 뒤져도 소매만 안 걷으면 끝이다. 인화지는 잘게 찢어 폐액 통 밑바닥으로 흘려보냈다.\n\n심장이 조금 가라앉았다. 박 기사님은 그냥 사라진 게 아니라, 나한테 바통을 넘긴 거다.",
+            "flag": "wrote-314"
+          },
+          {
+            "id": "3B",
+            "label": "비상 계단 쪽으로 나가 옥상에 있을 박 기사님부터 찾으려 한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "철문을 살짝 열고 복도 끝으로 뛰었다. 그런데 비상 계단 앞 셔터가 절반쯤 내려와 있었고, 자물쇠 고리에 새 쇠줄이 감겨 있었다. 옥상에서 내려오는 길목이 바깥에서 잠겨 있는 셈이다.\n\n그 순간, 뒤쪽 2층 계단에서 구두 소리가 또박또박 울렸다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 4,
+        "scene": "1991년 1월 2일 01:32 · 현상소 1층 공중전화 부스",
+        "situation": "잠시 바람 쐰다며 1층 뒷문으로 빠져나오자 칼바람이 볼을 베었다. 바로 길 건너 주황색 공중전화 부스 안에서 패딩 차림 여자가 손을 흔들고 있었다. 조감독 지연 씨였다.\n\n\"도윤 씨! 이쪽이에요!\"\n\n지연 씨가 젖은 봉투에서 흑백 현장 스틸 사진 한 장을 꺼내 내밀었다. 아까 4번 릴에서 본 바로 그 남자였다.\n\n\"저 사람, 영화 스태프 아니에요. 작년에 부두 안전 공사 떼먹고 잠적했던 하청 전무예요! 감독님이 우연히 찍어 둔 건데, 강 실장이 거기서 뒷돈 챙겼거든요.\"",
+        "visual_prompt": "1991 Seoul Chungmuro back alley at winter night, glowing orange public phone booth in faint frost, assistant director woman in thick parka showing black-and-white still photo to anxious young darkroom apprentice, film noir mood",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "alley",
+          "night",
+          "photo",
+          "ally",
+          "secret"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "지연 씨와 손잡고 4번 릴 원본을 명보극장 시사회장까지 그대로 살려 보내기로 약속한다",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "\"감독님은 새벽 여섯 시에 극장 영사실에서 기다리세요. 원본만 그 손에 들어가면 게임 끝이에요.\"\n\n나는 고개를 끄덕였다. \"제가 지하에서 4번 릴 빼돌릴게요. 5시 반에 뒷문 골목으로 와 주세요.\"\n\n혼자 싸우는 줄 알았는데, 드디어 같은 편이 하나 생겼다.",
+            "flag": "allied-jiyeon"
+          },
+          {
+            "id": "4B",
+            "label": "위험하니 오늘 밤은 모르는 척하자고 한 발 빼며 스틸 사진만 되돌려 준다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "\"지연 씨, 저는 월급 이십사만 원 받는 막내예요. 잘리면 당장 다음 달 방세도 없어요.\"\n\n지연 씨의 눈빛이 차갑게 식었다. \"알았어요. 대신 그 18초가 잘리면 나중에 증언할 사람도 도윤 씨뿐이란 건 기억하세요.\"\n\n그녀가 뒷골목으로 사라지고 나니 손발이 더 시렸다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 5,
+        "scene": "1991년 1월 2일 01:40 · 지하 메인 현상기",
+        "situation": "지하로 돌아오자 강 실장이 2층 계단 난간에 팔을 걸치고 내려다보고 있었다. \"어디 갔다 와? 지금 바로 백업 인화 한 통만 더 돌려 놔.\"\n\n그는 고의로 온도를 흐트러뜨린 채 타이머를 끄고 갔다. 지금 4번 릴 백업 스트립을 살려 내지 못하면, 원본에 무슨 짓이 벌어져도 증명할 필름이 아예 사라진다.\n\n현상→정지→정착→수세. 박 기사님이 입에 달고 살던 4단 리듬대로 약품 버튼을 정확히 눌러야 한다. 한 박자만 어긋나도 필름 전체가 까맣게 타 버린다.",
+        "visual_prompt": "1991 analog film lab control panel with four glowing round bakelite buttons under amber indicator lamps, chemical timer dial, intense young darkroom worker concentrating in red-lit room",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "darkroom",
+          "machine",
+          "button",
+          "tension"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "깜빡이는 표시등 순서대로 4단 현상 버튼을 정확히 눌러라.",
+          "hint": "불이 켜진 순서를 기억했다가 그대로 탭한다.",
+          "data": {
+            "rounds": [
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                3,
+                1,
+                2,
+                0
+              ]
+            ]
+          },
+          "win": {
+            "text": "딸깍, 윙—! 정착액까지 완벽한 타이밍에 돌았다. 젖은 필름이 맑게 살아났고, 작업대 틈에서 박 기사님이 쓰시던 낡은 수첩까지 손에 잡혔다!",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "item": "mk-notebook",
+            "flag": "saved-backup"
+          },
+          "lose": {
+            "text": "한 번 삐끗해 중간 프레임이 살짝 뿌옇게 떴다. 그래도 결정적인 얼굴 윤곽은 겨우 살렸다.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            },
+            "item": "mk-notebook"
+          },
+          "great": {
+            "text": "0.1초도 안 어긋났다! 전문가도 혀를 내두를 만큼 선명한 흑백 스트립이 떠올랐고, 수첩 속 검수 도장 날짜까지 확보했다.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "item": "mk-notebook",
+            "flag": "saved-backup"
+          },
+          "skip": {
+            "text": "기계를 수동 모드로만 묶어 두고 얼른 손을 뺐다. 수첩만 슬쩍 주머니에 챙겼다.",
+            "item": "mk-notebook"
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "방금 현상한 백업 스트립을 박 기사님의 낡은 수첩 갈피에 끼워 숨긴다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "물기를 툭툭 털어 수첩 맨 뒷장 봉투에 넣었다. 첫 장에는 1년 치 현상 일지가 빽빽했다. 날짜마다 '이상 없음', '박' 서명이 찍혀 있었다.\n\n이 수첩 하나면 강 실장이 나중에 '현상소 실수'라고 뒤집어씌워도 꼼짝 못 한다.",
+            "flag": "hid-backup-notebook"
+          },
+          {
+            "id": "5B",
+            "label": "백업 스트립을 폐기 통 옆에 슬쩍 두고 일단 2층 강 실장 비위부터 맞춘다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "2층으로 올라가 \"실장님, 기계가 좀 낡아서 시간이 더 걸립니다\" 하고 머리를 숙였다. 강 실장은 만족스러운 듯 내 어깨를 툭 치며 오만 원짜리 봉투를 쥐여 주려 했다.\n\n손이 덜컥 멈췄다. 입을 다무는 값 치고는 너무 쌌다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 6,
+        "scene": "1991년 1월 2일 01:55 · 2층 편집 대기실",
+        "situation": "강 실장이 오만 원짜리 봉투를 테이블 위에 밀어 놓았다. 창밖엔 충무로 인쇄소 간판 불빛이 반쯤 꺼져 있었다.\n\n\"도윤아, 솔직하게 말하자. 너 월급 24만 원 받아서 동생 학원비도 빠듯하지? 4번 릴에서 18초만 잘라 내고 '약액 얼룩 사고'라고 사유서 한 장만 써 줘. 백만 원 바로 꽂아 준다.\"\n\n옆에 서 있던 운전기사가 팔짱을 낀 채 출입문을 등지고 섰다. 봉투와 시사회장 사이, 선택을 미룰 수 없는 순간이다.",
+        "visual_prompt": "1991 Chungmuro shabby film lab second floor office at night, thick cash envelope pushed across formica coffee table by smug executive in dark suit, hulking driver blocking door, tense young apprentice staring down",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "office",
+          "bribe",
+          "money",
+          "confront",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "백만 원 봉투를 단칼에 밀어내고 원본 훼손은 못 한다고 못 박는다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -5,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "\"남의 영화 18초를 제 손으로 자르면, 저 내일부터 암실 문 못 엽니다.\"\n\n강 실장의 눈이 가늘어졌다. \"오호라, 이 막내가 제법 깐깐하네? 그럼 네 사수 박 기사랑 같이 새벽까지 반성 좀 해 봐.\"\n\n그가 턱짓을 하자 운전기사가 피식 웃으며 자리에서 일어섰다. 하지만 강 실장이 방심한 틈에 나는 책상 위 열쇠 꾸러미 위치를 정확히 눈에 담아 두었다.",
+            "flag": "refused-bribe"
+          },
+          {
+            "id": "6B",
+            "label": "시간을 벌기 위해 '생각할 틈 20분만 달라'며 봉투를 받진 않고 물러난다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "\"큰돈이라 손이 떨립니다. 박 기사님 캔 번호만 확인하고 20분 뒤에 말씀드릴게요.\"\n\n강 실장은 히죽 웃었다. \"그래, 사람이 생각이 있어야지. 대신 헛짓거리하면 그땐 끝이야.\"\n\n위기는 잠시 넘겼지만, 이제 그들이 내 일거수일투족을 지켜보기 시작했다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 7,
+        "scene": "1991년 1월 2일 02:10 · 지하 필름 캔 선반",
+        "situation": "잠시 지하로 내려가 릴을 확인하라는 지시를 받았다. 철제 선반 위에 똑같은 은색 35밀리 필름 캔들이 어지럽게 쌓여 있었다.\n\n강 실장이 오기 직전에 누군가 급히 라벨을 뒤섞어 놓은 게 분명하다. 캔 무게랑 테이프 색깔을 꼼꼼히 따져 '원본 네거티브', '시사회 프린트', '폐기 NG 릴' 세 칸으로 정확히 갈라 놓아야 한다. 엉뚱한 캔을 넘겼다간 진짜가 불 속으로 들어간다.",
+        "visual_prompt": "1991 film archive metal shelves filled with silver 35mm film canisters bearing colored masking tape labels, dim overhead fluorescent light, sorting boxes marked original, print, and scrap",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "shelf",
+          "film",
+          "sort",
+          "night",
+          "work"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "필름 캔 4개를 라벨과 메모에 맞춰 알맞은 분류 칸으로 넣어라.",
+          "hint": "카드를 눌러 알맞은 칸에 보낸다.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "orig",
+                "label": "원본 금고",
+                "icon": "🔒"
+              },
+              {
+                "id": "print",
+                "label": "시사회용",
+                "icon": "🎞"
+              },
+              {
+                "id": "ng",
+                "label": "폐기 NG",
+                "icon": "🗑"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "4번 릴(노란 테이프)",
+                "note": "부두 야간 · 무편집 원본",
+                "bin": "orig"
+              },
+              {
+                "id": "c2",
+                "label": "1번 릴(파란 테이프)",
+                "note": "오프닝 · 1호 프린트",
+                "bin": "print"
+              },
+              {
+                "id": "c3",
+                "label": "노출 사고 스트립",
+                "note": "빛 샘 · 폐기 표시",
+                "bin": "ng"
+              },
+              {
+                "id": "c4",
+                "label": "3번 릴(파란 테이프)",
+                "note": "추격신 · 1호 프린트",
+                "bin": "print"
+              }
+            ]
+          },
+          "win": {
+            "text": "딱 네 개를 한 치도 안 틀리고 갈라 놓았다! 빈 캔 밑바닥에서 박 기사님의 작은 붉은 도장 자국까지 찾아냈다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-reels"
+          },
+          "lose": {
+            "text": "급한 마음에 한 캔을 잘못 얹었다가 헐레벌떡 다시 고쳤다. 덕분에 숨이 턱까지 찼다.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            }
+          },
+          "great": {
+            "text": "눈 감고도 맞힐 만큼 칼같이 분류했다! 가짜 캔 하나를 미리 미끼로 따로 빼 두는 여유까지 생겼다.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "sorted-reels"
+          },
+          "skip": {
+            "text": "시간에 쫓겨 가장 무거운 4번 릴 캔만 대충 구석으로 밀어 두었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "빈 NG 릴 캔에 노란 테이프를 감아 미끼 캔을 만들고 원본은 안쪽에 감춘다",
+            "tags": [
+              "과감",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "폐기용 빛 샘 필름에 노란 테이프를 감아 선반 맨 앞에 얹어 두었다. 어설프게 들키기만 안 하면 강 실장이 가져갈 건 쓰레기통 필름이다.\n\n\"연기 한 번 기가 막히네, 강 실장님. 그거 실컷 잘라 보시죠.\" 속으로 피식 웃음이 났다.",
+            "flag": "planted-decoy"
+          },
+          {
+            "id": "7B",
+            "label": "원본 릴을 내 가방에 쑤셔 넣어 바로 뒷문으로 빼돌리려 한다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "철제 캔을 배낭에 넣자 어깨가 묵직하게 가라앉았다. 그런데 뒷문 손잡이를 돌리려는 순간 바깥에서 헤드라이트 불빛이 쫙 번졌다. 운전기사가 차를 골목 입구에 가로대 놓고 담배를 피우고 있었다.\n\n결국 다시 계단을 기어 내려와야 했다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 8,
+        "scene": "1991년 1월 2일 02:28 · 옥상 통로 환기구",
+        "situation": "어두운 복도 구석에서 쇳소리가 툭, 툭 두 번 울렸다. 천장 환기구 쇠창살 너머로 익숙한 기침 소리가 떨어져 내렸다. 박 기사님이었다!\n\n\"도윤아! 거기 있냐?\"\n\n고개를 쳐들자 옥상 창고 쪽 환기구에 갇힌 박 기사님의 손끝이 철망 사이로 살짝 보였다. \"그놈들이 날 옥상 보일러실에 가뒀다. 강 실장이 4번 릴 찾으면 내 몫까지 챙겨서… 지하 끝 보관함에 진짜 네거티브가 들어 있어!\"",
+        "visual_prompt": "1991 dark narrow film lab corridor, ceiling ventilation grate lit dimly from above, anxious apprentice looking up listening to trapped older supervisor whispering through metal slats",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "corridor",
+          "rescue",
+          "whisper",
+          "night",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "금고부터 열어 원본 네거티브와 증거를 확보한 뒤 곧바로 박 기사님을 구하겠다고 약속한다",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "\"기사님, 조금만 버티세요! 제가 314번 금고 열고 꼭 열쇠 찾아서 올라갈게요.\"\n\n환기구 너머로 낮은 웃음소리가 번졌다. \"그래, 내 막내가 헛짓할 놈은 아니지. 비밀번호 헷갈리지 마라. 아까 트레이에 남겨 뒀다.\"\n\n심장이 뜨겁게 뛰었다. 이제 도망치는 게 아니라 제대로 뒤집을 차례다.",
+            "flag": "promised-park"
+          },
+          {
+            "id": "8B",
+            "label": "우선 경찰서 공중전화부터 찾겠다며 몸을 피한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "\"혼자선 위험해요, 지구대라도 다녀올게요.\"\n\n박 기사님이 급히 막았다. \"지금 가면 강 실장이 다 태우고 튄다! 네 손에 있는 릴부터 챙겨!\" 하지만 나는 이미 복도 계단 쪽으로 한 발 물러선 뒤였다."
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 9,
+        "scene": "1991년 1월 2일 02:40 · 지하 끝 철제 보관함",
+        "situation": "환풍기 소리만 웅웅대는 지하 복도 막다른 곳. 페인트가 벗겨진 회색 철제 보관함 '314' 앞에 섰다.\n\n세 자리 놋쇠 다이얼 자물쇠가 차갑게 매달려 있었다. 아까 3턴 암실 트레이 인화지에서 본 그 세 숫자를 맞출 시간이다. 덜컹거리며 세 번 이상 틀리면 안쪽 잠금핀이 걸려 아예 안 열린다.",
+        "visual_prompt": "Close-up of weathered three-digit brass combination padlock on an old gray steel film locker numbered 314 in a dim basement hallway, dramatic shadow and suspense",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "locker",
+          "padlock",
+          "clue",
+          "night",
+          "basement"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "세 자리 다이얼을 돌려 보관함 자물쇠를 열어라.",
+          "hint": "암실 트레이 인화지에서 확인한 보관함 번호 세 자리다.",
+          "data": {
+            "answer": "314",
+            "clue": "트레이 인화지 메모의 보관함 번호"
+          },
+          "win": {
+            "text": "찰칵! 묵직한 쇠문이 열렸다. 안쪽엔 봉인된 4번 릴 원본 네거티브 캔과, 강 실장이 직접 서명한 '18초 삭제 및 500만 원 지급' 메모지가 나란히 들어 있었다!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "found-negative"
+          },
+          "lose": {
+            "text": "손이 땀에 미끄러져 두 번 헛돌았지만, 간신히 문고리를 젖혀 4번 릴 원본 캔만 먼저 꺼냈다.",
+            "stat_change": {
+              "health": -3,
+              "luck": -1
+            },
+            "flag": "found-negative"
+          },
+          "great": {
+            "text": "한 번에 착, 착, 착! 완벽하게 열렸다. 원본 캔과 강 실장 친필 메모, 거기에 옥상 보일러실 예비 열쇠까지 덤으로 손에 들어왔다!",
+            "stat_change": {
+              "luck": 5,
+              "reputation": 4
+            },
+            "flag": "found-negative"
+          },
+          "skip": {
+            "text": "갑자기 2층 문 소리가 들려 급히 자물쇠를 도로 매달아 둔 채 몸을 숨겼다."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "4번 릴 원본 캔과 강 실장 친필 메모를 함께 챙겨 몸 깊이 숨긴다",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "차갑고 묵직한 원본 캔을 점퍼 안쪽 벨트에 끼우고, 친필 메모는 접어 수첩 안에 넣었다. 이제 증거가 차고 넘친다.\n\n\"이걸로 끝장이다.\" 저절로 주먹이 꽉 쥐어졌다.",
+            "flag": "secured-proof"
+          },
+          {
+            "id": "9B",
+            "label": "혹시 몰라 친필 메모만 꺼내고 원본 캔은 그대로 보관함에 다시 넣어 잠근다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "들켰을 때 필름까지 뺏기면 끝장이라는 생각에 종이만 챙기고 문을 잠갔다. 안전한 판단일지 몰라도, 원본 캔이 없는 싸움은 늘 불리하다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 10,
+        "scene": "1991년 1월 2일 02:55 · 지하 현상실 입구",
+        "situation": "계단을 반쯤 올라온 강 실장이 2층 조명 아래서 시계를 내려다보고 있었다. \"도윤아, 20분 다 지났다. 4번 릴 내놔. 네가 만든 백업이랑 같이.\"\n\n그의 손에 아까 내가 선반 맨 앞에 놓아둔 노란 테이프 캔이 들려 있었다. 아니, 잠깐. 뚜껑 테이프 끝이 살짝 들떠 있다! 저 영감, 벌써 열어 봤거나 곧 열어 볼 참이다.\n\n운전기사가 내 어깨 뒤를 턱, 막아섰다.",
+        "visual_prompt": "1991 basement stairs showdown, shadowy film executive holding a yellow-taped film canister under harsh yellow stairwell bulb, muscular driver stepping behind tense young apprentice",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "stairs",
+          "confront",
+          "canister",
+          "night",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "일부러 '진짜 4번 릴은 현상액 탱크 뒤에 숨겼다'며 강 실장을 암실 안으로 유인한다",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "\"실장님, 거기 든 건 폐기 NG 릴이에요! 원본은 암실 뒤편 정착액 선반에 뒀습니다.\"\n\n강 실장이 눈을 번득이며 암실 안으로 성큼 들어섰다. \"역시 잔머리를 굴렸군!\" 그가 어두운 붉은 등 아래로 들어간 순간, 나는 밖으로 몸을 빼며 비상 차단기 스위치를 툭 내렸다. 지하실이 순식간에 칠흑이 됐다!",
+            "flag": "trapped-kang"
+          },
+          {
+            "id": "10B",
+            "label": "겁먹은 척하며 손에 든 노란 테이프 캔을 가리키며 얼버무린다",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "목소리가 떨렸다. \"그… 그게 맞는 4번 릴입니다.\"\n\n강 실장이 뚜껑을 비틀어 여는 소리가 났다. \"이건 빛 샌 쓰레기잖아! 이 자식, 감히 날 속여?\" 거친 손아귀가 내 멱살을 꽉 움켜쥐었다."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 11,
+        "scene": "1991년 1월 2일 03:12 · 암실 앞 복도",
+        "situation": "어둠 속에서 허둥대다 겨우 빠져나온 강 실장이 땀을 뻘뻘 흘리며 고함을 질렀다. \"이거 미친놈 아냐! 당장 경찰 불러서 필름 훔친 절도범으로 집어넣어!\"\n\n마침 새벽 작업을 하러 일찍 출근한 선배 기사 두 명과 1층 경비 아저씨가 소란을 듣고 계단 위로 고개를 내밀었다. 이제 이 싸움은 둘만의 밀실이 아니다.\n\n모두의 눈길이 내 손과 강 실장의 얼굴을 번갈아 훑었다.",
+        "visual_prompt": "1991 Chungmuro film lab corridor filled with startled coworkers and night security guard peering down stairs as furious executive points at young apprentice standing calm with notebook and film canister",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "confront",
+          "evidence",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "직원들과 경비 아저씨 앞에서 강 실장이 백만 원 주겠다며 삭제를 강요했다고 전부 폭로한다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "\"여러분 다 들으세요! 이 사람이 4번 릴 18초를 잘라 내라고 백만 원 내밀었고, 박 기사님은 그걸 막다 옥상에 갇혀 계세요!\"\n\n경비 아저씨의 얼굴이 굳었다. \"뭐요? 박 기사님이 옥상에 있다고?\"\n\n강 실장이 헛기침하며 뒷걸음질 쳤다. \"조, 조용히 안 해? 근거도 없이 헛소리를…\" 하지만 현상소 공기가 단숨에 우리 편으로 돌아섰다.",
+            "flag": "exposed-publicly"
+          },
+          {
+            "id": "11B",
+            "label": "경비 아저씨에게만 조용히 옥상 보일러실에 가 봐 달라고 귀띔한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "\"아저씨, 박 기사님이 옥상 문 뒤에 계세요. 저랑 싸우는 척하는 사이 먼저 좀 열어 주세요.\"\n\n경비 아저씨가 눈치를 채고 고개를 끄덕였다. 큰 소란은 피했지만, 강 실장의 뻔뻔한 기세는 아직 반쯤 남아 있었다."
+          }
+        ],
+        "echoes": [
+          {
+            "label": "9턴에 확보한 314번 금고의 강 실장 친필 메모",
+            "line": "이미 내 손에는 강 실장이 직접 서명한 '18초 삭제 및 500만 원 지급' 메모지가 있었다.",
+            "choice": {
+              "id": "11C",
+              "label": "모두가 보는 앞에서 강 실장의 친필 메모와 원본 캔을 높이 들어 보인다",
+              "tags": [
+                "정직",
+                "과감"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "강 실장 글씨체와 도장을 본 선배 기사가 휘파람을 불었다. \"이야, 이걸 대놓고 써 놨어?\" 경비 아저씨가 당장 경찰에 신고하겠다며 수화기를 들었다.\n\n강 실장의 얼굴이 백지장처럼 하얘졌다.",
+              "flag": "recorded-memo"
+            },
+            "flag": "found-negative"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 12,
+        "scene": "1991년 1월 2일 03:35 · 옥상 보일러실 철문",
+        "situation": "경비 아저씨와 함께 옥상으로 뛰어 올라가자 찬 새벽바람이 뺨을 때렸다. 낡은 보일러실 철문에는 녹슨 놋쇠 자물쇠가 걸려 있고, 안쪽에서 박 기사님이 주먹으로 문을 탕탕 쳤다.\n\n\"도윤아! 얼른 열어 줘! 여기 얼어 죽겠다!\"\n\n손에 쥔 열쇠 꾸러미 중 맞는 열쇠를 골라 끼우고 뻑뻑한 자물쇠를 비틀어야 한다. 1분이라도 지체하면 시사회장 배달 트럭이 떠난다.",
+        "visual_prompt": "1991 Seoul rooftop boiler room rusted steel door under chilly pre-dawn sky, frost on concrete, gloved hands turning brass key in stubborn padlock, distant city skyline dimly glowing",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "rooftop",
+          "key",
+          "rescue",
+          "dawn",
+          "cold"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "열쇠를 자물쇠 구멍에 끼우고 힘껏 돌려 보일러실 문을 열어라.",
+          "hint": "열쇠를 구멍에 맞춘 뒤 손잡이를 천천히 돌린다.",
+          "data": {
+            "cue": "박 기사님이 갇힌 옥상 보일러실 철문"
+          },
+          "win": {
+            "text": "끼익, 철컥! 문이 열리자 얼어붙은 박 기사님이 헛기침을 하며 뛰쳐나왔다. \"장하다, 우리 막내!\"",
+            "stat_change": {
+              "health": 2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "freed-park"
+          },
+          "lose": {
+            "text": "손이 곱아 한참 끙끙댄 끝에야 경비 아저씨 도움으로 겨우 문을 열었다.",
+            "stat_change": {
+              "health": -3
+            },
+            "flag": "freed-park"
+          },
+          "great": {
+            "text": "단 한 번의 손목 스냅으로 찰칵! 박 기사님이 내 등을 팡 치며 크게 웃었다.",
+            "stat_change": {
+              "health": 3,
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "freed-park"
+          },
+          "skip": {
+            "text": "경비 아저씨가 망치로 고리를 내려쳐 겨우 문을 열었다."
+          }
+        },
+        "choices": [
+          {
+            "id": "12A",
+            "label": "내 겉옷을 박 기사님께 걸쳐 드리고 곧장 영사실로 갈 채비를 서두른다",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "\"입으세요, 저는 아직 덜 추워요.\" 박 기사님이 코끝을 훔치며 고개를 저었다. \"자식… 오늘 끝나면 순대국밥 내가 열 그릇 산다.\"\n\n차가운 옥상 바람이 왠지 시원했다."
+          },
+          {
+            "id": "12B",
+            "label": "박 기사님 안전만 확인하고 1층으로 먼저 내려가 뒷문 운전기사를 막아 선다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "헐레벌떡 뛰어 내려가자 골목에서 운전기사가 시동을 걸고 있었다. 이미 현상소 문 앞까지 경찰차 경광등이 번쩍이고 있어 놈은 차를 버리고 줄행랑을 쳤다."
+          },
+          {
+            "id": "12C",
+            "label": "박 기사님의 낡은 수첩을 펼쳐 1년 치 검수 서명과 도장 대장을 경찰과 영사실에 통째로 넘긴다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "수첩 속에 1년 치 현상 온도, 약액 기록, 그리고 방금 찍은 백업 스트립까지 줄줄이 붙어 있었다. 박 기사님이 혀를 내둘렀다. \"이걸 챙겨 놨어? 도윤아, 이제 강 실장은 빠져나갈 구멍이 아예 없다!\"\n\n판이 통째로 뒤집혔다.",
+            "flag": "handed-notebook"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 13,
+        "scene": "1991년 1월 2일 04:40 · 명보극장 뒷골목",
+        "situation": "파란 경광등이 충무로 새벽 안개를 갈랐다. 강 실장은 변명도 못 한 채 중부경찰서 형사들에게 붙들려 갔다. 이제 남은 건 단 하나, 아침 일곱 시 시사회에 걸릴 완벽한 4번 릴을 명보극장 영사실로 무사히 올려 보내는 일이다.\n\n뒷골목에서 패딩을 여미며 기다리던 지연 씨가 달려와 환하게 웃었다. \"도윤 씨! 감독님이 아직 영사실에서 손톱 뜯고 계세요!\"",
+        "visual_prompt": "1991 Seoul Myeongbo Theater back alley before sunrise, blue police car lights fading down the street, assistant director woman smiling beside young darkroom apprentice holding silver 35mm film canister",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "alley",
+          "dawn",
+          "film",
+          "ally",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "4번 릴 원본을 감독님 손에 직접 건네며 18초 장면을 꼭 확인해 달라고 당부한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "은색 캔이 감독님 손으로 무사히 넘어갔다. 지연 씨가 안도의 한숨을 길게 내쉬었다. \"이 18초가 오늘 아침 극장 전체를 뒤집어 놓을 거예요.\"\n\n손끝에 묻은 정착액 냄새가 오늘따라 유난히 상쾌했다."
+          },
+          {
+            "id": "13B",
+            "label": "비상 백업 프린트까지 한 통 더 얹어 만약을 대비한 이중 안전장치를 마련한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "\"혹시 영사기에서 필름이 씹히면 바로 이걸 걸어 주세요.\" 두 통을 나란히 올려놓자 감독님이 묵묵히 내 어깨를 두 번 두드렸다. \"고맙다. 이름 꼭 엔딩 크레딧에 올릴게.\""
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 14,
+        "scene": "1991년 1월 2일 06:52 · 명보극장 영사실",
+        "situation": "창문 밖 서울 하늘이 차가운 잿빛에서 옅은 주황빛으로 밝아 왔다. 객석에는 기자들과 영화인 삼백 명이 이미 자리를 채웠고, 영사실 창문 너머로 웅성거림이 낮게 울렸다.\n\n감독님이 마이크를 들기 직전, 제작사 대표와 중부서 형사 반장이 영사실 문을 두드렸다. \"이번 사건, 사실대로 언론에 공개할 겁니까? 막내 기사님 이름은 빼 드릴 수도 있습니다.\"",
+        "visual_prompt": "1991 movie theater projection booth glowing with warm projector lamp, massive 35mm reel threaded and ready, director and detective looking at young apprentice standing beside seasoned lab supervisor, golden morning window light",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "theater",
+          "projector",
+          "dawn",
+          "crowd",
+          "justice"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "박 기사님과 함께 한 치의 숨김도 없이 사실대로 보고서에 서명한다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "필름 한 컷을 지키는 데 거창한 영웅 노릇은 필요 없다. 그냥 있었던 그대로, 도윤 석 자를 또박또박 눌렀다.\n\n영사기 램프가 웅— 소리를 내며 켜지고, 35밀리 톱니가 경쾌하게 돌기 시작했다. 1991년의 첫 시사회가 한 프레임도 잘리지 않은 채 막을 올렸다."
+          },
+          {
+            "id": "14B",
+            "label": "귀찮은 언론 취재는 사양한다며 내 이름만 빼 달라고 조용히 부탁한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "\"저는 그냥 지하에서 필름 씻은 것뿐입니다. 나머진 박 기사님과 감독님이 말씀해 주세요.\"\n\n이름은 신문에 안 나겠지만, 적어도 내일 아침에도 조용히 암실에 출근해 현상액을 만질 수 있으리라."
+          }
+        ],
+        "echoes": [
+          {
+            "label": "11턴에 공개한 강 실장의 친필 메모와 원본 캔",
+            "line": "이미 현상소 직원 전원과 경비 아저씨가 강 실장의 친필 메모와 증언을 확보한 상태였다.",
+            "choice": {
+              "id": "14C",
+              "label": "현상소 스태프 전원 서명까지 묶어 공식 진술서로 제출한다",
+              "tags": [
+                "정직",
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 2,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "일곱 명의 서명이 줄줄이 찍힌 진술서를 본 형사 반장이 고개를 끄덕였다. \"완벽합니다. 이제 제작사 윗선도 이 사건을 덮을 수 없겠군요.\"\n\n영사실 안이 뜨거운 박수로 가득 찼다.",
+              "flag": "full-testimony"
+            },
+            "flag": "recorded-memo"
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 15,
+        "scene": "1991년 1월 2일 08:45 · 충무로 국밥집 창가",
+        "situation": "시사회가 끝나자 객석에서 터져 나온 박수 소리가 영사실 철문까지 뚫고 들어왔다. 엔딩 크레딧 '현상 협조' 줄에 박 기사님 이름 바로 아래 '도윤' 두 글자가 올라갔다고 지연 씨가 웃으며 귀띔했다.\n\n충무로 골목 작은 국밥집. 뿌연 김이 모락모락 피어오르는 뚝배기 두 개가 식탁 위에 놓였다. 박 기사님이 깍두기를 얹으며 투박하게 웃었다.\n\n\"먹어라. 어젯밤 네가 지켜 낸 건 필름 18초가 아니라 우리 현상소 간판이다.\"",
+        "visual_prompt": "Morning sunlight streaming into cozy 1991 Seoul Chungmuro soup diner, steaming bowls of gukbap on worn wooden table, gruff older supervisor smiling warmly at tired happy young darkroom apprentice",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "morning",
+          "diner",
+          "warm",
+          "rest",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "수첩 새 장에 '1991년 1월 2일, 4번 릴 이상 없음'이라고 적고 숟가락을 든다",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "뜨거운 국물을 한 술 뜨기 전에 낡은 수첩을 열어 새해 첫 줄을 채웠다.\n\n'1991년 1월 2일. 세광현상소 4번 릴 무사 출고. 한 프레임도 빠짐 없음.'\n\n붉은 암실 등 대신 눈부신 아침 햇살이 국밥집 유리창을 환하게 채웠다."
+          },
+          {
+            "id": "15B",
+            "label": "아무 말 없이 뜨거운 국물부터 한 그릇 뚝딱 비우며 긴 밤을 털어 낸다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 6,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "말이 무슨 소용이람. 얼어붙었던 속이 뜨거운 국물로 스르르 녹아내렸다. 내일 밤에도 충무로 지하 암실의 붉은 등은 켜질 것이다. 그걸로 충분했다."
+          }
+        ],
+        "is_issue_event": false
+      }
+    ],
+    "secret_achievement": {
+      "id": "chungmuro-1991",
+      "title": "붉은 등 아래 지킨 한 컷",
+      "hint": "편집 지시서와 314번 금고 메모를 확보하고 정직한 선택을 네 번 이상 쌓아 4번 릴의 18초를 지켜 내면 된다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "1991년, 한 프레임도 잘리지 않은 첫 시사회",
+      "description": "이튿날 조간신문 문화면에는 한양영화사의 부조리와 함께 충무로 작은 현상소에서 원본을 지켜 낸 스물한 살 막내 암실기사 이야기가 짧지만 묵직하게 실렸다. 박 기사님의 낡은 수첩과 친필 메모 덕분에 강 실장과 부두 하청 전무는 법정에 섰고, 그 영화는 그해 봄 가장 정직한 한국 영화로 입소문을 탔다. 세광현상소 암실 문 옆에는 어느 날 작은 나무 팻말이 하나 붙었다. '한 컷을 지키는 손이 영화를 지킨다.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "충무로의 첫 시사회를 지킨 기사",
+        "description": "영화는 무사히 개봉해 화제를 모았고, 박 기사님은 그해 여름 도윤에게 지하 현상실 열쇠 꾸러미를 정식으로 맡겼다. 한양영화사 비리 사건은 제작 현장의 투명한 계약 관행을 앞당기는 계기가 됐다. 세월이 흘러 디지털 시대가 온 뒤에도, 도윤은 1월 2일 새벽이면 어김없이 정착액 냄새와 붉은 암실 등, 그리고 낡은 수첩에 적은 첫 줄을 떠올렸다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 64,
+            "luck": 60
+          }
+        }
+      },
+      "normal": {
+        "title": "무사히 지나간 충무로의 밤",
+        "description": "시사회는 큰 소동 없이 끝났고, 4번 릴의 18초는 결국 소문이 돼 충무로 바닥을 한 바퀴 돌다 조용히 가라앉았다. 강 실장은 슬그머니 다른 제작사로 옮겨 갔고, 도윤은 여전히 지하 암실에서 밤을 지새운다. 그래도 가끔 빨간 등 아래에서 새 릴을 건져 올릴 때면, 그날 새벽 울리던 보일러실 철문 소리가 생생히 되살아난다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "잘려 나간 18초의 새벽",
+        "description": "시사회 다음 날 신문 단신에는 짧은 해명만 실렸다. '현상 공정 과실로 일부 장면 재편집.' 정작 누가 지시했는지는 끝내 묻혔고, 도윤은 실수 책임을 뒤집어쓴 채 지하 현상소에서 짐을 쌌다. 낡은 앞치마 주머니 구석에서 나온 건 현상액 냄새가 빠지지 않은 빈 필름 통 마개 하나뿐이었다.",
+        "condition": {
+          "min_stats": {
+            "health": 1
+          }
+        }
+      }
+    }
+  }
+}

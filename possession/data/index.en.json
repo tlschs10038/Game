@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2026-12-31T14:16:09.216Z",
-  "count": 36,
-  "latest": "2027-01-01",
+  "updated_at": "2027-01-01T14:16:28.950Z",
+  "count": 37,
+  "latest": "2027-01-02",
   "games": [
+    {
+      "date": "2027-01-02",
+      "game_id": "2027-01-02",
+      "era_title": "1991 Chungmuro, Night Shift Film Lab Apprentice",
+      "era_hook": "Six hours to premiere. Under the red safelight, a tenth stranger smiled out of the final reel.",
+      "era_intro": "1:10 a.m., January 2, 1991. The basement darkroom of Segwang Film Lab in Chungmuro, Seoul. Sharp fixer fumes and the hum of an aging exhaust fan fill the narrow corridor.\n\nI am Doyoon, twenty-one, the night-shift apprentice. Telling a three-second drift by chemical scent and temperature alone is the one knack that pays my rent. Tonight's job is simple: pull the first clean print for the 7 a.m. premiere at Myeongbo Theater.\n\nYet the silence feels wrong. Chief Technician Park usually brings instant coffee downstairs and grumbles at me by midnight. He stepped up to the roof thirty minutes ago and vanished.\n\nWhen I lifted the final test strip from Reel 4 under the red bulb, my breath caught. Only nine actors belonged in the night dock scene—yet behind the shipping crate stood a tenth man, smiling straight at the lens.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1991 Chungmuro",
+        "Seoul film lab",
+        "darkroom apprentice",
+        "Korean cinema thriller",
+        "interactive story"
+      ],
+      "page_title": "1991 Chungmuro, Night Shift Film Lab Apprentice",
+      "meta_description": "A red-lit darkroom beneath Seoul's Chungmuro in January 1991. Six hours to premiere, a tenth stranger grins out of the final reel.",
+      "trending_keywords_used": [
+        "1991년 충무로",
+        "필름 현상소",
+        "암실기사"
+      ],
+      "ending_titles": {
+        "legendary": "Keeper of Chungmuro's First Screening",
+        "normal": "A Quiet Night in Chungmuro",
+        "bad": "Dawn of the Cut Eighteen Seconds"
+      },
+      "secret_title": "One Frame Saved Under Red Light",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2027-01-02.en.json",
+      "category": "mystery",
+      "category_en": "Mystery & SF",
+      "week": "2027-01-w1",
+      "week_label": "January 2027 · Week 1"
+    },
     {
       "date": "2027-01-01",
       "game_id": "2027-01-01",

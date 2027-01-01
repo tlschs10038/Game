@@ -1,0 +1,1122 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2027-01-02",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T23:16:09+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1991 Chungmuro, Night Shift Film Lab Apprentice",
+    "meta_description": "A red-lit darkroom beneath Seoul's Chungmuro in January 1991. Six hours to premiere, a tenth stranger grins out of the final reel.",
+    "keywords": [
+      "1991 Chungmuro",
+      "Seoul film lab",
+      "darkroom apprentice",
+      "Korean cinema thriller",
+      "interactive story"
+    ],
+    "og_title": "1991 Chungmuro, Night Shift Film Lab Apprentice",
+    "og_description": "1:10 a.m., January 2, 1991, Segwang Film Lab. A missing chief technician, 18 missing seconds on Reel 4, and a producer's fixer holding a black briefcase.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2027-01-02"
+  },
+  "sns_promo_post": {
+    "text": "1:10 a.m., January 2, 1991, in a Chungmuro basement darkroom. Six hours before premiere—and a tenth stranger is smiling out of Reel 4. #AnUnlivedToday #1991Seoul #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#1991Seoul",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "1991 Chungmuro, Night Shift Film Lab Apprentice",
+    "era_hook": "Six hours to premiere. Under the red safelight, a tenth stranger smiled out of the final reel.",
+    "era_intro": "1:10 a.m., January 2, 1991. The basement darkroom of Segwang Film Lab in Chungmuro, Seoul. Sharp fixer fumes and the hum of an aging exhaust fan fill the narrow corridor.\n\nI am Doyoon, twenty-one, the night-shift apprentice. Telling a three-second drift by chemical scent and temperature alone is the one knack that pays my rent. Tonight's job is simple: pull the first clean print for the 7 a.m. premiere at Myeongbo Theater.\n\nYet the silence feels wrong. Chief Technician Park usually brings instant coffee downstairs and grumbles at me by midnight. He stepped up to the roof thirty minutes ago and vanished.\n\nWhen I lifted the final test strip from Reel 4 under the red bulb, my breath caught. Only nine actors belonged in the night dock scene—yet behind the shipping crate stood a tenth man, smiling straight at the lens.",
+    "era_visual_style": "1991 Seoul Chungmuro underground film lab darkroom at night, crimson safelight reflecting off chemical trays and 35mm film strips, young Korean apprentice with tweezers, noir thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1991년 충무로",
+      "필름 현상소",
+      "암실기사"
+    ],
+    "starting_stats": {
+      "health": 39,
+      "wealth": 35,
+      "luck": 38,
+      "reputation": 36
+    },
+    "game_over_reason": "When eighteen seconds vanish from a film reel, the youngest apprentice takes the fall first.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Jan 2, 1991 · 01:12 · Basement Darkroom Door",
+        "situation": "The 35mm test strip trembled between my tweezers. Behind the ninth actor, under a hazy sodium lamp, stood a stranger holding not a toolbox but a black leather briefcase.\n\n\"Knock, knock, knock.\"\n\nThe steel door rattled hard. \"Doyoon, it's Director Kang from Hanyang Pictures. Open up.\"\n\nWhy would a production executive come down to a basement darkroom past one in the morning? Worse, cigarette smoke curled under the frame—alongside two pairs of dress shoes.",
+        "visual_prompt": "1991 Korean film lab darkroom heavy steel door at night, crimson safelight behind young apprentice holding hanging 35mm film strip, harsh yellow hallway light under door gap showing two shadows of visitors",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "darkroom",
+          "film",
+          "door",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Slip the test strip inside your apron and crack the latch just enough to talk",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I rolled the strip inside my cotton glove and slipped it into my apron pocket before opening the door a hand's breadth. \"Chemicals are open, sir. Swing it wide and the roll fogs.\"\n\nKang adjusted his briefcase with a crooked smile. \"Where's Park? He called me saying Reel 4 needed a recheck.\"\n\nA lie. Chief Park unplugs the phone whenever he runs final prints.",
+            "flag": "hid-test-strip"
+          },
+          {
+            "id": "1B",
+            "label": "Swing the steel door wide and mention the strange man on Reel 4",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 1,
+              "luck": -7,
+              "reputation": -7
+            },
+            "outcome_text": "I opened the door without thinking. \"Sir, somebody who shouldn't be there showed up on Reel 4.\"\n\nKang's smile died in a second. His bulky driver squeezed through the gap and snatched the strip right off my tweezers. \"Sharp eyes, kid. Just a stray lighting guy. Forget you saw it.\"\n\nOnly the cold steel tips remained in my hand. Too late—I knew what they came to erase.",
+            "flag": "showed-strip-kang"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "scene": "Jan 2, 1991 · 01:18 · Developing Bench",
+        "situation": "Kang strolled back upstairs claiming he'd grab coffee at the front desk, counting every silver film can beside my bench before turning away.\n\nThe second his footsteps faded, I darted to Chief Park's desk. His barley tea can sat stone-cold beside stiff leather gloves. Inside a half-open drawer lay an edit order slashed with a thick red X.\n\nPark's rushed handwriting covered the margin: 'Asked to cut 18 sec from Reel 4—refused. Kang is hunting the locker.'\n\nSuddenly, the wall intercom clicked alive.",
+        "visual_prompt": "1991 darkroom stainless steel desk with cold tea can, leather gloves, half-open drawer showing red-marked film edit sheet, red safelight, vintage wall intercom crackling on tiled wall",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "desk",
+          "ledger",
+          "clue",
+          "darkroom",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Copy down the edit sheet details and answer the crackling intercom",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I scribbled Kang's stamp number and the cut timecode (42:11–42:29) inside a foil cigarette wrapper, then grabbed the handset. A breathless woman answered.\n\n\"Doyoon? It's Jiyeon, assistant director. Calling from a payphone. Did Kang head to the lab?\"\n\nThose eighteen seconds weren't a bad take—they might be a real crime.",
+            "flag": "copied-edit-sheet"
+          },
+          {
+            "id": "2B",
+            "label": "Leave the sheet untouched and hang up the intercom before anyone hears",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "Too risky with Kang upstairs. I pushed the drawer shut and dropped the handset back onto its cradle. Clean hands—but zero answers.\n\nAs I stepped back, a small print caught my eye at the bottom of the chemical tray, half-buried in dark sludge."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 3,
+        "scene": "Jan 2, 1991 · 01:24 · Developing Tray",
+        "situation": "I fished the crooked photo print out with tweezers. Thick dark residue from oxidized developer crusted right over a handwritten note.\n\n\"Did Chief Park hide this down here on purpose?\"\n\nI dampened a soft sponge in lukewarm water. Scrub too hard and the emulsion tears away. I had seconds before footsteps came drumming back down the stairs.",
+        "visual_prompt": "Close-up of hands using wet soft sponge over a soaking photo print in a darkroom developing tray, dark chemical residue wiping away under glowing red safelight, tense atmosphere",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "darkroom",
+          "clue",
+          "photo",
+          "hands"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Gently wipe away the chemical residue to read the hidden note.",
+          "hint": "Rub across the darkened strip with your finger.",
+          "data": {
+            "text": "Locker 314 · Save Original Reel 4",
+            "cover": "mud"
+          },
+          "win": {
+            "text": "The grime lifted to reveal crisp ink: 'Locker 314 · Save Original Reel 4'—the old steel safe at the end of the basement hall!",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "knows-314"
+          },
+          "lose": {
+            "text": "I rushed and nicked the edge. Only '314' stayed faintly legible.",
+            "stat_change": {
+              "luck": -2
+            },
+            "flag": "knows-314"
+          },
+          "great": {
+            "text": "Not a single smudge! 'Locker 314 · Save Original Reel 4.'",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "knows-314"
+          },
+          "skip": {
+            "text": "No time—I folded the dripping print straight into my apron."
+          }
+        },
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Ink '314' inside your wrist and shred the print into the waste bucket",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 2
+            },
+            "outcome_text": "I pressed the three digits onto my inner wrist where my sleeve hides everything. Then I tore the print fine and sank it in the waste drum.\n\nMy heartbeat steadied. Park hadn't disappeared—he passed me the baton.",
+            "flag": "wrote-314"
+          },
+          {
+            "id": "3B",
+            "label": "Slip toward the fire stairs to search the rooftop for Chief Park right away",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 1
+            },
+            "outcome_text": "I ducked out into the hallway—only to find the rooftop shutter half lowered and wrapped in a brand-new chain and padlock. Someone had locked the roof from the outside.\n\nBehind me, dress shoes clacked crisply down from the second floor."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 4,
+        "scene": "Jan 2, 1991 · 01:32 · Street Payphone Booth",
+        "situation": "Under the excuse of catching cold air out back, I stepped into the alley. Winter wind sliced my cheeks. Across the lane, a parka-clad woman waved frantically inside a glowing orange phone booth—Jiyeon, the assistant director.\n\n\"Doyoon! Over here!\"\n\nShe slid a black-and-white production still from her soaked envelope. The exact same stranger from Reel 4.\n\n\"He's not crew! He's the subcontractor executive who vanished after skimming dock-safety funds last year. The director filmed him by accident—and Kang pocketed the kickback.\"",
+        "visual_prompt": "1991 Seoul Chungmuro back alley at winter night, glowing orange public phone booth in faint frost, assistant director woman in thick parka showing black-and-white still photo to anxious young darkroom apprentice, film noir mood",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "alley",
+          "night",
+          "photo",
+          "ally",
+          "secret"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Team up with Jiyeon to deliver original Reel 4 intact to the theater",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "\"The director is waiting in the projection booth at six. Put the original in his hands and Kang is finished.\"\n\nI nodded hard. \"I'll smuggle Reel 4 out. Meet me at the back alley at 5:30.\"\n\nI wasn't fighting alone anymore.",
+            "flag": "allied-jiyeon"
+          },
+          {
+            "id": "4B",
+            "label": "Hand the photo back and insist you cannot risk your paycheck",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "\"Jiyeon, I make 240,000 won a month. Get fired and I lose my room next week.\"\n\nHer eyes turned icy. \"Fine. Just remember—if those eighteen seconds vanish, you're the only witness left.\"\n\nShe disappeared down the alley, leaving me colder than before."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 5,
+        "scene": "Jan 2, 1991 · 01:40 · Main Developing Processor",
+        "situation": "Back downstairs, Kang leaned over the second-floor railing. \"Where'd you run off to? Pull one more backup strip right now.\"\n\nHe had tampered with the bath thermostat and killed the timer. If I don't save this backup strip, zero proof survives once he cuts the original.\n\nDeveloper, stop, fix, wash. I had to hit the four bakelite buttons in Chief Park's exact sequence—one slip turns the whole roll pitch black.",
+        "visual_prompt": "1991 analog film lab control panel with four glowing round bakelite buttons under amber indicator lamps, chemical timer dial, intense young darkroom worker concentrating in red-lit room",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "darkroom",
+          "machine",
+          "button",
+          "tension"
+        ],
+        "interactive": {
+          "type": "sequence_tap",
+          "prompt": "Tap the four processor buttons in the exact flashing sequence.",
+          "hint": "Watch the amber lamps light up, then mirror the order.",
+          "data": {
+            "rounds": [
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                3,
+                1,
+                2,
+                0
+              ]
+            ]
+          },
+          "win": {
+            "text": "Click, hum! Every bath locked on cue. The wet strip came out razor-sharp—and tucked behind the control panel lay Chief Park's worn logbook!",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "item": "mk-notebook",
+            "flag": "saved-backup"
+          },
+          "lose": {
+            "text": "One misstep clouded the middle frames, though the stranger's face barely held. I still snagged Park's notebook.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            },
+            "item": "mk-notebook"
+          },
+          "great": {
+            "text": "Dead on the millisecond! Crystal-clear frames, plus every inspection stamp inside Park's notebook.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "item": "mk-notebook",
+            "flag": "saved-backup"
+          },
+          "skip": {
+            "text": "I forced manual hold and backed away, slipping Park's notebook into my pocket.",
+            "item": "mk-notebook"
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Hide the backup strip inside Chief Park's old inspection notebook",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "I shook off the droplets and tucked the strip into the back sleeve. A full year of 'No defects — Park' signatures filled every front page.\n\nNo way Kang could pin this on lab error now.",
+            "flag": "hid-backup-notebook"
+          },
+          {
+            "id": "5B",
+            "label": "Leave the strip near the scrap bin and play along upstairs first",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "I climbed upstairs bowing low. \"Old machine's acting stubborn, sir. Needs more time.\" Kang beamed and slid a fat white envelope across the table toward me.\n\nMy hand froze. Dirt cheap for a man's silence."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 6,
+        "scene": "Jan 2, 1991 · 01:55 · Second-Floor Waiting Room",
+        "situation": "Kang tapped the thick cash envelope onto the Formica table. Outside, print-shop neon flickered half-dead down Chungmuro.\n\n\"Let's talk straight, kid. Your paycheck barely covers your sister's tuition. Cut eighteen seconds off Reel 4 and sign a note blaming chemical stain. One million won, right here.\"\n\nHis hulking driver folded thick arms across the exit. Cash or the premiere—I couldn't stall forever.",
+        "visual_prompt": "1991 Chungmuro shabby film lab second floor office at night, thick cash envelope pushed across formica coffee table by smug executive in dark suit, hulking driver blocking door, tense young apprentice staring down",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "office",
+          "bribe",
+          "money",
+          "confront",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Push the million-won envelope back and flatly refuse to cut the reel",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -5,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "\"If I take scissors to someone's film tonight, I can't open that darkroom door tomorrow.\"\n\nKang's eyes narrowed to slits. \"Feisty little apprentice. Maybe you and Park need some quiet time together till dawn.\"\n\nHe nodded at the driver—just long enough for me to memorize where the key ring sat beside the desk lamp.",
+            "flag": "refused-bribe"
+          },
+          {
+            "id": "6B",
+            "label": "Ask for twenty minutes to check the reel numbers without touching the cash",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "\"That's too much money to answer fast. Let me confirm the can numbers downstairs first.\"\n\nKang chuckled coldly. \"Smart. Try anything cute and you're done.\"\n\nTwenty borrowed minutes—with two pairs of eyes glued to my back."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 7,
+        "scene": "Jan 2, 1991 · 02:10 · Film Canister Racks",
+        "situation": "Sent downstairs to check the cans, I found identical silver 35mm canisters jumbled across the steel shelves.\n\nSomeone scrambled the tape labels before Kang arrived. I had to sort each can by weight and tape color into Original Vault, Premiere Print, or Scrap NG. One wrong bin and the true reel goes straight into the incinerator.",
+        "visual_prompt": "1991 film archive metal shelves filled with silver 35mm film canisters bearing colored masking tape labels, dim overhead fluorescent light, sorting boxes marked original, print, and scrap",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "shelf",
+          "film",
+          "sort",
+          "night",
+          "work"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the four film canisters into the correct storage bins.",
+          "hint": "Tap each canister card, then pick its matching bin.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "orig",
+                "label": "Original Vault",
+                "icon": "🔒"
+              },
+              {
+                "id": "print",
+                "label": "Premiere Print",
+                "icon": "🎞"
+              },
+              {
+                "id": "ng",
+                "label": "Scrap NG",
+                "icon": "🗑"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "Reel 4 (Yellow Tape)",
+                "note": "Night dock · Uncut master",
+                "bin": "orig"
+              },
+              {
+                "id": "c2",
+                "label": "Reel 1 (Blue Tape)",
+                "note": "Opening · Print #1",
+                "bin": "print"
+              },
+              {
+                "id": "c3",
+                "label": "Fogged Test Strip",
+                "note": "Light leak · Discard",
+                "bin": "ng"
+              },
+              {
+                "id": "c4",
+                "label": "Reel 3 (Blue Tape)",
+                "note": "Chase scene · Print #1",
+                "bin": "print"
+              }
+            ]
+          },
+          "win": {
+            "text": "Four for four without a single slip—and under the empty lid sat Chief Park's tiny red inspection stamp!",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "sorted-reels"
+          },
+          "lose": {
+            "text": "I panicked and dropped one can in the wrong slot, scrambling to fix it while my pulse pounded.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            }
+          },
+          "great": {
+            "text": "Sorted blindfolded-fast—with time left to stage a fake decoy reel right up front!",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "sorted-reels"
+          },
+          "skip": {
+            "text": "Short on time, I shoved only the heavy Reel 4 can out of sight behind the shelf."
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Wrap yellow tape around a scrap NG can as a decoy and hide the real one",
+            "tags": [
+              "과감",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "I taped the ruined light-leak strip yellow and set it dead center on the front shelf. Let Kang slice garbage to his heart's content.\n\n\"Enjoy your editing debut, sir,\" I muttered under my breath.",
+            "flag": "planted-decoy"
+          },
+          {
+            "id": "7B",
+            "label": "Stuff the real Reel 4 into your backpack and bolt for the back alley",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -10,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "The heavy tin bruised my spine as I sprinted up. Then bright headlights flooded the frosted glass—the driver had parked sideways across the alley, smoking quietly.\n\nNo choice but to creep back downstairs."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 8,
+        "scene": "Jan 2, 1991 · 02:28 · Rooftop Vent Grate",
+        "situation": "Two sharp metallic taps echoed down the shadowed hall. Through the ceiling vent grate drifted a familiar raspy cough—Chief Park!\n\n\"Doyoon! You down there?\"\n\nTwo knuckles peeked between the steel slats. \"They locked me in the rooftop boiler room! If Kang finds Reel 4, we're both cooked. The true negative is inside the hall-end locker!\"",
+        "visual_prompt": "1991 dark narrow film lab corridor, ceiling ventilation grate lit dimly from above, anxious apprentice looking up listening to trapped older supervisor whispering through metal slats",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "corridor",
+          "rescue",
+          "whisper",
+          "night",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Promise to open Locker 314 first, grab the proof, and come free him",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "\"Hang tight, Chief! I'll crack 314 and be right up with the key!\"\n\nA low laugh rattled down the duct. \"Good lad. Don't forget the code I left in the tray.\"\n\nMy blood ran hot. Time to stop hiding and flip the board.",
+            "flag": "promised-park"
+          },
+          {
+            "id": "8B",
+            "label": "Insist on running for a street payphone to call the police first",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "\"It's too dangerous alone—I'll call the precinct!\"\n\n\"Leave now and he burns the reel!\" Park hissed, though my boots were already edging toward the stairwell."
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 9,
+        "scene": "Jan 2, 1991 · 02:40 · Basement Locker 314",
+        "situation": "At the dead end of the humming basement corridor stood peeling gray steel Locker 314.\n\nA cold three-digit brass dial padlock hung across the latch. Time to enter the digits from the developing tray print. Three bad tries and the inner pin jams shut for good.",
+        "visual_prompt": "Close-up of weathered three-digit brass combination padlock on an old gray steel film locker numbered 314 in a dim basement hallway, dramatic shadow and suspense",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "locker",
+          "padlock",
+          "clue",
+          "night",
+          "basement"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Set the three-digit dial to unlock Locker 314.",
+          "hint": "Use the locker number revealed on the print in the developing tray.",
+          "data": {
+            "answer": "314",
+            "clue": "Locker code from the darkroom print"
+          },
+          "win": {
+            "text": "Clack! The steel door swung wide—revealing the sealed Reel 4 master negative and a handwritten order signed by Kang: 'Cut 18 sec · Pay 5M won!'",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 3
+            },
+            "flag": "found-negative"
+          },
+          "lose": {
+            "text": "Sweaty palms slipped twice before I pried the latch free and grabbed the Reel 4 master can.",
+            "stat_change": {
+              "health": -3,
+              "luck": -1
+            },
+            "flag": "found-negative"
+          },
+          "great": {
+            "text": "Click, click, click—first try! Master negative, Kang's signed memo, and even the spare rooftop boiler key!",
+            "stat_change": {
+              "luck": 5,
+              "reputation": 4
+            },
+            "flag": "found-negative"
+          },
+          "skip": {
+            "text": "Doors thudded upstairs; I snapped the padlock back and slipped into the shadows."
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Take both the Reel 4 master can and Kang's signed memo together",
+            "tags": [
+              "정직",
+              "과감"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "I wedged the cold tin under my belt and folded the signed memo inside the notebook. Proof enough to bury him.\n\n\"Endgame,\" I whispered, clenching my fist.",
+            "flag": "secured-proof"
+          },
+          {
+            "id": "9B",
+            "label": "Grab only the signed memo and relock the master negative inside",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 1,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "Afraid of losing the film if searched, I took only the paper. Safer for now—but paper alone rarely wins a fistfight."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 10,
+        "scene": "Jan 2, 1991 · 02:55 · Basement Stairwell",
+        "situation": "Halfway up the steps, Kang checked his wristwatch beneath a bare yellow bulb. \"Twenty minutes are up, Doyoon. Hand over Reel 4—and the backup strip.\"\n\nIn his fist sat the yellow-taped decoy can from the front shelf. Wait—one strip of tape curled loose at the lid! Either he already peeked or he was seconds away.\n\nHis driver stepped firmly behind my shoulders.",
+        "visual_prompt": "1991 basement stairs showdown, shadowy film executive holding a yellow-taped film canister under harsh yellow stairwell bulb, muscular driver stepping behind tense young apprentice",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "stairs",
+          "confront",
+          "canister",
+          "night",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Bait Kang inside the darkroom claiming the real reel sits behind the fixer tanks",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "\"Sir, that's scrap NG! The real master is behind the fixer shelf inside!\"\n\nKang's eyes blazed as he stormed beneath the crimson light. \"Clever brat!\" The instant he crossed the threshold, I ducked outside and threw the main breaker switch. Total blackness swallowed the cellar!",
+            "flag": "trapped-kang"
+          },
+          {
+            "id": "10B",
+            "label": "Play scared and insist the yellow-taped can in his hand is the real Reel 4",
+            "tags": [
+              "순응"
+            ],
+            "stat_change": {
+              "health": -8,
+              "wealth": 0,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "My voice shook. \"That—that really is Reel 4.\"\n\nThe lid screeched open in the dark. \"Light-ruined junk! Think you can play me?\" His thick fist slammed straight into my collar."
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 11,
+        "scene": "Jan 2, 1991 · 03:12 · Corridor Outside Darkroom",
+        "situation": "Stumbling out of the pitch-black room soaked in sweat, Kang bellowed, \"This lunatic stole our reel! Call the cops—arrest him for theft!\"\n\nTwo early-shift senior technicians and the front-desk guard rushed halfway down the stairs at the shouting. No more private basement brawl—now every pair of eyes watched my hands.",
+        "visual_prompt": "1991 Chungmuro film lab corridor filled with startled coworkers and night security guard peering down stairs as furious executive points at young apprentice standing calm with notebook and film canister",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "crowd",
+          "confront",
+          "evidence",
+          "night"
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Expose Kang's million-won bribe and Chief Park locked on the roof in front of everyone",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 6
+            },
+            "outcome_text": "\"He offered me a million won to cut eighteen seconds off Reel 4—and Chief Park is locked in the roof boiler room for saying no!\"\n\nThe guard froze. \"Park is on the roof?!\"\n\nKang sputtered backwards. \"S-shut up! Proof? You have nothing!\" Too late—the whole stairwell swung straight to my side.",
+            "flag": "exposed-publicly"
+          },
+          {
+            "id": "11B",
+            "label": "Quietly tip off the guard to check the rooftop boiler room right away",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "\"Sir, check the roof behind the boiler door while I stall him here.\"\n\nThe guard nodded sharply and slipped back upstairs. Less noise—though Kang still wore half his smug grin."
+          }
+        ],
+        "echoes": [
+          {
+            "label": "Kang's signed memo pulled from Locker 314",
+            "line": "In my fist rested the handwritten order signed by Kang: 'Cut 18 sec · Pay 5M won.'",
+            "choice": {
+              "id": "11C",
+              "label": "Hold up Kang's signed memo and the master reel before everyone on the stairs",
+              "tags": [
+                "정직",
+                "과감"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "A senior tech whistled at the stamp. \"He actually signed that?!\" The guard grabbed the phone straight for the precinct.\n\nKang went sheet-white.",
+              "flag": "recorded-memo"
+            },
+            "flag": "found-negative"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 12,
+        "scene": "Jan 2, 1991 · 03:35 · Rooftop Boiler Room Door",
+        "situation": "I burst onto the roof beside the guard as icy wind stung my cheeks. A rusted brass padlock gripped the boiler door while Chief Park pounded from inside.\n\n\"Doyoon! Hurry! I'm freezing solid in here!\"\n\nTime to slot the right key into the stiff cylinder and twist it free before the theater courier truck rolled out.",
+        "visual_prompt": "1991 Seoul rooftop boiler room rusted steel door under chilly pre-dawn sky, frost on concrete, gloved hands turning brass key in stubborn padlock, distant city skyline dimly glowing",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "rooftop",
+          "key",
+          "rescue",
+          "dawn",
+          "cold"
+        ],
+        "interactive": {
+          "type": "key_turn",
+          "prompt": "Fit the key into the rusted padlock and turn to free Chief Park.",
+          "hint": "Slide the key in, then rotate the handle steadily.",
+          "data": {
+            "cue": "Rooftop boiler room door holding Chief Park"
+          },
+          "win": {
+            "text": "Screech, clack! The bolt gave way and a shivering Park tumbled out grinning. \"Attaboy, kid!\"",
+            "stat_change": {
+              "health": 2,
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "freed-park"
+          },
+          "lose": {
+            "text": "Numb fingers fumbled twice before the guard helped me pry the padlock loose.",
+            "stat_change": {
+              "health": -3
+            },
+            "flag": "freed-park"
+          },
+          "great": {
+            "text": "One crisp snap of the wrist! Park slapped my shoulder roaring with relief.",
+            "stat_change": {
+              "health": 3,
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "freed-park"
+          },
+          "skip": {
+            "text": "The guard busted the hasp open with a wrench to free Chief Park."
+          }
+        },
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Drape your jacket over Chief Park and hurry straight toward the theater",
+            "tags": [
+              "의리"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "\"Take it, Chief, I'm still warm.\" Park sniffled and shook his head. \"Idiot... soon as sunrise hits, ten bowls of hot soup are on me.\"\n\nEven the freezing roof air tasted clean."
+          },
+          {
+            "id": "12B",
+            "label": "Confirm Park is safe and race downstairs to block the driver",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -9,
+              "wealth": -1,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "By the time I skidded into the alley, red-and-blue patrol lights flashed at the corner. The driver killed the ignition and bolted into the dark on foot."
+          },
+          {
+            "id": "12C",
+            "label": "Hand Chief Park's old logbook straight to the detectives and projectionist",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-notebook"
+              ]
+            },
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "A full year of temperatures, signed stamps, and tonight's taped backup strip tumbled across the counter. Park whistled low. \"You grabbed that too? Kid, Kang doesn't have an inch left to wriggle!\"\n\nCheckmate.",
+            "flag": "handed-notebook"
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 13,
+        "scene": "Jan 2, 1991 · 04:40 · Back Alley of Myeongbo Theater",
+        "situation": "Blue siren lights sliced through the dawn haze as detectives hauled Kang away to Jungbu Precinct. Only one job remained: get the untouched Reel 4 print upstairs before the 7 a.m. screening.\n\nJiyeon dashed over grinning beneath the alley lamp. \"Doyoon! The director is chewing his nails off in the booth!\"",
+        "visual_prompt": "1991 Seoul Myeongbo Theater back alley before sunrise, blue police car lights fading down the street, assistant director woman smiling beside young darkroom apprentice holding silver 35mm film canister",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "alley",
+          "dawn",
+          "film",
+          "ally",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Hand the original Reel 4 directly to the director and ask him to inspect the cut",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "The silver canister passed cleanly into the director's hands. Jiyeon let out a long shaking laugh. \"Those eighteen seconds are going to blow the roof off this theater.\"\n\nFor once, the fixer smell on my fingertips felt crisp."
+          },
+          {
+            "id": "13B",
+            "label": "Pack the spare backup print beside it as insurance against projector jams",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -3,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "\"If the gate chews the strip, drop this one right in.\" The director squeezed my shoulder twice. \"Thank you. Your name goes straight on the end credits.\""
+          }
+        ],
+        "is_issue_event": false
+      },
+      {
+        "turn": 14,
+        "scene": "Jan 2, 1991 · 06:52 · Myeongbo Projection Booth",
+        "situation": "Pale orange daylight edged over Seoul's rooftops. Three hundred reporters and filmmakers murmured below while the carbon arc lamp warmed behind the booth glass.\n\nBefore the director stepped to the microphone, the studio head and detective tapped the booth door. \"Going public with this? We can leave the young apprentice's name off the record if you prefer.\"",
+        "visual_prompt": "1991 movie theater projection booth glowing with warm projector lamp, massive 35mm reel threaded and ready, director and detective looking at young apprentice standing beside seasoned lab supervisor, golden morning window light",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "theater",
+          "projector",
+          "dawn",
+          "crowd",
+          "justice"
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Sign the official report honestly alongside Chief Park with nothing hidden",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 2,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "Protecting one frame doesn't take a grand speech. I printed my name plain and steady beside Park's.\n\nThe projector lamp roared bright, 35mm sprockets clattered true, and the first screening of 1991 rolled without a single frame missing."
+          },
+          {
+            "id": "14B",
+            "label": "Politely ask to stay out of the papers and let the seniors handle the press",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "\"I only washed the film downstairs, sir. Let Park and the director speak.\"\n\nNo headlines—just another quiet shift under the crimson light tomorrow."
+          }
+        ],
+        "echoes": [
+          {
+            "label": "Kang's signed memo revealed during Turn 11",
+            "line": "Every lab technician and the night guard had already witnessed Kang's signed memo.",
+            "choice": {
+              "id": "14C",
+              "label": "Submit a formal statement signed by all seven lab witnesses",
+              "tags": [
+                "정직",
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 2,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "The detective scanned all seven signatures and nodded once. \"Airtight. Nobody upstairs can bury this now.\"\n\nApplause broke out right inside the booth.",
+              "flag": "full-testimony"
+            },
+            "flag": "recorded-memo"
+          }
+        ],
+        "is_issue_event": true
+      },
+      {
+        "turn": 15,
+        "scene": "Jan 2, 1991 · 08:45 · Chungmuro Soup Diner",
+        "situation": "Applause erupted from the dark auditorium hard enough to rattle the booth door. On the end credits, right under Chief Park's name, scrolled 'Lab Apprentice — Doyoon.'\n\nMorning steam swirled above two clay bowls of gukbap in a corner alley diner. Chief Park dropped extra radish kimchi onto my saucer with a crooked grin.\n\n\"Eat up. You didn't just save eighteen seconds last night—you saved our name on the door.\"",
+        "visual_prompt": "Morning sunlight streaming into cozy 1991 Seoul Chungmuro soup diner, steaming bowls of gukbap on worn wooden table, gruff older supervisor smiling warmly at tired happy young darkroom apprentice",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "morning",
+          "diner",
+          "warm",
+          "rest",
+          "hope"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Write 'Jan 2, 1991 · Reel 4 Clean' in the fresh logbook before lifting your spoon",
+            "tags": [
+              "정직"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "Before taking a sip, I inked the first line of the new year:\n\n'Jan 2, 1991. Segwang Lab Reel 4 delivered intact. Zero frames cut.'\n\nGolden sunlight flooded the diner window instead of crimson glass."
+          },
+          {
+            "id": "15B",
+            "label": "Say nothing and finish the hot broth quietly to thaw out the long night",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 6,
+              "wealth": 1,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "Words weren't needed. Hot broth warmed the chill right out of my chest. Tonight the red safelight in Chungmuro would flick back on. Enough said."
+          }
+        ],
+        "is_issue_event": false
+      }
+    ],
+    "secret_achievement": {
+      "id": "chungmuro-1991",
+      "title": "One Frame Saved Under Red Light",
+      "hint": "Keep the edit order notes and Locker 314 proof, and choose honest actions at least four times to guard those eighteen seconds.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "1991, First Screening Without a Single Cut",
+      "description": "Next morning's culture page ran a quiet, weighty column about Hanyang Pictures' kickback scheme—and the twenty-one-year-old apprentice who refused to slice eighteen seconds. With Park's old notebook and Kang's signed order, both Kang and the dock executive faced court while the film became the year's boldest word-of-mouth hit. Beside the darkroom door appeared a small wooden plaque: 'Hands that guard one frame guard the whole film.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 68,
+          "luck": 64
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-notebook"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "Keeper of Chungmuro's First Screening",
+        "description": "The film opened to packed houses, and by summer Chief Park entrusted Doyoon with the basement darkroom key ring. The scandal reshaped production contracts across Chungmuro. Decades later in the digital era, every January 2 dawn still brought back the sting of fixer fumes, the red safelight, and the first line logged inside an old worn notebook.",
+        "condition": {
+          "min_stats": {
+            "reputation": 64,
+            "luck": 60
+          }
+        }
+      },
+      "normal": {
+        "title": "A Quiet Night in Chungmuro",
+        "description": "The premiere wrapped without commotion, and rumors of the missing eighteen seconds faded down the alleys within weeks. Kang quietly switched studios while Doyoon kept working the night shift downstairs. Whenever a fresh roll rises under the red bulb, the echo of fists banging on that rooftop boiler door returns.",
+        "condition": {
+          "min_stats": {
+            "reputation": 38
+          }
+        }
+      },
+      "bad": {
+        "title": "Dawn of the Cut Eighteen Seconds",
+        "description": "Next day's brief notice blamed 'processing error requiring minor re-edit.' Nobody named who gave the order, and Doyoon packed his bag out of the basement darkroom. All that stayed inside his old apron pocket was one empty film canister cap still reeking of fixer.",
+        "condition": {
+          "min_stats": {
+            "health": 1
+          }
+        }
+      }
+    }
+  }
+}
