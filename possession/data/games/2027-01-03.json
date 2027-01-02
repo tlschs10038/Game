@@ -1,0 +1,1084 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2027-01-03",
+    "date": "2027-01-03",
+    "generated_at": "2027-01-02T23:12:00+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "ko-KR"
+  },
+  "seo_meta": {
+    "page_title": "1982년 서울 동대문, 야간 전광판을 지키는 막내 조작원",
+    "meta_description": "1982년 1월 3일 밤 동대문야구장 외야 수동 전광판. 신춘 친선경기 생중계까지 10시간 남았는데, 잠긴 배전함에 아직 시작도 안 한 9회말 점수판 4대3이 걸려 있었다.",
+    "keywords": [
+      "1982년 동대문야구장",
+      "수동 전광판",
+      "야구 미스터리",
+      "조작원",
+      "시대 빙의"
+    ],
+    "og_title": "1982년 서울 동대문, 야간 전광판을 지키는 막내 조작원",
+    "og_description": "1982년 밤 11시, 동대문야구장 외야 2층 나무통. 사라진 수석 전기반장, 몰래 물린 붉은 전선, 그리고 아직 안 한 경기의 9회말 점수판.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/?date=2027-01-03"
+  },
+  "sns_promo_post": {
+    "text": "1982년 겨울 밤, 동대문야구장 수동 전광판 안. 내일 아침 생중계까지 10시간 남았는데, 잠긴 배전함에 아직 시작도 안 한 9회말 4:3 점수판과 정체불명의 전선이 물려 있었다. #살아본적없는오늘 #동대문야구장 #1982년",
+    "hashtags": [
+      "#살아본적없는오늘",
+      "#동대문야구장",
+      "#1982년"
+    ]
+  },
+  "game_data": {
+    "era_title": "1982년 서울 동대문, 야간 전광판을 지키는 막내 조작원",
+    "era_hook": "생중계까지 열 시간. 잠긴 배전함에 아직 시작도 안 한 9회말 점수판 4:3이 물려 있었다.",
+    "era_intro": "1982년 1월 3일 밤 열한 시, 서울 동대문야구장 외야 수동 전광판 2층. 찬 바람이 낡은 나무판 틈으로 윙윙 파고들고, 손등이 벌겋게 트도록 난로 옆을 못 떠나는 겨울 밤이다.\n\n나는 스물한 살 막내 조작원 태우다. 삐걱거리는 레일을 밀어 나무 숫자판과 전구 스위치를 맞추는 게 내 밥줄이다. 내일 아침 열 시, 서울 해치 대 인천 물결 신춘 자선 친선경기 생중계 전까지 시범 점등을 끝내야 한다.\n\n그런데 영 이상하다. 따뜻한 율무차 타 오겠다며 사다리를 내려간 수석 박 반장님이 사십 분째 감감무소식이다. 내야 불도 반쯤 꺼져 있고, 그라운드 쪽에선 발소리 하나 안 들린다.\n\n얼어붙은 스위치 판에 기댔다가 뚜껑이 덜컥 열린 순간, 등골이 서늘해졌다. 잠겨 있어야 할 9회말 예비 칸에 아직 시작도 안 한 점수 `4 : 3` 나무판이 꽂혀 있고, 볼카운트 전구 뒤로 시뻘건 낯선 전선 한 가닥이 몰래 물려 있었다.",
+    "era_visual_style": "1982 Seoul Dongdaemun baseball stadium manual wooden scoreboard interior at winter night, glowing amber bulbs and painted wooden number tiles, cold breath, retro noir mystery thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1982년 동대문야구장",
+      "수동 전광판",
+      "야구 미스터리"
+    ],
+    "starting_stats": {
+      "health": 39,
+      "wealth": 35,
+      "luck": 38,
+      "reputation": 36
+    },
+    "game_over_reason": "꺼져 버린 전광판 뒤에서 뒤바뀐 승부의 책임은 늘 제일 먼저 막내 조작원에게 돌아온다.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "1982년 1월 3일 23:05 · 외야 전광판 철제 사다리 위",
+        "situation": "붉은 전선 끝은 전광판 뒤쪽이 아니라 외야 조명탑으로 가늘게 이어져 있었다. 누군가 볼카운트 불빛을 신호등처럼 써서 밖으로 사인을 빼돌리려 한 셈이다.\n\n\"끼익, 쾅!\"\n\n바로 그때 아래쪽 철문이 거칠게 울렸다. \"태우야, 나야. 경기위원회 윤 실장. 잠깐 올라가도 되냐?\"\n\n윤 실장이 밤 열한 시 넘어 외야 구석까지 찾아올 일이 뭐가 있단 말인가. 게다가 쇠사다리가 울릴 때마다 무거운 발소리 하나가 더 뒤따라왔다.",
+        "visual_prompt": "1982 Korean baseball stadium outer scoreboard steel ladder at winter night, young operator peering down from wooden hatch holding red wire, shadows of two men climbing up with flashlight",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "stadium",
+          "scoreboard",
+          "wire",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "붉은 전선을 나무판 뒤에 숨기고 빗장만 반쯤 걸어 상대를 떠본다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "윤 실장이 손전등을 쓱 훑더니 싱긋 웃었다. \"고생 많네. 박 반장은 아랫방에서 허리 삐끗해서 좀 쉬어. 점검표만 내놓고 먼저 내려가라.\"\n\n그의 코트 주머니에서 동판 열쇠가 찰그랑거렸다. 허리 삐끗했다던 박 반장님이 늘 차고 다니던 그 열쇠였다.",
+            "flag": "spotted-key"
+          },
+          {
+            "id": "1B",
+            "label": "문을 활짝 열고 붉은 전선 정체를 대놓고 따져 묻는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "윤 실장이 눈을 찌푸리며 씩 웃었다. \"막내가 눈치가 너무 빠른데? 이거 방송국 시험선이야. 괜히 만져서 생중계 사고 내지 마라.\"\n\n말은 그렇게 해도 뒤에 선 사내의 눈빛이 매섭게 내 손목을 훑고 지나갔다.",
+            "flag": "confronted-yoon"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "1982년 1월 3일 23:22 · 배전함 뒤 기름때 낀 점검표",
+        "situation": "윤 실장은 야간 경비 아저씨가 부르는 척하며 잠시 아래층으로 내려갔다. 5분도 안 돼 다시 올라올 게 뻔했다.\n\n그때 배전함 문 안쪽에 겹쳐 붙은 낡은 기름종이 점검표가 눈에 띄었다. 박 반장님이 급히 문질러 덮어 둔 듯 구석에 검은 구두약과 기름때가 잔뜩 묻어 있었다. 그 밑에 희미하게 찍힌 파란 볼펜 숫자가 보였다.",
+        "visual_prompt": "Close up of greasy electrical breaker panel maintenance chart inside 1982 wooden scoreboard, faint blue handwritten code hidden under oil smudges, dim amber bulb",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "panel",
+          "chart",
+          "clue",
+          "night",
+          "oil"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "기름때가 묻은 점검표를 문질러 숨겨진 번호를 읽어 내라.",
+          "hint": "마우스나 손가락으로 검은 얼룩 위를 쓱쓱 문질러 보세요.",
+          "data": {
+            "text": "예비 차단기 · 비밀함 번호 409",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "기름때가 벗겨지며 '예비 차단기 · 비밀함 번호 409'가 선명히 드러났다. 박 반장님이 남긴 진짜 신호였다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "saw-409"
+          },
+          "lose": {
+            "text": "종이가 조금 찢어졌지만 끝자리에 9라는 숫자가 얼핏 비쳤다. 어쩐지 기분이 찜찜했다.",
+            "stat_change": {
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "2A",
+            "label": "점검표 숫자를 손바닥에 몰래 베껴 적고 원래대로 덮어 둔다",
+            "tags": [
+              "신중",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "차갑게 식은 볼펜 잉크가 손바닥에 스며들었다. 1분쯤 뒤 윤 실장이 올라왔지만, 그는 구겨진 점검표를 그냥 스쳐 지나갔다.\n\n적어도 한 발짝은 내가 먼저 앞섰다.",
+            "flag": "memorized-409"
+          },
+          {
+            "id": "2B",
+            "label": "예비 차단기 쪽으로 기어 들어가 붉은 전선 끝을 먼저 잘라 버린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "퍽, 하고 작은 불꽃이 튀었다. 다행히 전체 전기는 안 나갔지만, 매캐한 고무 탄 냄새가 좁은 나무통 안에 훅 퍼져 버렸다.\n\n윤 실장이 올라오기 전에 부채질하듯 손바닥으로 연기를 날려야 했다.",
+            "flag": "cut-wire-early"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "1982년 1월 3일 23:40 · 외야 그라운드 아래 쪽문",
+        "situation": "창문 틈으로 아래를 내려다보니 야간 경비 김 아저씨가 순찰등을 들고 서성이고 있었다. 아까 윤 실장 뒤를 따라왔던 덩치 큰 사내가 구장 밖 공중전화 부스에서 쉴 새 없이 동전을 넣고 있었다.\n\n그때 뒤편 환기구 너머로 쉰 목소리가 들렸다. \"태우야... 나 여기 있다.\" 박 반장님이었다. 바깥 창고 쪽에서 쇠창살을 툭툭 치고 있었다.",
+        "visual_prompt": "1982 Korean baseball stadium exterior brick wall storage window at cold night, trapped older electrician gripping iron bars whispering to young operator through vent",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "night",
+          "stadium",
+          "window",
+          "ally",
+          "rescue"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "전광판 옆 비상 줄사다리를 내려 김 아저씨에게 신호를 보낸다",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "손전등을 세 번 깜빡이자 김 아저씨가 눈치를 채고 창고 쪽으로 달려갔다. \"어이쿠, 박 반장님! 누가 밖에서 자물쇠를 걸었습니까?\"\n\n든든한 아군이 한 명 늘었다.",
+            "flag": "alerted-guard"
+          },
+          {
+            "id": "3B",
+            "label": "내 옷 안주머니에 있던 구장 비상봉투 열쇠로 창고 앞까지 직접 뛰어간다",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "얼어붙은 계단을 뛰어 내려오다 정강이를 호되게 찧었다. 그래도 씩씩거리며 자물쇠를 풀자 박 반장님이 내 어깨를 꽉 쥐었다. \"고맙다, 막내야!\"",
+            "flag": "freed-chief-fast"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "1982년 1월 3일 23:55 · 외야 1층 기자실 옆 창고",
+        "situation": "간신히 풀려난 박 반장님이 코트를 털며 낮게 읊조렸다. \"윤 실장 놈이 외야 전광판 3번 구멍으로 불법 사설 판돈 사인을 빼돌리려 한다. 게다가 심판실에 넘길 경기 공식표랑 가짜 기록표를 통째로 바꿔치기해 놨어.\"\n\n반장님이 쭈뼛거리던 내 손에 낡은 누런 봉투 하나를 꾹 쥐여 줬다. \"네가 그나마 똑바르다. 이 안엔 협회 봉인 경기표 원본이랑 내가 일 년 내내 적은 배선 일지가 들어 있어. 내일 아침까지 절대 뺏기지 마.\"",
+        "visual_prompt": "1982 baseball stadium storage room under warm hanging lamp, relieved older chief electrician handing sealed manila envelope to young operator in winter jacket",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "envelope",
+          "storage",
+          "night",
+          "ally",
+          "evidence"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "봉투 봉인 상태를 꼼꼼히 확인하고 작업 점퍼 안쪽 깊숙이 숨긴다",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "봉인 도장이 말끔했다. 점퍼 안주머니에 쏙 넣으니 묵직한 종이 뭉치가 가슴팍에 든든히 닿았다. 박 반장님이 빙긋 웃었다. \"그래, 꼭 쥐고 있어라.\"",
+            "flag": "kept-envelope"
+          },
+          {
+            "id": "4B",
+            "label": "원본 봉투 대신 사본만 만들어 두고 진짜는 방송국 중계차 쪽으로 먼저 뛰어가 맡긴다",
+            "tags": [
+              "과감",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "찬 바람을 가르며 중계차 문 앞까지 갔지만, 담당 PD는 새벽에나 온다며 스태프가 문을 닫아 버렸다. 빈손으로 돌아오는 길에 찬 땀만 줄줄 흘렀다.",
+            "flag": "tried-van-early"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 00:15 · 경기위원회 야간 접수실",
+        "situation": "자정이 지나자 중계 리허설용 공식 배정표 확인 마감 시간이 닥쳤다. 접수대 위에는 수동 전광판 교체 확인서 한 장이 놓여 있었다.\n\n잠깐 화장실에 다녀온다던 윤 실장 자리에 붉은 인주가 열려 있고, 도장 찍을 빈칸 옆에 연필로 희미하게 '전광판 교대 인계 완료'라고 적혀 있었다. 이 도장을 제대로 찍어 두면 적어도 오늘 밤 공식 담당자 기록이 내 쪽에 남는다.",
+        "visual_prompt": "1982 Korean stadium committee office desk at midnight, official paper form under desk lamp with red ink pad and wooden stamp waiting to be pressed accurately",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "desk",
+          "stamp",
+          "form",
+          "midnight",
+          "office"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "확인 칸 정중앙에 맞춰 공식 인계 도장을 똑바로 찍어라.",
+          "hint": "도장을 점선 원 위로 옮긴 뒤 힘 게이지가 중간일 때 꾹 누르세요.",
+          "data": {
+            "x": 0.56,
+            "y": 0.52,
+            "pressLabel": "확인 도장 찍기"
+          },
+          "win": {
+            "text": "붉은 인주가 번짐 없이 딱 들어맞았다. 이제 아무도 나를 무단 침입자로 몰아세울 수 없다.",
+            "stat_change": {
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "clean-stamp",
+            "item": "mk-badge"
+          },
+          "lose": {
+            "text": "조금 삐뚤어졌지만 글씨는 알아볼 수 있었다. 서두르느라 손끝에 빨간 인주가 묻었다.",
+            "stat_change": {
+              "reputation": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "도장 찍은 사본 한 장을 접어 박 반장님과 나눠 보관한다",
+            "tags": [
+              "신중",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "먹지 사본을 곱게 접어 나눠 챙기자 마음이 한결 놓였다. 박 반장님이 엄지를 치켜세웠다. \"서류가 있어야 큰소리친다.\"",
+            "flag": "copied-receipt"
+          },
+          {
+            "id": "5B",
+            "label": "윤 실장 책상 서랍을 쓱 열어 그의 수첩까지 훑어본다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "서랍 안에서 두툼한 현금 봉투와 공중전화 번호가 적힌 쪽지를 봤다. 훔쳐본 건 찜찜했지만, '4대3 · 9회말 신호'라는 낙서는 확실히 기억했다.",
+            "flag": "peeked-drawer"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 00:40 · 본부석 뒤 복도",
+        "situation": "복도 끝에서 갑자기 불빛이 확 비쳤다. 윤 실장과 아까 공중전화 앞에 있던 덩치 사내였다.\n\n\"어이, 막내. 여기서 뭐 하냐?\" 윤 실장이 내 앞을 턱 가로막았다. 코트를 털며 다가온 그의 목소리가 낮고 끈적했다. \"솔직히 말하자. 2층 나무판 손댄 거 네가 아니라 박 반장이라고만 써 줘. 그럼 이 백만 원 수표에 네가 평생 만지기 힘든 자리까지 챙겨 주마.\"",
+        "visual_prompt": "Dimly lit 1982 stadium hallway at night, slick executive in dark coat holding white envelope confronting young scoreboard operator cornered near concrete pillar",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "hallway",
+          "bribe",
+          "confrontation",
+          "night",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "수표를 단호하게 밀쳐 내고 박 반장님과 함께 정식 보고하겠다고 맞선다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "윤 실장의 미소가 싹 사라졌다. \"건방진 녀석, 아침에 후회하지 마라.\"\n\n하지만 등 뒤쪽 계단에서 김 아저씨의 기침 소리가 들리자 그는 헛기침만 남기고 재빨리 물러났다.",
+            "flag": "refused-bribe"
+          },
+          {
+            "id": "6B",
+            "label": "생각할 시간을 달라며 수표 번호만 얼핏 외워 두고 자리를 피한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "\"생각 잘해라. 아침 여섯 시까지다.\" 윤 실장은 득의양양하게 돌아섰다. 수표 앞자리 숫자는 머리에 박혔지만, 어쩐지 뒷맛이 쓰고 찜찜했다.",
+            "flag": "stalled-bribe"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 01:25 · 전광판 아래 기록 정리함",
+        "situation": "잠시 뒤 박 반장님이 기록함 보따리를 통째로 들고 올라왔다. \"윤 실장이 급히 뭉개 버린 기록지들이야. 정상 경기표랑 대기 교체표, 위조된 가짜 전표가 다 뒤섞였어.\"\n\n아침 리허설 전까지 정확히 가려내지 않으면 생중계 화면에 엉뚱한 선수 이름과 조작된 점수가 올라가고 만다.",
+        "visual_prompt": "Wooden table inside scoreboard booth scattered with 1982 baseball lineup cards, yellow telegrams, and red-stamped ledger sheets under warm desk lamp",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "cards",
+          "sort",
+          "desk",
+          "night",
+          "records"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "뒤섞인 경기 기록 카드 4장을 알맞은 함에 정확히 나눠 넣어라.",
+          "hint": "카드를 끌어(또는 누른 뒤 함을 눌러) 해당 칸에 넣으세요.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "ok",
+                "label": "정상 기록",
+                "icon": "✔"
+              },
+              {
+                "id": "wait",
+                "label": "확인 대기",
+                "icon": "?"
+              },
+              {
+                "id": "fake",
+                "label": "위조 의심",
+                "icon": "!"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "서울 해치 선발표",
+                "note": "협회 직인 정상",
+                "bin": "ok"
+              },
+              {
+                "id": "c2",
+                "label": "예비 점수판 4:3",
+                "note": "경기 전 사전 작성",
+                "bin": "fake"
+              },
+              {
+                "id": "c3",
+                "label": "인천 물결 투수 교체",
+                "note": "감독 서명 누락",
+                "bin": "wait"
+              },
+              {
+                "id": "c4",
+                "label": "외야 3번 신호 메모",
+                "note": "붉은 전선 배선 일치",
+                "bin": "fake"
+              }
+            ]
+          },
+          "win": {
+            "text": "네 장 모두 한 치 오차 없이 분류됐다. 위조 의심 두 장이 딱 맞물리며 윤 실장의 판이 드러났다.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "sorted-records"
+          },
+          "lose": {
+            "text": "카드 한 장이 미끄러져 섞이는 바람에 다시 확인하느라 진을 뺐다.",
+            "stat_change": {
+              "health": -1,
+              "reputation": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "위조 의심 카드 두 장을 묶어 공식 기록봉투 겉면에 테이프로 붙여 둔다",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "누가 봐도 한눈에 알 수 있게 정리가 끝났다. 박 반장님이 고개를 끄덕였다. \"아주 깔끔하다. 이제 결정적 한 방만 남았어.\"",
+            "flag": "tagged-fakes"
+          },
+          {
+            "id": "7B",
+            "label": "혹시 몰라 위조 카드를 난로 옆 쇠통에 넣어 태워 흔적을 줄인다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "재가 훅 날려 눈을 찔렀다. 깔끔해진 것 같았지만, 박 반장님이 씁쓸하게 혀를 찼다. \"아이고, 증거를 태우면 내 말은 누가 믿냐?\"",
+            "flag": "burned-card"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 02:10 · 전광판 꼭대기 조명 레일",
+        "situation": "잠시 숨을 돌리던 중, 뚝뚝 떨어지던 고드름 소리가 뚝 멎더니 전광판 위쪽 메인 전등 절반이 팍 나가 버렸다. 누군가 1층 배전반 쪽 메인 퓨즈를 뺀 것이다.\n\n어둠 속에서 매서운 바람이 몰아쳤고, 아랫층 계단으로 쇠파이프를 끈 듯한 발소리가 또각또각 올라오고 있었다.",
+        "visual_prompt": "Top steel catwalk of 1982 baseball stadium scoreboard plunging into sudden darkness during icy winter night, single flashlight beam cutting through frost",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "darkness",
+          "catwalk",
+          "night",
+          "sabotage",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "박 반장님 손전등 불빛을 따라 비상 발전기 선으로 전광판 등만 급히 살린다",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "윙, 하고 묵직한 모터가 돌면서 붉은 경고등과 숫자판 불빛이 환하게 되살아났다! 그 빛에 놀란 계단 위 그림자가 황급히 아래로 뛰어 내려갔다.",
+            "flag": "restored-backup-light"
+          },
+          {
+            "id": "8B",
+            "label": "어둠 속에 숨어 들어온 사내의 얼굴과 구두 자국을 조용히 살펴 둔다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "불빛은 늦게 돌아왔지만, 낡은 군화 굽 모양과 왼손에 감긴 파란 붕대를 똑똑히 봤다. 아까 윤 실장 뒤에 서 있던 바로 그 덩치였다.",
+            "flag": "identified-henchman"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "1982년 1월 4일 02:50 · 예비 차단기 비밀 철함 앞",
+        "situation": "발소리가 완전히 잦아든 뒤, 박 반장님이 판자 뒤에서 작은 녹슨 철함을 끌어냈다. \"윤 실장이 지난주부터 몰래 숨겨 둔 조작 지시서랑 판돈 장부가 여기 있어. 근데 놈이 번호를 바꿔 놨어.\"\n\n세 자리 다이얼 자물쇠가 눈앞에서 반짝였다. 아까 2턴 점검표에서 문질러 읽은 그 번호가 머릿속에 스쳤다.",
+        "visual_prompt": "Rusted green steel lockbox hidden behind wooden scoreboard panel in 1982, close up on three-digit brass combination dial under flashlight beam",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "lockbox",
+          "dial",
+          "secret",
+          "night",
+          "clue"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "세 자리 자물쇠를 돌려 비밀 철함을 열어라.",
+          "hint": "2턴 기름때 점검표에서 읽은 숫자를 떠올려 보세요.",
+          "data": {
+            "answer": "409",
+            "clue": "예비 차단기 점검표에 적힌 세 자리"
+          },
+          "win": {
+            "text": "딸깍! 녹슨 걸쇠가 경쾌하게 열리며 안쪽에서 누런 조작 지시서와 판돈 장부가 튀어나왔다.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "found-ledger"
+          },
+          "lose": {
+            "text": "다이얼이 헛돌며 쇳소리만 크게 났다. 반장님이 쇠지레로 힘껏 틈을 벌려 겨우 문짝을 뜯어냈다.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "장부에 적힌 '9회말 4:3'과 전광판 3번 배선 코드를 소리 내어 읽으며 꼼꼼히 대조한다",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "장부 한가운데 윤 실장의 친필 사인과 도장, 그리고 외야 공중전화 번호까지 줄줄이 적혀 있었다. 빼도 박도 못할 물증이었다.",
+            "flag": "verified-ledger"
+          },
+          {
+            "id": "9B",
+            "label": "장부만 따로 챙겨 숨기고 나머지는 원래대로 닫아 윤 실장을 속인다",
+            "tags": [
+              "과감",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "대신 옛날 구형 전표 뭉치를 끼워 넣어 두니 감쪽같았다. 그래도 막판에 들키지 않도록 조심해야 했다.",
+            "flag": "swapped-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 03:45 · 동대문야구장 정문 경비실",
+        "situation": "새벽 세 시 사십오 분, 중계차 엔지니어들과 경기위원회 임 국장이 일찍 도착해 커피를 마시고 있었다. 창밖으로 입김이 하얗게 피어올랐다.\n\n임 국장이 고개를 갸웃하며 나를 불렀다. \"태우 군, 아까 윤 실장이 밤에 전광판 점검이 다 끝났다고 보고하던데? 그런데 왜 아직 외야에 붉은 작업등이 켜져 있나?\"",
+        "visual_prompt": "1982 Korean stadium security guard room before dawn, steaming paper cups, senior committee director in overcoat questioning young operator while headlights arrive outside",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "dawn",
+          "guardroom",
+          "meeting",
+          "stadium",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "잠시만 외야 2층으로 직접 모시고 가고 싶다며 임 국장에게 조용히 사실부터 알린다",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "내 말투가 심상치 않았는지 임 국장의 눈이 커졌다. \"뭐? 불법 배선에 박 반장을 가뒀다고? 당장 중계차 PD도 같이 부르게!\"\n\n분위기가 단숨에 우리 쪽으로 기울었다.",
+            "flag": "briefed-director"
+          },
+          {
+            "id": "10B",
+            "label": "먼저 방송국 마이크가 켜지는 아침 리허설 때 한꺼번에 터뜨리려 지금은 얼버무린다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "임 국장은 찜찜한 눈으로 고개를 끄덕이고 돌아섰다. 크게 터뜨리면 통쾌하겠지만, 윤 실장이 먼저 손을 쓸 틈을 남겨 둔 셈이다.",
+            "flag": "waited-for-live"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 05:10 · 외야 전광판 아래 그라운드",
+        "situation": "여명이 붉게 깔리기 시작할 무렵, 윤 실장이 양복 깃을 세우고 임 국장과 스태프들 앞에 나타났다. 그는 씩 웃으며 내 쪽을 가리켰다.\n\n\"국장님, 밤사이 전광판에 웬 낯선 전선이 물려 있더랍니다. 조사해 보니 저 막내 조작원이 혼자 실수를 덮으려다 박 반장까지 오해하게 만든 것 같습니다.\"\n\n뻔뻔하기 짝이 없었다. 스태프들의 시선이 일제히 내 얼굴에 꽂혔다.",
+        "visual_prompt": "Dawn light spilling over frosty 1982 Seoul baseball diamond, slick executive pointing accusingly at young scoreboard operator in front of skeptical officials and TV crew",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "dawn",
+          "field",
+          "accusation",
+          "crowd",
+          "crisis"
+        ],
+        "echoes": [
+          {
+            "label": "9턴에 확보한 비밀 철함의 조작 지시서와 판돈 장부",
+            "line": "이미 내 손에는 윤 실장의 친필 사인과 '9회말 4:3'이 선명한 판돈 장부가 있었다.",
+            "choice": {
+              "id": "11C",
+              "label": "스태프와 임 국장 앞에서 윤 실장의 친필 장부와 배선 코드를 높이 펼쳐 보인다",
+              "tags": [
+                "정직",
+                "과감"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "장부를 넘겨 본 임 국장의 얼굴이 시뻘겋게 달아올랐다. \"윤 실장! 이게 자네 글씨 아니야!\" 중계차 PD까지 카메라 플래시를 터뜨렸다.\n\n윤 실장의 입술이 바짝 말라붙었다.",
+              "flag": "exposed-ledger"
+            },
+            "flag": "found-ledger"
+          }
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "박 반장님과 김 아저씨의 목격 증언부터 차분히 꺼내 놓는다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "김 아저씨가 굳게 닫혀 있던 창고 자물쇠를 들어 보이자 윤 실장의 변명이 흔들렸다. 하지만 결정적인 한 방을 기다리는 눈초리들이 남아 있었다.",
+            "flag": "called-witness"
+          },
+          {
+            "id": "11B",
+            "label": "전광판 뒤 붉은 전선이 외야 조명탑으로 이어진 현장을 직접 올라가 보자고 외친다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "스태프 셋이 쫓아 올라가 붉은 전선을 두 눈으로 확인했다. \"세상에, 이게 방송용 선이라고? 말도 안 됩니다!\" 탄성이 터져 나왔다.",
+            "flag": "showed-wire"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 06:20 · 본부석 심판 대기실",
+        "situation": "경찰에 연락할지 말지를 두고 임 국장이 망설였다. 윤 실장은 끝까지 발뺌하며 \"누가 내 이름으로 장난을 친 겁니다! 협회 공식 봉인 경기표는 내 사무실 금고에 멀쩡히 있어요!\"라고 큰소리를 쳤다.\n\n그 순간 심판 대기실 문이 조용히 열렸다. 이제 진짜 원본을 꺼낼 차례였다.",
+        "visual_prompt": "1982 stadium umpire waiting room in early morning light, tense standoff across wooden table with officials, defiant executive, and young operator reaching inside jacket",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "morning",
+          "umpire",
+          "table",
+          "standoff",
+          "climax"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "지금까지 적은 시간별 메모와 배선 사진을 차근차근 대조해 설명한다",
+            "tags": [
+              "신중",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "시각과 위치가 빈틈없이 맞물리자 심판위원장이 고개를 끄덕였다. 윤 실장의 콧대가 조금씩 꺾이기 시작했다.",
+            "flag": "explained-timeline"
+          },
+          {
+            "id": "12B",
+            "label": "전광판 전원 스위치를 바로 내린 채 경찰이 올 때까지 아무도 못 만지게 막는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "어수선한 실랑이가 벌어졌지만 윤 실장이 증거를 건드릴 기회는 완전히 틀어막았다. 생중계 시간이 다가올수록 마음만 바빠졌다.",
+            "flag": "blocked-panel"
+          },
+          {
+            "id": "12C",
+            "label": "품속에서 박 반장님의 봉인 누런 봉투를 꺼내 협회 원본 경기표와 일 년 치 배선 일지를 통째로 넘긴다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-badge"
+              ]
+            },
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "빨간 협회 봉인이 살아 있는 원본 경기표와 일 년 치 배선 기록이 탁자 위로 쏟아졌다. 윤 실장이 뒤로 주춤 물러섰다. \"아니, 저게 왜 네 손에...!\"\n\n박 반장님이 씨익 웃으며 내 어깨를 툭 쳤다. \"잘 지켰다, 막내야. 판이 완전히 뒤집혔어!\"",
+            "flag": "handed-envelope"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "1982년 1월 4일 09:42 · 외야 수동 전광판 최종 리허설",
+        "situation": "경찰이 윤 실장과 덩치 사내를 데려간 뒤, 경기장엔 금세 활기가 되살아났다. 그런데 밤새 뜯어낸 불법 배선 탓인지 생중계 18분 전, 메인 전광판 전압 바늘이 붉은 선 끝까지 덜덜 떨며 흔들렸다.\n\n\"태우야! 전압 못 잡으면 전구 다 터진다! 지금 딱 맞춰야 해!\" 박 반장님이 아래에서 목청껏 외쳤다.",
+        "visual_prompt": "Inside 1982 stadium scoreboard booth moments before morning live broadcast, sunlight streaming through slats onto rattling voltage meter dial and glowing amber switchboard",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "morning",
+          "voltage",
+          "meter",
+          "broadcast",
+          "climax"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "흔들리는 전광판 전압 바늘을 초록 안전 구간에 정확히 멈춰라.",
+          "hint": "바늘이 가운데 안전 칸에 들어오는 순간 버튼을 누르세요.",
+          "data": {
+            "target": 0.54,
+            "span": 0.16,
+            "period": 2100
+          },
+          "win": {
+            "text": "틱! 바늘이 딱 안전선 중앙에 멎었다. 전광판 전체에 따뜻한 황금빛 숫자가 일제히 환하게 켜졌다.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "stable-power"
+          },
+          "lose": {
+            "text": "한 박자 늦어 예비 퓨즈 하나가 나갔다. 그래도 박 반장님이 서둘러 갈아 끼워 간신히 불을 살렸다.",
+            "stat_change": {
+              "health": -1,
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "붉은 불법 전선 자리는 깨끗이 절연 테이프로 감고 양쪽 0:0 나무판을 새로 건다",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "아무 조작도 없는 깨끗한 `0 : 0`이 동대문 아침 하늘 아래 우뚝 섰다. 관중석에 일찍 들어온 어린이들이 박수를 쳤다.",
+            "flag": "clean-zero"
+          },
+          {
+            "id": "13B",
+            "label": "중계 카메라가 비추기 직전 전구 테스트로 경기장 전체에 웅장한 파도타기 점등을 넣는다",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "전구들이 순서대로 반짝이자 본부석에서 환호성이 터졌다. 박 반장님이 혀를 찼지만 입가는 찢어질 듯 웃고 있었다. \"야, 간도 크다.\"",
+            "flag": "light-show"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 10:00 · 신춘 자선 친선경기 플레이볼",
+        "situation": "관중석을 가득 메운 겨울 코트 차림의 팬들 앞에서 드디어 '플레이볼!' 구호가 울려 퍼졌다. 경기가 시작되자 임 국장이 외야 사다리 아래까지 걸어와 정식 진술서에 서명을 부탁했다.\n\n\"이 사건, 그냥 묻어 둘 건지 아니면 공식 기록에 똑똑히 남길 건지 태우 군 뜻도 듣세.\"",
+        "visual_prompt": "Bright sunny winter morning 1982 Dongdaemun baseball stadium packed crowd, scoreboard shining crisp 0-0 above green outfield grass as players run out",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "morning",
+          "stadium",
+          "crowd",
+          "baseball",
+          "resolution"
+        ],
+        "echoes": [
+          {
+            "label": "11턴에 공개한 윤 실장의 친필 판돈 장부",
+            "line": "이미 중계차와 임 국장 모두가 윤 실장의 친필 판돈 장부를 확인하고 사본까지 확보한 상태였다.",
+            "choice": {
+              "id": "14C",
+              "label": "박 반장님·김 아저씨 서명까지 묶어 공정 경기 공식 진술서로 제출한다",
+              "tags": [
+                "정직",
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 2,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "세 사람의 또렷한 서명이 나란히 찍힌 진술서를 받아 든 임 국장이 굳게 악수했다. \"덕분에 우리 야구가 깨끗한 첫발을 뗐네.\"\n\n그 순간 초구 스트라이크 콜이 시원하게 울렸다.",
+              "flag": "full-report"
+            },
+            "flag": "exposed-ledger"
+          }
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "오늘 밤 일어난 일을 있는 그대로 상세히 적어 협회에 공식 제출한다",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "누구의 이름도 빼거나 덧칠하지 않은 보고서가 완성됐다. 박 반장님이 뿌듯하게 고개를 끄덕였다. \"역시 사람 손이 정직해야 판이 산다.\"",
+            "flag": "filed-report"
+          },
+          {
+            "id": "14B",
+            "label": "윤 실장 처벌만 확실히 하고 구단 사기는 흔들리지 않도록 기사화는 아껴 달라고 청한다",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "임 국장이 잠시 생각하다 고개를 끄덕였다. \"선수들과 팬들 마음부터 챙기는구나. 좋네, 그렇게 처리하지.\"",
+            "flag": "quiet-closure"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "1982년 1월 4일 13:15 · 경기 종료 후 외야 전광판 나무통",
+        "situation": "짜릿한 9회말 끝내기 없이 정정당당한 3 대 2 승부로 경기가 끝났다. 텅 빈 외야에 석양빛이 길게 내려앉자, 박 반장님이 따뜻한 보온병 뚜껑을 따서 율무차 한 잔을 건넸다.\n\n\"이봐, 막내야. 내일부턴 저 9회말 숫자판 열쇠, 네가 직접 차고 다녀라.\" 박 반장님이 웃으며 작은 황동 열쇠 하나를 내 손바닥에 올려놓았다.",
+        "visual_prompt": "Warm late afternoon sunlight streaming inside 1982 wooden baseball scoreboard booth, final score 3-2 glowing gently, older chief handing small brass key and steaming cup to smiling young operator",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "sunset",
+          "scoreboard",
+          "tea",
+          "key",
+          "ending"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "황동 열쇠를 꼭 쥐고 내일 쓸 새 나무 숫자판을 반듯하게 닦아 둔다",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "마른 걸레로 닦은 숫자판에서 햇살이 반짝였다. 밤새 시렸던 손끝이 따뜻한 율무차 기운으로 금세 녹아내렸다.\n\n어제보다 훨씬 단단해진 하루였다.",
+            "flag": "accepted-key"
+          },
+          {
+            "id": "15B",
+            "label": "다음 시즌엔 더 빠르고 투명한 전광판 배선도를 새로 그려 두겠다고 웃으며 다짐한다",
+            "tags": [
+              "신중",
+              "과감"
+            ],
+            "stat_change": {
+              "health": 6,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "\"오, 벌써 반장 자리 넘보네!\" 박 반장님이 호탕하게 웃었다. 동대문야구장의 겨울 오후는 유난히 포근했다.",
+            "flag": "planned-upgrade"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "dongdaemun-1982",
+      "title": "0대0에서 지킨 겨울 승부",
+      "hint": "봉인된 누런 봉투와 409번 비밀 철함 장부를 확보하고 정직한 선택을 네 번 이상 쌓아 정정당당한 첫 경기를 지켜 내면 된다.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "1982년, 조작 없는 겨울 첫 플레이볼",
+      "description": "이튿날 아침 신문 스포츠면 한 귀퉁이에 동대문야구장 외야 수동 전광판에서 불법 사설 배선을 막아 낸 스물한 살 막내 조작원의 이야기가 짧고 묵직하게 실렸다. 박 반장님의 봉인 경기표와 409번 철함 장부 덕분에 윤 실장과 공범들은 법정에 섰고, 그해 봄 새로 문을 연 프로 야구 무대는 훨씬 깨끗한 규칙 아래 첫발을 뗐다. 외야 전광판 2층 문턱에는 지금도 작은 나무 팻말이 하나 붙어 있다. '숫자 하나가 승부를 지킨다.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 66,
+          "luck": 62
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-badge"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "동대문 전광판을 지킨 막내 조작원",
+        "description": "자선 친선경기는 큰 화제를 모았고, 박 반장님은 그해 여름 태우에게 외야 전광판 메인 열쇠 꾸러미를 정식으로 맡겼다. 야간 배선 비리 사건은 경기장 보안 규정을 앞당겨 고치는 계기가 됐다. 세월이 흘러 화려한 LED 전광판이 들어선 뒤에도, 태우는 1월 밤이면 어김없이 나무 숫자판 냄새와 따뜻한 율무차, 그리고 끝내 지켜 낸 0:0의 첫 아침을 떠올렸다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 58
+          }
+        }
+      },
+      "normal": {
+        "title": "무사히 끝난 겨울 밤의 리허설",
+        "description": "경기는 별 탈 없이 끝났고, 전광판 뒤 붉은 전선 소문은 야구장 바닥을 한 바퀴 돌다 슬그머니 잦아들었다. 윤 실장은 조용히 자리에서 물러났고, 태우는 여전히 외야 2층 나무통에서 숫자판을 갈아 끼운다. 그래도 가끔 바람이 세차게 불던 날이면, 그날 밤 409번 철함이 딸깍 열리던 소리가 생생히 되살아난다.",
+        "condition": {
+          "min_stats": {
+            "reputation": 34
+          }
+        }
+      },
+      "bad": {
+        "title": "꺼져 버린 9회말의 밤",
+        "description": "다음 날 신문 단신에는 짧은 해명만 실렸다. '배선 노후화로 인한 전광판 시범 점등 오작동.' 정작 누가 전선을 물렸는지는 끝내 묻혔고, 태우는 실수 책임을 뒤집어쓴 채 정든 작업 점퍼를 내려놓았다. 주머니 구석에 남은 건 녹슨 9회말 나무 숫자판 조각 하나뿐이었다.",
+        "condition": {
+          "min_stats": {
+            "health": 1
+          }
+        }
+      }
+    }
+  }
+}

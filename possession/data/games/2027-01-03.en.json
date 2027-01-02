@@ -1,0 +1,1083 @@
+{
+  "meta": {
+    "schema_version": "1.0.0",
+    "game_id": "2027-01-03",
+    "date": "2027-01-03",
+    "generated_at": "2027-01-02T23:13:04+09:00",
+    "generator": "manual",
+    "source": "manual",
+    "is_fallback": false,
+    "locale": "en"
+  },
+  "seo_meta": {
+    "page_title": "1982 Dongdaemun Stadium, Night Scoreboard Operator",
+    "meta_description": "Jan 3, 1982, winter night inside Dongdaemun Stadium's manual scoreboard. Ten hours to live broadcast, a locked breaker panel hides a pre-set 4-3 ninth-inning score.",
+    "keywords": [
+      "1982 Dongdaemun Stadium",
+      "manual scoreboard",
+      "baseball mystery",
+      "Seoul noir",
+      "An Unlived Today"
+    ],
+    "og_title": "1982 Dongdaemun Stadium, Night Scoreboard Operator",
+    "og_description": "11 PM, Jan 3, 1982. A missing chief electrician, a rogue red wire spliced behind the ball-count bulbs, and a ninth-inning score set before the game begins.",
+    "canonical": "https://tlschs10038.github.io/Game/possession/en/?date=2027-01-03"
+  },
+  "sns_promo_post": {
+    "text": "1982 winter night inside Dongdaemun Stadium's wooden scoreboard. Ten hours to live broadcast, and a locked panel hides a rogue red wire and a 4-3 final score. #AnUnlivedToday #10turnlife",
+    "hashtags": [
+      "#AnUnlivedToday",
+      "#10turnlife"
+    ]
+  },
+  "game_data": {
+    "era_title": "1982 Dongdaemun Stadium, Night Scoreboard Operator",
+    "era_hook": "Ten hours to kickoff. Inside the locked breaker panel sat a pre-set 4-3 ninth-inning score.",
+    "era_intro": "Eleven at night, January 3, 1982, on the second floor of the manual wooden scoreboard in outfield Dongdaemun Stadium, Seoul. Freezing wind whistles through the slats, and my knuckles stay chapped next to the kerosene heater.\n\nI'm Taewoo, twenty-one, the junior scoreboard operator. Sliding wooden number tiles along creaking tracks and flipping bulb switches is all I know. By ten tomorrow morning, I have to finish test lighting for the live New Year's charity match between the Seoul Haechi and the Incheon Waves.\n\nSomething feels off. Chief Electrician Park climbed down forty minutes ago for hot job's tears tea and never came back. Half the infield lights are dark, and the ground below is dead silent.\n\nWhen I leaned on the frozen switch panel, the latch popped open—and my stomach dropped. Tucked inside the locked ninth-inning reserve slot sat wooden tiles reading 4–3 for a game that hasn't even started, with a rogue red wire spliced behind the ball-count bulbs.",
+    "era_visual_style": "1982 Seoul Dongdaemun baseball stadium manual wooden scoreboard interior at winter night, glowing amber bulbs and painted wooden number tiles, cold breath, retro noir mystery thriller",
+    "visual_era": "modern_korea",
+    "trending_keywords_used": [
+      "1982년 동대문야구장",
+      "수동 전광판",
+      "야구 미스터리"
+    ],
+    "starting_stats": {
+      "health": 39,
+      "wealth": 35,
+      "luck": 38,
+      "reputation": 36
+    },
+    "game_over_reason": "When the scoreboard goes dark, the blame for a rigged game always lands first on the junior operator.",
+    "events": [
+      {
+        "turn": 1,
+        "is_issue_event": true,
+        "scene": "Jan 3, 1982 · 23:05 · Outfield Scoreboard Ladder",
+        "situation": "The red wire snaked away from the scoreboard, straight up toward the outfield light tower. Someone had turned the ball-count bulbs into a signal lamp to flash signs outside the stadium.\n\n\"Creak—clang!\"\n\nThe steel door below rattled open. \"Taewoo, it's Director Yoon from the Committee. Mind if I come up?\"\n\nWhy would a committee executive climb out to the outfield past eleven at night? Worse, every rung of the iron ladder echoed with a second, heavier pair of boots.",
+        "visual_prompt": "1982 Korean baseball stadium outer scoreboard steel ladder at winter night, young operator peering down from wooden hatch holding red wire, shadows of two men climbing up with flashlight",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "night",
+          "stadium",
+          "scoreboard",
+          "wire",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "1A",
+            "label": "Tuck the red wire behind a wooden tile, crack the latch, and feel him out",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": -2,
+              "luck": 4,
+              "reputation": 3
+            },
+            "outcome_text": "Yoon swept his flashlight across the boards and flashed a neat smile. \"Rough shift. Chief Park threw his back out downstairs, so leave the log sheet and head down early.\"\n\nA brass key clinked inside his coat pocket—the very key Park never took off his belt.",
+            "flag": "spotted-key"
+          },
+          {
+            "id": "1B",
+            "label": "Throw the hatch wide open and demand to know what the red wire is for",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": 1,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "Yoon narrowed his eyes with a grin. \"Sharp kid, aren't you? That's a broadcast test line. Don't mess it up before tomorrow's live feed.\"\n\nHe laughed it off, but the big guy behind him stared hard at my wrists.",
+            "flag": "confronted-yoon"
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "is_issue_event": false,
+        "scene": "Jan 3, 1982 · 23:22 · Greasy Chart Behind the Panel",
+        "situation": "Yoon ducked back down pretending the night guard had called him. He'd be back within five minutes.\n\nThat's when I spotted an old oiled inspection chart taped inside the breaker door. Someone had smeared black shoe polish and grease across the corner in a hurry, right over faint blue ballpoint digits.",
+        "visual_prompt": "Close up of greasy electrical breaker panel maintenance chart inside 1982 wooden scoreboard, faint blue handwritten code hidden under oil smudges, dim amber bulb",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "panel",
+          "chart",
+          "clue",
+          "night",
+          "oil"
+        ],
+        "interactive": {
+          "type": "wipe_reveal",
+          "prompt": "Rub the grease off the chart to read the hidden code.",
+          "hint": "Swipe across the dark smudge with your finger or mouse.",
+          "data": {
+            "text": "Backup Breaker · Secret Box 409",
+            "cover": "ink"
+          },
+          "win": {
+            "text": "The grime cleared to reveal 'Backup Breaker · Secret Box 409'—Chief Park's real signal.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 2
+            },
+            "flag": "saw-409"
+          },
+          "lose": {
+            "text": "The paper tore slightly, leaving only the last digit '9' readable. It felt like a bad omen.",
+            "stat_change": {
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "2A",
+            "label": "Copy the digits onto my palm and smooth the chart back in place",
+            "tags": [
+              "신중",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "Cold ink seeped into my skin. A minute later Yoon climbed back up, glanced right past the crumpled chart, and missed it completely.\n\nAt least I was one step ahead.",
+            "flag": "memorized-409"
+          },
+          {
+            "id": "2B",
+            "label": "Crawl to the backup breaker and snip the rogue red wire immediately",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -1,
+              "luck": -2,
+              "reputation": -1
+            },
+            "outcome_text": "Pop! A bright spark spat out. The main line held, thankfully, but acrid burnt rubber filled the cramped booth.\n\nI had to fan the smoke away like mad before Yoon reached the top.",
+            "flag": "cut-wire-early"
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "is_issue_event": false,
+        "scene": "Jan 3, 1982 · 23:40 · Side Gate Beneath the Outfield",
+        "situation": "Peering through the slats, I saw night guard Kim pacing with his lantern. Meanwhile, the burly man from earlier kept feeding coins into the payphone outside the gate.\n\nThen a hoarse whisper rose through the rear vent. \"Taewoo... I'm in here.\" It was Chief Park, tapping the iron bars of the outside storage room.",
+        "visual_prompt": "1982 Korean baseball stadium exterior brick wall storage window at cold night, trapped older electrician gripping iron bars whispering to young operator through vent",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "night",
+          "stadium",
+          "window",
+          "ally",
+          "rescue"
+        ],
+        "choices": [
+          {
+            "id": "3A",
+            "label": "Drop the emergency rope ladder and signal Guard Kim with my flashlight",
+            "tags": [
+              "의리",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "Three crisp blinks did it. Kim hurried straight to the shed. \"Good grief, Chief Park! Who padlocked you from the outside?\"\n\nWe just gained a solid ally.",
+            "flag": "alerted-guard"
+          },
+          {
+            "id": "3B",
+            "label": "Sprint down directly with the spare emergency key tucked in my vest",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -5,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "I banged my shin hard on the icy stairs, but I popped the padlock fast. Park gripped my shoulder. \"Good work, kid!\"",
+            "flag": "freed-chief-fast"
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "is_issue_event": false,
+        "scene": "Jan 3, 1982 · 23:55 · Storage Shed by the Press Box",
+        "situation": "Dusting off his coat, Chief Park whispered low. \"Yoon plans to flash illegal betting signals through outfield light slot 3—and he already swapped the real lineup cards bound for the umpires.\"\n\nHe pressed a worn manila envelope firmly into my hands. \"You're the one I trust. Inside are the league-sealed game sheet and my full year of wiring logs. Don't let anyone take it before morning.\"",
+        "visual_prompt": "1982 baseball stadium storage room under warm hanging lamp, relieved older chief electrician handing sealed manila envelope to young operator in winter jacket",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "envelope",
+          "storage",
+          "night",
+          "ally",
+          "evidence"
+        ],
+        "choices": [
+          {
+            "id": "4A",
+            "label": "Check the unbroken seal and stash it deep inside my winter jacket",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "The wax seal held clean. Tucked against my ribs, the thick packet felt reassuringly solid. Park cracked a quiet smile. \"Good. Keep it close.\"",
+            "flag": "kept-envelope"
+          },
+          {
+            "id": "4B",
+            "label": "Make a quick copy and sprint to leave the original at the broadcast truck",
+            "tags": [
+              "과감",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -4
+            },
+            "outcome_text": "I ran through the biting wind to the truck door, only for a sleepy stagehand to shut me out—the producer wouldn't arrive till dawn. All I got was cold sweat.",
+            "flag": "tried-van-early"
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 00:15 · Committee Night Desk",
+        "situation": "Past midnight, the rehearsal duty sign-off hit its deadline. On the reception desk sat the official manual scoreboard handover form.\n\nYoon had stepped out to the washroom, leaving an open red ink pad next to a faint pencil mark reading 'Scoreboard shift transfer complete.' Stamping it cleanly now puts my name on record as the night's official operator.",
+        "visual_prompt": "1982 Korean stadium committee office desk at midnight, official paper form under desk lamp with red ink pad and wooden stamp waiting to be pressed accurately",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "desk",
+          "stamp",
+          "form",
+          "midnight",
+          "office"
+        ],
+        "interactive": {
+          "type": "stamp_press",
+          "prompt": "Line up the official handover stamp right inside the center box.",
+          "hint": "Move the stamp over the dotted circle, then press while the gauge sits near center.",
+          "data": {
+            "x": 0.56,
+            "y": 0.52,
+            "pressLabel": "Stamp Form"
+          },
+          "win": {
+            "text": "The crimson seal landed crisp and dead-center. Nobody can frame me as a trespasser now.",
+            "stat_change": {
+              "luck": 2,
+              "reputation": 3
+            },
+            "flag": "clean-stamp",
+            "item": "mk-badge"
+          },
+          "lose": {
+            "text": "It came out slightly crooked, though still legible, leaving red ink smudged on my fingertips.",
+            "stat_change": {
+              "reputation": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "5A",
+            "label": "Fold a carbon copy cleanly and split safekeeping with Chief Park",
+            "tags": [
+              "신중",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "Tucking away the carbon duplicate eased the knot in my chest. Park gave a firm thumbs-up. \"Paperwork is how you win arguments.\"",
+            "flag": "copied-receipt"
+          },
+          {
+            "id": "5B",
+            "label": "Slide Yoon's desk drawer open for a quick look at his notebook",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "Inside sat a thick cash envelope and a slip of payphone numbers. Snooping felt greasy, but I burned '4-3 · 9th inning signal' straight into memory.",
+            "flag": "peeked-drawer"
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 00:40 · Hallway Behind the Main Stand",
+        "situation": "A flashlight beam snapped across the corridor—Yoon and the burly man blocked the exit.\n\n\"Hey, kid. What are you doing here?\" Yoon stepped close, voice low and slick. \"Just sign one line blaming Chief Park for the booth wiring. Take this million-won check and a job you'd never land on your own.\"",
+        "visual_prompt": "Dimly lit 1982 stadium hallway at night, slick executive in dark coat holding white envelope confronting young scoreboard operator cornered near concrete pillar",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "hallway",
+          "bribe",
+          "confrontation",
+          "night",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "6A",
+            "label": "Shove the check back and tell him I'll report straight alongside Chief Park",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -4,
+              "luck": 5,
+              "reputation": 6
+            },
+            "outcome_text": "Yoon's smile vanished. \"Cocky punk. Don't regret this at dawn.\"\n\nThen Guard Kim's cough echoed down the stairs, and Yoon hurried off with nothing more than a glare.",
+            "flag": "refused-bribe"
+          },
+          {
+            "id": "6B",
+            "label": "Ask for time to think while memorizing the check's serial digits",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 3,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "\"Smart move. Six AM sharp,\" Yoon murmured, turning away smug. I memorized the check prefix, though the bitter taste refused to leave my mouth.",
+            "flag": "stalled-bribe"
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 01:25 · Record Cabinet Beneath the Board",
+        "situation": "Moments later Chief Park hauled up the entire record box. \"Yoon mashed these together—legit game sheets, pending subs, and forged slips all mixed up.\"\n\nIf we don't sort them cleanly before rehearsal, bogus names and rigged scores will go straight out on live television.",
+        "visual_prompt": "Wooden table inside scoreboard booth scattered with 1982 baseball lineup cards, yellow telegrams, and red-stamped ledger sheets under warm desk lamp",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "cards",
+          "sort",
+          "desk",
+          "night",
+          "records"
+        ],
+        "interactive": {
+          "type": "mail_sort",
+          "prompt": "Sort the four mixed game cards into the right bins.",
+          "hint": "Drag each card (or tap the card, then tap a bin) to sort them.",
+          "data": {
+            "variant": "bin",
+            "bins": [
+              {
+                "id": "ok",
+                "label": "Legit",
+                "icon": "✔"
+              },
+              {
+                "id": "wait",
+                "label": "Pending",
+                "icon": "?"
+              },
+              {
+                "id": "fake",
+                "label": "Forged",
+                "icon": "!"
+              }
+            ],
+            "cards": [
+              {
+                "id": "c1",
+                "label": "Haechi Lineup",
+                "note": "Valid league seal",
+                "bin": "ok"
+              },
+              {
+                "id": "c2",
+                "label": "Reserve 4:3 Tile",
+                "note": "Pre-made early",
+                "bin": "fake"
+              },
+              {
+                "id": "c3",
+                "label": "Waves Pitch Sub",
+                "note": "No coach sign",
+                "bin": "wait"
+              },
+              {
+                "id": "c4",
+                "label": "Light #3 Note",
+                "note": "Matches red wire",
+                "bin": "fake"
+              }
+            ]
+          },
+          "win": {
+            "text": "Every card landed cleanly. Pairing the two forged slips laid Yoon's whole scheme wide open.",
+            "stat_change": {
+              "luck": 3,
+              "reputation": 3
+            },
+            "flag": "sorted-records"
+          },
+          "lose": {
+            "text": "One card slipped out of place, costing precious energy to double-check the stack.",
+            "stat_change": {
+              "health": -1,
+              "reputation": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "7A",
+            "label": "Clip both forged slips together and tape them outside the official packet",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "Anyone glancing at the packet would get the picture instantly. Park nodded. \"Clean work. Now we just need the knockout proof.\"",
+            "flag": "tagged-fakes"
+          },
+          {
+            "id": "7B",
+            "label": "Burn the forged slips in the stove bucket just to erase any mess",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 1,
+              "luck": -2,
+              "reputation": -3
+            },
+            "outcome_text": "Ash stung my eyes. It looked tidier—until Park sighed bitterly. \"Kid, burn the proof and who's going to believe us?\"",
+            "flag": "burned-card"
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 02:10 · Upper Catwalk Lighting Rail",
+        "situation": "The dripping icicles went quiet—then half the scoreboard lights snapped dead. Someone downstairs had pulled the main fuse.\n\nFreezing gusts lashed the catwalk while heavy boots clanked up the stairwell, dragging something metallic like a pipe.",
+        "visual_prompt": "Top steel catwalk of 1982 baseball stadium scoreboard plunging into sudden darkness during icy winter night, single flashlight beam cutting through frost",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "darkness",
+          "catwalk",
+          "night",
+          "sabotage",
+          "crisis"
+        ],
+        "choices": [
+          {
+            "id": "8A",
+            "label": "Follow Park's flashlight to jump the backup generator and light the board",
+            "tags": [
+              "과감",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "The heavy motor roared to life, flooding the booth and tiles with bright amber glow! Spooked by the sudden light, the shadow on the stairs bolted downward.",
+            "flag": "restored-backup-light"
+          },
+          {
+            "id": "8B",
+            "label": "Hold quiet in the dark to clock the intruder's face and boots",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": -3,
+              "reputation": -3
+            },
+            "outcome_text": "The bulbs came back later, yet I caught the scuffed army boot tread and blue bandage on his left hand—no doubt it was Yoon's hired muscle.",
+            "flag": "identified-henchman"
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "is_issue_event": true,
+        "scene": "Jan 4, 1982 · 02:50 · Secret Lockbox Behind the Breaker",
+        "situation": "Once footsteps faded, Park dragged a rusted green lockbox out from behind a plank. \"Yoon hid his rigging orders and payout ledger right here—then swapped the combo.\"\n\nA three-digit brass dial glinted under the flashlight. The code I wiped clean on Turn 2 flashed right back into my head.",
+        "visual_prompt": "Rusted green steel lockbox hidden behind wooden scoreboard panel in 1982, close up on three-digit brass combination dial under flashlight beam",
+        "visual_category": "event",
+        "visual_group": "windfall",
+        "visual_tags": [
+          "lockbox",
+          "dial",
+          "secret",
+          "night",
+          "clue"
+        ],
+        "interactive": {
+          "type": "cipher_dial",
+          "prompt": "Spin the three-digit dial to unlock the secret box.",
+          "hint": "Remember the number revealed on Turn 2's greasy chart.",
+          "data": {
+            "answer": "409",
+            "clue": "Three digits from the backup breaker chart"
+          },
+          "win": {
+            "text": "Click! The latch popped open, spilling out the yellowed rigging orders and payout ledger.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "found-ledger"
+          },
+          "lose": {
+            "text": "The dial jammed with a loud screech. Park had to pry the seam open with a crowbar.",
+            "stat_change": {
+              "health": -2,
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "9A",
+            "label": "Cross-check '9th inning 4-3' and wire #3 entries carefully out loud",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "Right down the center stood Yoon's signature, personal stamp, and the outside payphone number. Airtight physical proof.",
+            "flag": "verified-ledger"
+          },
+          {
+            "id": "9B",
+            "label": "Swap the ledger with blank slips and relock the box to fool Yoon",
+            "tags": [
+              "과감",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -1
+            },
+            "outcome_text": "Stuffing old scrap receipts inside looked convincing enough—as long as nobody opened it before morning.",
+            "flag": "swapped-ledger"
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 03:45 · Main Gate Security Room",
+        "situation": "At quarter to four, the broadcast engineers and Committee Director Im arrived early with steaming paper cups. Frost fogged every pane.\n\nIm frowned at me. \"Taewoo, Director Yoon told me the scoreboard check wrapped hours ago. So why is the red work lamp still lit out in center field?\"",
+        "visual_prompt": "1982 Korean stadium security guard room before dawn, steaming paper cups, senior committee director in overcoat questioning young operator while headlights arrive outside",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "dawn",
+          "guardroom",
+          "meeting",
+          "stadium",
+          "tension"
+        ],
+        "choices": [
+          {
+            "id": "10A",
+            "label": "Tell Director Im the truth quietly and invite him straight up to the booth",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 5,
+              "reputation": 4
+            },
+            "outcome_text": "Im's eyes went wide. \"Rogue wiring? He locked up Chief Park? Call the broadcast producer right now!\"\n\nMomentum snapped squarely to our side.",
+            "flag": "briefed-director"
+          },
+          {
+            "id": "10B",
+            "label": "Stall for now and save the bombshell for when rehearsal mics go live",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -6,
+              "wealth": 0,
+              "luck": -5,
+              "reputation": -5
+            },
+            "outcome_text": "Im walked off looking skeptical. A live reveal might sting harder—yet it left Yoon a dangerous window to strike first.",
+            "flag": "waited-for-live"
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 05:10 · Frosty Outfield Below the Board",
+        "situation": "Dawn streaked red over the outfield when Yoon strode up beside Director Im and the TV crew, pointing straight at me.\n\n\"Director, someone spliced a rogue wire into the scoreboard overnight. Looks like this junior operator tried covering up a mistake and dragged Chief Park into it.\"\n\nEvery eye swung hard toward my face.",
+        "visual_prompt": "Dawn light spilling over frosty 1982 Seoul baseball diamond, slick executive pointing accusingly at young scoreboard operator in front of skeptical officials and TV crew",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "dawn",
+          "field",
+          "accusation",
+          "crowd",
+          "crisis"
+        ],
+        "echoes": [
+          {
+            "label": "Rigging orders and payout ledger from Box 409 (Turn 9)",
+            "line": "In my coat sat Yoon's own handwritten payout ledger marked '9th inning 4-3.'",
+            "choice": {
+              "id": "11C",
+              "label": "Hold Yoon's handwritten ledger and wire log high before Im and the TV crew",
+              "tags": [
+                "정직",
+                "과감"
+              ],
+              "stat_change": {
+                "health": 0,
+                "wealth": 1,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "Director Im flushed crimson flipping the pages. \"Yoon! This is your own handwriting!\" Flashbulbs popped from the broadcast crew.\n\nYoon's lips turned chalk white.",
+              "flag": "exposed-ledger"
+            },
+            "flag": "found-ledger"
+          }
+        ],
+        "choices": [
+          {
+            "id": "11A",
+            "label": "Lead calmly with Chief Park's and Guard Kim's eyewitness statements",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": -2,
+              "wealth": 0,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "Guard Kim held up the pried storage padlock, rattling Yoon's smooth facade. Still, the crowd waited for the smoking gun.",
+            "flag": "called-witness"
+          },
+          {
+            "id": "11B",
+            "label": "Demand everyone climb up to see the red wire spliced to light tower #3",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -3,
+              "wealth": 0,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "Three crewmen scrambled up and gasped. \"No way on earth is that a broadcast line!\" Gasps rippled across the grass.",
+            "flag": "showed-wire"
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 06:20 · Umpire Waiting Room",
+        "situation": "Director Im hesitated over calling the police while Yoon doubled down. \"Somebody forged my name! The official league-sealed lineup is safe in my office vault!\"\n\nRight then the waiting room door swung softly open. Time to put the real original on the table.",
+        "visual_prompt": "1982 stadium umpire waiting room in early morning light, tense standoff across wooden table with officials, defiant executive, and young operator reaching inside jacket",
+        "visual_category": "event",
+        "visual_group": "crisis",
+        "visual_tags": [
+          "morning",
+          "umpire",
+          "table",
+          "standoff",
+          "climax"
+        ],
+        "choices": [
+          {
+            "id": "12A",
+            "label": "Walk through my timeline notes and wiring sketches step by step",
+            "tags": [
+              "신중",
+              "정직"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 0,
+              "luck": 3,
+              "reputation": 4
+            },
+            "outcome_text": "Every timestamp clicked cleanly together. The head umpire nodded firmly as Yoon's bluster began to crack.",
+            "flag": "explained-timeline"
+          },
+          {
+            "id": "12B",
+            "label": "Kill the scoreboard breaker and lock down the booth until police arrive",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -7,
+              "wealth": -1,
+              "luck": 1,
+              "reputation": 1
+            },
+            "outcome_text": "A brief scuffle followed, yet Yoon never got a finger on the evidence. With kickoff creeping closer, nerves stretched razor-thin.",
+            "flag": "blocked-panel"
+          },
+          {
+            "id": "12C",
+            "label": "Pull Chief Park's sealed manila envelope and hand over the real game sheet and wiring logs",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "requires": {
+              "items_all": [
+                "mk-badge"
+              ]
+            },
+            "stat_change": {
+              "health": 1,
+              "wealth": 2,
+              "luck": 5,
+              "reputation": 8
+            },
+            "outcome_text": "The unbroken crimson league seal and full year of wiring notes hit the wooden table. Yoon stumbled back. \"How did you get that—?!\"\n\nPark grinned and clapped my shoulder. \"Held on tight, kid. The whole board just flipped!\"",
+            "flag": "handed-envelope"
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "is_issue_event": true,
+        "scene": "Jan 4, 1982 · 09:42 · Final Scoreboard Rehearsal",
+        "situation": "Once police escorted Yoon and his accomplice out, the stadium buzzed back to life. Maybe because of the stripped rogue line, eighteen minutes before air the main voltage needle violently trembled near the red zone.\n\n\"Taewoo! Stabilize the voltage or every bulb blows!\" Chief Park shouted from down below.",
+        "visual_prompt": "Inside 1982 stadium scoreboard booth moments before morning live broadcast, sunlight streaming through slats onto rattling voltage meter dial and glowing amber switchboard",
+        "visual_category": "event",
+        "visual_group": "deal",
+        "visual_tags": [
+          "morning",
+          "voltage",
+          "meter",
+          "broadcast",
+          "climax"
+        ],
+        "interactive": {
+          "type": "balance_timing",
+          "prompt": "Stop the trembling voltage needle inside the green safe zone.",
+          "hint": "Tap the button right as the moving bar crosses the center band.",
+          "data": {
+            "target": 0.54,
+            "span": 0.16,
+            "period": 2100
+          },
+          "win": {
+            "text": "Click! The needle froze dead-center in green, bathing the entire board in steady golden light.",
+            "stat_change": {
+              "luck": 4,
+              "reputation": 4
+            },
+            "flag": "stable-power"
+          },
+          "lose": {
+            "text": "A hair late—a spare fuse popped! Park scrambled to swap it just in time.",
+            "stat_change": {
+              "health": -1,
+              "luck": -1
+            }
+          }
+        },
+        "choices": [
+          {
+            "id": "13A",
+            "label": "Wrap the stripped spot cleanly in tape and hang crisp 0–0 wooden tiles",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 5
+            },
+            "outcome_text": "An honest, untouched 0–0 rose high under the crisp Dongdaemun morning sky. Early kids in the bleachers burst out cheering.",
+            "flag": "clean-zero"
+          },
+          {
+            "id": "13B",
+            "label": "Run a dramatic wave light test across the board right before cameras roll",
+            "tags": [
+              "과감"
+            ],
+            "stat_change": {
+              "health": -4,
+              "wealth": -2,
+              "luck": 2,
+              "reputation": 2
+            },
+            "outcome_text": "Amber bulbs rippled end to end, drawing a roar from the press stand. Park clicked his tongue, grinning ear to ear. \"Bold kid.\"",
+            "flag": "light-show"
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 10:00 · New Year Charity Match Play Ball",
+        "situation": "In front of a bundled-up packed crowd, the umpire finally shouted 'Play ball!' Director Im walked out beneath the outfield ladder asking for my signature on the formal statement.\n\n\"Keep this quiet, or put every line into the official record—your call too, Taewoo.\"",
+        "visual_prompt": "Bright sunny winter morning 1982 Dongdaemun baseball stadium packed crowd, scoreboard shining crisp 0-0 above green outfield grass as players run out",
+        "visual_category": "event",
+        "visual_group": "crowd",
+        "visual_tags": [
+          "morning",
+          "stadium",
+          "crowd",
+          "baseball",
+          "resolution"
+        ],
+        "echoes": [
+          {
+            "label": "Yoon's handwritten payout ledger exposed on Turn 11",
+            "line": "Everyone—Director Im and the entire broadcast van—already had copies of Yoon's ledger.",
+            "choice": {
+              "id": "14C",
+              "label": "Bundle Chief Park's and Guard Kim's signatures into an official fair-play filing",
+              "tags": [
+                "정직",
+                "의리"
+              ],
+              "stat_change": {
+                "health": 1,
+                "wealth": 2,
+                "luck": 5,
+                "reputation": 7
+              },
+              "outcome_text": "Im shook my hand firmly over the three matching signatures. \"You gave our game an honest start today.\"\n\nAcross the diamond, the first strike echoed loud and clear.",
+              "flag": "full-report"
+            },
+            "flag": "exposed-ledger"
+          }
+        ],
+        "choices": [
+          {
+            "id": "14A",
+            "label": "Record every fact plainly and submit the signed report to the league",
+            "tags": [
+              "정직",
+              "신중"
+            ],
+            "stat_change": {
+              "health": -1,
+              "wealth": 1,
+              "luck": 4,
+              "reputation": 4
+            },
+            "outcome_text": "Not a name erased, not a detail blurred. Park nodded with pride. \"Honest hands keep the whole game honest.\"",
+            "flag": "filed-report"
+          },
+          {
+            "id": "14B",
+            "label": "Push for strict action against Yoon while sparing the teams from scandal",
+            "tags": [
+              "신중"
+            ],
+            "stat_change": {
+              "health": 0,
+              "wealth": 2,
+              "luck": -1,
+              "reputation": -2
+            },
+            "outcome_text": "Im paused, then nodded warmly. \"Looking out for the players and fans first. Fair enough—we'll handle it cleanly.\"",
+            "flag": "quiet-closure"
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "is_issue_event": false,
+        "scene": "Jan 4, 1982 · 13:15 · Scoreboard Booth After Final Out",
+        "situation": "It ended in a thrilling, honest 3–2 finish—no rigged ninth-inning script. Long sunset shadows stretched across the grass as Chief Park unscrewed a thermos and handed me a steaming cup of job's tears tea.\n\n\"Say, kid. From tomorrow on, carry the ninth-inning lock key yourself.\" He dropped a small brass key right into my palm.",
+        "visual_prompt": "Warm late afternoon sunlight streaming inside 1982 wooden baseball scoreboard booth, final score 3-2 glowing gently, older chief handing small brass key and steaming cup to smiling young operator",
+        "visual_category": "event",
+        "visual_group": "rest",
+        "visual_tags": [
+          "sunset",
+          "scoreboard",
+          "tea",
+          "key",
+          "ending"
+        ],
+        "choices": [
+          {
+            "id": "15A",
+            "label": "Grip the brass key tight and polish tomorrow's wooden tiles spotless",
+            "tags": [
+              "정직",
+              "의리"
+            ],
+            "stat_change": {
+              "health": 4,
+              "wealth": 1,
+              "luck": 3,
+              "reputation": 3
+            },
+            "outcome_text": "Sunlight danced off the dry wooden tiles. Warm tea thawed every sting left from the freezing night.\n\nI stood taller than I had yesterday.",
+            "flag": "accepted-key"
+          },
+          {
+            "id": "15B",
+            "label": "Laugh and promise to sketch a cleaner wiring blueprint before spring",
+            "tags": [
+              "신중",
+              "과감"
+            ],
+            "stat_change": {
+              "health": 6,
+              "wealth": 2,
+              "luck": 0,
+              "reputation": 1
+            },
+            "outcome_text": "\"Whoa, gunning for my chair already!\" Park roared with laughter. That winter afternoon in Dongdaemun felt remarkably warm.",
+            "flag": "planned-upgrade"
+          }
+        ]
+      }
+    ],
+    "secret_achievement": {
+      "id": "dongdaemun-1982",
+      "title": "Winter Game Kept at 0–0",
+      "hint": "Keep the sealed envelope and Box 409 ledger, and make four or more honest choices to guard a clean game.",
+      "condition": {
+        "min_stats": {
+          "reputation": 58
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4
+      }
+    },
+    "hidden_ending": {
+      "title": "1982, First Honest Play Ball of Winter",
+      "description": "The next morning's sports page carried a short, sharp piece about a twenty-one-year-old junior operator who stopped a rigged wire inside Dongdaemun's manual scoreboard. Thanks to Chief Park's sealed game sheet and the Box 409 ledger, Yoon and his accomplices stood trial, setting cleaner rules ahead of pro baseball's launch that spring. A small wooden plaque still hangs by the booth door: 'One honest number keeps the game clean.'",
+      "condition": {
+        "min_stats": {
+          "reputation": 66,
+          "luck": 62
+        },
+        "tags_all": [
+          "정직"
+        ],
+        "tags_min": 4,
+        "items_all": [
+          "mk-badge"
+        ]
+      }
+    },
+    "endings": {
+      "legendary": {
+        "title": "The Operator Who Guarded Dongdaemun's Board",
+        "description": "The charity match drew huge buzz, and that summer Chief Park formally handed Taewoo the master key ring for the outfield scoreboard. The wiring scandal pushed stadium security reforms forward. Even decades later, under blazing LED boards, every cold January night reminded Taewoo of wooden tiles, warm tea, and the honest 0–0 sunrise.",
+        "condition": {
+          "min_stats": {
+            "reputation": 62,
+            "luck": 58
+          }
+        }
+      },
+      "normal": {
+        "title": "A Quiet Night Rehearsal",
+        "description": "The game passed without trouble, and rumors of the red wire faded quietly around the ballpark. Yoon stepped down without a fuss, and Taewoo kept sliding wooden tiles on the second floor. Still, whenever sharp wind rattles the boards, the click of Box 409 comes rushing back.",
+        "condition": {
+          "min_stats": {
+            "reputation": 34
+          }
+        }
+      },
+      "bad": {
+        "title": "The Night the Ninth Went Dark",
+        "description": "The next day's brief notice offered only one excuse: 'Aging wiring caused a test lighting glitch.' Who really spliced the line stayed buried, and Taewoo packed up his work jacket taking the blame. Left deep in his pocket was one chipped ninth-inning wooden tile.",
+        "condition": {
+          "min_stats": {
+            "health": 1
+          }
+        }
+      }
+    }
+  }
+}

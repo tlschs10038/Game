@@ -2,10 +2,45 @@
   "schema_version": "1.0.0",
   "site": "An Unlived Today",
   "base_url": "https://tlschs10038.github.io/Game/possession/en/",
-  "updated_at": "2027-01-01T14:16:28.950Z",
-  "count": 37,
-  "latest": "2027-01-02",
+  "updated_at": "2027-01-02T14:13:28.651Z",
+  "count": 38,
+  "latest": "2027-01-03",
   "games": [
+    {
+      "date": "2027-01-03",
+      "game_id": "2027-01-03",
+      "era_title": "1982 Dongdaemun Stadium, Night Scoreboard Operator",
+      "era_hook": "Ten hours to kickoff. Inside the locked breaker panel sat a pre-set 4-3 ninth-inning score.",
+      "era_intro": "Eleven at night, January 3, 1982, on the second floor of the manual wooden scoreboard in outfield Dongdaemun Stadium, Seoul. Freezing wind whistles through the slats, and my knuckles stay chapped next to the kerosene heater.\n\nI'm Taewoo, twenty-one, the junior scoreboard operator. Sliding wooden number tiles along creaking tracks and flipping bulb switches is all I know. By ten tomorrow morning, I have to finish test lighting for the live New Year's charity match between the Seoul Haechi and the Incheon Waves.\n\nSomething feels off. Chief Electrician Park climbed down forty minutes ago for hot job's tears tea and never came back. Half the infield lights are dark, and the ground below is dead silent.\n\nWhen I leaned on the frozen switch panel, the latch popped open—and my stomach dropped. Tucked inside the locked ninth-inning reserve slot sat wooden tiles reading 4–3 for a game that hasn't even started, with a rogue red wire spliced behind the ball-count bulbs.",
+      "visual_era": "modern_korea",
+      "keywords": [
+        "1982 Dongdaemun Stadium",
+        "manual scoreboard",
+        "baseball mystery",
+        "Seoul noir",
+        "An Unlived Today"
+      ],
+      "page_title": "1982 Dongdaemun Stadium, Night Scoreboard Operator",
+      "meta_description": "Jan 3, 1982, winter night inside Dongdaemun Stadium's manual scoreboard. Ten hours to live broadcast, a locked breaker panel hides a pre-set 4-3 ninth-inning score.",
+      "trending_keywords_used": [
+        "1982년 동대문야구장",
+        "수동 전광판",
+        "야구 미스터리"
+      ],
+      "ending_titles": {
+        "legendary": "The Operator Who Guarded Dongdaemun's Board",
+        "normal": "A Quiet Night Rehearsal",
+        "bad": "The Night the Ninth Went Dark"
+      },
+      "secret_title": "Winter Game Kept at 0–0",
+      "source": "manual",
+      "is_fallback": false,
+      "path": "data/games/2027-01-03.en.json",
+      "category": "modern",
+      "category_en": "Modern Turmoil",
+      "week": "2027-01-w1",
+      "week_label": "January 2027 · Week 1"
+    },
     {
       "date": "2027-01-02",
       "game_id": "2027-01-02",
